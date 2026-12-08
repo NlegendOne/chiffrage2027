@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Gn as e,Jn as t,Xn as n,Yn as r,g as i,lr as a,pr as o,u as s}from"#entry";var c={},l={class:`flex items-start gap-2 text-sm leading-relaxed text-muted`};function u(s,c){return a(),t(`p`,l,[n(i,{name:`i-lucide-info`,class:`mt-1 size-4 shrink-0 text-dimmed`}),e(`span`,null,[c[0]||=r(`Un chiffre souligné en pointillé ou une icône d'information donne son calcul ou sa définition, au survol ou au toucher.`,-1),o(s.$slots,`default`)])])}var d=Object.assign(s(c,[[`render`,u]]),{__name:`AideInfobulles`});export{d as t};

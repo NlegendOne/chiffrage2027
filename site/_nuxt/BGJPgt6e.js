@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Wn as e,kn as t}from"#entry";function n(){let n=t(),r=e=>n.path.replace(/\/?$/,`/`)===e;return e(()=>[{label:`Vue d'ensemble`,to:`/le-budget/`,icon:`i-lucide-layout-grid`,active:r(`/le-budget/`)},{label:`Chiffre par chiffre`,to:`/le-budget/verifications/`,icon:`i-lucide-list-checks`,active:r(`/le-budget/verifications/`)},{label:`Comparer`,to:`/le-budget/comparer/`,icon:`i-lucide-columns-2`,active:r(`/le-budget/comparer/`)}])}export{n as t};

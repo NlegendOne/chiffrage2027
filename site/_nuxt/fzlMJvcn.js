@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Mr as e,sr as t}from"#entry";var n=new Map;function r(e){return n.has(e)||n.set(e,Math.random()),n.get(e)}function i(){let n=e(!1);t(()=>{n.value=!0});function i(e){return n.value?[...e].sort((e,t)=>r(e.id)-r(t.id)):e}return{pret:n,trier:i}}export{i as t};
