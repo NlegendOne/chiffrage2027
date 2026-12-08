@@ -194,3 +194,14 @@ h1, h2, h3, .titre { font-family: var(--font-titre); font-stretch: 88%; letter-s
 .rapport details details:last-child { margin-bottom: 0; }
 /* Partie d'une barre du simulateur qui dépend de la lecture du texte (barres et leur légende). */
 .hachure { background: repeating-linear-gradient(135deg, var(--donnee) 0 2px, var(--donnee-pale) 2px 5px); }
+
+/* « Qui sont les organismes cités » (annexe G) : six colonnes de texte long ne tiennent dans aucune largeur. Le tableau s'affiche
+   en fiches, une par organisme, chaque cellule sous l'intitulé de sa colonne (attribut data-label posé par le générateur). */
+.rapport [id="qui-sont-les-organismes-cités"] + p + .tableau { overflow: visible; border: 0; border-radius: 0; max-width: 56rem; }
+.rapport [id="qui-sont-les-organismes-cités"] + p + .tableau thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.rapport [id="qui-sont-les-organismes-cités"] + p + .tableau :is(table, tbody, tr, td) { display: block; width: 100%; }
+.rapport [id="qui-sont-les-organismes-cités"] + p + .tableau tr { margin: 0 0 .875rem; padding: 1rem 1.25rem; border: 1px solid var(--ui-border); border-radius: calc(var(--ui-radius) * 2); }
+.rapport [id="qui-sont-les-organismes-cités"] + p + .tableau td { padding: .3rem 0; border: 0; }
+.rapport [id="qui-sont-les-organismes-cités"] + p + .tableau td:empty { display: none; }
+.rapport [id="qui-sont-les-organismes-cités"] + p + .tableau td:first-child { padding-bottom: .5rem; font-size: 1.0625rem; font-weight: 600; color: var(--ui-text-highlighted); }
+.rapport [id="qui-sont-les-organismes-cités"] + p + .tableau td:not(:first-child)[data-label]:not([data-label=""])::before { content: attr(data-label); display: block; font-size: .75rem; font-weight: 500; color: var(--ui-text-muted); }

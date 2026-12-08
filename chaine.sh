@@ -35,6 +35,7 @@ echo "== 5. Rapport et version grand public"
 python3 generation/rapport.py > /dev/null
 python3 controle/controle_rapport_v2.py $R $J $G > $S/controles/rapport_v2.txt || { grep -E '^[1-4]\.|ECART' $S/controles/rapport_v2.txt; exit 1; }; grep '^[134]\.' $S/controles/rapport_v2.txt
 python3 controle/controle_tableaux.py $R $G
+python3 controle/controle_bibliographie.py $R
 python3 controle/controle_textes_travail.py $R $G $S/pages
 python3 controle/controle_statuts_sources.py $R $G $S/pages $J
 python3 controle/controle_phrases.py $R $J $S/grille.json controle/reference/grille_v612.json controle/reference/controle_phrases_admis.json

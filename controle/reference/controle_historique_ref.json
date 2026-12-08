@@ -6,6 +6,11 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 09/12/2026 | **Corrections du 9 décembre.** La bibliographie est complétée : 3",
+"nombres": []
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 08/12/2026 | **Publications du 8 décembre.** Les données et le code des calcul",
 "nombres": []
 },
@@ -386,6 +391,16 @@
 {
 "section": "### Résultats qui ont changé",
 "debut": "| 24 novembre 2026 | Marine Le Pen | « Chiffres fiables ? » | trop peu de chiffr",
+"nombres": []
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : La bibliographie était incomplète : 37 sources y sont ajoutées. Aucun",
+"nombres": []
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Bibliographie complétée (9 décembre 2026).** Le tableau des sources de l'annex",
 "nombres": []
 },
 {

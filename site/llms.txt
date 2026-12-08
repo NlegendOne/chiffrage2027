@@ -1,6 +1,6 @@
 # chiffrage2027.fr
 
-> Chiffrage des programmes économiques et budgétaires des candidats à l'élection présidentielle française de 2027. Même méthode pour tous ; chaque chiffre est daté et sourcé. Auteur : Nicolas Langlois d'Estaintot. État au 2026-12-08 ; dernière publication le 2026-12-08. Contenu sous licence CC BY 4.0.
+> Chiffrage des programmes économiques et budgétaires des candidats à l'élection présidentielle française de 2027. Même méthode pour tous ; chaque chiffre est daté et sourcé. Auteur : Nicolas Langlois d'Estaintot. État au 2026-12-08 ; dernière publication le 2026-12-09. Contenu sous licence CC BY 4.0.
 
 ## Pages principales
 
@@ -33,7 +33,7 @@
 
 Définitions recopiées mot pour mot du glossaire et de la méthode du rapport.
 
-- **Et le déficit ?** : Le solde des mesures du programme en 2032, après vérification : le programme creuse le déficit, le réduit, ou le ramène sous 3 %. Quand il le réduit sans le ramener sous 3 %, on dit quelle part il fait du chemin à parcourir pour y revenir. On additionne ce que les mesures du programme coûtent et rapportent en 2032. Ce n'est pas une prévision du déficit de 2032. Les mesures juridiquement fragiles sont exclues du solde ; le résultat obtenu avec elles est donné à côté. Parti pris assumé : l'engagement européen de revenir sous 3 %, mesuré en fin de mandat pour tous. Dans la méthode et le jeu de données, cet axe s'appelle « Ça tient » et se note de A à D (correspondance en annexe B).
+- **Et le déficit ?** : Le solde des mesures du programme en 2032, après vérification : ce qu'elles coûtent et ce qu'elles rapportent cette année-là. Le programme creuse le déficit, le réduit, ou le ramène sous 3 % du PIB, l'engagement européen de la France. Ce n'est pas une prévision du déficit de 2032. Les mesures juridiquement fragiles sont comptées à part.
 - **Chiffres fiables ?** : La part des montants vérifiés qui enjolive le programme (coût sous-estimé, économie ou recette surestimée). Les écarts sont pris au bas de nos fourchettes et rapportés aux montants confrontés à un repère public. Fiables : moins de 10 % ; plutôt fiables : de 10 à 25 % ; enjolivés : de 25 à 50 % ; très enjolivés : plus de 50 %. Moins de trois montants confrontés : « trop peu de chiffres vérifiables ».
 - **calcul de l'auteur** : Chiffre calculé par nous, et non repris d'un candidat ou d'un tiers. Les mesures aux paramètres précis que le candidat ne chiffre pas sont chiffrées ainsi, avec la formule et les sources dans la fiche.
 - **repère** : Le chiffre de comparaison, avec son origine et son année. Origines possibles : donnée officielle, chiffrage d'un tiers, chiffrage d'un promoteur, calcul de l'auteur.
@@ -59,8 +59,8 @@ Chaque programme a deux soldes en 2032, affichés à égalité : « ce que le pr
 ## Dates et versions
 
 - « État au » (2026-12-08) : jour de la dernière source lue dont les données tiennent compte.
-- Dernière publication (2026-12-08) : jour de la dernière publication datée.
-- Chaque publication garde une copie à une adresse datée, jamais réécrite ensuite : https://chiffrage2027.fr/versions/AAAA-MM-JJ/ (celle du jour : https://chiffrage2027.fr/versions/2026-12-08/). Les pages sans date dans l'adresse sont toujours la version à jour.
+- Dernière publication (2026-12-09) : jour de la dernière publication datée.
+- Chaque publication garde une copie à une adresse datée, jamais réécrite ensuite : https://chiffrage2027.fr/versions/AAAA-MM-JJ/ (celle du jour : https://chiffrage2027.fr/versions/2026-12-09/). Les pages sans date dans l'adresse sont toujours la version à jour.
 - Un chiffre peut changer d'une publication à l'autre : chaque changement est daté et expliqué sur la page Corrections.
 
 ## Données ouvertes

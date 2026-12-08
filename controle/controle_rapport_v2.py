@@ -211,7 +211,8 @@ LETTRE_AXE = re.compile(r"\(lettre [A-D]\)|lettre « ?Ça tient|changerai(?:en)?
 restes = [i + 1 for i, l in enumerate(L) if not _datee(i) and LETTRE_AXE.search(l)]
 attendu(not restes, f"axe « Et le déficit ? » : une lettre de l'axe hors des lignes datées, lignes {restes[:12]}")
 tient = [i + 1 for i, l in enumerate(L) if "Ça tient" in l and not _datee(i)]
-attendu(len(tient) == 2 and all("s'appelle « Ça tient »" in L[i - 1] for i in tient), f"axe « Et le déficit ? » : ancien nom hors correspondance, lignes {tient[:12]}")
+# depuis le 09/12/2026, la correspondance n'est plus dite au glossaire : une ligne au moins (annexe B), et aucune autre mention
+attendu(len(tient) >= 1 and all("s'appelle « Ça tient »" in L[i - 1] for i in tient), f"axe « Et le déficit ? » : ancien nom hors correspondance, lignes {tient[:12]}")
 if gp:
     attendu(not re.search(r"Ça tient|passerai(?:en)?t en [A-D]\b|de [A-D] à [A-D]\b", gp), "grand public : ancien nom ou lettre de l'axe")
 # nombres écrits dans les phrases de synthèse, en lettres comme en chiffres (registre, A-2026-12-07-54)
