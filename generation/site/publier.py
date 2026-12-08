@@ -6,7 +6,9 @@ Les versions datées déjà publiées ne sont jamais réécrites ni supprimées,
 internes mènent aux pages de la même version, un bandeau renvoie à la version à jour, l'adresse canonique reste celle de la page
 courante et la page n'est pas proposée aux moteurs de recherche (noindex).
 Contrôle 8 (architecture.md, § 3) : aucune adresse publiée auparavant ne disparaît.
-Usage : python3 generation/site/publier.py [<dossier du site>]"""
+Avec --datee-seule, seule l'adresse datée est écrite : les pages courantes sont celles de web/ (présentation Nuxt), qui fait son
+propre contrôle 8 (web/scripts/publier.mjs).
+Usage : python3 generation/site/publier.py [<dossier du site>] [--datee-seule]"""
 import json, os, re, shutil, subprocess, sys, tempfile
 
 ICI = os.path.dirname(os.path.abspath(__file__))
@@ -48,7 +50,7 @@ def dater(html, version):
     return html.replace("<body>", "<body>\n" + bandeau, 1)
 
 
-def publier(site):
+def publier(site, datee_seule=False):
     tmp = tempfile.mkdtemp(prefix="site_")
     courant = os.path.join(tmp, "courant")
     r = subprocess.run([sys.executable, os.path.join(ICI, "construire_site.py"), courant], capture_output=True, text=True)
@@ -72,12 +74,12 @@ def publier(site):
             shutil.copyfile(src, dst)
     # site : pages courantes remplacées, versions datées antérieures gardées
     os.makedirs(site, exist_ok=True)
-    for x in os.listdir(site):
+    for x in [] if datee_seule else os.listdir(site):
         if x == "versions":
             continue
         p = os.path.join(site, x)
         shutil.rmtree(p) if os.path.isdir(p) else os.remove(p)
-    for f in fichiers(courant):
+    for f in [] if datee_seule else fichiers(courant):
         dst = os.path.join(site, f)
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         shutil.copyfile(os.path.join(courant, f), dst)
@@ -105,4 +107,5 @@ def publier(site):
 
 
 if __name__ == "__main__":
-    publier(sys.argv[1] if len(sys.argv) > 1 else os.path.join(RACINE, "site"))
+    args = [a for a in sys.argv[1:] if a != "--datee-seule"]
+    publier(args[0] if args else os.path.join(RACINE, "site"), "--datee-seule" in sys.argv[1:])

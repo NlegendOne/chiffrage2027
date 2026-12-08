@@ -46,7 +46,12 @@ python3 generation/donnees_ouvertes.py
 [ "$1" = "--sans-site" ] || python3 generation/donnees_ouvertes.py --retirer site
 if [ "$1" = "--sans-site" ]; then echo "== site non écrit (--sans-site)"; exit 0; fi
 echo "== 7. Site et adresse datée"
-python3 generation/site/publier.py site
+# Adresse datée : copie de la version du jour, présentation du générateur. Pages courantes : présentation Nuxt (web/), construite
+# sur les mêmes sorties et rejouée contre elles (web/LISEZ-MOI.md) ; dépendances installées une fois : cd web && npm ci.
+[ -d web/node_modules ] || { echo "dépendances du site absentes : cd web && npm ci"; exit 1; }
+python3 generation/site/publier.py site --datee-seule
+python3 generation/site/construire_site.py web/.v1 > /dev/null
+(cd web && npm run --silent generate && npm run --silent controle -- ../site)
 python3 controle/pages/controle_statique.py $J site/le-budget/index.html
 echo "== 8. Données ouvertes (/donnees/) et contrôle de llms.txt"
 python3 generation/donnees_ouvertes.py --publier site

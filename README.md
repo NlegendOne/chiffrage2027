@@ -31,6 +31,7 @@ Depuis le 06/12/2026, le dossier est construit sur des tables : les données col
 | `gabarits/` | Les gabarits : rapport et version grand public (`rapport/`, texte rédigé et blocs `[[...]]` remplis depuis les sorties), pages, feuilles de style, site, cadre du jeu de données. |
 | `generation/` | Les générateurs : pages (`pages/`), rapport (`rapport.py`), site et adresses datées (`site/`). |
 | `sorties/` | Ce que la chaîne produit : grille calculée, jeu de données publié, rapport, pages, relevé des changements, relevés de contrôle. Rien n'y est écrit à la main. |
+| `web/` | L'interface du site (Nuxt 4, Nuxt UI 4) : elle lit la sortie du générateur du site et écrit les pages courantes de `site/`, puis les rejoue contre les pages d'origine (`web/LISEZ-MOI.md`). |
 | `site/` | Le site publié, tel qu'il est servi, avec chaque version de données à son adresse datée (`/versions/AAAA-MM-JJ/`). Tout commit sur `main` est publié sur chiffrage2027.fr (Cloudflare Workers, réglages dans `wrangler.jsonc`). |
 | `migration/` | Les outils joués une fois le 06/12/2026 pour passer aux tables, le catalogue des mesures types (deux relevés et leur rapprochement) et la porte de contrôle (`porte_de_controle.md`). Ils sont gardés comme trace : ils lisaient l'ancienne chaîne et ne se rejouent pas. |
 | `travail/` | Le dossier de travail de la production : méthode (`methode.md`), journal (`journal_projet.md`), registre des arbitrages (`registre_arbitrages.md`), relevés des mises à jour (`releves/`), veille, contrôles datés et seconds calculs (`controle/`), fiches et notes de lecture par candidat et index daté des copies de sources (`sources/`), outil d'archivage des copies (`outils/archiver_copies.py`), polices des captures de contrôle (`polices2/`). |
@@ -80,6 +81,7 @@ Ce dépôt porte deux licences, selon la nature du contenu.
 | Données (tables, jeux JSON et CSV), méthode, rapport, textes des pages et des fiches, visuels générés | [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/deed.fr) (CC BY 4.0), texte complet dans `LICENSE-CC-BY-4.0.txt` |
 | Code (scripts de calcul et de contrôle, générateurs du rapport, des pages et du site) | MIT, texte dans `LICENSE` |
 | Polices Archivo et Libre Franklin (`site/polices/`, `gabarits/site/polices/`, `travail/polices2/`) | SIL Open Font License 1.1, fichiers `OFL*.txt` à côté des polices. Elles ne sont pas couvertes par les deux licences ci-dessus. |
+| Code tiers servi au navigateur par le site (`site/_nuxt/`, icônes) | Licences de ses auteurs (MIT, ISC), listées paquet par paquet avec leur texte dans `site/licences-tiers.txt`, écrit à chaque construction par `web/scripts/publier.mjs`. Il n'est pas couvert par les deux licences ci-dessus. |
 
 ### Comment citer
 

@@ -1,0 +1,10 @@
+node_modules/
+.nuxt/
+.output/
+.data/
+dist
+
+# Entrées du site, régénérées : sortie du générateur Python (.v1) et données préparées par scripts/preparer.mjs
+.v1/
+.donnees/
+public/

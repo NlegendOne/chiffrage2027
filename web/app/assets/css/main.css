@@ -1,0 +1,196 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@font-face{font-family:"Archivo";src:url("/polices/archivo.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-style:normal;font-display:swap}
+@font-face{font-family:"Libre Franklin";src:url("/polices/libre-franklin.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Libre Franklin";src:url("/polices/libre-franklin-italique.woff2") format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+
+@theme static {
+  --font-sans: "Libre Franklin", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-titre: "Archivo", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+
+  /* Le texte de second niveau (cartes, notes, boutons) fait 15 px et non 14 : lisible sur téléphone. */
+  --text-sm: 0.9375rem;
+  --text-sm--line-height: calc(1.375 / 0.9375);
+
+  --color-encre-50: #f3f6fb;
+  --color-encre-100: #e4eaf4;
+  --color-encre-200: #cdd8ea;
+  --color-encre-300: #a8bbd9;
+  --color-encre-400: #7c97c3;
+  --color-encre-500: #5b79ae;
+  --color-encre-600: #466093;
+  --color-encre-700: #394e78;
+  --color-encre-800: #24365a;
+  --color-encre-900: #182745;
+  --color-encre-950: #0f1930;
+}
+
+:root {
+  --ui-primary: var(--ui-color-primary-800);
+  --ui-radius: 0.25rem;
+  --ui-container: 72rem;
+  --ui-header-height: 4rem;
+  /* Textes secondaires un cran plus foncés : contraste d'au moins 4,5 sur fond blanc comme sur fond teinté. */
+  --ui-text-dimmed: var(--ui-color-neutral-500);
+  --ui-text-muted: var(--ui-color-neutral-600);
+
+  /* Marques de données : une seule teinte, jamais associée à un candidat. Le gris sert au contexte ;
+     il est assez foncé pour se distinguer de la teinte des données sans la couleur (daltonisme, impression). */
+  --donnee: #0c8f84;
+  --donnee-pale: #cfeeea;
+  --annonce: #7a5cc7;
+  --contexte: #475569;
+  --piste: var(--ui-bg-elevated);
+
+  /* Verdicts : couleurs réservées aux verdicts, toujours doublées d'un symbole. */
+  --v-ok: #247c50;
+  --v-ecart: #9b5e00;
+  --v-risque: #c2410c;
+  --v-nv: #616e7d;
+
+  --ombre: rgb(15 23 42 / .14);
+  color-scheme: light;
+}
+
+/* Mode sombre : ses propres teintes, plus claires, et non l'inverse du clair. Contrastes mesurés sur le fond (#0f172a) et sur
+   les cartes (#1e293b) : 4,5 au moins pour le texte, 3 pour les marques. Les verdicts gardent leur symbole. */
+.dark {
+  --ui-primary: var(--ui-color-primary-300);
+  --ui-text-dimmed: var(--ui-color-neutral-400);
+  --ui-text-muted: var(--ui-color-neutral-300);
+
+  --donnee: #2bb3a5;
+  --donnee-pale: #134e4a;
+  --annonce: #9a7ff0;
+  --contexte: #64748b;
+
+  --v-ok: #3fb072;
+  --v-ecart: #e0b84a;
+  --v-risque: #f2715a;
+  --v-nv: #94a3b8;
+
+  --ombre: rgb(0 0 0 / .5);
+  color-scheme: dark;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--ui-header-height) + 1.5rem); }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Dans la police de titrage resserrée, l'espace ne fait que 0,16 em : sans espacement des mots, ils se touchent. */
+h1, h2, h3, .titre { font-family: var(--font-titre); font-stretch: 88%; letter-spacing: 0; word-spacing: .09em; }
+.chiffre { font-family: var(--font-titre); font-stretch: 88%; font-weight: 700; letter-spacing: 0; word-spacing: .09em; }
+.aligne { font-variant-numeric: tabular-nums; }
+
+/* Ordre des candidats tiré au hasard à chaque visite : la liste paraît une fois l'ordre tiré. */
+.js .attente-ordre { opacity: 0; animation: paraitre 0s 3s forwards; }
+.ordre-pret { animation: paraitre .2s ease; }
+@keyframes paraitre { from { opacity: 0; } to { opacity: 1; } }
+
+/* Texte du rapport, repris tel quel du générateur. */
+.rapport { color: var(--ui-text); font-size: 1.0625rem; line-height: 1.75; overflow-wrap: break-word; }
+.rapport > :first-child { margin-top: 0; }
+.rapport > h2:first-child { padding-top: 0; border-top: 0; }
+.rapport h1 { font-size: 2.25rem; line-height: 1.15; font-weight: 700; color: var(--ui-text-highlighted); margin: 0 0 1rem; }
+.rapport h2 { font-size: 1.5rem; line-height: 1.2; font-weight: 700; color: var(--ui-text-highlighted); margin: 4rem 0 1.25rem; padding-top: 2rem; border-top: 1px solid var(--ui-border); }
+.rapport h3 { font-size: 1.25rem; line-height: 1.3; font-weight: 700; color: var(--ui-text-highlighted); margin: 3rem 0 1rem; }
+.rapport h4 { font-size: 1.125rem; font-weight: 700; color: var(--ui-text-highlighted); margin: 2.25rem 0 .75rem; }
+.rapport h5, .rapport h6 { font-size: 1rem; font-weight: 600; color: var(--ui-text-highlighted); margin: 1.75rem 0 .5rem; }
+.rapport p { margin: 0 0 1.25rem; }
+/* Longueur de ligne du texte courant : 90 caractères environ ; les tableaux gardent toute la largeur. */
+.rapport :where(p, ul, ol, blockquote):not(:where(table *)) { max-width: 44rem; }
+.rapport ul, .rapport ol { margin: 0 0 1.25rem; padding-left: 1.4rem; }
+.rapport ul { list-style: disc; }
+.rapport ol { list-style: decimal; }
+.rapport li { margin: .4rem 0; }
+.rapport li > ul, .rapport li > ol { margin: .4rem 0; }
+.rapport a { color: var(--ui-primary); text-decoration: underline; text-decoration-color: var(--ui-border-accented); text-underline-offset: 3px; }
+.rapport a:hover { text-decoration-color: currentColor; }
+.rapport strong { font-weight: 600; color: var(--ui-text-highlighted); }
+.rapport hr { border: 0; border-top: 1px solid var(--ui-border); margin: 3rem 0; }
+.rapport blockquote { margin: 0 0 1.25rem; padding: .25rem 0 .25rem 1.25rem; border-left: 3px solid var(--ui-border-accented); color: var(--ui-text-muted); }
+.rapport .tableau { overflow-x: auto; margin: 0 0 1.75rem; border: 1px solid var(--ui-border); border-radius: calc(var(--ui-radius) * 2); }
+@media (min-width: 40rem) { .rapport h2 { font-size: 1.875rem; } }
+.rapport table { width: 100%; border-collapse: collapse; font-size: .9375rem; line-height: 1.5; font-variant-numeric: tabular-nums; }
+.rapport th, .rapport td { padding: .8rem 1rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--ui-border); }
+.rapport tr:last-child > td { border-bottom: 0; }
+.rapport thead th { font-weight: 600; color: var(--ui-text-highlighted); background: var(--ui-bg-elevated); }
+/* Largeur : celle du texte pour un tableau de quatre colonnes au plus, toute la place disponible au-delà. Une première colonne
+   de libellés n'est pas écrasée par ses voisines ; un tableau de huit colonnes ou plus resserre ses cellules pour tenir. */
+.rapport .tableau { max-width: 56rem; }
+.rapport .tableau:has(tr > :nth-child(5)) { max-width: none; }
+.rapport table:has(tr > :nth-child(8)) { font-size: .875rem; }
+.rapport table:has(tr > :nth-child(8)) :is(th, td) { padding: .7rem .55rem; }
+@media (min-width: 64rem) { .rapport table:has(tr > :nth-child(3)):not(:has(tr > :nth-child(6))) :is(th, td):first-child { min-width: 10rem; } }
+/* Un tableau plus large que son cadre y défile : une ombre au bord signale ce qui reste à faire défiler. */
+.rapport .tableau {
+  background:
+    linear-gradient(to right, var(--ui-bg) 40%, transparent) left / 2.5rem 100% no-repeat local,
+    linear-gradient(to left, var(--ui-bg) 40%, transparent) right / 2.5rem 100% no-repeat local,
+    linear-gradient(to right, var(--ombre), transparent) left / .75rem 100% no-repeat scroll,
+    linear-gradient(to left, var(--ombre), transparent) right / .75rem 100% no-repeat scroll,
+    var(--ui-bg);
+}
+/* Sur petit écran, un tableau de trois colonnes ou plus s'affiche en fiches, une par ligne : la première cellule sert de titre,
+   les autres portent l'intitulé de leur colonne (data-label, posé par le générateur). Rien ne sort de l'écran. */
+@media (max-width: 40rem) {
+  .rapport .tableau:has(tr > :nth-child(3)) { overflow: visible; border: 0; border-radius: 0; background: none; }
+  .rapport table:has(tr > :nth-child(3)) { display: block; min-width: 0; }
+  .rapport table:has(tr > :nth-child(3)) thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .rapport table:has(tr > :nth-child(3)) tbody { display: block; }
+  .rapport table:has(tr > :nth-child(3)) tbody tr { display: block; margin-bottom: .75rem; padding: .9rem 1rem; border: 1px solid var(--ui-border); border-radius: calc(var(--ui-radius) * 2); background: var(--ui-bg); }
+  .rapport table:has(tr > :nth-child(3)) td { display: block; padding: .3rem 0; border: 0; }
+  .rapport table:has(tr > :nth-child(3)) td:first-child { padding-bottom: .45rem; font-weight: 600; color: var(--ui-text-highlighted); }
+  .rapport table:has(tr > :nth-child(3)) td:not(:first-child)::before { content: attr(data-label); display: block; font-size: .75rem; line-height: 1.5; font-weight: 600; color: var(--ui-text-muted); }
+  .rapport table:has(tr > :nth-child(3)) td:empty { display: none; }
+}
+/* Jusqu'à 896 px, il en va de même pour un tableau de quatre colonnes ou plus, qui ne tiendrait pas dans son cadre. */
+@media (max-width: 56rem) {
+  .rapport .tableau:has(tr > :nth-child(4)) { overflow: visible; border: 0; border-radius: 0; background: none; }
+  .rapport table:has(tr > :nth-child(4)) { display: block; min-width: 0; }
+  .rapport table:has(tr > :nth-child(4)) thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .rapport table:has(tr > :nth-child(4)) tbody { display: block; }
+  .rapport table:has(tr > :nth-child(4)) tbody tr { display: block; margin-bottom: .75rem; padding: .9rem 1rem; border: 1px solid var(--ui-border); border-radius: calc(var(--ui-radius) * 2); background: var(--ui-bg); }
+  .rapport table:has(tr > :nth-child(4)) td { display: block; padding: .3rem 0; border: 0; }
+  .rapport table:has(tr > :nth-child(4)) td:first-child { padding-bottom: .45rem; font-weight: 600; color: var(--ui-text-highlighted); }
+  .rapport table:has(tr > :nth-child(4)) td:not(:first-child)::before { content: attr(data-label); display: block; font-size: .75rem; line-height: 1.5; font-weight: 600; color: var(--ui-text-muted); }
+  .rapport table:has(tr > :nth-child(4)) td:empty { display: none; }
+}
+/* Fiche d'un candidat de la grille : le tableau de résultats du rapport répète « En bref » et « Le résultat en détail », placés juste
+   au-dessus ; la liste à part, quand sa phrase de synthèse est mot pour mot le motif de « En bref », ne la répète pas non plus
+   (le contrôle vérifie que ce sont bien eux qui sont masqués). */
+.sans-resultat .rapport > p:first-child + .tableau { display: none; }
+.sans-rappel .rapport > p:nth-child(2), .sans-rappel .rapport > p:nth-child(2) + .tableau { display: none; }
+/* Liste à part : seul le tableau est masqué, ses lignes sont dans « En bref ». */
+.sans-tableau .rapport > p:nth-child(2) + .tableau { display: none; }
+#grille-statique { padding-block: 2.5rem; }
+.rapport [id] { scroll-margin-top: calc(var(--ui-header-height) + 1.5rem); }
+/* Parties repliées du rapport et corrections (le générateur les replie, le texte ne change pas) : une ligne par partie, son titre,
+   sa phrase de présentation et un chevron ; le contenu s'ouvre dessous. */
+.rapport details { border-top: 1px solid var(--ui-border); }
+.rapport details:has(+ :not(details)), .rapport details:last-child { border-bottom: 1px solid var(--ui-border); margin-bottom: 2rem; }
+.rapport details + details { border-top-color: var(--ui-border); }
+.rapport summary { list-style: none; cursor: pointer; position: relative; padding: 1.25rem 2.75rem 1.25rem 0; border-radius: calc(var(--ui-radius) * 1.5); }
+.rapport summary::-webkit-details-marker { display: none; }
+.rapport summary::after { content: ""; position: absolute; right: .5rem; top: 1.45rem; width: 1.25rem; height: 1.25rem; background: var(--ui-text-muted);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center / contain no-repeat;
+  transition: transform .2s; }
+.rapport details[open] > summary::after { transform: rotate(180deg); }
+.rapport summary:hover::after { background: var(--ui-primary); }
+.rapport summary:focus-visible { outline: 2px solid var(--ui-primary); outline-offset: 2px; }
+.rapport summary > :is(h2, h3) { margin: 0; padding: 0; border: 0; display: inline; }
+.rapport summary:hover > :is(h2, h3), .rapport summary:hover .corr-titre { color: var(--ui-primary); }
+.rapport details.partie > summary > h2 { font-size: 1.375rem; }
+@media (min-width: 40rem) { .rapport details.partie > summary > h2 { font-size: 1.5rem; } }
+.rapport .partie-desc, .rapport .corr-resume { display: block; margin-top: .35rem; max-width: 44rem; font-size: 1rem; line-height: 1.6; color: var(--ui-text-muted); font-weight: 400; }
+.rapport details.partie[open] > summary { margin-bottom: 1rem; }
+.rapport details.partie[open] { padding-bottom: 2rem; }
+.rapport details.sous-partie > summary { padding-block: 1rem; }
+.rapport details.sous-partie > summary::after { top: 1.1rem; }
+.rapport details.corr > summary { padding-block: 1rem; }
+.rapport details.corr > summary::after { top: 1.1rem; }
+.rapport .corr-titre { font-weight: 600; color: var(--ui-text-highlighted); }
+.rapport details.corr[open] { padding-bottom: 1rem; }
+.rapport details details:last-child { margin-bottom: 0; }
+/* Partie d'une barre du simulateur qui dépend de la lecture du texte (barres et leur légende). */
+.hachure { background: repeating-linear-gradient(135deg, var(--donnee) 0 2px, var(--donnee-pale) 2px 5px); }
