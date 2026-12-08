@@ -864,3 +864,13 @@ Accord de Nicolas (08/12/2026, 21 h 54) pour corriger sur `main`, indépendammen
 4. **`llms.txt`** : « Elle décrit ce qui est documenté à ce jour » n'avait plus d'antécédent depuis que la phrase précédente parle du résultat « Et le déficit ? » : « Il décrit ».
 5. **Contrôle des ancres mortes** (`generation/site/construire_site.py`) : il était imbriqué par erreur dans la boucle des liens vers les données ouvertes et ne vérifiait donc presque rien. Il est remis dans la boucle des liens internes ; une ancre morte qu'il révélerait est corrigée dans le même lot et dite au journal.
 6. Une entrée à la page Corrections (rubrique des erreurs) pour les points 1 à 4, qui changent un texte publié.
+
+### Bibliographie complétée, définition de « Et le déficit ? » raccourcie, organismes lisibles : écrit le 08/12/2026, 23 h 51 (horloge du système), avant toute modification
+
+Accords de Nicolas du 08/12/2026 (23 h 43 et 23 h 50), après sa relecture du site dans sa nouvelle présentation. Branche `textes-biblio-2026-12-09`. Niveau 1 (texte, correction d'erreur) ; aucun montant, aucun repère, aucun solde ne change.
+
+1. **Bibliographie incomplète (erreur).** Le tableau de l'annexe G, écrit à la main dans le gabarit, s'arrêtait à S425 : il y manquait les 37 sources S426 à S462 de la table `sources`, dont huit citées dans le rapport. Elles y sont ajoutées, lues dans la table (titre, adresse, organisme, date de publication), dans la forme des lignes voisines. Un contrôle bloquant vérifie désormais que chaque source de la table a sa ligne dans la bibliographie.
+2. **Paragraphe final de la bibliographie.** Il listait huit documents « cités dans le texte sans identifiant » et disait leurs copies « archivées dans le dépôt du projet », ce qui n'est plus vrai depuis le 27/11/2026 (règle 8 : copies au dépôt privé). La phrase fausse est retirée et le paragraphe reçoit un intertitre. Donner à chacun de ces documents sa ligne et son identifiant demande son adresse, relue : à faire à la prochaine mise à jour de données (dette notée), jamais de mémoire.
+3. **Glossaire, « Et le déficit ? ».** Définition raccourcie, texte validé par Nicolas (23 h 50) : elle ne dit plus la part du chemin, le « parti pris assumé » ni la notation de A à D, qui restent à l'annexe B et dans la méthode. La nouvelle présentation du site la reprend en infobulle ; `llms.txt` la recopie.
+4. **Organismes cités.** Sur le site, le tableau à six colonnes s'affiche en fiches, une par organisme, sans changer un mot ; le rapport garde son tableau.
+5. Une entrée à la page Corrections (rubrique des erreurs), une ligne à l'annexe F pour le 09/12/2026, `date_mise_a_jour` au 09/12/2026 ; « État au » ne bouge pas (aucune source lue).
