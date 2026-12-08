@@ -833,3 +833,12 @@ Demande de Nicolas (08/12/2026, 17 h 36). Niveau 1 (texte) : aucune donnée, auc
 4. **Textes de partage.** Relus un par un sur les sorties du jour (titre, description, balises `og:` de chaque page du site ; bloc « Partager » de « Et pour moi ? », qui ne partage que le titre de la page et un lien ; « Le budget » n'a pas de texte de partage) : aucun ne cite l'ancien nom de l'axe ni une lettre. Rien à changer.
 5. **Page Corrections.** Une entrée, rubrique « méthode, choix de calcul et présentation », datée du 08/12/2026, pour les points 1 à 3.
 6. **Hors du lot, laissé à Nicolas (niveau 3).** Méthode, § 9, règle 14 : elle dit encore « Ça tient : ce que nous avons pu vérifier (le solde du § 2, seul à porter une lettre) ». Une rédaction lui est proposée ; rien n'est appliqué sans son accord.
+
+### 08/12/2026, méthode, § 9, règle 14 : accord de Nicolas de 18 h 19, écrit à 18 h 20 (horloge du système), avant application
+
+Niveau 3 (méthode). Rédaction proposée par la production à 17 h 55, acceptée telle quelle par Nicolas (« Yes, go », 18 h 19), avec la correction du fichier cité. Règle d'affichage : aucun calcul, aucun solde, aucun seuil, aucune lettre du jeu de données ne change ; la règle est alignée sur les règles 2, 3 et 11 du même paragraphe (08/12/2026). Décidé en connaissant les résultats publiés, comme le changement de nom de l'axe.
+
+1. « puis « Ça tient : ce que nous avons pu vérifier » (le solde du § 2, seul à porter une lettre) » devient « puis « Ce que nous avons pu vérifier » (le solde du § 2, celui que l'axe « Et le déficit ? » écrit en mots, règle 11 ; jusqu'au 07/12/2026 : « Ça tient : ce que nous avons pu vérifier », seul à porter une lettre) ».
+2. « Le solde annoncé ne porte ni lettre ni classement. » devient « Le solde annoncé ne porte ni niveau de l'axe « Et le déficit ? » ni classement (jusqu'au 07/12/2026 : ni lettre ni classement). »
+3. Correction de fait de la dernière phrase : les lectures ligne par ligne du solde annoncé ne sont plus dans `synthese/annonce_r23.py` (ancienne chaîne, hors du dépôt) ; depuis la migration en tables du 06/12/2026, elles sont dans la table `montants_annonces` (colonnes `niveau_2032_md` et `note`), et la règle de calcul dans `donnees/LISEZ-MOI.md`.
+4. Une ligne à l'historique de la méthode (§ 7). Aucun texte du site ne reprend ces phrases (la page Méthode est tirée des annexes B et C du rapport) : pas d'entrée à la page Corrections.
