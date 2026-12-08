@@ -57,7 +57,7 @@ Aucun chemin en dur : la chaîne se lance depuis le dépôt, où qu'il soit. Ell
 
 ### Faire une mise à jour de données
 
-1. Lire la source, l'archiver (`travail/outils/archiver_copies.py` : copie dans le dépôt privé, index et empreinte ici), ajouter sa ligne dans `sources` avec `archive` et `empreinte`.
+1. Lire la source, l'archiver (`travail/outils/archiver_copies.py` : copie dans le dépôt privé, index et empreinte ici ; le dépôt privé se clone à côté de celui-ci, dans un dossier `presidentielle-2027-sources`, ou son chemin se donne dans la variable `DEPOT_SOURCES`), ajouter sa ligne dans `sources` avec `archive` et `empreinte`.
 2. Saisir dans les tables : une ligne de `mesures` (règle, sens, mesure type), sa ligne de `montants_annonces` (une annonce modifiée est une nouvelle ligne ; l'ancienne reçoit `remplace_par`), au besoin un repère dans `reperes`, rattaché à la mesure type. Une même mesure reçoit le même repère chez tous : chercher d'abord la mesure type dans `mesures_types`. Donnée introuvable : cellule vide.
 3. Une lecture que les règles générales ne donnent pas va dans `lectures`, avec sa nature (`lecture documentée`) et son motif. Si elle relève d'un arbitrage, l'entrée du registre est écrite et commitée avant le calcul.
 4. Pour un programme nouveau ou un document qui ajoute plus de quelques montants : second relevé des montants par un agent qui n'a vu que le document et le schéma, écarts rapprochés un par un.
@@ -81,7 +81,6 @@ Aucun chemin en dur : la chaîne se lance depuis le dépôt, où qu'il soit. Ell
 - `sources` : type, candidat, date de lecture, mode de lecture et copie archivée ne sont remplis que là où l'état de référence les donnait sous forme structurée ; `montants_annonces` : source, page et date sont encore dans les textes des lignes. À compléter au fil des mises à jour, jamais par estimation.
 - `candidats` : `statut_date`, `statut_source_id`, `profondeur` et `programme` sont vides (non structurés dans l'état de référence).
 - Les gabarits du rapport et des pages écrivent les liens entre pages en adresses complètes du site (`https://chiffrage2027.fr/...`) ; le générateur du site les ramène à des adresses relatives (`ARTEFACTS` dans `generation/site/construire_site.py`, nom hérité).
-- `travail/outils/archiver_copies.py` écrit ses deux chemins en dur (`/home/claude/...`) : à remplacer par des chemins relatifs aux deux dépôts.
 - `controle/controle_phrases.py` garde des chemins par défaut vers l'ancienne chaîne (`synthese/`) ; la chaîne passe tous ses arguments, ils ne servent pas.
 - `llms.txt` : `controle/controle_phrases.py` ne le lit pas ; il a son contrôle propre (`controle/controle_llms.py` : tout nombre doit figurer dans le glossaire ou la méthode du rapport, aucun nom de candidat hors de la liste des fiches). Y écrire un résultat (solde, lettre, niveau) demanderait d'étendre ce contrôle aux données du candidat.
 - Données ouvertes : pas de copie de `/donnees/` à l'adresse datée (l'index porte les dates, l'historique du dépôt garde chaque état) ; pas de page HTML d'index.

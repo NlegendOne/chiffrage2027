@@ -7,8 +7,14 @@ INDEX.md (public et privé, identiques) et aux deux empreintes.csv. Refuse un no
 """
 import csv, hashlib, json, os, shutil, sys
 
-PUB = "/home/claude/presidentielle-2027/travail/sources/archives"
-PRIV = "/home/claude/presidentielle-2027-sources/travail/sources/archives"
+# Aucun chemin en dur (08/12/2026) : le dépôt public est celui de ce script ; le dépôt privé des copies est cherché à côté de lui,
+# dans un dossier « presidentielle-2027-sources », ou à l'endroit donné par la variable d'environnement DEPOT_SOURCES.
+_DEPOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+_SOURCES = os.environ.get("DEPOT_SOURCES") or os.path.join(os.path.dirname(_DEPOT), "presidentielle-2027-sources")
+if not os.path.isdir(os.path.join(_SOURCES, ".git")):
+    sys.exit(f"dépôt privé des copies introuvable : {_SOURCES} (le cloner à côté de ce dépôt, ou donner son chemin dans DEPOT_SOURCES)")
+PUB = os.path.join(_DEPOT, "travail", "sources", "archives")
+PRIV = os.path.join(_SOURCES, "travail", "sources", "archives")
 man, jour = json.load(open(sys.argv[1], encoding="utf-8")), sys.argv[2]
 j, m, a = jour[8:10], jour[5:7], jour[:4]
 for racine in (PUB, PRIV):
