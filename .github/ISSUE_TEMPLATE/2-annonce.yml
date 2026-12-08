@@ -1,0 +1,71 @@
+name: Nouvelle annonce ou programme d'un candidat
+description: Une mesure, un chiffrage ou un programme publié par un candidat et absent du dossier.
+title: "[Annonce] "
+labels: ["annonce"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Une annonce connue par une seule source est vérifiée par une deuxième source avant d'être comptée. Indiquez-en deux si vous le pouvez.
+        Les annonces sont intégrées à la mise à jour de données suivante (une à deux par mois). Cette issue est publique.
+  - type: dropdown
+    id: candidat
+    attributes:
+      label: Candidat
+      options:
+        - Gabriel Attal
+        - Bernard Cazeneuve
+        - Raphaël Glucksmann
+        - Marine Le Pen
+        - David Lisnard
+        - Jean-Luc Mélenchon
+        - Édouard Philippe
+        - Natacha Polony
+        - Bruno Retailleau
+        - Teddy Riner
+        - Fabien Roussel
+        - Marine Tondelier
+        - Dominique de Villepin
+        - Éric Zemmour
+        - Autre candidat (précisez dans l'annonce)
+    validations:
+      required: true
+  - type: textarea
+    id: annonce
+    attributes:
+      label: L'annonce
+      description: La mesure en une ou deux phrases, avec ses chiffres (montant, taux, nombre de postes, horizon) tels que le candidat les donne.
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date de l'annonce
+      placeholder: JJ/MM/AAAA
+    validations:
+      required: true
+  - type: textarea
+    id: source1
+    attributes:
+      label: Source principale
+      description: De préférence le document du candidat lui-même (site, programme, vidéo avec minutage).
+    validations:
+      required: true
+  - type: textarea
+    id: source2
+    attributes:
+      label: Deuxième source (si vous en avez une)
+  - type: dropdown
+    id: lien
+    attributes:
+      label: Faites-vous partie de l'équipe d'un candidat ou d'un parti ?
+      description: La réponse ne change rien au traitement.
+      options:
+        - Non
+        - Oui (précisez lequel dans le champ suivant)
+    validations:
+      required: true
+  - type: input
+    id: equipe
+    attributes:
+      label: Équipe ou parti (si oui)

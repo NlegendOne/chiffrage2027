@@ -1,0 +1,86 @@
+{
+ "candidat": "Gabriel Attal (Renaissance)",
+ "consulte_le": "2026-12-05",
+ "sources": [
+  {
+   "id": "A1",
+   "titre": "attalpresident.fr, page « Programme » et ses 173 pages de mesures",
+   "url": "https://attalpresident.fr/programme",
+   "lecture": "173 pages de mesures téléchargées et lues le 28/11/2026 (texte de chaque page ; copies archivées)",
+   "role": "liste des mesures ; aucun montant sur la page"
+  },
+  {
+   "id": "A2",
+   "titre": "attalpresident.fr, « Dette de l'État »",
+   "url": "https://attalpresident.fr/programme/dette-de-letat",
+   "lecture": "navigateur, texte intégral",
+   "role": "« zéro déficit en 10 ans maximum » ; aucun total"
+  },
+  {
+   "id": "A3",
+   "titre": "attalpresident.fr, pages de mesures : déficit sous 3 %, cent mille postes, assurance chômage, Sécurité sociale, droit au brut, plan France 2040, véhicules ; chantier Travail et salaires ; publics salariés et retraités",
+   "url": "https://attalpresident.fr/programme/mesures/deficit-sous-trois-pour-cent",
+   "lecture": "outil de lecture automatique",
+   "role": "150 Md€, 20 Md€ dès 2027, 5 Md€ (chômage), +250 € nets, 200 Md€ pour l'IA"
+  },
+  {
+   "id": "A4",
+   "titre": "Public Sénat, « Réduction du nombre de fonctionnaires : le virage à 180 degrés de Gabriel Attal » (entretien au Parisien)",
+   "url": "https://www.publicsenat.fr/actualites/politique/reduction-de-nombre-de-fonctionnaires-le-virage-a-180-degres-de-gabriel-attal",
+   "publie": "2026-07-03",
+   "lecture": "outil de lecture automatique",
+   "role": "100 000 postes = 7 Md€ ; 120 à 150 Md€ « sur dix ans » ; zéro déficit en 2037"
+  },
+  {
+   "id": "A5",
+   "titre": "Public Sénat, plan de Bruno Retailleau (mention d'Attal)",
+   "url": "https://www.publicsenat.fr/actualites/economie/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu",
+   "publie": "2026-10-12",
+   "lecture": "extrait de recherche",
+   "role": "150 Md€ d'économies sur cinq ans"
+  },
+  {
+   "id": "A6",
+   "titre": "Droit au brut, « choc de 40 milliards » (Le Figaro, repris par Presse-citron et Votons 2027)",
+   "url": "https://www.presse-citron.net/gabriel-attal-salaire-median/",
+   "publie": "2026",
+   "lecture": "extraits de recherche",
+   "role": "coût selon le parti ; source primaire non lue ; absent du site"
+  },
+  {
+   "id": "A7",
+   "titre": "Moneyvox (S50)",
+   "url": "https://www.moneyvox.fr/impot/actualites/109548/attal-veut-100-000-departs-volontaires-de-fonctionnaires-et-impunite-budgetaire-zero",
+   "publie": "2026-07-03",
+   "lecture": "outil de lecture automatique (étape v5)",
+   "role": "année blanche dès le budget 2028, hors petites retraites ; règle d'or"
+  },
+  {
+   "id": "A8",
+   "titre": "« Un temps d'avance » : le projet de Gabriel Attal en 74 engagements (brochure, 37 pages)",
+   "url": "https://doc.parti.re/2026/Un%20temps%20d'avance.pdf",
+   "publie": "2026-12-02",
+   "lecture": "lue en entier le 05/12/2026 (PDF et texte extrait archivés) ; second relevé à l'aveugle (controle/r35)",
+   "role": "tableau des 150 Md€ d'économies (p. 21) ; périmètre et coût de la suppression de la CSG (p. 16 et 17)"
+  }
+ ],
+ "limites": [
+  "Pages de mesures datées d'avril à octobre 2026 (une sans date), toutes lues le 28/11/2026.",
+  "Le coût de la suppression de la CSG (« autour de 50 milliards ») et les 7 Md€ des 100 000 postes ne viennent que de la presse et d'un débat télévisé ; le coût de la revalorisation des professeurs (2,5 Md€) vient de son entourage, cité par la presse (Public Sénat et AFP ; 2,5 à 3 Md€ selon un seul titre)."
+ ],
+ "reperes": [
+  {
+   "id": "B1",
+   "titre": "Cour des comptes, rapport sur la masse salariale (via Acteurs publics, 28/09/2026) : ~50 600 € par poste",
+   "url": "https://acteurspublics.fr/articles/si-1-agent-sur-2-netait-pas-remplace-cela-fera-economise-182-milliards-deuros-a-letat-en-2032/",
+   "annee": "2026",
+   "source_v5": "S123"
+  },
+  {
+   "id": "B2",
+   "titre": "Réforme de l'assurance chômage de 2024 : 3,6 Md€ par an selon le ministère du Travail (Public Sénat, 2024) ; 4 à 5,4 Md€ par an en rythme de croisière selon l'Unédic (cité par FO, juin 2024)",
+   "url": "https://www.force-ouvriere.fr/reforme-de-l-assurance-chomage-fo-vent-debout",
+   "annee": "2024"
+  }
+ ]
+}

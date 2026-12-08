@@ -1,0 +1,1100 @@
+[
+ {
+  "cle": "le-pen:J2",
+  "mesure": "Part fiscale pleine dès le deuxième enfant",
+  "nature": "coût",
+  "chiffre_candidat_md": 3.5,
+  "repere": "Institut Montaigne : 3,4 Md€ par an (2024). Le coût annoncé est supérieur au repère.",
+  "origine": "chiffrage d'un tiers (Institut Montaigne)",
+  "annee": "2024"
+ },
+ {
+  "cle": "le-pen:J3",
+  "mesure": "Permis de conduire gratuit (700 000 jeunes à 1 000 €)",
+  "nature": "coût",
+  "chiffre_candidat_md": 0.7,
+  "repere": "Coût du permis B : 1 335 € en boîte manuelle (Codes Rousseau, février 2026, cité par Sud Radio, S188 ; 1 029 € en boîte automatique, permis restreint, autre assiette) ; 1 800 € (coût moyen retenu par la CAF, 2025). 700 000 x 1 335 € = 0,93 Md€, x 1 800 € = 1,26 Md€ (calcul de l'auteur). La candidate présente 0,7 comme une « fourchette basse ».",
+  "origine": "calcul de l'auteur à partir d'un prix de marché (Codes Rousseau) et d'une donnée officielle (CAF)",
+  "annee": "2025 et 2026"
+ },
+ {
+  "cle": "le-pen:E1",
+  "mesure": "Immigration : priorité nationale sur des prestations",
+  "nature": "économie",
+  "chiffre_candidat_md": 29.0,
+  "repere": "Priorité nationale sur des prestations : obstacle constitutionnel et conventionnel (Conseil constitutionnel, décision 89-269 DC, 1990 ; CEDH, Gaygusuz c. Autriche, 1996).",
+  "origine": "aucun chiffre de comparaison (obstacle juridique)",
+  "annee": null
+ },
+ {
+  "cle": "le-pen:E4",
+  "mesure": "Baisse de la contribution au budget de l'UE (J. Bardella)",
+  "nature": "économie",
+  "chiffre_candidat_md": 9.0,
+  "repere": "La contribution (environ 31 Md€ en 2027) est fixée par la décision européenne sur les ressources propres, révisable à l'unanimité : pas de baisse unilatérale.",
+  "origine": "donnée officielle relayée par la presse spécialisée (Banque des Territoires)",
+  "annee": "2026"
+ },
+ {
+  "cle": "le-pen:E2",
+  "mesure": "Réorganisation de l'État, dont centralisation de la TVA",
+  "nature": "économie",
+  "chiffre_candidat_md": 20.7,
+  "repere": "Aucun détail publié ; aucun repère public pour une « réorganisation de l'État » de ce montant.",
+  "origine": "aucun chiffre de comparaison",
+  "annee": null
+ },
+ {
+  "cle": "le-pen:E3",
+  "mesure": "Retraites : « corrections de mesures injustes » (15 à 20)",
+  "nature": "économie",
+  "chiffre_candidat_md": 17.5,
+  "repere": "Mesures « injustes » non nommées ; annoncées en même temps que le retour à 62 ans, qui coûte (voir les trous).",
+  "origine": "aucun chiffre de comparaison",
+  "annee": null
+ },
+ {
+  "cle": "le-pen:E5-det",
+  "mesure": "Collectivités : part détaillée (EPCI et métropoles 0,25)",
+  "nature": "économie",
+  "chiffre_candidat_md": 0.25,
+  "repere": "Seuls 1,05 Md€ sont détaillés (EPCI et métropoles 0,25 ; effectifs 0,8, annexes non publiées) ; rien pour les 7,15 restants. Les effectifs recoupent les 200 000 postes en moins.",
+  "origine": "aucun chiffre de comparaison",
+  "annee": null
+ },
+ {
+  "cle": "le-pen:E5-reste",
+  "mesure": "Collectivités : reste non détaillé (7,15) et effectifs (0,8, dans les postes)",
+  "nature": "économie",
+  "chiffre_candidat_md": 7.95,
+  "repere": "Seuls 1,05 Md€ sont détaillés (EPCI et métropoles 0,25 ; effectifs 0,8, annexes non publiées) ; rien pour les 7,15 restants. Les effectifs recoupent les 200 000 postes en moins.",
+  "origine": "aucun chiffre de comparaison",
+  "annee": null
+ },
+ {
+  "cle": "le-pen:E6",
+  "mesure": "Agences et « organismes parasites »",
+  "nature": "économie",
+  "chiffre_candidat_md": 3.4,
+  "repere": "Les missions supprimées ne sont pas listées. Une commission d'enquête du Sénat estimait le gain à environ 0,5 Md€ sans supprimer de politique publique (Public Sénat) : périmètre différent, non retenu comme repère.",
+  "origine": "aucun chiffre de comparaison",
+  "annee": null
+ },
+ {
+  "cle": "le-pen:J1-sur",
+  "mesure": "Exonération d'impôt sur le revenu jusqu'à 30 ans, dans la limite de quatre SMIC",
+  "nature": "coût",
+  "chiffre_candidat_md": 2.0,
+  "repere": "Aucun chiffre sur la même assiette : l'Institut Montaigne chiffre à 3,7 Md€ par an (2024 ; 3,6 en 2022) une exonération « générale et absolue », sans plafond ; la mesure de 2027 est plafonnée à quatre SMIC : ce repère n'est qu'une borne haute.",
+  "origine": "chiffrage d'un tiers (Institut Montaigne), autre assiette",
+  "annee": "2024"
+ },
+ {
+  "cle": "melenchon:R-isf",
+  "mesure": "ISF rétabli et renforcé",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 10.0,
+  "repere": "Barème 2027 non publié : deux versions chiffrées du même ISF forment la fourchette, 3,5 Md€ (version LFI de 2022, Institut Montaigne, S177) et 17 Md€ (version NUPES, Institut Montaigne, S178) ; 4,5 Md€ pour un ISF rétabli (Institut Avant-garde, 2026). 10 Md€ y entrent : écart nul, 6,5 à l'autre bout (même règle que pour Villepin).",
+  "origine": "chiffrage d'un tiers (Institut Montaigne ; Institut Avant-garde)",
+  "annee": "2022 et 2026"
+ },
+ {
+  "cle": "melenchon:R-flat",
+  "mesure": "Suppression de la flat tax",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 9.0,
+  "repere": "3,2 Md€ avec exit tax (Institut Montaigne, 2024) ; « jusqu'à 9 Md€ » (Institut Avant-garde, 2026). Écart : 0 à 9 - 3,2.",
+  "origine": "chiffrage d'un tiers (Institut Montaigne ; Institut Avant-garde)",
+  "annee": "2024 et 2026"
+ },
+ {
+  "cle": "melenchon:R-zucman",
+  "mesure": "Taxe Zucman (> 100 M€)",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 15.0,
+  "repere": "Environ 5 Md€ (tribune, Le Monde, 2025, S118) ; moins de 7,5 Md€ avec le ratio du CAE (54 centimes perdus par euro mécanique, Focus n° 118, juillet 2025, S117) ; 20 Md€ (G. Zucman, promoteur de la mesure) ; 15 Md€ (PS, promoteur). Les 4,75 Md€ attribués au CAE ne figurent ni dans S117 ni dans S118. Impôt plancher : l'ISF payé s'y impute. Écart : 0 à 15 - 5.",
+  "origine": "chiffrage d'un tiers (CAE) ; chiffrage d'un promoteur (G. Zucman)",
+  "annee": "2025"
+ },
+ {
+  "cle": "melenchon:R-succ",
+  "mesure": "Droits de succession (première année)",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 20.0,
+  "repere": "Scénarios de réforme de l'assiette et du barème des transmissions : 9 à 19 Md€ (CAE, 2021, rapportés par l'Institut Avant-garde, S119) ; réforme voisine du NFP au même plafond de 12 M€ : 9 Md€ (Institut Montaigne, 2024). L'ensemble des droits de mutation à titre gratuit rapportait 20,8 Md€ en 2024.",
+  "origine": "chiffrage d'un tiers (CAE ; Institut Montaigne)",
+  "annee": "2021 et 2024"
+ },
+ {
+  "cle": "melenchon:R-ttf",
+  "mesure": "Taxe sur les transactions financières",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 5.0,
+  "repere": "Renforcement de la TTF : 3 Md€ (Institut Montaigne, 2024).",
+  "origine": "chiffrage d'un tiers (Institut Montaigne)",
+  "annee": "2024"
+ },
+ {
+  "cle": "melenchon:D-indice",
+  "mesure": "Point d'indice +10 %",
+  "nature": "coût",
+  "chiffre_candidat_md": 17.0,
+  "repere": "Point d'indice +10 % : 20 Md€, environ 2 Md€ par point (Institut Montaigne, 2024) ; 24 Md€, 2,4 Md€ brut par point (Bercy, chiffre transmis aux syndicats, Acteurs publics, 09/11/2026, S291). Repère commun de la méthode (§ 2, règle 11) : coût brut ; le chiffre net de l'impôt sur le revenu (1,5 Md€ par point) n'est pas retenu. Le programme compense aussi la hausse aux collectivités.",
+  "origine": "chiffrage d'un tiers (Institut Montaigne) et donnée officielle (Bercy)",
+  "annee": "2024 et 2026"
+ },
+ {
+  "cle": "melenchon:D-autonomie",
+  "mesure": "Garantie d'autonomie des jeunes (1 337 € par mois)",
+  "nature": "coût",
+  "chiffre_candidat_md": 9.5,
+  "repere": "Garantie des jeunes au seuil de pauvreté : 12,3 Md€ (Institut Montaigne, 2024). L'Avenir en commun l'étend à « chaque personne » : l'extension n'est pas chiffrée (voir les trous).",
+  "origine": "chiffrage d'un tiers (Institut Montaigne)",
+  "annee": "2024"
+ },
+ {
+  "cle": "melenchon:D-retraites",
+  "mesure": "Abrogation de la réforme de 2023",
+  "nature": "coût",
+  "chiffre_candidat_md": 9.0,
+  "repere": "8,2 Md€ à horizon 2027 (Institut Montaigne, 2024) ; la réforme devait rapporter 10,3 Md€ en 2027 selon l'objectif du gouvernement (iFRAP, 2024). Écart : 0 à 10,3 - 9.",
+  "origine": "chiffrage d'un tiers (Institut Montaigne) ; objectif du gouvernement pour sa propre réforme, soit un chiffrage de promoteur",
+  "annee": "2024 et 2023"
+ },
+ {
+  "cle": "melenchon:D-ens",
+  "mesure": "10 000 postes d'enseignants",
+  "nature": "coût",
+  "chiffre_candidat_md": 0.5,
+  "repere": "10 000 postes x ~50 600 € par poste = 0,506 Md€ (calcul de l'auteur, méthode § 2.9 ; règle de proportion, comme pour les postes de Retailleau, de Roussel et de Zemmour).",
+  "origine": "calcul de l'auteur à partir d'un chiffrage de la Cour des comptes",
+  "annee": "2026"
+ },
+ {
+  "cle": "melenchon:D-univ",
+  "mesure": "Université : 250 000 places",
+  "nature": "coût",
+  "chiffre_candidat_md": 3.5,
+  "repere": "250 000 places x 13 300 € par étudiant du supérieur (2024) = 3,3 Md€ ; 14 000 € par place annoncés. Le coût annoncé est supérieur au repère.",
+  "origine": "calcul de l'auteur à partir d'une donnée officielle (Insee, compte de l'éducation)",
+  "annee": "2024"
+ },
+ {
+  "cle": "melenchon:D-prest",
+  "mesure": "Pensions, allocations familiales et APL indexées et +10 %",
+  "nature": "coût",
+  "chiffre_candidat_md": 8.0,
+  "repere": "Le document LFI (octobre 2026) annonce pensions, allocations familiales et APL « rehaussées de 10 % » pour 8 Md€. Deux chiffres du candidat pour une même mesure : le moins favorable au solde (méthode § 2.7). 10 % des quelque 400 Md€ de dépenses de retraite de 2024 (iFRAP, S139) font 40 Md€, allocations familiales et APL en plus (calcul de l'auteur) ; l'imprécision du candidat ne le protège pas.",
+  "origine": "calcul de l'auteur à partir d'une donnée de l'iFRAP (S139)",
+  "annee": "2024"
+ },
+ {
+  "cle": "melenchon:D-chomage",
+  "mesure": "Abrogation des réformes de l'assurance chômage",
+  "nature": "coût",
+  "chiffre_candidat_md": 3.0,
+  "repere": "Unédic : 2,26 Md€ par an d'économies pour la réforme 2019-2021 (évaluation ex ante, S252 et S303) et 4,2 à 4,5 Md€ par an en régime de croisière pour la modulation selon la conjoncture de 2023 (S251) ; leur abrogation coûte donc 6,46 à 6,76 Md€ (calcul de l'auteur). Même repère que pour la même mesure chez Tondelier. 3 Md€ annoncés : sous la fourchette.",
+  "origine": "donnée officielle (Unédic)",
+  "annee": "2021 et 2023"
+ },
+ {
+  "cle": "melenchon:R-niches",
+  "mesure": "Niches fiscales et sociales",
+  "nature": "recette",
+  "chiffre_candidat_md": 22.0,
+  "repere": "Niches à « passer au crible », sans liste (L'Avenir en commun) ; la presse cite le pacte Dutreil et le CIR, qui pèsent ensemble 13,3 Md€ s'ils sont supprimés en entier (Cour des comptes 2025 ; PLF 2026).",
+  "origine": "aucun chiffre de comparaison",
+  "annee": null
+ },
+ {
+  "cle": "melenchon:R-gafam",
+  "mesure": "Taxe GAFAM renforcée",
+  "nature": "recette",
+  "chiffre_candidat_md": 3.9,
+  "repere": "Taux non publié ; la taxe actuelle doit rapporter 0,88 Md€ en 2026 : il faudrait le multiplier par 4 à 5 environ.",
+  "origine": "aucun chiffre de comparaison",
+  "annee": null
+ },
+ {
+  "cle": "melenchon:R-cvae",
+  "mesure": "CVAE des grandes entreprises",
+  "nature": "recette",
+  "chiffre_candidat_md": 3.0,
+  "repere": "Nouvel impôt progressif selon le chiffre d'affaires et l'empreinte écologique : paramètres non publiés.",
+  "origine": "aucun chiffre de comparaison",
+  "annee": null
+ },
+ {
+  "cle": "melenchon:R-is",
+  "mesure": "Impôt sur les sociétés",
+  "nature": "recette",
+  "chiffre_candidat_md": 3.0,
+  "repere": "Barème progressif de l'IS non publié.",
+  "origine": "aucun chiffre de comparaison",
+  "annee": null
+ },
+ {
+  "cle": "melenchon:R-multi",
+  "mesure": "Taxe universelle sur les multinationales",
+  "nature": "recette",
+  "chiffre_candidat_md": 5.0,
+  "repere": "Impôt universel : paramètres non publiés.",
+  "origine": "aucun chiffre de comparaison",
+  "annee": null
+ },
+ {
+  "cle": "melenchon:R-superprofits",
+  "mesure": "Superprofits",
+  "nature": "recette",
+  "chiffre_candidat_md": 5.0,
+  "repere": "Seuil de déclenchement non publié ; la contribution européenne de 2022 n'a rapporté que 69 M€ en France (IPP) : autre mesure, non retenue comme repère.",
+  "origine": "aucun chiffre de comparaison",
+  "annee": null
+ },
+ {
+  "cle": "melenchon:R-rachats",
+  "mesure": "Rachats d'actions",
+  "nature": "recette",
+  "chiffre_candidat_md": 2.5,
+  "repere": "Taux et assiette non publiés.",
+  "origine": "aucun chiffre de comparaison",
+  "annee": null
+ },
+ {
+  "cle": "melenchon:R-crypto",
+  "mesure": "Crypto-actifs",
+  "nature": "recette",
+  "chiffre_candidat_md": 1.0,
+  "repere": "Paramètres non publiés.",
+  "origine": "aucun chiffre de comparaison",
+  "annee": null
+ },
+ {
+  "cle": "melenchon:R-fraude",
+  "mesure": "Fraude fiscale (première année)",
+  "nature": "recette",
+  "chiffre_candidat_md": 2.0,
+  "repere": "Aucun repère ; le ratio de l'Institut Montaigne sur la fraude n'est pas retenu comme repère.",
+  "origine": "aucun chiffre de comparaison",
+  "annee": null
+ },
+ {
+  "cle": "glucksmann:G-cepic",
+  "mesure": "Contribution exceptionnelle de 5 % sur les patrimoines de plus de 100 M€, une seule année",
+  "nature": "recette",
+  "chiffre_candidat_md": 50.0,
+  "repere": "Montant mécanique cohérent avec l'assiette du promoteur de la taxe Zucman (20 Md€ pour 2 %, soit ~1 000 Md€ ; 5 % = 50 Md€, calcul de l'auteur). Avec la perte de 54 centimes par euro mécanique estimée par le CAE (Focus n° 118, juillet 2025, S117), environ 23 Md€ (calcul de l'auteur). Un prélèvement ponctuel peut être moins évité qu'un impôt annuel ; risque de contentieux sur le caractère confiscatoire. Écart : 0 à 50 - 23.",
+  "origine": "calcul de l'auteur à partir d'un chiffrage d'un tiers (CAE) et d'un chiffrage du promoteur (G. Zucman)",
+  "annee": "2025"
+ },
+ {
+  "cle": "glucksmann:G-succ",
+  "mesure": "Successions du 1 % le plus riche (15 Md€) reversées en salaire net",
+  "nature": "neutre",
+  "chiffre_candidat_md": 15.0,
+  "repere": "Même fourchette que pour Mélenchon : scénarios de réforme de l'assiette et du barème des transmissions, 9 à 19 Md€ (CAE, 2021, rapportés par l'Institut Avant-garde, S119). 15 Md€ y entrent ; ils feraient 72 % de l'ensemble des droits de mutation à titre gratuit de 2024 (20,8 Md€, S114).",
+  "origine": "chiffrage d'un tiers (CAE)",
+  "annee": "2021"
+ },
+ {
+  "cle": "philippe:A1",
+  "mesure": "Retraites : 65 ans et 45 annuités (« année pleine »)",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 30,
+  "repere": "Les repères ne portent que sur l'âge : 20,7 Md€ à l'horizon 2032 pour le report de 62 à 65 ans, dont environ 7 Md€ déjà acquis à 64 ans (Institut Montaigne, 2022 : « autour de 7 Md€ au lieu des 17 espérés » si l'âge s'arrête à 64 ans) ; 32 Md€ par an en 2035 (chiffrages du gouvernement présentés aux partenaires sociaux en 2023, Public Sénat). 64 ans étant déjà la loi (réforme de 2023, suspendue jusqu'en janvier 2028), l'effet propre du passage à 65 ans est de 10 à 13,7 Md€ en 2032. Effet des 45 annuités : non trouvé. 13,7 Md€ retenus pour 2032 (10 à l'autre bout).",
+  "origine": "chiffrage d'un tiers (Institut Montaigne) ; chiffrage d'un promoteur (gouvernement, partenaires sociaux)",
+  "annee": "2022 et 2023"
+ },
+ {
+  "cle": "philippe:A5",
+  "mesure": "Enseignants +20 % (2,5 à 3 Md€, entourage)",
+  "nature": "coût",
+  "chiffre_candidat_md": null,
+  "repere": "On ne sait pas si les 2,5 à 3 Md€ de l'entourage sont un coût total ou annuel. La hausse de 20 % est inscrite sur le site, paramètre précis (méthode § 2.5) : 5,1 Md€ en estimation basse et 5,8 au centre pour +20 % modulés selon la carrière, 7,3 Md€ pour +20 % à tous les enseignants en activité du public et du privé, 11,1 Md€ avec les retraités et le supérieur (Institut Montaigne, 2022, page « Recruter 65 000 enseignants et revaloriser leur salaire », salaires de 2019). Coût de 5,1 Md€ retenu (7,3 à l'autre bout) ; si le montant de l'entourage est annuel, il est sous-estimé de 2,1 à 4,8 Md€.",
+  "origine": "chiffrage d'un tiers (Institut Montaigne)",
+  "annee": "2022"
+ },
+ {
+  "cle": "philippe:A6",
+  "mesure": "Allocation familiale de 350 € dès le 1er enfant",
+  "nature": "coût",
+  "chiffre_candidat_md": 1,
+  "repere": "Barème dégressif et prestations fusionnées non publiés.",
+  "origine": "aucun chiffre de comparaison",
+  "annee": null
+ },
+ {
+  "cle": "attal:A-postes",
+  "mesure": "100 000 postes en moins (départs volontaires et non-remplacement partiel)",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 7.0,
+  "repere": "100 000 x ~50 600 € par poste = 5,06 Md€ (calcul de l'auteur, méthode § 2.9 ; règle de proportion, comme pour les postes de Retailleau, de Zemmour et de Mélenchon). Les primes de départ ont en plus un coût initial non chiffré. Le site parle de l'État et des collectivités, l'entretien des fonctionnaires d'État.",
+  "origine": "calcul de l'auteur à partir d'un chiffrage de la Cour des comptes",
+  "annee": "2026"
+ },
+ {
+  "cle": "attal:A-chomage",
+  "mesure": "Réforme de l'assurance chômage",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 5.0,
+  "repere": "Reprise de la réforme de 2024 : 3,6 Md€ par an selon le ministère du Travail de son gouvernement ; 4 à 5,4 Md€ par an en rythme de croisière selon l'Unédic. Écart : 0 à 5 - 3,6. Paramètres 2027 non publiés.",
+  "origine": "chiffrage d'un tiers (Unédic, relayé par FO) ; objectif chiffré du gouvernement pour sa propre réforme, soit un chiffrage de promoteur",
+  "annee": "2024"
+ },
+ {
+  "cle": "attal:A-frein",
+  "mesure": "« Frein d'urgence » de 20 Md€ dès 2027",
+  "nature": "économie",
+  "chiffre_candidat_md": 20,
+  "repere": "« Frein d'urgence » de 20 Md€ dès 2027 : objectif global, sans mesure.",
+  "origine": "aucun chiffre de comparaison",
+  "annee": null
+ },
+ {
+  "cle": "retailleau:F3-1",
+  "mesure": "400 000 départs à la retraite non remplacés",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 25.0,
+  "repere": "Cour des comptes (S123) : un départ sur deux non remplacé = 18,2 Md€ d'économies en 2032 ; rapportés à 360 000 postes (moitié des 720 000 départs, DGAFP, S122), ~50 600 € par poste (calcul de l'auteur, méthode § 2.9 ; périmètre de la Cour, État seul ou trois versants, non précisé par S123) ; 400 000 postes = 20,2 Md€ (règle de proportion). Le candidat compte 62 000 € par poste.",
+  "origine": "calcul de l'auteur à partir d'un chiffrage de la Cour des comptes",
+  "annee": "2026"
+ },
+ {
+  "cle": "retailleau:F3-3a",
+  "mesure": "Agences et opérateurs : structures",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 4.0,
+  "repere": "Commission d'enquête du Sénat (rapporteure LR) : 540 M€ au plus sur le fonctionnement ; gouvernement : 2 à 3 Md€. Écart : 4 - 3 à 4 - 0,54.",
+  "origine": "chiffrage d'un tiers (commission d'enquête du Sénat) ; chiffrage d'un promoteur (gouvernement)",
+  "annee": null
+ },
+ {
+  "cle": "retailleau:F7",
+  "mesure": "Arrêts maladie",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 4.0,
+  "repere": "Objectif du gouvernement pour 2027 pour un paquet voisin : 2 Md€ (1 Md€ de fiscalisation des indemnités journalières et 1 Md€ de baisse négociée ; LCP, 01/10/2026, S127).",
+  "origine": "chiffrage d'un promoteur (objectif du gouvernement)",
+  "annee": "2026"
+ },
+ {
+  "cle": "retailleau:F10-2",
+  "mesure": "Travail dissimulé : « encaisser la moitié des redressements »",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 1.6,
+  "repere": "Urssaf : 1,6 Md€ redressés en 2024, recouvrement d'environ 10 %. Passer à 50 % rapporterait 0,4 x 1,6 = 0,64 Md€ de plus ; le livret compte 1,6, soit la totalité des redressements.",
+  "origine": "calcul de l'auteur à partir d'une donnée officielle (Urssaf)",
+  "annee": "2024"
+ },
+ {
+  "cle": "retailleau:F8-1",
+  "mesure": "Assurance chômage : règles de juin 2024",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 4.5,
+  "repere": "Unédic : 4 à 5,4 Md€ par an en rythme de croisière ; annonce 4 à 5 (milieu 4,5).",
+  "origine": "chiffrage d'un tiers (Unédic)",
+  "annee": "2024"
+ },
+ {
+  "cle": "retailleau:F8-3",
+  "mesure": "Assurance chômage : frontaliers",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 0.6,
+  "repere": "Surcoût Unédic 0,80 à 0,86 Md€ ; formule des partenaires sociaux : ~0,25 Md€. Annonce 0,5 à 0,7, dans la fourchette.",
+  "origine": "donnée officielle (surcoût Unédic) ; chiffrage des partenaires sociaux",
+  "annee": null
+ },
+ {
+  "cle": "retailleau:F6-5",
+  "mesure": "RAFP doublée sur les primes",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 4.3,
+  "repere": "Cotisations RAFP encaissées : 2,06 Md€ (2022), parts agent et employeur. Doubler le taux rapporte au plus 2,06 Md€ bruts, et ~1 Md€ net pour les administrations, la part employeur étant payée par l'État, les hôpitaux et les collectivités. Aucune hausse du plafond n'est annoncée.",
+  "origine": "donnée officielle (ERAFP) ; calcul de l'auteur pour le net",
+  "annee": "2022"
+ },
+ {
+  "cle": "retailleau:F8-4",
+  "mesure": "Hausse mécanique de l'impôt sur les sociétés",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 4.0,
+  "repere": "Calcul du livret lui-même : 15 Md€ x 25 % = 3,75, « net des effets de second tour », arrondi à 4.",
+  "origine": "calcul de l'auteur (recalcul du livret)",
+  "annee": "2026"
+ },
+ {
+  "cle": "retailleau:F14-C3S",
+  "mesure": "Suppression de la C3S (coût)",
+  "nature": "coût",
+  "chiffre_candidat_md": 5.3,
+  "repere": "Rendement d'environ 5 Md€ ; coût annoncé légèrement supérieur (prudent).",
+  "origine": "donnée officielle (PLFSS 2026)",
+  "annee": "2026"
+ },
+ {
+  "cle": "retailleau:F14-CVAE",
+  "mesure": "Suppression « définitive » de la CVAE (coût)",
+  "nature": "coût",
+  "chiffre_candidat_md": 4.3,
+  "repere": "La CVAE est déjà supprimée au 1er janvier 2030 en droit actuel : le coût réel en 2032 est nul par rapport au tendanciel. Erreur sans effet sur le déficit, mais elle gonfle de 4,3 Md€ l'affichage des baisses d'impôts « rendues » aux entreprises.",
+  "origine": "donnée officielle (loi 2025-127, art. 62)",
+  "annee": "2025"
+ },
+ {
+  "cle": "retailleau:F9-sejour",
+  "mesure": "Cinq ans de séjour pour les prestations (conditionnés au référendum)",
+  "nature": "économie",
+  "chiffre_candidat_md": 3.6,
+  "repere": "Institut Montaigne (2022), même mesure (5 ans, prestations non contributives) : 2,1 Md€ par an, fourchette 1,6 à 2,7 ; euros 2022, non revalorisé (l'inflation ajouterait environ 0,3 au haut de fourchette). Même repère que pour la même mesure chez Lisnard. Le livret attribue 5,8 Md€ à l'OID : chiffre non trouvé chez l'OID (15/11/2026).",
+  "origine": "chiffrage d'un tiers (Institut Montaigne)",
+  "annee": "2022"
+ },
+ {
+  "cle": "retailleau:F3-2",
+  "mesure": "Opérateurs hors départs",
+  "nature": "économie",
+  "chiffre_candidat_md": 5.0,
+  "repere": "aucune source dans le livret",
+  "origine": null,
+  "annee": null
+ },
+ {
+  "cle": "retailleau:F3-3b",
+  "mesure": "Agences : concours recentrés",
+  "nature": "économie",
+  "chiffre_candidat_md": 3.5,
+  "repere": "enveloppe (choix de coupe)",
+  "origine": null,
+  "annee": null
+ },
+ {
+  "cle": "retailleau:F3-4",
+  "mesure": "Budget base zéro sur les interventions",
+  "nature": "économie",
+  "chiffre_candidat_md": 11.5,
+  "repere": "revues de dépenses citées, gain non reconstituable",
+  "origine": null,
+  "annee": null
+ },
+ {
+  "cle": "retailleau:F3-5",
+  "mesure": "Doublons État-collectivités",
+  "nature": "économie",
+  "chiffre_candidat_md": 4.0,
+  "repere": "rapport Ravignon cité, pas de chiffrage d'économie équivalent",
+  "origine": null,
+  "annee": null
+ },
+ {
+  "cle": "retailleau:F3-6",
+  "mesure": "Absentéisme (3 jours de carence, autorisations d'absence)",
+  "nature": "économie",
+  "chiffre_candidat_md": 3.0,
+  "repere": "repère partiel non trouvé",
+  "origine": null,
+  "annee": null
+ },
+ {
+  "cle": "retailleau:F4",
+  "mesure": "Périmètre de l'État : 8 lignes d'enveloppes (hors « autres » et hors volet État de l'immigration)",
+  "nature": "économie",
+  "chiffre_candidat_md": 32,
+  "repere": "enveloppes : APD, culture, MaPrimeRénov', niches, intermittentes, formation",
+  "origine": null,
+  "annee": null
+ },
+ {
+  "cle": "retailleau:F4-autres",
+  "mesure": "Périmètre de l'État : « autres »",
+  "nature": "économie",
+  "chiffre_candidat_md": 4.9,
+  "repere": null,
+  "origine": null,
+  "annee": null
+ },
+ {
+  "cle": "retailleau:F5-1",
+  "mesure": "Fraude fiscale : grands montages",
+  "nature": "économie",
+  "chiffre_candidat_md": 2.7,
+  "repere": "dans l'écart notifié-recouvré (5,3 Md€), effet du gel des avoirs non chiffré ailleurs",
+  "origine": null,
+  "annee": null
+ },
+ {
+  "cle": "retailleau:F5-2",
+  "mesure": "Contrôles fiscaux par l'IA",
+  "nature": "économie",
+  "chiffre_candidat_md": 1.6,
+  "repere": "sans base",
+  "origine": null,
+  "annee": null
+ },
+ {
+  "cle": "retailleau:F5-3",
+  "mesure": "Fraude aux aides publiques",
+  "nature": "économie",
+  "chiffre_candidat_md": 0.7,
+  "repere": "sans base ni source",
+  "origine": null,
+  "annee": null
+ },
+ {
+  "cle": "retailleau:F5-4",
+  "mesure": "Associations (3 x 1)",
+  "nature": "économie",
+  "chiffre_candidat_md": 3.0,
+  "repere": "IGF-IGÉSR 2025 scénario 3 cité, non vérifié",
+  "origine": null,
+  "annee": null
+ },
+ {
+  "cle": "retailleau:F6-1",
+  "mesure": "Retraites : mesures d'âge (63 ans, taux plein à 65 ans)",
+  "nature": "économie",
+  "chiffre_candidat_md": null,
+  "repere": "aucun chiffrage public de ce dispositif ; la page de la mesure 14.01 dit « près de 9 milliards »",
+  "origine": null,
+  "annee": null
+ },
+ {
+  "cle": "retailleau:F6-6",
+  "mesure": "Régimes spéciaux",
+  "nature": "économie",
+  "chiffre_candidat_md": 3.0,
+  "repere": "part retenue sur ~6 Md€ non justifiée ; effet très progressif",
+  "origine": null,
+  "annee": null
+ },
+ {
+  "cle": "retailleau:F6-7",
+  "mesure": "Retraites : fraude, indus, gestion",
+  "nature": "économie",
+  "chiffre_candidat_md": 2.0,
+  "repere": "sans source",
+  "origine": null,
+  "annee": null
+ },
+ {
+  "cle": "retailleau:F8-2",
+  "mesure": "Compte social unique (plafond 70 % du SMIC)",
+  "nature": "économie",
+  "chiffre_candidat_md": 10.0,
+  "repere": "aucun calcul publié, ni dans le livret Travail",
+  "origine": null,
+  "annee": null
+ },
+ {
+  "cle": "retailleau:F8-1b",
+  "mesure": "Chômage : ruptures conventionnelles",
+  "nature": "économie",
+  "chiffre_candidat_md": 7.5,
+  "repere": "le livret Travail égale l'économie au « coût estimé » total (7 à 8 Md€ ; Unédic : 9,4) alors que la mesure garde 6 mois d'indemnisation : méthode erronée, montant non reconstituable",
+  "origine": null,
+  "annee": null
+ },
+ {
+  "cle": "retailleau:F8-1c",
+  "mesure": "Chômage : fin de l'alternance emploi-chômage",
+  "nature": "économie",
+  "chiffre_candidat_md": 1.5,
+  "repere": "sans base",
+  "origine": null,
+  "annee": null
+ },
+ {
+  "cle": "retailleau:F8-5",
+  "mesure": "Revenu d'incitation à l'activité",
+  "nature": "économie",
+  "chiffre_candidat_md": 2.0,
+  "repere": "aucun calcul",
+  "origine": null,
+  "annee": null
+ },
+ {
+  "cle": "retailleau:F9",
+  "mesure": "Immigration hors référendum (6 lignes)",
+  "nature": "économie",
+  "chiffre_candidat_md": 5.5,
+  "repere": "chiffres repris de l'OID, source unique citée par le candidat ; pas de chiffrage indépendant trouvé",
+  "origine": null,
+  "annee": null
+ },
+ {
+  "cle": "retailleau:F10-1",
+  "mesure": "Fraude aux prestations (2,7 moins l'ajustement de 0,3 du tableau de la fiche 10)",
+  "nature": "économie",
+  "chiffre_candidat_md": 2.4,
+  "repere": "taux de recouvrement de 30 à 70 % supposé",
+  "origine": null,
+  "annee": null
+ },
+ {
+  "cle": "retailleau:F11",
+  "mesure": "Coûts de gestion de la Sécurité sociale",
+  "nature": "économie",
+  "chiffre_candidat_md": 4.0,
+  "repere": "pas de repère",
+  "origine": null,
+  "annee": null
+ },
+ {
+  "cle": "retailleau:F12",
+  "mesure": "Collectivités (fonctionnement hors personnel)",
+  "nature": "économie",
+  "chiffre_candidat_md": 10.0,
+  "repere": "objectif sans levier détaillé",
+  "origine": null,
+  "annee": null
+ },
+ {
+  "cle": "retailleau:F6-2",
+  "mesure": "Produits financiers des réserves",
+  "nature": "économie",
+  "chiffre_candidat_md": 7.5,
+  "repere": "rendement de 4,2 % sur des réserves déjà placées : seuls les revenus distribués nouveaux améliorent le solde, les plus-values n'y comptent pas",
+  "origine": "aucun chiffre de comparaison (obstacle de mécanisme)",
+  "annee": null
+ },
+ {
+  "cle": "retailleau:F6-3",
+  "mesure": "Alignement sur l'Agirc-Arrco",
+  "nature": "économie",
+  "chiffre_candidat_md": 7.2,
+  "repere": "régime géré par les partenaires sociaux, mécanisme non détaillé",
+  "origine": "aucun chiffre de comparaison (obstacle de mécanisme)",
+  "annee": null
+ },
+ {
+  "cle": "retailleau:F6-4",
+  "mesure": "Cotisation dédiée de 1 %",
+  "nature": "économie",
+  "chiffre_candidat_md": 6.0,
+  "repere": "prélèvement nouveau de 1 % sur les salaires versé sur des comptes individuels : recette publique seulement si les comptes sont gérés par une administration ; contredit l'absence de hausse de prélèvement sur le travail",
+  "origine": "aucun chiffre de comparaison (obstacle de mécanisme)",
+  "annee": null
+ },
+ {
+  "cle": "retailleau:F9-asile",
+  "mesure": "Asile (conditionné au référendum)",
+  "nature": "économie",
+  "chiffre_candidat_md": 0.9,
+  "repere": "conditionné au référendum ; la part « cinq ans de séjour » (3,6) est confrontée à part",
+  "origine": "chiffrage d'un tiers (Institut Montaigne)",
+  "annee": "2022"
+ },
+ {
+  "cle": "lisnard:A6",
+  "mesure": "Cinq ans de résidence pour les allocations non contributives",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 8.0,
+  "repere": "Institut Montaigne (2022), même mesure (5 ans, prestations non contributives) : 2,1 Md€ par an, fourchette 1,6 à 2,7. Même le retrait de toutes les aides non contributives aux étrangers extra-européens était chiffré à 6,7 Md€. Repère en euros 2022, non revalorisé (l'inflation ajouterait environ 0,3 au haut de fourchette). Second repère de 5,8 Md€ attribué à l'OID par le livret Retailleau : non trouvé dans le livret lu ni par recherche (15/11/2026).",
+  "origine": "chiffrage d'un tiers (Institut Montaigne)",
+  "annee": "2022"
+ },
+ {
+  "cle": "lisnard:A8",
+  "mesure": "Suppression de la C3S et de la CVAE (coût)",
+  "nature": null,
+  "chiffre_candidat_md": 11.5,
+  "repere": "C3S : environ 5 Md€. La CVAE disparaît déjà au 1er janvier 2030 en droit actuel : coût réel en fin de mandat d'environ 5 Md€, donc coût annoncé surestimé, sans effet défavorable sur le solde. Texte daté (« s'ajouteraient à la baisse de 10 milliards déjà prévue »).",
+  "origine": "donnée officielle (PLFSS 2026 ; loi 2025-127)",
+  "annee": "2025 et 2026"
+ },
+ {
+  "cle": "lisnard:A7",
+  "mesure": "AME remplacée par une aide d'urgence",
+  "nature": "neutre",
+  "chiffre_candidat_md": 0.7,
+  "repere": "Même mesure (AME remplacée par une aide d'urgence) : 0,7 Md€ (Institut Montaigne, 2024, S110), repère retenu aussi pour Zemmour ; 0,4 Md€ (LR) et 1,3 Md€ (RN) : amendements d'élus, année non trouvée.",
+  "origine": "chiffrage d'un tiers (Institut Montaigne)",
+  "annee": "2024"
+ },
+ {
+  "cle": "zemmour:L1",
+  "mesure": "Non-remplacement de 800 000 départs administratifs sur le quinquennat (sur 2,3 millions de départs naturels)",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 40.0,
+  "repere": "Cour des comptes (S123) : 18,2 Md€ d'économies en 2032 pour un départ sur deux non remplacé ; rapportés à 360 000 postes (DGAFP, S122), ~50 600 € par poste (calcul de l'auteur, méthode § 2.9) ; 800 000 postes = 40,5 Md€ (calcul de l'auteur, méthode § 2.9 ; règle de proportion, comme pour les postes de Retailleau et de Roussel). Le plan compte 800 000 départs sur 2,3 millions de départs naturels, toutes causes (DGAFP : 481 600 sorties en 2024), et non sur les seuls départs à la retraite.",
+  "origine": "calcul de l'auteur à partir d'un chiffrage de la Cour des comptes",
+  "annee": "2026"
+ },
+ {
+  "cle": "zemmour:L7",
+  "mesure": "Fin de la politique de la ville",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 8.0,
+  "repere": "Le programme 147 Politique de la ville pèse 0,65 Md€ en 2026 (Sénat). Le document de politique transversale Ville, plus large, n'a pas été vérifié ; il inclut des crédits de droit commun qui ne disparaissent pas avec la « politique de la ville ».",
+  "origine": "donnée officielle (Sénat, PLF 2026)",
+  "annee": "2026"
+ },
+ {
+  "cle": "zemmour:L8",
+  "mesure": "Suppression de l'Anah",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 6.0,
+  "repere": "Anah : 4,4 Md€ d'aides en 2026, dont 1,2 à 1,45 Md€ de dotation de l'État (AFP). Écart : 6 - 4,4 à 6 - 1,2.",
+  "origine": "donnée officielle relayée par l'AFP",
+  "annee": "2026"
+ },
+ {
+  "cle": "zemmour:L9",
+  "mesure": "Suppression de l'Ademe, hors renouvelables (ligne 6)",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 3.4,
+  "repere": "Ademe : 2,094 Md€ d'autorisations d'engagement au PLF 2026 ; 3,4 Md€ de crédits gérés pour le compte de l'État selon l'agence (Reporterre, 2025). Écart : 0 à 3,4 - 2,094.",
+  "origine": "donnée officielle (PLF 2026) ; chiffre de l'agence relayé par la presse",
+  "annee": "2025 et 2026"
+ },
+ {
+  "cle": "zemmour:L14",
+  "mesure": "Suppression de l'aide publique au développement et de l'AFD",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 14.0,
+  "repere": "Crédits de la mission Aide publique au développement : 3,17 Md€ en 2027 (Sénat). Les 13,9 Md€ d'APD au sens de l'OCDE (2023) comprennent des dépenses hors de cette mission (allègements de dette, étudiants, réfugiés, part européenne) que la suppression de l'APD et de l'AFD ne fait pas disparaître du budget.",
+  "origine": "donnée officielle (Sénat, PLF 2027)",
+  "annee": "2026"
+ },
+ {
+  "cle": "zemmour:L16",
+  "mesure": "Fin de la gratuité des études pour les étudiants étrangers",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 4.0,
+  "repere": "Le coût total des étudiants étrangers est de 3,7 Md€, Européens compris (Campus France), que le droit de l'Union interdit de traiter différemment : l'économie est inférieure à 3,7 Md€. Écart d'au moins 0,3.",
+  "origine": "chiffrage d'un tiers (Campus France)",
+  "annee": "2022"
+ },
+ {
+  "cle": "zemmour:L17",
+  "mesure": "Fin de l'AME",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 1.3,
+  "repere": "Fin de l'AME sans remplacement : 1,21 Md€ de crédits et environ 1,57 Md€ de dépense réelle attendue en 2027 (Sénat, PLF 2027, mission Santé) ; 0,7 Md€ pour une AME remplacée par une aide d'urgence, autre mesure (Institut Montaigne, 2024). 1,3 Md€ entre dans la fourchette.",
+  "origine": "donnée officielle (Sénat) ; chiffrage d'un tiers (Institut Montaigne)",
+  "annee": "2024 et 2026"
+ },
+ {
+  "cle": "zemmour:L21",
+  "mesure": "Privatisation de l'audiovisuel public (+ cession d'actifs non chiffrée)",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 4.0,
+  "repere": "Privatisation hors France Médias Monde : 2 Md€ (Institut Montaigne, programme du RN, 2024) ; concours publics à l'audiovisuel public : 3,82 Md€ au PLF 2027. Écart : 4 - 3,82 à 4 - 2.",
+  "origine": "chiffrage d'un tiers (Institut Montaigne) ; donnée officielle (PLF 2027)",
+  "annee": "2024 et 2026"
+ },
+ {
+  "cle": "zemmour:L3",
+  "mesure": "Prestations non contributives (RSA, APL, allocations familiales) réservées aux citoyens français",
+  "nature": "économie",
+  "chiffre_candidat_md": 17.5,
+  "repere": "Préférence nationale pour des prestations non contributives : obstacle constitutionnel et conventionnel (Conseil constitutionnel, 1990 ; CEDH, 1996), comme pour le RN.",
+  "origine": "aucun chiffre de comparaison",
+  "annee": null
+ },
+ {
+  "cle": "zemmour:L4",
+  "mesure": "RSA limité à trois ans pour les personnes en capacité de travailler",
+  "nature": "économie",
+  "chiffre_candidat_md": 4.8,
+  "repere": "Calcul du programme (13,7 Md€ de RSA, dont 5,5 pour les allocataires de plus de trois ans, moins 13 % d'étrangers), sans repère de tiers ; les allocataires inaptes au travail, exclus de la mesure, ne sont pas retirés du calcul. Pas classée « à risque » : aucun obstacle juridique documenté trouvé (ni décision du Conseil constitutionnel ni avis du Conseil d'État sur une durée maximale du RSA ; la conditionnalité du RSA a été validée sous réserve le 14/12/2023, loi pour le plein emploi).",
+  "origine": "calcul du plan de Sarah Knafo à partir de données de la DREES (page des preuves)",
+  "annee": "2024"
+ },
+ {
+  "cle": "zemmour:L6",
+  "mesure": "Fin du soutien public aux renouvelables intermittentes",
+  "nature": "économie",
+  "chiffre_candidat_md": 8.0,
+  "repere": "Soutien public aux renouvelables : 10,67 Md€ à la charge de l'État en 2027 (CRE), engagés par contrats pluriannuels ; seule une partie des nouveaux contrats peut être évitée pendant le mandat.",
+  "origine": "donnée officielle (CRE)",
+  "annee": "2026"
+ },
+ {
+  "cle": "zemmour:L15",
+  "mesure": "Retour au budget de l'UE d'avant le Covid et dotation française",
+  "nature": "économie",
+  "chiffre_candidat_md": 14.0,
+  "repere": "Contribution française d'environ 31 Md€ en 2027 contre 20,1 Md€ par an sur 2014-2020 ; le budget pluriannuel de l'Union est fixé par une décision révisable à l'unanimité : rien sans accord européen.",
+  "origine": "donnée officielle (Sénat) et presse spécialisée",
+  "annee": "2024 et 2026"
+ },
+ {
+  "cle": "zemmour:L2",
+  "mesure": "Gains de productivité de l'IA dans les fonctions administratives (rapport IGF-IGAS 2025 cité)",
+  "nature": "économie",
+  "chiffre_candidat_md": 5.0,
+  "repere": "Le plan cite un rapport IGF-IGAS de 2025 sans en donner le chiffre ; aucun chiffrage public de cette économie trouvé.",
+  "origine": "aucun chiffre de comparaison",
+  "annee": null
+ },
+ {
+  "cle": "zemmour:L5",
+  "mesure": "Fraude sociale et retrait des aides aux délinquants et criminels",
+  "nature": "économie",
+  "chiffre_candidat_md": 2.5,
+  "repere": "HCFiPS : 0,6 Md€ recouvrés par an (2026) ; ce n'est pas le gain de la mesure. Le ratio de l'Institut Montaigne sur la fraude n'est pas un repère.",
+  "origine": "aucun chiffre de comparaison",
+  "annee": null
+ },
+ {
+  "cle": "zemmour:L10",
+  "mesure": "Suppression de la mise en relation de France Travail",
+  "nature": "économie",
+  "chiffre_candidat_md": 4.0,
+  "repere": "France Travail coûte environ 6,4 Md€ de fonds publics en 2026 (1,16 Md€ de subvention de l'État et 5,2 Md€ de contribution de l'Unédic) ; aucune donnée sur la part de la mise en relation.",
+  "origine": "aucun chiffre de comparaison",
+  "annee": null
+ },
+ {
+  "cle": "zemmour:L11",
+  "mesure": "Suppression des ARS",
+  "nature": "économie",
+  "chiffre_candidat_md": 1.0,
+  "repere": "Aucun chiffrage public du coût des ARS trouvé (8 000 à 9 000 agents selon d'autres programmes).",
+  "origine": "aucun chiffre de comparaison",
+  "annee": null
+ },
+ {
+  "cle": "zemmour:L12",
+  "mesure": "Suppression d'autres structures (Arcom, Conseil national du bruit, HCE, Observatoire de la laïcité, Haut Comité pour le logement…)",
+  "nature": "économie",
+  "chiffre_candidat_md": 1.0,
+  "repere": "Liste ouverte (« … ») : le périmètre n'est pas vérifiable.",
+  "origine": "aucun chiffre de comparaison",
+  "annee": null
+ },
+ {
+  "cle": "zemmour:L13",
+  "mesure": "Suppression du CESE et des Ceser",
+  "nature": "économie",
+  "chiffre_candidat_md": 0.066,
+  "repere": "Non vérifié (montant marginal).",
+  "origine": "aucun chiffre de comparaison",
+  "annee": null
+ },
+ {
+  "cle": "zemmour:L18",
+  "mesure": "Hausse du coût des visas",
+  "nature": "économie",
+  "chiffre_candidat_md": 0.7,
+  "repere": "Aucun repère trouvé sur le rendement d'une hausse des visas.",
+  "origine": "aucun chiffre de comparaison",
+  "annee": null
+ },
+ {
+  "cle": "zemmour:L19",
+  "mesure": "Hébergement d'urgence interdit aux étrangers en situation irrégulière",
+  "nature": "économie",
+  "chiffre_candidat_md": 0.7,
+  "repere": "Aucun repère trouvé sur la part des étrangers en situation irrégulière dans l'hébergement d'urgence.",
+  "origine": "aucun chiffre de comparaison",
+  "annee": null
+ },
+ {
+  "cle": "zemmour:L20",
+  "mesure": "Aide juridictionnelle réservée aux Français",
+  "nature": "économie",
+  "chiffre_candidat_md": 0.1,
+  "repere": "Aucun repère trouvé.",
+  "origine": "aucun chiffre de comparaison",
+  "annee": null
+ },
+ {
+  "cle": "zemmour:L22",
+  "mesure": "Subventions aux associations « politisées »",
+  "nature": "économie",
+  "chiffre_candidat_md": 1.5,
+  "repere": "Critère « politisées » non défini : périmètre non vérifiable.",
+  "origine": "aucun chiffre de comparaison",
+  "annee": null
+ },
+ {
+  "cle": "zemmour:L23",
+  "mesure": "Subventions à la presse",
+  "nature": "économie",
+  "chiffre_candidat_md": 0.2,
+  "repere": "Aides à la presse : montant non vérifié.",
+  "origine": "aucun chiffre de comparaison",
+  "annee": null
+ },
+ {
+  "cle": "zemmour:L24",
+  "mesure": "Subventions aux syndicats",
+  "nature": "économie",
+  "chiffre_candidat_md": 0.1,
+  "repere": "Aucun repère trouvé.",
+  "origine": "aucun chiffre de comparaison",
+  "annee": null
+ },
+ {
+  "cle": "ruffin:E1",
+  "mesure": "Recentrer le CIR sur TPE, PME, ETI",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 3,
+  "repere": "Le CAE (2022) décrit un redéploiement à enveloppe constante de 0,4 à 2,5 Md€ vers les PME, pas une économie ; le CAE (2024) chiffre une réforme du CIR des grandes entreprises à 2,5 Md€ ; le CAE (2025) retient 0,4 Md€ (suppression du taux de 5 %).",
+  "origine": "chiffrage d'un tiers (CAE)",
+  "annee": "2022, 2024 et 2025"
+ },
+ {
+  "cle": "ruffin:E2a",
+  "mesure": "Gel et lissage des allègements patronaux",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 5,
+  "repere": "Le gel du barème décidé en juin 2026 vaut 2,2 à 2,9 Md€ en 2027 (HCFP, avis 2026-5, cité par l'IFRAP ; Sénat) et figure déjà parmi les mesures du budget 2027 du gouvernement. Le lissage n'est chiffré par aucune source publique trouvée ; la note du CAE de 2026 citée par le candidat n'a pas été retrouvée.",
+  "origine": "chiffrage d'un tiers (HCFP, avis 2026-5 ; Sénat)",
+  "annee": "2026"
+ },
+ {
+  "cle": "ruffin:E3",
+  "mesure": "Apprentissage dans le supérieur",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 6,
+  "repere": "Le CAE (2025) retient 0,6 Md€ pour la réforme des aides à l'apprentissage et juge « en partie surévalué » le chiffre de 6,2 Md€ de l'OFCE (2024), qui n'intègre pas la réforme de 2025 ; le CAE (2024) disait 4 Md€. Le plan affirme que ses 6 Md€ sont « proches de l'estimation récente du CAE » : c'est inexact. Limite : la borne de 6,2 date d'avant les réformes ; la dépense totale d'apprentissage est passée de 24,1 Md€ (2024) à 22,2 (2025) et 20,5 attendus en 2026, les aides directes à l'embauche de 4,1 à 3,4 puis 2,3 Md€ (OFCE, Policy brief n° 157, 2026). Coût propre au supérieur après réforme : non trouvé. Faute de repère plus récent, 6,2 reste la valeur sourcée la plus favorable (méthode § 2.6).",
+  "origine": "chiffrage d'un tiers (CAE ; OFCE)",
+  "annee": "2024 et 2025"
+ },
+ {
+  "cle": "ruffin:E4",
+  "mesure": "Santé (9 Md€ en 2030)",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 9,
+  "repere": "CAE (2025) : produits de santé 2,7 Md€, prévention 4,3 Md€, tarifs des secteurs très rentables 2 Md€ en 2030, soit 9 Md€. En première année, le CAE retient 1,8 Md€ (0,5 + 0,9 + 0,4), contre 3 Md€ annoncés pour 2027.",
+  "origine": "chiffrage d'un tiers (CAE), total additionné par l'auteur",
+  "annee": "2025"
+ },
+ {
+  "cle": "ruffin:R1m",
+  "mesure": "Taxe Zucman 2 % au-delà de 100 M€",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 18.5,
+  "repere": "Environ 5 Md€ selon ses contradicteurs (tribune, Le Monde, 2025, S118) ; moins de 7,5 Md€ pour 15 Md€ mécaniques avec la perte de 54 centimes par euro estimée par le CAE (Focus n° 118, juillet 2025, S117) ; 20 Md€ selon G. Zucman (promoteur). Les 4,75 Md€ attribués au CAE n'ont été trouvés ni dans S117 ni dans S118 (vérifié le 15/11/2026). Le plan applique le coefficient de Jakobsen et al. comme une conservation de 74 % (25 Md€ bruts, 18,5 Md€). Risque constitutionnel signalé par le plan lui-même (décision 2012-662 DC).",
+  "origine": "chiffrage d'un tiers (CAE) ; chiffrage d'un promoteur (G. Zucman)",
+  "annee": "2025"
+ },
+ {
+  "cle": "ruffin:R2m",
+  "mesure": "Impôt sur les grandes successions",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 20,
+  "repere": "Réforme voisine du NFP : 9 Md€ (Institut Montaigne, 2024) ; révision des allègements successoraux : 8 Md€ (CAE, 2025) ; impôt sur les grandes successions : 400 Md€ sur 2025-2040 selon ses auteurs (FJJ, 2024), soit 25 Md€ par an en moyenne (calcul de l'auteur), avec une montée en charge. La taxation des plus-values latentes avec report automatique jusqu'à la vente ne rapporte presque rien la première année.",
+  "origine": "chiffrage d'un tiers (Institut Montaigne ; CAE) ; chiffrage d'un promoteur (FJJ) ramené à l'année par l'auteur",
+  "annee": "2024 et 2025"
+ },
+ {
+  "cle": "ruffin:R3m",
+  "mesure": "Dividende climatique 2 %",
+  "nature": "économie ou recette",
+  "chiffre_candidat_md": 6,
+  "repere": "« Votre mesure rapporterait ainsi 6,01 milliards » (Th. Bazin, rapporteur général de la commission des affaires sociales, sur l'amendement n° 246 (groupe GDR, 2 % sur tous les dividendes), PLFSS 2026, 1re séance du 06/11/2025) ; 2,4 Md€ si la taxe ne visait que les sociétés du CAC 40 (même intervention).",
+  "origine": "chiffrage d'un tiers (rapporteur général de la commission des affaires sociales de l'Assemblée nationale)",
+  "annee": "2025"
+ },
+ {
+  "cle": "ruffin:D3",
+  "mesure": "Sécurité civile",
+  "nature": "coût",
+  "chiffre_candidat_md": 1.3,
+  "repere": "21 000 pompiers x 50 600 € par poste (méthode, § 2.9) = 1,06 Md€, plus 3,5 Md€ d'investissements supplémentaires répartis sur cinq ans (0,7 Md€ par an), d'après le texte du plan : 1,76 Md€ en 2032 (calcul de l'auteur ; durée de cinq ans non précisée par le plan). Le plan attribue le milliard des effectifs à une « demande syndicale, estimation IGA », année non trouvée ; les camions (0,29 Md€) sont compris dans les 3,5.",
+  "origine": "calcul de l'auteur",
+  "annee": "2026"
+ },
+ {
+  "cle": "ruffin:D5",
+  "mesure": "Leasing social",
+  "nature": "coût",
+  "chiffre_candidat_md": 2.5,
+  "repere": "Avec les paramètres du plan, 3 millions de véhicules à 5 000 € font 3,0 Md€ par an si l'aide est versée à la livraison (calcul de l'auteur, seul repère : écart de 0,5) ; 4,2 Md€ avec l'aide réelle de l'édition 2025, environ 7 000 € par véhicule (Sénat : 239 M€ pour 35 000 véhicules livrés). Le plan annonce 2 à 3 Md€.",
+  "origine": "calcul de l'auteur ; donnée officielle (Sénat)",
+  "annee": "2025"
+ },
+ {
+  "cle": "ruffin:D6",
+  "mesure": "Carburants : crédit d'impôt net (hors taxe flottante)",
+  "nature": "coût",
+  "chiffre_candidat_md": 0.5,
+  "repere": "Crédit d'impôt : 120 Md de km x 6,25 l/100 km x 2 €/l x 30 % = 4,5 Md€ (recalcul conforme) ; avantages supprimés : plus de 4 Md€ (voitures de fonction, Transport & Environnement 2024) et plus de 4 Md€ (frais kilométriques, SGPE 2024). La taxe flottante n'est pas chiffrée : une baisse de 20 centimes par litre sur 47,5 Md de litres coûte environ 9,5 Md€ une année de prix hauts, TVA en sus (calcul de l'auteur ; remise de 2022 : 7,6 Md€).",
+  "origine": "calcul de l'auteur ; chiffrage d'un tiers (Transport & Environnement, ONG favorable ; SGPE)",
+  "annee": "2024"
+ },
+ {
+  "cle": "ruffin:E2-hors-E2a",
+  "mesure": "Rationaliser les aides aux entreprises, hors gel des allègements",
+  "nature": "économie",
+  "chiffre_candidat_md": 5,
+  "repere": null,
+  "origine": null,
+  "annee": null
+ },
+ {
+  "cle": "ruffin:D1",
+  "mesure": "Rénovation des logements (moyenne annuelle sur 5 ans)",
+  "nature": "coût",
+  "chiffre_candidat_md": 5.8,
+  "repere": "15 Md€ d'aides par an, dont 2 Md€ de « gestes » : 13 Md€ pour 600 000 rénovations d'ampleur, soit 21 700 € par logement (calcul de l'auteur). L'aide moyenne de MaPrimeRénov' pour une rénovation d'ampleur était de 40 429 € en 2025 (Anah) : les 300 000 maisons coûteraient 12,1 Md€, et il resterait 0,9 Md€, soit 3 000 € par logement, pour les 300 000 logements en copropriété et HLM. Aucun repère national trouvé pour ces derniers : écart non chiffré. Avec la valeur la plus favorable, 25 819 € pour les ménages intermédiaires et supérieurs (Anah, bilan du 3e trimestre 2025), les maisons coûteraient 7,7 Md€ et il resterait 5,3 Md€, soit 17 700 € par logement, pour les copropriétés et HLM, auxquels l'aide individuelle ne s'applique pas : sous-estimation non établie.",
+  "origine": "donnée officielle (aide moyenne de MaPrimeRénov') ; calcul de l'auteur",
+  "annee": "2025"
+ },
+ {
+  "cle": "ruffin:D4",
+  "mesure": "Gestion publique des forêts",
+  "nature": "coût",
+  "chiffre_candidat_md": 0.2,
+  "repere": "Aucun repère public sur le coût de la gestion de 3 millions d'hectares par l'ONF.",
+  "origine": "aucun chiffre de comparaison",
+  "annee": null
+ },
+ {
+  "cle": "villepin:M5",
+  "mesure": "Impôt unique sur le patrimoine",
+  "nature": "recette",
+  "chiffre_candidat_md": 8.0,
+  "repere": "Institut Montaigne (2022) : un ISF progressif renforcé, seuil 2 M€, assiette large, rapporterait 15 à 22 Md€ de plus par an. L'annonce (8) est sous le bas de fourchette : recette prudente, écart défavorable nul. Le barème n'est pas publié : avec les taux de l'ancien ISF, le gain serait d'environ 3 Md€ (sensibilité).",
+  "origine": "chiffrage d'un tiers (Institut Montaigne, chiffrage du programme Jadot ; chiffrage du programme Hidalgo)",
+  "annee": "2022"
+ },
+ {
+  "cle": "villepin:M3",
+  "mesure": "Abolition des niches : part au déficit",
+  "nature": "économie",
+  "chiffre_candidat_md": null,
+  "repere": "aucun chiffrage indépendant de la suppression de « toutes » les niches avec compensations ; le texte se contredit (43 ou 12)",
+  "origine": null,
+  "annee": null
+ },
+ {
+  "cle": "villepin:M6",
+  "mesure": "Fiscalité environnementale 9 Md€",
+  "nature": "recette",
+  "chiffre_candidat_md": 9,
+  "repere": "taux carbone non publié ; recettes annoncées comme redistribuées en dividende climat",
+  "origine": null,
+  "annee": null
+ },
+ {
+  "cle": "villepin:M7",
+  "mesure": "Fraude fiscale et sociale 2,5 Md€",
+  "nature": "recette",
+  "chiffre_candidat_md": 2.5,
+  "repere": "la Cour des comptes ne publie pas de chiffrage de ce type",
+  "origine": null,
+  "annee": null
+ },
+ {
+  "cle": "roussel:R2",
+  "mesure": "500 000 embauches publiques",
+  "nature": null,
+  "chiffre_candidat_md": 27.0,
+  "repere": "500 000 postes x 50 600 € par poste = 25,3 Md€ (calcul de l'auteur, coût fixé par la méthode, § 2.9) ; l'annonce (27) ne sous-estime pas le coût. Le livre en détaille 530 000, plus 300 000 en Ehpad et 100 000 emplois associatifs hors de ce montant.",
+  "origine": "calcul de l'auteur (500 000 x 50 600 € par poste, méthode § 2.9)",
+  "annee": "2026"
+ },
+ {
+  "cle": "roussel:R10",
+  "mesure": "Contribution de solidarité CASA-ACT : 2 % des dividendes perçus",
+  "nature": "recette",
+  "chiffre_candidat_md": 2.0,
+  "repere": "« Votre mesure rapporterait ainsi 6,01 milliards » (Th. Bazin, rapporteur général de la commission des affaires sociales, sur l'amendement n° 246 du groupe GDR, « contribution de solidarité des actionnaires pour l'autonomie » au taux de 2 % sur les revenus distribués, PLFSS 2026, 1re séance du 06/11/2025) ; 2,4 Md€ si la taxe ne visait que les sociétés du CAC 40 (même intervention). Même repère que pour la même mesure chez Ruffin. Le candidat annonçait 2 Md€ (2021) : montant inférieur au repère, sans effet défavorable sur le solde.",
+  "origine": "chiffrage d'un tiers (rapporteur général de la commission des affaires sociales de l'Assemblée nationale)",
+  "annee": "2025"
+ }
+]

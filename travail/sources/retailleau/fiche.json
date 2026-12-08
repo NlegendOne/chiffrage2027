@@ -1,0 +1,1118 @@
+{
+ "candidat": "retailleau",
+ "nom": "Bruno Retailleau",
+ "parti": "Les Républicains",
+ "etape": "4",
+ "methode": "METHODE_V6.md",
+ "date_programme": "livret des comptes publics du 12/10/2026 ; pages de mesures mises à jour jusqu'au 12/11/2026",
+ "consulte_le": "2026-11-15",
+ "totaux": {
+  "economies_2032": 197,
+  "ventilation": "État 96 (fiches 3 à 5) + social 91 (fiches 6 à 11, dont 7 d'immigration) + collectivités 10",
+  "au_deficit": 146,
+  "rendus": 51,
+  "rendus_detail": "ménages 21 (cotisations salariales 15, familles et transmission 3, relais MaPrimeRénov' et TVA sur CEE 3) ; entreprises 30 (cotisations patronales 15, impôts de production 15)",
+  "autofinances": 14,
+  "autofinances_detail": "seuil zéro cotisation 10 et fin des CEE 4, « se financent elles-mêmes », sans mécanisme ni source",
+  "horizon": "Md€ annuels en 2032 (euros 2026)",
+  "croissance": "0,8 % en 2027 puis 1,0 %",
+  "cible": "2,8 % en 2031, 2,2 % en 2032",
+  "hors_totaux_budget_constant": "Revenu familial : 40,3 + 1,5 (3e enfant) contre 41 + 0,6 à 0,8 de gestion"
+ },
+ "fact_check": {
+  "confrontes": [
+   {
+    "id": "F3-3a",
+    "ligne": "Agences et opérateurs : structures",
+    "montant": 4.0,
+    "ecart_min": 1.0,
+    "ecart_max": 2.0,
+    "verdict": "surestimé",
+    "repere": "Gouvernement : 2 à 3 Md€ pour des suppressions ou fusions d'agences (ministre des Comptes publics, juillet 2025, d'après Public Sénat). La commission d'enquête du Sénat chiffre à 540 M€ au plus les économies de fonctionnement à politiques inchangées : autre objet, non retenu comme repère. Écart : 4 - 3 à 4 - 2.",
+    "sources": [
+     "X2",
+     "X12"
+    ],
+    "origine_comparaison": "chiffrage d'un promoteur (gouvernement)",
+    "annee_comparaison": "2025",
+    "modification": "mise à jour du 05/12/2026 (R52) : carte alignée sur le solde"
+   },
+   {
+    "id": "F7",
+    "ligne": "Arrêts maladie",
+    "montant": 4.0,
+    "ecart_min": 2.0,
+    "ecart_max": 2.0,
+    "verdict": "surestimé de 2 Md€ (un seul repère, montant hors fourchette)",
+    "repere": "Objectif du gouvernement pour 2027 pour un paquet voisin : 2 Md€ (1 Md€ de fiscalisation des indemnités journalières et 1 Md€ de baisse négociée ; LCP, 01/10/2026, S127).",
+    "sources": [
+     "X3"
+    ],
+    "origine_comparaison": "chiffrage d'un promoteur (objectif du gouvernement)",
+    "annee_comparaison": "2026"
+   },
+   {
+    "id": "F10-2",
+    "ligne": "Travail dissimulé : « encaisser la moitié des redressements »",
+    "montant": 1.6,
+    "ecart_min": 0.96,
+    "ecart_max": 0.96,
+    "verdict": "surestimé",
+    "repere": "Urssaf : 1,6 Md€ redressés en 2024, recouvrement d'environ 10 %. Passer à 50 % rapporterait 0,4 x 1,6 = 0,64 Md€ de plus ; le livret compte 1,6, soit la totalité des redressements.",
+    "sources": [
+     "X4"
+    ],
+    "origine_comparaison": "calcul de l'auteur à partir d'une donnée officielle (Urssaf)",
+    "annee_comparaison": "2024"
+   },
+   {
+    "id": "F8-1",
+    "ligne": "Assurance chômage : règles de juin 2024",
+    "montant": 4.5,
+    "ecart_min": 0.0,
+    "ecart_max": 0.5,
+    "verdict": "cohérent",
+    "repere": "Unédic : 4 à 5,4 Md€ par an en rythme de croisière ; annonce 4 à 5 (milieu 4,5).",
+    "sources": [
+     "X5"
+    ],
+    "origine_comparaison": "chiffrage d'un tiers (Unédic)",
+    "annee_comparaison": "2024"
+   },
+   {
+    "id": "F8-3",
+    "ligne": "Assurance chômage : frontaliers",
+    "montant": 0.6,
+    "ecart_min": 0.0,
+    "ecart_max": 0.35,
+    "verdict": "cohérent",
+    "repere": "Surcoût Unédic 0,80 Md€ en 2023 et 0,86 Md€ en 2024 (Unédic, octobre 2024 et décembre 2025) ; nouvelle formule de l'accord des partenaires sociaux du 14/11/2024 : environ 0,25 Md€ d'économie par an (Europe 1, novembre 2024, lu en extrait). Annonce 0,5 à 0,7, dans la fourchette.",
+    "sources": [
+     "X6"
+    ],
+    "origine_comparaison": "donnée officielle (surcoût Unédic) ; chiffrage de l'accord des partenaires sociaux, rapporté par la presse",
+    "annee_comparaison": "2023 et 2024"
+   },
+   {
+    "id": "F6-5",
+    "ligne": "RAFP doublée sur les primes",
+    "montant": 4.3,
+    "ecart_min": 2.24,
+    "ecart_max": 3.27,
+    "verdict": "surestimé",
+    "repere": "Cotisations RAFP encaissées : 2,06 Md€ (2022), parts agent et employeur. Doubler le taux rapporte au plus 2,06 Md€ bruts, et ~1 Md€ net pour les administrations, la part employeur étant payée par l'État, les hôpitaux et les collectivités. Aucune hausse du plafond n'est annoncée.",
+    "sources": [
+     "X7"
+    ],
+    "origine_comparaison": "donnée officielle (ERAFP) ; calcul de l'auteur pour le net",
+    "annee_comparaison": "2022"
+   },
+   {
+    "id": "F8-4",
+    "ligne": "Hausse mécanique de l'impôt sur les sociétés",
+    "montant": 4.0,
+    "ecart_min": 0.25,
+    "ecart_max": 0.25,
+    "verdict": "surestimé",
+    "repere": "Calcul du livret lui-même : 15 Md€ x 25 % = 3,75, « net des effets de second tour », arrondi à 4.",
+    "sources": [],
+    "origine_comparaison": "calcul de l'auteur (recalcul du livret)",
+    "annee_comparaison": "2026"
+   },
+   {
+    "id": "F14-C3S",
+    "ligne": "Suppression de la C3S (coût)",
+    "montant": 5.3,
+    "ecart_min": 0,
+    "ecart_max": 0.166,
+    "verdict": "sous-estimé possible",
+    "repere": "Rendement de la C3S prévu : 5 364 M€ pour 2026 et 5 466 M€ pour 2027 (PLFSS 2027, annexe 3, tableau des impositions affectées). Le coût annoncé (5,3 Md€) est inférieur de 0,064 Md€ au bas de cette fourchette, soit 1,2 % du montant : sous le seuil de 3 %, l'écart est tenu pour nul et le coût annoncé est compté. À l'autre bout, l'écart est de 0,166 Md€.",
+    "sources": [
+     "X8"
+    ],
+    "origine_comparaison": "donnée officielle (PLFSS 2027, annexe 3)",
+    "annee_comparaison": "2026 et 2027",
+    "modification": "mise à jour du 05/12/2026 (R42, R44, R45)"
+   },
+   {
+    "id": "F14-CVAE",
+    "ligne": "Suppression « définitive » de la CVAE (coût)",
+    "montant": 4.3,
+    "ecart_min": 0.0,
+    "ecart_max": 0.0,
+    "verdict": "favorable au solde",
+    "repere": "La CVAE est déjà supprimée au 1er janvier 2030 en droit actuel : le coût réel en 2032 est nul par rapport au tendanciel. Erreur sans effet sur le déficit, mais elle gonfle de 4,3 Md€ l'affichage des baisses d'impôts « rendues » aux entreprises.",
+    "sources": [
+     "X9"
+    ],
+    "origine_comparaison": "donnée officielle (loi 2025-127, art. 62)",
+    "annee_comparaison": "2025"
+   },
+   {
+    "id": "F9-sejour",
+    "ligne": "Cinq ans de séjour pour les prestations (conditionnés au référendum)",
+    "montant": 3.6,
+    "ecart_min": 0.9,
+    "ecart_max": 2.0,
+    "verdict": "surestimé de 0,9 à 2,0 Md€",
+    "repere": "Institut Montaigne (2022), même mesure (5 ans, prestations non contributives) : 2,1 Md€ par an, fourchette 1,6 à 2,7 ; euros 2022, non revalorisé (l'inflation ajouterait environ 0,3 au haut de fourchette). Même repère que la ligne A6 de Lisnard (v6.7, A_REPRENDRE n° 90). Le livret attribue 5,8 Md€ à l'OID : chiffre non trouvé chez l'OID (15/11/2026).",
+    "sources": [
+     "X13"
+    ],
+    "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne)",
+    "annee_comparaison": "2022"
+   },
+   {
+    "id": "F3-6",
+    "ligne": "Absentéisme (3 jours de carence, autorisations d'absence)",
+    "montant": 3.0,
+    "ecart_min": 2.644,
+    "ecart_max": 2.856,
+    "verdict": "surestimé",
+    "repere": "Revue de dépenses IGF-IGAS (juillet 2024, lue sur le document) : deuxième et troisième jours de carence, 0,289 Md€ d'économies budgétaires pour les trois versants de la fonction publique, dont 0,112 pour l'État (tableau 1 de la synthèse, p. 7 du fichier) ; alignement des autorisations spéciales d'absence sur le privé : un « gain d'efficience » de 1 400 équivalents temps plein « pour un coût salarial de 67 M€ » dans les trois versants, dont 32 M€ pour l'État (annexe IV, § 4.2), que la revue range parmi les gains d'efficience « sans générer d'économies budgétaires ». Repère de comparaison : 0,356 Md€ (0,144 à l'autre bout, État seul) ; au solde, seuls les jours de carence sont comptés depuis le 5 décembre 2026 (0,289 Md€ ; 0,112 pour l'État seul). Le livret compte 3,0 Md€, avec pour sources « Cour des comptes 2023 ; DGAFP », sans référence précise. Même repère du jour de carence que pour les fiches Philippe et Mélenchon.",
+    "origine_comparaison": "revue de dépenses (IGF-IGAS), lue sur le document",
+    "annee_comparaison": "2024",
+    "ajout": "mise à jour de novembre 2026"
+   },
+   {
+    "id": "F3-1",
+    "ligne": "400 000 départs à la retraite non remplacés",
+    "montant": 25.0,
+    "ecart_min": 1.12,
+    "ecart_max": 1.12,
+    "verdict": "surestimé",
+    "repere": "59 700 € par poste (calcul de l'auteur, méthode § 2.9 : rémunération des salariés des administrations publiques en 2025, cotisations employeur comprises, divisée par leur emploi en équivalent temps plein, Insee, comptes nationaux ; même coût par poste pour tous les candidats) ; 400 000 postes = 23,88 Md€ (règle de proportion). Le candidat compte 62 000 € par poste.",
+    "origine_comparaison": "calcul de l'auteur à partir de données officielles (Insee)",
+    "annee_comparaison": "2025",
+    "modification": "mise à jour du 27/11/2026",
+    "sources": [
+     "X1"
+    ]
+   },
+   {
+    "id": "R-RF",
+    "ligne": "Revenu familial de 240 € par enfant, déclaré à budget constant (net des deux côtés)",
+    "montant": 0.0,
+    "ecart_min": 10.498,
+    "ecart_max": 15.312,
+    "verdict": "sous-estimé",
+    "repere": "Le candidat (mesures 75 et 76 du site, 12/09/2026) : « réforme à budget constant » ; dispositifs supprimés (allocations familiales, majoration pour âge, complément familial, quotient familial) 41 Md€, coût 40,3 Md€, bonification du troisième enfant « environ 1,5 milliard », gestion 0,6 à 0,8 Md€. Vérification des deux côtés (méthode, § 2, règle 15) : allocations familiales 13,8 et complément familial 2,5 Md€ en 2024 (DREES) ; quotient familial 16,544 Md€ en 2021 (Cour des comptes, méthode de l'Insee) ou 11,73 Md€ sur les revenus de 2020 (DGFiP, demi-parts des enfants) : de 28,03 à 32,844 Md€ supprimés, et non 41 ; coût 40,3 Md€ (39,94 sur les 13 868 000 mineurs de l'Insee, écart sous 3 %) ; bonification 3,642 Md€ (1 264 600 familles de trois enfants mineurs ou plus, Insee, x 240 € x 12) ; gestion 0,6 Md€, bas de sa fourchette, sans repère. Net vérifié : -10,498 Md€ (-15,312 à l'autre bout), contre 0 annoncé. En avril, le livret attribuait les mêmes 41 Md€ à douze dispositifs ; les repères datent de 2020 à 2024 et ne sont pas projetés à 2032.",
+    "origine_comparaison": "données officielles (DREES, Cour des comptes, Insee) ; calcul de l'auteur",
+    "annee_comparaison": "2020 à 2024",
+    "modification": "06/12/2026, R95 : réforme à budget constant confrontée par son net (méthode, § 2, règle 15)"
+   }
+  ],
+  "non_verifiables": [
+   {
+    "id": "F3-2",
+    "ligne": "Opérateurs hors départs",
+    "montant": 5.0,
+    "raison": "aucune source dans le livret"
+   },
+   {
+    "id": "F3-3b",
+    "ligne": "Agences : concours recentrés",
+    "montant": 3.5,
+    "raison": "enveloppe (choix de coupe)"
+   },
+   {
+    "id": "F3-4",
+    "ligne": "Budget base zéro sur les interventions",
+    "montant": 11.5,
+    "raison": "revues de dépenses citées, gain non reconstituable"
+   },
+   {
+    "id": "F3-5",
+    "ligne": "Doublons État-collectivités",
+    "montant": 4.0,
+    "raison": "rapport Ravignon cité, pas de chiffrage d'économie équivalent"
+   },
+   {
+    "id": "F4",
+    "ligne": "Périmètre de l'État (9 lignes)",
+    "montant": 32.0,
+    "raison": "enveloppes : APD, culture, MaPrimeRénov', niches, intermittentes, formation"
+   },
+   {
+    "id": "F5-1",
+    "ligne": "Fraude fiscale : grands montages",
+    "montant": 2.7,
+    "raison": "dans l'écart notifié-recouvré (5,3 Md€), effet du gel des avoirs non chiffré ailleurs"
+   },
+   {
+    "id": "F5-2",
+    "ligne": "Contrôles fiscaux par l'IA",
+    "montant": 1.6,
+    "raison": "sans base"
+   },
+   {
+    "id": "F5-3",
+    "ligne": "Fraude aux aides publiques",
+    "montant": 0.7,
+    "raison": "sans base ni source"
+   },
+   {
+    "id": "F5-4",
+    "ligne": "Associations (3 x 1)",
+    "montant": 3.0,
+    "raison": "IGF-IGÉSR 2025 scénario 3 cité, non vérifié"
+   },
+   {
+    "id": "F6-1",
+    "ligne": "Retraites : mesures d'âge (63 ans, taux plein à 65 ans)",
+    "montant": 12.0,
+    "raison": "aucun chiffrage public de ce dispositif ; la page de la mesure 14.01 dit « près de 9 milliards »"
+   },
+   {
+    "id": "F6-6",
+    "ligne": "Régimes spéciaux",
+    "montant": 3.0,
+    "raison": "part retenue sur ~6 Md€ non justifiée ; effet très progressif"
+   },
+   {
+    "id": "F6-7",
+    "ligne": "Retraites : fraude, indus, gestion",
+    "montant": 2.0,
+    "raison": "sans source"
+   },
+   {
+    "id": "F8-2",
+    "ligne": "Compte social unique (plafond 70 % du SMIC)",
+    "montant": 10.0,
+    "raison": "aucun calcul publié, ni dans le livret Travail"
+   },
+   {
+    "id": "F8-1b",
+    "ligne": "Chômage : ruptures conventionnelles",
+    "montant": 7.5,
+    "raison": "le livret Travail égale l'économie au « coût estimé » total (7 à 8 Md€ ; Unédic : 9,4) alors que la mesure garde 6 mois d'indemnisation : méthode erronée, montant non reconstituable"
+   },
+   {
+    "id": "F8-1c",
+    "ligne": "Chômage : fin de l'alternance emploi-chômage",
+    "montant": 1.5,
+    "raison": "sans base"
+   },
+   {
+    "id": "F8-5",
+    "ligne": "Revenu d'incitation à l'activité",
+    "montant": 2.0,
+    "raison": "aucun calcul"
+   },
+   {
+    "id": "F9",
+    "ligne": "Immigration hors référendum (6 lignes) et volet État",
+    "montant": 5.5,
+    "raison": "chiffres repris de l'OID, source unique citée par le candidat ; pas de chiffrage indépendant trouvé"
+   },
+   {
+    "id": "F10-1",
+    "ligne": "Fraude aux prestations",
+    "montant": 2.7,
+    "raison": "taux de recouvrement de 30 à 70 % supposé"
+   },
+   {
+    "id": "F11",
+    "ligne": "Coûts de gestion de la Sécurité sociale",
+    "montant": 4.0,
+    "raison": "pas de repère"
+   },
+   {
+    "id": "F12",
+    "ligne": "Collectivités (fonctionnement hors personnel)",
+    "montant": 10.0,
+    "raison": "objectif sans levier détaillé"
+   }
+  ],
+  "a_risque": [
+   {
+    "id": "F6-2",
+    "ligne": "Produits financiers des réserves",
+    "montant": 7.5,
+    "raison": "rendement de 4,2 % sur des réserves déjà placées : seuls les revenus distribués nouveaux améliorent le solde, les plus-values n'y comptent pas",
+    "origine_comparaison": "aucun chiffre de comparaison (obstacle de mécanisme)",
+    "annee_comparaison": null
+   },
+   {
+    "id": "F6-3",
+    "ligne": "Alignement sur l'Agirc-Arrco",
+    "montant": 7.2,
+    "raison": "régime géré par les partenaires sociaux, mécanisme non détaillé",
+    "origine_comparaison": "aucun chiffre de comparaison (obstacle de mécanisme)",
+    "annee_comparaison": null
+   },
+   {
+    "id": "F6-4",
+    "ligne": "Cotisation dédiée de 1 %",
+    "montant": 6.0,
+    "raison": "prélèvement nouveau de 1 % sur les salaires versé sur des comptes individuels : recette publique seulement si les comptes sont gérés par une administration ; contredit l'absence de hausse de prélèvement sur le travail",
+    "origine_comparaison": "aucun chiffre de comparaison (obstacle de mécanisme)",
+    "annee_comparaison": null
+   },
+   {
+    "id": "F9-asile",
+    "ligne": "Asile (conditionné au référendum)",
+    "montant": 0.9,
+    "raison": "conditionné au référendum ; la part « cinq ans de séjour » (3,6) est confrontée depuis la v6.7 (F9-sejour)",
+    "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne)",
+    "annee_comparaison": "2022"
+   }
+  ],
+  "lignes_sans_base_dans_le_livret": {
+   "detail": {
+    "opérateurs": 5,
+    "aides publiques": 0.7,
+    "Agirc-Arrco": 7.2,
+    "RAFP": 4.3,
+    "régimes spéciaux": 3,
+    "fraude retraites": 2,
+    "CSU": 10,
+    "RIA": 2,
+    "alternance": 1.5,
+    "titres de séjour": 0.5
+   },
+   "total": 36.2
+  }
+ },
+ "incoherences": [
+  "400 000 départs non remplacés (livret, mesure 09.04) contre 125 000 (FAQ IA Q6, mesure 10.10).",
+  "Âge de départ : « près de 9 milliards » (mesure 14.01) contre 12 Md€ (fiche 6).",
+  "Bonus du 3e enfant : ~1,5 Md€ (texte du livret Famille, mesure 07.02) contre 3 Md€ (note de bas de page du même livret).",
+  "Les fiches du livret somment 200 Md€ (immigration État comptée en fiches 4 et 9) pour un total de 197.",
+  "Fraude : « 10 Md€ nets » dans le texte de la fiche 10, 9 Md€ dans le tableau.",
+  "Hébergement d'urgence (OQTF) : 0,5 Md€ contre 0,19 ou 0,3 dans l'OID, sa propre source.",
+  "Travail dissimulé : 1,6 Md€ comptés pour « la moitié » de 1,6 Md€ redressés.",
+  "Livret Travail : chômage ~13 Md€ (p. 15) contre 12,5 à 15,7 ; trois leviers ~8 contre 8,5 à 10,7 ; « au moins 30 » contre 28,5 ; seuil zéro cotisation 11 contre 25 Md€ ; 2 375 - 1 865 = 510 et non 410.",
+  "Livret Famille : PAJE listée parmi les aides supprimées, alors que la FAQ dit conserver les aides 0-3 ans.",
+  "FAQ Entreprises Q1 : supprimer « les cinquante règles », la mesure 04.01 en annonce 100.",
+  "CVAE : présentée comme une baisse de 4,3 Md€ alors qu'elle disparaît déjà en 2030.",
+  "Coût des éloignements (+2,4 Md€/an, mesure 11.12) et des projets IA (~2 Md€/an en moyenne) absents des fiches 9 et 14.",
+  "Liens « mesure citée » erronés dans la FAQ (Logement, Famille, IA)."
+ ],
+ "notes": {
+  "exactitude": {
+   "lignes_confrontees": 10,
+   "montant_confronte": 57.6,
+   "couverture": 0.232,
+   "ecart_milieu": 12.42,
+   "taux_erreur": 0.2156,
+   "note": 32.3,
+   "valeur_par_defaut": false
+  },
+  "transparence": {
+   "criteres": [
+    {
+     "valeur": 1,
+     "critere": "Plan chiffré publié en ligne",
+     "justification": "Livret de 15 fiches (17 pages) téléchargeable sur la page Comptes publics (12/10/2026)"
+    },
+    {
+     "valeur": 1,
+     "critere": "Total en euros",
+     "justification": "197 Md€ d'économies en 2032, dont 146 au déficit et 51 rendus"
+    },
+    {
+     "valeur": 1,
+     "critere": "Total détaillé à plus de moitié",
+     "justification": "Fiches 3 à 12 : 197 Md€ ventilés ligne à ligne ; fiche 14 : 51 Md€ ventilés"
+    },
+    {
+     "valeur": 1,
+     "critere": "Horizon précisé",
+     "justification": "2032, en montants annuels (« 197 Md€ d'économies en 2032 », livret), trajectoire année par année 2027-2032"
+    },
+    {
+     "valeur": 1,
+     "critere": "Hypothèse de croissance publiée",
+     "justification": "0,8 % en 2027 puis 1,0 % ; déflateur 1,7 / 1,6 / 1,5 %"
+    },
+    {
+     "valeur": 1,
+     "critere": "Sources ou méthode indiquées",
+     "justification": "Colonne « base » et sources (Insee, HCFP, Cour des comptes, DGFiP, Unédic, OID...) ; ~36 Md€ de lignes restent sans base"
+    },
+    {
+     "valeur": 1,
+     "critere": "Cible chiffrée de solde ou de déficit",
+     "justification": "Déficit 2,8 % en 2031 et 2,2 % en 2032 ; excédent primaire dès 2030"
+    }
+   ],
+   "note": 100.0,
+   "reserve": "La transparence mesure la présence des éléments, pas leur qualité : 36,2 Md€ de lignes du livret n'ont ni base ni calcul."
+  },
+  "trous": {
+   "reference": "totaux du candidat (197 et 51), entièrement ventilés : montants non rattachés = 0",
+   "hors_totaux": {
+    "ia": 1.96,
+    "fonds_france_production": 0.2,
+    "eloignements": 2.4
+   },
+   "hors_totaux_calc": "IA : 1,5 + 5 + 0,5 + 0,5 + 2,3 Md€ sur cinq ans / 5 = 1,96 (moyenne annuelle, calcul de l'auteur ; enveloppe cyber de 2,3 comptée une fois) ; Fonds France Production 0,2 (part État) ; éloignements 4 - 1,6 = 2,4",
+   "borne_haute": "+1,5 : bonus du 3e enfant à 3 Md€ selon la note du livret Famille",
+   "non_chiffres_comptes_zero": "épargne retraite (déduction 50 000 €, crédit d'impôt 30 %), intérêts d'emprunt déductibles, dons de 150 000 €, statut du bailleur, 9 000 € par logement, indemnisation des expulsions, actionnariat salarié, professeurs (+135 à +300 € nets), stocks d'uranium, thèmes Justice, Sécurité et Santé « à venir » : aucun repère public",
+   "trou_bas": 4.56,
+   "trou_haut": 6.06,
+   "note": 92.7
+  },
+  "globale": 71.1,
+  "bande": "B",
+  "sensibilite": {
+   "ratio_fraude_Montaigne_v5": {
+    "E": 20.6,
+    "G": 66.4
+   },
+   "logement_9000_euros": {
+    "trous": [
+     7.0,
+     10.2
+    ],
+    "G": 70.0
+   },
+   "seuil_zero_cotisation_non_autofinance": {
+    "G": 69.6
+   },
+   "sans_lignes_C3S_CVAE": {
+    "E": 23.3,
+    "G": 67.5
+   },
+   "cumul_defavorable": {
+    "G": 63.8
+   }
+  }
+ },
+ "corrections_pour_autres_etapes": [
+  "Étape 9 : le taux d'erreur de Retailleau passe de 18,1 % (v5) à 21,6 % ; valeur par défaut = moyenne (21,6 ; 30,3 ; 24,79 ; 34,9) = 27,9 %, soit une note par défaut de 19,6 au lieu de 21,1 (Philippe -0,6 point, Tondelier -0,8 point, notée sur deux critères).",
+  "Étapes 8a et 9 : le ratio Montaigne 2021 sur la fraude (3 Md€ pour 10 promis) n'est plus utilisé comme repère : c'est une extrapolation de l'auteur, pas un repère public sur la mesure. À appliquer à tous les candidats ; sensibilité publiée.",
+  "Jeu de données (étape 9) : Retailleau passe à 7/7 en transparence (livret en ligne) ; corriger « 56 Md€ annoncés (51 selon le détail) » en « 51 rendus + 14 autofinancés » ; ajouter Revenu familial 240 €/enfant (remplace AF, CF et quotient familial), seuil zéro cotisation, RIA 300 €, CSU, retraites 63/65 ans, éloignements +2,4 Md€, congé 6 mois, dons 150 000 €.",
+  "Cas-types (étape 9) : C1 (cotisations salariales -15 Md€, ~500 €/an au salaire médian, seuil zéro cotisation) ; C2 (Revenu familial 480 €/mois pour deux enfants contre AF + quotient familial supprimés : gain ou perte selon le revenu, à calculer) ; C4 (pas de baisse de pension annoncée).",
+  "Rapport (étape 10a) : Retailleau passe de 66,2 (v5, bande B) au résultat v6 ci-dessus ; la note de transparence monte à 100 grâce au livret, mais ~36 Md€ de lignes restent sans base."
+ ],
+ "solde_2032_verifie": {
+  "liste_a_part": false,
+  "solde_2032": 57.58,
+  "solde_2032_points": 1.91,
+  "solde_avec_fragiles": 82.78,
+  "solde_avec_fragiles_points": 2.74,
+  "composantes": [
+   {
+    "id": "F3-1",
+    "libelle": "400 000 départs à la retraite non remplacés",
+    "source": "retailleau/fiche.json fact_check.confrontes F3-1",
+    "nature": "économie ou recette",
+    "montant_candidat": 25.0,
+    "categorie": "confrontée",
+    "traitement": "confrontée : 25.0 - écart min 4.8 (notre incertitude profite au candidat) ; autre bout 25.0 - 4.8",
+    "retenu": 20.2,
+    "favorable": 20.2,
+    "defavorable": 20.2,
+    "milieu": 20.2,
+    "fragile": false,
+    "ecart_max_applique": 20.2
+   },
+   {
+    "id": "F3-3a",
+    "libelle": "Agences et opérateurs : structures",
+    "source": "retailleau/fiche.json fact_check.confrontes F3-3a",
+    "nature": "économie ou recette",
+    "montant_candidat": 4.0,
+    "categorie": "confrontée",
+    "traitement": "confrontée : 4.0 - écart min 1.0 (notre incertitude profite au candidat) ; autre bout 4.0 - 3.46",
+    "retenu": 3.0,
+    "favorable": 3.0,
+    "defavorable": 0.54,
+    "milieu": 1.77,
+    "fragile": false,
+    "ecart_max_applique": 0.54
+   },
+   {
+    "id": "F7",
+    "libelle": "Arrêts maladie",
+    "source": "retailleau/fiche.json fact_check.confrontes F7",
+    "nature": "économie ou recette",
+    "montant_candidat": 4.0,
+    "categorie": "confrontée",
+    "traitement": "confrontée : 4.0 - écart min 0.0 (notre incertitude profite au candidat) ; autre bout 4.0 - 2.0",
+    "retenu": 4.0,
+    "favorable": 4.0,
+    "defavorable": 2.0,
+    "milieu": 3.0,
+    "fragile": false,
+    "ecart_max_applique": 2.0
+   },
+   {
+    "id": "F10-2",
+    "libelle": "Travail dissimulé : « encaisser la moitié des redressements »",
+    "source": "retailleau/fiche.json fact_check.confrontes F10-2",
+    "nature": "économie ou recette",
+    "montant_candidat": 1.6,
+    "categorie": "confrontée",
+    "traitement": "confrontée : 1.6 - écart min 0.96 (notre incertitude profite au candidat) ; autre bout 1.6 - 0.96",
+    "retenu": 0.64,
+    "favorable": 0.64,
+    "defavorable": 0.64,
+    "milieu": 0.64,
+    "fragile": false,
+    "ecart_max_applique": 0.64
+   },
+   {
+    "id": "F8-1",
+    "libelle": "Assurance chômage : règles de juin 2024",
+    "source": "retailleau/fiche.json fact_check.confrontes F8-1",
+    "nature": "économie ou recette",
+    "montant_candidat": 4.5,
+    "categorie": "confrontée",
+    "traitement": "confrontée : 4.5 - écart min 0.0 (notre incertitude profite au candidat) ; autre bout 4.5 - 0.5",
+    "retenu": 4.5,
+    "favorable": 4.5,
+    "defavorable": 4.0,
+    "milieu": 4.25,
+    "fragile": false,
+    "ecart_max_applique": 4.0
+   },
+   {
+    "id": "F8-3",
+    "libelle": "Assurance chômage : frontaliers",
+    "source": "retailleau/fiche.json fact_check.confrontes F8-3",
+    "nature": "économie ou recette",
+    "montant_candidat": 0.6,
+    "categorie": "confrontée",
+    "traitement": "confrontée : 0.6 - écart min 0.0 (notre incertitude profite au candidat) ; autre bout 0.6 - 0.35",
+    "retenu": 0.6,
+    "favorable": 0.6,
+    "defavorable": 0.25,
+    "milieu": 0.425,
+    "fragile": false,
+    "ecart_max_applique": 0.25
+   },
+   {
+    "id": "F6-5",
+    "libelle": "RAFP doublée sur les primes",
+    "source": "retailleau/fiche.json fact_check.confrontes F6-5",
+    "nature": "économie ou recette",
+    "montant_candidat": 4.3,
+    "categorie": "confrontée",
+    "traitement": "confrontée : 4.3 - écart min 2.24 (notre incertitude profite au candidat) ; autre bout 4.3 - 3.27",
+    "retenu": 2.06,
+    "favorable": 2.06,
+    "defavorable": 1.03,
+    "milieu": 1.545,
+    "fragile": false,
+    "ecart_max_applique": 1.03
+   },
+   {
+    "id": "F8-4",
+    "libelle": "Hausse mécanique de l'impôt sur les sociétés",
+    "source": "retailleau/fiche.json fact_check.confrontes F8-4",
+    "nature": "économie ou recette",
+    "montant_candidat": 4.0,
+    "categorie": "confrontée",
+    "traitement": "confrontée : 4.0 - écart min 0.25 (notre incertitude profite au candidat) ; autre bout 4.0 - 0.25",
+    "retenu": 3.75,
+    "favorable": 3.75,
+    "defavorable": 3.75,
+    "milieu": 3.75,
+    "fragile": false,
+    "ecart_max_applique": 3.75
+   },
+   {
+    "id": "F14-C3S",
+    "libelle": "Suppression de la C3S",
+    "source": "retailleau/fiche.json fact_check.confrontes F14-C3S",
+    "nature": "coût",
+    "montant_candidat": 5.3,
+    "categorie": "confrontée",
+    "traitement": "coût confronté : -(5.3 + écart min 0.0) ; autre bout -(5.3 + 0.0)",
+    "retenu": -5.3,
+    "favorable": -5.3,
+    "defavorable": -5.3,
+    "milieu": -5.3,
+    "fragile": false,
+    "ecart_max_applique": -5.3
+   },
+   {
+    "id": "F14-CVAE",
+    "libelle": "Suppression « définitive » de la CVAE",
+    "source": "retailleau/fiche.json fact_check.confrontes F14-CVAE",
+    "nature": "coût",
+    "montant_candidat": 4.3,
+    "categorie": "confrontée",
+    "traitement": "la CVAE disparaît déjà en 2030 en droit actuel : coût réel nul en 2032 (vérification) ; autre bout : coût annoncé 4,3",
+    "retenu": 0,
+    "favorable": 0,
+    "defavorable": -4.3,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "F3-2",
+    "libelle": "Opérateurs hors départs",
+    "source": "retailleau/fiche.json fact_check.non_verifiables F3-2",
+    "nature": "économie",
+    "montant_candidat": 5.0,
+    "categorie": "non vérifiable floue",
+    "traitement": "non crédité : aucun levier décrit ni source ; crédité au bout favorable",
+    "retenu": 0,
+    "favorable": 5.0,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "F3-3b",
+    "libelle": "Agences : concours recentrés",
+    "source": "retailleau/fiche.json fact_check.non_verifiables F3-3b",
+    "nature": "économie",
+    "montant_candidat": 3.5,
+    "categorie": "non vérifiable précise",
+    "traitement": "crédité au montant du candidat : enveloppe de coupe (choix du candidat)",
+    "retenu": 3.5,
+    "favorable": 3.5,
+    "defavorable": 3.5,
+    "milieu": 3.5,
+    "fragile": false
+   },
+   {
+    "id": "F3-4",
+    "libelle": "Budget base zéro sur les interventions",
+    "source": "retailleau/fiche.json fact_check.non_verifiables F3-4",
+    "nature": "économie",
+    "montant_candidat": 11.5,
+    "categorie": "non vérifiable floue",
+    "traitement": "non crédité : « budget base zéro » : méthode, pas mesure ; gain non reconstituable ; crédité au bout favorable",
+    "retenu": 0,
+    "favorable": 11.5,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "F3-5",
+    "libelle": "Doublons État-collectivités",
+    "source": "retailleau/fiche.json fact_check.non_verifiables F3-5",
+    "nature": "économie",
+    "montant_candidat": 4.0,
+    "categorie": "non vérifiable précise",
+    "traitement": "crédité au montant du candidat : levier identifié (doublons du rapport Ravignon)",
+    "retenu": 4.0,
+    "favorable": 4.0,
+    "defavorable": 4.0,
+    "milieu": 4.0,
+    "fragile": false
+   },
+   {
+    "id": "F3-6",
+    "libelle": "Absentéisme (3 jours de carence, autorisations d'absence)",
+    "source": "retailleau/fiche.json fact_check.non_verifiables F3-6",
+    "nature": "économie",
+    "montant_candidat": 3.0,
+    "categorie": "non vérifiable précise",
+    "traitement": "crédité au montant du candidat : levier précis (3 jours de carence, autorisations d'absence)",
+    "retenu": 3.0,
+    "favorable": 3.0,
+    "defavorable": 3.0,
+    "milieu": 3.0,
+    "fragile": false
+   },
+   {
+    "id": "F4",
+    "libelle": "Périmètre de l'État : 8 lignes d'enveloppes (hors « autres » et hors volet État de l'immigration)",
+    "source": "retailleau/fiche.json fact_check.non_verifiables F4 ; notes_lecture fiche 4",
+    "nature": "économie",
+    "montant_candidat": 32,
+    "categorie": "non vérifiable précise",
+    "traitement": "enveloppes de coupe créditées (24,1) ; « immigration volet État 3 » retiré car déjà compté dans les lignes de la fiche 9 (le livret fait 200 pour 197) ; « autres 4,9 » traité à part (flou)",
+    "retenu": 24.1,
+    "favorable": 24.1,
+    "defavorable": 24.1,
+    "milieu": 24.1,
+    "fragile": false
+   },
+   {
+    "id": "F4-autres",
+    "libelle": "Périmètre de l'État : « autres »",
+    "source": "retailleau/fiche.json notes_lecture fiche 4",
+    "nature": "économie",
+    "montant_candidat": 4.9,
+    "categorie": "non vérifiable floue",
+    "traitement": "montant sans mesure : non crédité ; crédité au bout favorable",
+    "retenu": 0,
+    "favorable": 4.9,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "F5-1",
+    "libelle": "Fraude fiscale : grands montages",
+    "source": "retailleau/fiche.json fact_check.non_verifiables F5-1",
+    "nature": "économie",
+    "montant_candidat": 2.7,
+    "categorie": "non vérifiable précise",
+    "traitement": "crédité au montant du candidat : levier identifié (gel des avoirs), borné par l'écart notifié-recouvré",
+    "retenu": 2.7,
+    "favorable": 2.7,
+    "defavorable": 2.7,
+    "milieu": 2.7,
+    "fragile": false
+   },
+   {
+    "id": "F5-2",
+    "libelle": "Contrôles fiscaux par l'IA",
+    "source": "retailleau/fiche.json fact_check.non_verifiables F5-2",
+    "nature": "économie",
+    "montant_candidat": 1.6,
+    "categorie": "non vérifiable floue",
+    "traitement": "non crédité : contrôles par l'IA sans paramètre ni base ; crédité au bout favorable",
+    "retenu": 0,
+    "favorable": 1.6,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "F5-3",
+    "libelle": "Fraude aux aides publiques",
+    "source": "retailleau/fiche.json fact_check.non_verifiables F5-3",
+    "nature": "économie",
+    "montant_candidat": 0.7,
+    "categorie": "non vérifiable floue",
+    "traitement": "non crédité : sans base ni source ; crédité au bout favorable",
+    "retenu": 0,
+    "favorable": 0.7,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "F5-4",
+    "libelle": "Associations (3 x 1)",
+    "source": "retailleau/fiche.json fact_check.non_verifiables F5-4",
+    "nature": "économie",
+    "montant_candidat": 3.0,
+    "categorie": "non vérifiable précise",
+    "traitement": "crédité au montant du candidat : scénario 3 du rapport IGF-IGÉSR cité",
+    "retenu": 3.0,
+    "favorable": 3.0,
+    "defavorable": 3.0,
+    "milieu": 3.0,
+    "fragile": false
+   },
+   {
+    "id": "F6-1",
+    "libelle": "Retraites : mesures d'âge (63 ans, taux plein à 65 ans)",
+    "source": "retailleau/fiche.json fact_check.non_verifiables F6-1 ; incoherences",
+    "nature": "économie",
+    "montant_candidat": "12 ou 9",
+    "categorie": "non vérifiable précise",
+    "traitement": "deux chiffres du candidat (12 dans le livret, « près de 9 » sur la page de la mesure) : le moins favorable, 9, est retenu ; 12 au bout favorable",
+    "retenu": 9,
+    "favorable": 12,
+    "defavorable": 9,
+    "milieu": 9,
+    "fragile": false
+   },
+   {
+    "id": "F6-6",
+    "libelle": "Régimes spéciaux",
+    "source": "retailleau/fiche.json fact_check.non_verifiables F6-6",
+    "nature": "économie",
+    "montant_candidat": 3.0,
+    "categorie": "non vérifiable précise",
+    "traitement": "crédité au montant du candidat : levier précis (régimes spéciaux), effet progressif",
+    "retenu": 3.0,
+    "favorable": 3.0,
+    "defavorable": 3.0,
+    "milieu": 3.0,
+    "fragile": false
+   },
+   {
+    "id": "F6-7",
+    "libelle": "Retraites : fraude, indus, gestion",
+    "source": "retailleau/fiche.json fact_check.non_verifiables F6-7",
+    "nature": "économie",
+    "montant_candidat": 2.0,
+    "categorie": "non vérifiable floue",
+    "traitement": "non crédité : fraude, indus, gestion : sans source ni levier ; crédité au bout favorable",
+    "retenu": 0,
+    "favorable": 2.0,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "F8-2",
+    "libelle": "Compte social unique (plafond 70 % du SMIC)",
+    "source": "retailleau/fiche.json fact_check.non_verifiables F8-2",
+    "nature": "économie",
+    "montant_candidat": 10.0,
+    "categorie": "non vérifiable précise",
+    "traitement": "crédité au montant du candidat : paramètre publié (plafond de 70 % du SMIC net)",
+    "retenu": 10.0,
+    "favorable": 10.0,
+    "defavorable": 10.0,
+    "milieu": 10.0,
+    "fragile": false
+   },
+   {
+    "id": "F8-1b",
+    "libelle": "Chômage : ruptures conventionnelles",
+    "source": "retailleau/fiche.json fact_check.non_verifiables F8-1b",
+    "nature": "économie",
+    "montant_candidat": 7.5,
+    "categorie": "non vérifiable précise",
+    "traitement": "crédité au montant du candidat : paramètres publiés (6 mois, plafond) ; méthode du candidat erronée selon la fiche, écart non chiffrable",
+    "retenu": 7.5,
+    "favorable": 7.5,
+    "defavorable": 7.5,
+    "milieu": 7.5,
+    "fragile": false
+   },
+   {
+    "id": "F8-1c",
+    "libelle": "Chômage : fin de l'alternance emploi-chômage",
+    "source": "retailleau/fiche.json fact_check.non_verifiables F8-1c",
+    "nature": "économie",
+    "montant_candidat": 1.5,
+    "categorie": "non vérifiable précise",
+    "traitement": "crédité au montant du candidat : paramètres publiés (rechargement 9 ou 12 mois)",
+    "retenu": 1.5,
+    "favorable": 1.5,
+    "defavorable": 1.5,
+    "milieu": 1.5,
+    "fragile": false
+   },
+   {
+    "id": "F8-5",
+    "libelle": "Revenu d'incitation à l'activité",
+    "source": "retailleau/fiche.json fact_check.non_verifiables F8-5",
+    "nature": "économie",
+    "montant_candidat": 2.0,
+    "categorie": "non vérifiable précise",
+    "traitement": "crédité au montant du candidat : paramètres publiés (300 €, -30 % du salaire)",
+    "retenu": 2.0,
+    "favorable": 2.0,
+    "defavorable": 2.0,
+    "milieu": 2.0,
+    "fragile": false
+   },
+   {
+    "id": "F9",
+    "libelle": "Immigration hors référendum (6 lignes)",
+    "source": "retailleau/fiche.json fact_check.non_verifiables F9 ; incoherences",
+    "nature": "économie",
+    "montant_candidat": 5.5,
+    "categorie": "non vérifiable précise",
+    "traitement": "chiffres de l'OID crédités ; hébergement OQTF ramené de 0,5 à 0,19, chiffre de la propre source du candidat (incohérence relevée)",
+    "retenu": 5.19,
+    "favorable": 5.5,
+    "defavorable": 5.19,
+    "milieu": 5.19,
+    "fragile": false
+   },
+   {
+    "id": "F10-1",
+    "libelle": "Fraude aux prestations (2,7 moins l'ajustement de 0,3 du tableau de la fiche 10)",
+    "source": "retailleau/fiche.json fact_check.non_verifiables F10-1 ; notes_lecture fiche 10",
+    "nature": "économie",
+    "montant_candidat": 2.4,
+    "categorie": "non vérifiable floue",
+    "traitement": "taux de recouvrement supposé, sans instrument : non crédité ; 2,4 au bout favorable",
+    "retenu": 0,
+    "favorable": 2.4,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "F11",
+    "libelle": "Coûts de gestion de la Sécurité sociale",
+    "source": "retailleau/fiche.json fact_check.non_verifiables F11",
+    "nature": "économie",
+    "montant_candidat": 4.0,
+    "categorie": "non vérifiable floue",
+    "traitement": "non crédité : coûts de gestion : objectif sans levier ; crédité au bout favorable",
+    "retenu": 0,
+    "favorable": 4.0,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "F12",
+    "libelle": "Collectivités (fonctionnement hors personnel)",
+    "source": "retailleau/fiche.json fact_check.non_verifiables F12",
+    "nature": "économie",
+    "montant_candidat": 10.0,
+    "categorie": "non vérifiable floue",
+    "traitement": "non crédité : « objectif sans levier détaillé » (fiche) ; crédité au bout favorable",
+    "retenu": 0,
+    "favorable": 10.0,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "F8-arr",
+    "libelle": "Ajustement d'arrondi chômage (lignes 14,1, total du candidat 14)",
+    "source": "retailleau/fiche.json notes_lecture fiche 8",
+    "nature": "ajustement",
+    "montant_candidat": -0.1,
+    "categorie": "ajustement",
+    "traitement": "le candidat retient 14 dans son total",
+    "retenu": -0.1,
+    "favorable": -0.1,
+    "defavorable": -0.1,
+    "milieu": -0.1,
+    "fragile": false
+   },
+   {
+    "id": "F6-2",
+    "libelle": "Produits financiers des réserves",
+    "source": "retailleau/fiche.json fact_check.a_risque F6-2",
+    "nature": "économie",
+    "montant_candidat": 7.5,
+    "categorie": "à risque",
+    "traitement": "à risque selon la fiche (rendement de 4,2 % sur des réserves déjà placées : seuls les revenus distribués nouveaux a...) : exclu de la lettre, compté au montant du candidat avec fragiles",
+    "retenu": 7.5,
+    "favorable": 7.5,
+    "defavorable": 7.5,
+    "milieu": 7.5,
+    "fragile": true
+   },
+   {
+    "id": "F6-3",
+    "libelle": "Alignement sur l'Agirc-Arrco",
+    "source": "retailleau/fiche.json fact_check.a_risque F6-3",
+    "nature": "économie",
+    "montant_candidat": 7.2,
+    "categorie": "à risque",
+    "traitement": "à risque selon la fiche (régime géré par les partenaires sociaux, mécanisme non détaillé...) : exclu de la lettre, compté au montant du candidat avec fragiles",
+    "retenu": 7.2,
+    "favorable": 7.2,
+    "defavorable": 7.2,
+    "milieu": 7.2,
+    "fragile": true
+   },
+   {
+    "id": "F6-4",
+    "libelle": "Cotisation dédiée de 1 %",
+    "source": "retailleau/fiche.json fact_check.a_risque F6-4",
+    "nature": "économie",
+    "montant_candidat": 6.0,
+    "categorie": "à risque",
+    "traitement": "à risque selon la fiche (prélèvement nouveau de 1 % sur les salaires versé sur des comptes individuels : recette pu...) : exclu de la lettre, compté au montant du candidat avec fragiles",
+    "retenu": 6.0,
+    "favorable": 6.0,
+    "defavorable": 6.0,
+    "milieu": 6.0,
+    "fragile": true
+   },
+   {
+    "id": "F9-ref",
+    "libelle": "Immigration conditionnée au référendum",
+    "source": "retailleau/fiche.json fact_check.a_risque F9-ref",
+    "nature": "économie",
+    "montant_candidat": 4.5,
+    "categorie": "à risque",
+    "traitement": "à risque selon la fiche (5 ans de séjour (3,6) et asile (0,9)...) : exclu de la lettre, compté au montant du candidat avec fragiles",
+    "retenu": 4.5,
+    "favorable": 4.5,
+    "defavorable": 4.5,
+    "milieu": 4.5,
+    "fragile": true
+   },
+   {
+    "id": "R-rendus",
+    "libelle": "Baisses rendues hors C3S et CVAE (cotisations salariales 15, familles 3, MaPrimeRénov' et CEE 3, cotisations patronales 15, autres impôts de production 5,4)",
+    "source": "retailleau/fiche.json totaux.rendus_detail",
+    "nature": "coût",
+    "montant_candidat": 41.4,
+    "categorie": "enveloppe",
+    "traitement": "baisses décidées : coût certain",
+    "retenu": -41.4,
+    "favorable": -41.4,
+    "defavorable": -41.4,
+    "milieu": -41.4,
+    "fragile": false
+   },
+   {
+    "id": "R-seuil0",
+    "libelle": "Seuil « zéro cotisation » (dit autofinancé)",
+    "source": "retailleau/fiche.json totaux.autofinances ; notes_lecture 03.02 et livret Travail",
+    "nature": "coût",
+    "montant_candidat": 10,
+    "categorie": "autofinancement non crédité",
+    "traitement": "la neutralité repose sur 16 heures travaillées en plus (effet de comportement) : non créditée ; coût statique sur les heures déjà faites, 4,3 (chiffre du candidat) ; 0 au bout favorable (lecture de la fiche)",
+    "retenu": -4.3,
+    "favorable": 0,
+    "defavorable": -4.3,
+    "milieu": -4.3,
+    "fragile": false
+   },
+   {
+    "id": "R-CEE",
+    "libelle": "Fin des CEE (dite autofinancée)",
+    "source": "retailleau/fiche.json totaux.autofinances ; notes_lecture 08.07",
+    "nature": "neutre",
+    "montant_candidat": 4,
+    "categorie": "neutre",
+    "traitement": "« coût budgétaire nul » : les CEE ne passent pas par le budget",
+    "retenu": 0,
+    "favorable": 0,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "R-RF",
+    "libelle": "Revenu familial à budget constant (41 supprimés, 40,3 de coût, bonus du 3e enfant, gestion 0,6 à 0,8)",
+    "source": "retailleau/fiche.json totaux.hors_totaux_budget_constant ; incoherences",
+    "nature": "coût",
+    "montant_candidat": null,
+    "categorie": "chiffrage du candidat hors total",
+    "traitement": "bonus du 3e enfant : 3 (note du livret) ou 1,5 (texte) : le moins favorable, 3, est retenu ; gestion au milieu de la fourchette du candidat (0,7)",
+    "retenu": -1.6,
+    "favorable": -0.1,
+    "defavorable": -1.7,
+    "milieu": -1.6,
+    "fragile": false
+   },
+   {
+    "id": "R-hors",
+    "libelle": "Coûts chiffrés hors totaux : IA 9,8 sur 5 ans (1,96/an), Fonds France Production 0,2, éloignements 2,4",
+    "source": "retailleau/fiche.json notes.trous.hors_totaux",
+    "nature": "coût",
+    "montant_candidat": 4.56,
+    "categorie": "chiffrage du candidat hors total",
+    "traitement": "montants du candidat ; IA ramenée à l'année",
+    "retenu": -4.56,
+    "favorable": -4.56,
+    "defavorable": -4.56,
+    "milieu": -4.56,
+    "fragile": false
+   },
+   {
+    "id": "R-9000",
+    "libelle": "9 000 € par logement neuf versés aux communes",
+    "source": "retailleau/fiche.json notes.sensibilite.logement_9000_euros ; notes_lecture 06.02",
+    "nature": "coût",
+    "montant_candidat": null,
+    "categorie": "chiffrage de l'auteur",
+    "traitement": "mesure précise : 270 000 mises en chantier x 9 000 € = 2,4 (hypothèse la plus favorable) ; 450 000 visés = 4,1 ; le retour de TVA invoqué par le candidat est un effet de comportement, non crédité",
+    "retenu": -2.4,
+    "favorable": -2.4,
+    "defavorable": -4.1,
+    "milieu": -2.4,
+    "fragile": false
+   }
+  ],
+  "source": "synthese/grille_finale.json (choix de Nicolas du 15/11/2026, 3 h 45)"
+ },
+ "modifications_relecture_r5": [
+  "arrêts maladie surestimés de 2 (point 20) ; professeurs 1,46 (point 21) ; réserves, Agirc-Arrco et 1 % non crédités au lieu de fragiles (point 9) ; 274 611 mises en chantier (point 47)",
+  "50 600 € par poste étiqueté « calcul de l'auteur, méthode § 2.9 » (point 33)"
+ ],
+ "modifications_r10": [
+  "15/11/2026, v6.7 (A_REPRENDRE n° 90, décision de Nicolas) : la ligne « immigration conditionnée au référendum » (4,5) est séparée ; « cinq ans de séjour » (3,6) est confrontée au repère Institut Montaigne 2022 (1,6 à 2,7), comme la ligne A6 de Lisnard, et reste fragile ; « asile » (0,9) reste à risque."
+ ]
+}

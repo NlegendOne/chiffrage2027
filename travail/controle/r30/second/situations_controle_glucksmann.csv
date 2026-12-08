@@ -1,0 +1,11 @@
+net_mensuel;niveau;brut_avant;brut_apres;hausse_nette_mensuelle;dont_baisse_csg_mensuelle;gain_annuel_calc2;gain_annuel_affiche_par_la_page
+1501.94;paramètres publiés;1897.35;2040.65;197.64;84.21;1714.23;1676.77
+1600;paramètres publiés;2021.23;2040.65;99.58;84.21;833.35;1082.4
+1650;paramètres publiés;2084.39;2084.39;86.01;86.01;692.49;1009.32
+2000;paramètres publiés;2526.54;2526.54;104.26;104.26;568.87;1108.87
+2500;paramètres publiés;3158.17;3158.17;99.23;99.23;1019.5;1019.5
+3000;paramètres publiés;3789.8;3789.8;84.95;84.95;744.2;744.2
+3999;paramètres publiés;5045.1;5045.1;54.74;54.74;479.57;479.57
+4000;paramètres publiés;5046.34;5046.34;54.71;54.71;479.3;479.3
+4001;lecture de l'auteur (pas de baisse au-delà de 4 000 € net);5047.59;5047.59;0.0;0.0;0.0;
+6000;lecture de l'auteur (pas de baisse au-delà de 4 000 € net);7539.81;7539.81;0.0;0.0;0.0;

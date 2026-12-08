@@ -1,0 +1,1175 @@
+{
+ "candidat": "melenchon",
+ "nom": "Jean-Luc Mélenchon",
+ "parti": "La France insoumise",
+ "etape": "8a",
+ "methode": "METHODE_V6.md",
+ "statut": "candidat déclaré",
+ "date_programme": "budget 2027 de LFI (14/10/2026) et L'Avenir en commun, 5e édition (06/11/2026)",
+ "consulte_le": "2026-11-15",
+ "montants_annonces": {
+  "recettes": [
+   {
+    "id": "R-flat",
+    "mesure": "Suppression de la flat tax",
+    "montant": 9,
+    "source": "M1"
+   },
+   {
+    "id": "R-isf",
+    "mesure": "ISF rétabli et renforcé",
+    "montant": 10,
+    "source": "M1"
+   },
+   {
+    "id": "R-niches",
+    "mesure": "Niches fiscales et sociales",
+    "montant": 22,
+    "source": "M1"
+   },
+   {
+    "id": "R-cvae",
+    "mesure": "CVAE des grandes entreprises",
+    "montant": 3,
+    "source": "M1"
+   },
+   {
+    "id": "R-zucman",
+    "mesure": "Taxe Zucman (> 100 M€)",
+    "montant": 15,
+    "source": "M1"
+   },
+   {
+    "id": "R-succ",
+    "mesure": "Droits de succession (première année)",
+    "montant": 20,
+    "source": "M1"
+   },
+   {
+    "id": "R-is",
+    "mesure": "Impôt sur les sociétés",
+    "montant": 3,
+    "source": "M1"
+   },
+   {
+    "id": "R-multi",
+    "mesure": "Taxe universelle sur les multinationales",
+    "montant": 5,
+    "source": "M1"
+   },
+   {
+    "id": "R-gafam",
+    "mesure": "Taxe GAFAM renforcée",
+    "montant": 3.9,
+    "source": "M1"
+   },
+   {
+    "id": "R-superprofits",
+    "mesure": "Superprofits",
+    "montant": 5,
+    "source": "M1"
+   },
+   {
+    "id": "R-ttf",
+    "mesure": "Taxe sur les transactions financières",
+    "montant": 5,
+    "source": "M1"
+   },
+   {
+    "id": "R-rachats",
+    "mesure": "Rachats d'actions",
+    "montant": 2.5,
+    "source": "M1"
+   },
+   {
+    "id": "R-crypto",
+    "mesure": "Crypto-actifs",
+    "montant": 1,
+    "source": "M1"
+   },
+   {
+    "id": "R-fraude",
+    "mesure": "Fraude fiscale (première année)",
+    "montant": 2,
+    "source": "M1"
+   }
+  ],
+  "depenses": [
+   {
+    "id": "D-indice",
+    "mesure": "Point d'indice +10 %",
+    "montant": 17,
+    "source": "M1"
+   },
+   {
+    "id": "D-prest",
+    "mesure": "Pensions, allocations familiales et APL indexées et +10 %",
+    "montant": 8,
+    "source": "M1"
+   },
+   {
+    "id": "D-urgence",
+    "mesure": "Logement d'urgence et réquisitions",
+    "montant": 3,
+    "source": "M1"
+   },
+   {
+    "id": "D-autonomie",
+    "mesure": "Garantie d'autonomie des jeunes (1 337 € par mois)",
+    "montant": 9.5,
+    "source": "M1"
+   },
+   {
+    "id": "D-ens",
+    "mesure": "10 000 postes d'enseignants",
+    "montant": 0.5,
+    "source": "M1"
+   },
+   {
+    "id": "D-cantine",
+    "mesure": "Cantine gratuite",
+    "montant": 3.6,
+    "source": "M1"
+   },
+   {
+    "id": "D-univ",
+    "mesure": "Université : 250 000 places",
+    "montant": 3.5,
+    "source": "M1"
+   },
+   {
+    "id": "D-hopital",
+    "mesure": "Hôpital (au moins 10 000 soignants)",
+    "montant": 3,
+    "source": "M1"
+   },
+   {
+    "id": "D-vss",
+    "mesure": "Violences sexistes et sexuelles",
+    "montant": 2.6,
+    "source": "M1"
+   },
+   {
+    "id": "D-enfants",
+    "mesure": "Violences faites aux enfants",
+    "montant": 2,
+    "source": "M1"
+   },
+   {
+    "id": "D-indexation",
+    "mesure": "Indexation du budget 2027 (annulation des coupes depuis 2026)",
+    "montant": 7,
+    "source": "M1"
+   },
+   {
+    "id": "D-climat",
+    "mesure": "Adaptation au climat",
+    "montant": 10,
+    "source": "M1"
+   },
+   {
+    "id": "D-retraites",
+    "mesure": "Abrogation de la réforme de 2023",
+    "montant": 9,
+    "source": "M1"
+   },
+   {
+    "id": "D-chomage",
+    "mesure": "Abrogation des réformes de l'assurance chômage",
+    "montant": 3,
+    "source": "M1"
+   }
+  ],
+  "hors_budget": [
+   {
+    "mesure": "Pôle public bancaire",
+    "montant": "100 Md€ par an d'investissements, hors budget",
+    "source": "M1"
+   },
+   {
+    "mesure": "Livret A relevé à 30 000 €",
+    "montant": "30 à 40 Md€ d'épargne, hors budget",
+    "source": "M1"
+   },
+   {
+    "mesure": "Exonérations de cotisations au-dessus de 2 SMIC interrompues",
+    "montant": "75,6 Md€ d'exonérations en 2025, économie non chiffrée",
+    "source": "M1"
+   }
+  ]
+ },
+ "totaux": {
+  "recettes": 106.4,
+  "depenses": 81.7,
+  "reduction_du_deficit": 24.7,
+  "annee_suivante": "« ajustement » de 25 Md€",
+  "croissance": "aucune",
+  "cible": "aucun niveau de déficit ni de dette",
+  "horizon": "2027"
+ },
+ "fact_check": {
+  "confrontes": [
+   {
+    "id": "R-isf",
+    "ligne": "ISF rétabli et renforcé",
+    "montant": 10.0,
+    "ecart_min": 0.0,
+    "ecart_max": 6.5,
+    "verdict": "cohérent (fourchette de 3,5 à 17 Md€)",
+    "repere": "Barème 2027 non publié : deux versions chiffrées du même ISF forment la fourchette, 3,5 Md€ (version LFI de 2022, Institut Montaigne, S177) et 17 Md€ (version NUPES, Institut Montaigne, S178) ; 4,5 Md€ pour un ISF rétabli (Institut Avant-garde, 2026). 10 Md€ y entrent : écart nul, 6,5 à l'autre bout (même règle que pour Villepin).",
+    "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne ; Institut Avant-garde)",
+    "annee_comparaison": "2022 et 2026"
+   },
+   {
+    "id": "R-flat",
+    "ligne": "Suppression de la flat tax",
+    "montant": 9.0,
+    "ecart_min": 0.0,
+    "ecart_max": 5.8,
+    "verdict": "surestimé possible",
+    "repere": "3,2 Md€ avec exit tax (Institut Montaigne, 2024) ; « jusqu'à 9 Md€ » (Institut Avant-garde, 2026). Écart : 0 à 9 - 3,2.",
+    "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne ; Institut Avant-garde)",
+    "annee_comparaison": "2024 et 2026"
+   },
+   {
+    "id": "R-zucman",
+    "ligne": "Taxe Zucman (> 100 M€)",
+    "montant": 15.0,
+    "ecart_min": 0.0,
+    "ecart_max": 0.0,
+    "verdict": "favorable au solde (montant annoncé inférieur au repère)",
+    "repere": "18,26 Md€ de rendement mécanique selon le CAE (Focus n° 124, octobre 2025, p. 15, S343) ; 20 Md€ (G. Zucman, promoteur de la mesure) ; 15 Md€ (PS, promoteur). Le montant du candidat est en dessous des chiffrages statiques ; l'ISF payé s'impute sur la taxe (impôt plancher) : il est gardé (méthode, § 2, règle 7, précision (b)). Après réactions, selon le CAE (Focus n° 124, 2025) : 4,75 Md€, non compté (règle 10). Environ 5 Md€ selon des économistes contradicteurs (tribune, Le Monde, 2025, S118), chiffre après réactions, non compté. Écart : 0.",
+    "origine_comparaison": "chiffrage d'un tiers (CAE, rendement mécanique) ; chiffrage d'un promoteur (G. Zucman)",
+    "annee_comparaison": "2025"
+   },
+   {
+    "id": "R-succ",
+    "ligne": "Droits de succession (première année)",
+    "montant": 20.0,
+    "ecart_min": 1.0,
+    "ecart_max": 11.0,
+    "verdict": "surestimé de 1 à 11 Md€",
+    "repere": "Scénarios de réforme de l'assiette et du barème des transmissions : 9 à 19 Md€ (CAE, 2021, rapportés par l'Institut Avant-garde, S119) ; réforme voisine du NFP au même plafond de 12 M€ : 9 Md€ (Institut Montaigne, 2024). L'ensemble des droits de mutation à titre gratuit rapportait 21,2 Md€ en 2025 (« Voies et moyens » du PLF 2027, tome I).",
+    "origine_comparaison": "chiffrage d'un tiers (CAE ; Institut Montaigne)",
+    "annee_comparaison": "2021 et 2024"
+   },
+   {
+    "id": "D-indice",
+    "ligne": "Point d'indice +10 %",
+    "montant": 17.0,
+    "ecart_min": 3.0,
+    "ecart_max": 7.0,
+    "verdict": "sous-estimé de 3 à 7 Md€",
+    "repere": "Point d'indice +10 % : 20 Md€, environ 2 Md€ par point (Institut Montaigne, 2024) ; 24 Md€, 2,4 Md€ brut par point (Bercy, chiffre transmis aux syndicats, Acteurs publics, 09/11/2026, S291). Repère commun de la méthode (§ 2, règle 11) : coût brut ; le chiffre net de l'impôt sur le revenu (1,5 Md€ par point) n'est pas retenu. Le programme compense aussi la hausse aux collectivités.",
+    "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne) et donnée officielle (Bercy)",
+    "annee_comparaison": "2024 et 2026"
+   },
+   {
+    "id": "D-autonomie",
+    "ligne": "Garantie d'autonomie des jeunes (1 337 € par mois)",
+    "montant": 9.5,
+    "ecart_min": 2.8,
+    "ecart_max": 2.8,
+    "verdict": "sous-estimé",
+    "repere": "Garantie des jeunes au seuil de pauvreté : 12,3 Md€ par an en 2025 (Institut Montaigne, 2024), chiffrage appuyé sur celui de 2022, fait pour un seuil de 1 063 € par mois ; le candidat vise 1 337 € : à ce seuil le coût serait plus élevé, non chiffré. L'Avenir en commun l'étend à « chaque personne » : l'extension n'est pas chiffrée (voir les trous).",
+    "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne)",
+    "annee_comparaison": "2024"
+   },
+   {
+    "id": "D-retraites",
+    "ligne": "Abrogation de la réforme de 2023",
+    "montant": 9.0,
+    "ecart_min": 0.0,
+    "ecart_max": 1.3,
+    "verdict": "sous-estimé possible",
+    "repere": "8,2 Md€ à horizon 2027 (Institut Montaigne, 2024) ; la réforme devait rapporter 10,3 Md€ en 2027 selon l'objectif du gouvernement (iFRAP, 2024). Écart : 0 à 10,3 - 9. La v5 notait « cohérent ».",
+    "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne) ; objectif du gouvernement pour sa propre réforme, soit un chiffrage de promoteur (réponse au n° 51, à appliquer avec le n° 40)",
+    "annee_comparaison": "2024 et 2023"
+   },
+   {
+    "id": "D-univ",
+    "ligne": "Université : 250 000 places",
+    "montant": 3.5,
+    "ecart_min": 0.0,
+    "ecart_max": 0.0,
+    "verdict": "cohérent",
+    "repere": "250 000 places x 13 300 € par étudiant du supérieur (2024) = 3,3 Md€ ; 14 000 € par place annoncés. Le coût annoncé est supérieur au repère.",
+    "origine_comparaison": "calcul de l'auteur à partir d'une donnée officielle (Insee, compte de l'éducation)",
+    "annee_comparaison": "2024"
+   },
+   {
+    "id": "D-prest",
+    "ligne": "Pensions, allocations familiales et APL indexées et +10 %",
+    "montant": 8.0,
+    "ecart_min": 32.0,
+    "ecart_max": 32.0,
+    "verdict": "sous-estimé d'au moins 32 Md€",
+    "repere": "Le document LFI (octobre 2026) annonce pensions, allocations familiales et APL « rehaussées de 10 % » pour 8 Md€. Deux chiffres du candidat pour une même mesure : le moins favorable au solde (méthode § 2.7). 10 % des quelque 400 Md€ de dépenses de retraite de 2024 (iFRAP, S139) font 40 Md€, allocations familiales et APL en plus (calcul de l'auteur) ; l'imprécision du candidat ne le protège pas.",
+    "origine_comparaison": "calcul de l'auteur à partir d'une donnée de l'iFRAP (S139)",
+    "annee_comparaison": "2024"
+   },
+   {
+    "id": "D-chomage",
+    "ligne": "Abrogation des réformes de l'assurance chômage",
+    "montant": 3.0,
+    "ecart_min": 3.46,
+    "ecart_max": 3.76,
+    "verdict": "sous-estimé de 3,46 à 3,76 Md€",
+    "repere": "Unédic : 2,26 Md€ par an d'économies pour la réforme 2019-2021 (évaluation ex ante, S252 et S303) et 4,2 à 4,5 Md€ par an en régime de croisière pour la modulation selon la conjoncture de 2023 (S251) ; leur abrogation coûte donc 6,46 à 6,76 Md€ (calcul de l'auteur). Même repère que pour la même mesure chez Tondelier (remarque de méthode n° 7). 3 Md€ annoncés : sous la fourchette.",
+    "origine_comparaison": "donnée officielle (Unédic)",
+    "annee_comparaison": "2021 et 2023"
+   },
+   {
+    "id": "R-gafam",
+    "ligne": "Taxe numérique portée à 15 % (annonce orale, connue par la presse)",
+    "montant": 3.9,
+    "ecart_min": 0.37,
+    "ecart_max": 0.76,
+    "verdict": "surestimé",
+    "repere": "Taxe sur les services numériques portée de 3 % à 15 % (annonce orale, rapportée par LCP et par l'AFP le 14/10/2026) : rendement actuel de 0,785 à 0,882 Md€, soit 3,14 à 3,53 Md€ de plus à 15 % (calcul de l'auteur, mêmes bases que pour le programme de Marine Tondelier). Le candidat annonce 3,9 Md€.",
+    "origine_comparaison": "calcul de l'auteur à partir du rendement de la taxe",
+    "annee_comparaison": "2026",
+    "ajout": "mise à jour de novembre 2026"
+   },
+   {
+    "id": "D-ens",
+    "ligne": "10 000 postes d'enseignants",
+    "montant": 0.5,
+    "ecart_min": 0.097,
+    "ecart_max": 0.097,
+    "verdict": "sous-estimé (écart de 19 %)",
+    "repere": "10 000 postes x 59 700 € par poste (calcul de l'auteur, méthode § 2.9 : rémunération des salariés des administrations publiques en 2025, cotisations employeur comprises, divisée par leur emploi en équivalent temps plein, Insee, comptes nationaux ; même coût par poste pour tous les candidats) = 0,597 Md€.",
+    "origine_comparaison": "calcul de l'auteur à partir de données officielles (Insee)",
+    "annee_comparaison": "2025",
+    "modification": "mise à jour du 27/11/2026"
+   },
+   {
+    "id": "D-cantine",
+    "ligne": "Cantine gratuite",
+    "montant": 3.6,
+    "ecart_min": 0.26,
+    "ecart_max": 1.05,
+    "verdict": "sous-estimé de 0,26 à 1,05 Md€",
+    "repere": "L'Institut Montaigne chiffrait en 2022 la cantine gratuite à 3,86 Md€ par an pour l'enseignement public, 4,65 avec le privé sous contrat, dans son chiffrage de la gratuité réelle de l'éducation publique (7,17 Md€, 8,67 avec le privé). Le candidat compte 3,6 Md€ pour la cantine. Le reste de la gratuité que vise son programme (L'Avenir en commun, partie 4, chapitre 2 : transport, activités périscolaires, manuels, fournitures) est compté à part, comme une mesure qu'il ne chiffre pas, au chiffrage de 2024 du même institut pour la mesure entière (11,8 Md€ pour le public, 14,3 avec le privé sous contrat), cantine déduite : 7,94 Md€ (9,65).",
+    "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne)",
+    "annee_comparaison": "2022",
+    "modification": "mise à jour du 27/11/2026"
+   },
+   {
+    "id": "M-renov",
+    "ligne": "700 000 rénovations par an (passoires F et G)",
+    "montant": 5.7,
+    "ecart_min": 15.33,
+    "ecart_max": 17.74,
+    "verdict": "sous-estimé d'au moins 15,3 Md€",
+    "repere": "Plan d'investissement « BTP et logement » (24/09/2026) : « plus de 700 000 isolations de qualité de logements par an », dont 150 000 logements publics, pour « rénover l'ensemble des passoires thermiques sur la durée du quinquennat » ; coût pour l'État : isolation des logements 5,3 Md€ par an et rénovation des logements sociaux 0,4, soit 5,7 (le reste à charge va à des prêts du pôle public bancaire). Repère : (700 000 - 120 306 rénovations d'ampleur aidées en 2025) x 36 271 €, aide moyenne de l'Anah en 2024 (S301) = 21,03 Md€ ; 23,44 avec l'aide de 2025, 40 429 € (S257) ; même calcul que chez Marine Tondelier (calcul de l'auteur).",
+    "origine_comparaison": "calcul de l'auteur à partir de données officielles (Anah, S301 et S257)",
+    "annee_comparaison": "2024",
+    "modification": "06/12/2026, R83 : ligne confrontée (même mesure, isolation et logements sociaux)"
+   },
+   {
+    "id": "M-chauffage",
+    "ligne": "Sortie des chaudières : 400 000 au fioul et 350 000 au gaz remplacées par an",
+    "montant": 1.0,
+    "ecart_min": 1.038,
+    "ecart_max": 1.038,
+    "verdict": "sous-estimé d'au moins 1,0 Md€",
+    "repere": "Plan d'investissement « BTP et logement » (24/09/2026), p. 12-13 : remplacement de 400 000 chaudières au fioul et de 350 000 chaudières à gaz par an ; coût pour l'État : 1 Md€ par an. Repère : (750 000 - 187 425 gestes aidés en 2025) x 3 622 €, aide moyenne par geste de l'Anah (chiffres clés 2024) = 2,038 Md€ ; même calcul que chez Marine Tondelier (calcul de l'auteur).",
+    "origine_comparaison": "calcul de l'auteur à partir de données officielles (Anah)",
+    "annee_comparaison": "2024",
+    "modification": "06/12/2026, R89 : même lecture que chez Marine Tondelier (choix de l'auteur du 06/12/2026)"
+   },
+   {
+    "id": "M-location",
+    "ligne": "Service public de la location abordable : 1,4 million de voitures électriques louées d'ici 2032",
+    "montant": 0.3,
+    "ecart_min": 0.0,
+    "ecart_max": 0.19,
+    "verdict": "sous-estimé possible (montant dans la fourchette des repères)",
+    "repere": "Plan d'investissement « Automobile » (10/10/2026), p. 15 : parc public de 1,4 million de véhicules loués d'ici 2032 (« 1 million de véhicules commandés sur 3 ans », puis 200 000 par an), « opéré en lien avec des régies coopératives locales », « en s'appuyant sur les travaux » de Transport et Environnement ; coût pour l'État : 300 M€ par an. L'étude de T&E (briefing du 30/06/2026, rapport de Bernard Jullien) ne chiffre pas ce scénario ; sa mesure combine le scénario 4 (un million de voitures en trois ans : 9,5 Md€ de subvention de 2027 à 2030, aucune en 2032) et le scénario 5 (régies coopératives locales : 350 M€ par an, chiffre de la proposition de loi n° 3375). Repère en 2032 : 0 à 0,49 Md€ (0,35 rapporté à 1,4 million de véhicules ; calcul de l'auteur). Le montant du candidat est dans la fourchette. Autre lecture : le scénario 5 seul, 0,48 Md€ rapporté au parc maximal de T&E.",
+    "origine_comparaison": "chiffrages d'un promoteur (T&E, scénarios 4 et 5 ; proposition de loi n° 3375), rapportés au parc par l'auteur",
+    "annee_comparaison": "2026",
+    "modification": "06/12/2026, R89 : même lecture que chez Marine Tondelier (choix de l'auteur du 06/12/2026) ; 06/12/2026, R92 : fourchette des deux scénarios de T&E (choix de l'auteur du 06/12/2026)"
+   }
+  ],
+  "a_risque": [],
+  "non_verifiables": [
+   {
+    "id": "R-niches",
+    "ligne": "Niches fiscales et sociales",
+    "montant": 22.0,
+    "raison": "Niches à « passer au crible », sans liste (L'Avenir en commun) ; la presse cite le pacte Dutreil et le CIR, qui pèsent ensemble 13,3 Md€ s'ils sont supprimés en entier (Cour des comptes 2025 ; PLF 2026). La v5 confrontait ces 13,3 comme « part vérifiable ».",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "R-cvae",
+    "ligne": "CVAE des grandes entreprises",
+    "montant": 3.0,
+    "raison": "Nouvel impôt progressif selon le chiffre d'affaires et l'empreinte écologique : paramètres non publiés.",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "R-is",
+    "ligne": "Impôt sur les sociétés",
+    "montant": 3.0,
+    "raison": "Barème progressif de l'IS non publié.",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "R-multi",
+    "ligne": "Taxe universelle sur les multinationales",
+    "montant": 5.0,
+    "raison": "Impôt universel : paramètres non publiés.",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "R-superprofits",
+    "ligne": "Superprofits",
+    "montant": 5.0,
+    "raison": "Seuil de déclenchement non publié ; la contribution européenne de 2022 n'a rapporté que 69 M€ en France (IPP) : autre mesure, non retenue comme repère.",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "R-rachats",
+    "ligne": "Rachats d'actions",
+    "montant": 2.5,
+    "raison": "Taux et assiette non publiés.",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "R-crypto",
+    "ligne": "Crypto-actifs",
+    "montant": 1.0,
+    "raison": "Paramètres non publiés.",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "R-fraude",
+    "ligne": "Fraude fiscale (première année)",
+    "montant": 2.0,
+    "raison": "Aucun repère ; le ratio de l'Institut Montaigne sur la fraude n'est plus un repère (décision de l'étape 4, A_REPRENDRE n° 17).",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "D-urgence",
+    "ligne": "Logement d'urgence et réquisitions",
+    "montant": 3.0,
+    "raison": "Enveloppe fixée par le candidat : le montant est un choix, pas une estimation.",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "D-hopital",
+    "ligne": "Hôpital (au moins 10 000 soignants)",
+    "montant": 3.0,
+    "raison": "Enveloppe ; les 10 000 soignants pèsent ~0,5 Md€ au coût moyen d'un poste (calcul de l'auteur), dans l'enveloppe.",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "D-vss",
+    "ligne": "Violences sexistes et sexuelles",
+    "montant": 2.6,
+    "raison": "Enveloppe.",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "D-enfants",
+    "ligne": "Violences faites aux enfants",
+    "montant": 2.0,
+    "raison": "Enveloppe.",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "D-indexation",
+    "ligne": "Indexation du budget 2027 (annulation des coupes depuis 2026)",
+    "montant": 7.0,
+    "raison": "Enveloppe (annulation des coupes depuis 2026).",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "D-climat",
+    "ligne": "Planification écologique : plans d'investissement de l'État (logement et bâtiment hors rénovation des 700 000 logements et chauffage, automobile hors location abordable, textile)",
+    "montant": 6.7,
+    "raison": "Montants annuels de l'État de ses plans d'investissement (BTP et logement 12,06 Md€, somme des lignes de son tableau, moins les rénovations, 5,7, et le chauffage, 1,0 ; automobile 1,4 moins la location abordable, 0,3 ; textile 0,24) ; jusqu'au 06/12/2026, enveloppe de 10 Md€ de son document budgétaire, puis 7,94.",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "R-ttf",
+    "montant": 5.0,
+    "raison": "« En augmentant les taxes sur les transactions financières (5 milliards d'euros) » (document de LFI, S83) : ni taux ni assiette publiés. L'Institut Montaigne (législatives 2024, programme du Nouveau Front populaire) chiffre une taxation renforcée à 9,3 Md€ de recettes supplémentaires, pour un taux de 0,5 % étendu aux transactions de la journée, d'après une étude de 2023 qu'il juge « peu fiable » (application mondiale uniforme supposée) : autre périmètre, borne haute seulement. Le repère de 3 Md€ cité jusqu'au 29/11/2026 ne figure pas dans cette publication.",
+    "origine_comparaison": "aucun chiffre de comparaison sur le même périmètre",
+    "annee_comparaison": null
+   }
+  ],
+  "changements_par_rapport_a_la_v5": [
+   "Abrogation de 2023 : « cohérent » devient « sous-estimé possible » (écart 0 à 1,3, règle des étapes 1 à 7 ; voir le n° 13)",
+   "Niches : la « part vérifiable » de 13,3 Md€ n'est plus confrontée (liste non publiée)",
+   "Ajoutés : 10 000 enseignants (Cour des comptes) et 250 000 places à l'université (Insee), même règle de proportion que pour les autres candidats",
+   "Taxe Zucman : borne basse du CAE (4,75) au lieu d'« environ 5 » (n° 5)"
+  ]
+ },
+ "incoherences": [
+  "Garantie d'autonomie : « chaque personne » dans L'Avenir en commun, « des jeunes » dans le chiffrage de 2027 (9,5 Md€).",
+  "Hausse de 10 % des « pensions, allocations familiales et APL » pour 8 Md€ : le programme ne cite que les APL ; appliquée à toutes les pensions, elle coûterait environ 40 Md€.",
+  "Taxe Zucman et ISF comptés séparément (25 Md€) alors que l'ISF payé s'impute sur la taxe Zucman.",
+  "Successions : 20 Md€ la première année, alors que l'ensemble des droits de mutation à titre gratuit rapportait 21,2 Md€ en 2025.",
+  "Retraite à 60 ans, SMIC à 1 700 € « immédiatement » et 100 % Sécu absents du budget 2027."
+ ],
+ "mesures_sans_montant": [
+  "SMIC à 1 700 € net",
+  "retraite à 60 ans pour 40 annuités",
+  "pensions d'une carrière complète au SMIC",
+  "minimum vieillesse au seuil de pauvreté",
+  "trimestres RSA",
+  "suppression de la décote",
+  "100 % Sécu",
+  "fin des franchises",
+  "arrêt maladie à 100 %, fin des jours de carence",
+  "garantie d'emploi",
+  "garantie d'autonomie pour tous",
+  "première tranche gratuite d'énergie et d'eau",
+  "blocage du carburant à 1,70 €",
+  "700 000 rénovations par an",
+  "IR à 14 tranches",
+  "fin du quotient conjugal et crédit d'impôt par enfant",
+  "TVA grand luxe",
+  "exonération des héritages sous 150 000 €"
+ ],
+ "parametres_menages": [
+  "SMIC à 1 700 € net par mois",
+  "APL +10 % ; pensions et allocations familiales +10 % (périmètre ambigu)",
+  "garantie d'autonomie de 1 337 € par mois",
+  "retraite à 60 ans pour 40 annuités",
+  "cantine gratuite",
+  "héritages sous 150 000 € exonérés ; héritage maximal de 12 M€",
+  "fin du quotient conjugal ; crédit d'impôt par enfant (montant non publié)"
+ ],
+ "notes": {
+  "exactitude": {
+   "lignes_confrontees": 10,
+   "montant_confronte": 98.5,
+   "base_couverture": "188,1 Md€ (recettes + dépenses)",
+   "couverture": 0.524,
+   "ecart_milieu": 33.481,
+   "taux_erreur": 0.3399,
+   "seuil_atteint": true,
+   "valeur_par_defaut": false,
+   "note": 10.3
+  },
+  "transparence": {
+   "criteres": [
+    {
+     "valeur": 1,
+     "critere": "Plan chiffré publié en ligne",
+     "justification": "PDF « Comment nous allons remettre de l'ordre dans les comptes publics » (octobre 2026)"
+    },
+    {
+     "valeur": 1,
+     "critere": "Total en euros",
+     "justification": "106,4 Md€ de recettes, 81,7 Md€ de dépenses, 24,7 Md€ de réduction du déficit"
+    },
+    {
+     "valeur": 1,
+     "critere": "Total détaillé à plus de moitié",
+     "justification": "Les 28 lignes refont exactement les deux totaux (calcul de l'auteur)"
+    },
+    {
+     "valeur": 1,
+     "critere": "Horizon précisé",
+     "justification": "Année 2027"
+    },
+    {
+     "valeur": 0,
+     "critere": "Hypothèse de croissance publiée",
+     "justification": "Aucune"
+    },
+    {
+     "valeur": 0,
+     "critere": "Sources ou méthode indiquées",
+     "justification": "Sources citées sur le contexte (Insee, Commission européenne, CPO, FMI, rapports), aucune rattachée aux montants ; pas de méthode par ligne"
+    },
+    {
+     "valeur": 0,
+     "critere": "Cible chiffrée de solde ou de déficit",
+     "justification": "Réduction du déficit de 24,7 Md€ en 2027, que le document appelle « un ajustement de 25 milliards d'euros l'année prochaine » ; stabilisation de la dette « en un quinquennat » ; aucun niveau de déficit ni de dette. Même traitement que Ruffin (effort en points de PIB) et Lisnard (montant affecté au désendettement) : non"
+    }
+   ],
+   "note": 57.1
+  },
+  "trous": {
+   "reference": "budget 2027 : 106,4 Md€ de recettes et 81,7 Md€ de dépenses",
+   "non_rattache": [
+    0.0,
+    0.0
+   ],
+   "sans_chiffrage": [
+    {
+     "mesure": "SMIC à 1 700 € net « immédiatement »",
+     "cout": [
+      17.4,
+      19.8
+     ],
+     "calcul": "Institut Montaigne (2024) : 19 Md€ pour une hausse de 14,4 %, ramenés à la hausse nécessaire : +15,0 % depuis 1 477,93 € (mai 2026) donne 19,8 ; +13,2 % depuis 1 502 € (décembre 2026) donne 17,4 (calcul de l'auteur, proportionnel, même règle que Ruffin ; A_REPRENDRE n° 4)",
+     "origine_comparaison": "calcul de l'auteur à partir d'un chiffrage d'un tiers (Institut Montaigne)",
+     "annee_comparaison": "2024"
+    },
+    {
+     "mesure": "Retraite à 60 ans à taux plein pour 40 annuités, pensions d'une carrière complète au SMIC, trimestres RSA, minimum vieillesse au seuil de pauvreté",
+     "cout": [
+      50.0,
+      50.0
+     ],
+     "calcul": "Institut Montaigne (programme du NFP, 2024) : 58 Md€ au total, dont l'abrogation de la réforme de 2023 (8,2), déjà chiffrée par le candidat ; reste 60 ans 27 + minimum contributif 13,9 + trimestres RSA 8,4 + minimum vieillesse 0,7 = 50,0. Les quatre mesures figurent dans L'Avenir en commun 2027 (A_REPRENDRE n° 3)",
+     "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne) ; addition par l'auteur de composantes publiées par l'Institut (voir le n° 53)",
+     "annee_comparaison": "2024"
+    },
+    {
+     "mesure": "« 100 % Sécu » : soins prescrits remboursés à 100 %, complémentaires intégrées",
+     "cout": [
+      18.8,
+      22.5
+     ],
+     "calcul": "HCAAM, « Quatre scénarios polaires d'évolution de l'articulation entre Sécurité sociale et Assurance maladie complémentaire », janvier 2022, scénario 3, données de 2017 (lu sur le document le 29/11/2026) : 18,8 Md€ de coût pour l'assurance maladie obligatoire, comportements inchangés (p. 75) ; 22,5 Md€ de dépenses prises en charge par les finances publiques, pertes de recettes comprises (p. 79 et 80) ; la fin des franchises et participations forfaitaires en ville y est comprise (1,4 Md€ en 2017)",
+     "origine_comparaison": "chiffrage d'un tiers (HCAAM), lu sur le document",
+     "annee_comparaison": "2022"
+    }
+   ],
+   "non_chiffres_comptes_zero": "garantie d'autonomie étendue à « chaque personne » (au-delà des jeunes), minima sociaux relevés, indexation des salaires publics sur l'inflation, suppression de la décote, arrêt maladie à 100 % et fin des jours de carence, garantie d'emploi, première tranche gratuite d'énergie et d'eau, crédit d'impôt par enfant (avec la fin du quotient conjugal), 700 000 rénovations par an, classes de 19 élèves, blocage du carburant à 1,70 € : aucun repère trouvé, comptés zéro",
+   "trou_bas": 86.2,
+   "trou_haut": 92.2,
+   "note": 0.0
+  },
+  "globale": 24.1,
+  "bande": "D",
+  "sensibilite": {
+   "fourchette_ecart_nul_n13": {
+    "note": "montant situé dans la fourchette des repères : écart nul (texte de la méthode, A_REPRENDRE n° 13) pour la flat tax, la taxe Zucman et l'abrogation de 2023",
+    "taux": 0.2518,
+    "E": 24.6,
+    "G": 29.9
+   },
+   "niches_part_verifiable_v5": {
+    "note": "13,3 Md€ de niches (CIR et Dutreil) confrontés, écart nul, comme la v5",
+    "taux": 0.2995,
+    "E": 16.1,
+    "G": 26.4
+   },
+   "cible_comptee": {
+    "note": "réduction du déficit de 24,7 Md€ comptée comme cible",
+    "T": 71.4,
+    "G": 29.1
+   },
+   "trous_minimaux": {
+    "note": "retraite à 60 ans seule (27) et 100 % Sécu non comptée",
+    "trou": [
+     44.4,
+     46.8
+    ],
+    "C": 37.1,
+    "G": 33.4
+   },
+   "pensions_lecture_litterale": {
+    "note": "+10 % sur toutes les pensions : environ 32 Md€ de plus que les 8 annoncés ; trous toujours supérieurs à 72,5 Md€",
+    "C": 0.0
+   }
+  }
+ },
+ "corrections_pour_autres_etapes": [
+  "Valeur par défaut (étape 9) : ajouter le taux calculé ici à la moyenne (n° 18).",
+  "Jeu de données (étape 9) : solde vérifié à recalculer ; abrogation de 2023 « sous-estimé possible » ; niches sans « part vérifiable » ; hors mesures non chiffrées : retraites 50,0 au lieu de 58 (abrogation déjà comptée).",
+  "Cas-types (étape 9) : C1 (SMIC à 1 700 €, inchangé) ; garantie d'autonomie « pour chaque personne » : effet possible sur les cas-types à revenus sous le seuil de pauvreté, paramètres non publiés.",
+  "Étape 9 : vérifier le chiffre du HCAAM dans le rapport primaire (janvier 2022) ; revérifier le programme après le chiffrage complet annoncé « au début de 2027 »."
+ ],
+ "solde_2032_verifie": {
+  "liste_a_part": false,
+  "solde_2032": -148.21,
+  "solde_2032_points": -4.91,
+  "solde_avec_fragiles": -133.21,
+  "solde_avec_fragiles_points": -4.41,
+  "composantes": [
+   {
+    "id": "R-isf",
+    "libelle": "ISF rétabli et renforcé",
+    "source": "melenchon/fiche.json fact_check.confrontes R-isf",
+    "nature": "économie ou recette",
+    "montant_candidat": 10.0,
+    "categorie": "confrontée",
+    "traitement": "confrontée : 10.0 - écart min 5.5 (notre incertitude profite au candidat) ; autre bout 10.0 - 6.5",
+    "retenu": 4.5,
+    "favorable": 4.5,
+    "defavorable": 3.5,
+    "milieu": 4.0,
+    "fragile": false,
+    "ecart_max_applique": 3.5
+   },
+   {
+    "id": "R-flat",
+    "libelle": "Suppression de la flat tax",
+    "source": "melenchon/fiche.json fact_check.confrontes R-flat",
+    "nature": "économie ou recette",
+    "montant_candidat": 9.0,
+    "categorie": "confrontée",
+    "traitement": "confrontée : 9.0 - écart min 0.0 (notre incertitude profite au candidat) ; autre bout 9.0 - 5.8",
+    "retenu": 9.0,
+    "favorable": 9.0,
+    "defavorable": 3.2,
+    "milieu": 6.1,
+    "fragile": false,
+    "ecart_max_applique": 3.2
+   },
+   {
+    "id": "R-zucman",
+    "libelle": "Taxe Zucman (> 100 M€)",
+    "source": "melenchon/fiche.json fact_check.confrontes R-zucman",
+    "nature": "économie ou recette",
+    "montant_candidat": 15.0,
+    "categorie": "confrontée",
+    "traitement": "confrontée (écart 0 à 10,25) ; même mesure que chez Ruffin, dont le plan signale le risque constitutionnel : classée fragile par souci d'une même grille ; exclue de la lettre",
+    "retenu": 15.0,
+    "favorable": 15.0,
+    "defavorable": 4.75,
+    "milieu": 9.875,
+    "fragile": true,
+    "ecart_max_applique": 4.75
+   },
+   {
+    "id": "R-succ",
+    "libelle": "Droits de succession (première année)",
+    "source": "melenchon/fiche.json fact_check.confrontes R-succ",
+    "nature": "économie ou recette",
+    "montant_candidat": 20.0,
+    "categorie": "confrontée",
+    "traitement": "confrontée : 20.0 - écart min 11.0 (notre incertitude profite au candidat) ; autre bout 20.0 - 11.0",
+    "retenu": 9.0,
+    "favorable": 9.0,
+    "defavorable": 9.0,
+    "milieu": 9.0,
+    "fragile": false,
+    "ecart_max_applique": 9.0
+   },
+   {
+    "id": "R-ttf",
+    "libelle": "Taxe sur les transactions financières",
+    "source": "melenchon/fiche.json fact_check.confrontes R-ttf",
+    "nature": "économie ou recette",
+    "montant_candidat": 5.0,
+    "categorie": "confrontée",
+    "traitement": "confrontée : 5.0 - écart min 2.0 (notre incertitude profite au candidat) ; autre bout 5.0 - 2.0",
+    "retenu": 3.0,
+    "favorable": 3.0,
+    "defavorable": 3.0,
+    "milieu": 3.0,
+    "fragile": false,
+    "ecart_max_applique": 3.0
+   },
+   {
+    "id": "D-indice",
+    "libelle": "Point d'indice +10 %",
+    "source": "melenchon/fiche.json fact_check.confrontes D-indice",
+    "nature": "coût",
+    "montant_candidat": 17.0,
+    "categorie": "confrontée",
+    "traitement": "coût confronté : -(17.0 + écart min 3.0) ; autre bout -(17.0 + 3.0)",
+    "retenu": -20.0,
+    "favorable": -20.0,
+    "defavorable": -20.0,
+    "milieu": -20.0,
+    "fragile": false,
+    "ecart_max_applique": -20.0
+   },
+   {
+    "id": "D-autonomie",
+    "libelle": "Garantie d'autonomie des jeunes (1 337 € par mois)",
+    "source": "melenchon/fiche.json fact_check.confrontes D-autonomie",
+    "nature": "coût",
+    "montant_candidat": 9.5,
+    "categorie": "confrontée",
+    "traitement": "coût confronté : -(9.5 + écart min 2.8) ; autre bout -(9.5 + 2.8)",
+    "retenu": -12.3,
+    "favorable": -12.3,
+    "defavorable": -12.3,
+    "milieu": -12.3,
+    "fragile": false,
+    "ecart_max_applique": -12.3
+   },
+   {
+    "id": "D-retraites",
+    "libelle": "Abrogation de la réforme de 2023",
+    "source": "melenchon/fiche.json fact_check.confrontes D-retraites",
+    "nature": "coût",
+    "montant_candidat": 9.0,
+    "categorie": "confrontée",
+    "traitement": "coût confronté : -(9.0 + écart min 0.0) ; autre bout -(9.0 + 1.3)",
+    "retenu": -9.0,
+    "favorable": -9.0,
+    "defavorable": -10.3,
+    "milieu": -9.65,
+    "fragile": false,
+    "ecart_max_applique": -10.3
+   },
+   {
+    "id": "D-ens",
+    "libelle": "10 000 postes d'enseignants",
+    "source": "melenchon/fiche.json fact_check.confrontes D-ens",
+    "nature": "coût",
+    "montant_candidat": 0.5,
+    "categorie": "confrontée",
+    "traitement": "coût confronté : -(0.5 + écart min 0.006) ; autre bout -(0.5 + 0.006)",
+    "retenu": -0.506,
+    "favorable": -0.506,
+    "defavorable": -0.506,
+    "milieu": -0.506,
+    "fragile": false,
+    "ecart_max_applique": -0.506
+   },
+   {
+    "id": "D-univ",
+    "libelle": "Université : 250 000 places",
+    "source": "melenchon/fiche.json fact_check.confrontes D-univ",
+    "nature": "coût",
+    "montant_candidat": 3.5,
+    "categorie": "confrontée",
+    "traitement": "coût confronté : -(3.5 + écart min 0.0) ; autre bout -(3.5 + 0.0)",
+    "retenu": -3.5,
+    "favorable": -3.5,
+    "defavorable": -3.5,
+    "milieu": -3.5,
+    "fragile": false,
+    "ecart_max_applique": -3.5
+   },
+   {
+    "id": "R-niches",
+    "libelle": "Niches fiscales et sociales",
+    "source": "melenchon/fiche.json fact_check.non_verifiables R-niches",
+    "nature": "recette",
+    "montant_candidat": 22.0,
+    "categorie": "non vérifiable floue",
+    "traitement": "non créditée : niches « à passer au crible », sans liste (impossible à chiffrer même avec des données) ; bout favorable",
+    "retenu": 0,
+    "favorable": 22.0,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "R-gafam",
+    "libelle": "Taxe GAFAM renforcée",
+    "source": "melenchon/fiche.json fact_check.non_verifiables R-gafam",
+    "nature": "recette",
+    "montant_candidat": 3.9,
+    "categorie": "non vérifiable floue",
+    "traitement": "non créditée : taux non publié (impossible à chiffrer même avec des données) ; bout favorable",
+    "retenu": 0,
+    "favorable": 3.9,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "R-cvae",
+    "libelle": "CVAE des grandes entreprises",
+    "source": "melenchon/fiche.json fact_check.non_verifiables R-cvae",
+    "nature": "recette",
+    "montant_candidat": 3.0,
+    "categorie": "non vérifiable floue",
+    "traitement": "non créditée : paramètres non publiés (impossible à chiffrer même avec des données) ; bout favorable",
+    "retenu": 0,
+    "favorable": 3.0,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "R-is",
+    "libelle": "Impôt sur les sociétés",
+    "source": "melenchon/fiche.json fact_check.non_verifiables R-is",
+    "nature": "recette",
+    "montant_candidat": 3.0,
+    "categorie": "non vérifiable floue",
+    "traitement": "non créditée : barème non publié (impossible à chiffrer même avec des données) ; bout favorable",
+    "retenu": 0,
+    "favorable": 3.0,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "R-multi",
+    "libelle": "Taxe universelle sur les multinationales",
+    "source": "melenchon/fiche.json fact_check.non_verifiables R-multi",
+    "nature": "recette",
+    "montant_candidat": 5.0,
+    "categorie": "non vérifiable floue",
+    "traitement": "non créditée : paramètres non publiés (impossible à chiffrer même avec des données) ; bout favorable",
+    "retenu": 0,
+    "favorable": 5.0,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "R-superprofits",
+    "libelle": "Superprofits",
+    "source": "melenchon/fiche.json fact_check.non_verifiables R-superprofits",
+    "nature": "recette",
+    "montant_candidat": 5.0,
+    "categorie": "non vérifiable floue",
+    "traitement": "non créditée : seuil non publié (impossible à chiffrer même avec des données) ; bout favorable",
+    "retenu": 0,
+    "favorable": 5.0,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "R-rachats",
+    "libelle": "Rachats d'actions",
+    "source": "melenchon/fiche.json fact_check.non_verifiables R-rachats",
+    "nature": "recette",
+    "montant_candidat": 2.5,
+    "categorie": "non vérifiable floue",
+    "traitement": "non créditée : taux et assiette non publiés (impossible à chiffrer même avec des données) ; bout favorable",
+    "retenu": 0,
+    "favorable": 2.5,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "R-crypto",
+    "libelle": "Crypto-actifs",
+    "source": "melenchon/fiche.json fact_check.non_verifiables R-crypto",
+    "nature": "recette",
+    "montant_candidat": 1.0,
+    "categorie": "non vérifiable floue",
+    "traitement": "non créditée : paramètres non publiés (impossible à chiffrer même avec des données) ; bout favorable",
+    "retenu": 0,
+    "favorable": 1.0,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "R-fraude",
+    "libelle": "Fraude fiscale (première année)",
+    "source": "melenchon/fiche.json fact_check.non_verifiables R-fraude",
+    "nature": "recette",
+    "montant_candidat": 2.0,
+    "categorie": "non vérifiable floue",
+    "traitement": "non créditée : fraude sans instrument (impossible à chiffrer même avec des données) ; bout favorable",
+    "retenu": 0,
+    "favorable": 2.0,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "D-prest",
+    "libelle": "Pensions, allocations familiales et APL indexées et +10 %",
+    "source": "melenchon/fiche.json fact_check.non_verifiables D-prest",
+    "nature": "coût",
+    "montant_candidat": 8.0,
+    "categorie": "non vérifiable (coût)",
+    "traitement": "coût du candidat (8), cohérent avec L'Avenir en commun qui ne cite que les APL à +10 % ; autre bout : lecture littérale, environ 40 (fiche)",
+    "retenu": -8,
+    "favorable": -8,
+    "defavorable": -40,
+    "milieu": -8,
+    "fragile": false
+   },
+   {
+    "id": "D-cantine",
+    "libelle": "Cantine gratuite",
+    "source": "melenchon/fiche.json fact_check.non_verifiables D-cantine",
+    "nature": "coût",
+    "montant_candidat": 3.6,
+    "categorie": "enveloppe ou coût du candidat",
+    "traitement": "coût du candidat",
+    "retenu": -3.6,
+    "favorable": -3.6,
+    "defavorable": -3.6,
+    "milieu": -3.6,
+    "fragile": false
+   },
+   {
+    "id": "D-chomage",
+    "libelle": "Abrogation des réformes de l'assurance chômage",
+    "source": "melenchon/fiche.json fact_check.non_verifiables D-chomage",
+    "nature": "coût",
+    "montant_candidat": 3.0,
+    "categorie": "enveloppe ou coût du candidat",
+    "traitement": "coût du candidat",
+    "retenu": -3.0,
+    "favorable": -3.0,
+    "defavorable": -3.0,
+    "milieu": -3.0,
+    "fragile": false
+   },
+   {
+    "id": "D-urgence",
+    "libelle": "Logement d'urgence et réquisitions",
+    "source": "melenchon/fiche.json fact_check.non_verifiables D-urgence",
+    "nature": "coût",
+    "montant_candidat": 3.0,
+    "categorie": "enveloppe ou coût du candidat",
+    "traitement": "coût du candidat",
+    "retenu": -3.0,
+    "favorable": -3.0,
+    "defavorable": -3.0,
+    "milieu": -3.0,
+    "fragile": false
+   },
+   {
+    "id": "D-hopital",
+    "libelle": "Hôpital (au moins 10 000 soignants)",
+    "source": "melenchon/fiche.json fact_check.non_verifiables D-hopital",
+    "nature": "coût",
+    "montant_candidat": 3.0,
+    "categorie": "enveloppe ou coût du candidat",
+    "traitement": "coût du candidat",
+    "retenu": -3.0,
+    "favorable": -3.0,
+    "defavorable": -3.0,
+    "milieu": -3.0,
+    "fragile": false
+   },
+   {
+    "id": "D-vss",
+    "libelle": "Violences sexistes et sexuelles",
+    "source": "melenchon/fiche.json fact_check.non_verifiables D-vss",
+    "nature": "coût",
+    "montant_candidat": 2.6,
+    "categorie": "enveloppe ou coût du candidat",
+    "traitement": "coût du candidat",
+    "retenu": -2.6,
+    "favorable": -2.6,
+    "defavorable": -2.6,
+    "milieu": -2.6,
+    "fragile": false
+   },
+   {
+    "id": "D-enfants",
+    "libelle": "Violences faites aux enfants",
+    "source": "melenchon/fiche.json fact_check.non_verifiables D-enfants",
+    "nature": "coût",
+    "montant_candidat": 2.0,
+    "categorie": "enveloppe ou coût du candidat",
+    "traitement": "coût du candidat",
+    "retenu": -2.0,
+    "favorable": -2.0,
+    "defavorable": -2.0,
+    "milieu": -2.0,
+    "fragile": false
+   },
+   {
+    "id": "D-indexation",
+    "libelle": "Indexation du budget 2027 (annulation des coupes depuis 2026)",
+    "source": "melenchon/fiche.json fact_check.non_verifiables D-indexation",
+    "nature": "coût",
+    "montant_candidat": 7.0,
+    "categorie": "enveloppe ou coût du candidat",
+    "traitement": "coût du candidat",
+    "retenu": -7.0,
+    "favorable": -7.0,
+    "defavorable": -7.0,
+    "milieu": -7.0,
+    "fragile": false
+   },
+   {
+    "id": "D-climat",
+    "libelle": "Adaptation au climat",
+    "source": "melenchon/fiche.json fact_check.non_verifiables D-climat",
+    "nature": "coût",
+    "montant_candidat": 10.0,
+    "categorie": "enveloppe ou coût du candidat",
+    "traitement": "coût du candidat",
+    "retenu": -10.0,
+    "favorable": -10.0,
+    "defavorable": -10.0,
+    "milieu": -10.0,
+    "fragile": false
+   },
+   {
+    "id": "T-SMIC à 1 700",
+    "libelle": "SMIC à 1 700 € net « immédiatement »",
+    "source": "melenchon/fiche.json notes.trous.sans_chiffrage",
+    "nature": "coût",
+    "montant_candidat": null,
+    "categorie": "chiffrage de l'auteur",
+    "traitement": "mesure précise de L'Avenir en commun absente du budget 2027 : 17.4 (le plus favorable) à 19.8",
+    "retenu": -17.4,
+    "favorable": -17.4,
+    "defavorable": -19.8,
+    "milieu": -17.4,
+    "fragile": false
+   },
+   {
+    "id": "T-Retraite à 6",
+    "libelle": "Retraite à 60 ans à taux plein pour 40 annuités, pensions d'une carrière complète au SMIC,",
+    "source": "melenchon/fiche.json notes.trous.sans_chiffrage",
+    "nature": "coût",
+    "montant_candidat": null,
+    "categorie": "chiffrage de l'auteur",
+    "traitement": "mesure précise de L'Avenir en commun absente du budget 2027 : 50.0 (le plus favorable) à 50.0",
+    "retenu": -50.0,
+    "favorable": -50.0,
+    "defavorable": -50.0,
+    "milieu": -50.0,
+    "fragile": false
+   },
+   {
+    "id": "T-« 100 % Sécu",
+    "libelle": "« 100 % Sécu » : soins prescrits remboursés à 100 %, complémentaires intégrées",
+    "source": "melenchon/fiche.json notes.trous.sans_chiffrage",
+    "nature": "coût",
+    "montant_candidat": null,
+    "categorie": "chiffrage de l'auteur",
+    "traitement": "mesure précise de L'Avenir en commun absente du budget 2027 : 18.8 (le plus favorable) à 22.4",
+    "retenu": -18.8,
+    "favorable": -18.8,
+    "defavorable": -22.4,
+    "milieu": -18.8,
+    "fragile": false
+   },
+   {
+    "id": "M-ajust",
+    "libelle": "« Ajustement » de 25 Md€ l'année suivante",
+    "source": "melenchon/fiche.json totaux.annee_suivante",
+    "nature": "économie",
+    "montant_candidat": 25,
+    "categorie": "non rattaché",
+    "traitement": "sans mesure : non crédité ; bout favorable",
+    "retenu": 0,
+    "favorable": 25,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   }
+  ],
+  "source": "synthese/grille_finale.json (choix de Nicolas du 15/11/2026, 3 h 45)"
+ },
+ "modifications_relecture_r5": [
+  "D-prest confronté, sous-estimé d'au moins 32 (point 2) ; ISF cohérent et successions surestimées de 1 (point 3) ; retraite à 60 ans à 40,8 (point 18) ; Zucman, autre bout 5 (point 34)",
+  "50 600 € par poste étiqueté « calcul de l'auteur, méthode § 2.9 » (point 33)"
+ ],
+ "modifications_r7": [
+  "15/11/2026 (v6.4), alignement sur les repères de la fiche Tondelier : assurance chômage confrontée à l'Unédic (sous-estimé de 3,46 à 3,76 Md€) ; rénovations, exonérations au-dessus de 2 SMIC, garantie d'autonomie étendue, indexation des salaires publics et franchises chiffrées par l'auteur (synthese/melenchon_r7.py) ; SMIC sans la part publique déjà couverte par le point d'indice.",
+  "15/11/2026 (v6.5) : point d'indice confronté au repère commun de la méthode (§ 2, règle 11) : fourchette 20 à 24 Md€, sous-estimé de 3 à 7 Md€."
+ ],
+ "modifications_r11": [
+  "15/11/2026, v6.8 (R11, corrections de symétrie, décision de Nicolas) : A_REPRENDRE n° 124 non appliqué : le barème 2027 de l'IR à 14 tranches n'est pas publié (« barème à 14 tranches contre 5 aujourd'hui », sans taux ni seuils, melenchon2027.fr lu le 15/11/2026) : ligne floue, non chiffrée, comme l'IS et l'IR à 15 tranches de Roussel ; n° 123 (garantie étendue) : microsimulation toujours non trouvée."
+ ]
+}

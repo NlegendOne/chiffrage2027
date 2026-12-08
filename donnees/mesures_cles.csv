@@ -1,0 +1,120 @@
+candidat_id,ordre,theme,intitule,cout_annonce,origine_chiffrage,sources,horizon,unite,note,cles
+le-pen,1,Ensemble,Économies nettes par rapport à 2026,-140,candidat,S31 ; S184,2032,Md€,"15 Md€ de plus que les quelque 125 Md€ annoncés au débat du Medef fin août (S184) ; composantes chiffrées publiées : immigration 29, justice fiscale et sociale 20,7 (agrégat du dossier pour 2027, S331 ; « réorganisation de l'État » selon S184), retraites 15 à 20, UE 9, collectivités 8,2, agences 3,4, soit 85,3 à 90,3 Md€ ; le reste n'est pas détaillé (calcul de l'auteur)",horizon ; unite ; note
+le-pen,2,Fiscalité des entreprises,"Baisses d'impôts nettes, dont 20 Md€ d'impôts de production",30,candidat,S31 ; S33,quinquennat,Md€,,horizon ; unite
+le-pen,3,Fiscalité des ménages,"TVA de 20 % à 5,5 % sur les énergies (gaz, électricité, carburants, bois, fioul)",,aucun,S331,,,,
+le-pen,4,Protection sociale,Priorité nationale sur des prestations,-29,candidat,S31 ; S184,année pleine (15 Md€ la 1re année),Md€,"15 Md€ en 2027, 29 Md€ en année pleine, soit environ 20 % du plan d'économies (S184)",horizon ; unite ; note
+le-pen,5,Retraites,Économies par des corrections du système,-20,candidat,S32 ; S184,à terme (fourchette annoncée 15 à 20 Md€),Md€,,horizon ; unite
+le-pen,6,Retraites,"Retour de l'âge légal à 62 ans, voire 60 ans pour les carrières longues",,aucun,S31,,,,
+le-pen,7,Dépenses de l'État,"Au moins 200 000 postes en moins sur 5 ans (collectivités, agences, organismes)",,aucun,S31,,,,
+le-pen,8,Dépenses nouvelles,Droits nouveaux provisionnés,15,candidat,S31,,Md€,,unite
+le-pen,9,Europe et commerce,Baisse de la contribution au budget de l'UE,-9,candidat,S32 ; S184,,Md€,,unite
+le-pen,10,Dette et gouvernance,Règle d'or constitutionnelle par référendum,,aucun,S33 ; S184,,,référendum dans les douze mois suivant l'élection ; plafond de déficit fixé au niveau qui stabilise la dette (S184),note
+le-pen,11,Jeunesse,"Exonération d'impôt sur le revenu jusqu'à 30 ans, dans la limite de quatre fois le SMIC",2,candidat,S183,par an,Md€,,unite ; horizon
+le-pen,12,Famille,Part fiscale pleine dès le deuxième enfant (au lieu d'une demi-part),3.5,candidat,S183,2027,Md€,,unite ; horizon
+le-pen,13,Jeunesse,"Permis de conduire gratuit pour les jeunes au casier judiciaire vierge (demande dans leur dix-huitième année, environ 700 000 jeunes par an)",0.7,candidat,S183,par an,Md€,,unite ; horizon
+le-pen,14,Jeunesse,Prime d'activité étudiante,0.6,candidat,S183,par an,Md€,,unite ; horizon
+le-pen,15,Jeunesse,Priorité nationale pour le logement étudiant,,aucun,S183,,,,
+le-pen,16,Jeunesse,Mesures de soutien au travail étudiant,,aucun,S183,,,,
+le-pen,17,Jeunesse,"Suppression de la contribution de vie étudiante et de campus (CVEC, 105 €)",,aucun,S183,,,,
+le-pen,18,Successions,Relèvement du plafond d'exonération des dons familiaux de sommes d'argent (nouveau plafond non précisé),,aucun,S183,,,,
+le-pen,19,Dépenses de l'État,"« Justice fiscale et sociale », agrégat du dossier pour 2027 (« réorganisation de l'État » selon la presse)",-20.7,candidat,S331 ; S184,dès 2027,Md€,,unite ; horizon
+le-pen,20,Collectivités,"Collectivités locales, dont suppression des EPCI et métropoles (environ 0,25 Md€) et ajustement des effectifs (environ 0,8 Md€)",-8.2,candidat,S184,2027,Md€,,unite ; horizon
+le-pen,21,Dépenses de l'État,"Agences et « organismes parasites » (une commission d'enquête du Sénat estimait le gain à environ 0,5 Md€, hors suppression de politiques publiques)",-3.4,candidat,S184,2027,Md€,,unite ; horizon
+le-pen,22,Retraites,Pilier de capitalisation,,aucun,S184,,,,
+le-pen,23,Collectivités,"Rationalisation des compétences locales, fin du « millefeuille administratif »",,aucun,S184,,,,
+le-pen,24,Dette et gouvernance,Fin de la reconduction automatique des dépenses sans accord du ministre des Comptes publics,,aucun,S184,,,,
+le-pen,25,Dette et gouvernance,Budget « réversible » une fois au pouvoir,,aucun,S184,,,,
+melenchon,1,Fiscalité du capital,Impôt sur la fortune renforcé (ISF climatique dans la presse),-10,candidat,S83 ; S36,2027,Md€,,horizon ; unite
+melenchon,2,Fiscalité du capital,Suppression du prélèvement forfaitaire unique (flat tax),-9,candidat,S36,2027,Md€,,horizon ; unite
+melenchon,3,Fiscalité du capital,Taxe Zucman sur les patrimoines de plus de 100 M€,-15,candidat,S36,2027,Md€,,horizon ; unite
+melenchon,4,Successions,Hausse de la fiscalité des héritages ; plafond d'héritage de 12 M€,-20,candidat,S36 ; S40,2027,Md€,,horizon ; unite
+melenchon,5,Fiscalité des entreprises,"Réduction de niches, dont pacte Dutreil et crédit d'impôt recherche",-22,candidat,S36,2027,Md€,,horizon ; unite
+melenchon,6,Fiscalité des entreprises,Renforcement de la taxe sur les géants du numérique,-3.9,candidat,S83 ; S36,2027,Md€,,horizon ; unite
+melenchon,7,Fiscalité des entreprises,"CVAE des grandes entreprises 3 ; impôt sur les sociétés 3 ; taxe sur les multinationales 5 ; superprofits 5 ; transactions financières 5 ; rachats d'actions 2,5",-23.5,candidat,S83,2027,Md€,,horizon ; unite
+melenchon,8,Fiscalité du capital,Crypto-actifs 1 ; lutte contre la fraude fiscale 2,-3,candidat,S83,2027,Md€,,horizon ; unite
+melenchon,9,Retraites,Abrogation de la réforme des retraites à 64 ans,9,candidat,S83 ; S38,2027,Md€,,horizon ; unite
+melenchon,10,Retraites,"Retraite à 60 ans à taux plein après 40 annuités, à terme",,aucun,S40,,,,
+melenchon,11,Protection sociale,Garantie d'autonomie des jeunes de 1 337 € par mois,9.5,candidat,S36,annuel,Md€,,horizon ; unite
+melenchon,12,Dépenses de l'État,Cantines gratuites,3.6,candidat,S36,,Md€,,unite
+melenchon,13,Dépenses de l'État,10 000 postes d'enseignants,0.5,candidat,S36,,Md€,,unite
+melenchon,14,Protection sociale,Hôpital : +3 Md€ dont 10 000 soignants,3,candidat,S36,,Md€,,unite
+melenchon,15,Dépenses de l'État,Hausse de 10 % de la rémunération des fonctionnaires,17,candidat,S83 ; S39,2027,Md€,,horizon ; unite
+melenchon,16,Protection sociale,"Pensions, allocations familiales et APL indexées et relevées de 10 % (périmètre réel non précisé)",8,candidat,S83,2027,Md€,,horizon ; unite
+melenchon,17,Dépenses de l'État,"Planification écologique 10 (datée dès 2026) ; services publics 7 ; universités 3,5 ; logement d'urgence 3 ; violences sexistes 2,6 ; violences faites aux enfants 2",28.1,candidat,S83,2027,Md€,,horizon ; unite
+melenchon,18,Protection sociale,Abrogation des réformes de l'assurance chômage,3,candidat,S83,2027,Md€,,horizon ; unite
+melenchon,19,Travail et salaires,SMIC à 1 700 € net,,aucun,S40,,,,
+glucksmann,1,Transition écologique et énergie,Investissements de toutes les administrations publiques,200,candidat,S42,quinquennat,Md€,,horizon ; unite
+glucksmann,2,Fiscalité du capital,"CEPIC : 5 % sur les patrimoines de plus de 100 M€, une année",-50,candidat,S42,une fois,Md€,,horizon ; unite
+glucksmann,3,Fiscalité du capital,Taxe Zucman de 2 % sur les patrimoines de plus de 100 M€,,aucun,S42,,,,
+glucksmann,4,Successions,"Successions de plus de 2 M€ (taux marginaux), pacte Dutreil dégressif, plus-values latentes transmises par héritage : financement annoncé de la baisse de CSG et de la hausse du SMIC",,aucun,S342 ; S43,,,,
+glucksmann,5,Transition écologique et énergie,Chèque énergie de 500 € (6 M de familles) et 200 € (10 M de familles),,aucun,S42,,,,
+glucksmann,6,Transition écologique et énergie,"Leasing social d'1 million de véhicules, pompes à chaleur, pass mobilité",,aucun,S42,,,,
+glucksmann,7,Travail et salaires,"SMIC à 2 040,65 € brut au 1er septembre 2027 (1 700 € net avec la baisse de CSG ; 1 600 € net en deux ans en août 2026) ; baisse de la CSG sur les salaires jusqu'à 4 000 € net par mois",,aucun,S44 ; S342,,,,
+glucksmann,8,Logement et immobilier,"Livret unique Livret A + LDDS, plafond doublé, taux 2,5 %",,aucun,S42,,,,
+glucksmann,9,Retraites,Réforme intégrant l'espérance de vie en bonne santé,,aucun,S43,,,,
+philippe,1,Retraites,65 ans et 45 annuités en moins de 10 ans,-30,candidat,S45 ; S46,"année pleine, moins de 10 ans",Md€,,horizon ; unite
+philippe,2,Retraites,Capitalisation collective obligatoire ; PER pour chacun avec 500 € de l'État au premier emploi,,aucun,S45,,,,
+philippe,3,Protection sociale,Indemnisation chômage limitée à 12 mois pour les moins de 50 ans,,aucun,S47,,,,
+philippe,4,Travail et salaires,Exonération de cotisations pour deux heures supplémentaires par semaine,,aucun,S47,,,,
+philippe,5,Dépenses de l'État,Non-remplacement d'un fonctionnaire sur trois,,aucun,S47,,,,
+philippe,6,Fiscalité des entreprises,Baisse de 50 Md€ des impôts de production contre 50 Md€ de baisse des aides,0,candidat,S48,"5 ans, neutre selon l'équipe",Md€,,horizon ; unite
+philippe,7,Transition écologique et énergie,Fonds d'adaptation au changement climatique,2,candidat,S47,annuel,Md€,,horizon ; unite
+philippe,8,Dette et gouvernance,Règle d'or constitutionnelle ; déficit à 2 % en 2032,,aucun,S49,,,,
+attal,1,Ensemble,"150 Md€ d'économies sur le quinquennat, en 17 lignes",,candidat,S355,"20 Md€ dès l'été 2027, 32 Md€ au budget 2028, 98 Md€ cumulés sur 2029-2032",,,horizon
+attal,2,Fiscalité des ménages,"Droit au brut : suppression de la CSG sur les salaires, jusqu'à 270 € nets de plus par mois",40,candidat,S355,« environ 40 Mds€ » pour les salaires inférieurs à 3 000 € bruts,Md€,,horizon ; unite
+attal,3,Dépenses de l'État,"Année blanche pour l'État et ses opérateurs, hors école et régalien",-10,candidat,S355,budget 2028,Md€,,horizon ; unite
+attal,4,Protection sociale,"Année blanche sur toutes les prestations dès le budget 2028, hors petites retraites",-8,candidat,S355,8 Md€ (tableau) ; « 5 à 10 Mds€ » (p. 17),Md€,,horizon ; unite
+attal,5,Protection sociale,Réforme de l'assurance chômage,-4,candidat,S355,5 Md€ (p. 17 et site) ; 1 Md€ au budget 2028 puis 12 Md€ cumulés sur 2029-2032 (tableau),Md€,,horizon ; unite
+attal,6,Dépenses de l'État,Suppression de 100 000 postes de fonctionnaires,-3,candidat,S355,3 Md€ cumulés sur 2029-2032,Md€,,horizon ; unite
+attal,7,Fiscalité des ménages,Aucune hausse d'impôts pendant 5 ans,,aucun,S51,,,,
+attal,8,Dépenses de l'État,Investir 200 Md€ dans l'IA et l'innovation d'ici dix ans (moitié publique),,aucun,S51,,,,
+attal,9,Dette et gouvernance,Règle d'or instaurée en sept ans par référendum,,aucun,S50,,,,
+retailleau,1,Dépenses de l'État,Non-remplacement de 400 000 départs à la retraite,-25,candidat,S54,,Md€,,unite
+retailleau,2,Dépenses de l'État,"Opérateurs : départs, non-renouvellements, suppressions",-12.5,candidat,S54,,Md€,,unite
+retailleau,3,Dépenses de l'État,"Budget base zéro, externalisation, formation professionnelle aux régions",-22.5,candidat,S54,,Md€,,unite
+retailleau,4,Dépenses de l'État,"Enveloppe non détaillée (renouvelables, APD, culture, audiovisuel public, contrats aidés, SNU, MaPrimeRénov')",-23,candidat,S54,,Md€,,unite
+retailleau,5,Protection sociale,"Immigration (dont 4,5 Md€ conditionnés à un référendum)",-10,candidat,S54,,Md€,,unite
+retailleau,6,Protection sociale,"Lutte contre la fraude fiscale et aux aides publiques (livret, fiche 5 ; fraude sociale, 4 Md€, à part en fiche 10)",-5,candidat,S54,,Md€,,unite
+retailleau,7,Dépenses de l'État,Subventions à certaines associations,-3,candidat,S54,,Md€,,unite
+retailleau,8,Retraites,"Décote entre 63 et 65 ans, capitalisation partielle, réserves, Agirc-Arrco, régimes spéciaux",-42,candidat,S54,dont 12 Md€ de décote,Md€,,horizon ; unite
+retailleau,9,Protection sociale,Assurance chômage et plafond des prestations non contributives à 70 % du SMIC,-30,candidat,S54,,Md€,,unite
+retailleau,10,Protection sociale,Arrêts maladie,-4,candidat,S54,,Md€,,unite
+retailleau,11,Dépenses de l'État,Collectivités de plus de 10 M€ de budget,-10,candidat,S54,,Md€,,unite
+retailleau,12,Fiscalité des entreprises,Baisses d'impôts dont suppression d'impôts de production,30,candidat,S54,,Md€,,unite
+retailleau,13,Fiscalité des ménages,Baisses d'impôts dont exonération de cotisations sur les heures supplémentaires,21,candidat,S54,,Md€,,unite
+lisnard,1,Ensemble,Baisse de la dépense publique,-200,candidat,S56 ; S57,quinquennat (80 Md€ la 1re année),Md€,,horizon ; unite
+lisnard,2,Travail et salaires,Baisse des cotisations pour augmenter le salaire net,120,candidat,S85,,Md€,,unite
+lisnard,3,Fiscalité des entreprises,"Baisse des impôts de production, à commencer par la C3S",40,candidat,S85,,Md€,,unite
+lisnard,4,Dette et gouvernance,Part des économies affectée au désendettement,-40,candidat,S85,,Md€,,unite
+lisnard,5,Dépenses de l'État,"Non-remplacement des départs, réduction des agences et opérateurs",,aucun,S86,,,,
+lisnard,6,Retraites,Objectif de 65 ans et étage de capitalisation,,aucun,S352,,,,
+lisnard,7,Successions,Suppression des droits de succession en ligne directe,,aucun,S340,,,,
+zemmour,1,Dépenses de l'État,Non-remplacement de 800 000 départs administratifs sur le quinquennat,-40,candidat,S88,quinquennat,Md€,,horizon ; unite
+zemmour,2,Dépenses de l'État,Gains de productivité de l'IA,-5,candidat,S88,,Md€,,unite
+zemmour,3,Protection sociale,Prestations non contributives réservées aux citoyens français,"{""min"": -20, ""max"": -15}",candidat,S88,,Md€,,unite
+zemmour,4,Protection sociale,RSA limité à trois ans pour les personnes en capacité de travailler,-4.8,candidat,S88,,Md€,,unite
+zemmour,5,Protection sociale,Lutte contre la fraude sociale,"{""min"": -3, ""max"": -2}",candidat,S88,,Md€,,unite
+zemmour,6,Dépenses de l'État,"Fin du soutien aux renouvelables intermittentes 8 ; fin de la politique de la ville 8 ; suppression de l'Anah 6, de l'Ademe 3,4, de la mise en relation de France Travail 4, des ARS 1, d'autres structures 1,1",-31.5,candidat,S88,,Md€,,unite
+zemmour,7,Dépenses de l'État,Suppression de l'aide publique au développement et de l'AFD,-14,candidat,S88,,Md€,,unite
+zemmour,8,Dépenses de l'État,Retour au budget de l'UE d'avant le Covid,-14,candidat,S88,,Md€,,unite
+zemmour,9,Dépenses de l'État,"Fin de la gratuité des études pour les étrangers 4 ; fin de l'AME 1,3 ; visas, hébergement d'urgence, aide juridictionnelle 1,5",-6.8,candidat,S88,,Md€,,unite
+zemmour,10,Dépenses de l'État,"Privatisation de l'audiovisuel public 4 ; subventions aux associations 1 à 2 ; presse et syndicats 0,3","{""min"": -5.3, ""max"": -6.3}",candidat,S88,,Md€,,unite
+zemmour,11,Fiscalité des ménages,"Suppression de la CSG sur les revenus d'activité (livre non lu directement ; montant connu par deux sources, S103 et S354)",87.5,candidat,S103 ; S107 ; S354,,Md€,,unite
+zemmour,12,Fiscalité des entreprises,Baisse des impôts de production,16,candidat,S103,,Md€,,unite
+zemmour,13,Successions,Suppression des droits de succession en ligne directe,,aucun,S104 ; S339,,,,
+zemmour,14,Transition écologique et énergie,Baisse d'un tiers des accises sur les carburants (non chiffrée par le plan),,aucun,S103 ; S137,,,,
+ruffin,1,Travail et salaires,SMIC à 1 600 €,,aucun,S200,,Md€,,unite ; horizon
+ruffin,2,Retraites,Retraite à 60 ans,,aucun,S200,,Md€,,unite ; horizon
+villepin,1,Fiscalité des ménages,Loi d'extinction de toutes les niches fiscales et sociales,,aucun,S66,,,,
+villepin,2,Fiscalité du capital,Impôt unique sur le patrimoine,-8,candidat,S205,,Md€,,unite
+villepin,3,Successions,Imposition unique renforcée des successions ; donations de son vivant défiscalisées,,aucun,S66,,,,
+villepin,4,Protection sociale,Refonte de la CSG (bascule de plus de 200 Md€ de cotisations vers une CSG à taux unique),,aucun,S329,,,,
+polony,1,Europe et commerce,Priorité à la production française dans la commande publique,,aucun,S70,,,,
+polony,2,Fiscalité des entreprises,Suppression des aides non conditionnées à une production en France,,aucun,S70,,,,
+polony,3,Travail et salaires,Hausse des salaires de 20 à 30 %,,aucun,S351,,,,
+cazeneuve,1,Fiscalité des entreprises,Baisse des impôts de production financée par la réduction des aides fiscales,,aucun,S71 ; S92,,,,
+cazeneuve,2,Fiscalité du capital,Contribution des très grandes fortunes,,aucun,S71 ; S92,,,,
+cazeneuve,3,Retraites,Rétablissement de la pénibilité ; durée de cotisation comme levier principal,,aucun,S71 ; S92,,,,
+cazeneuve,4,Jeunesse,Aide supplémentaire d'au moins 2 000 € pour chaque étudiant boursier durant ses deux premières années,,aucun,S92,,,,
+cazeneuve,5,Jeunesse,Avance jeunesse de 3 000 € sous conditions de ressources (18-24 ans sans diplôme ni emploi),,aucun,S92,,,,
+roussel,1,Retraites,Retraite à 60 ans avec 40 annuités,,aucun,S353,,,,

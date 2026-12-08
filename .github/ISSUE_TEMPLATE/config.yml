@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Signaler sans rendre public (par e-mail)
+    url: https://chiffrage2027.fr/signaler/
+    about: Mêmes informations à fournir, par e-mail à contact@chiffrage2027.fr. Votre nom n'est pas publié sans votre accord.
+  - name: Corrections déjà apportées
+    url: https://chiffrage2027.fr/corrections/
+    about: Vérifiez que votre point n'a pas déjà été corrigé.
+  - name: Méthode
+    url: https://chiffrage2027.fr/methode/
+    about: Les règles de calcul et de lecture, communes à tous les candidats.

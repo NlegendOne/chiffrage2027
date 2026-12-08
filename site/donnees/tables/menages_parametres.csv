@@ -1,0 +1,43 @@
+candidat_id,ordre,mesure,parametre,valeur_proposee,valeur_actuelle,unite,assiette,seuil,date_effet,statut,source,note
+le-pen,1,Exonération d'impôt sur le revenu jusqu'à 30 ans,exoneration_ir_moins_30_ans,0,,€ d'impôt,,dans la limite de quatre fois le SMIC,,"publié, sens du plafond non précisé",S183,
+le-pen,2,Part fiscale pleine dès le deuxième enfant,part_fiscale_deuxieme_enfant,1,0.5,part,,,2027,publié,S183,
+le-pen,3,TVA sur les carburants,taux_tva_carburants,5.5,20,%,carburants,,,publié,S331,"Dossier du RN du 06/10/2026 : baisse de TVA sur les énergies (gaz, électricité, carburants, bois, fioul)"
+le-pen,4,TVA sur l'électricité et le gaz,taux_tva_electricite_gaz,5.5,20,%,électricité et gaz,,,publié,S331,"Dossier du RN du 06/10/2026 : baisse de TVA sur les énergies (gaz, électricité, carburants, bois, fioul)"
+le-pen,5,Âge légal de départ,age_legal,62,,ans,,60 ans pour une carrière commencée avant 20 ans,,publié,S31,
+melenchon,1,SMIC,smic_net_mensuel,1700,1501.94,€ net par mois,temps plein,,,publié,S40,SMIC net actuel : S172
+melenchon,2,"Pensions, allocations familiales et APL",revalorisation_prestations,10,,%,,,,"publié, périmètre ambigu",S83,"Si toutes les pensions sont visées, le coût dépasse 40 Md€ (lecture littérale)"
+melenchon,3,Garantie d'autonomie des jeunes,garantie_autonomie_mensuelle,1337,,€ par mois,,,,publié,S36,
+melenchon,4,Âge de départ à taux plein,age_taux_plein,60,,ans,,40 annuités,à terme,publié,S40,
+glucksmann,1,Chèque énergie,cheque_energie,500,,€,,6 millions de familles (200 € pour 10 millions d'autres) ; critères non publiés,,publié,S42,
+glucksmann,2,Livret unique (Livret A et LDDS),taux_livret,2.5,,%,,,,publié,S42,Plafond doublé
+glucksmann,3,SMIC,smic_brut_mensuel,2040.65,,€ brut par mois,,,,publié,S342,"Au 1er septembre 2027 ; 1 700 € net avec la baisse de CSG (simulateur). Auparavant : 1 700 € net (presse, 30/10/2026), 1 600 € net en deux ans"
+glucksmann,4,Baisse de la CSG sur les salaires,csg_salaires,"{""taux_par_tranche"": [2.6, 8.1, 9.1, 9.1, 9.3, 9.3], ""seuils_en_smic"": [1.4, 1.6, 2.0, 2.2, 2.6, 3.0], ""plafond_net_mensuel"": 4000}",,"% de l'assiette, à la place des 6,8 % ; multiples de 0,9825 x 1 867,02 € ; € net par mois",,,,publié,S342,"La part de 2,4 % et la CRDS ne changent pas. Au-delà de 4 000 € net, barème non publié : aucune baisse retenue (lecture de l'auteur)"
+philippe,1,Abattement sur les donations en ligne directe,abattement_donation_parent_enfant,200000,100000,€,,,pendant trois ans,publié,S87,
+philippe,2,Réduction d'impôt des jeunes parents,reduction_ir_jeunes_parents,3000,,€ d'impôt par an,,trois premières années de l'enfant ; exonération totale si l'impôt est inférieur,,annoncé oralement : « environ 3 000 € » (2 500 à 3 000 €),S190,
+philippe,3,Allocation familiale unique,allocation_familiale_unique,350,,€ par mois,,"dès le premier enfant, dégressive avec le revenu (barème non publié)",,"publié, barème non publié",S87,
+philippe,4,Âge légal de départ,age_legal,65,,ans,,45 annuités,en moins de dix ans,publié,S45,
+attal,1,Année blanche sur les prestations,gel_prestations,0,,% de revalorisation,,petites retraites épargnées (seuil non précisé),budget 2028,publié,S50,
+attal,2,Droit au brut (CSG sur les salaires supprimée jusqu'à 3 000 € bruts par mois),plafond_salaire_brut_mensuel,3000,,€ bruts par mois,,,,publié,S355,« Jusqu'à 270 € d'augmentation nette par mois pour tous les salariés » (brochure du 02/12/2026) ; coût annoncé : « environ 40 Mds€ » ; autre lecture du texte : seulement les salaires inférieurs à 3 000 € bruts
+retailleau,1,Revenu familial dès le premier enfant,revenu_familial_par_enfant,240,,€,,près de 1 000 € dès le troisième enfant ; montant pour deux enfants non publié,,"publié, périodicité et barème non publiés",S167,
+retailleau,2,Donations sans impôt aux enfants de moins de 30 ans,plafond_donation_exoneree,150000,,€ par parent et par enfant,,,pendant trois ans,publié,S100,Articulation avec les abattements actuels non précisée
+retailleau,3,"Revenu familial (remplace allocations familiales, complément familial et quotient familial)",revenu_familial_par_enfant,240,,€ par mois et par enfant,,,,publié,S204,
+retailleau,4,Baisse des cotisations salariales,gain_net_salaire_median,500,,€ par an au salaire médian,,,,publié,S203,Répartition selon le salaire non publiée
+retailleau,5,"Revenu d'incitation à l'activité (remplace RSA, prime d'activité et ASS)",ria,"{""sans_activite"": 300, ""insertion"": 250, ""taux_degressivite"": 30, ""sortie"": 1833}",,€ par mois ; % du salaire,,,,publié,S203,"Seconde lecture (6 décembre 2026) : 300 € par mois pour un conjoint sans revenu d'activité ; « salaire » de la formule : net avant impôt, d'après l'exemple chiffré de la présentation du 7 janvier 2026 (S442, diapositive 17), le livret ne le dit pas ; cas d'un temps plein au SMIC : non trouvé ; transition pour les bénéficiaires actuels de la prime d'activité : non trouvé (livret relu le 7 décembre 2026, p. 12, 23 et 24)"
+retailleau,6,Seuil « zéro cotisation »,seuil_zero_cotisation,1623,,heures par an,,,,publié,S203,"Au-delà, rémunération sans cotisations (CSG et CRDS seulement)"
+lisnard,1,Hausse du salaire net par baisse des cotisations,gain_net_mensuel_moyen,"{""min"": 10, ""max"": 16}",,% du salaire net,,,,"moyenne annoncée, répartition par salaire non publiée",S84,"« 250 € nets par mois sur un revenu médian de 2 500 € » (10 %), « près de 400 euros » selon les interventions"
+lisnard,2,Âge de départ visé,age_legal,65,,ans,,,,publié,S352,
+lisnard,3,Droits de succession,droits_succession,0,,€,,,,publié,S340,Suppression en ligne directe
+zemmour,1,CSG sur les revenus d'activité,taux_csg_activite,0,9.2,%,revenus d'activité (pensions non concernées),,,publié,S88,"Taux actuel de 9,2 % (S151)"
+zemmour,2,Droits de succession,droits_succession,0,,€,,,,publié,S339,Suppression en ligne directe (entretien au JDD du 15/11/2026)
+zemmour,3,Taxes sur les carburants,baisse_taxes_carburants_par_litre,0.4,,€ par litre,carburants,,,publié,S198,"Promesse de novembre 2026, retenue car la plus récente ; en mai 2026, « baisser d'un tiers l'accise » (S60)."
+zemmour,4,IFI,ifi,0,,€,,,,publié,S198,Suppression ; non chiffrable pour les profils (composition du patrimoine non précisée).
+tondelier,1,SMIC,smic_brut_mensuel,2000,,€ brut par mois,,,,publié,S341,Dès 2027
+tondelier,2,Abattement de 10 % sur les pensions,abattement_pensions,0,,€,,,,publié,S341,Suppression
+tondelier,3,APL,apl_coef,10,,% de hausse,,,,publié,S341,
+ruffin,1,Âge de départ,age_legal,60,,ans,,40 annuités,,publié,S200,
+ruffin,2,SMIC,smic_net_mensuel,1600,1501.94,€ net par mois,temps plein,,,publié,S200,"Le site écrit « SMIC à 1 600 € » sans dire brut ou net ; 1 600 € brut serait sous le SMIC brut (1 897,35 € au 1er décembre 2026), d'où la lecture nette (lecture de l'auteur)."
+villepin,1,Bascule des cotisations vers la CSG,gain_salaire_net,"{""min"": 100, ""max"": 200}",,"€ par mois (au SMIC ; en moyenne), à terme",,,,publié,S329,"« plus de 100 euros » au salaire minimum, « 200 euros » sur les salaires nets moyens, sur dix ans"
+villepin,2,Successions en ligne directe,transmission_sans_droits,1000000,,€,,,,publié,S329,"Exonération jusqu'à 1 M€ ; au-delà, 50 à 60 %"
+polony,1,Hausse des salaires,hausse_salaire_net,"{""min"": 20, ""max"": 30}",,%,,,,"publié, modalités non publiées",S351,
+cazeneuve,1,Aide aux étudiants boursiers,aide_boursiers,2000,,"€ au moins, par an",,deux premières années d'études,,publié,S92,
+cazeneuve,2,Avance jeunesse,avance_jeunesse,3000,,€,,"18-24 ans sans diplôme ni emploi, sous conditions de ressources",,publié,S92,

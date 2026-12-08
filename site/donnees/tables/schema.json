@@ -1,0 +1,1326 @@
+{
+ "parametres_methode": {
+  "description": "Paramètres de méthode : valeurs de référence communes à tous les candidats (methode.md), chacune avec sa source et sa date.",
+  "cle": [
+   "cle"
+  ],
+  "colonnes": {
+   "cle": {
+    "type": "id",
+    "requis": true
+   },
+   "valeur": {
+    "type": "nombre",
+    "requis": true
+   },
+   "unite": {
+    "type": "texte",
+    "requis": true
+   },
+   "libelle": {
+    "type": "texte",
+    "requis": true
+   },
+   "paragraphe_methode": {
+    "type": "texte",
+    "requis": true
+   },
+   "source": {
+    "type": "texte",
+    "requis": true
+   },
+   "source_id": {
+    "type": "id",
+    "ref": "sources"
+   },
+   "date_valeur": {
+    "type": "texte"
+   },
+   "date_decision": {
+    "type": "date"
+   }
+  }
+ },
+ "candidats": {
+  "description": "Candidats du périmètre, dans l'ordre du jeu publié. Le statut de grille (grille, liste à part, retiré, hors grille) suit les règles du § 1 de la méthode.",
+  "cle": [
+   "candidat_id"
+  ],
+  "colonnes": {
+   "candidat_id": {
+    "type": "id",
+    "requis": true
+   },
+   "ordre": {
+    "type": "entier",
+    "requis": true
+   },
+   "nom": {
+    "type": "texte",
+    "requis": true
+   },
+   "formation": {
+    "type": "texte",
+    "requis": true
+   },
+   "slug": {
+    "type": "id",
+    "requis": true
+   },
+   "titre_fiche": {
+    "type": "texte"
+   },
+   "statut": {
+    "type": "choix",
+    "requis": true,
+    "valeurs": [
+     "declare",
+     "primaire",
+     "retire",
+     "non_candidate"
+    ]
+   },
+   "statut_date": {
+    "type": "date"
+   },
+   "statut_source_id": {
+    "type": "id",
+    "ref": "sources"
+   },
+   "profondeur": {
+    "type": "choix",
+    "valeurs": [
+     "fiche complète",
+     "fiche courte"
+    ]
+   },
+   "programme": {
+    "type": "choix",
+    "valeurs": [
+     "officiel",
+     "non officialisé",
+     "ancien"
+    ]
+   },
+   "programme_date": {
+    "type": "date"
+   },
+   "programme_libelle": {
+    "type": "texte",
+    "requis": true
+   },
+   "mention_programme": {
+    "type": "texte"
+   },
+   "resume_neutre": {
+    "type": "texte",
+    "requis": true
+   },
+   "notes_budget": {
+    "type": "texte"
+   },
+   "grille_statut": {
+    "type": "choix",
+    "requis": true,
+    "valeurs": [
+     "grille",
+     "liste à part",
+     "retiré",
+     "hors grille"
+    ]
+   },
+   "grille_motif": {
+    "type": "texte"
+   },
+   "mention_fiabilite": {
+    "type": "texte"
+   }
+  }
+ },
+ "sources": {
+  "description": "Sources citées. Un identifiant n'est jamais réattribué. archive et empreinte : copie dans le dépôt privé presidentielle-2027-sources.",
+  "cle": [
+   "source_id"
+  ],
+  "colonnes": {
+   "source_id": {
+    "type": "id",
+    "requis": true
+   },
+   "ordre": {
+    "type": "entier",
+    "requis": true
+   },
+   "candidat_id": {
+    "type": "id",
+    "ref": "candidats"
+   },
+   "type": {
+    "type": "choix",
+    "valeurs": [
+     "programme",
+     "déclaration",
+     "tiers",
+     "donnée officielle",
+     "promoteur",
+     "presse"
+    ]
+   },
+   "organisme": {
+    "type": "texte",
+    "requis": true
+   },
+   "titre": {
+    "type": "texte",
+    "requis": true
+   },
+   "url": {
+    "type": "texte"
+   },
+   "date_publication": {
+    "type": "texte"
+   },
+   "date_consultation": {
+    "type": "date"
+   },
+   "archive": {
+    "type": "texte"
+   },
+   "empreinte": {
+    "type": "texte"
+   },
+   "mode_lecture": {
+    "type": "texte"
+   },
+   "limites_lecture": {
+    "type": "texte"
+   }
+  }
+ },
+ "mesures_types": {
+  "description": "Catalogue commun des mesures types : un repère appartient à une mesure type, pas à un candidat.",
+  "cle": [
+   "mesure_type_id"
+  ],
+  "colonnes": {
+   "mesure_type_id": {
+    "type": "id",
+    "requis": true
+   },
+   "libelle": {
+    "type": "texte",
+    "requis": true
+   },
+   "theme": {
+    "type": "texte",
+    "requis": true
+   },
+   "nature": {
+    "type": "choix",
+    "requis": true,
+    "valeurs": [
+     "dépense",
+     "recette",
+     "économie",
+     "baisse de prélèvement"
+    ]
+   },
+   "parametre": {
+    "type": "texte"
+   }
+  }
+ },
+ "reperes": {
+  "description": "Chiffres de comparaison. valeur_min et valeur_max en Md€ (grandeur de la mesure, sans signe), ou repère unitaire dont la valeur est un paramètre de méthode (parametre_methode x facteur, en € par unité).",
+  "cle": [
+   "repere_id"
+  ],
+  "colonnes": {
+   "repere_id": {
+    "type": "id",
+    "requis": true
+   },
+   "mesure_type_id": {
+    "type": "id",
+    "ref": "mesures_types"
+   },
+   "perimetre": {
+    "type": "texte"
+   },
+   "valeur_min": {
+    "type": "nombre"
+   },
+   "valeur_max": {
+    "type": "nombre"
+   },
+   "unite": {
+    "type": "texte",
+    "requis": true
+   },
+   "parametre_methode": {
+    "type": "id",
+    "ref": "parametres_methode"
+   },
+   "facteur": {
+    "type": "nombre"
+   },
+   "euros_de": {
+    "type": "texte"
+   },
+   "horizon": {
+    "type": "texte"
+   },
+   "origine": {
+    "type": "choix",
+    "valeurs": [
+     "tiers",
+     "donnée officielle",
+     "promoteur",
+     "calcul de l'auteur"
+    ]
+   },
+   "origine_texte": {
+    "type": "texte"
+   },
+   "annee_comparaison": {
+    "type": "texte"
+   },
+   "formule": {
+    "type": "texte"
+   },
+   "source_id": {
+    "type": "id",
+    "ref": "sources"
+   },
+   "page": {
+    "type": "texte"
+   },
+   "valable_du": {
+    "type": "date"
+   },
+   "remplace_repere_id": {
+    "type": "id",
+    "ref": "reperes"
+   }
+  }
+ },
+ "mesures": {
+  "description": "Une ligne par mesure d'un candidat (ligne de la grille). regle : règle de la méthode appliquée ; sens : effet sur le solde public.",
+  "cle": [
+   "mesure_id"
+  ],
+  "colonnes": {
+   "mesure_id": {
+    "type": "id",
+    "requis": true
+   },
+   "candidat_id": {
+    "type": "id",
+    "requis": true,
+    "ref": "candidats"
+   },
+   "ligne_id": {
+    "type": "texte",
+    "requis": true
+   },
+   "ordre": {
+    "type": "entier",
+    "requis": true
+   },
+   "libelle": {
+    "type": "texte",
+    "requis": true
+   },
+   "nature": {
+    "type": "texte"
+   },
+   "sens": {
+    "type": "choix",
+    "requis": true,
+    "valeurs": [
+     "améliore",
+     "dégrade",
+     "neutre"
+    ]
+   },
+   "regle": {
+    "type": "choix",
+    "requis": true,
+    "valeurs": [
+     "non vérifiable précise",
+     "coût du candidat",
+     "enveloppe",
+     "enveloppe ou coût du candidat",
+     "à risque",
+     "ajustement",
+     "chiffrage du candidat hors total",
+     "lecture du candidat",
+     "autofinancement non crédité",
+     "non vérifiable floue",
+     "non rattaché",
+     "retour mécanique non crédité",
+     "non créditée (mécanisme)",
+     "neutre",
+     "ponctuelle",
+     "croissance",
+     "hors programme",
+     "non chiffrée",
+     "non trouvé",
+     "chiffrage de l'auteur",
+     "calcul de l'auteur",
+     "chiffrage d'un tiers",
+     "confrontée",
+     "incluse dans une autre ligne"
+    ]
+   },
+   "fragile": {
+    "type": "booleen",
+    "requis": true
+   },
+   "mesure_type_id": {
+    "type": "id",
+    "ref": "mesures_types"
+   },
+   "repere_id": {
+    "type": "id",
+    "ref": "reperes"
+   },
+   "parametre_min": {
+    "type": "nombre"
+   },
+   "parametre_max": {
+    "type": "nombre"
+   },
+   "parametre_texte": {
+    "type": "texte"
+   },
+   "compte_chiffres_fiables": {
+    "type": "booleen",
+    "requis": true
+   },
+   "ordre_chiffres_fiables": {
+    "type": "entier"
+   },
+   "montant_confronte": {
+    "type": "nombre"
+   },
+   "poste_repere": {
+    "type": "booleen",
+    "requis": true
+   },
+   "active": {
+    "type": "booleen",
+    "requis": true
+   },
+   "active_depuis": {
+    "type": "date"
+   },
+   "provenance": {
+    "type": "texte"
+   },
+   "traitement": {
+    "type": "texte"
+   },
+   "traitement_publie": {
+    "type": "texte"
+   }
+  }
+ },
+ "montants_annonces": {
+  "description": "Montants annoncés par les candidats (table d'ajout seul : une annonce remplacée garde sa ligne, remplace_par nomme la suivante). niveau_2032_md : lecture au niveau de 2032 (méthode, § 2, règle 1), signée.",
+  "cle": [
+   "annonce_id"
+  ],
+  "colonnes": {
+   "annonce_id": {
+    "type": "id",
+    "requis": true
+   },
+   "mesure_id": {
+    "type": "id",
+    "requis": true,
+    "ref": "mesures"
+   },
+   "valeur_min_md": {
+    "type": "nombre"
+   },
+   "valeur_max_md": {
+    "type": "nombre"
+   },
+   "retenu_dans_total_md": {
+    "type": "nombre"
+   },
+   "montant_texte": {
+    "type": "texte"
+   },
+   "niveau_2032_md": {
+    "type": "nombre"
+   },
+   "exclue": {
+    "type": "booleen",
+    "requis": true
+   },
+   "horizon_annonce": {
+    "type": "texte"
+   },
+   "source_id": {
+    "type": "id",
+    "ref": "sources"
+   },
+   "page_ou_ancre": {
+    "type": "texte"
+   },
+   "date_annonce": {
+    "type": "date"
+   },
+   "remplace_par": {
+    "type": "id",
+    "ref": "montants_annonces"
+   },
+   "note": {
+    "type": "texte"
+   }
+  }
+ },
+ "lectures": {
+  "description": "Lectures propres à une ligne : valeur publiée que les règles générales du moteur ne redonnent pas, avec son motif. nature : lecture documentée (règle ou décision écrite), ou asymétrie (à corriger par une correction datée).",
+  "cle": null,
+  "colonnes": {
+   "mesure_id": {
+    "type": "id",
+    "requis": true,
+    "ref": "mesures"
+   },
+   "champ": {
+    "type": "choix",
+    "requis": true,
+    "valeurs": [
+     "retenu",
+     "favorable",
+     "defavorable",
+     "milieu",
+     "ecart_max_applique",
+     "strict_sortie",
+     "si_floues_creditees",
+     "ecart_min",
+     "ecart_max",
+     "categorie_verdict"
+    ]
+   },
+   "valeur": {
+    "type": "json"
+   },
+   "valeur_regle_generale": {
+    "type": "json"
+   },
+   "nature": {
+    "type": "texte",
+    "requis": true
+   },
+   "motif": {
+    "type": "texte"
+   }
+  }
+ },
+ "variantes": {
+  "description": "Variantes de calcul publiées à côté du solde. générique : même définition pour tous ; propre : substitutions de valeurs pour les lignes nommées (null = bout favorable de la ligne).",
+  "cle": null,
+  "colonnes": {
+   "candidat_id": {
+    "type": "id",
+    "requis": true,
+    "ref": "candidats"
+   },
+   "ordre": {
+    "type": "entier",
+    "requis": true
+   },
+   "libelle": {
+    "type": "texte",
+    "requis": true
+   },
+   "type": {
+    "type": "choix",
+    "requis": true,
+    "valeurs": [
+     "générique",
+     "propre"
+    ]
+   },
+   "substitutions": {
+    "type": "json"
+   },
+   "fragiles_comptees": {
+    "type": "liste"
+   }
+  }
+ },
+ "fiches_lignes": {
+  "description": "Textes rédigés des lignes affichées dans les fiches (verdict, chiffre de comparaison, traitement). Les nombres de ces textes sont contrôlés contre les sorties.",
+  "cle": null,
+  "colonnes": {
+   "mesure_id": {
+    "type": "id",
+    "requis": true,
+    "ref": "mesures"
+   },
+   "ordre": {
+    "type": "entier",
+    "requis": true
+   },
+   "libelle_affiche": {
+    "type": "texte",
+    "requis": true
+   },
+   "nature_affichee": {
+    "type": "texte"
+   },
+   "verdict_libelle": {
+    "type": "texte",
+    "requis": true
+   },
+   "repere_texte": {
+    "type": "texte"
+   },
+   "origine_comparaison": {
+    "type": "texte"
+   },
+   "annee_comparaison": {
+    "type": "texte"
+   },
+   "traitement_texte": {
+    "type": "texte"
+   }
+  }
+ },
+ "totaux_annonces": {
+  "description": "Totaux annoncés par les candidats. Ils servent aux variantes et à l'affichage, jamais au solde principal (méthode, § 2, règle 4). perimetre « bilan du candidat » : bilan d'ensemble publié par le candidat, affiché à côté du solde annoncé ; « annonce globale sans ligne » : annonce chiffrée comptée dans le solde annoncé sans ligne propre.",
+  "cle": null,
+  "colonnes": {
+   "candidat_id": {
+    "type": "id",
+    "requis": true,
+    "ref": "candidats"
+   },
+   "perimetre": {
+    "type": "choix",
+    "requis": true,
+    "valeurs": [
+     "dépenses nouvelles",
+     "économies",
+     "recettes nouvelles",
+     "solde net",
+     "bilan du candidat",
+     "annonce globale sans ligne"
+    ]
+   },
+   "valeur_md": {
+    "type": "nombre"
+   },
+   "valeur_min_md": {
+    "type": "nombre"
+   },
+   "valeur_max_md": {
+    "type": "nombre"
+   },
+   "sources": {
+    "type": "liste",
+    "ref": "sources"
+   },
+   "texte": {
+    "type": "texte"
+   },
+   "pourquoi": {
+    "type": "texte"
+   },
+   "poste": {
+    "type": "texte"
+   },
+   "horizon_annonce": {
+    "type": "texte"
+   },
+   "detaille": {
+    "type": "booleen"
+   },
+   "date_annonce": {
+    "type": "date"
+   }
+  }
+ },
+ "transparence": {
+  "description": "Les sept critères de transparence (méthode, § 1), en oui ou non, chacun justifié. « Non trouvé » vaut non.",
+  "cle": null,
+  "colonnes": {
+   "candidat_id": {
+    "type": "id",
+    "requis": true,
+    "ref": "candidats"
+   },
+   "ordre": {
+    "type": "entier",
+    "requis": true
+   },
+   "critere": {
+    "type": "texte",
+    "requis": true
+   },
+   "valeur": {
+    "type": "booleen",
+    "requis": true
+   },
+   "justification": {
+    "type": "texte"
+   },
+   "source_id": {
+    "type": "id",
+    "ref": "sources"
+   },
+   "date": {
+    "type": "date"
+   }
+  }
+ },
+ "documents_lus": {
+  "description": "Documents lus pour chaque candidat, dans l'ordre d'affichage (un même document peut être cité deux fois).",
+  "cle": null,
+  "colonnes": {
+   "candidat_id": {
+    "type": "id",
+    "requis": true,
+    "ref": "candidats"
+   },
+   "ordre": {
+    "type": "entier",
+    "requis": true
+   },
+   "source_id": {
+    "type": "id",
+    "requis": true,
+    "ref": "sources"
+   }
+  }
+ },
+ "remarques": {
+  "description": "Remarques de calcul affichées dans la fiche de chaque candidat (textes rédigés, contrôlés contre les sorties).",
+  "cle": null,
+  "colonnes": {
+   "candidat_id": {
+    "type": "id",
+    "requis": true,
+    "ref": "candidats"
+   },
+   "ordre": {
+    "type": "entier",
+    "requis": true
+   },
+   "texte": {
+    "type": "texte",
+    "requis": true
+   }
+  }
+ },
+ "chiffres_cles": {
+  "description": "Case « Ce que dit le programme » : chiffres clés du candidat, chacun avec sa source.",
+  "cle": null,
+  "colonnes": {
+   "candidat_id": {
+    "type": "id",
+    "requis": true,
+    "ref": "candidats"
+   },
+   "ordre": {
+    "type": "entier",
+    "requis": true
+   },
+   "libelle": {
+    "type": "texte",
+    "requis": true
+   },
+   "valeur": {
+    "type": "texte",
+    "requis": true
+   },
+   "source": {
+    "type": "texte",
+    "requis": true
+   }
+  }
+ },
+ "trajectoires": {
+  "description": "Trajectoire de déficit et de dette annoncée par le candidat.",
+  "cle": null,
+  "colonnes": {
+   "candidat_id": {
+    "type": "id",
+    "requis": true,
+    "ref": "candidats"
+   },
+   "ordre": {
+    "type": "entier",
+    "requis": true
+   },
+   "annee": {
+    "type": "entier",
+    "requis": true
+   },
+   "deficit_pct_pib": {
+    "type": "nombre"
+   },
+   "comparateur": {
+    "type": "texte"
+   },
+   "dette_pct_pib": {
+    "type": "nombre"
+   },
+   "source": {
+    "type": "texte"
+   },
+   "note": {
+    "type": "texte"
+   }
+  }
+ },
+ "mesures_cles": {
+  "description": "Mesures phares par thème, telles que le candidat les chiffre (cout_annonce positif = dégradation du solde). cles : champs facultatifs présents, dans l'ordre publié.",
+  "cle": null,
+  "colonnes": {
+   "candidat_id": {
+    "type": "id",
+    "requis": true,
+    "ref": "candidats"
+   },
+   "ordre": {
+    "type": "entier",
+    "requis": true
+   },
+   "theme": {
+    "type": "texte",
+    "requis": true
+   },
+   "intitule": {
+    "type": "texte",
+    "requis": true
+   },
+   "cout_annonce": {
+    "type": "json"
+   },
+   "origine_chiffrage": {
+    "type": "texte",
+    "requis": true
+   },
+   "sources": {
+    "type": "liste",
+    "ref": "sources"
+   },
+   "horizon": {
+    "type": "texte"
+   },
+   "unite": {
+    "type": "texte"
+   },
+   "note": {
+    "type": "texte"
+   },
+   "cles": {
+    "type": "liste"
+   }
+  }
+ },
+ "menages_profils": {
+  "description": "Cas-types de « Et pour moi ? » et leurs variantes de calcul. simulation : paramètres passés au simulateur (revenus nets mensuels, situation) ; affiche : cas-type publié.",
+  "cle": [
+   "profil_id"
+  ],
+  "colonnes": {
+   "profil_id": {
+    "type": "id",
+    "requis": true
+   },
+   "ordre": {
+    "type": "entier",
+    "requis": true
+   },
+   "affiche": {
+    "type": "booleen",
+    "requis": true
+   },
+   "libelle": {
+    "type": "texte"
+   },
+   "description": {
+    "type": "texte"
+   },
+   "simulation": {
+    "type": "json",
+    "requis": true
+   }
+  }
+ },
+ "menages_baremes": {
+  "description": "Barèmes de l'année de référence du simulateur des ménages (simulateur/moteur.py, dictionnaire P). Contrôle : table identique au moteur.",
+  "cle": [
+   "cle"
+  ],
+  "colonnes": {
+   "cle": {
+    "type": "id",
+    "requis": true
+   },
+   "valeur": {
+    "type": "json",
+    "requis": true
+   },
+   "reference": {
+    "type": "texte"
+   }
+  }
+ },
+ "menages_effets": {
+  "description": "Effet de chaque programme sur chaque cas-type : textes rédigés et façon de lire le montant dans les sorties du simulateur (min_calcul, max_calcul). Montants : sorties, jamais saisies. null = mesure non chiffrable.",
+  "cle": null,
+  "colonnes": {
+   "candidat_id": {
+    "type": "id",
+    "requis": true,
+    "ref": "candidats"
+   },
+   "profil_id": {
+    "type": "id",
+    "requis": true,
+    "ref": "menages_profils"
+   },
+   "min_calcul": {
+    "type": "texte"
+   },
+   "max_calcul": {
+    "type": "texte"
+   },
+   "hypotheses": {
+    "type": "texte",
+    "requis": true
+   },
+   "source": {
+    "type": "texte"
+   },
+   "niveau_confiance": {
+    "type": "texte"
+   },
+   "niveau_confiance_detail": {
+    "type": "texte"
+   }
+  }
+ },
+ "menages_parametres": {
+  "description": "Paramètres des mesures qui touchent les ménages, tels que les candidats les publient.",
+  "cle": null,
+  "colonnes": {
+   "candidat_id": {
+    "type": "id",
+    "requis": true,
+    "ref": "candidats"
+   },
+   "ordre": {
+    "type": "entier",
+    "requis": true
+   },
+   "mesure": {
+    "type": "texte",
+    "requis": true
+   },
+   "parametre": {
+    "type": "texte",
+    "requis": true
+   },
+   "valeur_proposee": {
+    "type": "json"
+   },
+   "valeur_actuelle": {
+    "type": "nombre"
+   },
+   "unite": {
+    "type": "texte"
+   },
+   "assiette": {
+    "type": "texte"
+   },
+   "seuil": {
+    "type": "texte"
+   },
+   "date_effet": {
+    "type": "texte"
+   },
+   "statut": {
+    "type": "texte"
+   },
+   "source": {
+    "type": "texte"
+   },
+   "note": {
+    "type": "texte"
+   }
+  }
+ },
+ "menages_non_chiffrables": {
+  "description": "Mesures annoncées pour les ménages, non chiffrables faute de paramètre publié.",
+  "cle": null,
+  "colonnes": {
+   "candidat_id": {
+    "type": "id",
+    "requis": true,
+    "ref": "candidats"
+   },
+   "ordre": {
+    "type": "entier",
+    "requis": true
+   },
+   "texte": {
+    "type": "texte",
+    "requis": true
+   }
+  }
+ },
+ "situation_depart": {
+  "description": "Situation de départ des finances publiques : indicateurs, période, source.",
+  "cle": [
+   "cle"
+  ],
+  "colonnes": {
+   "cle": {
+    "type": "id",
+    "requis": true
+   },
+   "ordre": {
+    "type": "entier",
+    "requis": true
+   },
+   "valeur": {
+    "type": "nombre",
+    "requis": true
+   },
+   "periode": {
+    "type": "texte"
+   },
+   "source_id": {
+    "type": "id",
+    "ref": "sources"
+   },
+   "en_tete": {
+    "type": "booleen",
+    "requis": true
+   }
+  }
+ },
+ "trajectoire_reference": {
+  "description": "Trajectoire à politique inchangée (scénario de référence d'un tiers).",
+  "cle": null,
+  "colonnes": {
+   "annee": {
+    "type": "entier",
+    "requis": true
+   },
+   "deficit_pct_pib": {
+    "type": "nombre"
+   },
+   "dette_pct_pib": {
+    "type": "nombre"
+   },
+   "convention": {
+    "type": "texte"
+   },
+   "source_id": {
+    "type": "id",
+    "ref": "sources"
+   }
+  }
+ },
+ "lectures_fiabilite": {
+  "description": "Autre lecture publiée à côté de « Chiffres fiables ? » : la ligne nommée est confrontée à un autre chiffre de comparaison.",
+  "cle": null,
+  "colonnes": {
+   "candidat_id": {
+    "type": "id",
+    "requis": true,
+    "ref": "candidats"
+   },
+   "mesure_id": {
+    "type": "id",
+    "requis": true,
+    "ref": "mesures"
+   },
+   "valeur_min": {
+    "type": "nombre",
+    "requis": true
+   },
+   "valeur_max": {
+    "type": "nombre",
+    "requis": true
+   },
+   "texte": {
+    "type": "texte",
+    "requis": true
+   }
+  }
+ },
+ "decisions": {
+  "description": "Décisions et arbitrages datés (registre des arbitrages délégués ; les décisions de l'auteur sont au journal des décisions).",
+  "cle": [
+   "decision_id"
+  ],
+  "colonnes": {
+   "decision_id": {
+    "type": "id",
+    "requis": true
+   },
+   "date": {
+    "type": "date",
+    "requis": true
+   },
+   "niveau": {
+    "type": "texte"
+   },
+   "portee": {
+    "type": "choix",
+    "valeurs": [
+     "règle générale",
+     "cas"
+    ]
+   },
+   "texte": {
+    "type": "texte",
+    "requis": true
+   },
+   "decision": {
+    "type": "texte"
+   },
+   "regle_ou_precedent": {
+    "type": "texte"
+   },
+   "paragraphe_methode": {
+    "type": "texte"
+   },
+   "effet_connu_avant": {
+    "type": "choix",
+    "valeurs": [
+     "oui",
+     "non"
+    ]
+   },
+   "tables_touchees": {
+    "type": "texte"
+   }
+  }
+ },
+ "historique": {
+  "description": "Sections datées du rapport (annexe F, annonces modifiées par les candidats ; les corrections sont dans la table corrections depuis le 07/12/2026) : une ligne garde la valeur de sa date, elle n'est jamais recalculée depuis le jeu du jour. Table d'ajout : on ajoute des lignes, on ne réécrit pas les anciennes.",
+  "cle": null,
+  "colonnes": {
+   "section": {
+    "type": "choix",
+    "requis": true,
+    "valeurs": [
+     "annexe_f",
+     "annonces_modifiees"
+    ]
+   },
+   "ordre": {
+    "type": "entier",
+    "requis": true
+   },
+   "date": {
+    "type": "texte"
+   },
+   "texte": {
+    "type": "texte"
+   }
+  }
+ },
+ "corrections": {
+  "description": "Section « Corrections » du rapport et page /corrections/ (depuis le 07/12/2026 ; avant, dans la table historique). Une ligne par paragraphe, ligne de tableau ou point de liste d'une correction, dans l'ordre (ligne). date : jour de la correction ; rubrique : erreur (erreur, oubli ou texte inexact corrigé, données de contexte mises à jour), annonce (document ou annonce d'un candidat lu, candidatures), methode (règle, repère, choix de calcul, présentation). resume : une phrase « ce qui change pour le lecteur », sur la première ligne de la correction, obligatoire après le 07/12/2026. Table d'ajout : une ligne datée n'est jamais réécrite.",
+  "cle": null,
+  "colonnes": {
+   "correction_id": {
+    "type": "id",
+    "requis": true
+   },
+   "ligne": {
+    "type": "entier",
+    "requis": true
+   },
+   "date": {
+    "type": "date",
+    "requis": true
+   },
+   "rubrique": {
+    "type": "choix",
+    "requis": true,
+    "valeurs": [
+     "erreur",
+     "annonce",
+     "methode"
+    ]
+   },
+   "texte": {
+    "type": "texte",
+    "requis": true
+   },
+   "resume": {
+    "type": "texte"
+   }
+  }
+ },
+ "corrections_lettres": {
+  "description": "Lettres principales qui ont bougé (« Ça tient ? », « Chiffres fiables ? »), telles que la correction nommée les écrit ; tableau en tête de la section « Corrections ». Ni les variantes de calcul ni le solde avec les mesures juridiquement fragiles.",
+  "cle": null,
+  "colonnes": {
+   "correction_id": {
+    "type": "id",
+    "requis": true
+   },
+   "candidat_id": {
+    "type": "id",
+    "requis": true,
+    "ref": "candidats"
+   },
+   "axe": {
+    "type": "choix",
+    "requis": true,
+    "valeurs": [
+     "ça tient",
+     "chiffres fiables"
+    ]
+   },
+   "avant": {
+    "type": "texte",
+    "requis": true
+   },
+   "apres": {
+    "type": "texte",
+    "requis": true
+   }
+  }
+ },
+ "incoherences": {
+  "description": "Incohérences relevées dans les documents d'un candidat (grille : travail/incoherences/grille.md, fixée le 07/12/2026 avant toute lecture) : deux passages de documents publiés par le candidat, sa campagne ou son parti en son nom, qui font deux énoncés incompatibles sur une même mesure ou un même total. releves : deux (cas trouvé par les deux relevés indépendants) ou un (trouvé par un seul, vérifié par la production sur le document).",
+  "cle": [
+   "incoherence_id"
+  ],
+  "colonnes": {
+   "incoherence_id": {
+    "type": "id",
+    "requis": true
+   },
+   "candidat_id": {
+    "type": "id",
+    "requis": true,
+    "ref": "candidats"
+   },
+   "mesure": {
+    "type": "texte",
+    "requis": true
+   },
+   "nature": {
+    "type": "choix",
+    "requis": true,
+    "valeurs": [
+     "montant",
+     "perimetre",
+     "calendrier",
+     "total"
+    ]
+   },
+   "source_a": {
+    "type": "id",
+    "requis": true,
+    "ref": "sources"
+   },
+   "endroit_a": {
+    "type": "texte",
+    "requis": true
+   },
+   "citation_a": {
+    "type": "texte",
+    "requis": true
+   },
+   "valeur_a": {
+    "type": "texte"
+   },
+   "source_b": {
+    "type": "id",
+    "requis": true,
+    "ref": "sources"
+   },
+   "endroit_b": {
+    "type": "texte",
+    "requis": true
+   },
+   "citation_b": {
+    "type": "texte",
+    "requis": true
+   },
+   "valeur_b": {
+    "type": "texte"
+   },
+   "ecart": {
+    "type": "texte"
+   },
+   "constat": {
+    "type": "texte",
+    "requis": true
+   },
+   "releves": {
+    "type": "choix",
+    "requis": true,
+    "valeurs": [
+     "deux",
+     "un"
+    ]
+   },
+   "date_releve": {
+    "type": "date",
+    "requis": true
+   }
+  }
+ },
+ "organismes": {
+  "description": "Organismes non publics cités comme repère ou comme source (groupes de réflexion, ONG, fédérations, syndicats, organismes paritaires) : qui ils sont, d'après leurs propres documents (décision de Nicolas du 07/12/2026, 20 h 15 : la même description factuelle pour chacun, sans jugement). orientation : seulement celle que l'organisme affiche lui-même ; sinon vide.",
+  "cle": [
+   "organisme_id"
+  ],
+  "colonnes": {
+   "organisme_id": {
+    "type": "id",
+    "requis": true
+   },
+   "nom": {
+    "type": "texte",
+    "requis": true
+   },
+   "forme_juridique": {
+    "type": "texte"
+   },
+   "creation": {
+    "type": "texte"
+   },
+   "financement": {
+    "type": "texte"
+   },
+   "presentation": {
+    "type": "texte"
+   },
+   "orientation": {
+    "type": "texte"
+   },
+   "source_url": {
+    "type": "texte",
+    "requis": true
+   },
+   "source_titre": {
+    "type": "texte"
+   },
+   "date_lecture": {
+    "type": "date",
+    "requis": true
+   }
+  }
+ }
+}

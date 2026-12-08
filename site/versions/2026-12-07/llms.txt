@@ -1,0 +1,35 @@
+# chiffrage2027.fr
+
+> Chiffrage des programmes économiques et budgétaires des candidats à l'élection présidentielle française de 2027. Même méthode pour tous ; chaque chiffre est daté et sourcé. Auteur : Nicolas Langlois d'Estaintot. État au 2026-12-07 ; dernière publication le 2026-12-07. Contenu sous licence CC BY 4.0.
+
+## Pages principales
+
+- [Le budget](https://chiffrage2027.fr/le-budget/) : la grille (solde annoncé, solde vérifié, lettre « Ça tient ? », niveau « Chiffres fiables ? »), en tableau dans le HTML
+- [Et pour moi ?](https://chiffrage2027.fr/et-pour-moi/) : effet de chaque programme sur un foyer, en euros par an
+- [Le rapport](https://chiffrage2027.fr/rapport/) : fiches, détail des calculs, sources
+- [Méthode](https://chiffrage2027.fr/methode/) : règles de calcul, limites, choix datés
+- [Corrections](https://chiffrage2027.fr/corrections/) : toutes les corrections, datées
+- [Annonces modifiées](https://chiffrage2027.fr/annonces-modifiees/) : ce que les candidats ont changé
+
+## Fiches des candidats
+
+- [Gabriel Attal](https://chiffrage2027.fr/gabriel-attal/)
+- [Raphaël Glucksmann](https://chiffrage2027.fr/raphael-glucksmann/)
+- [Marine Le Pen](https://chiffrage2027.fr/marine-le-pen/)
+- [David Lisnard](https://chiffrage2027.fr/david-lisnard/)
+- [Jean-Luc Mélenchon](https://chiffrage2027.fr/jean-luc-melenchon/)
+- [Édouard Philippe](https://chiffrage2027.fr/edouard-philippe/)
+- [Bruno Retailleau](https://chiffrage2027.fr/bruno-retailleau/)
+- [Marine Tondelier](https://chiffrage2027.fr/marine-tondelier/)
+- [Dominique de Villepin](https://chiffrage2027.fr/dominique-de-villepin/)
+- [Éric Zemmour](https://chiffrage2027.fr/eric-zemmour/)
+- [Bernard Cazeneuve](https://chiffrage2027.fr/bernard-cazeneuve/)
+- [Natacha Polony](https://chiffrage2027.fr/natacha-polony/)
+- [Teddy Riner](https://chiffrage2027.fr/teddy-riner/)
+- [Fabien Roussel](https://chiffrage2027.fr/fabien-roussel/)
+- [François Ruffin](https://chiffrage2027.fr/francois-ruffin/)
+
+## À savoir
+
+- La grille juge le chiffrage, pas les mesures ni les candidats ; elle ne donne ni note unique ni classement.
+- Citer : « chiffrage2027.fr, Nicolas Langlois d'Estaintot, données au 2026-12-07, CC BY 4.0 ».

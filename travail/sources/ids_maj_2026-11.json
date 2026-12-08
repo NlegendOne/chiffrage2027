@@ -1,0 +1,57 @@
+{
+ "note": "Identifiants des sources ajoutées pendant la mise à jour de novembre 2026, gelés le 24/11/2026 pour qu'une source nouvelle ne renumérote pas les précédentes (même règle que ids_v612.json). Ajout du 27/11/2026 : S336 à S340 (mise à jour R26), gelés pour être cités par les cas-types.",
+ "sources": [
+  {
+   "id": "S328",
+   "url": "https://www.youtube.com/watch?v=DvPGcz-3NHY"
+  },
+  {
+   "id": "S329",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
+  },
+  {
+   "id": "S330",
+   "url": "https://www.insee.fr/fr/statistiques/fichier/9087193/ip2132.pdf"
+  },
+  {
+   "id": "S331",
+   "url": "https://adrien-fabre.com/Documents/budget_RN2027.pdf"
+  },
+  {
+   "id": "S332",
+   "url": "https://edouardphilippe.fr/programme/comptes-publics"
+  },
+  {
+   "id": "S333",
+   "url": "https://doc.parti.re/2026/Lettre-finances-publiques.pdf"
+  },
+  {
+   "id": "S334",
+   "url": "https://www.publicsenat.fr/actualites/economie/presidentielle-que-proposent-les-candidats-pour-augmenter-les-salaires"
+  },
+  {
+   "id": "S335",
+   "url": "https://x.com/GabrielAttal/status/2122419108696244385"
+  },
+  {
+   "id": "S336",
+   "url": "https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655"
+  },
+  {
+   "id": "S337",
+   "url": "https://www.economiematin.fr/assurance-chomage-zemmour-rupture-conventionnelle-indemnisation"
+  },
+  {
+   "id": "S338",
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17008"
+  },
+  {
+   "id": "S339",
+   "url": "https://www.lejdd.fr/politique/eric-zemmour-au-jdd-tout-faire-pour-que-notre-avenir-soit-francais-188724"
+  },
+  {
+   "id": "S340",
+   "url": "https://www.unenouvelleenergie.fr/changer-de-logiciel-fiscal/"
+  }
+ ]
+}

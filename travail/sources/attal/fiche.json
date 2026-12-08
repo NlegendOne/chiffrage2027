@@ -1,0 +1,375 @@
+{
+ "candidat": "attal",
+ "nom": "Gabriel Attal",
+ "parti": "Renaissance",
+ "etape": "8b",
+ "methode": "METHODE_V6.md",
+ "statut": "campagne « Attal Président » ; statut v5 « primaire » à revérifier",
+ "date_programme": "brochure « Un temps d'avance » du 02/12/2026 (lue le 05/12/2026) et site attalpresident.fr (173 pages de mesures, inchangées depuis le 28/11/2026)",
+ "consulte_le": "2026-12-05",
+ "montants_annonces": [
+  {
+   "mesure": "Économies, deux tiers sur la dépense sociale",
+   "montant": 150,
+   "source": "A3 (site) ; 120 à 150 sur dix ans selon A4"
+  },
+  {
+   "mesure": "« Frein d'urgence » dès 2027",
+   "montant": 20,
+   "source": "A3"
+  },
+  {
+   "mesure": "100 000 postes en moins",
+   "montant": 7,
+   "source": "A4 (presse ; aucun montant sur le site)"
+  },
+  {
+   "mesure": "Réforme de l'assurance chômage (économies affectées à la baisse des cotisations)",
+   "montant": 5,
+   "source": "A3"
+  },
+  {
+   "mesure": "Plan IA et innovation d'ici dix ans, moitié publique",
+   "montant": 200,
+   "source": "A3"
+  },
+  {
+   "mesure": "Droit au brut",
+   "montant": "+250 € nets par mois au salaire médian ; 40 Md€ selon le parti (presse)",
+   "source": "A3, A6"
+  },
+  {
+   "mesure": "Déficit",
+   "montant": "sous 3 % avant 2032 ; zéro en 2037",
+   "source": "A3, A4"
+  }
+ ],
+ "totaux": {
+  "economies": "150 Md€ (horizon non précisé sur le site)",
+  "rattache": 12.0,
+  "croissance": "aucune",
+  "cible": "déficit sous 3 % avant 2032, équilibre en 2037",
+  "baisses_d_impots": "aucune hausse pendant 5 ans"
+ },
+ "fact_check": {
+  "confrontes": [
+   {
+    "id": "A-chomage",
+    "ligne": "Réforme de l'assurance chômage",
+    "montant": 5.0,
+    "ecart_min": 0.0,
+    "ecart_max": 1.4,
+    "verdict": "surestimé possible",
+    "repere": "Reprise de la réforme de 2024 : 3,6 Md€ par an selon le ministère du Travail de son gouvernement ; 4 à 5,4 Md€ par an en rythme de croisière selon l'Unédic. La brochure « Un temps d'avance » du 02/12/2026 donne deux chiffres : 5 Md€ (p. 17, comme le site depuis juillet 2026) et, dans son tableau (p. 21), 1 Md€ au budget 2028 puis 12 Md€ « cumulés sur la période 2029-2032 », soit 4 Md€ par an (1 + 12 / 4, calcul de l'auteur). Entre ses deux chiffres, le plus bas (4) est compté au solde et le plus éloigné du repère (5) est confronté (méthode, § 2, règle 7). Écart : 0 à 5 - 3,6. Paramètres 2027 non publiés.",
+    "origine_comparaison": "chiffrage d'un tiers (Unédic, relayé par FO) ; objectif chiffré du gouvernement pour sa propre réforme, soit un chiffrage de promoteur (n° 51)",
+    "annee_comparaison": "2024",
+    "modification": "mise à jour du 05/12/2026 (R35)"
+   },
+   {
+    "id": "A-brut",
+    "ligne": "Droit au brut : suppression de la CSG sur les salaires, gain plafonné à 270 € par mois (depuis le 2 décembre 2026)",
+    "montant": 40.0,
+    "ecart_min": 25.83,
+    "ecart_max": 28.72,
+    "verdict": "sous-estimé",
+    "repere": "La brochure « Un temps d'avance » du 02/12/2026 écrit « jusqu'à 270 € d'augmentation nette par mois pour tous les salariés, en supprimant la CSG sur les revenus d'activité » (engagement n° 10) et « la suppression de la CSG sur les salaires inférieurs à 3 000 € bruts coûte environ 40 Mds€ » (p. 17). Le texte se lit de deux façons. Lecture retenue : la CSG (9,2 % de 98,25 % du salaire brut) est supprimée pour tous les salariés sur la part du salaire qui ne dépasse pas 3 000 € bruts, soit un gain plafonné à 271 € par mois : 65,83 Md€ (calcul de l'auteur : CSG prélevée sur les salaires, 91 Md€, d'après la DREES, 2024, et la Commission des comptes de la Sécurité sociale, juin 2025 ; part du salaire sous le plafond d'après la distribution des salaires en équivalent temps plein, Insee) ; 68,72 Md€ en comptant tout sauf les indépendants. Autre lecture, publiée à côté : la CSG n'est supprimée que pour les salaires inférieurs à 3 000 € bruts, 30,69 Md€ ; le chiffre du candidat serait alors supérieur au coût calculé. Entre deux lectures de son texte, la moins favorable au solde est retenue (méthode, § 2, règle 7). Le 16/11/2026, le candidat parlait d'une suppression sans plafond, « en moyenne 270 euros », pour « autour de 50 milliards » (91 Md€ selon le même calcul). Aucun chiffrage de tiers trouvé.",
+    "origine_comparaison": "calcul de l'auteur à partir de données officielles (DREES, Commission des comptes de la Sécurité sociale, Insee)",
+    "annee_comparaison": "2024",
+    "modification": "mise à jour du 05/12/2026 (R35)"
+   },
+   {
+    "id": "A-postes",
+    "ligne": "100 000 postes en moins",
+    "montant": 0.75,
+    "ecart_min": 0.0,
+    "ecart_max": 0.0,
+    "verdict": "cohérent",
+    "repere": "100 000 x 59 700 € par poste (calcul de l'auteur, méthode § 2.9 : rémunération des salariés des administrations publiques en 2025, cotisations employeur comprises, divisée par leur emploi en équivalent temps plein, Insee, comptes nationaux ; même coût par poste pour tous les candidats) = 5,97 Md€ par an une fois les postes supprimés. La brochure « Un temps d'avance » du 02/12/2026 compte 3 Md€ « cumulés sur la période 2029-2032 » (tableau, p. 21), soit 0,75 Md€ par an (calcul de l'auteur) ; avant, 7 Md€ (presse). Le repère est un niveau « à terme » : le calendrier des départs n'est pas publié, et le chiffre du candidat implique qu'ils ne sont pas achevés en 2032. Son chiffre est gardé (1,2 Md€ la dernière année si la montée est régulière) ; il reste sous le repère. Les primes de départ ont un coût initial non chiffré.",
+    "origine_comparaison": "calcul de l'auteur à partir de données officielles (Insee)",
+    "annee_comparaison": "2025",
+    "modification": "mise à jour du 05/12/2026 (R35)"
+   },
+   {
+    "id": "A-gel",
+    "ligne": "Année blanche sur les prestations sociales (budget 2028), petites retraites protégées",
+    "montant": 8.0,
+    "ecart_min": 0.9,
+    "ecart_max": 0.9,
+    "verdict": "surestimé",
+    "repere": "La brochure « Un temps d'avance » du 02/12/2026 chiffre la mesure à 8 Md€ (tableau, p. 21) et à « 5 à 10 Mds€ » (p. 17), fourchette qui contient ce chiffre : son chiffre de tableau est seul analysé (méthode, § 2, règle 7). Repère : 7,1 Md€, rendement de toute l'année blanche 2026 du plan de redressement du gouvernement (15/07/2025 : prestations, rémunérations publiques, barèmes de l'impôt sur le revenu et de la CSG), périmètre plus large, borne haute : son chiffre la dépasse de 0,9 Md€ ; 7,1 Md€ sont comptés. Seuil des petites retraites protégées non publié.",
+    "origine_comparaison": "chiffrage du gouvernement pour sa propre mesure, soit un chiffrage de promoteur (S144)",
+    "annee_comparaison": "2025",
+    "modification": "ligne confrontée depuis le 05/12/2026 (R35)"
+   }
+  ],
+  "a_risque": [],
+  "non_verifiables": [
+   {
+    "id": "A-ia",
+    "montant": 100.0,
+    "raison": "Part publique des 200 Md€ pour l'IA « d'ici dix ans » (moitié, calcul de l'auteur) : enveloppe.",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "A-total",
+    "montant": 53.75,
+    "raison": "Douze lignes du tableau « 150 Md€ d'économies sur le quinquennat » (brochure « Un temps d'avance » du 02/12/2026, p. 21) sans levier, liste ni paramètre : coup d'arrêt aux dépenses et gel des enveloppes (17), arrêts maladie et transports sanitaires (3 et 3), efficacité de la dépense de santé (5, puis 15 cumulés), dépense locale (5), train de vie de l'État (22 cumulés), frein aux dépenses sociales (16 cumulés), doublons et mille-feuille territorial (12 cumulés), fraudes (8 cumulés), durée de travail (5 cumulés), taux d'emploi (5 cumulés). Ramenées à l'année 2032 : 53,75 Md€ (calcul de l'auteur : 33 + 83 / 4).",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "A-etat",
+    "montant": 10.0,
+    "raison": "Année blanche pour l'État et ses opérateurs, hors école et régalien, au budget 2028 : 10 Md€ (brochure « Un temps d'avance » du 02/12/2026, tableau, p. 21) ; la page 17 écrit « gel des dépenses de l'État (15 Mds€) ». Aucun repère trouvé pour ce périmètre : créditée au chiffre du candidat, le moins favorable des deux.",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   }
+  ],
+  "changements_par_rapport_a_la_v5": [
+   "Assurance chômage : 5 Md€ (site) au lieu de « plus de 4 » ; repère de la réforme de 2024 (Unédic, gouvernement) au lieu de la convention de 2024",
+   "100 000 postes : 7 Md€ annoncés (entretien au Parisien), confrontés au coût par poste de la Cour des comptes",
+   "Ajoutés : droit au brut et plan IA (coûts hors totaux) ; critère « plan publié » oui"
+  ]
+ },
+ "incoherences": [
+  "Horizon des 150 Md€ : « sur dix ans » (Public Sénat, juillet 2026), « sur cinq ans » (octobre 2026), aucun sur le site.",
+  "Droit au brut : 40 Md€ de baisse de cotisations « financé à l'euro près » par des économies sur le modèle social, qui doivent aussi réduire le déficit ; une TVA sociale est évoquée dans la presse alors que le site promet « aucune hausse d'impôts pendant 5 ans ».",
+  "Les 5 Md€ de l'assurance chômage sont affectés à la baisse des cotisations : ils ne réduisent pas le déficit.",
+  "100 000 postes « dans l'État et les collectivités » (site) ou « de fonctionnaires d'État » (entretien)."
+ ],
+ "mesures_sans_montant": [
+  "année blanche (gel des prestations, hors petites retraites)",
+  "nouvelle réforme des retraites (durée de cotisation au lieu de l'âge)",
+  "plan contre les arrêts maladie",
+  "suppression d'un échelon de collectivité",
+  "aide aux professionnels dépendants d'un véhicule",
+  "stabilité des prix de l'électricité",
+  "bouclier tarifaire sur l'eau",
+  "règle d'or"
+ ],
+ "parametres_menages": [
+  "+250 € nets par mois au salaire médian (droit au brut, début 2027)",
+  "aucune hausse d'impôts pendant cinq ans",
+  "gel des prestations sauf petites retraites (seuil non publié)"
+ ],
+ "notes": {
+  "exactitude": {
+   "lignes_confrontees": 2,
+   "montant_confronte": 12.0,
+   "base_couverture": "290 Md€ (150 + 40 + 100, calcul de l'auteur, horizons mêlés)",
+   "couverture": 0.041,
+   "taux_calcule_sur_les_lignes": 0.22,
+   "seuil_atteint": false,
+   "valeur_par_defaut": true,
+   "taux_retenu": 0.2789,
+   "mention": "valeur par défaut provisoire (27,89 %), à recalculer à l'étape 9",
+   "note": 19.6
+  },
+  "transparence": {
+   "criteres": [
+    {
+     "valeur": 1,
+     "critere": "Plan chiffré publié en ligne",
+     "justification": "La brochure « Un temps d'avance » du 02/12/2026, publiée par son parti et liée depuis son site, porte tous les montants retenus ici sauf deux (revalorisation des professeurs, 1 000 € à la naissance)."
+    },
+    {
+     "valeur": 1,
+     "critere": "Total en euros",
+     "justification": "150 Md€ d'économies (site et brochure)"
+    },
+    {
+     "valeur": 1,
+     "critere": "Total détaillé à plus de moitié",
+     "justification": "Le tableau de la brochure (p. 21) détaille les 150 Md€ en 17 lignes, dont la somme fait 150. Jusqu'au 29/11/2026 : non (12 Md€ rattachés sur 150)."
+    },
+    {
+     "valeur": 1,
+     "critere": "Horizon précisé",
+     "justification": "« 150 Md€ d'économies sur le quinquennat » : 20 dès l'été 2027, 32 au budget 2028, 98 « cumulés sur la période 2029-2032 » (brochure, p. 21) ; « Passer sous les 3 % de déficit avant 2032 » (p. 20)."
+    },
+    {
+     "valeur": 0,
+     "critere": "Hypothèse de croissance publiée",
+     "justification": "Aucune ; la brochure annonce des effets sur le PIB (« 40 à 90 Mds€ de PIB en plus ») sans scénario de croissance"
+    },
+    {
+     "valeur": 0,
+     "critere": "Sources ou méthode indiquées",
+     "justification": "Aucune pour les montants"
+    },
+    {
+     "valeur": 1,
+     "critere": "Cible chiffrée de solde ou de déficit",
+     "justification": "Déficit sous 3 % avant 2032 ; Sécurité sociale à l'équilibre en 2032 ; zéro déficit en 2037"
+    }
+   ],
+   "note": 71.4
+  },
+  "trous": {
+   "reference": "150 Md€ d'économies",
+   "non_rattache": 138.0,
+   "non_rattache_calcul": "150 - 7 - 5 (calcul de l'auteur)",
+   "couts_hors_totaux": [
+    {
+     "mesure": "Droit au brut : suppression de la part salariale de la cotisation vieillesse (+250 € nets par mois au salaire médian)",
+     "cout": [
+      40.0,
+      40.0
+     ],
+     "calcul": "coût selon le parti (presse), absent des totaux ; présenté comme financé par des économies sur le modèle social",
+     "origine_comparaison": "montant du candidat (presse)",
+     "annee_comparaison": "2026"
+    },
+    {
+     "mesure": "Part publique du plan IA (100 Md€ d'ici dix ans)",
+     "cout": [
+      10.0,
+      10.0
+     ],
+     "calcul": "100 / 10 ans (calcul de l'auteur), absent des totaux ; présenté comme financé par des économies",
+     "origine_comparaison": "montant du candidat ramené à l'année par l'auteur",
+     "annee_comparaison": "2026"
+    }
+   ],
+   "non_chiffres_comptes_zero": "aide aux professionnels dépendants d'un véhicule, stabilité des prix de l'électricité sur cinq ans, bouclier tarifaire sur l'eau, places en crèche (« il manque trois milliards », constat), primes de départ des fonctionnaires : aucun montant, comptés zéro",
+   "trou": 188.0,
+   "note": 0.0
+  },
+  "globale": 22.8,
+  "bande": "D",
+  "sensibilite": {
+   "couts_imputes_sur_les_150": {
+    "note": "droit au brut et IA financés par les économies annoncées (n° 63) : trou = non-rattaché seul, toujours supérieur à 72,5 Md€",
+    "C": 0.0,
+    "G": 22.8
+   },
+   "total_cumule_sur_dix_ans": {
+    "note": "150 Md€ lus comme un cumul sur dix ans (juillet 2026) : non-rattaché ramené à 13,8 par an (calcul de l'auteur), plus droit au brut et IA",
+    "C": 12.0,
+    "G": 25.8
+   },
+   "horizon_compte": {
+    "note": "critère « horizon » compté",
+    "T": 57.1,
+    "G": 27.8
+   }
+  }
+ },
+ "corrections_pour_autres_etapes": [
+  "Jeu de données (étape 9) : 150 Md€ (site) ; chômage 5 Md€ ; 100 000 postes 7 Md€ ; droit au brut et plan IA ; statut du candidat à revérifier.",
+  "Cas-types (étape 9) : droit au brut (+250 € nets par mois au salaire médian ; barème selon le salaire non publié) ; gel des prestations dès le premier budget.",
+  "Étape 9 : trouver la source primaire du « choc de 40 milliards » ; ouvrir les 96 mesures si le site les affiche toutes."
+ ],
+ "solde_2032_verifie": {
+  "liste_a_part": false,
+  "solde_2032": -32.84,
+  "solde_2032_points": -1.09,
+  "solde_avec_fragiles": -32.84,
+  "solde_avec_fragiles_points": -1.09,
+  "composantes": [
+   {
+    "id": "A-postes",
+    "libelle": "100 000 postes en moins",
+    "source": "attal/fiche.json fact_check.confrontes A-postes",
+    "nature": "économie ou recette",
+    "montant_candidat": 7.0,
+    "categorie": "confrontée",
+    "traitement": "confrontée : 7.0 - écart min 1.94 (notre incertitude profite au candidat) ; autre bout 7.0 - 1.94",
+    "retenu": 5.06,
+    "favorable": 5.06,
+    "defavorable": 5.06,
+    "milieu": 5.06,
+    "fragile": false,
+    "ecart_max_applique": 5.06
+   },
+   {
+    "id": "A-chomage",
+    "libelle": "Réforme de l'assurance chômage",
+    "source": "attal/fiche.json fact_check.confrontes A-chomage",
+    "nature": "économie ou recette",
+    "montant_candidat": 5.0,
+    "categorie": "confrontée",
+    "traitement": "confrontée : 5.0 - écart min 0.0 (notre incertitude profite au candidat) ; autre bout 5.0 - 1.4",
+    "retenu": 5.0,
+    "favorable": 5.0,
+    "defavorable": 3.6,
+    "milieu": 4.3,
+    "fragile": false,
+    "ecart_max_applique": 3.6
+   },
+   {
+    "id": "A-total",
+    "libelle": "150 Md€ d'économies, non rattachées hors postes et chômage",
+    "source": "attal/fiche.json fact_check.non_verifiables A-total ; notes.trous.non_rattache",
+    "nature": "économie",
+    "montant_candidat": 138,
+    "categorie": "non rattaché",
+    "traitement": "total annoncé non détaillé, horizon de cinq ou dix ans : non crédité ; 138 au bout favorable",
+    "retenu": 0,
+    "favorable": 138,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "A-frein",
+    "libelle": "« Frein d'urgence » de 20 Md€ dès 2027",
+    "source": "attal/fiche.json fact_check.non_verifiables A-frein",
+    "nature": "économie",
+    "montant_candidat": 20,
+    "categorie": "non vérifiable floue",
+    "traitement": "objectif sans mesure, compris dans les 150 : non crédité, pas d'ajout au bout favorable",
+    "retenu": 0,
+    "favorable": 0,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "A-brut",
+    "libelle": "Droit au brut (suppression de la part salariale de la cotisation vieillesse)",
+    "source": "attal/fiche.json notes.trous.couts_hors_totaux",
+    "nature": "coût",
+    "montant_candidat": 40,
+    "categorie": "coût du candidat",
+    "traitement": "coût selon le parti (presse), hors des 150 ; dit financé par des économies non détaillées",
+    "retenu": -40,
+    "favorable": -40,
+    "defavorable": -40,
+    "milieu": -40,
+    "fragile": false
+   },
+   {
+    "id": "A-ia",
+    "libelle": "Part publique du plan IA (100 Md€ d'ici dix ans)",
+    "source": "attal/fiche.json notes.trous.couts_hors_totaux",
+    "nature": "coût",
+    "montant_candidat": 100,
+    "categorie": "coût du candidat",
+    "traitement": "ramené à l'année : 100 / 10",
+    "retenu": -10,
+    "favorable": -10,
+    "defavorable": -10,
+    "milieu": -10,
+    "fragile": false
+   },
+   {
+    "id": "A-gel",
+    "libelle": "Gel des prestations une année, sauf petites retraites",
+    "nature": "économie",
+    "montant_candidat": null,
+    "categorie": "calcul de l'auteur",
+    "traitement": "année blanche 2026, plus large, 7,1 Md€ (plan de redressement du gouvernement, 15/07/2025) : borne favorable ; autre bout non trouvé",
+    "retenu": 7.1,
+    "favorable": 7.1,
+    "defavorable": null,
+    "fragile": false
+   }
+  ],
+  "source": "synthese/grille_finale.json (choix de Nicolas du 15/11/2026, 3 h 45)"
+ },
+ "modifications_relecture_r5": [
+  "50 600 € par poste étiqueté « calcul de l'auteur, méthode § 2.9 » (point 33)"
+ ]
+}

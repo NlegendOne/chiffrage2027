@@ -1,0 +1,49 @@
+name: Remarque sur la méthode
+description: Une règle de calcul ou de lecture qui vous paraît fausse ou mal appliquée.
+title: "[Méthode] "
+labels: ["méthode"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        La méthode est la même pour tous les candidats et elle est fixée avant de voir les résultats. Elle ne change pas au fil des mises à jour de données : les remarques sont examinées lors d'une fenêtre de méthode, et tout changement est daté, justifié et appliqué à tous.
+        Une remarque qui ne vise qu'un candidat relève plutôt d'un signalement d'erreur. Cette issue est publique.
+  - type: input
+    id: regle
+    attributes:
+      label: Règle concernée
+      description: Section de la méthode (https://chiffrage2027.fr/methode/) ou description courte de la règle.
+    validations:
+      required: true
+  - type: textarea
+    id: probleme
+    attributes:
+      label: Le problème
+      description: Ce que la règle fait, et pourquoi cela vous paraît faux.
+    validations:
+      required: true
+  - type: textarea
+    id: proposition
+    attributes:
+      label: Ce que vous proposez
+      description: La règle que vous appliqueriez à la place, pour tous les candidats.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources ou pratiques de référence
+      description: Travaux, organismes ou usages qui appuient votre proposition (Cour des comptes, HCFP, Institut des politiques publiques, OFCE, etc.).
+  - type: dropdown
+    id: lien
+    attributes:
+      label: Faites-vous partie de l'équipe d'un candidat ou d'un parti ?
+      options:
+        - Non
+        - Oui (précisez lequel dans le champ suivant)
+    validations:
+      required: true
+  - type: input
+    id: equipe
+    attributes:
+      label: Équipe ou parti (si oui)

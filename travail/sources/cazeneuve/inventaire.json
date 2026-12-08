@@ -1,0 +1,33 @@
+{
+ "candidat": "Bernard Cazeneuve (La Convention)",
+ "consulte_le": "2026-11-15",
+ "sources": [
+  {
+   "id": "Z1",
+   "titre": "« Tenir la promesse de la France », lettre aux Françaises et aux Français (86 p., dont 30 propositions p. 78 à 85)",
+   "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf",
+   "fichier": "128931e2-Auxfrancaisversionfinale1507.pdf",
+   "publie": "2026-07-15",
+   "lecture": "texte intégral, page par page"
+  },
+  {
+   "id": "Z2",
+   "titre": "Synthèse des mesures (PDF, sans date)",
+   "url": "https://assets.nationbuilder.com/laconvention/pages/2513/attachments/original/1784135398/Synthese_mesuresVfinale.pdf",
+   "lecture": "outil de lecture automatique ; aucun montant nouveau"
+  },
+  {
+   "id": "Z3",
+   "titre": "Site la-convention.fr",
+   "url": "https://www.la-convention.fr/",
+   "lecture": "refus de lecture automatique (erreur client) ; aucune page de chiffrage repérée par la recherche"
+  }
+ ],
+ "reperes": [
+  {
+   "id": "Q1",
+   "titre": "Insee, Informations rapides n° 158 (25/06/2026) : dette de Maastricht 3 536,1 Md€, 117,5 % du PIB au 1er trimestre 2026",
+   "url": "https://www.insee.fr/fr/statistiques/9010340"
+  }
+ ]
+}

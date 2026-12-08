@@ -1,0 +1,400 @@
+{
+ "candidat": "villepin",
+ "nom": "Dominique de Villepin",
+ "parti": "La France humaniste",
+ "etape": "6a",
+ "methode": "METHODE_V6.md",
+ "statut": "candidature non confirmée au 12/11/2026",
+ "date_programme": "Programme « Réussir à nouveau » (258 propositions), mis en ligne le 20/11/2026 selon la presse ; pages non datées",
+ "consulte_le": "2026-11-23",
+ "montants_annonces": [
+  {
+   "id": "M1",
+   "mesure": "Effort total d'ici 2031, en année pleine",
+   "montant": 125,
+   "unite": "Md€/an",
+   "source": "V2",
+   "precision": "2 points de déficit + LPM + intérêts ; « plus de 120 Mds€ » dans V3"
+  },
+  {
+   "id": "M2",
+   "mesure": "Reste à trouver après l'apport de la croissance",
+   "montant": 65,
+   "unite": "Md€/an",
+   "source": "V2",
+   "precision": "l'apport de la croissance (implicitement 60) n'est pas chiffré"
+  },
+  {
+   "id": "M3",
+   "mesure": "Abolition des niches : deux tiers de l'effort",
+   "montant": 43.3,
+   "unite": "Md€/an",
+   "source": "V2",
+   "precision": "« par paliers annuels de près de 12 milliards » ; 2/3 de 65 = 43,3 (calcul de l'auteur)"
+  },
+  {
+   "id": "M4",
+   "mesure": "Part des économies de niches affectée au déficit",
+   "montant": 12,
+   "unite": "Md€/an",
+   "source": "V2",
+   "precision": "tiers : 11 compensation, 11 politiques publiques, 12 déficit"
+  },
+  {
+   "id": "M5",
+   "mesure": "Impôt unique sur le patrimoine",
+   "montant": 8,
+   "unite": "Md€/an de plus",
+   "source": "V2",
+   "precision": "dès 2,2 M€, fortement progressif (V0)"
+  },
+  {
+   "id": "M6",
+   "mesure": "Fiscalité environnementale",
+   "montant": 9,
+   "unite": "Md€/an",
+   "source": "V2",
+   "precision": "prix unique du carbone, recettes redistribuées en dividende climat"
+  },
+  {
+   "id": "M7",
+   "mesure": "Lutte contre la fraude fiscale et sociale",
+   "montant": 2.5,
+   "unite": "Md€/an",
+   "source": "V2",
+   "precision": "« suivant les préconisations de la Cour des Comptes »"
+  },
+  {
+   "id": "M8",
+   "mesure": "Bascule de cotisations vers la CSG",
+   "montant": 200,
+   "unite": "Md€ sur deux quinquennats",
+   "source": "V0, V2",
+   "precision": "-20 Md€ de cotisations et « un peu plus d'un point » de CSG par an"
+  }
+ ],
+ "totaux": {
+  "effort": "aucun total publié",
+  "par_mesures": "montants donnés mesure par mesure, sans addition ni plan de financement",
+  "croissance": "0,8 % « les premières années » (proposition 2)",
+  "cible": "déficit à 2,9 % du PIB en 2031",
+  "horizon": "2031 pour le déficit"
+ },
+ "fact_check": {
+  "confrontes": [
+   {
+    "id": "M5",
+    "ligne": "Impôt unique sur le patrimoine",
+    "montant": 8.0,
+    "ecart_min": 0.0,
+    "ecart_max": 0.0,
+    "verdict": "cohérent (prudent)",
+    "repere": "Institut Montaigne (2022) : un ISF progressif renforcé, seuil 2 M€, assiette large, rapporterait 15 à 22 Md€ de plus par an. L'annonce (8) est sous le bas de fourchette : recette prudente, écart défavorable nul. Le barème n'est pas publié : avec les taux de l'ancien ISF, le gain serait d'environ 3 Md€ (sensibilité).",
+    "sources": [
+     "W1",
+     "W2"
+    ],
+    "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne, chiffrage du programme Jadot ; W2 : chiffrage du programme Hidalgo)",
+    "annee_comparaison": "2022"
+   }
+  ],
+  "non_verifiables": [
+   {
+    "id": "M1",
+    "ligne": "Effort de 125 Md€",
+    "montant": 125.0,
+    "raison": "besoin estimé par le candidat, pas une mesure"
+   },
+   {
+    "id": "M3",
+    "ligne": "Niches : 43 Md€ au déficit (ou 12 selon la clé des tiers)",
+    "montant": 43.3,
+    "raison": "aucun chiffrage indépendant de la suppression de « toutes » les niches avec compensations ; le texte se contredit (43 ou 12)"
+   },
+   {
+    "id": "M6",
+    "ligne": "Fiscalité environnementale : 9 Md€",
+    "montant": 9.0,
+    "raison": "taux carbone non publié ; recettes annoncées comme redistribuées en dividende climat"
+   },
+   {
+    "id": "M7",
+    "ligne": "Fraude : 2,5 Md€",
+    "montant": 2.5,
+    "raison": "la Cour des comptes ne publie pas de chiffrage de ce type (W3)"
+   }
+  ],
+  "controles": [
+   "Clé des tiers : 11 + 11 + 12 = 34 Md€, alors que le même texte attend des niches les deux tiers de 65, soit 43 Md€ au déficit : seuls 12 vont au déficit selon la clé.",
+   "Impôts : 8 + 9 + 2,5 = 19,5 Md€ pour « le dernier tiers » de 65 (21,7) ; écart de 2,2 Md€ non couvert.",
+   "Croissance : 125 - 65 = 60 Md€ attendus de la croissance, avec 0,8 % par an, soit moins que les 1,1 % que le candidat donne comme plafond de la décennie ; montant non écrit et non justifié.",
+   "Bascule CSG : deux points sur tous les revenus rapportent environ 28 Md€ (W5), soit ~14 Md€ par point ; « un peu plus d'un point » par an ne couvre pas forcément 20 Md€ de cotisations supprimées par an (écart possible de quelques Md€ par an, non chiffré par le candidat).",
+   "Fiscalité environnementale : 9 Md€ comptés pour le déficit alors que les recettes carbone sont annoncées comme « redistribuées à tous » en dividende climat."
+  ]
+ },
+ "mesures_sans_montant": [
+  "abolition des impôts de production (repère d'ordre de grandeur : 23,8 à 30 Md€ pour une baisse supplémentaire de 30 Md€, W6), en partie couverte par les 11 Md€ de compensation ?",
+  "-15 % sur la facture d'électricité par la « fin des quasi-taxes »",
+  "+10 % au moins pour tous les personnels scolaires ; +20 % de dépense réelle par élève sur dix ans",
+  "500 000 logements par an, banque publique du logement, garantie locative universelle",
+  "1 million de voitures en leasing social, 1 million de pompes à chaleur, dividende climat",
+  "liaison horaire à prix unique ; R&D à 3 % du PIB ; 6 EPR2",
+  "transmission d'entreprise sans droits de son vivant, aucun droit sous 1 M€, successions « renforcées » (effet net inconnu)",
+  "Fonds France (1 200 à 1 500 Md€ d'actifs) abondé par un demi-point de CSG et une partie des niches ; livret à rendement garanti ; épargne retraite à 5 % garantis",
+  "revenu d'environ 1 000 € pour les artistes émergents ; revenu de transition de deux ans"
+ ],
+ "incoherences": [
+  "Niches : 43 Md€ au déficit (deux tiers de 65) ou 12 Md€ (clé des tiers) dans le même texte.",
+  "Effort : « 125 milliards » (28/08/2026) et « plus de 120 Mds€ » (21/08/2026).",
+  "Salaire : « +200 € nets par mois en moyenne, +100 € au Smic » (PDF) contre +6 % de salaire réel, ~90 € au Smic, sur deux quinquennats (chronique).",
+  "Dividende climat : recettes carbone redistribuées, mais 9 Md€ comptés pour le déficit.",
+  "La bascule de plus de 200 Md€ s'étale sur deux quinquennats : le PDF présente le gain salarial sans échéance."
+ ],
+ "notes": {
+  "exactitude": {
+   "lignes_confrontees": 1,
+   "montant_confronte": 8.0,
+   "couverture": 0.064,
+   "ecart_milieu": 0.0,
+   "taux_erreur_lignes": 0.0,
+   "seuil_atteint": false,
+   "note": 19.6,
+   "valeur_par_defaut": true,
+   "mention": "Pas assez de montants vérifiables pour juger. Valeur par défaut : on suppose que ce programme se trompe autant que la moyenne des programmes vérifiés (27,9 %). Ce n'est pas une mesure.",
+   "provisoire": "recalcul à l'étape 9"
+  },
+  "transparence": {
+   "criteres": [
+    {
+     "valeur": 1,
+     "critere": "Plan chiffré publié en ligne",
+     "justification": "Le programme « Réussir à nouveau » du 20/11/2026 est en ligne et porte plus de la moitié des montants retenus dans la grille (niches, décarbonation, capitalisation, recherche, agriculture, violences faites aux femmes) ; il ne donne ni total ni plan de financement"
+    },
+    {
+     "valeur": 0,
+     "critere": "Total en euros",
+     "justification": "Aucun total de dépenses, de recettes ni d'économies dans les 27 pages du programme"
+    },
+    {
+     "valeur": 0,
+     "critere": "Total détaillé à plus de moitié",
+     "justification": "Pas de total"
+    },
+    {
+     "valeur": 1,
+     "critere": "Horizon précisé",
+     "justification": "Déficit visé en 2031 ; niches éteintes sur cinq ans ; bascule vers la CSG sur dix ans"
+    },
+    {
+     "valeur": 1,
+     "critere": "Hypothèse de croissance publiée",
+     "justification": "Croissance de 0,8 % « les premières années » (proposition 2)"
+    },
+    {
+     "valeur": 0,
+     "critere": "Sources ou méthode indiquées",
+     "justification": "Aucune méthode de chiffrage ; une seule référence citée pour un montant (la valeur de la tonne de carbone évitée, attribuée à la Banque de France)"
+    },
+    {
+     "valeur": 1,
+     "critere": "Cible chiffrée de solde ou de déficit",
+     "justification": "Déficit à 2,9 % du PIB en 2031"
+    }
+   ],
+   "note": 71.4
+  },
+  "trous": {
+   "reference": "total du candidat : 125 Md€ en 2031",
+   "non_rattache": [
+    62.2,
+    93.5
+   ],
+   "non_rattache_calc": "125 - niches (43,3 ou 12) - impôts 19,5 ; comprend l'apport implicite de la croissance (60 Md€), traité comme pour Philippe (non crédité, sensibilité publiée)",
+   "hors_totaux_bas": {
+    "personnels_scolaires_10_pourcent": 4.1
+   },
+   "hors_totaux_haut": {
+    "personnels_scolaires_10_pourcent": 5.8
+   },
+   "hors_totaux_origine": "personnels scolaires : chiffrage d'un tiers (Institut Montaigne, enseignants +10 %), 2022",
+   "hors_totaux_calc": "personnels scolaires +10 % : repère enseignants +10 %, 4,1 à 5,8 Md€ (W4), borne basse car le périmètre annoncé est plus large",
+   "non_chiffres_comptes_zero": "impôts de production, électricité, logement, leasing, R&D, liaison horaire, successions : pas de repère public pour la mesure telle que décrite",
+   "trou_bas": 66.3,
+   "trou_haut": 99.3,
+   "note": 4.3
+  },
+  "globale": 33.9,
+  "bande": "C",
+  "sensibilite": {
+   "apport_de_croissance_credite_60_Md": {
+    "trous": [
+     6.3,
+     39.3
+    ],
+    "C": 68.5,
+    "G": 50.0
+   },
+   "critere_detail_compte": {
+    "T": 85.7,
+    "G": 38.9
+   },
+   "les_deux": {
+    "G": 55.0
+   },
+   "patrimoine_au_bareme_ISF_2017": {
+    "ecart": [
+     5.0,
+     5.0
+    ],
+    "note": "exactitude toujours par défaut (une seule ligne)"
+   },
+   "impots_de_production_abolis_comptes": {
+    "note": "au moins 23,8 Md€ (repère W6) : note de trous nulle dans les deux lectures",
+    "C": 0.0
+   }
+  }
+ },
+ "corrections_pour_autres_etapes": [
+  "Étapes 9 et 10a : Villepin passe à 33,9 (bande C), transparence 5/7 (au lieu de 1/6 en v5 : la chronique « Big Bang » publie les chiffres sur le site de campagne).",
+  "Jeu de données (étape 9) : effort de 125 Md€ en 2031, croissance 0,8 %, impôt sur le patrimoine 8 Md€ (repère 15 à 22 Md€ pour un ISF renforcé), fiscalité environnementale 9, fraude 2,5, niches 43 ou 12 ; source S196 à compléter par la chronique du 28/08/2026.",
+  "Cas-types (étape 9) : C1, bascule cotisations vers CSG (+6 % de salaire réel en dix ans, ~90 €/mois au Smic) ; C4 retraité, hausse de CSG d'un point par an ; transmission : aucun droit sous 1 M€ de son vivant.",
+  "Statut à rappeler : candidature non confirmée."
+ ],
+ "solde_2032_verifie": {
+  "liste_a_part": false,
+  "solde_2032": 15.9,
+  "solde_2032_points": 0.53,
+  "solde_avec_fragiles": 15.9,
+  "solde_avec_fragiles_points": 0.53,
+  "composantes": [
+   {
+    "id": "M3",
+    "libelle": "Abolition des niches : part au déficit",
+    "source": "villepin/fiche.json fact_check.non_verifiables M3 ; fact_check.controles",
+    "nature": "économie",
+    "montant_candidat": "43,3 ou 12",
+    "categorie": "non vérifiable précise",
+    "traitement": "deux chiffres dans le même texte (deux tiers de 65 = 43,3 ; clé des tiers : 12 au déficit sur 34) : le moins favorable, 12, est retenu ; 43,3 au bout favorable",
+    "retenu": 12,
+    "favorable": 43.3,
+    "defavorable": 12,
+    "milieu": 12,
+    "fragile": false
+   },
+   {
+    "id": "M5",
+    "libelle": "Impôt unique sur le patrimoine",
+    "source": "villepin/fiche.json fact_check.confrontes M5",
+    "nature": "recette",
+    "montant_candidat": 8.0,
+    "categorie": "confrontée",
+    "traitement": "confrontée, prudente (écart nul) : 8 ; autre bout 3 (barème de l'ISF 2017, sensibilité de la fiche)",
+    "retenu": 8.0,
+    "favorable": 8.0,
+    "defavorable": 3.0,
+    "milieu": 8.0,
+    "fragile": false
+   },
+   {
+    "id": "M6",
+    "libelle": "Fiscalité environnementale 9 Md€",
+    "source": "villepin/fiche.json fact_check.non_verifiables M6",
+    "nature": "recette",
+    "montant_candidat": 9,
+    "categorie": "non vérifiable floue",
+    "traitement": "taux non publié et recettes annoncées comme redistribuées en dividende climat : non créditée ; 9 au bout favorable",
+    "retenu": 0,
+    "favorable": 9,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "M7",
+    "libelle": "Fraude fiscale et sociale 2,5 Md€",
+    "source": "villepin/fiche.json fact_check.non_verifiables M7",
+    "nature": "recette",
+    "montant_candidat": 2.5,
+    "categorie": "non vérifiable floue",
+    "traitement": "sans instrument (« préconisations de la Cour des comptes ») : non créditée ; bout favorable",
+    "retenu": 0,
+    "favorable": 2.5,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "M2-reste",
+    "libelle": "Reste des 65 Md€ « par les mesures » non rattaché",
+    "source": "villepin/fiche.json totaux ; fact_check.controles",
+    "nature": "économie",
+    "montant_candidat": 2.2,
+    "categorie": "non rattaché",
+    "traitement": "65 - 43,3 - 19,5 = 2,2 dans la lecture favorable : non crédité",
+    "retenu": 0,
+    "favorable": 2.2,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "M1-croiss",
+    "libelle": "Apport implicite de la croissance (environ 60 Md€)",
+    "source": "villepin/fiche.json totaux.croissance",
+    "nature": "croissance",
+    "montant_candidat": 60,
+    "categorie": "croissance",
+    "traitement": "non crédité : l'effort de 125 inclut le tendanciel, que la grille ne compte pas ; seules les mesures comptent",
+    "retenu": 0,
+    "favorable": 0,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "V-scol",
+    "libelle": "Personnels scolaires +10 % au moins",
+    "source": "villepin/fiche.json notes.trous.hors_totaux_bas/haut",
+    "nature": "coût",
+    "montant_candidat": null,
+    "categorie": "chiffrage de l'auteur",
+    "traitement": "repère enseignants +10 % : 4,1 (le plus favorable) à 5,8",
+    "retenu": -4.1,
+    "favorable": -4.1,
+    "defavorable": -5.8,
+    "milieu": -4.1,
+    "fragile": false
+   },
+   {
+    "id": "V-prod",
+    "libelle": "Abolition des impôts de production",
+    "source": "villepin/fiche.json mesures_sans_montant ; notes.sensibilite",
+    "nature": "coût",
+    "montant_candidat": null,
+    "categorie": "non chiffrée",
+    "traitement": "périmètre et calendrier non précisés, en partie couverte par les 11 Md€ de compensation : 0 ; autre bout 23,8 (repère W6)",
+    "retenu": 0,
+    "favorable": 0,
+    "defavorable": -23.8,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "V-bascule",
+    "libelle": "Bascule cotisations vers CSG (-20 Md€ de cotisations et « un peu plus d'un point » de CSG par an)",
+    "source": "villepin/fiche.json fact_check.controles",
+    "nature": "neutre",
+    "montant_candidat": 200,
+    "categorie": "lecture du candidat",
+    "traitement": "présentée comme neutre : 0 ; autre bout : un point = 14 Md€ (repère W5), soit 6 Md€ par an non couverts, 30 en 2032 après cinq marches (calcul de l'auteur)",
+    "retenu": 0,
+    "favorable": 0,
+    "defavorable": -30,
+    "milieu": 0,
+    "fragile": false
+   }
+  ],
+  "source": "synthese/grille_finale.json (choix de Nicolas du 15/11/2026, 3 h 45)"
+ },
+ "maj_2026-11-23": "Critères de transparence, totaux et date du programme relus sur le programme du 20/11/2026 ; les lignes d'août (M1 à M7) restent dans le fichier pour l'historique et ne sont plus exportées."
+}

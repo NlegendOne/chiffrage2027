@@ -1,0 +1,430 @@
+{
+ "attal": {
+  "lignes": {
+   "A-postes": {
+    "retenu": 5.87,
+    "favorable": 5.87,
+    "defavorable": 5.87,
+    "fragile": false
+   },
+   "A-magistrats": {
+    "retenu": -0.176,
+    "favorable": -0.176,
+    "defavorable": -0.176,
+    "fragile": false
+   },
+   "A-classes": {
+    "retenu": -0.639,
+    "favorable": -0.639,
+    "defavorable": -0.801,
+    "fragile": false
+   }
+  },
+  "solde_2032": -84.505,
+  "solde_avec_fragiles": -84.505,
+  "solde_strict": -84.505,
+  "lettre": "D",
+  "lettre_avec_fragiles": "D",
+  "il_dit_vrai": {
+   "ecarts": 42.13,
+   "montants": 62.0,
+   "taux": 0.67952,
+   "lettre": "D"
+  },
+  "solde_annonce": 89.34,
+  "annonces_chiffrees": 8
+ },
+ "glucksmann": {
+  "lignes": {
+   "G-SMIC": {
+    "retenu": -17.599,
+    "favorable": -17.599,
+    "defavorable": -20.05,
+    "fragile": false
+   }
+  },
+  "solde_2032": -75.299,
+  "solde_avec_fragiles": -55.299,
+  "solde_strict": -75.299,
+  "lettre": "D",
+  "lettre_avec_fragiles": "D",
+  "il_dit_vrai": {
+   "ecarts": 0.0,
+   "montants": 65.0,
+   "taux": null,
+   "lettre": "rien à vérifier"
+  },
+  "solde_annonce": -46.0,
+  "annonces_chiffrees": 4
+ },
+ "le-pen": {
+  "lignes": {
+   "RN25-20": {
+    "retenu": -1.416,
+    "favorable": -1.416,
+    "defavorable": -1.416,
+    "fragile": false
+   },
+   "RN24-04": {
+    "retenu": 0.0,
+    "favorable": 0.0,
+    "defavorable": 0.0,
+    "fragile": false
+   },
+   "LP-IS": {
+    "retenu": -6.2,
+    "favorable": -6.2,
+    "defavorable": -6.2,
+    "fragile": false
+   }
+  },
+  "solde_2032": -76.506,
+  "solde_avec_fragiles": -57.686,
+  "solde_strict": -107.556,
+  "lettre": "D",
+  "lettre_avec_fragiles": "D",
+  "il_dit_vrai": {
+   "ecarts": 10.145,
+   "montants": 72.43,
+   "taux": 0.14007,
+   "lettre": "B"
+  },
+  "solde_annonce": 105.27,
+  "annonces_chiffrees": 123
+ },
+ "lisnard": {
+  "lignes": {
+   "L-procureurs": {
+    "retenu": -0.131,
+    "favorable": -0.131,
+    "defavorable": -0.131,
+    "fragile": false
+   },
+   "L-prisons": {
+    "retenu": -0.944,
+    "favorable": -0.944,
+    "defavorable": -0.944,
+    "fragile": false
+   },
+   "L-succ": {
+    "retenu": -8.319,
+    "favorable": -8.319,
+    "defavorable": -8.319,
+    "fragile": false
+   },
+   "L-transm": {
+    "retenu": 0.0,
+    "favorable": 0.0,
+    "defavorable": -7.9,
+    "fragile": false
+   },
+   "L-CSGded": {
+    "retenu": null,
+    "favorable": null,
+    "defavorable": null,
+    "fragile": false
+   }
+  },
+  "solde_2032": -215.994,
+  "solde_avec_fragiles": -213.294,
+  "solde_strict": -215.994,
+  "lettre": "D",
+  "lettre_avec_fragiles": "D",
+  "il_dit_vrai": {
+   "ecarts": 5.3,
+   "montants": 20.2,
+   "taux": 0.26238,
+   "lettre": "C"
+  },
+  "solde_annonce": 40.0,
+  "annonces_chiffrees": 5
+ },
+ "melenchon": {
+  "lignes": {
+   "D-ens": {
+    "retenu": -0.587,
+    "favorable": -0.587,
+    "defavorable": -0.587,
+    "fragile": false
+   },
+   "D-classes": {
+    "retenu": -0.865,
+    "favorable": -0.865,
+    "defavorable": -1.035,
+    "fragile": false
+   },
+   "D-cantine": {
+    "retenu": -3.86,
+    "favorable": -3.86,
+    "defavorable": -4.65,
+    "fragile": false
+   },
+   "D-gratuite": {
+    "retenu": -3.31,
+    "favorable": -3.31,
+    "defavorable": -4.02,
+    "fragile": false
+   },
+   "T-SMIC à 1 700": {
+    "retenu": -15.028,
+    "favorable": -15.028,
+    "defavorable": -20.05,
+    "fragile": false
+   }
+  },
+  "solde_2032": -171.759,
+  "solde_avec_fragiles": -156.759,
+  "solde_strict": -171.759,
+  "lettre": "D",
+  "lettre_avec_fragiles": "D",
+  "il_dit_vrai": {
+   "ecarts": 44.977,
+   "montants": 117.0,
+   "taux": 0.38442,
+   "lettre": "C"
+  },
+  "solde_annonce": 49.7,
+  "annonces_chiffrees": 29
+ },
+ "philippe": {
+  "lignes": {
+   "P-postes": {
+    "retenu": 14.675,
+    "favorable": 14.675,
+    "defavorable": 12.1,
+    "fragile": false
+   },
+   "P-total": {
+    "retenu": 0.0,
+    "favorable": 84.125,
+    "defavorable": 0.0,
+    "fragile": false
+   }
+  },
+  "solde_2032": -28.467,
+  "solde_avec_fragiles": -28.467,
+  "solde_strict": -28.467,
+  "lettre": "D",
+  "lettre_avec_fragiles": "D",
+  "il_dit_vrai": {
+   "ecarts": 0.0,
+   "montants": 0.0,
+   "taux": null,
+   "lettre": "rien à vérifier"
+  },
+  "solde_annonce": 144.25,
+  "annonces_chiffrees": 7
+ },
+ "retailleau": {
+  "lignes": {
+   "F3-1": {
+    "retenu": 23.48,
+    "favorable": 23.48,
+    "defavorable": 23.48,
+    "fragile": false
+   }
+  },
+  "solde_2032": 50.936,
+  "solde_avec_fragiles": 54.536,
+  "solde_strict": -16.364,
+  "lettre": "B",
+  "lettre_avec_fragiles": "B",
+  "il_dit_vrai": {
+   "ecarts": 11.514,
+   "montants": 64.2,
+   "taux": 0.17935,
+   "lettre": "B"
+  },
+  "solde_annonce": 141.44,
+  "annonces_chiffrees": 40
+ },
+ "roussel": {
+  "lignes": {
+   "R1": {
+    "retenu": -302.35,
+    "favorable": -302.35,
+    "defavorable": -302.35,
+    "fragile": false
+   }
+  },
+  "solde_2032": -274.34,
+  "solde_avec_fragiles": -279.94,
+  "solde_strict": -274.34,
+  "lettre": "D",
+  "lettre_avec_fragiles": "D",
+  "il_dit_vrai": {
+   "ecarts": 2.35,
+   "montants": 29.0,
+   "taux": null,
+   "lettre": "rien à vérifier"
+  },
+  "solde_annonce": -68.0,
+  "annonces_chiffrees": 3
+ },
+ "tondelier": {
+  "lignes": {
+   "T-postes": {
+    "retenu": -20.545,
+    "favorable": -14.675,
+    "defavorable": -20.545,
+    "fragile": false
+   },
+   "T-classes": {
+    "retenu": 0.0,
+    "favorable": 0.0,
+    "defavorable": -1.622,
+    "fragile": false
+   }
+  },
+  "solde_2032": -38.329,
+  "solde_avec_fragiles": -18.329,
+  "solde_strict": -38.329,
+  "lettre": "D",
+  "lettre_avec_fragiles": "D",
+  "il_dit_vrai": {
+   "ecarts": 0.0,
+   "montants": 0.0,
+   "taux": null,
+   "lettre": "rien à vérifier"
+  },
+  "solde_annonce": null,
+  "annonces_chiffrees": 2
+ },
+ "villepin": {
+  "lignes": {},
+  "solde_2032": -7.9,
+  "solde_avec_fragiles": -7.9,
+  "solde_strict": -7.9,
+  "lettre": "D",
+  "lettre_avec_fragiles": "D",
+  "il_dit_vrai": {
+   "ecarts": 0.0,
+   "montants": 0.0,
+   "taux": null,
+   "lettre": "rien à vérifier"
+  },
+  "solde_annonce": 9.33,
+  "annonces_chiffrees": 8
+ },
+ "zemmour": {
+  "lignes": {
+   "L1": {
+    "retenu": 46.96,
+    "favorable": 46.96,
+    "defavorable": 40.0,
+    "fragile": false
+   },
+   "Z-prisons": {
+    "retenu": -4.721,
+    "favorable": -4.721,
+    "defavorable": -4.721,
+    "fragile": false
+   },
+   "Z-chomage": {
+    "retenu": 30.0,
+    "favorable": 30.0,
+    "defavorable": 30.0,
+    "fragile": false
+   },
+   "Z-total": {
+    "retenu": 0.0,
+    "favorable": 108.13,
+    "defavorable": 0.0,
+    "fragile": false
+   },
+   "Z-succ": {
+    "retenu": -8.319,
+    "favorable": -8.319,
+    "defavorable": -13.419,
+    "fragile": false
+   },
+   "Z-prod": {
+    "retenu": 0.0,
+    "favorable": 0.0,
+    "defavorable": 0.0,
+    "fragile": false
+   }
+  },
+  "solde_2032": -18.147,
+  "solde_avec_fragiles": 2.353,
+  "solde_strict": -57.747,
+  "lettre": "D",
+  "lettre_avec_fragiles": "C",
+  "il_dit_vrai": {
+   "ecarts": 20.333,
+   "montants": 77.7,
+   "taux": 0.26169,
+   "lettre": "C"
+  },
+  "solde_annonce": 139.996,
+  "annonces_chiffrees": 28
+ },
+ "ruffin": {
+  "lignes": {},
+  "solde_2032": null,
+  "solde_avec_fragiles": null,
+  "solde_strict": null,
+  "lettre": null,
+  "lettre_avec_fragiles": null,
+  "il_dit_vrai": {
+   "ecarts": null,
+   "montants": null,
+   "taux": null,
+   "lettre": null
+  },
+  "solde_annonce": null,
+  "annonces_chiffrees": null,
+  "hors_grille": "candidature retirée le 21/11/2026 (communiqué de François Ruffin ; Ouest-France, CNews, RTBF)"
+ },
+ "cazeneuve": {
+  "lignes": {},
+  "solde_2032": null,
+  "solde_avec_fragiles": null,
+  "solde_strict": null,
+  "lettre": null,
+  "lettre_avec_fragiles": null,
+  "il_dit_vrai": {
+   "ecarts": null,
+   "montants": null,
+   "taux": null,
+   "lettre": null
+  },
+  "solde_annonce": null,
+  "annonces_chiffrees": null,
+  "hors_grille": "liste à part : une seule mesure chiffrable (aide aux étudiants boursiers), sous le seuil de trois mesures fixé le 15/11/2026 (methode.md § 1)"
+ },
+ "polony": {
+  "lignes": {},
+  "solde_2032": null,
+  "solde_avec_fragiles": null,
+  "solde_strict": null,
+  "lettre": null,
+  "lettre_avec_fragiles": null,
+  "il_dit_vrai": {
+   "ecarts": null,
+   "montants": null,
+   "taux": null,
+   "lettre": null
+  },
+  "solde_annonce": null,
+  "annonces_chiffrees": null,
+  "hors_grille": "aucun programme chiffré publié au 15/11/2026"
+ },
+ "riner": {
+  "lignes": {},
+  "solde_2032": null,
+  "solde_avec_fragiles": null,
+  "solde_strict": null,
+  "lettre": null,
+  "lettre_avec_fragiles": null,
+  "il_dit_vrai": {
+   "ecarts": null,
+   "montants": null,
+   "taux": null,
+   "lettre": null
+  },
+  "solde_annonce": null,
+  "annonces_chiffrees": null,
+  "hors_grille": "aucun programme chiffré publié au 15/11/2026"
+ }
+}

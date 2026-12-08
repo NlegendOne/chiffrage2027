@@ -1,0 +1,1313 @@
+{
+ "note": "Identifiants des sources du jeu de données publié 6.12 (16/11/2026), gelés le 24/11/2026 : une source déjà publiée garde son identifiant ; une source nouvelle prend le suivant après le plus grand identifiant publié (S328 et au-delà).",
+ "sources": [
+  {
+   "id": "S01",
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15577"
+  },
+  {
+   "id": "S02",
+   "url": "https://lcp.fr/actualites/presidentielle-2027-les-dates-du-premier-et-du-second-tour-fixees-438582"
+  },
+  {
+   "id": "S03",
+   "url": "https://www.leclubdesjuristes.com/?p=18020"
+  },
+  {
+   "id": "S04",
+   "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/"
+  },
+  {
+   "id": "S05",
+   "url": "https://www.leclubdesjuristes.com/en-bref/marine-le-pen-candidate-a-la-presidentielle-de-2027-malgre-sa-condamnation-en-appel-16843/"
+  },
+  {
+   "id": "S06",
+   "url": "https://en.wikipedia.org/wiki/2027_French_presidential_election"
+  },
+  {
+   "id": "S07",
+   "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027"
+  },
+  {
+   "id": "S08",
+   "url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_2027_French_presidential_election"
+  },
+  {
+   "id": "S09",
+   "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf"
+  },
+  {
+   "id": "S10",
+   "url": "https://www.cnews.fr/france/2026-11-12/presidentielle-2027-marine-le-pen-reste-en-tete-des-intentions-de-vote-teddy"
+  },
+  {
+   "id": "S11",
+   "url": "https://www.france-vote.fr/sondages"
+  },
+  {
+   "id": "S12",
+   "url": "https://presitracker.fr/"
+  },
+  {
+   "id": "S13",
+   "url": "https://www.insee.fr/fr/statistiques/9053525"
+  },
+  {
+   "id": "S14",
+   "url": "https://www.insee.fr/fr/statistiques/8956575"
+  },
+  {
+   "id": "S15",
+   "url": "https://www.hcfp.fr/sites/default/files/2026-10/Avis%20HCFP%202026-5%20-%20PLF-PLFSS%202027.pdf"
+  },
+  {
+   "id": "S16",
+   "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1109784/file/Avis%20HCFP%20PLRG%202025-Final.pdf"
+  },
+  {
+   "id": "S17",
+   "url": "https://www.ofce.fr/prev/prev2609/france/fipu.html"
+  },
+  {
+   "id": "S18",
+   "url": "https://www.ifrap.org/budget-et-fiscalite/dette-environ-700-milliards-deuros-de-besoins-bruts-de-financement-pour-nos-administrations-en-2027"
+  },
+  {
+   "id": "S19",
+   "url": "https://echosplus.com/2026/07/23/deficit-public-le-fmi-ecarte-la-cible-de-5-defendue-par-le-gouvernement/"
+  },
+  {
+   "id": "S20",
+   "url": "https://azertag.az/fr/xeber/la_commission_europeenne_alerte_sur_la_dette_franchaise_attendue_au_dessus_de_120_du_pib_dici_2027-4241035"
+  },
+  {
+   "id": "S21",
+   "url": "https://www.insee.fr/fr/statistiques/2381406"
+  },
+  {
+   "id": "S22",
+   "url": "https://www.vie-publique.fr/questions-reponses/299995-dette-et-depenses-publiques-en-2025-ou-est-la-france-par-rapport-ses"
+  },
+  {
+   "id": "S23",
+   "url": "https://www.ifrap.org/budget-et-fiscalite/la-france-de-nouveau-le-pays-le-plus-taxe-deurope-en-2025-selon-eurostat"
+  },
+  {
+   "id": "S24",
+   "url": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html"
+  },
+  {
+   "id": "S25",
+   "url": "https://www.easybourse.com/international/news/1540095/moodys-maintient-note-souveraine-france-aa3.html"
+  },
+  {
+   "id": "S26",
+   "url": "https://www.vie-publique.fr/node/289661"
+  },
+  {
+   "id": "S27",
+   "url": "https://www.ifrap.org/budget-et-fiscalite/note-sur-la-dette-de-la-france-les-enseignements-grecs-et-portugais"
+  },
+  {
+   "id": "S28",
+   "url": "https://fr.euronews.com/2026/11/05/budget-2027-lassemblee-nationale-rejette-le-texte-a-lunanimite"
+  },
+  {
+   "id": "S29",
+   "url": "https://www.tresor.economie.gouv.fr/Articles/2026/04/22/publication-du-rapport-d-avancement-annuel-2026"
+  },
+  {
+   "id": "S30",
+   "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/9107965/IR266_IPCprov_oct26.pdf"
+  },
+  {
+   "id": "S31",
+   "url": "https://www.sudradio.fr/societe/presidentielle-en-quete-de-credibilite-budgetaire-le-pen-promet-un-effort-radical-de-140-milliards-net"
+  },
+  {
+   "id": "S32",
+   "url": "https://www.lalibre.be/dernieres-depeches/2026/10/06/140-milliards-deconomies-ce-quil-faut-retenir-de-lintervention-de-marine-le-pen-ASYLNEWWL5DUJBSY6JRCGB2NQU/"
+  },
+  {
+   "id": "S33",
+   "url": "https://echosplus.com/2026/10/06/finances-publiques-marine-le-pen-promet-140-milliards-deuros-deconomies-en-2032/"
+  },
+  {
+   "id": "S34",
+   "url": "https://www.connaissancedesenergies.org/afp/la-campagne-dattal-et-de-philippe-percutee-par-la-crise-des-carburants-260922"
+  },
+  {
+   "id": "S35",
+   "url": "https://www.franceinfo.fr/politique/francois-ecalle-l-immigration-ce-n-est-pas-un-cout-mais-plutot-un-gain_8218360.html"
+  },
+  {
+   "id": "S36",
+   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-table-sur-106-milliards-de-recettes-supplementaires-et-82-milliards-de-depenses-nouvelles-pour-2027"
+  },
+  {
+   "id": "S37",
+   "url": "https://lcp.fr/actualites/contre-budget-lfi-propose-1064-milliards-d-euros-de-recettes-supplementaires-et-817"
+  },
+  {
+   "id": "S38",
+   "url": "https://www.moneyvox.fr/votre-argent/actualites/110808/presidentielle-lfi-promet-106-milliards-de-recettes-supplementaires-pour-2027-et-se-dit-raisonnable"
+  },
+  {
+   "id": "S39",
+   "url": "https://www.france-epargne.fr/news/melenchon-presente-un-contre-budget-2027-1064-milliards-de-recettes-25-milliards-pour-la-dette"
+  },
+  {
+   "id": "S40",
+   "url": "https://lessentieldeleco.fr/9345-ce-que-contient-vraiment-le-programme-de-melenchon-pour-2027/"
+  },
+  {
+   "id": "S41",
+   "url": "https://bourse.fortuneo.fr/actualites/des-economistes-jugent-peu-detaille-et-optimiste-le-contre-budget-de-lfi-9369230"
+  },
+  {
+   "id": "S42",
+   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique"
+  },
+  {
+   "id": "S43",
+   "url": "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann"
+  },
+  {
+   "id": "S44",
+   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-pas-candidat-pour-le-moment-raphael-glucksmann-trace-son-chemin-et-defend-sa-vision-pour-le-pays"
+  },
+  {
+   "id": "S45",
+   "url": "https://www.lagazettefrance.fr/article/age-de-depart-a-65-ans-45-annuites-de-cotisation-edouard-philippe-devoile-son-projet-de-reforme-des-retraites"
+  },
+  {
+   "id": "S46",
+   "url": "https://lcp.fr/actualites/retraites-edouard-philippe-veut-porter-l-age-de-depart-a-65-ans-et-la-duree-de"
+  },
+  {
+   "id": "S47",
+   "url": "https://fr.euronews.com/2026/10/09/presidentielle-2027-edouard-philippe-mise-sur-le-travail-et-la-reduction-des-depenses-publ"
+  },
+  {
+   "id": "S48",
+   "url": "https://www.publicsenat.fr/actualites/economie/entreprises-un-deal-a-250-milliards-deuros-sur-un-quinquennat-que-represente-la-proposition-dedouard-philippe"
+  },
+  {
+   "id": "S49",
+   "url": "https://www.lagazettefrance.fr/article/edouard-philippe-refute-promettre-aux-francais-du-sang-et-des-larmes"
+  },
+  {
+   "id": "S50",
+   "url": "https://www.moneyvox.fr/impot/actualites/109548/attal-veut-100-000-departs-volontaires-de-fonctionnaires-et-impunite-budgetaire-zero"
+  },
+  {
+   "id": "S51",
+   "url": "https://attalpresident.fr/programme/dette-de-letat"
+  },
+  {
+   "id": "S52",
+   "url": "https://lcp.fr/actualites/grande-primaire-des-democrates-chez-philippe-et-retailleau-la-proposition-d-attal"
+  },
+  {
+   "id": "S53",
+   "url": "https://www.dhnet.be/dernieres-depeches/2026/11/04/primaire-a-droite-et-au-centre-retailleau-remet-la-pression-sur-philippe-C25CTRDLU5AMRJLJ2B5SM5QT6Q/"
+  },
+  {
+   "id": "S54",
+   "url": "https://www.publicsenat.fr/actualites/economie/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu"
+  },
+  {
+   "id": "S55",
+   "url": "https://lcp.fr/actualites/presidentielle-bruno-retailleau-choisi-comme-candidat-officiel-des-republicains-435440"
+  },
+  {
+   "id": "S56",
+   "url": "https://www.europe1.fr/politique/aujourdhui-en-france-on-depouille-les-actifs-au-profit-des-inactifs-denonce-david-lisnard-938960"
+  },
+  {
+   "id": "S57",
+   "url": "https://www.unenouvelleenergie.fr/app/uploads/2025/08/Tract-Ainsi-va-la-France.pdf"
+  },
+  {
+   "id": "S58",
+   "url": "https://www.france-vote.fr/candidats/david-lisnard"
+  },
+  {
+   "id": "S59",
+   "url": "https://selectra.info/finance/actualites/marche/age-depart-retraite-propositions-candidats"
+  },
+  {
+   "id": "S60",
+   "url": "https://www.europe1.fr/politique/en-direct-immigration-pouvoir-dachat-narcotrafic-ce-quil-faut-retenir-de-linterview-deric-zemmour-dans-la-france-en-face-936419"
+  },
+  {
+   "id": "S61",
+   "url": "https://lcp.fr/actualites/presidentielle-2027-eric-zemmour-officialise-sa-candidature-441871"
+  },
+  {
+   "id": "S62",
+   "url": "https://lcp.fr/actualites/candidature-a-la-presidentielle-pas-de-choix-definitif-des-ecologistes-avant-la-mi"
+  },
+  {
+   "id": "S63",
+   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-les-ecologistes-reportent-lheure-du-choix-a-decembre-marine-tondelier-toujours-en-lice"
+  },
+  {
+   "id": "S64",
+   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-personne-ne-gagnera-seul-assure-marine-tondelier"
+  },
+  {
+   "id": "S65",
+   "url": "https://www.lyoncapitale.fr/?p=495954"
+  },
+  {
+   "id": "S66",
+   "url": "https://lcp.fr/actualites/presidentielle-2027-dominique-villepin-veut-une-nouvelle-abolition-des-privileges-et-un"
+  },
+  {
+   "id": "S67",
+   "url": "https://www.moneyvox.fr/impot/actualites/110169/presidentielle-2027-pour-sortir-un-systeme-feodal-villepin-propose-un-big-bang-fiscal"
+  },
+  {
+   "id": "S68",
+   "url": "https://fr.qz.com/dominique-villepin-big-bang-fiscal-candidature-presidentielle-111226"
+  },
+  {
+   "id": "S69",
+   "url": "https://www.france-vote.fr/candidats/dominique-de-villepin"
+  },
+  {
+   "id": "S70",
+   "url": "https://www.brut.media/fr/articles/france/politique/l-essayiste-natacha-polony-candidate-a-la-presidentielle"
+  },
+  {
+   "id": "S71",
+   "url": "https://actu.orange.fr/france/presidentielle-2027-l-ancien-premier-ministre-bernard-cazeneuve-annonce-sa-candidature-magic-CNT000002qxP1P.html"
+  },
+  {
+   "id": "S72",
+   "url": "https://paperjam.lu/article/christine-lagarde-quittera-la-bce-neuf-mois-avant-terme"
+  },
+  {
+   "id": "S73",
+   "url": "https://www.presse-citron.net/christine-lagarde-annonce-sa-demission-de-la-presidence-de-la-bce-voici-ses-successeurs-potentiels/"
+  },
+  {
+   "id": "S74",
+   "url": "https://fr.euronews.com/2026/07/03/lagarde-envisage-de-quitter-la-bce-pour-jouer-un-role-dans-le-debat-presidentiel-en-france"
+  },
+  {
+   "id": "S75",
+   "url": "https://www.publicsenat.fr/actualites/parlementaire/budget-les-parlementaires-communistes-presentent-20-mesures-pour-repondre-a-lurgence-sociale-et-fiscale"
+  },
+  {
+   "id": "S76",
+   "url": "https://www.info.gouv.fr/public/index.php/actualite/conference-sociale-hausse-du-smic-de-1-6"
+  },
+  {
+   "id": "S77",
+   "url": "https://www.economie.gouv.fr/node/3242311"
+  },
+  {
+   "id": "S78",
+   "url": "https://lcp.fr/actualites/retraites-arrets-de-travail-apl-les-principales-mesures-prevues-par-le-gouvernement-dans"
+  },
+  {
+   "id": "S79",
+   "url": "https://www.economiematin.fr/?p=232690"
+  },
+  {
+   "id": "S80",
+   "url": "https://journalducoin.com/economie/vie-chere-spread-160-points-mobilisation-5-novembre"
+  },
+  {
+   "id": "S81",
+   "url": "https://www.institutmontaigne.org/communiques-de-presse/presidentielle-2027-linstitut-montaigne-devoile-les-reperes-de-montaigne-25-recommandations-pour-la"
+  },
+  {
+   "id": "S82",
+   "url": "https://www.top10banques.com/guides/oat-la-france-repasse-sous-les-5-apres-le-maintien-de-sa-note-par-moodys"
+  },
+  {
+   "id": "S83",
+   "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf"
+  },
+  {
+   "id": "S84",
+   "url": "https://www.unenouvelleenergie.fr/questions/le-programme-de-david-lisnard-est-il-chiffre/"
+  },
+  {
+   "id": "S85",
+   "url": "https://www.unenouvelleenergie.fr/questions/que-ferait-david-lisnard-des-200-milliards-d-economies/"
+  },
+  {
+   "id": "S86",
+   "url": "https://www.unenouvelleenergie.fr/questions/quelles-economies-david-lisnard-propose-t-il-et-ou-exactement/"
+  },
+  {
+   "id": "S87",
+   "url": "https://www.edouardphilippe.fr/programme"
+  },
+  {
+   "id": "S88",
+   "url": "https://www.budget2027.fr/"
+  },
+  {
+   "id": "S89",
+   "url": "https://rassemblementnational.fr/videos/marine-le-pen-presente-la-trajectoire-financiere-de-son-quinquennat"
+  },
+  {
+   "id": "S90",
+   "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf"
+  },
+  {
+   "id": "S91",
+   "url": "https://republicains.fr/actualites/2026/04/30/sortir-de-lhiver-demographique/"
+  },
+  {
+   "id": "S92",
+   "url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf"
+  },
+  {
+   "id": "S93",
+   "url": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i"
+  },
+  {
+   "id": "S94",
+   "url": "https://votons-2027.fr/candidats/glucksmann/programme/economie"
+  },
+  {
+   "id": "S95",
+   "url": "https://attalpresident.fr/programme"
+  },
+  {
+   "id": "S96",
+   "url": "https://www.ifrap.org/comparateurs/presidentielles-2027"
+  },
+  {
+   "id": "S97",
+   "url": "https://www.publicsenat.fr/actualites/politique/politique-familiale-allocations-creches-que-proposent-les-candidats-a-la-presidentielle"
+  },
+  {
+   "id": "S98",
+   "url": "https://www.i24news.tv/fr/actu/france/artc-eric-zemmour-officialise-sa-candidature-a-l-election-presidentielle-2027"
+  },
+  {
+   "id": "S99",
+   "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf"
+  },
+  {
+   "id": "S100",
+   "url": "https://republicains.fr/actualites/2026/08/26/je-serai-le-president-qui-baissera-les-impots-de-succession/"
+  },
+  {
+   "id": "S101",
+   "url": "https://www.europe1.fr/politique/municipales-2026-a-paris-leurodeputee-reconquete-sarah-knafo-officialise-sa-candidature-877873"
+  },
+  {
+   "id": "S102",
+   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-sarah-knafo-une-campagne-peut-en-cacher-une-autre"
+  },
+  {
+   "id": "S103",
+   "url": "https://www.economiematin.fr/critique-economique-casse-siecle-jaouad-zemmouri-sarah-knafo-fiche-paie-2"
+  },
+  {
+   "id": "S104",
+   "url": "https://www.sudradio.fr/sud-radio/le-casse-du-siecle-lenquete-choc-de-sarah-knafo-sur-le-systeme-francais"
+  },
+  {
+   "id": "S105",
+   "url": "https://selectra.info/finance/actualites/marche/supprimer-csg-tva-3-points-salaire-net-calcul"
+  },
+  {
+   "id": "S106",
+   "url": "https://www.ifrap.org/sites/default/files/documents/2024-10/etude_ifrap_fiscalite_du_capital.pdf"
+  },
+  {
+   "id": "S107",
+   "url": "https://sarahknafo.fr/preuves"
+  },
+  {
+   "id": "S108",
+   "url": "https://www.sudradio.fr/sud-radio/sarah-knafo-il-faut-supprimer-800-000-postes-dans-la-fonction-publique-administrative"
+  },
+  {
+   "id": "S109",
+   "url": "https://www.moneyvox.fr/impot/actualites/105355/3-questions-pour-comprendre-la-csg-qui-rapporte-chaque-annee-plus-que-impot-sur-le-revenu"
+  },
+  {
+   "id": "S110",
+   "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/synthese"
+  },
+  {
+   "id": "S111",
+   "url": "https://www.institutmontaigne.org/legislatives-2024/nouveau-front-populaire/synthese"
+  },
+  {
+   "id": "S112",
+   "url": "https://www.institutmontaigne.org/blog/programme-economique-des-republicains-quel-impact-sur-les-finances-publiques"
+  },
+  {
+   "id": "S113",
+   "url": "https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-05/CPS2025%20-%20Fiche%2004%20-%20Le%20financement%20de%20la%20protection%20sociale%20en%202024.pdf"
+  },
+  {
+   "id": "S114",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE11677"
+  },
+  {
+   "id": "S115",
+   "url": "https://www.lexisveille.fr/le-pacte-dutreil-un-dispositif-fiscal-en-forte-croissance-mieux-cibler-pour-la-cour-des-comptes"
+  },
+  {
+   "id": "S116",
+   "url": "https://www.senat.fr/rap/l25-139-326/l25-139-326-syn.pdf"
+  },
+  {
+   "id": "S117",
+   "url": "https://www.publicsenat.fr/actualites/economie/budget-la-taxation-des-ultra-riches-nentrainerait-pas-dexil-fiscal-significatif"
+  },
+  {
+   "id": "S118",
+   "url": "https://www.lemonde.fr/idees/article/2025/09/09/la-taxe-zucman-genererait-une-reduction-du-deficit-de-5-milliards-d-euros-pas-de-20-milliards_6640115_3232.html"
+  },
+  {
+   "id": "S119",
+   "url": "https://www.institutavantgarde.fr/wp-content/uploads/2026/06/IAG_Lajustement_sans_les_larmes_CHAP5.pdf"
+  },
+  {
+   "id": "S120",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1906A/CION_FIN/CF1203.pdf"
+  },
+  {
+   "id": "S121",
+   "url": "https://www.ifrap.org/retraite/mise-en-garde-ceux-qui-veulent-revenir-sur-la-reforme-des-retraites"
+  },
+  {
+   "id": "S122",
+   "url": "https://www.fonction-publique.gouv.fr/toutes-les-publications/les-departs-la-retraite-dans-la-fonction-publique-en-2025"
+  },
+  {
+   "id": "S123",
+   "url": "https://acteurspublics.fr/articles/si-1-agent-sur-2-netait-pas-remplace-cela-fera-economise-182-milliards-deuros-a-letat-en-2032/"
+  },
+  {
+   "id": "S124",
+   "url": "https://acteurspublics.fr/articles/les-suppressions-de-postes-rapportent-moins-que-prevu/"
+  },
+  {
+   "id": "S125",
+   "url": "https://www.previssima.fr/actualite/fraude-sociale-chiffres-2026.html"
+  },
+  {
+   "id": "S126",
+   "url": "https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2025-12/CNS%20-%20Fiche%2025%20-%20Les%20indemnit%C3%A9s%20journali%C3%A8res.pdf"
+  },
+  {
+   "id": "S127",
+   "url": "https://www.lcp.fr/actualites/arrets-maladie-comment-le-gouvernement-veut-faire-2-milliards-d-euros-d-economies-442755"
+  },
+  {
+   "id": "S128",
+   "url": "https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse/panoramas-de-la-drees/251204-minima-sociaux"
+  },
+  {
+   "id": "S129",
+   "url": "https://www.unedic.org/publications/previsions-financieres-de-l-unedic-juin-2025"
+  },
+  {
+   "id": "S130",
+   "url": "https://www.banquedesterritoires.fr/budget-2027-la-facture-europeenne-continue-de-gonfler"
+  },
+  {
+   "id": "S131",
+   "url": "https://senat.fr/fileadmin/Commissions/Finances/2024-2025/PLF_2025/Essentiel/Mission_Aff_europeennes_Essentiel_PLF_2025.pdf"
+  },
+  {
+   "id": "S132",
+   "url": "https://www.senat.fr/fileadmin/cru-1792598966/Commissions/Finances/2026-2027/PLF_2027/Essentiels/Essentiel_APD_PLF_2027__post_commission.pdf"
+  },
+  {
+   "id": "S133",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_afetr/l17b1990-tiii_rapport-avis.pdf"
+  },
+  {
+   "id": "S134",
+   "url": "https://www.senat.fr/rap/l25-139-35-1/l25-139-35-1-syn.pdf"
+  },
+  {
+   "id": "S135",
+   "url": "https://www.batiweb.com/actualites/legislation/budget-2027-anah-baisse-200-millions-maprimerenov-49378"
+  },
+  {
+   "id": "S136",
+   "url": "https://www.connaissancedesenergies.org/afp/vers-une-hausse-de-11-du-cout-du-soutien-public-aux-energies-renouvelables-en-2027-260720"
+  },
+  {
+   "id": "S137",
+   "url": "https://www.connaissancedesenergies.org/afp/tva-accise-regle-dor-comment-fonctionne-la-fiscalite-sur-les-carburants-260922"
+  },
+  {
+   "id": "S138",
+   "url": "https://www.letudiant.fr/educpros/enquetes/derriere-l-attractivite-des-etudiants-internationaux-en-france-un-enjeu-economique.html"
+  },
+  {
+   "id": "S139",
+   "url": "https://www.ifrap.org/budget-et-fiscalite/retraites-publiques-les-11-chiffres-retenir"
+  },
+  {
+   "id": "S140",
+   "url": "https://www.senat.fr/rap/a25-747/a25-7473.html"
+  },
+  {
+   "id": "S141",
+   "url": "https://astrid-online.it/static/upload/protected/les-/les-candidats-et-le-mur-budgetaire.pdf"
+  },
+  {
+   "id": "S142",
+   "url": "https://www.ifrap.org/emploi-et-politiques-sociales/carburants-et-pouvoir-dachat-rendre-45-milliards-de-fiscalite-aux-francais"
+  },
+  {
+   "id": "S143",
+   "url": "https://www.vie-publique.fr/en-bref/299624-aides-publiques-aux-entreprises-combien-selevent-elles"
+  },
+  {
+   "id": "S144",
+   "url": "https://www.info.gouv.fr/upload/media/content/0001/14/0d2938baa12196593e3aa83620d64fca4c791f3e.pdf"
+  },
+  {
+   "id": "S145",
+   "url": "https://www.journaldunet.com/business/1539425-unedic-la-dette-de-l-assurance-chomage-bloquee-par-les-ponctions-de-l-etat/"
+  },
+  {
+   "id": "S146",
+   "url": "https://www.connaissancedesenergies.org/afp/carburants-face-la-flambee-des-prix-quels-leviers-fiscaux-260505"
+  },
+  {
+   "id": "S147",
+   "url": "https://www.maire-info.com/aide-sociale-les-departements-ont-vu-leurs-depenses-encore-progresser-en-2024-article-30708"
+  },
+  {
+   "id": "S148",
+   "url": "https://www.institutmolinari.org/wp-content/uploads/2023/06/2023-06-06-REVUE-BANQUE-SUPPLEMENT.pdf"
+  },
+  {
+   "id": "S149",
+   "url": "https://www.rapport-congresdesnotaires.fr/2026-rapport-du-122e-congres/les-droits-de-succession"
+  },
+  {
+   "id": "S150",
+   "url": "https://www.aide-sociale.fr/prime-activite-smic/"
+  },
+  {
+   "id": "S151",
+   "url": "https://www.weblex.fr/chiffres-cles/cotisations-sociales-des-salaries-annee-2026"
+  },
+  {
+   "id": "S152",
+   "url": "https://www.aesio.fr/fiches-conseil/prelevements-sociaux-retraite"
+  },
+  {
+   "id": "S153",
+   "url": "https://www.caf.fr/professionnels/offres-et-services/accompagnement-des-allocataires/bareme-allocations-familiales"
+  },
+  {
+   "id": "S154",
+   "url": "https://www.impots.gouv.fr/www2/fichiers/documentation/brochure/ir_2026/pdf_som/21-calcul_impot_369a382.pdf"
+  },
+  {
+   "id": "S155",
+   "url": "https://www.auguste-patrimoine.fr/blog/abattement-fiscal-retraite-menace"
+  },
+  {
+   "id": "S156",
+   "url": "https://www.moneyvox.fr/impot/actualites/107212/impots-ce-qui-va-changer-avec-le-budget-2026-adopte-suite-au-493"
+  },
+  {
+   "id": "S157",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/bilan-energetique-de-la-france-pour-2024"
+  },
+  {
+   "id": "S158",
+   "url": "https://inegalites.fr/inegalites-salaires-deciles"
+  },
+  {
+   "id": "S159",
+   "url": "https://www.aide-sociale.fr/aide-cantine-scolaire/"
+  },
+  {
+   "id": "S160",
+   "url": "https://www.economie.gouv.fr/particuliers/donation"
+  },
+  {
+   "id": "S161",
+   "url": "https://www.impots.gouv.fr/la-reforme-de-lassiette-sociale"
+  },
+  {
+   "id": "S162",
+   "url": "https://www.moneyvox.fr/immobilier/actualites/99536/quatre-graphiques-pour-mieux-comprendre-la-repartition-des-logements-en-france"
+  },
+  {
+   "id": "S163",
+   "url": "https://www.lescalculateurs.fr/pages/apl/apl-personne-seule"
+  },
+  {
+   "id": "S164",
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15599"
+  },
+  {
+   "id": "S165",
+   "url": "https://www.aide-sociale.fr/forfait-logement-caf/"
+  },
+  {
+   "id": "S166",
+   "url": "https://www.vie-publique.fr/rapport/305111-les-retraites-et-les-retraites-edition-2026"
+  },
+  {
+   "id": "S167",
+   "url": "https://www.publicsenat.fr/actualites/politique/politique-familiale-allocations-creches-que-proposent-les-candidats-a-la-presidentielle"
+  },
+  {
+   "id": "S168",
+   "url": "https://www.insee.fr/fr/statistiques/8612510"
+  },
+  {
+   "id": "S169",
+   "url": "https://insee.fr/fr/statistiques/fichier/3303344/TEF2018_034.pdf"
+  },
+  {
+   "id": "S170",
+   "url": "https://cryptoast.fr/?p=230808"
+  },
+  {
+   "id": "S171",
+   "url": "https://www.lafinancepourtous.com/2025/11/10/le-salaire-moyen-est-de-2-733-e-en-france-en-2024/"
+  },
+  {
+   "id": "S172",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2300"
+  },
+  {
+   "id": "S173",
+   "url": "https://www.juristique.org/actualite/smic-1502-nets-decembre-2026"
+  },
+  {
+   "id": "S174",
+   "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/abroger-la-reforme-des-retraites-et-pour-ceux-ayant-commence-a-travailler-avant-20-ans-partir-a-40-annuites-de-cotisations"
+  },
+  {
+   "id": "S175",
+   "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/privatiser-laudiovisuel-public"
+  },
+  {
+   "id": "S176",
+   "url": "https://lessentieldeleco.fr/8209-bardella-le-pen-la-rupture-est-consommee/"
+  },
+  {
+   "id": "S177",
+   "url": "https://www.institutmontaigne.org/presidentielle-2022/jean-luc-melenchon/retablir-et-renforcer-lisf-incluant-un-volet-climatique"
+  },
+  {
+   "id": "S178",
+   "url": "https://www.institutmontaigne.org/presidentielle-2022/legislatives-2022/nupes/retablir-lisf-et-le-transformer-en-isf-climatique-2"
+  },
+  {
+   "id": "S179",
+   "url": "https://fr.themedialeader.com/?p=219867"
+  },
+  {
+   "id": "S180",
+   "url": "https://institutmontaigne.org/index.php/gouvernance"
+  },
+  {
+   "id": "S181",
+   "url": "https://www.moneyvox.fr/retraite/actualites/98707/abroger-la-reforme-des-retraites-et-le-depart-a-64-ans-combien-ca-coute"
+  },
+  {
+   "id": "S189",
+   "url": "https://prix-carburant.eu/historique/prix-gazole-2026/"
+  },
+  {
+   "id": "S190",
+   "url": "https://lcp.fr/actualites/allocations-familiales-edouard-philippe-propose-350-euros-des-le-premier-enfant-443576"
+  },
+  {
+   "id": "S191",
+   "url": "https://www.lagazettefrance.fr/article/edouard-philippe-veut-aider-les-familles-des-le-premier-enfant-et-via-une-reduction-d-impot"
+  },
+  {
+   "id": "S192",
+   "url": "https://www.justice.fr/fiche/allocations-familiales-famille-2-enfants"
+  },
+  {
+   "id": "S193",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F415"
+  },
+  {
+   "id": "S194",
+   "url": "https://www.douane.gouv.fr/sites/default/files/ba_files/da/2026-09/BOD%20DetT%20octobre%202026.pdf"
+  },
+  {
+   "id": "S195",
+   "url": "https://www.cleiss.fr/docs/regimes/regime_francea2.html"
+  },
+  {
+   "id": "S196",
+   "url": "https://lafrancehumaniste.fr/programme/economie.html"
+  },
+  {
+   "id": "S197",
+   "url": "https://www.linfodurable.fr/presidentielle-glucksmann-prevoit-200-milliards-dinvestissements-pour-sa-revolution-ecologique-0"
+  },
+  {
+   "id": "S185",
+   "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/instituer-une-part-fiscale-complete-des-le-deuxieme-enfant"
+  },
+  {
+   "id": "S186",
+   "url": "https://www.institutmontaigne.org/presidentielle-2022/marine-le-pen/exonerer-tous-les-jeunes-de-moins-de-30-ans-dimpot-sur-le-revenu/"
+  },
+  {
+   "id": "S187",
+   "url": "https://institutmontaigne.org/communiques-de-presse/alerte-press-pouvoir-dachat-fevrier-2022-1"
+  },
+  {
+   "id": "S188",
+   "url": "https://www.sudradio.fr/on-parle-auto/prix-permis-de-conduire-2026-aides"
+  },
+  {
+   "id": "S183",
+   "url": "https://lcp.fr/actualites/permis-de-conduire-gratuit-exoneration-d-impot-jusqu-a-30-ans-comment-le-rn-veut"
+  },
+  {
+   "id": "S184",
+   "url": "https://www.publicsenat.fr/actualites/politique/140-milliards-deuros-deconomies-dici-2032-leffort-radical-propose-par-marine-le-pen-pour-redresser-les-f"
+  },
+  {
+   "id": "S182",
+   "url": "https://www.tresor.economie.gouv.fr/Articles/2026/04/22/publication-du-rapport-d-avancement-annuel-2026"
+  },
+  {
+   "id": "S198",
+   "url": "https://www.ericzemmour.fr/priorites"
+  },
+  {
+   "id": "S199",
+   "url": "https://nouspresident.fr/plan-de-redressement/"
+  },
+  {
+   "id": "S200",
+   "url": "https://nouspresident.fr/statut-travailleurs-essentiels/"
+  },
+  {
+   "id": "S201",
+   "url": "https://votons-2027.fr/candidats/roussel/programme"
+  },
+  {
+   "id": "S202",
+   "url": "https://lcp.fr/actualites/fabien-roussel-officiellement-candidat-du-pcf-a-l-election-presidentielle-de-2027-441389"
+  },
+  {
+   "id": "S203",
+   "url": "https://www.avecretailleau.fr/api/media/file/Livret_Travail.pdf"
+  },
+  {
+   "id": "S204",
+   "url": "https://www.avecretailleau.fr/api/media/file/LR_Famille.pdf"
+  },
+  {
+   "id": "S205",
+   "url": "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html"
+  },
+  {
+   "id": "S206",
+   "url": "https://lafrancehumaniste.fr/programme/economie"
+  },
+  {
+   "id": "S207",
+   "url": "https://www.lagazettefrance.fr/article/presidentielle-attal-lance-sa-campagne-estivale-acceleree-en-bretagne"
+  },
+  {
+   "id": "S208",
+   "url": "https://www.presse-citron.net/gabriel-attal-salaire-median/"
+  },
+  {
+   "id": "S209",
+   "url": "https://votons-2027.fr/candidats/tondelier"
+  },
+  {
+   "id": "S210",
+   "url": "https://melenchon2027.fr/programme/livre/"
+  },
+  {
+   "id": "S211",
+   "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf"
+  },
+  {
+   "id": "S212",
+   "url": "https://www.edouardphilippe.fr/programme/comptes-publics"
+  },
+  {
+   "id": "S213",
+   "url": "https://www.edouardphilippe.fr/programme/retraites"
+  },
+  {
+   "id": "S214",
+   "url": "https://www.edouardphilippe.fr/programme/famille"
+  },
+  {
+   "id": "S215",
+   "url": "https://attalpresident.fr/programme/mesures/deficit-sous-trois-pour-cent"
+  },
+  {
+   "id": "S216",
+   "url": "https://www.publicsenat.fr/actualites/politique/reduction-de-nombre-de-fonctionnaires-le-virage-a-180-degres-de-gabriel-attal"
+  },
+  {
+   "id": "S217",
+   "url": "https://www.avecretailleau.fr/api/media/file/20261011_Fiches_presse_comptes_publics_mise_en_page%20(1).pdf"
+  },
+  {
+   "id": "S218",
+   "url": "https://rassemblementnational.fr/"
+  },
+  {
+   "id": "S219",
+   "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2"
+  },
+  {
+   "id": "S220",
+   "url": "https://glucks2027.fr/revolution-ecologique/"
+  },
+  {
+   "id": "S221",
+   "url": "https://www.avecretailleau.fr/projet?niveau=plan"
+  },
+  {
+   "id": "S222",
+   "url": "https://www.avecretailleau.fr/projet/theme/institutions"
+  },
+  {
+   "id": "S223",
+   "url": "https://www.avecretailleau.fr/projet/theme/education"
+  },
+  {
+   "id": "S224",
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/"
+  },
+  {
+   "id": "S225",
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/"
+  },
+  {
+   "id": "S226",
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/"
+  },
+  {
+   "id": "S227",
+   "url": "https://www.ericzemmour.fr/"
+  },
+  {
+   "id": "S228",
+   "url": "https://www.publicsenat.fr/actualites/politique/les-ecologistes-presentent-leur-plan-de-sortie-de-crise-et-preparent-la-cohabitation"
+  },
+  {
+   "id": "S229",
+   "url": "https://www.connaissancedesenergies.org/afp/budget-les-ecologistes-veulent-taxer-les-superprofits-des-entreprises-petro-gazieres-260930"
+  },
+  {
+   "id": "S230",
+   "url": "https://entrevue.fr/economie/budget-2027-les-ecologistes-proposent-une-taxe-de-33-sur-les-superprofits-petro-gaziers/"
+  },
+  {
+   "id": "S231",
+   "url": "https://nouspresident.fr/notre-programme/"
+  },
+  {
+   "id": "S232",
+   "url": "https://lafrancehumaniste.fr/france2027.html"
+  },
+  {
+   "id": "S233",
+   "url": "https://assets.nationbuilder.com/laconvention/pages/2513/attachments/original/1784135398/Synthese_mesuresVfinale.pdf"
+  },
+  {
+   "id": "S234",
+   "url": "https://www.la-convention.fr/"
+  },
+  {
+   "id": "S235",
+   "url": "https://www.i4ce.org/wp-content/uploads/Reponse-F.Roussel-1.pdf"
+  },
+  {
+   "id": "S236",
+   "url": "https://www.institutmontaigne.org/legislatives-2024/nouveau-front-populaire/abroger-la-reforme-des-retraites-restaurer-la-retraite-a-60-ans-en-prenant-en-compte-le-rsa-en-portant-le-minimum-contributif-au-smic"
+  },
+  {
+   "id": "S237",
+   "url": "https://www.institutmontaigne.org/presidentielle-2022/legislatives-2022/ensemble/repousser-lage-de-depart-a-la-retraite-a-65-ans-avec-des-exemptions-pour-les-situations-de-penibilite-et-de-carrieres-longues/"
+  },
+  {
+   "id": "S238",
+   "url": "https://www.institutmontaigne.org/presidentielle-2022/yannick-jadot/recruter-65-000-enseignants-et-revaloriser-leur-salaire"
+  },
+  {
+   "id": "S239",
+   "url": "https://www.institutmontaigne.org/presidentielle-2022/legislatives-2022/ensemble/revaloriser-les-salaires-des-enseignants-de-10"
+  },
+  {
+   "id": "S240",
+   "url": "https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour/exonerer-de-droits-de-donation-et-de-succession-les-transmissions-dentreprises-familiales-entre-generations"
+  },
+  {
+   "id": "S241",
+   "url": "https://www.institutmontaigne.org/presidentielle-2022/legislatives-2022/rassemblement-national/supprimer-la-cotisation-fonciere-des-entreprises-et-alleger-les-impots-de-production"
+  },
+  {
+   "id": "S242",
+   "url": "https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2025-2026/premiere-seance-du-jeudi-06-novembre-2025.pdf"
+  },
+  {
+   "id": "S243",
+   "url": "https://www.ofce.fr/pdf/pbrief/2026/OFCEpbrief157.pdf"
+  },
+  {
+   "id": "S244",
+   "url": "https://www.hellowatt.fr/blog/maprimerenov-renovations-2025/"
+  },
+  {
+   "id": "S245",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b1400_proposition-loi.pdf"
+  },
+  {
+   "id": "S246",
+   "url": "https://www.empruntis.com/financement/actualites/2026/logement-neuf-net-rebond-fin-annee-apres-mois-difficiles-20511/"
+  },
+  {
+   "id": "S247",
+   "url": "https://www.moneyvox.fr/impot/actualites/105355/csg-les-3-questions-cruciales-pour-comprendre-la-contribution-sociale-generalisee"
+  },
+  {
+   "id": "S248",
+   "url": "https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse/panoramas-de-la-drees/251204-minima-sociaux-et-prestations-de-solidarite"
+  },
+  {
+   "id": "S249",
+   "url": "https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/251215-DATA-minimum-vieillesse-donnees-2024"
+  },
+  {
+   "id": "S250",
+   "url": "https://www.insee.fr/fr/statistiques/fichier/8600989/ip2063.pdf"
+  },
+  {
+   "id": "S251",
+   "url": "https://www.unedic.org/storage/uploads/2023/07/19/Effets-de-ladaptation-des-rgles-dassurance-chmage--la-conjoncture---synthse_uid_64b7e3c56ad39.pdf"
+  },
+  {
+   "id": "S252",
+   "url": "https://www.unedic.org/publications/evaluation-de-la-reforme-d-assurance-chomage-2019-2021"
+  },
+  {
+   "id": "S253",
+   "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/824787/file/Dossier%20de%20presse%20-%20MI%20financement%20public%20enseignement%20priv%C3%A9.pdf"
+  },
+  {
+   "id": "S254",
+   "url": "https://www.oecd.org/fr/publications/les-profils-de-cooperation-au-developpement_2ed76316-fr/france_a5ef278f-fr.html"
+  },
+  {
+   "id": "S255",
+   "url": "https://focus2030.org/wp-content/uploads/2026/07/2.-Financement-du-developpement-anatomie-dune-chute.pdf"
+  },
+  {
+   "id": "S256",
+   "url": "https://www.senat.fr/rap/a25-141-4/a25-141-4-syn.pdf"
+  },
+  {
+   "id": "S257",
+   "url": "https://www.effy.fr/pro/actualite/maprimerenov-dresse-son-bilan-2025"
+  },
+  {
+   "id": "S258",
+   "url": "https://www.effy.fr/pro/actualite/bilan-maprimerenov-2024-des-resultats-qui-interrogent"
+  },
+  {
+   "id": "S259",
+   "url": "https://www.fonction-publique.gouv.fr/files/files/publications/vue-rapport-annuel/ra_2025_vue_emploi_caracteristiques_postes.pdf"
+  },
+  {
+   "id": "S260",
+   "url": "https://www.moneyvox.fr/votre-argent/actualites/104404/salaire-net-combien-gagnent-les-3-8-millions-de-fonctionnaires"
+  },
+  {
+   "id": "S261",
+   "url": "https://www.ifrap.org/budget-et-fiscalite/budget-de-la-secu-2027-il-faudra-faire-plus-que-215-milliards-deuros-deconomies-sur-la-sante"
+  },
+  {
+   "id": "S262",
+   "url": "https://lcp.fr/actualites/franchises-medicales-ce-qui-va-changer-apres-les-annonces-du-gouvernement-439936"
+  },
+  {
+   "id": "S263",
+   "url": "https://diabetologie-endocrinologie.lequotidiendumedecin.fr/actus-medicales/sante-publique/parentalite-le-conge-de-paternite-sera-etendu-jusqua-28-jours-en-2021-dont-7-jours-obligatoires"
+  },
+  {
+   "id": "S264",
+   "url": "https://think-tank.leclubdesjuristes.com/wp-content/uploads/2020/04/MDS-1.pdf"
+  },
+  {
+   "id": "S265",
+   "url": "https://www.inegalites.fr/Il-est-urgent-d-ouvrir-le-revenu-minimum-aux-jeunes"
+  },
+  {
+   "id": "S266",
+   "url": "https://www.previssima.fr/actualite/terra-nova-fait-des-propositions-pour-soutenir-le-revenu-des-jeunes-adultes.html"
+  },
+  {
+   "id": "S267",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/2141/CION-SOC/AS26.pdf"
+  },
+  {
+   "id": "S268",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/2141/AN/157.pdf"
+  },
+  {
+   "id": "S269",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/2247/CION_FIN/CF464.pdf"
+  },
+  {
+   "id": "S270",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1906A/AN/524"
+  },
+  {
+   "id": "S271",
+   "url": "https://www.senat.fr/enseance/2025-2026/138/Amdt_I-1399.html"
+  },
+  {
+   "id": "S272",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/CION_FIN/CF1852.pdf"
+  },
+  {
+   "id": "S273",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/0325/AN/108.pdf"
+  },
+  {
+   "id": "S274",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1907/AN/271.pdf"
+  },
+  {
+   "id": "S275",
+   "url": "https://www.legisocial.fr/la-matinale/2025-09-24.html"
+  },
+  {
+   "id": "S276",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1906A/AN/2710.pdf"
+  },
+  {
+   "id": "S277",
+   "url": "https://questions.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE26926.pdf"
+  },
+  {
+   "id": "S278",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1906A/AN/1937.pdf"
+  },
+  {
+   "id": "S279",
+   "url": "https://www.education.gouv.fr/depp/projections-d-effectifs-d-eleves-dans-les-premier-et-second-degres-horizon-2035-504275"
+  },
+  {
+   "id": "S280",
+   "url": "https://www2.snuipp.fr/system/resources/W1siZiIsIjIwMjUvMDkvMjMvMzNuYmZ1YWFuNV9kb3NzaWVyXzUwN19wbGFuY2hlLnBkZiJdXQ/dossier%20507%20planche.pdf"
+  },
+  {
+   "id": "S281",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1906A/CION_FIN/CF1046.pdf"
+  },
+  {
+   "id": "S282",
+   "url": "https://www.aide-sociale.fr/minimas-sociaux/"
+  },
+  {
+   "id": "S283",
+   "url": "https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2026-09/2026-09_NF_SIES_23_Boursiers%202025-2026.pdf"
+  },
+  {
+   "id": "S284",
+   "url": "https://www.institutmontaigne.org/legislatives-2024/nouveau-front-populaire/augmenter-le-smic-a-1600-e-net"
+  },
+  {
+   "id": "S285",
+   "url": "https://www.legisocial.fr/actualites-sociales/7943-smic-revalorisation-automatique-1er-juin-2026.html"
+  },
+  {
+   "id": "S286",
+   "url": "https://www.legisocial.fr/actualites-sociales/7869-revalorisation-rsa-1er-avril-2026-impact-saisies-salaires.html"
+  },
+  {
+   "id": "S287",
+   "url": "https://manouvellevie.groupama.fr/s-informer-retraite/essentiel-montant-pension-retraite/minimum-vieillesse-aspa-montant"
+  },
+  {
+   "id": "S288",
+   "url": "https://www.inegalites.fr/Les-seuils-de-pauvrete-en-France?id_mot=76"
+  },
+  {
+   "id": "S289",
+   "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-07/Fiche%2027%20-%20Le%20profil%20des%20allocataires%20du%20minimum%20vieillesse.pdf"
+  },
+  {
+   "id": "S290",
+   "url": "https://www.inegalites.fr/18-24-ans-un-peu-plus-de-400-000-jeunes-concernes-par-un-RSA-jeunes"
+  },
+  {
+   "id": "S291",
+   "url": "https://acteurspublics.fr/articles/une-augmentation-de-1-du-point-dindice-des-fonctionnaires-couterait-24-milliards-deuros/"
+  },
+  {
+   "id": "S292",
+   "url": "https://www.fonction-publique.gouv.fr/files/files/publications/publications-dgafp/cc-2026-web.pdf"
+  },
+  {
+   "id": "S293",
+   "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/projections-macroeconomiques-intermediaires-septembre-2026"
+  },
+  {
+   "id": "S294",
+   "url": "https://www.banquedesterritoires.fr/letat-valide-la-baisse-de-200-millions-deuros-de-la-rls-pour-redonner-des-marges-aux-bailleurs"
+  },
+  {
+   "id": "S295",
+   "url": "https://www.moneyvox.fr/immobilier/actualites/106517/logement-social-les-senateurs-allegent-de-400-millions-euros-la-reduction-de-loyer-de-solidarite"
+  },
+  {
+   "id": "S296",
+   "url": "https://www.publicsenat.fr/actualites/societe/duree-indemnites-date-dapplication-cout-pour-letat-ce-quil-faut-savoir-sur-le-nouveau-conge-supplementaire-de-naissance"
+  },
+  {
+   "id": "S297",
+   "url": "https://www.banquedesterritoires.fr/le-coup-de-rabot-sur-la-majoration-des-allocations-familiales-est-entre-en-vigueur"
+  },
+  {
+   "id": "S298",
+   "url": "https://www.linfodurable.fr/doublement-en-2021-du-conge-paternite-mesure-largement-saluee-20258"
+  },
+  {
+   "id": "S299",
+   "url": "https://www.oecd.org/fr/about/news/press-releases/2026/04/international-aid-fell-sharply-in-2025-says-oecd.html"
+  },
+  {
+   "id": "S300",
+   "url": "https://www.deza.eda.admin.ch/dam/fr/sd-web/Dl8pxt27WKI7/APD_BNE_internationaler-vergleich_2025_FR.pdf"
+  },
+  {
+   "id": "S301",
+   "url": "https://www.ecologie.gouv.fr/presse/communique-presse-bilan-2024-lanah-effort-massif-mieux-renover-logements"
+  },
+  {
+   "id": "S302",
+   "url": "https://www.nouvelle-aquitaine.developpement-durable.gouv.fr/IMG/pdf/publication2026_bilan_financieranah2025_v3.pdf"
+  },
+  {
+   "id": "S303",
+   "url": "https://unedic.org/sites/default/files/2021-04/Impact%20evolution%20regles%20assurance%20chomage%201er%20juillet%202021_3.pdf"
+  },
+  {
+   "id": "S304",
+   "url": "https://www.senat.fr/amendements/2024-2025/341/Amdt_58.html"
+  },
+  {
+   "id": "S305",
+   "url": "https://www.senat.fr/amendements/2024-2025/341/Amdt_60.html"
+  },
+  {
+   "id": "S306",
+   "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/922276/file/PLACSS%202024%20Annexe%201%20-%20REPSS%20Financement%202025.pdf"
+  },
+  {
+   "id": "S307",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/0324A/AN/823.pdf"
+  },
+  {
+   "id": "S308",
+   "url": "https://www.moneyvox.fr/impot/actualites/100125/impots-sur-epargne-une-hausse-de-10-du-taux-de-la-flat-tax-adoptee"
+  },
+  {
+   "id": "S309",
+   "url": "https://placement.meilleurtaux.com/retraite/actualites/2025-mai/cout-suppression-avantage-fiscal-10-retraites.html"
+  },
+  {
+   "id": "S310",
+   "url": "https://www.ofce.fr/blog2024/fr/2025/20250109_PM/"
+  },
+  {
+   "id": "S311",
+   "url": "https://www.legifiscal.fr/actualites-fiscales/4401-plf-2026-49-3-baisse-cvae-2026.html"
+  },
+  {
+   "id": "S312",
+   "url": "https://www.ifrap.org/emploi-et-politiques-sociales/franchises-medicales-quelles-reformes-envisager"
+  },
+  {
+   "id": "S313",
+   "url": "https://www.ofce.fr/blog2024/fr/2026/20260327_PIM/index.html"
+  },
+  {
+   "id": "S314",
+   "url": "https://www.elyseescope.com/le-radar/villepin-pas-encore-candidat-france-inter-novembre-2026"
+  },
+  {
+   "id": "S315",
+   "url": "https://lcp.fr/actualites/le-judoka-teddy-riner-annonce-sa-candidature-a-l-election-presidentielle-de-2027-444920"
+  },
+  {
+   "id": "S316",
+   "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935"
+  },
+  {
+   "id": "S317",
+   "url": "https://www.parismatch.be/actualites/monde/2026/10/14/france-natacha-polony-annonce-sa-candidature-a-lelection-presidentielle-OUVKQKV6MBFQZCJKLBGST2N4CY/"
+  },
+  {
+   "id": "S318",
+   "url": "https://www.ifrap.org/budget-et-fiscalite/impots-isf-ce-que-coutent-ou-font-gagner-les-propositions-des-candidats-la-presidentielle"
+  },
+  {
+   "id": "S319",
+   "url": "https://www.ifrap.org/sites/default/files/documents/import/soci232_web_0.pdf"
+  },
+  {
+   "id": "S320",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1907/AN/246.pdf"
+  },
+  {
+   "id": "S321",
+   "url": "https://eur-lex.europa.eu/eli/dir/2022/542/oj"
+  },
+  {
+   "id": "S322",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/2247/CION_FIN/CF2212.pdf"
+  },
+  {
+   "id": "S323",
+   "url": "https://www.lexisveille.fr/le-conseil-constitutionnel-rend-sa-decision-sur-le-projet-de-loi-pour-le-plein-emploi"
+  },
+  {
+   "id": "S324",
+   "url": "https://www.lejournaldesentreprises.com/article/la-cour-des-comptes-veut-preserver-la-niche-cope-pour-les-entreprises-2144611"
+  },
+  {
+   "id": "S325",
+   "url": "https://www.seban-associes.avocat.fr/?p=129209"
+  },
+  {
+   "id": "S326",
+   "url": "https://www.info.gouv.fr/actualite/conge-de-naissance-montant-duree-et-conditions"
+  },
+  {
+   "id": "S327",
+   "url": "https://www.maire-info.com/budget-etat/budget-2026-les-deputes-revoient-mode-compensation-la-cvae-au-profit-collectivites-article-30139"
+  }
+ ]
+}

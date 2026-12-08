@@ -1,0 +1,196 @@
+{
+ "candidat": "David Lisnard (Nouvelle Énergie)",
+ "consulte_le": "2026-11-15",
+ "sources": [
+  {
+   "id": "L0",
+   "titre": "Notre programme : 3 axes, 5 pages thématiques, 4 PDF",
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/",
+   "lecture": "outil de lecture automatique"
+  },
+  {
+   "id": "L1",
+   "titre": "Axe 1 « Être maître de notre destin »",
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/",
+   "lecture": "navigateur, texte intégral",
+   "role": "texte daté (période Covid)"
+  },
+  {
+   "id": "L2",
+   "titre": "Axe 2 « Réussir une nouvelle ambition française »",
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+   "lecture": "navigateur, texte intégral",
+   "role": "texte en partie daté (plan de relance 2020-2021)"
+  },
+  {
+   "id": "L3",
+   "titre": "Axe 3 « Générer un renouveau civique »",
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/",
+   "lecture": "outil de lecture automatique ; aucune date visible"
+  },
+  {
+   "id": "L4",
+   "titre": "Page thématique Immigration",
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/immigration/",
+   "lecture": "outil de lecture automatique"
+  },
+  {
+   "id": "L5",
+   "titre": "Page thématique Éducation",
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/education/",
+   "lecture": "outil de lecture automatique"
+  },
+  {
+   "id": "L6",
+   "titre": "Page thématique Sécurité",
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/securite/",
+   "lecture": "outil de lecture automatique"
+  },
+  {
+   "id": "L7",
+   "titre": "Page thématique Santé",
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/sante/",
+   "lecture": "outil de lecture automatique"
+  },
+  {
+   "id": "L8",
+   "titre": "Page thématique Agriculture",
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/agriculture/",
+   "lecture": "outil de lecture automatique"
+  },
+  {
+   "id": "L9",
+   "titre": "FAQ : 105 questions en 10 rubriques (liste dans faq_urls.txt)",
+   "url": "https://www.unenouvelleenergie.fr/questions/<slug>/",
+   "publie": "mises à jour du 16/10/2026 au 13/11/2026",
+   "lecture": "navigateur pour les questions de chiffrage, outil de lecture automatique pour les autres, une par une"
+  },
+  {
+   "id": "L10",
+   "titre": "FAQ « Le programme de David Lisnard est-il chiffré ? »",
+   "url": "https://www.unenouvelleenergie.fr/questions/le-programme-de-david-lisnard-est-il-chiffre/",
+   "publie": "2026-10-16",
+   "lecture": "navigateur, texte intégral",
+   "role": "source faisant foi pour les totaux"
+  },
+  {
+   "id": "L11",
+   "titre": "FAQ « Que ferait David Lisnard des 200 milliards ? »",
+   "url": "https://www.unenouvelleenergie.fr/questions/que-ferait-david-lisnard-des-200-milliards/",
+   "publie": "2026-10-16",
+   "lecture": "navigateur, texte intégral"
+  },
+  {
+   "id": "L12",
+   "titre": "FAQ « Quelles économies ? »",
+   "url": "https://www.unenouvelleenergie.fr/questions/quelles-economies/",
+   "publie": "2026-10-16",
+   "lecture": "navigateur, texte intégral"
+  },
+  {
+   "id": "L13",
+   "titre": "Livret Santé",
+   "url": "https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf",
+   "publie": "2026-05",
+   "lecture": "outil de lecture automatique"
+  },
+  {
+   "id": "L14",
+   "titre": "Carnet Agriculture",
+   "url": "https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/AGRICULTURE.pdf",
+   "publie": "2026-06",
+   "lecture": "outil de lecture automatique"
+  },
+  {
+   "id": "L15",
+   "titre": "Le livre noir de la bureaucratie, 24 p.",
+   "url": "https://www.unenouvelleenergie.fr/api/media/file/Nouvelle_energie_Livre_noir_pages_20_24_inversees.pdf",
+   "publie": "2026 (discours du 07/04/2026 en annexe)",
+   "lecture": "navigateur, page par page (l'outil de lecture automatique est refusé par le site)"
+  },
+  {
+   "id": "L16",
+   "titre": "Discours de Bayeux",
+   "url": "https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf",
+   "publie": "2026-06-17",
+   "lecture": "outil de lecture automatique"
+  },
+  {
+   "id": "L17",
+   "titre": "Entretien au Figaro Magazine, « Sécurité, immigration : David Lisnard révèle son programme présidentiel » (Carl Meeus)",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/programmes/securite-immigration-david-lisnard-revele-son-programme-presidentiel-au-figaro-magazine-20261126",
+   "publie": "2026-11-26",
+   "lecture": "PDF de l'article payant fourni par Nicolas (14 pages), lu en entier le 28/11/2026 ; copie archivée (archives/2026-11-28)"
+  }
+ ],
+ "reperes": [
+  {
+   "id": "Y1",
+   "titre": "Institut Montaigne 2022 : 5 ans de résidence pour les prestations non contributives (allocations familiales, aides au logement, PAJE) = 2,1 Md€/an (1,6 à 2,7)",
+   "url": "https://www.institutmontaigne.org/presidentielle-2022/valerie-pecresse/instaurer-un-minimum-de-5-ans-sur-le-territoire-pour-toucher-les-prestations-sociales-financees-en-dehors-des-cotisations-salariales"
+  },
+  {
+   "id": "Y2",
+   "titre": "Institut Montaigne 2022 : retirer toutes les aides non contributives aux étrangers extra-européens = 6,7 Md€/an",
+   "url": "https://www.institutmontaigne.org/presidentielle-2022/legislatives-2022/reconquete/retirer-les-aides-sociales-non-contributives-aux-etrangers-extra-europeens-2"
+  },
+  {
+   "id": "Y3",
+   "titre": "C3S : rendement d'environ 5 Md€ par an (Legifiscal, repère X8 de l'étape 4)",
+   "url": "https://www.legifiscal.fr/actualites-fiscales/4315-plfss-2026-suppression-c3s.html"
+  },
+  {
+   "id": "Y4",
+   "titre": "CVAE : suppression complète au 1er janvier 2030 en droit actuel (repère X9 de l'étape 4)",
+   "url": "https://hayot-expertise.fr/blog/suppression-cvae-contribution-valeur-ajoutee-2026"
+  },
+  {
+   "id": "Y5",
+   "titre": "Institut Montaigne 2022 : enseignants +20 % = 11,1 Md€/an pour tous, 5,8 Md€ en estimation médiane modulée",
+   "url": "https://www.institutmontaigne.org/presidentielle-2022/yannick-jadot/recruter-65-000-enseignants-et-revaloriser-leur-salaire"
+  },
+  {
+   "id": "Y6",
+   "titre": "Institut Montaigne 2022 : exonérer de droits les transmissions d'entreprises familiales = plus de 5 Md€/an",
+   "url": "https://www.institutmontaigne.org/en/node/9209"
+  },
+  {
+   "id": "Y7",
+   "titre": "Sénat (rapport r23-037, 2023) : plan 15 000 places de prison, coût prévisionnel passé de 4,3 à 5,55 Md€",
+   "url": "https://www.senat.fr/notice-rapport/2023/r23-037-notice.html"
+  },
+  {
+   "id": "Y8",
+   "titre": "DGAFP : 144 000 nouvelles pensions de droit direct en 2025 ; 481 600 sorties de la fonction publique civile en 2024 (toutes causes)",
+   "url": "https://www.fonction-publique.gouv.fr/thematique/recrutements-mobilite-retraite"
+  },
+  {
+   "id": "Y9",
+   "titre": "Cnav, circulaire 2025-32 : ASPA (minimum vieillesse) à 1 043,59 €/mois pour une personne seule au 01/01/2026",
+   "url": "https://www.moneyvox.fr/retraite/actualites/106807/minimum-vieillesse-voici-le-montant-officiel-de-aspa-a-partir-du-1er-janvier-2026"
+  },
+  {
+   "id": "Y10",
+   "titre": "AME vers aide d'urgence : estimations d'élus seulement (0,4 Md€ LR, CF2032 ; 1,3 Md€ RN, II-837), pas de chiffrage indépendant",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1906C/AN/837"
+  },
+  {
+   "id": "Y11",
+   "titre": "Commission d'enquête Lavarde : 540 M€ d'économies possibles sur le fonctionnement des agences (repère X2 de l'étape 4)",
+   "url": "https://www.publicsenat.fr/actualites/parlementaire/tous-ceux-qui-annoncent-des-milliards-deuros-deconomies-en-parlant-des-agences-mentent-un-peu-aux-francais-pointe-la-senatrice-christine-lavarde"
+  }
+ ],
+ "faq_lues": 105,
+ "faq_par_rubrique": {
+  "candidat": 25,
+  "pouvoir": 15,
+  "dette": 13,
+  "sante": 7,
+  "retraites": 5,
+  "securite": 16,
+  "immigration": 6,
+  "decentralisation": 8,
+  "ecole": 5,
+  "ecologie": 5
+ }
+}

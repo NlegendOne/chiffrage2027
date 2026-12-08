@@ -1,0 +1,1248 @@
+{
+ "note": "Repères numériques relevés le 16/11/2026 dans le texte du repère de chaque ligne vérifiée (règle : work/reperes/regle.md). Deux relevés indépendants : 119 lignes concordantes sur 122. Rapprochement : pour les lignes en écart entre les deux relevés ou avec les écarts déjà publiés du jeu de données, on retient les bornes que la grille a effectivement confrontées quand le texte les écrit (retailleau:F6-5 : 1 à 2,06 ; ruffin:D5 : 3,0 à 4,2 ; ruffin:R2m : 9 à 25, les 8 Md€ portant sur une autre réforme) ; ruffin:E2a reste null (le repère ne couvre qu'une partie de la mesure). Observation sans correction : pour zemmour:L17, l'écart maximal publié est calculé avec 0,7 Md€, que le texte présente comme une autre mesure ; le repère relevé est 1,21 à 1,57. null : pas de valeur en Md€ pour la grandeur comparée, ou pas de repère. Mise à jour de novembre 2026 : 94 lignes relevées deux fois (work/reperes/nov2026/), lignes retirées de la grille ôtées.",
+ "lignes": [
+  {
+   "cle": "philippe:A1",
+   "repere_min_md": 10.0,
+   "repere_max_md": 13.7,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F3-1",
+   "repere_min_md": 23.88,
+   "repere_max_md": 23.88,
+   "concordance": true,
+   "modification": "27/11/2026, relevé par l'auteur"
+  },
+  {
+   "cle": "retailleau:F3-3a",
+   "repere_min_md": 0.54,
+   "repere_max_md": 3.0,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F7",
+   "repere_min_md": 2.0,
+   "repere_max_md": 2.0,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F10-2",
+   "repere_min_md": 0.64,
+   "repere_max_md": 0.64,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F8-1",
+   "repere_min_md": 4.0,
+   "repere_max_md": 5.4,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F8-3",
+   "repere_min_md": 0.25,
+   "repere_max_md": 0.86,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F6-5",
+   "repere_min_md": 1,
+   "repere_max_md": 2.06,
+   "concordance": false
+  },
+  {
+   "cle": "retailleau:F8-4",
+   "repere_min_md": 3.75,
+   "repere_max_md": 3.75,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F14-C3S",
+   "repere_min_md": 5.364,
+   "repere_max_md": 5.466,
+   "concordance": true,
+   "modification": "05/12/2026, R42 et R44 : PLFSS 2027, annexe 3"
+  },
+  {
+   "cle": "retailleau:F14-CVAE",
+   "repere_min_md": 0.0,
+   "repere_max_md": 0.0,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F9-sejour",
+   "repere_min_md": 1.6,
+   "repere_max_md": 2.7,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F3-6",
+   "repere_min_md": 0.144,
+   "repere_max_md": 0.356,
+   "concordance": true,
+   "modification": "29/11/2026 (R32) : bas de 0,179 remplacé par 0,144 (État seul : 0,112 et 0,032, revue IGF-IGAS lue sur le document)"
+  },
+  {
+   "cle": "retailleau:F3-2",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F3-3b",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F3-4",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F3-5",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F4",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F4-autres",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F5-1",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F5-2",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F5-3",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F5-4",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F6-1",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F6-6",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F6-7",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F8-2",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F8-1b",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F8-1c",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F8-5",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F9",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F10-1",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F11",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F12",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F6-2",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F6-3",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "retailleau:F9-asile",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "lisnard:A6",
+   "repere_min_md": 1.6,
+   "repere_max_md": 2.7,
+   "concordance": true
+  },
+  {
+   "cle": "lisnard:A8",
+   "repere_min_md": 5.364,
+   "repere_max_md": 5.466,
+   "concordance": true,
+   "modification": "05/12/2026, R42 et R44 : PLFSS 2027, annexe 3"
+  },
+  {
+   "cle": "lisnard:A7",
+   "repere_min_md": 0.7,
+   "repere_max_md": 1.1,
+   "concordance": true,
+   "modification": "05/12/2026, R62 : fourchette de la page de l'Institut Montaigne (2024), comme chez Le Pen ; les amendements d'élus ne sont plus des bornes"
+  },
+  {
+   "cle": "villepin:V-niches",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "zemmour:L1",
+   "repere_min_md": 47.76,
+   "repere_max_md": 47.76,
+   "concordance": true,
+   "modification": "27/11/2026, relevé par l'auteur"
+  },
+  {
+   "cle": "zemmour:L7",
+   "repere_min_md": 0.751,
+   "repere_max_md": 1.707,
+   "concordance": true,
+   "modification": "06/12/2026, R93 : politique de la ville"
+  },
+  {
+   "cle": "zemmour:L8",
+   "repere_min_md": 1.2,
+   "repere_max_md": 4.01,
+   "concordance": true,
+   "modification": "05/12/2026, R41 : budget d'aides de 2026 après gel"
+  },
+  {
+   "cle": "zemmour:L9",
+   "repere_min_md": 2.094,
+   "repere_max_md": 3.4,
+   "concordance": true
+  },
+  {
+   "cle": "zemmour:L14",
+   "repere_min_md": 3.17,
+   "repere_max_md": 3.17,
+   "concordance": true
+  },
+  {
+   "cle": "zemmour:L16",
+   "repere_min_md": 3.7,
+   "repere_max_md": 3.7,
+   "concordance": true
+  },
+  {
+   "cle": "zemmour:L17",
+   "repere_min_md": 1.21,
+   "repere_max_md": 1.57,
+   "concordance": true
+  },
+  {
+   "cle": "zemmour:L21",
+   "repere_min_md": 2.0,
+   "repere_max_md": 3.82,
+   "concordance": true
+  },
+  {
+   "cle": "zemmour:L11",
+   "repere_min_md": 0.809,
+   "repere_max_md": 0.809,
+   "concordance": true,
+   "modification": "29/11/2026 (R32) : 0,627 (subvention de l'État au PLF 2026) remplacé par 0,809, fonctionnement des ARS en 2026 (subvention en loi de finances et contribution de l'assurance maladie), lu sur les documents"
+  },
+  {
+   "cle": "zemmour:L3",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "zemmour:L4",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "zemmour:L6",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "zemmour:L15",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "zemmour:L2",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "zemmour:L5",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "zemmour:L10",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "zemmour:L12",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "zemmour:L13",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "zemmour:L18",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "zemmour:L19",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "zemmour:L20",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "zemmour:L22",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "zemmour:L23",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "zemmour:L24",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-11",
+   "repere_min_md": 0.0,
+   "repere_max_md": 0.0,
+   "concordance": false
+  },
+  {
+   "cle": "le-pen:RN24-12",
+   "repere_min_md": 5.364,
+   "repere_max_md": 5.466,
+   "concordance": true,
+   "modification": "05/12/2026, R42 et R44 : PLFSS 2027, annexe 3"
+  },
+  {
+   "cle": "le-pen:RN24-14",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-18",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-21",
+   "repere_min_md": 0.6,
+   "repere_max_md": 3.0,
+   "concordance": true,
+   "modification": "05/12/2026, R62 : chiffrage de la mesure elle-même (Institut Montaigne, 2024)"
+  },
+  {
+   "cle": "le-pen:RN24-22",
+   "repere_min_md": 0.7,
+   "repere_max_md": 1.1,
+   "concordance": true,
+   "modification": "05/12/2026, R62 : estimation haute de la même page (Institut Montaigne, 2024)"
+  },
+  {
+   "cle": "le-pen:RN24-43",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-49",
+   "repere_min_md": 12.0,
+   "repere_max_md": 17.0,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN25-18",
+   "repere_min_md": 0.93,
+   "repere_max_md": 1.26,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN25-27",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": false
+  },
+  {
+   "cle": "le-pen:RN25-29",
+   "repere_min_md": 0.0,
+   "repere_max_md": 1.707,
+   "concordance": true,
+   "modification": "06/12/2026, R93 : politique de la ville"
+  },
+  {
+   "cle": "le-pen:RN25-30",
+   "repere_min_md": 0.6,
+   "repere_max_md": 6.2,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN25-44",
+   "repere_min_md": 3.4,
+   "repere_max_md": 3.4,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN25-13",
+   "repere_min_md": 0.17,
+   "repere_max_md": 0.179,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-01",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-02",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-03",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-05",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-06",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-13",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-15",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-17",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-19",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-20",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-23",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-24",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-25",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-26",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-27",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-28",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-29",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-30",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-34",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-35",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-36",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-37",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-38",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-39",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-40",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-41",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-42",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-44",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN24-45",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN25-07",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN25-08",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN25-21",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN25-22",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN25-25",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN25-26",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN25-28",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN25-31",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN25-32",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN25-34",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN25-35",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN25-36",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN25-37",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN25-38",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN25-39",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN25-40",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN25-41",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN25-42",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN25-49",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN25-50",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN25-51",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN26-01",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN26-02",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN26-03",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN26-04",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN26-05",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN26-06",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN26-07",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN26-08",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN26-09",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN26-10",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN26-11",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN26-12",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN26-13",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN26-14",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN26-15",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN26-16",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN26-17",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN26-19",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN26-20",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN26-21",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN26-22",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:RN26-23",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:LP-decote",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "le-pen:LP-160",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "melenchon:R-isf",
+   "repere_min_md": 3.5,
+   "repere_max_md": 17.0,
+   "concordance": true
+  },
+  {
+   "cle": "melenchon:R-flat",
+   "repere_min_md": 3.2,
+   "repere_max_md": 9.0,
+   "concordance": true
+  },
+  {
+   "cle": "melenchon:R-zucman",
+   "repere_min_md": 18.26,
+   "repere_max_md": 20.0,
+   "concordance": true,
+   "modification": "06/12/2026, R68 : repères statiques (CAE, rendement mécanique ; G. Zucman), règle 10"
+  },
+  {
+   "cle": "melenchon:R-succ",
+   "repere_min_md": 9.0,
+   "repere_max_md": 19.0,
+   "concordance": true
+  },
+  {
+   "cle": "melenchon:R-ttf",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true,
+   "modification": "05/12/2026, R37 : repère introuvable dans la source, ligne non vérifiable"
+  },
+  {
+   "cle": "melenchon:D-indice",
+   "repere_min_md": 20.0,
+   "repere_max_md": 24.0,
+   "concordance": true
+  },
+  {
+   "cle": "melenchon:D-autonomie",
+   "repere_min_md": 12.3,
+   "repere_max_md": 12.3,
+   "concordance": true
+  },
+  {
+   "cle": "melenchon:D-retraites",
+   "repere_min_md": 8.2,
+   "repere_max_md": 10.3,
+   "concordance": true
+  },
+  {
+   "cle": "melenchon:D-ens",
+   "repere_min_md": 0.597,
+   "repere_max_md": 0.597,
+   "concordance": true,
+   "modification": "27/11/2026, relevé par l'auteur"
+  },
+  {
+   "cle": "melenchon:D-univ",
+   "repere_min_md": 3.3,
+   "repere_max_md": 3.3,
+   "concordance": true
+  },
+  {
+   "cle": "melenchon:D-prest",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "melenchon:D-chomage",
+   "repere_min_md": 6.46,
+   "repere_max_md": 6.76,
+   "concordance": true
+  },
+  {
+   "cle": "melenchon:R-gafam",
+   "repere_min_md": 3.14,
+   "repere_max_md": 3.53,
+   "concordance": true
+  },
+  {
+   "cle": "melenchon:R-niches",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "melenchon:R-cvae",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "melenchon:R-is",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "melenchon:R-multi",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "melenchon:R-superprofits",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "melenchon:R-rachats",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "melenchon:R-crypto",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "melenchon:R-fraude",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "glucksmann:G-cepic",
+   "repere_min_md": 50.0,
+   "repere_max_md": 50.0,
+   "concordance": true,
+   "modification": "06/12/2026, R68 : repère statique (5 % de l'assiette du promoteur), règle 10"
+  },
+  {
+   "cle": "glucksmann:G-succ",
+   "repere_min_md": 9.0,
+   "repere_max_md": 19.0,
+   "concordance": true
+  },
+  {
+   "cle": "attal:A-postes",
+   "repere_min_md": 5.97,
+   "repere_max_md": 5.97,
+   "concordance": true,
+   "modification": "05/12/2026, R35"
+  },
+  {
+   "cle": "attal:A-chomage",
+   "repere_min_md": 3.6,
+   "repere_max_md": 5.4,
+   "concordance": true,
+   "modification": "05/12/2026, R35"
+  },
+  {
+   "cle": "attal:A-brut",
+   "repere_min_md": 65.83,
+   "repere_max_md": 68.72,
+   "concordance": true,
+   "modification": "05/12/2026, R35"
+  },
+  {
+   "cle": "attal:A-gel",
+   "repere_min_md": 7.1,
+   "repere_max_md": 7.1,
+   "concordance": true,
+   "modification": "05/12/2026, R35"
+  },
+  {
+   "cle": "attal:A-total",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true,
+   "modification": "05/12/2026, R35"
+  },
+  {
+   "cle": "attal:A-etat",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true,
+   "modification": "05/12/2026, R35"
+  },
+  {
+   "cle": "zemmour:Z-prod",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true
+  },
+  {
+   "cle": "melenchon:D-cantine",
+   "repere_min_md": 3.86,
+   "repere_max_md": 4.65,
+   "concordance": true,
+   "modification": "27/11/2026, relevé par l'auteur"
+  },
+  {
+   "cle": "melenchon:M-renov",
+   "repere_min_md": 21.03,
+   "repere_max_md": 23.44,
+   "concordance": true,
+   "modification": "06/12/2026, R83 : rénovations confrontées (réponse de Nicolas)"
+  },
+  {
+   "cle": "melenchon:M-chauffage",
+   "repere_min_md": 2.038,
+   "repere_max_md": 2.038,
+   "concordance": true,
+   "modification": "06/12/2026, R89 : même lecture que chez Marine Tondelier"
+  },
+  {
+   "cle": "melenchon:M-location",
+   "repere_min_md": 0.0,
+   "repere_max_md": 0.49,
+   "concordance": true,
+   "modification": "06/12/2026, R89 : même lecture que chez Marine Tondelier ; 06/12/2026, R92 : fourchette des scénarios 4 et 5 de T&E"
+  },
+  {
+   "cle": "zemmour:Z-chomage",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true,
+   "modification": "27/11/2026"
+  },
+  {
+   "cle": "le-pen:RN25-04",
+   "concordance": true,
+   "repere_min_md": 1.0,
+   "repere_max_md": 1.13,
+   "modification": "05/12/2026, R62 : ligne confrontée (Institut Montaigne, 2024)"
+  },
+  {
+   "cle": "le-pen:RN25-06",
+   "concordance": true,
+   "repere_min_md": 3.5,
+   "repere_max_md": 8.3,
+   "modification": "05/12/2026, R62 : ligne confrontée (Institut Montaigne, 2022, version aux paramètres publiés), hors hausse des taux sur la dette (règle 10)"
+  },
+  {
+   "cle": "tondelier:T-congeclim",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true,
+   "modification": "06/12/2026, R85 : livret de Marine Tondelier du 24/11/2026"
+  },
+  {
+   "cle": "tondelier:T-cotisclim",
+   "repere_min_md": 0.74,
+   "repere_max_md": 1.11,
+   "concordance": true,
+   "modification": "06/12/2026, R85 : livret de Marine Tondelier du 24/11/2026"
+  },
+  {
+   "cle": "tondelier:T-reconv",
+   "repere_min_md": 0.49,
+   "repere_max_md": 0.49,
+   "concordance": true,
+   "modification": "06/12/2026, R85 : livret de Marine Tondelier du 24/11/2026"
+  },
+  {
+   "cle": "tondelier:T-ordo",
+   "repere_min_md": 0.4,
+   "repere_max_md": 0.62,
+   "concordance": true,
+   "modification": "06/12/2026, R88 : décision de Nicolas (bases de calcul, parc social)"
+  },
+  {
+   "cle": "tondelier:T-renov",
+   "repere_min_md": 13.77,
+   "repere_max_md": 15.35,
+   "concordance": true,
+   "modification": "06/12/2026, R88 : décision de Nicolas (bases de calcul, parc social)"
+  },
+  {
+   "cle": "tondelier:T-leasing",
+   "repere_min_md": 0.35,
+   "repere_max_md": 0.35,
+   "concordance": true,
+   "modification": "06/12/2026, R88 : décision de Nicolas (bases de calcul, parc social)"
+  },
+  {
+   "cle": "tondelier:T-MFS",
+   "repere_min_md": null,
+   "repere_max_md": null,
+   "concordance": true,
+   "modification": "06/12/2026, R88 : décision de Nicolas (bases de calcul, parc social)"
+  },
+  {
+   "cle": "retailleau:R-RF",
+   "repere_min_md": 10.498,
+   "repere_max_md": 15.312,
+   "concordance": true,
+   "modification": "06/12/2026, R95 : net vérifié du revenu familial (coût net)"
+  }
+ ],
+ "retraits": [
+  {
+   "cle": "philippe:A5",
+   "date": "2026-11-28",
+   "motif": "R30 : la ligne n'a plus de chiffre du candidat (la fourchette était celle de l'entourage de Gabriel Attal) ; elle devient un chiffrage de l'auteur, sans carte de vérification"
+  },
+  {
+   "cle": "roussel:R10",
+   "date": "2026-11-29",
+   "motif": "R31 : Roussel passe sur la liste à part le 28/11/2026 (23 h 47), aucun programme 2027 publié ; ses lignes confrontées du livre-programme de 2022 ne sont plus dans le jeu"
+  },
+  {
+   "cle": "roussel:R2",
+   "date": "2026-11-29",
+   "motif": "R31 : Roussel passe sur la liste à part le 28/11/2026 (23 h 47), aucun programme 2027 publié ; ses lignes confrontées du livre-programme de 2022 ne sont plus dans le jeu"
+  }
+ ]
+}

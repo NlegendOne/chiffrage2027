@@ -1,0 +1,665 @@
+[
+ {
+  "cle": "retailleau:F3-6",
+  "repere_min_md": 0.179,
+  "repere_max_md": 0.356,
+  "statut": "relevé",
+  "extrait": "Total : 0,356 Md€ (0,179 à l'autre bout)"
+ },
+ {
+  "cle": "villepin:V-niches",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "zemmour:L11",
+  "repere_min_md": 0.6271,
+  "repere_max_md": 0.6271,
+  "statut": "relevé",
+  "extrait": "subvention pour charges de service public de 627,1 M€"
+ },
+ {
+  "cle": "le-pen:RN24-11",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "ambigu",
+  "extrait": "le coût réel en 2032 est nul par rapport au tendanciel",
+  "raison": "Coût dit « nul » en toutes lettres, sans valeur en Md€ : lecture 0 ou lecture « non trouvé » (règle 3)."
+ },
+ {
+  "cle": "le-pen:RN24-12",
+  "repere_min_md": 5.0,
+  "repere_max_md": 5.0,
+  "statut": "relevé",
+  "extrait": "Rendement de la C3S d'environ 5 Md€"
+ },
+ {
+  "cle": "le-pen:RN24-14",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé",
+  "extrait": "écart de 0,32 à 1,24 Md€",
+  "raison": "Le texte ne donne qu'un écart (0,32 à 1,24 Md€) et un taux de 25 %, pas la valeur du repère en Md€ ; la déduire serait un calcul non écrit."
+ },
+ {
+  "cle": "le-pen:RN24-18",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé",
+  "extrait": "mesures de toute la fraude, pas du gain de la mesure",
+  "raison": "Les valeurs écrites (15 Md€ ; 6 à 10 Md€) mesurent la fraude totale à la TVA, pas le gain de la mesure : autre grandeur, le texte le dit lui-même."
+ },
+ {
+  "cle": "le-pen:RN24-21",
+  "repere_min_md": 1.6,
+  "repere_max_md": 6.7,
+  "statut": "relevé",
+  "extrait": "1,6 à 2,7 Md€ par an ; 6,7 haut de repère"
+ },
+ {
+  "cle": "le-pen:RN24-22",
+  "repere_min_md": 0.7,
+  "repere_max_md": 0.7,
+  "statut": "relevé",
+  "extrait": "0,7 Md€ (Institut Montaigne, 2024)"
+ },
+ {
+  "cle": "le-pen:RN24-43",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "ambigu",
+  "extrait": "ISF rétabli (4,5 Md€) est donc une borne haute",
+  "raison": "Le 4,5 Md€ porte sur l'ISF (assiette plus large) et n'est donné que comme borne haute ; la borne basse n'est pas écrite (seul l'écart de 0,5 à 3,0 l'est) : valeur unique 4,5 ou fourchette sans bas."
+ },
+ {
+  "cle": "le-pen:RN24-49",
+  "repere_min_md": 12.0,
+  "repere_max_md": 17.0,
+  "statut": "relevé",
+  "extrait": "12 à 17 Md€ (Terra Nova) ; 17 Md€ (gouvernement)"
+ },
+ {
+  "cle": "le-pen:RN25-18",
+  "repere_min_md": 0.93,
+  "repere_max_md": 1.26,
+  "statut": "relevé",
+  "extrait": "= 0,93 Md€, x 1 800 € = 1,26 Md€"
+ },
+ {
+  "cle": "le-pen:RN25-27",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "ambigu",
+  "extrait": "3,82 Md€ au PLF 2027 ; privatisation : 2 Md€",
+  "raison": "Deux valeurs de nature différente (concours publics totaux 3,82 ; économie de privatisation 2), aucune au périmètre du dossier, que le texte dit plus étroit : fourchette 2 à 3,82, l'une des deux, ou non trouvé."
+ },
+ {
+  "cle": "le-pen:RN25-29",
+  "repere_min_md": 0.65,
+  "repere_max_md": 0.65,
+  "statut": "relevé",
+  "extrait": "Le programme 147 Politique de la ville pèse 0,65 Md€"
+ },
+ {
+  "cle": "le-pen:RN25-30",
+  "repere_min_md": 0.6,
+  "repere_max_md": 6.2,
+  "statut": "relevé",
+  "extrait": "0,6 Md€ selon le CAE ; 6,2 Md€ de l'OFCE"
+ },
+ {
+  "cle": "le-pen:RN25-44",
+  "repere_min_md": 3.4,
+  "repere_max_md": 3.4,
+  "statut": "relevé",
+  "extrait": "Institut Montaigne : 3,4 Md€ par an (2024)"
+ },
+ {
+  "cle": "le-pen:RN25-13",
+  "repere_min_md": 0.17,
+  "repere_max_md": 0.179,
+  "statut": "relevé",
+  "extrait": "Rendement de la CVEC : 0,170 à 0,179 Md€"
+ },
+ {
+  "cle": "le-pen:RN24-01",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN24-02",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN24-03",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN24-04",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN24-05",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN24-06",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN24-13",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN24-15",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN24-17",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN24-19",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN24-20",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN24-23",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN24-24",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN24-25",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN24-26",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN24-27",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN24-28",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN24-29",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN24-30",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN24-34",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN24-35",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN24-36",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN24-37",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN24-38",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN24-39",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN24-40",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN24-41",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN24-42",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN24-44",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN24-45",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN25-07",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN25-08",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN25-21",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN25-22",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN25-25",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN25-26",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN25-28",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN25-31",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN25-32",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN25-34",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN25-35",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN25-36",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN25-37",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN25-38",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN25-39",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN25-40",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN25-41",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN25-42",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN25-49",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN25-50",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN25-51",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN26-01",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN26-02",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN26-03",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN26-04",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN26-05",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN26-06",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN26-07",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN26-08",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN26-09",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN26-10",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN26-11",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN26-12",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN26-13",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN26-14",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN26-15",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN26-16",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN26-17",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN26-19",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN26-20",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN26-21",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN26-22",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:RN26-23",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:LP-decote",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "le-pen:LP-160",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ },
+ {
+  "cle": "melenchon:R-gafam",
+  "repere_min_md": 3.14,
+  "repere_max_md": 3.53,
+  "statut": "relevé",
+  "extrait": "soit 3,14 à 3,53 Md€ de plus à 15 %"
+ },
+ {
+  "cle": "attal:A-orga",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère",
+  "extrait": ""
+ }
+]

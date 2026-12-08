@@ -1,0 +1,82 @@
+{
+ "candidat": "Raphaël Glucksmann (Place publique, Parti socialiste)",
+ "consulte_le": "2026-11-15",
+ "sources": [
+  {
+   "id": "G1",
+   "titre": "glucks2027.fr, page « Révolution écologique : les premiers 100 jours »",
+   "url": "https://glucks2027.fr/revolution-ecologique/",
+   "publie": "2026-11-09",
+   "lecture": "navigateur, texte intégral",
+   "role": "seule page de programme du site ; renvoie au livret"
+  },
+  {
+   "id": "G2",
+   "titre": "Livret « Révolution écologique », première partie (PDF, 24 p.)",
+   "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+   "publie": "2026-11-09",
+   "lecture": "outil de lecture automatique, extraction de tous les montants",
+   "role": "200 Md€ d'investissements publics, 50 Md€ de contribution exceptionnelle, chèque énergie, leasing, sécurité civile 1 Md€"
+  },
+  {
+   "id": "G3",
+   "titre": "Public Sénat, « Raphaël Glucksmann met 200 milliards sur la table » (S42)",
+   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique",
+   "publie": "2026-11-09",
+   "lecture": "outil de lecture automatique",
+   "role": "taux et seuil de la contribution (5 %, 100 M€), absents du livret"
+  },
+  {
+   "id": "G4",
+   "titre": "Public Sénat, propositions de candidature (S43)",
+   "url": "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann",
+   "publie": "2026-08-24",
+   "lecture": "outil de lecture automatique (étape v5)",
+   "role": "successions reversées en salaire net (15 Md€), taxe Zucman, retraites"
+  },
+  {
+   "id": "G5",
+   "titre": "Public Sénat, programme de Place publique (S44)",
+   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-pas-candidat-pour-le-moment-raphael-glucksmann-trace-son-chemin-et-defend-sa-vision-pour-le-pays",
+   "publie": "2026",
+   "lecture": "outil de lecture automatique (étape v5)",
+   "role": "SMIC à 1 600 € net en deux ans, baisse de CSG sur les bas salaires"
+  },
+  {
+   "id": "G6",
+   "titre": "place-publique.eu",
+   "url": "https://place-publique.eu/",
+   "lecture": "outil de lecture automatique",
+   "role": "aucun programme complet ; renvoi vers glucks2027.fr"
+  }
+ ],
+ "limites": [
+  "Le livret a été lu par un outil d'extraction, pas au navigateur ; un montant a pu échapper.",
+  "Le livret est une « première partie » consacrée à l'écologie : le reste du programme (fiscalité, salaires, retraites) n'est connu que par la presse d'août 2026.",
+  "Taux et seuil de la contribution exceptionnelle : presse seulement."
+ ],
+ "reperes": [
+  {
+   "id": "Q1",
+   "titre": "CAE, Focus 124 (octobre 2025) : taxe Zucman, 18,26 Md€ mécaniques et 4,75 Md€ effectifs (rapport 0,26 entre les deux)",
+   "url": "https://cae-eco.fr/static/pdf/Focus_124_Fipu_251016.pdf",
+   "annee": "2025",
+   "source_v5": "S117",
+   "lecture": "lu le 28/11/2026, p. 15 (copie archivée)"
+  },
+  {
+   "id": "Q2",
+   "titre": "G. Zucman, promoteur : 20 Md€ pour 2 % au-delà de 100 M€, soit une assiette d'environ 1 000 Md€ (calcul de l'auteur)",
+   "url": "https://www.lemonde.fr/idees/article/2025/09/09/la-taxe-zucman-genererait-une-reduction-du-deficit-de-5-milliards-d-euros-pas-de-20-milliards",
+   "annee": "2025",
+   "source_v5": "S118"
+  },
+  {
+   "id": "Q3",
+   "titre": "Droits de mutation à titre gratuit : 20,8 Md€ en 2024 (réponse ministérielle, 10/03/2026) ; répartition par taille de succession non publiée depuis 2010",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE11677",
+   "annee": "2024",
+   "source_v5": "S114"
+  }
+ ]
+}

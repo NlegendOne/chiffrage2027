@@ -1,0 +1,158 @@
+# Barèmes 2026 et règles de calcul du simulateur « Et pour moi ? » (v4)
+
+Périmètre : une personne seule n'a pas d'enfant (le parent isolé est hors périmètre). Nouvelles entrées v3 : « moins30_1 » et « moins30_2 » (la personne 1, ou le conjoint, a moins de 30 ans ; sans effet pour les retraités).
+
+Document de référence unique pour les calculateurs. Calcul **statique, en année pleine, sans effet sur l'emploi ni sur les prix**. Montants en euros. Sauf mention, aucun arrondi intermédiaire : on garde les flottants jusqu'au résultat.
+
+Statut des sources : [O] source officielle (service-public.gouv.fr, caf.fr, impots.gouv.fr, Légifrance, douane, administrations) ; [S] source secondaire reprise du calculateur v4, signalée comme telle.
+
+## 1. Constantes générales
+
+| Paramètre | Valeur | Source |
+|---|---|---|
+| SMIC horaire brut | 12,31 € | [O] service-public F2300, arrêté du 22/05/2026 (S172) |
+| SMIC mensuel brut / net (35 h) | 1 867,02 € / 1 477,93 € | [O] idem |
+| Plafond mensuel / annuel de la Sécurité sociale (PSS / PASS) | 4 005 € / 48 060 € | [O] entreprendre.service-public F33351 (vérifié le 08/10/2026) |
+| Inflation retenue pour l'« année blanche » | 1,8 % | hypothèse de l'auteur (v4) |
+| Salaire net moyen du privé (2024) | 2 733 € par mois | [S] Insee via La finance pour tous (S171) |
+| Nombre de ménages | 31 400 000 | [S] Insee via Moneyvox (S162) |
+
+## 2. Salariés (entrée : salaire **net** mensuel N par actif)
+
+Brut mensuel B tel que net(B) = N, par dichotomie (précision 1e-9 €). La CET crée une baisse du net de quelques euros au passage du PSS : la fonction est croissante sur [0, PSS] et sur ]PSS, +∞[. **Règle fixée (v2)** : si net(PSS) ≥ N, chercher B dans [0, PSS] ; sinon dans ]PSS, +∞[.
+
+T1 = min(B, PSS) ; T2 = min(max(B − PSS, 0), 7 × PSS).
+
+Cotisations salariales (hors CSG-CRDS) :
+- vieillesse plafonnée 6,90 % × T1 ; vieillesse déplafonnée 0,40 % × B — [O] CSS art. D242-4 ;
+- retraite complémentaire Agirc-Arrco 3,15 % × T1 + 8,64 % × T2 ; CEG 0,86 % × T1 + 1,08 % × T2 — [S] WebLex (S151), régime Agirc-Arrco ;
+- CET 0,14 % × B, **seulement si B > PSS** (sinon 0) — [S] idem ;
+- cadre seulement : APEC 0,024 % × min(B, 4 × PSS) — [S] idem.
+
+CSG-CRDS : assiette S = 0,9825 × min(B, 4 PSS) + max(B − 4 PSS, 0). CSG 9,2 % × S (dont 6,8 % déductible, 2,4 % non déductible), CRDS 0,5 % × S — [O].
+
+net(B) = B − cotisations − 0,097 × S.
+
+Salaire imposable mensuel = N + (0,024 + 0,005) × S.
+
+Vérification : au SMIC, B = 1 867,02 donne N = 1 477,93 à 0,01 € près (non-cadre).
+
+## 3. Retraités (entrée : pension **brute** mensuelle p par retraité ; âge : moins de 65 ans ou 65 ans et plus, identique pour les deux conjoints)
+
+Pension annuelle P = 12 p. Taux selon le revenu fiscal de référence (RFR) et le nombre de parts — [O] service-public A15466 (vérifié le 01/06/2026) :
+
+| Taux | Total prélevé (CSG + CRDS + Casa) | dont CSG déductible | Applicable si RFR ≤ |
+|---|---|---|---|
+| zéro | 0 % | 0 % | 13 048 + 3 484 × d |
+| réduit | 4,3 % | 3,8 % | 17 057 + 4 555 × d |
+| médian | 7,4 % | 4,2 % | 26 472 + 7 066 × d |
+| normal | 9,1 % | 5,9 % | au-delà |
+
+d = nombre de demi-parts au-delà de 1 = 2 × (parts − 1). Contrôle : 2 parts → 20 016 / 26 167 / 40 604 ; 3 parts → 26 984 / 35 277 / 54 736.
+
+Pension nette = P × (1 − total). Pension imposable = P × (1 − déductible). Le taux dépend du RFR, qui dépend de la CSG déductible. **Règle fixée (v2)** : pour un taux t, notons h(t) le taux que donne le RFR calculé avec la part déductible de t. On retient t* = le plus bas des quatre taux (zéro, réduit, médian, normal, dans cet ordre) tel que h(t) soit inférieur ou égal à t. Si un point fixe existe, c'est lui ; sinon (alternance entre deux taux), c'est le plus élevé des deux. Pension nette, pension imposable, RNI et RFR sont ensuite calculés avec t*. Le même taux s'applique aux deux pensions d'un couple. Les parts utilisées pour les seuils sont les parts fiscales du foyer telles qu'elles sont retenues pour l'impôt (y compris quand une mesure supprime le quotient familial des enfants).
+
+Simplification assumée : pas de cotisation maladie de 1 % sur les retraites complémentaires, pas de lissage sur deux ans.
+
+## 4. Indépendants au réel, artisan ou commerçant (entrée : revenu professionnel annuel R **avant** cotisations personnelles)
+
+[O] entreprendre.service-public F33351 (vérifié le 08/10/2026). Assiette unique A = 0,74 × R (abattement de 26 %, bornes jamais atteintes entre 15 000 et 150 000 €). x = A / PASS.
+
+Taux qui s'appliquent **à toute l'assiette** (interpolation linéaire entre les bornes) :
+- maladie-maternité : 0 % si x < 0,2 ; de 0 à 1,5 % entre 0,2 et 0,4 ; de 1,5 à 4 % entre 0,4 et 0,6 ; de 4 à 6,5 % entre 0,6 et 1,1 ; de 6,5 à 7,7 % entre 1,1 et 2 ; de 7,7 à 8,5 % entre 2 et 3 ;
+- allocations familiales : 0 % si x ≤ 1,1 ; de 0 à 3,1 % entre 1,1 et 1,4 ; 3,1 % au-delà.
+
+Autres cotisations :
+- indemnités journalières 0,5 % × A si A ≥ 0,4 × PASS, sinon 0 ;
+- retraite de base 17,87 % × min(A, PASS) + 0,72 % × max(A − PASS, 0) ;
+- retraite complémentaire 8,1 % × min(A, PASS) + 9,1 % × min(max(A − PASS, 0), 3 PASS) ;
+- invalidité-décès 1,3 % × min(A, PASS) ;
+- formation professionnelle (commerçant) 0,25 % × PASS = 120,15 €.
+
+CSG 9,2 % × A (6,8 % déductible), CRDS 0,5 % × A.
+
+Revenu disponible avant impôt = R − cotisations − CSG − CRDS. Revenu imposable = R − cotisations − 6,8 % × A. Revenu d'activité retenu pour la prime d'activité = revenu imposable / 12.
+
+## 5. Impôt sur le revenu 2026 (revenus 2025) — [O] brochure pratique IR 2026 (S154), LF n° 2026-103
+
+- Salaires : abattement de 10 % **par personne**, minimum 509 €, maximum 14 555 € (sans dépasser le salaire) — valeurs v4.
+- Pensions : 10 % par pensionné avec un minimum de 454 € (sans dépasser la pension), plafond **par foyer** de 4 439 € — [S] (S155).
+- Indépendants : revenu imposable du § 4, sans abattement.
+- RNI = somme des revenus nets catégoriels. Abattement des personnes de 65 ans et plus : 2 822 € si RNI ≤ 17 670 € ; 1 411 € si RNI ≤ 28 430 € ; doublé si les deux conjoints ont 65 ans et plus. RFR = RNI − cet abattement (aucun autre élément).
+- Parts : seul 1, couple 2 ; + 0,5 pour chacun des deux premiers enfants, + 1 à partir du troisième.
+- Barème par part : 0 % jusqu'à 11 600 ; 11 % jusqu'à 29 579 ; 30 % jusqu'à 84 577 ; 41 % jusqu'à 181 917 ; 45 % au-delà.
+- Plafonnement du quotient familial : impôt = max(barème(R/N) × N, barème(R/N0) × N0 − 1 807 × 2 (N − N0)), N0 = 1 (seul) ou 2 (couple).
+- Décote si l'impôt brut est inférieur à 1 982 € (seul) ou 3 277 € (couple) : décote = 897 € (seul) ou 1 483 € (couple) − 45,25 % × impôt brut ; impôt = max(0, brut − décote).
+- Impôt non recouvré s'il est inférieur à 61 € (impôt = 0).
+
+## 6. Allocations familiales (au 1er avril 2026) — [O] caf.fr, barème des allocations familiales ; BMAF 478,16 € (S164)
+
+Montants mensuels nets de CRDS, ressources = RNI du foyer **avant** l'abattement des 65 ans et plus (approximation statique des ressources N−2). Aucune allocation pour 0 ou 1 enfant.
+
+| Enfants | Tranche 1 | Tranche 2 | Tranche 3 |
+|---|---|---|---|
+| 2 | 152,25 (RNI ≤ 79 980) | 76,13 (RNI ≤ 106 604) | 38,06 |
+| 3 | 347,32 (RNI ≤ 86 644) | 173,66 (RNI ≤ 113 268) | 86,83 |
+
+Enfants supposés de moins de 14 ans : ni majoration pour âge ni forfait.
+
+**Complément dégressif (v4, CSS D521-2 ; service-public)** : au-dessus d'un plafond, le montant mensuel est celui de la tranche atteinte, augmenté de max(0, (plafond dépassé + 12 × montant de la tranche atteinte − ressources) / 12). Soit, avec R les ressources : si s1 < R ≤ s2 : t2 + max(0, (s1 + 12 t2 − R) / 12) ; si R > s2 : t3 + max(0, (s2 + 12 t3 − R) / 12).
+
+## 7. Prime d'activité — [O] service-public F2882 (vérifié le 01/06/2026), décret n° 2026-222, Caf IT 2026-080
+
+- Montant forfaitaire 638,28 € × coefficient : 1 (seul, sans enfant) ; couple 1,5 ; + 0,3 pour chacun des deux premiers enfants ; + 0,4 par enfant à partir du troisième. (Contrôle : 957,42 ; 1 148,90 ; 1 340,39 ; + 255,31.)
+- Revenus d'activité mensuels du foyer : salaires nets ; indépendants : revenu imposable / 12.
+- Bonification individuelle, pour chaque actif de revenu mensuel r : 0 si r ≤ 59 × SMIC horaire ; 240,63 € si r ≥ 138 × SMIC horaire ; linéaire entre les deux. Avec le SMIC horaire de 12,31 € : 726,29 € et 1 698,78 €. (Au 1er avril 2026, avec 12,02 € : 709,18 € et 1 658,76 €.)
+- Ressources = revenus d'activité + allocations familiales (mensuelles). Pensions de retraite non concernées (pas de prime pour les retraités).
+- Prime = forfait + 59,85 % × revenus d'activité + bonifications − max(forfait, ressources) ; 0 si le résultat est inférieur à 15 €.
+- Hypothèse : pas de forfait logement (locataire sans aide au logement ou accédant à la propriété).
+
+## 8. Revenu disponible
+
+dispo = salaires nets + pensions nettes + revenu disponible des indépendants + prime d'activité + allocations familiales − impôt sur le revenu (tout en annuel, prime et allocations × 12).
+
+## 9. Énergie
+
+- Accise sur les carburants (2026) : gazole 0,6075 €/L ; SP95-E10 0,6702 €/L [O] circulaire des douanes du 30/09/2026 (60,75 et 67,02 €/hl).
+- **Prix moyen TTC 2026 (v4)** : gazole 2,06 €/L ; SP95-E10 1,94 €/L [S] prix-carburant.eu, moyenne depuis le 1er janvier 2026 (provisoire). Prix hors TVA = prix TTC / 1,2.
+- Dépense moyenne d'un ménage (SDES 2024, S157) : carburants 1 409 € hors TVA dont 610 € de taxes ; électricité et gaz 1 872 × (1 549 / 1 851) € hors TVA.
+- Litres moyens implicites L0 = 610 / accise du carburant choisi (volumes 2024).
+- Facture annuelle d'électricité et de gaz saisie TTC ; hors TVA = facture / 1,2 (TVA à 20 %).
+- Valeurs préremplies : L0 arrondi au litre ; facture = 1 872 × 1 549 / 1 851 × 1,2 arrondie à l'euro (1 880 €).
+
+## 10. Mesures des candidats (effet = revenu disponible après mesure − revenu disponible de base, recalcul complet : prime d'activité, allocations, impôt, CSG des retraités)
+
+Niveaux : P = paramètres publiés ; L = hypothèse de lecture (calculer chaque lecture, afficher min et max) ; I = illustration.
+
+| Candidat | Mesure | Calcul | Niveau |
+|---|---|---|---|
+| melenchon | SMIC à 1 700 € net | tout salarié dont N < 1 700 passe à N = 1 700 | P |
+| melenchon | Allocations familiales + 10 % | AF × 1,1 | P |
+| melenchon | Cantine gratuite | gain direct = (enfants − 1 si la case « moins de 3 ans » est cochée, sinon enfants) × 144 jours × 3,80 € | P |
+| melenchon | Pensions + 10 % | lectures : pensions × 1,1, ou pensions inchangées | L |
+| ruffin | SMIC à 1 700 € net | comme ci-dessus | P |
+| glucksmann | SMIC à 1 600 € net | N < 1 600 passe à 1 600 | P |
+| knafo | Suppression de la CSG sur les revenus d'activité | salariés : net + 9,2 % × S, imposable + 6,8 % × S ; indépendants : disponible + 9,2 % × A, imposable + 6,8 % × A (donc revenu de prime d'activité aussi) | P |
+| knafo, zemmour | Accises sur les carburants − 1/3 | gain direct = litres × accise / 3 × 1,2 | P |
+| le-pen | TVA à 5,5 % sur les carburants | gain direct = 14,5 % × litres × prix moyen 2026 hors TVA du carburant choisi (§ 9) | P |
+| le-pen | TVA à 5,5 % sur l'électricité et le gaz | lectures : 14,5 % × facture / 1,2, ou 0 | L |
+| attal | Année blanche 2028 : prime d'activité | prime(revenus d'activité × 1,018, paramètres inchangés) − 1,018 × prime de base | P |
+| attal | Année blanche : allocations familiales | − 1,8 % × AF annuelles | P |
+| attal | Année blanche : pensions | lectures : dispo(pensions) − dispo(pensions × 1,018), ou 0 (petite retraite épargnée) | L |
+| retailleau | Revenu familial | lectures : montant mensuel M ∈ {240 × enfants si 1 ou 2 enfants ; 1 000 si 3 enfants} et, pour 2 enfants seulement, aussi M ∈ {365, 395} ; × {quotient familial conservé ; quotient familial supprimé (parts sans enfant)}. M remplace les AF (même traitement : non imposable, compté dans les ressources de la prime) ; 0 sans enfant | L |
+| le-pen | Exonération d'impôt sur le revenu jusqu'à 30 ans, dans la limite de quatre fois le SMIC (LCP, 06/10/2026) | ne concerne que les salariés et indépendants de moins de 30 ans (entrées moins30). Pour chacun : revenu net imposable personnel r (salaire imposable après abattement de 10 %, ou revenu imposable d'indépendant). La source (LCP, 06/10/2026) dit seulement « jusqu'à quatre fois le Smic », sans préciser brut ou net ni ce qui se passe au-delà ; les deux lectures encadrent ces choix. Lecture « limite » (la plus favorable) : montant exonéré min(r, Cb) avec Cb = 4 × SMIC brut annuel = 4 × 1 867,02 × 12 = 89 616,96 €. Lecture « condition » (la plus restrictive) : montant exonéré r si r ≤ Cn, sinon 0, avec Cn = 4 × SMIC net annuel = 4 × 1 477,93 × 12 = 70 940,64 €. Plafond apprécié par personne (hypothèse). L'impôt est calculé sur RNI − montants exonérés ; les ressources des allocations familiales et la prime d'activité ne changent pas | L |
+| le-pen | Part fiscale pleine dès le deuxième enfant (LCP, 06/10/2026) | à partir de 2 enfants, + 0,5 part (le 2e enfant compte pour 1 part) ; plafonnement inchangé (1 807 € par demi-part au-delà de la base) ; ces parts servent aussi aux seuils de CSG des retraités | P |
+| philippe | Réduction d'impôt pendant les trois premières années de l'enfant, « d'environ 3 000 € », exonération totale si l'impôt est inférieur (v4 ; LCP et AFP, octobre 2026) | si la case « moins de 3 ans » est cochée : gain = min(impôt du foyer, C) avec deux lectures C = 2 500 € et C = 3 000 € (le candidat a parlé de « 2 500 à 3 000 euros ») ; sinon 0. Dans le total joint, l'impôt pris est celui après les autres mesures du candidat | L |
+| lisnard | Hausse du salaire net | lectures : + 250 ou + 400 € par mois et par salarié ; ou + 250 × N / 2 733 et + 400 × N / 2 733 ; imposable augmenté d'autant | I |
+| polony | Hausse des salaires | lectures : N × 1,2 ou N × 1,3 (imposable augmenté de la même somme) | I |
+
+Effet total d'un candidat : toutes ses mesures appliquées **ensemble** ; min et max sur toutes les combinaisons de lectures (ou somme des composantes pour attal : prime + AF + pensions). Les gains directs (cantine, énergie) s'ajoutent sans effet sur la prime ni l'impôt.
+
+## 11. Transmission (bloc séparé) : patrimoine P transmis à n enfants (1 à 4) par un parent, hors assurance-vie
+
+Barème en ligne directe [O] CGI art. 777 : 5 % jusqu'à 8 072 ; 10 % jusqu'à 12 109 ; 15 % jusqu'à 15 932 ; 20 % jusqu'à 552 324 ; 30 % jusqu'à 902 838 ; 40 % jusqu'à 1 805 677 ; 45 % au-delà. Abattement 100 000 € par enfant (art. 779). Don familial de sommes d'argent 31 865 € (art. 790 G). s = P / n.
+
+- Droits de succession de base = n × barème(max(s − 100 000, 0)).
+- knafo (P) : gain = droits de base.
+- philippe (P) : donation de min(s, 200 000) par enfant, abattement doublé : gain = n × barème(max(min(s, 200 000) − 100 000, 0)).
+- retailleau (L) : lecture « remplace » n × barème(max(min(s, 150 000) − 131 865, 0)) ; lecture « s'ajoute » n × barème(min(max(s − 100 000, 0), 150 000)).

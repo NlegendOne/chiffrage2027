@@ -1,0 +1,1898 @@
+{
+ "villepin": {
+  "composantes": [
+   {
+    "id": "V47",
+    "libelle": "Extinction des niches fiscales et sociales (prop. 47) : part affectée au déficit",
+    "montant_candidat": 175,
+    "retenu": 58.33,
+    "autre_bout": 0,
+    "fragile": false,
+    "statut": "nouvelle (R13)",
+    "justification": "V1 : paliers cumulés, 5 x 35 = 175 Md€ en cinquième année, dont un tiers au déficit = 58,33 ; les deux autres tiers (compensation, politiques publiques) sont reversés, neutres. Ligne lue comme précise (levier : toutes les niches ; paramètre : 35 Md€ par an sur cinq ans ; § 2 règle 2), comme la ligne M3 de la grille 6.12. Repère du total : environ 176,5 Md€ (88,3 + 88,2, relevé), écart nul. Autre bout 0 si la ligne est jugée floue (règle 3) ; 11,67 si un seul palier de 35."
+   },
+   {
+    "id": "V8",
+    "libelle": "Décarbonation : budget d'atténuation et d'adaptation +4,5 Md€ par an (prop. 8)",
+    "montant_candidat": 4.5,
+    "retenu": -4.5,
+    "autre_bout": -22.5,
+    "fragile": false,
+    "statut": "nouvelle (R13)",
+    "justification": "V4 : niveau annuel supplémentaire ; coût compté en entier, la taxe carbone qui le financerait n'a ni taux ni montant (règle 5). Autre bout : hausse qui s'ajoute chaque année, 4,5 x 5."
+   },
+   {
+    "id": "V39",
+    "libelle": "Consortium européen d'IA : dotation initiale d'1 Md€ par membre (prop. 39)",
+    "montant_candidat": 1,
+    "retenu": 0,
+    "autre_bout": -1.0,
+    "fragile": false,
+    "statut": "nouvelle (R13)",
+    "justification": "Dotation initiale, donc ponctuelle : 0 en 2032 (règle 1, même traitement que l'investissement de départ G-secu de Glucksmann) ; -1 à l'autre bout. Les 400 Md€ sont une capacité d'emprunt européenne, hors budget français."
+   },
+   {
+    "id": "V68",
+    "libelle": "Violences faites aux femmes et aux enfants : 3 Md€ par an jusqu'en 2032 (prop. 68)",
+    "montant_candidat": 3,
+    "retenu": -3.0,
+    "autre_bout": -3.0,
+    "fragile": false,
+    "statut": "nouvelle (R13)",
+    "justification": "Coût annuel du candidat, en vigueur en 2032, sans financement dit : compté en entier (règles 1 et 5)."
+   },
+   {
+    "id": "V106",
+    "libelle": "Transfert de plus de 200 Md€ de cotisations vers la CSG sur dix ans (prop. 106)",
+    "montant_candidat": 200,
+    "retenu": 0,
+    "autre_bout": null,
+    "fragile": false,
+    "statut": "nouvelle (R13)",
+    "justification": "V3 : transfert neutre pour le solde, signalé comme non précisé par le candidat. Autre bout non trouvé (le programme ne donne plus le rythme de hausse de la CSG)."
+   },
+   {
+    "id": "V162",
+    "libelle": "Étage de capitalisation publique : 15 Md€ par an versés sur des comptes individuels (prop. 162)",
+    "montant_candidat": 15,
+    "retenu": -15.0,
+    "autre_bout": 0,
+    "fragile": false,
+    "statut": "nouvelle (R13)",
+    "justification": "Dépense annuelle du candidat, financement non dit : comptée en entier (règle 5). Autre bout 0 si le versement est classé transfert interne à un fonds public, comme le flux de capitalisation de Le Pen (C3)."
+   },
+   {
+    "id": "V186",
+    "libelle": "Fonds France : 100 Md€ supplémentaires mobilisés pour l'investissement (prop. 186)",
+    "montant_candidat": 100,
+    "retenu": 0,
+    "autre_bout": -20.0,
+    "fragile": false,
+    "statut": "nouvelle (R13)",
+    "justification": "Opération financière sur des actifs de l'État, origine des 100 Md€ non dite : pas d'effet établi sur le déficit, 0 ; -20 par an à l'autre bout si c'est une dépense budgétaire étalée sur cinq ans."
+   },
+   {
+    "id": "V206",
+    "libelle": "Recherche et enseignement supérieur : 5 Md€ de crédits annuels en fin de quinquennat (prop. 206)",
+    "montant_candidat": 5,
+    "retenu": -5.0,
+    "autre_bout": -5.0,
+    "fragile": false,
+    "statut": "nouvelle (R13)",
+    "justification": "Montant annuel du candidat en fin de mandat, compté en entier (règles 1 et 5)."
+   },
+   {
+    "id": "V222",
+    "libelle": "Agriculture : 1,5 Md€ supplémentaires par an (prop. 222)",
+    "montant_candidat": 1.5,
+    "retenu": -1.5,
+    "autre_bout": -1.5,
+    "fragile": false,
+    "statut": "nouvelle (R13)",
+    "justification": "Coût annuel du candidat, compté en entier (règle 5)."
+   },
+   {
+    "id": "V232",
+    "libelle": "Foncières publiques régionales : enveloppe de 10 Md€ (prop. 232)",
+    "montant_candidat": 10,
+    "retenu": -2.0,
+    "autre_bout": 0,
+    "fragile": false,
+    "statut": "nouvelle (R13)",
+    "justification": "Enveloppe pluriannuelle divisée par sa durée (règle 1), durée non dite : cinq ans, 10 / 5 = 2. Autre bout 0 si l'enveloppe est une prise de participation financée par le Fonds France (opération financière)."
+   },
+   {
+    "id": "V10",
+    "libelle": "Impôt sur la fortune, barème proche de 2016, biens professionnels exonérés (prop. 10)",
+    "montant_candidat": null,
+    "retenu": 4.5,
+    "autre_bout": 2.0,
+    "fragile": false,
+    "statut": "nouvelle (R13)",
+    "justification": "Mesure précise sans montant : même repère que l'ISF rétabli de Tondelier (T-ISF), 4,5 Md€ (Institut Avant-garde, 2026), 2,0 à l'autre bout (ISF 2017 moins IFI). Calcul de l'auteur, règles 5 et 6."
+   },
+   {
+    "id": "V101",
+    "libelle": "Aide au développement portée à 0,7 % (prop. 101)",
+    "montant_candidat": null,
+    "retenu": -5.7,
+    "autre_bout": -9.36,
+    "fragile": false,
+    "statut": "nouvelle (R13)",
+    "justification": "Même repère que T-APD de Tondelier : +8,6 Md€ d'aide, deux tiers en crédits budgétaires = 5,7 ; 9,36 à l'autre bout."
+   },
+   {
+    "id": "V114",
+    "libelle": "Leasing social : 1 million de véhicules électriques sur le quinquennat (prop. 114)",
+    "montant_candidat": null,
+    "retenu": 0,
+    "autre_bout": -2.6,
+    "fragile": false,
+    "statut": "nouvelle (R13)",
+    "justification": "Même traitement que Glucksmann et Tondelier : 0 (financement par les certificats d'économies d'énergie, hors budget), 2,6 à l'autre bout. Réserve : le programme supprime aussi ces certificats (prop. 116, 236), voir choix_controle_r13.md."
+   },
+   {
+    "id": "V189",
+    "libelle": "Métiers pédagogiques revalorisés d'au moins 10 % (prop. 189)",
+    "montant_candidat": null,
+    "retenu": -3.3,
+    "autre_bout": -3.65,
+    "fragile": false,
+    "statut": "nouvelle (R13)",
+    "justification": "Même repère que T-ens et que l'ancienne ligne V-scol : +10 % sans contrepartie = 3,3 Md€ (Institut Montaigne, 2022) ; autre bout 7,3 pour +20 % (actifs seuls) x 0,5 = 3,65. Autres personnels non chiffrés."
+   },
+   {
+    "id": "V237",
+    "libelle": "Impôts de production supprimés, « intégrés » dans l'impôt sur les sociétés (prop. 237)",
+    "montant_candidat": null,
+    "retenu": -9.1,
+    "autre_bout": -23.8,
+    "fragile": false,
+    "statut": "nouvelle (R13)",
+    "justification": "Même repère que l'ancienne ligne V-prod : périmètre sourcé le plus étroit (CFE et C3S, 9,1 ; Institut Montaigne, 2022), 23,8 à l'autre bout. Entre deux lectures (coût, ou reprise neutre par l'impôt sur les sociétés), la moins favorable (règle 7) ; 0 si « intégrés » veut dire recette maintenue."
+   },
+   {
+    "id": "V63",
+    "libelle": "Point d'indice réindexé sur l'inflation, effectifs stabilisés (prop. 63)",
+    "montant_candidat": null,
+    "retenu": 0,
+    "autre_bout": -24.76,
+    "fragile": false,
+    "statut": "nouvelle (R13)",
+    "justification": "Convention de la grille : indexation nulle en euros constants (comme T-indice et M-indexation) ; 24,76 à l'autre bout (écart à un point gelé, chiffre de T-indice)."
+   },
+   {
+    "id": "V66",
+    "libelle": "Sécurité : 1 000 fonctionnaires pour environ 75 brigades spécialisées (prop. 66)",
+    "montant_candidat": null,
+    "retenu": -0.05,
+    "autre_bout": 0,
+    "fragile": false,
+    "statut": "nouvelle (R13)",
+    "justification": "1 000 x 50 600 € = 0,05 (règle 9). Autre bout 0 : redéploiement, puisque les effectifs sont « strictement stabilisés » (prop. 63) ; entre deux lectures, la moins favorable (règle 7)."
+   },
+   {
+    "id": "V9",
+    "libelle": "Successions : barème relevé au-delà de 1 M€, supplément reversé sur des comptes pour les naissances (prop. 9)",
+    "montant_candidat": null,
+    "retenu": 0,
+    "autre_bout": 0,
+    "fragile": false,
+    "statut": "nouvelle (R13)",
+    "justification": "V5 : recette reversée, neutre pour le solde."
+   }
+  ],
+  "solde_2032": 13.68,
+  "solde_avec_fragiles": 13.68,
+  "ca_tient": "C",
+  "ca_tient_avec_fragiles": "C",
+  "il_dit_vrai": {
+   "lignes": [
+    {
+     "id": "V47",
+     "montant": 175,
+     "ecart_min": 0.0,
+     "ecart_max": 0.0
+    }
+   ],
+   "lettre": "rien à vérifier",
+   "taux": null,
+   "montant_confronte": 175,
+   "ecarts_min": 0.0
+  },
+  "solde_v612": -2.4,
+  "solde_avec_fragiles_v612": -2.4,
+  "notes": [
+   "Toutes les composantes de la grille 6.12 sont remplacées (V2 : les chiffres d'août sortent du solde).",
+   "Une seule ligne confrontée (total des niches, repère connu par des reprises seulement) : « rien à vérifier » dans tous les cas.",
+   "Variantes : niches jugées floues, solde -44.65 ; palier unique de 35 Md€, -32.98 ; capitalisation à 0, 28.68 ; dépenses chiffrées par le candidat lues comme comprises dans le tiers « politiques publiques », voir choix."
+  ],
+  "non_comptees": [
+   "prop. 50, défense à 3,5 % du PIB : non comptée, repère non trouvé (ni niveau actuel ni année cible dans les fichiers lus)",
+   "prop. 188, dépense par élève +20 % à dix ans : non comptée, repère non trouvé",
+   "prop. 170, 150 000 emplois associatifs au SMIC : non comptée, part financée par l'État et coût chargé non trouvés (ordre de grandeur du seul salaire brut : 150 000 x 1 897 € x 12 = 3,4 Md€)",
+   "prop. 167, associations à 2,5 % du budget de l'État : non comptée, repère non trouvé",
+   "prop. 168, chèque fiscal associatif de 30 € par déclarant : non comptée, nombre de déclarants non trouvé dans les fichiers lus",
+   "prop. 246, revenu garanti des artistes à 1 000 € par mois : non comptée, nombre de bénéficiaires non trouvé",
+   "prop. 151, 100 000 places d'EHPAD sur dix ans ; prop. 133, 30 000 places d'hébergement ; prop. 71 et 72, 20 000 places : non comptées, coût par place non trouvé",
+   "prop. 124, prévention en santé +50 % : non comptée, base non trouvée",
+   "prop. 172, successions hors famille exonérées jusqu'à 100 000 € : non comptée, repère non trouvé",
+   "prop. 4, prix du carburant borné par l'accise : non comptée, dépend des prix (comme la taxe flottante de la grille 6.12)",
+   "prop. 107, 500 000 logements par an ; prop. 112 ; prop. 116 et 236 ; prop. 199 ; prop. 211 ; prop. 223 ; prop. 231 ; prop. 52 : non comptées, repère non trouvé ou mesure sans instrument chiffrable",
+   "prop. 147, bourses de 400 € remboursables : avance remboursable, non comptée",
+   "prop. 33, 4 % de l'impôt sur le revenu affectés à l'audiovisuel public : affectation, neutre",
+   "prop. 161 et 162, retraites à trois étages : aucun paramètre d'âge ni de durée, non chiffrable (hors les 15 Md€ comptés)"
+  ]
+ },
+ "le-pen": {
+  "composantes": [
+   {
+    "id": "E1",
+    "libelle": "Immigration : priorité nationale sur des prestations",
+    "montant_candidat": 29.0,
+    "retenu": 29.0,
+    "autre_bout": 29.0,
+    "favorable": 29.0,
+    "defavorable": 29.0,
+    "fragile": true,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "à risque (fiche) : exclu de la lettre, compté avec fragiles"
+   },
+   {
+    "id": "E4",
+    "libelle": "Baisse de la contribution au budget de l'UE (J. Bardella)",
+    "montant_candidat": 9.0,
+    "retenu": 9.0,
+    "autre_bout": 9.0,
+    "favorable": 9.0,
+    "defavorable": 9.0,
+    "fragile": true,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "à risque (fiche) : exclu de la lettre, compté avec fragiles"
+   },
+   {
+    "id": "E2",
+    "libelle": "Réorganisation de l'État, dont centralisation de la TVA",
+    "montant_candidat": 20.7,
+    "retenu": 0,
+    "autre_bout": 20.7,
+    "favorable": 20.7,
+    "defavorable": 0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "« aucun détail publié » : non créditée ; bout favorable"
+   },
+   {
+    "id": "E5-det",
+    "libelle": "Collectivités : part détaillée (EPCI et métropoles 0,25)",
+    "montant_candidat": 0.25,
+    "retenu": 0.25,
+    "autre_bout": 0.25,
+    "favorable": 0.25,
+    "defavorable": 0.25,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "seule part détaillée hors effectifs (les 0,8 d'effectifs sont dans les 200 000 postes ci-dessous)"
+   },
+   {
+    "id": "E5-reste",
+    "libelle": "Collectivités : reste non détaillé (7,15) et effectifs (0,8, dans les postes)",
+    "montant_candidat": 7.95,
+    "retenu": 0,
+    "autre_bout": 7.95,
+    "favorable": 7.95,
+    "defavorable": 0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "7,15 sans détail : non crédités ; 0,8 d'effectifs comptés dans la ligne des postes"
+   },
+   {
+    "id": "E6",
+    "libelle": "Agences et « organismes parasites »",
+    "montant_candidat": 3.4,
+    "retenu": 0,
+    "autre_bout": 3.4,
+    "favorable": 3.4,
+    "defavorable": 0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "missions non listées : non créditée"
+   },
+   {
+    "id": "NR",
+    "libelle": "Non rattaché des 140 Md€",
+    "montant_candidat": "49,7 à 54,7",
+    "retenu": 0,
+    "autre_bout": 49.7,
+    "favorable": 49.7,
+    "defavorable": 0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "total annoncé non détaillé : non crédité ; au bout favorable, 140 - 85,3 - 5 = 49,7 (E3 étant déjà pris à 20)"
+   },
+   {
+    "id": "LP-postes",
+    "libelle": "Au moins 200 000 postes en moins sur cinq ans",
+    "montant_candidat": null,
+    "retenu": 10.12,
+    "autre_bout": 0,
+    "favorable": 0,
+    "defavorable": 10.12,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "mesure précise sans montant de la candidate : 200 000 x 50 600 € = 10,12 (calcul de l'auteur) ; au bout favorable, comprise dans E2 (créditée à 20,7)"
+   },
+   {
+    "id": "B1",
+    "libelle": "Baisse de 20 Md€ des impôts de production",
+    "montant_candidat": 20,
+    "retenu": -20,
+    "autre_bout": -20,
+    "favorable": -20,
+    "defavorable": -20,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "baisse décidée"
+   },
+   {
+    "id": "B2",
+    "libelle": "Reste des 30 Md€ de baisses d'impôts (dont IR des moins de 30 ans et part fiscale)",
+    "montant_candidat": 10,
+    "retenu": -10,
+    "autre_bout": -10,
+    "favorable": -10,
+    "defavorable": -10,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "coût non détaillé compté ; J1 et J2 supposés compris"
+   },
+   {
+    "id": "N1",
+    "libelle": "Droits nouveaux provisionnés (dont permis et prime d'activité étudiante)",
+    "montant_candidat": 15,
+    "retenu": -15,
+    "autre_bout": -15,
+    "favorable": -15,
+    "defavorable": -15,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "J3 et J4 supposés compris"
+   },
+   {
+    "id": "J1-sur",
+    "libelle": "Correction du coût de Exonération d'IR jusqu'à 30 ans, dans la limite de (compris dans B2 ou N1)",
+    "montant_candidat": 2.0,
+    "retenu": -0.0,
+    "autre_bout": -1.7,
+    "favorable": -0.0,
+    "defavorable": -1.7,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "sous-estimation confrontée : -0.0 retenu (écart min), -1.7 à l'autre bout ; R5 (relecture, point 1 : repère d'une exonération sans plafond, borne haute seulement : non vérifiable)"
+   },
+   {
+    "id": "J2-sur",
+    "libelle": "Correction du coût de Part fiscale pleine dès le deuxième enfant (compris dans B2 ou N1)",
+    "montant_candidat": 3.5,
+    "retenu": -0.0,
+    "autre_bout": -0.0,
+    "favorable": -0.0,
+    "defavorable": -0.0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "sous-estimation confrontée : -0.0 retenu (écart min), -0.0 à l'autre bout"
+   },
+   {
+    "id": "J3-sur",
+    "libelle": "Correction du coût de Permis de conduire gratuit (700 000 jeunes à 1 000 (compris dans B2 ou N1)",
+    "montant_candidat": 0.7,
+    "retenu": -0.23,
+    "autre_bout": -0.56,
+    "favorable": -0.23,
+    "defavorable": -0.56,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "sous-estimation confrontée : -0.56 retenu (écart min), -0.56 à l'autre bout ; R5 (relecture, point 13 : 1 335 € par permis, boîte manuelle (Codes Rousseau, février 2026, S188) ; 1 800 € (CAF) à l'autre bout)"
+   },
+   {
+    "id": "J-hors",
+    "libelle": "Mesures jeunes hors des enveloppes (lecture défavorable)",
+    "montant_candidat": 6.8,
+    "retenu": 0,
+    "autre_bout": -6.8,
+    "favorable": 0,
+    "defavorable": -6.8,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "si J1 à J4 s'ajoutent aux 30 et 15 : -6,8 à l'autre bout"
+   },
+   {
+    "id": "LP-TVA",
+    "libelle": "TVA à 5,5 % sur les carburants",
+    "montant_candidat": null,
+    "retenu": -10.0,
+    "autre_bout": -10.3,
+    "favorable": -10.0,
+    "defavorable": -10.3,
+    "fragile": true,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "10 (gouvernement) à 10,3 (Montaigne) ; mesure contraire au droit européen selon le gouvernement, mais un coût promis reste compté ; R5 (relecture, point 14 : obstacle européen documenté, directive 2006/112/CE (S142))"
+   },
+   {
+    "id": "LP-ret17",
+    "libelle": "Retraites, projet du 17/11 : abrogation de 2023 au 01/01/2028, cinq seuils de 60 à 62 ans, 40 à 42 annuités",
+    "montant_candidat": 18.6,
+    "retenu": -18.6,
+    "autre_bout": -18.6,
+    "fragile": false,
+    "statut": "nouvelle (R13)",
+    "justification": "C1 (a) : coût brut de la candidate, 18,6 Md€ en 2032 (règle 11 : dépense brute), connu par la presse, plusieurs titres (C13). Remplace LP-62 (31,5, chiffrage de l'auteur) et le chiffrage du 6/10. C4 (b) : le repère de l'Institut Montaigne (31,5 à 34,7) est celui d'une mesure voisine, affiché sans verdict : ligne non vérifiable, non confrontée."
+   },
+   {
+    "id": "LP-decote",
+    "libelle": "Décote de 5 % par trimestre, plafonnée à 50 %",
+    "montant_candidat": 2.7,
+    "retenu": 2.7,
+    "autre_bout": 0,
+    "fragile": false,
+    "statut": "nouvelle (R13)",
+    "justification": "C2 (a) : ligne précise au montant de la candidate, sans année donc en vigueur en 2032 (règle 1), aucun repère. Condition C13 (deux titres) supposée remplie d'après la note du 18/11 (« presse ») ; 0 sinon. Contrôle : 18,6 - 2,7 - 5,8 = 10,1, le coût net annoncé."
+   },
+   {
+    "id": "LP-plancher",
+    "libelle": "Plancher de 160 trimestres",
+    "montant_candidat": 5.8,
+    "retenu": 5.8,
+    "autre_bout": 0,
+    "fragile": false,
+    "statut": "nouvelle (R13)",
+    "justification": "C2 (a) : même traitement que la décote."
+   },
+   {
+    "id": "LP-APA",
+    "libelle": "APA et Aspa suspendues au-delà de 3 000 € de pension (9,7 Md€)",
+    "montant_candidat": 9.7,
+    "retenu": 0,
+    "autre_bout": 9.7,
+    "fragile": false,
+    "statut": "nouvelle (R13)",
+    "justification": "C2 et C13 : Public Sénat seul, « une seule source » : n'entre pas ; 9,7 au bout favorable."
+   },
+   {
+    "id": "LP-peres",
+    "libelle": "Majoration pour enfants supprimée pour les pères (5 Md€ en 2032)",
+    "montant_candidat": 5.0,
+    "retenu": 0,
+    "autre_bout": 5.0,
+    "fragile": false,
+    "statut": "nouvelle (R13)",
+    "justification": "C2 et C13 : SeniorActu seul, « une seule source » : n'entre pas ; hausse pour les mères sans montant."
+   },
+   {
+    "id": "LP-capi",
+    "libelle": "Fonds de capitalisation : 12 Md€ par an de prélèvements réaffectés",
+    "montant_candidat": 12,
+    "retenu": 0,
+    "autre_bout": null,
+    "fragile": false,
+    "statut": "nouvelle (R13)",
+    "justification": "C3 (c) : compté zéro et signalé (les organismes privés de ces recettes ne sont pas refinancés)."
+   },
+   {
+    "id": "LP-unedic",
+    "libelle": "Moitié des excédents de l'Unédic ; validation du chômage plafonnée ; indexation des pensions cinq ans",
+    "montant_candidat": null,
+    "retenu": 0,
+    "autre_bout": null,
+    "fragile": false,
+    "statut": "nouvelle (R13)",
+    "justification": "Sans montant : non créditées, non chiffrées (C2 ; règle 3)."
+   }
+  ],
+  "solde_2032": -44.96,
+  "solde_avec_fragiles": -16.96,
+  "ca_tient": "D",
+  "ca_tient_avec_fragiles": "D",
+  "il_dit_vrai": {
+   "lignes": [
+    {
+     "id": "J2",
+     "montant": 3.5,
+     "ecart_min": 0.0,
+     "ecart_max": 0.0
+    },
+    {
+     "id": "J3",
+     "montant": 0.7,
+     "ecart_min": 0.23,
+     "ecart_max": 0.56
+    }
+   ],
+   "lettre": "rien à vérifier",
+   "taux": null,
+   "montant_confronte": 4.2,
+   "ecarts_min": 0.23
+  },
+  "solde_v612": -66.36,
+  "solde_avec_fragiles_v612": -38.36,
+  "notes": [
+   "Dossier du 6 octobre (TVA énergies 12,2 ; TICPE 3,9 ; TVA nulle 3,5) non intégré dans cette passe : consigne de périmètre.",
+   "E3 (« corrections de mesures injustes », 15 à 20, déjà non créditée) est retirée : remplacée par le paquet du 17/11 ; le bout favorable de la ligne NR (49,7) est à recalculer par le premier calcul.",
+   "LP-TVA, E6 (agences, N1) et les autres lignes : inchangées."
+  ],
+  "non_comptees": []
+ },
+ "attal": {
+  "composantes": [
+   {
+    "id": "A-postes",
+    "libelle": "100 000 postes en moins",
+    "montant_candidat": 7.0,
+    "retenu": 5.06,
+    "autre_bout": 5.06,
+    "favorable": 5.06,
+    "defavorable": 5.06,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "confrontée : 7.0 - écart min 1.94 (notre incertitude profite au candidat) ; autre bout 7.0 - 1.94 ; R13 : les 7 Md€ ne sont crédités qu'à hauteur du coût par poste (5,06) ; le surplus est une économie non détaillée, non créditée."
+   },
+   {
+    "id": "A-chomage",
+    "libelle": "Réforme de l'assurance chômage",
+    "montant_candidat": 5.0,
+    "retenu": 5.0,
+    "autre_bout": 3.6,
+    "favorable": 5.0,
+    "defavorable": 3.6,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "confrontée : 5.0 - écart min 0.0 (notre incertitude profite au candidat) ; autre bout 5.0 - 1.4"
+   },
+   {
+    "id": "A-total",
+    "libelle": "150 Md€ d'économies, non rattachées hors postes et chômage",
+    "montant_candidat": 138,
+    "retenu": 0,
+    "autre_bout": 18.0,
+    "favorable": 18.0,
+    "defavorable": 0,
+    "fragile": false,
+    "statut": "retenu inchangé ; bout favorable modifié (C7)",
+    "justification": "total annoncé non détaillé : non crédité ; à l'autre bout, 108 Md€ : 120, le moins favorable des deux totaux annoncés (120 à 150 Md€ en juillet 2026, 150 Md€ sur le site ; méthode § 2.7), moins les 12 Md€ de postes et d'assurance chômage comptés à part ; 138 avec le total de 150 ; C7 : « 150 Md€ sur cinq ans » lus comme un cumul (lecture la moins favorable), soit 30 par an, moins les 12 de postes et de chômage = 18 dans la variante ; toujours non crédité."
+   },
+   {
+    "id": "A-frein",
+    "libelle": "« Frein d'urgence » de 20 Md€ dès 2027",
+    "montant_candidat": 20,
+    "retenu": 0,
+    "autre_bout": 0,
+    "favorable": 0,
+    "defavorable": 0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "objectif sans mesure, compris dans les 150 : non crédité, pas d'ajout au bout favorable"
+   },
+   {
+    "id": "A-brut",
+    "libelle": "Droit au brut (suppression de la part salariale de la cotisation vieillesse)",
+    "montant_candidat": 40,
+    "retenu": -40,
+    "autre_bout": -40,
+    "favorable": -40,
+    "defavorable": -40,
+    "fragile": false,
+    "statut": "inchangée (C6 : une seule mesure, 40)",
+    "justification": "coût selon le parti (presse), hors des 150 ; dit financé par des économies non détaillées ; C6 : la suppression de la CSG sur les salaires et le droit au brut sont une même mesure, comptée une fois, au chiffre connu (40) ; les « 50 milliards » ne sont pas attribuables : non trouvé."
+   },
+   {
+    "id": "A-ia",
+    "libelle": "Part publique du plan IA (100 Md€ d'ici dix ans)",
+    "montant_candidat": 100,
+    "retenu": -10,
+    "autre_bout": -10,
+    "favorable": -10,
+    "defavorable": -10,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "ramené à l'année : 100 / 10"
+   },
+   {
+    "id": "A-gel",
+    "libelle": "Gel des prestations une année, sauf petites retraites",
+    "montant_candidat": null,
+    "retenu": 7.1,
+    "autre_bout": null,
+    "favorable": 7.1,
+    "defavorable": null,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "année blanche 2026, plus large, 7,1 Md€ (plan de redressement du gouvernement, 15/07/2025) : borne favorable ; autre bout non trouvé"
+   },
+   {
+    "id": "A-magistrats",
+    "libelle": "3 000 magistrats et greffiers",
+    "montant_candidat": null,
+    "retenu": -0.15,
+    "autre_bout": 0,
+    "fragile": false,
+    "statut": "nouvelle (R13)",
+    "justification": "C8 (a) : en plus des 100 000 postes en moins ; 3 000 x 50 600 € = 0,15 (règle 9). Réserve : franceinfo seul ; 0 si le filtre C13 s'applique."
+   }
+  ],
+  "solde_2032": -32.99,
+  "solde_avec_fragiles": -32.99,
+  "ca_tient": "D",
+  "ca_tient_avec_fragiles": "D",
+  "il_dit_vrai": {
+   "lignes": [
+    {
+     "id": "A-postes",
+     "montant": 7.0,
+     "ecart_min": 1.94,
+     "ecart_max": 1.94
+    },
+    {
+     "id": "A-chomage",
+     "montant": 5.0,
+     "ecart_min": 0.0,
+     "ecart_max": 1.4
+    }
+   ],
+   "lettre": "rien à vérifier",
+   "taux": null,
+   "montant_confronte": 12.0,
+   "ecarts_min": 1.94
+  },
+  "solde_v612": -32.84,
+  "solde_avec_fragiles_v612": -32.84,
+  "notes": [],
+  "non_comptees": [
+   "moins de 20 élèves par classe en primaire (franceinfo seul) : non comptée, repère non trouvé",
+   "enseignants « 200 à 500 € » (Public Sénat seul) : non comptée, unité non trouvée",
+   "banque publique, suppression de l'âge légal : sans montant"
+  ]
+ },
+ "glucksmann": {
+  "composantes": [
+   {
+    "id": "G-invest",
+    "libelle": "200 Md€ d'investissements publics sur le quinquennat",
+    "montant_candidat": 200,
+    "retenu": -40,
+    "autre_bout": -40,
+    "favorable": -40,
+    "defavorable": -40,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "enveloppe pluriannuelle ramenée à l'année : 200 / 5 = 40 ; calendrier non publié"
+   },
+   {
+    "id": "G-cepic",
+    "libelle": "Contribution exceptionnelle de 5 % au-delà de 100 M€, une seule année",
+    "montant_candidat": 50.0,
+    "retenu": 0,
+    "autre_bout": 0,
+    "favorable": 0,
+    "defavorable": 0,
+    "fragile": true,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "recette d'une seule année : nulle en 2032 ; risque de contentieux (confiscatoire) : fragile"
+   },
+   {
+    "id": "G-succ",
+    "libelle": "Successions du 1 % reversées en salaire net",
+    "montant_candidat": 15,
+    "retenu": 0,
+    "autre_bout": 0,
+    "favorable": 0,
+    "defavorable": 0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "recette reversée : neutre"
+   },
+   {
+    "id": "G-secu",
+    "libelle": "Sécurité civile, 1 Md€ d'investissement dès juin 2027",
+    "montant_candidat": 1,
+    "retenu": 0,
+    "autre_bout": -1,
+    "favorable": 0,
+    "defavorable": -1,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "investissement de départ (ou compris dans les 200) : 0 en 2032 ; -1 à l'autre bout"
+   },
+   {
+    "id": "G-cheque",
+    "libelle": "Chèque énergie (500 € x 6 millions, 200 € x 10 millions)",
+    "montant_candidat": null,
+    "retenu": 0,
+    "autre_bout": -5.0,
+    "favorable": 0,
+    "defavorable": -5.0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "chèque « exceptionnel » (Public Sénat, 09/11/2026) : versement unique, 0 en 2032 ; -5,0 en autre bout s'il devenait annuel (paramètres du candidat, calcul de l'auteur)"
+   },
+   {
+    "id": "G-zucman",
+    "libelle": "Taxe Zucman de 2 % (sans montant du candidat)",
+    "montant_candidat": null,
+    "retenu": 20,
+    "autre_bout": 5.0,
+    "favorable": 20,
+    "defavorable": 5.0,
+    "fragile": true,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "mesure précise : 20 (G. Zucman, hypothèse sourcée la plus favorable) à 4,75 (CAE) ; fragile (même grille que Ruffin et Mélenchon) : exclue de la lettre ; R5 (relecture, point 34 : autre bout 5 (S118), 4,75 introuvable)"
+   },
+   {
+    "id": "G-leasing",
+    "libelle": "Leasing social (1 million de véhicules en cinq ans)",
+    "montant_candidat": null,
+    "retenu": 0.0,
+    "autre_bout": -2.6,
+    "favorable": 0.0,
+    "defavorable": -2.6,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "point 32 : 0 retenu (financement par les certificats d'économies d'énergie, hors budget en 2025) ; 2,6 Md€ par an à l'autre bout (200 000 véhicules x 13 000 €, aide maximale de 2024, SDES) ; R5 (relecture)"
+   },
+   {
+    "id": "G-SMIC",
+    "libelle": "SMIC à 1 700 € net (presse)",
+    "montant_candidat": null,
+    "retenu": -17.59,
+    "autre_bout": -20.05,
+    "fragile": false,
+    "statut": "modifiée (C9)",
+    "justification": "C9 (a) : 1 700 € net, annonce la plus récente, deux titres. Même repère que Mélenchon (T-SMIC à 1 700) : 19,2 Md€ pour +14,39 % (Institut Montaigne, 2024), +13.18 % depuis 1 502 € net = 17.59 ; masse salariale publique comprise, faute d'une hausse du point d'indice qui la couvrirait ; autre bout +15.03 % depuis 1 477,93 € = 20.05. Remplace 8,6 (1 600 € net)."
+   }
+  ],
+  "solde_2032": -57.59,
+  "solde_avec_fragiles": -37.59,
+  "ca_tient": "D",
+  "ca_tient_avec_fragiles": "D",
+  "il_dit_vrai": {
+   "lignes": [
+    {
+     "id": "G-cepic",
+     "montant": 50.0,
+     "ecart_min": 0.0,
+     "ecart_max": 27.0
+    },
+    {
+     "id": "G-succ",
+     "montant": 15.0,
+     "ecart_min": 0.0,
+     "ecart_max": 6.0
+    }
+   ],
+   "lettre": "rien à vérifier",
+   "taux": null,
+   "montant_confronte": 65.0,
+   "ecarts_min": 0.0
+  },
+  "solde_v612": -48.6,
+  "solde_avec_fragiles_v612": -28.6,
+  "notes": [],
+  "non_comptees": [
+   "enseignants +10 % et jusqu'à +25 % (Public Sénat seul) : « une seule source », n'entre pas (C13) ; 3,3 Md€ au repère commun si elle entrait",
+   "CSG progressive, +85 € au SMIC : barème non publié, non chiffrable",
+   "« 200 € nets de plus par mois » (presse sans source) : non retenu"
+  ]
+ },
+ "zemmour": {
+  "composantes": [
+   {
+    "id": "L1",
+    "libelle": "Non-remplacement de 800 000 départs administratifs sur le quinquennat (sur 2,3 millions de départs naturels)",
+    "montant_candidat": 40.0,
+    "retenu": 40.0,
+    "autre_bout": 40.0,
+    "favorable": 40.0,
+    "defavorable": 40.0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "confrontée : 40.0 - écart min 0.0 (notre incertitude profite au candidat) ; autre bout 40.0 - 0.0"
+   },
+   {
+    "id": "L7",
+    "libelle": "Fin de la politique de la ville",
+    "montant_candidat": 8.0,
+    "retenu": 0.65,
+    "autre_bout": 0.65,
+    "favorable": 0.65,
+    "defavorable": 0.65,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "confrontée : 8.0 - écart min 7.35 (notre incertitude profite au candidat) ; autre bout 8.0 - 7.35"
+   },
+   {
+    "id": "L8",
+    "libelle": "Suppression de l'Anah",
+    "montant_candidat": 6.0,
+    "retenu": 4.4,
+    "autre_bout": 1.2,
+    "favorable": 4.4,
+    "defavorable": 1.2,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "confrontée : 6.0 - écart min 1.6 (notre incertitude profite au candidat) ; autre bout 6.0 - 4.8"
+   },
+   {
+    "id": "L9",
+    "libelle": "Suppression de l'Ademe, hors renouvelables (ligne 6)",
+    "montant_candidat": 3.4,
+    "retenu": 3.4,
+    "autre_bout": 2.09,
+    "favorable": 3.4,
+    "defavorable": 2.09,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "confrontée : 3.4 - écart min 0.0 (notre incertitude profite au candidat) ; autre bout 3.4 - 1.31 ; N1 (a) : les deux bornes sont des budgets de l'agence, pas des économies ; ligne laissée en l'état tant que le relevé fonctionnement / interventions n'est pas fait."
+   },
+   {
+    "id": "L14",
+    "libelle": "Suppression de l'aide publique au développement et de l'AFD",
+    "montant_candidat": 14.0,
+    "retenu": 3.17,
+    "autre_bout": 3.17,
+    "favorable": 3.17,
+    "defavorable": 3.17,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "confrontée : 14.0 - écart min 10.83 (notre incertitude profite au candidat) ; autre bout 14.0 - 10.83"
+   },
+   {
+    "id": "L16",
+    "libelle": "Fin de la gratuité des études pour les étudiants étrangers",
+    "montant_candidat": 4.0,
+    "retenu": 3.7,
+    "autre_bout": 3.7,
+    "favorable": 3.7,
+    "defavorable": 3.7,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "confrontée : 4.0 - écart min 0.3 (notre incertitude profite au candidat) ; autre bout 4.0 - 0.3"
+   },
+   {
+    "id": "L17",
+    "libelle": "Fin de l'AME",
+    "montant_candidat": 1.3,
+    "retenu": 1.3,
+    "autre_bout": 1.21,
+    "favorable": 1.3,
+    "defavorable": 1.21,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "confrontée : 1.3 - écart min 0.6 (notre incertitude profite au candidat) ; autre bout 1.3 - 0.6 ; R5 (relecture, point 25 : fin de l'AME dans la fourchette 1,21 à 1,57 Md€ (Sénat, PLF 2027))"
+   },
+   {
+    "id": "L21",
+    "libelle": "Privatisation de l'audiovisuel public (+ cession d'actifs non chiffrée)",
+    "montant_candidat": 4.0,
+    "retenu": 3.82,
+    "autre_bout": 2.0,
+    "favorable": 3.82,
+    "defavorable": 2.0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "confrontée : 4.0 - écart min 0.18 (notre incertitude profite au candidat) ; autre bout 4.0 - 2.0"
+   },
+   {
+    "id": "L3",
+    "libelle": "Prestations non contributives (RSA, APL, allocations familiales) réservées aux citoyens français",
+    "montant_candidat": 17.5,
+    "retenu": 17.5,
+    "autre_bout": 17.5,
+    "favorable": 17.5,
+    "defavorable": 17.5,
+    "fragile": true,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "à risque (fiche) : exclu de la lettre ; compté au montant du candidat (milieu de fourchette pour L3) avec fragiles"
+   },
+   {
+    "id": "L4",
+    "libelle": "RSA limité à trois ans pour les personnes en capacité de travailler",
+    "montant_candidat": 4.8,
+    "retenu": 4.8,
+    "autre_bout": 4.8,
+    "favorable": 4.8,
+    "defavorable": 4.8,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "ligne précise sans repère de tiers (calcul du programme sur données DREES) : créditée au montant du programme ; plus classée fragile ni « à risque » : aucun obstacle juridique documenté trouvé (ni décision du Conseil constitutionnel ni avis du Conseil d'État sur une durée maximale du RSA ; conditionnalité validée sous réserve le 14/12/2023, loi pour le plein emploi) ; même traitement que la durée du RSA limitée chez Philippe ; R11 (corrections de symétrie, v6.8, décision du 15/11/2026)"
+   },
+   {
+    "id": "L6",
+    "libelle": "Fin du soutien public aux renouvelables intermittentes",
+    "montant_candidat": 8.0,
+    "retenu": 8.0,
+    "autre_bout": 8.0,
+    "favorable": 8.0,
+    "defavorable": 8.0,
+    "fragile": true,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "à risque (fiche) : exclu de la lettre ; compté au montant du candidat (milieu de fourchette pour L3) avec fragiles"
+   },
+   {
+    "id": "L15",
+    "libelle": "Retour au budget de l'UE d'avant le Covid et dotation française",
+    "montant_candidat": 14.0,
+    "retenu": 14.0,
+    "autre_bout": 14.0,
+    "favorable": 14.0,
+    "defavorable": 14.0,
+    "fragile": true,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "à risque (fiche) : exclu de la lettre ; compté au montant du candidat (milieu de fourchette pour L3) avec fragiles"
+   },
+   {
+    "id": "L2",
+    "libelle": "Gains de productivité de l'IA dans les fonctions administratives (rapport IGF-IGAS 2025 cité)",
+    "montant_candidat": 5.0,
+    "retenu": 0,
+    "autre_bout": 5.0,
+    "favorable": 5.0,
+    "defavorable": 0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "non crédité : gains de productivité de l'IA sans paramètre, rapport cité sans chiffre ; bout favorable"
+   },
+   {
+    "id": "L5",
+    "libelle": "Fraude sociale et retrait des aides aux délinquants et criminels",
+    "montant_candidat": 2.5,
+    "retenu": 0,
+    "autre_bout": 2.5,
+    "favorable": 2.5,
+    "defavorable": 0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "non crédité : fraude sans instrument chiffrable ; bout favorable"
+   },
+   {
+    "id": "L10",
+    "libelle": "Suppression de la mise en relation de France Travail",
+    "montant_candidat": 4.0,
+    "retenu": 4.0,
+    "autre_bout": 4.0,
+    "favorable": 4.0,
+    "defavorable": 4.0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "crédité : mesure précise (suppression de la mise en relation), sans repère public"
+   },
+   {
+    "id": "L11",
+    "libelle": "Suppression des ARS",
+    "montant_candidat": 1.0,
+    "retenu": 1.0,
+    "autre_bout": 1.0,
+    "favorable": 1.0,
+    "defavorable": 1.0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "crédité : mesure précise (suppression des ARS), sans repère public"
+   },
+   {
+    "id": "L12",
+    "libelle": "Suppression d'autres structures (Arcom, Conseil national du bruit, HCE, Observatoire de la laïcité, Haut Comité pour le logement…)",
+    "montant_candidat": 1.0,
+    "retenu": 0,
+    "autre_bout": 1.0,
+    "favorable": 1.0,
+    "defavorable": 0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "non crédité : liste ouverte (« … »), périmètre non défini ; bout favorable"
+   },
+   {
+    "id": "L13",
+    "libelle": "Suppression du CESE et des Ceser",
+    "montant_candidat": 0.066,
+    "retenu": 0.066,
+    "autre_bout": 0.066,
+    "favorable": 0.066,
+    "defavorable": 0.066,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "crédité : mesure précise (CESE et Ceser), sans repère public"
+   },
+   {
+    "id": "L18",
+    "libelle": "Hausse du coût des visas",
+    "montant_candidat": 0.7,
+    "retenu": 0,
+    "autre_bout": 0.7,
+    "favorable": 0.7,
+    "defavorable": 0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "non crédité : hausse des visas sans montant de hausse ; bout favorable"
+   },
+   {
+    "id": "L19",
+    "libelle": "Hébergement d'urgence interdit aux étrangers en situation irrégulière",
+    "montant_candidat": 0.7,
+    "retenu": 0.7,
+    "autre_bout": 0.7,
+    "favorable": 0.7,
+    "defavorable": 0.7,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "crédité : mesure précise, sans repère public"
+   },
+   {
+    "id": "L20",
+    "libelle": "Aide juridictionnelle réservée aux Français",
+    "montant_candidat": 0.1,
+    "retenu": 0.1,
+    "autre_bout": 0.1,
+    "favorable": 0.1,
+    "defavorable": 0.1,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "crédité : mesure précise, sans repère public"
+   },
+   {
+    "id": "L22",
+    "libelle": "Subventions aux associations « politisées »",
+    "montant_candidat": 1.5,
+    "retenu": 0,
+    "autre_bout": 1.5,
+    "favorable": 1.5,
+    "defavorable": 0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "non crédité : critère « politisées » non défini ; bout favorable"
+   },
+   {
+    "id": "L23",
+    "libelle": "Subventions à la presse",
+    "montant_candidat": 0.2,
+    "retenu": 0.2,
+    "autre_bout": 0.2,
+    "favorable": 0.2,
+    "defavorable": 0.2,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "crédité : mesure précise (aides à la presse), sans repère public"
+   },
+   {
+    "id": "L24",
+    "libelle": "Subventions aux syndicats",
+    "montant_candidat": 0.1,
+    "retenu": 0.1,
+    "autre_bout": 0.1,
+    "favorable": 0.1,
+    "defavorable": 0.1,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "crédité : mesure précise, sans repère public"
+   },
+   {
+    "id": "Z-CSG",
+    "libelle": "Suppression de la CSG des actifs",
+    "montant_candidat": null,
+    "retenu": -107.1,
+    "autre_bout": -108.1,
+    "favorable": -87.5,
+    "defavorable": -108.1,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "70,3 % des 153,8 Md€ de CSG 2024 (DREES) = 108,1 ; bout favorable 87,5 (chiffre attribué au livre par la presse, non vérifié) ; R5 (relecture, point 50 : CSG 2024 de 152,4 Md€ (DREES, tableau 1), 70,3 % = 107,1 ; 153,8 (CSG brute, Commission des comptes de la Sécurité sociale) à l'autre bout)"
+   },
+   {
+    "id": "Z-succ",
+    "libelle": "Fin des droits de succession",
+    "montant_candidat": null,
+    "retenu": -15.7,
+    "autre_bout": -20.8,
+    "favorable": -15.7,
+    "defavorable": -20.8,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "15,7 (successions seules, le plus favorable) ; 20,8 avec les donations"
+   },
+   {
+    "id": "Z-carb",
+    "libelle": "Baisse de 40 centimes des taxes sur les carburants",
+    "montant_candidat": null,
+    "retenu": -19.0,
+    "autre_bout": -10.5,
+    "favorable": -10.5,
+    "defavorable": -19.0,
+    "fragile": true,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "deux promesses (un tiers de l'accise en mai, 40 centimes en novembre) : la plus récente et la moins favorable ; 0,40 x 47,5 Md de litres = 19,0 (calcul de l'auteur) ; 10,5 au bout favorable ; R5 (relecture, point 27 : accise sous les minima de la directive 2003/96/CE)"
+   },
+   {
+    "id": "Z-IFI",
+    "libelle": "Fin de l'IFI",
+    "montant_candidat": null,
+    "retenu": -2.3,
+    "autre_bout": -2.3,
+    "favorable": -2.3,
+    "defavorable": -2.3,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "recettes 2025 (DGFiP)"
+   },
+   {
+    "id": "Z-prisons",
+    "libelle": "100 000 places de prison en 24 mois",
+    "montant_candidat": null,
+    "retenu": -3.8,
+    "autre_bout": -4.7,
+    "favorable": -3.8,
+    "defavorable": -4.7,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "investissement achevé avant 2032 ; coût de fonctionnement non trouvé : 0 ; R5 (relecture, point 26 : 100 000 x 365 x 105 € (Cour des comptes, 2023, citée dans la PPL n° 1400) = 3,8 ; 128 € (garde des Sceaux, QAG n° 613, JO 30/04/2025) = 4,7) ; C12 : les 40 000 surveillants sont compris dans ce coût de fonctionnement (coût moyen par place), pas de double compte : rien n'est ajouté."
+   },
+   {
+    "id": "Z-280",
+    "libelle": "Total de 280 Md€ d'économies par an : part au-delà des 24 lignes détaillées",
+    "montant_candidat": 280,
+    "retenu": 0,
+    "autre_bout": 138.13,
+    "fragile": false,
+    "statut": "nouvelle (R13)",
+    "justification": "N2 (a) : total annoncé sans les mesures qui le composent, non crédité (règle 4) ; variante seulement (280 moins la somme des 24 lignes, 141.87). La moitié des 280 financerait des baisses d'impôts."
+   }
+  ],
+  "solde_2032": -57.49,
+  "solde_avec_fragiles": -36.99,
+  "ca_tient": "D",
+  "ca_tient_avec_fragiles": "D",
+  "il_dit_vrai": {
+   "lignes": [
+    {
+     "id": "L1",
+     "montant": 40.0,
+     "ecart_min": 0.0,
+     "ecart_max": 0.0
+    },
+    {
+     "id": "L7",
+     "montant": 8.0,
+     "ecart_min": 7.35,
+     "ecart_max": 7.35
+    },
+    {
+     "id": "L8",
+     "montant": 6.0,
+     "ecart_min": 1.6,
+     "ecart_max": 4.8
+    },
+    {
+     "id": "L9",
+     "montant": 3.4,
+     "ecart_min": 0.0,
+     "ecart_max": 1.31
+    },
+    {
+     "id": "L14",
+     "montant": 14.0,
+     "ecart_min": 10.83,
+     "ecart_max": 10.83
+    },
+    {
+     "id": "L16",
+     "montant": 4.0,
+     "ecart_min": 0.3,
+     "ecart_max": 0.3
+    },
+    {
+     "id": "L17",
+     "montant": 1.3,
+     "ecart_min": 0.0,
+     "ecart_max": 0.09
+    },
+    {
+     "id": "L21",
+     "montant": 4.0,
+     "ecart_min": 0.18,
+     "ecart_max": 2.0
+    }
+   ],
+   "lettre": "C",
+   "taux": 0.25105,
+   "montant_confronte": 80.7,
+   "ecarts_min": 20.26
+  },
+  "solde_v612": -57.49,
+  "solde_avec_fragiles_v612": -36.99,
+  "notes": [
+   "Agences (L8, L9, L10, L11, L13) : la règle de la section 7 demande un relevé par structure qui n'existe pas encore ; aucune valeur changée ici."
+  ],
+  "non_comptees": [
+   "suppression des impôts de production (Toulon, 21/11 ; Capital, repris par Yahoo) : une seule source indépendante, n'entre pas (C13) ; au repère commun (V-prod) elle coûterait 9,1 à 23,8 Md€",
+   "2,2 millions d'emplois « sanctuarisés », centaine d'agences supprimées : sans montant ni liste"
+  ]
+ },
+ "retailleau": {
+  "composantes": [
+   {
+    "id": "F3-1",
+    "libelle": "400 000 départs à la retraite non remplacés",
+    "montant_candidat": 25.0,
+    "retenu": 20.2,
+    "autre_bout": 20.2,
+    "favorable": 20.2,
+    "defavorable": 20.2,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "confrontée : 25.0 - écart min 4.8 (notre incertitude profite au candidat) ; autre bout 25.0 - 4.8"
+   },
+   {
+    "id": "F3-3a",
+    "libelle": "Agences et opérateurs : structures",
+    "montant_candidat": 4.0,
+    "retenu": 3.0,
+    "autre_bout": 2.0,
+    "favorable": 3.0,
+    "defavorable": 2.0,
+    "fragile": false,
+    "statut": "retenu inchangé ; autre bout modifié (N1)",
+    "justification": "confrontée : 4.0 - écart min 1.0 (notre incertitude profite au candidat) ; autre bout 4.0 - 3.46 ; N1 (a) : le chiffre de la commission d'enquête du Sénat (0,54) n'est plus un repère ; reste le chiffre du gouvernement (2 à 3 Md€) : 4 - 1 = 3 retenu, 2 à l'autre bout, sous réserve de la relecture de cette source."
+   },
+   {
+    "id": "F7",
+    "libelle": "Arrêts maladie",
+    "montant_candidat": 4.0,
+    "retenu": 2.0,
+    "autre_bout": 2.0,
+    "favorable": 2.0,
+    "defavorable": 2.0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "confrontée : 4.0 - écart min 0.0 (notre incertitude profite au candidat) ; autre bout 4.0 - 2.0 ; R5 (relecture, point 20 : un seul repère, 2 Md€ en 2027 (LCP 01/10/2026, S127))"
+   },
+   {
+    "id": "F10-2",
+    "libelle": "Travail dissimulé : « encaisser la moitié des redressements »",
+    "montant_candidat": 1.6,
+    "retenu": 0.64,
+    "autre_bout": 0.64,
+    "favorable": 0.64,
+    "defavorable": 0.64,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "confrontée : 1.6 - écart min 0.96 (notre incertitude profite au candidat) ; autre bout 1.6 - 0.96"
+   },
+   {
+    "id": "F8-1",
+    "libelle": "Assurance chômage : règles de juin 2024",
+    "montant_candidat": 4.5,
+    "retenu": 4.5,
+    "autre_bout": 4.0,
+    "favorable": 4.5,
+    "defavorable": 4.0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "confrontée : 4.5 - écart min 0.0 (notre incertitude profite au candidat) ; autre bout 4.5 - 0.5"
+   },
+   {
+    "id": "F8-3",
+    "libelle": "Assurance chômage : frontaliers",
+    "montant_candidat": 0.6,
+    "retenu": 0.6,
+    "autre_bout": 0.25,
+    "favorable": 0.6,
+    "defavorable": 0.25,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "confrontée : 0.6 - écart min 0.0 (notre incertitude profite au candidat) ; autre bout 0.6 - 0.35"
+   },
+   {
+    "id": "F6-5",
+    "libelle": "RAFP doublée sur les primes",
+    "montant_candidat": 4.3,
+    "retenu": 2.06,
+    "autre_bout": 1.03,
+    "favorable": 2.06,
+    "defavorable": 1.03,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "confrontée : 4.3 - écart min 2.24 (notre incertitude profite au candidat) ; autre bout 4.3 - 3.27"
+   },
+   {
+    "id": "F8-4",
+    "libelle": "Hausse mécanique de l'impôt sur les sociétés",
+    "montant_candidat": 4.0,
+    "retenu": 0.0,
+    "autre_bout": 3.75,
+    "favorable": 3.75,
+    "defavorable": 0.0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "confrontée : 4.0 - écart min 0.25 (notre incertitude profite au candidat) ; autre bout 4.0 - 0.25 ; R9 (méthode § 2, règle 11, 15/11/2026) : effet d'une baisse de cotisations sur l'assiette de l'impôt sur les sociétés, non crédité, comme les autres effets mécaniques sur une autre assiette (effet de la CSG déductible chez Zemmour, impôt sur le revenu des baisses de cotisations salariales) ; 3,75 dans la variante qui crédite les retours mécaniques ; montant toujours confronté pour « Il dit vrai »"
+   },
+   {
+    "id": "F14-C3S",
+    "libelle": "Suppression de la C3S",
+    "montant_candidat": 5.3,
+    "retenu": -5.3,
+    "autre_bout": -5.3,
+    "favorable": -5.3,
+    "defavorable": -5.3,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "coût confronté : -(5.3 + écart min 0.0) ; autre bout -(5.3 + 0.0)"
+   },
+   {
+    "id": "F14-CVAE",
+    "libelle": "Suppression « définitive » de la CVAE",
+    "montant_candidat": 4.3,
+    "retenu": 0,
+    "autre_bout": -4.3,
+    "favorable": 0,
+    "defavorable": -4.3,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "la CVAE disparaît déjà en 2030 en droit actuel : coût réel nul en 2032 (vérification) ; autre bout : coût annoncé 4,3"
+   },
+   {
+    "id": "F3-2",
+    "libelle": "Opérateurs hors départs",
+    "montant_candidat": 5.0,
+    "retenu": 0,
+    "autre_bout": 5.0,
+    "favorable": 5.0,
+    "defavorable": 0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "non crédité : aucun levier décrit ni source ; crédité au bout favorable"
+   },
+   {
+    "id": "F3-3b",
+    "libelle": "Agences : concours recentrés",
+    "montant_candidat": 3.5,
+    "retenu": 3.5,
+    "autre_bout": 3.5,
+    "favorable": 3.5,
+    "defavorable": 3.5,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "crédité au montant du candidat : enveloppe de coupe (choix du candidat)"
+   },
+   {
+    "id": "F3-4",
+    "libelle": "Budget base zéro sur les interventions",
+    "montant_candidat": 11.5,
+    "retenu": 0,
+    "autre_bout": 11.5,
+    "favorable": 11.5,
+    "defavorable": 0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "non crédité : « budget base zéro » : méthode, pas mesure ; gain non reconstituable ; crédité au bout favorable"
+   },
+   {
+    "id": "F3-5",
+    "libelle": "Doublons État-collectivités",
+    "montant_candidat": 4.0,
+    "retenu": 4.0,
+    "autre_bout": 4.0,
+    "favorable": 4.0,
+    "defavorable": 4.0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "crédité au montant du candidat : levier identifié (doublons du rapport Ravignon)"
+   },
+   {
+    "id": "F3-6",
+    "libelle": "Absentéisme (3 jours de carence, autorisations d'absence)",
+    "montant_candidat": 3.0,
+    "retenu": 3.0,
+    "autre_bout": 3.0,
+    "favorable": 3.0,
+    "defavorable": 3.0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "crédité au montant du candidat : levier précis (3 jours de carence, autorisations d'absence)"
+   },
+   {
+    "id": "F4",
+    "libelle": "Périmètre de l'État : 8 lignes d'enveloppes (hors « autres » et hors volet État de l'immigration)",
+    "montant_candidat": 32,
+    "retenu": 24.1,
+    "autre_bout": 24.1,
+    "favorable": 24.1,
+    "defavorable": 24.1,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "enveloppes de coupe créditées (24,1) ; « immigration volet État 3 » retiré car déjà compté dans les lignes de la fiche 9 (le livret fait 200 pour 197) ; « autres 4,9 » traité à part (flou)"
+   },
+   {
+    "id": "F4-autres",
+    "libelle": "Périmètre de l'État : « autres »",
+    "montant_candidat": 4.9,
+    "retenu": 0,
+    "autre_bout": 4.9,
+    "favorable": 4.9,
+    "defavorable": 0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "montant sans mesure : non crédité ; crédité au bout favorable"
+   },
+   {
+    "id": "F5-1",
+    "libelle": "Fraude fiscale : grands montages",
+    "montant_candidat": 2.7,
+    "retenu": 2.7,
+    "autre_bout": 2.7,
+    "favorable": 2.7,
+    "defavorable": 2.7,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "crédité au montant du candidat : levier identifié (gel des avoirs), borné par l'écart notifié-recouvré"
+   },
+   {
+    "id": "F5-2",
+    "libelle": "Contrôles fiscaux par l'IA",
+    "montant_candidat": 1.6,
+    "retenu": 0,
+    "autre_bout": 1.6,
+    "favorable": 1.6,
+    "defavorable": 0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "non crédité : contrôles par l'IA sans paramètre ni base ; crédité au bout favorable"
+   },
+   {
+    "id": "F5-3",
+    "libelle": "Fraude aux aides publiques",
+    "montant_candidat": 0.7,
+    "retenu": 0,
+    "autre_bout": 0.7,
+    "favorable": 0.7,
+    "defavorable": 0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "non crédité : sans base ni source ; crédité au bout favorable"
+   },
+   {
+    "id": "F5-4",
+    "libelle": "Associations (3 x 1)",
+    "montant_candidat": 3.0,
+    "retenu": 3.0,
+    "autre_bout": 3.0,
+    "favorable": 3.0,
+    "defavorable": 3.0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "crédité au montant du candidat : scénario 3 du rapport IGF-IGÉSR cité"
+   },
+   {
+    "id": "F6-1",
+    "libelle": "Retraites : mesures d'âge (63 ans, taux plein à 65 ans)",
+    "montant_candidat": "12 ou 9",
+    "retenu": 9,
+    "autre_bout": 12,
+    "favorable": 12,
+    "defavorable": 9,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "deux chiffres du candidat (12 dans le livret, « près de 9 » sur la page de la mesure) : le moins favorable, 9, est retenu ; 12 au bout favorable"
+   },
+   {
+    "id": "F6-6",
+    "libelle": "Régimes spéciaux",
+    "montant_candidat": 3.0,
+    "retenu": 3.0,
+    "autre_bout": 3.0,
+    "favorable": 3.0,
+    "defavorable": 3.0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "crédité au montant du candidat : levier précis (régimes spéciaux), effet progressif"
+   },
+   {
+    "id": "F6-7",
+    "libelle": "Retraites : fraude, indus, gestion",
+    "montant_candidat": 2.0,
+    "retenu": 0,
+    "autre_bout": 2.0,
+    "favorable": 2.0,
+    "defavorable": 0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "non crédité : fraude, indus, gestion : sans source ni levier ; crédité au bout favorable"
+   },
+   {
+    "id": "F8-2",
+    "libelle": "Compte social unique (plafond 70 % du SMIC)",
+    "montant_candidat": 10.0,
+    "retenu": 10.0,
+    "autre_bout": 10.0,
+    "favorable": 10.0,
+    "defavorable": 10.0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "crédité au montant du candidat : paramètre publié (plafond de 70 % du SMIC net)"
+   },
+   {
+    "id": "F8-1b",
+    "libelle": "Chômage : ruptures conventionnelles",
+    "montant_candidat": 7.5,
+    "retenu": 7.5,
+    "autre_bout": 7.5,
+    "favorable": 7.5,
+    "defavorable": 7.5,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "crédité au montant du candidat : paramètres publiés (6 mois, plafond) ; méthode du candidat erronée selon la fiche, écart non chiffrable"
+   },
+   {
+    "id": "F8-1c",
+    "libelle": "Chômage : fin de l'alternance emploi-chômage",
+    "montant_candidat": 1.5,
+    "retenu": 1.5,
+    "autre_bout": 1.5,
+    "favorable": 1.5,
+    "defavorable": 1.5,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "crédité au montant du candidat : paramètres publiés (rechargement 9 ou 12 mois)"
+   },
+   {
+    "id": "F8-5",
+    "libelle": "Revenu d'incitation à l'activité",
+    "montant_candidat": 2.0,
+    "retenu": 2.0,
+    "autre_bout": 2.0,
+    "favorable": 2.0,
+    "defavorable": 2.0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "crédité au montant du candidat : paramètres publiés (300 €, -30 % du salaire)"
+   },
+   {
+    "id": "F9",
+    "libelle": "Immigration hors référendum (6 lignes)",
+    "montant_candidat": 5.5,
+    "retenu": 5.19,
+    "autre_bout": 5.5,
+    "favorable": 5.5,
+    "defavorable": 5.19,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "chiffres de l'OID crédités ; hébergement OQTF ramené de 0,5 à 0,19, chiffre de la propre source du candidat (incohérence relevée)"
+   },
+   {
+    "id": "F10-1",
+    "libelle": "Fraude aux prestations (2,7 moins l'ajustement de 0,3 du tableau de la fiche 10)",
+    "montant_candidat": 2.4,
+    "retenu": 0,
+    "autre_bout": 2.4,
+    "favorable": 2.4,
+    "defavorable": 0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "taux de recouvrement supposé, sans instrument : non crédité ; 2,4 au bout favorable"
+   },
+   {
+    "id": "F11",
+    "libelle": "Coûts de gestion de la Sécurité sociale",
+    "montant_candidat": 4.0,
+    "retenu": 0,
+    "autre_bout": 4.0,
+    "favorable": 4.0,
+    "defavorable": 0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "non crédité : coûts de gestion : objectif sans levier ; crédité au bout favorable"
+   },
+   {
+    "id": "F12",
+    "libelle": "Collectivités (fonctionnement hors personnel)",
+    "montant_candidat": 10.0,
+    "retenu": 0,
+    "autre_bout": 10.0,
+    "favorable": 10.0,
+    "defavorable": 0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "non crédité : « objectif sans levier détaillé » (fiche) ; crédité au bout favorable"
+   },
+   {
+    "id": "F8-arr",
+    "libelle": "Ajustement d'arrondi chômage (lignes 14,1, total du candidat 14)",
+    "montant_candidat": -0.1,
+    "retenu": -0.1,
+    "autre_bout": -0.1,
+    "favorable": -0.1,
+    "defavorable": -0.1,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "le candidat retient 14 dans son total"
+   },
+   {
+    "id": "F6-2",
+    "libelle": "Produits financiers des réserves",
+    "montant_candidat": 7.5,
+    "retenu": 0,
+    "autre_bout": 7.5,
+    "favorable": 7.5,
+    "defavorable": 7.5,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "à risque selon la fiche (rendement de 4,2 % sur des réserves déjà placées : seuls les revenus distribués nouveaux a...) : exclu de la lettre, compté au montant du candidat avec fragiles ; R5 (relecture, point 9 : doute de mécanisme, pas d'obstacle juridique : ligne non créditée)"
+   },
+   {
+    "id": "F6-3",
+    "libelle": "Alignement sur l'Agirc-Arrco",
+    "montant_candidat": 7.2,
+    "retenu": 0,
+    "autre_bout": 7.2,
+    "favorable": 7.2,
+    "defavorable": 7.2,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "à risque selon la fiche (régime géré par les partenaires sociaux, mécanisme non détaillé...) : exclu de la lettre, compté au montant du candidat avec fragiles ; R5 (relecture, point 9 : doute de mécanisme, pas d'obstacle juridique : ligne non créditée)"
+   },
+   {
+    "id": "F6-4",
+    "libelle": "Cotisation dédiée de 1 %",
+    "montant_candidat": 6.0,
+    "retenu": 0,
+    "autre_bout": 6.0,
+    "favorable": 6.0,
+    "defavorable": 6.0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "à risque selon la fiche (prélèvement nouveau de 1 % sur les salaires versé sur des comptes individuels : recette pu...) : exclu de la lettre, compté au montant du candidat avec fragiles ; R5 (relecture, point 9 : doute de mécanisme, pas d'obstacle juridique : ligne non créditée)"
+   },
+   {
+    "id": "F9-sejour",
+    "libelle": "Cinq ans de séjour pour les prestations (conditionnés au référendum)",
+    "montant_candidat": 3.6,
+    "retenu": 2.7,
+    "autre_bout": 1.6,
+    "favorable": 2.7,
+    "defavorable": 1.6,
+    "fragile": true,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "confrontée : 3,6 - écart min 0,9 (notre incertitude profite au candidat) ; autre bout 3,6 - 2,0 ; repère Institut Montaigne (2022), même mesure : 2,1 Md€ par an, fourchette 1,6 à 2,7 (euros 2022) ; R10 (même traitement de la condition de cinq ans de résidence, A_REPRENDRE n° 90, décision du 15/11/2026) : fragile (référendum), exclue de la lettre"
+   },
+   {
+    "id": "F9-asile",
+    "libelle": "Asile (conditionné au référendum)",
+    "montant_candidat": 0.9,
+    "retenu": 0.9,
+    "autre_bout": 0.9,
+    "favorable": 0.9,
+    "defavorable": 0.9,
+    "fragile": true,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "à risque selon la fiche (conditionné au référendum) : exclu de la lettre, compté au montant du candidat avec fragiles ; R10 (même traitement de la condition de cinq ans de résidence, A_REPRENDRE n° 90, décision du 15/11/2026)"
+   },
+   {
+    "id": "R-rendus",
+    "libelle": "Baisses rendues hors C3S et CVAE (cotisations salariales 15, familles 3, MaPrimeRénov' et CEE 3, cotisations patronales 15, autres impôts de production 5,4)",
+    "montant_candidat": 41.4,
+    "retenu": -41.4,
+    "autre_bout": -41.4,
+    "favorable": -41.4,
+    "defavorable": -41.4,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "baisses décidées : coût certain"
+   },
+   {
+    "id": "R-seuil0",
+    "libelle": "Seuil « zéro cotisation » (dit autofinancé)",
+    "montant_candidat": 10,
+    "retenu": -4.3,
+    "autre_bout": 0,
+    "favorable": 0,
+    "defavorable": -4.3,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "la neutralité repose sur 16 heures travaillées en plus (effet de comportement) : non créditée ; coût statique sur les heures déjà faites, 4,3 (chiffre du candidat) ; 0 au bout favorable (lecture de la fiche)"
+   },
+   {
+    "id": "R-CEE",
+    "libelle": "Fin des CEE (dite autofinancée)",
+    "montant_candidat": 4,
+    "retenu": 0,
+    "autre_bout": 0,
+    "favorable": 0,
+    "defavorable": 0,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "« coût budgétaire nul » : les CEE ne passent pas par le budget"
+   },
+   {
+    "id": "R-RF",
+    "libelle": "Revenu familial à budget constant (41 supprimés, 40,3 de coût, bonus du 3e enfant, gestion 0,6 à 0,8)",
+    "montant_candidat": null,
+    "retenu": -1.6,
+    "autre_bout": -1.7,
+    "favorable": -0.1,
+    "defavorable": -1.7,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "bonus du 3e enfant : 3 (note du livret) ou 1,5 (texte) : le moins favorable, 3, est retenu ; gestion au milieu de la fourchette du candidat (0,7)"
+   },
+   {
+    "id": "R-hors",
+    "libelle": "Coûts chiffrés hors totaux : IA 9,8 sur 5 ans (1,96/an), Fonds France Production 0,2, éloignements 2,4",
+    "montant_candidat": 4.56,
+    "retenu": -4.56,
+    "autre_bout": -4.56,
+    "favorable": -4.56,
+    "defavorable": -4.56,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "montants du candidat ; IA ramenée à l'année"
+   },
+   {
+    "id": "R-9000",
+    "libelle": "9 000 € par logement neuf versés aux communes",
+    "montant_candidat": null,
+    "retenu": -2.47,
+    "autre_bout": -4.1,
+    "favorable": -2.47,
+    "defavorable": -4.1,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "mesure précise : 270 000 mises en chantier x 9 000 € = 2,4 (hypothèse la plus favorable) ; 450 000 visés = 4,1 ; le retour de TVA invoqué par le candidat est un effet de comportement, non crédité ; R5 (relecture, point 47 : 274 611 logements mis en chantier en 2025 (SDES, cité par Empruntis) x 9 000 € = 2,47)"
+   },
+   {
+    "id": "R-profs",
+    "libelle": "Professeurs +135 à +300 € nets par mois",
+    "montant_candidat": null,
+    "retenu": -1.46,
+    "autre_bout": -3.23,
+    "favorable": -1.46,
+    "defavorable": -3.23,
+    "fragile": false,
+    "statut": "inchangée (grille 6.12)",
+    "justification": "point 21 : 898 400 enseignants (Montaigne 2022, effectifs 2020) x 135 € x 12 = 1,46 ; 300 € = 3,23 ; R5 (relecture)"
+   }
+  ],
+  "solde_2032": 50.3,
+  "solde_avec_fragiles": 53.9,
+  "ca_tient": "B",
+  "ca_tient_avec_fragiles": "B",
+  "il_dit_vrai": {
+   "lignes": [
+    {
+     "id": "F3-1",
+     "montant": 25.0,
+     "ecart_min": 4.8,
+     "ecart_max": 4.8
+    },
+    {
+     "id": "F3-3a",
+     "montant": 4.0,
+     "ecart_min": 1.0,
+     "ecart_max": 2.0
+    },
+    {
+     "id": "F7",
+     "montant": 4.0,
+     "ecart_min": 2.0,
+     "ecart_max": 2.0
+    },
+    {
+     "id": "F10-2",
+     "montant": 1.6,
+     "ecart_min": 0.96,
+     "ecart_max": 0.96
+    },
+    {
+     "id": "F8-1",
+     "montant": 4.5,
+     "ecart_min": 0.0,
+     "ecart_max": 0.5
+    },
+    {
+     "id": "F8-3",
+     "montant": 0.6,
+     "ecart_min": 0.0,
+     "ecart_max": 0.35
+    },
+    {
+     "id": "F6-5",
+     "montant": 4.3,
+     "ecart_min": 2.24,
+     "ecart_max": 3.27
+    },
+    {
+     "id": "F8-4",
+     "montant": 4.0,
+     "ecart_min": 0.25,
+     "ecart_max": 0.25
+    },
+    {
+     "id": "F14-C3S",
+     "montant": 5.3,
+     "ecart_min": 0.0,
+     "ecart_max": 0.0
+    },
+    {
+     "id": "F14-CVAE",
+     "montant": 4.3,
+     "ecart_min": 0.0,
+     "ecart_max": 0.0
+    },
+    {
+     "id": "F9-sejour",
+     "montant": 3.6,
+     "ecart_min": 0.9,
+     "ecart_max": 2.0
+    }
+   ],
+   "lettre": "B",
+   "taux": 0.19853,
+   "montant_confronte": 61.2,
+   "ecarts_min": 12.15
+  },
+  "solde_v612": 50.3,
+  "solde_avec_fragiles_v612": 53.9,
+  "notes": [],
+  "non_comptees": [
+   "heures supplémentaires sans cotisation, « au moins 30 milliards » : non trouvé (C14)"
+  ]
+ },
+ "_inchanges": {
+  "tondelier": {
+   "solde_2032": -14.11,
+   "solde_avec_fragiles": 5.89,
+   "ca_tient": "D",
+   "ca_tient_avec_fragiles": "C",
+   "il_dit_vrai": "rien à vérifier",
+   "point_ouvert": {
+    "texte": "T1 : 250 000 à 350 000 postes (presse, nombre de titres non dit). Si l'annonce entre (C13), C10 retient le bout le moins favorable et C12 y range les 30 200 postes de T-postes.",
+    "retenu_si_entre": -17.71,
+    "autre_bout": -12.65,
+    "solde_si_entre": -30.29,
+    "solde_avec_fragiles_si_entre": -10.29,
+    "ca_tient_si_entre": "D",
+    "ca_tient_avec_fragiles_si_entre": "D",
+    "ca_tient_avec_fragiles_si_250000": "D"
+   }
+  },
+  "philippe": {
+   "solde_2032": -25.45,
+   "solde_avec_fragiles": -25.45,
+   "ca_tient": "D",
+   "ca_tient_avec_fragiles": "D",
+   "il_dit_vrai": "rien à vérifier"
+  },
+  "lisnard": {
+   "solde_2032": -209.97,
+   "solde_avec_fragiles": -207.27,
+   "ca_tient": "D",
+   "ca_tient_avec_fragiles": "D",
+   "il_dit_vrai": "C"
+  },
+  "roussel": {
+   "solde_2032": -271.99,
+   "solde_avec_fragiles": -277.59,
+   "ca_tient": "D",
+   "ca_tient_avec_fragiles": "D",
+   "il_dit_vrai": "rien à vérifier"
+  },
+  "melenchon": {
+   "solde_2032": -169.62,
+   "solde_avec_fragiles": -154.62,
+   "ca_tient": "D",
+   "ca_tient_avec_fragiles": "D",
+   "il_dit_vrai": "C"
+  }
+ },
+ "_meta": {
+  "date": "2026-11-23",
+  "base": "synthese/grille_v612.json",
+  "reference_md": 72.48,
+  "ruffin": "retiré le 21/11/2026 : hors grille, non calculé",
+  "ecarts_reproduction_v612": {}
+ }
+}

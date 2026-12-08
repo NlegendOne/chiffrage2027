@@ -1,0 +1,40 @@
+cle,valeur,reference
+smic_h,12.51,simulateur/baremes_2026.md
+smic_net,1501.94,simulateur/baremes_2026.md
+smic_brut,1897.35,simulateur/baremes_2026.md
+pss,4005.0,simulateur/baremes_2026.md
+pass,48060.0,simulateur/baremes_2026.md
+inflation,0.018,simulateur/baremes_2026.md
+sal_moyen,2733.0,simulateur/baremes_2026.md
+csg_act,0.092,simulateur/baremes_2026.md
+csg_ded,0.068,simulateur/baremes_2026.md
+csg_nd,0.024,simulateur/baremes_2026.md
+crds,0.005,simulateur/baremes_2026.md
+tranches,"[[11600, 0.0], [29579, 0.11], [84577, 0.3], [181917, 0.41], [""inf"", 0.45]]",simulateur/baremes_2026.md
+qf_plaf,1807.0,simulateur/baremes_2026.md
+decote,"{""1"": [897.0, 1982.0], ""2"": [1483.0, 3277.0]}",simulateur/baremes_2026.md
+decote_taux,0.4525,simulateur/baremes_2026.md
+recouv,61.0,simulateur/baremes_2026.md
+abt_sal,"[509.0, 14555.0]",simulateur/baremes_2026.md
+abt_pens,"[454.0, 4439.0]",simulateur/baremes_2026.md
+abt_age,"[[17670.0, 2822.0], [28430.0, 1411.0]]",simulateur/baremes_2026.md
+ria_plafond,1833.0,simulateur/baremes_2026.md
+ria_taux,0.3,simulateur/baremes_2026.md
+ria_socle,300.0,simulateur/baremes_2026.md
+pa_mf,638.28,simulateur/baremes_2026.md
+pa_taux,0.5985,simulateur/baremes_2026.md
+bonif_max,240.63,simulateur/baremes_2026.md
+bonif_bas,59,simulateur/baremes_2026.md
+bonif_haut,138,simulateur/baremes_2026.md
+pa_min,15.0,simulateur/baremes_2026.md
+af,"{""2"": [152.25, 76.13, 38.06, 79980.0, 106604.0], ""3"": [347.32, 173.66, 86.83, 86644.0, 113268.0]}",simulateur/baremes_2026.md
+csg_pens_seuils,"[[13048.0, 3484.0], [17057.0, 4555.0], [26472.0, 7066.0]]",simulateur/baremes_2026.md
+csg_pens_taux,"[[0.0, 0.0], [0.043, 0.038], [0.074, 0.042], [0.091, 0.059]]",simulateur/baremes_2026.md
+accise,"{""gazole"": 0.6075, ""sp95e10"": 0.6702}",simulateur/baremes_2026.md
+prix_carb,"{""gazole"": 2.06, ""sp95e10"": 1.94}",simulateur/baremes_2026.md
+carb_taxes,610.0,simulateur/baremes_2026.md
+logt_htva,1872.0,simulateur/baremes_2026.md
+part_elec_gaz,0.8368449486763911,simulateur/baremes_2026.md
+dmtg,"[[8072, 0.05], [12109, 0.1], [15932, 0.15], [552324, 0.2], [902838, 0.3], [1805677, 0.4], [""inf"", 0.45]]",simulateur/baremes_2026.md
+cantine_jours,144,simulateur/baremes_2026.md
+cantine_prix,3.8,simulateur/baremes_2026.md

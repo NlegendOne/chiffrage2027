@@ -1,0 +1,402 @@
+candidat,ligne_id,mesure_type_id,parametre_ligne,remarque
+tondelier,M1,adaptation_climat_enveloppe,7 Md€ par an,Enveloppe comptée en entier ; chez Philippe (A4) la même sorte d'enveloppe est comptée nette des crédits actuels du fonds Barnier et du Fonds vert : traitements différents (règle 6). Hésitation ; autre choix : vide (enveloppe propre au programme).
+tondelier,M2,plan_violences_sexistes_sexuelles,3 Md€ par an,Même objet et même montant que chez Villepin (V-violences) ; aucun chiffre de comparaison chez aucun candidat.
+tondelier,M3,taxe_superprofits,33 % du chiffre d'affaires additionnel des pétroliers,"Hésitation : taxe sectorielle, ponctuelle et reversée ; rapprochée des superprofits de Mélenchon, dont le texte cite la contribution européenne de 2022 sur les énergéticiens. Autre choix : vide."
+tondelier,M4,,,"Document des députés, enveloppe sans ventilation (règle 2)."
+tondelier,T-62,retraites_abrogation_reforme_2023,62 ans,"Repère 8,2 (Institut Montaigne 2024), autre bout 14,1 ; chez Mélenchon l'autre bout vient d'une autre source (10,3, objectif du gouvernement cité par l'iFRAP) : règle 6."
+tondelier,T-SMIC,smic_hausse,"2 000 € brut (+5,4 %)","Règle de proportion sur 15,5 Md€ (19,2 moins 3,7 de masse salariale publique) ; chez Glucksmann la proportion porte sur 19,2 en entier : règle 6."
+tondelier,T-indice,point_indice,indexation sur l'inflation,"Compté 0 par convention ; autre bout avec 2,4 Md€ par point (Bercy) et 10,32 % d'inflation cumulée, contre 10,3 % chez Mélenchon (M-indexation)."
+tondelier,T-BC,remuneration_categories_b_c_hausse,+10 % pour les catégories B et C,"Type à une ligne, chiffré avec le repère par point de point_indice (2 Md€ par point, Institut Montaigne ; 2,4, Bercy) multiplié par la part des catégories B et C. Autre choix : point_indice."
+tondelier,T-ens,enseignants_revalorisation,+15 %,"3,3 Md€ pour +10 % (Institut Montaigne 2022), en proportion ; chez Philippe, +20 % est chiffré 5,1 (estimation basse du même institut), soit moins que deux fois 3,3 : règle 6."
+tondelier,T-autonomie,garantie_autonomie,"791,6 € par mois (50 % du SMIC net), à la place du RSA et dès 18 ans","Part des jeunes chiffrée par 420 000 jeunes x montant (autre bout : 4,6 Md€, DREES 2016) ; chez Mélenchon le repère est 12,3 Md€ (Institut Montaigne 2024) : bases différentes (règle 6). Hésitation : la ligne remplace aussi le RSA ; autre choix : type à part."
+tondelier,T-APL,apl_hausse,+10 %,"Type à une ligne (1,5 Md€, Institut Montaigne 2024). La ligne D-prest de Mélenchon contient aussi des APL à +10 % sans que ce repère y soit cité."
+tondelier,T-AAH,aah_hausse,+250 € par mois,"Calcul sur 1 397 800 allocataires (DREES, fin 2024), même base que chez Mélenchon et qu'à l'autre bout chez Le Pen."
+tondelier,T-conge,conge_second_parent_allongement,16 semaines à 100 %,"Même base que chez Mélenchon : 700 M€ pour 25 jours, soit 39,4 M€ par jour."
+tondelier,T-ASPA,aspa_seuil_pauvrete,seuil de pauvreté (1 337 € pour une personne seule),"Type à une ligne (calcul sur données DREES et Insee). Le minimum vieillesse au seuil de pauvreté figure aussi dans la ligne « Retraite à 60 ans » de Mélenchon, chiffrée en bloc par un tiers."
+tondelier,T-franchises,franchises_medicales_suppression,franchises seules,"1,3 retenu (franchises seules, Cour des comptes 2025), 2,5 avec les participations forfaitaires ; Mélenchon part de 2,5, et son chiffrage du « 100 % Sécu » compte 1,4 (données 2017) pour le même objet."
+tondelier,T-postes,postes_publics_creation,250 000 à 350 000 postes,"59 700 € par poste, comme chez tous."
+tondelier,T-leasing,parc_public_location_voitures_electriques,1 million de véhicules,"Même mesure que la location abordable de Mélenchon (modèle de Transport et Environnement, 350 M€ par an pour un million de véhicules). Distincte du leasing social de Villepin et de Glucksmann (aide par véhicule, financée par les CEE) : un même chiffre ne sert pas aux deux (règle 4)."
+tondelier,T-renov,renovation_energetique_logements,500 000 rénovations par an,"Même calcul que chez Mélenchon (aide moyenne de l'Anah, 36 271 € en 2024, 40 429 € en 2025, au-delà de 120 306 rénovations aidées)."
+tondelier,T-chauffage,chauffage_remplacement_aides,300 000 par an,"Même calcul que chez Mélenchon (3 622 € par geste, au-delà de 187 425 gestes aidés)."
+tondelier,T-chomage,assurance_chomage_abrogation_reformes,,"Même repère que chez Mélenchon (Unédic : 2,26 et 4,2 à 4,5)."
+tondelier,T-classes,classes_effectifs_reduits,"19 élèves en primaire, 12 en éducation prioritaire",Même méthode (projections de la DEPP pour 2032) que chez Attal et Mélenchon.
+tondelier,T-APD,aide_publique_developpement_hausse,"0,7 % du RNB","Même repère que chez Villepin. À noter : la hausse est chiffrée sur l'APD au sens de l'OCDE (12,9 Md€, dont deux tiers en crédits budgétaires), alors que la suppression (Zemmour, L14) est bornée aux crédits de la mission (3,17 Md€)."
+tondelier,T-CSG,csg_hausse_taux,+1 point,"Type à une ligne (un point de CSG : 16,9 à 18,0 Md€). Le texte dit « même repère que Villepin et Zemmour » : la valeur du point sert aussi à la bascule de Villepin et à la CSG des actifs, rangées dans d'autres types (objets différents, règle 4)."
+tondelier,T-CSGcap,csg_capital_taux,+3 points,"Repère : 2,7 à 2,8 Md€ pour 1,4 point. Le Pen (RN24-31) revient sur ces mêmes 1,4 point pour un coût annoncé de 1,5, sans repère : règle 6."
+tondelier,T-PFU,pfu_taux_hausse,+3 points (part impôt sur le revenu),"Type à une ligne (amendement CF1806 : 0,8 Md€). Distinct de la suppression du PFU de Mélenchon (règle 4)."
+tondelier,T-abat,abattement_10_pct_retraites_suppression,,Type à une ligne (donnée officielle).
+tondelier,T-cotis,cotisation_vieillesse_hausse,"+0,2 point par an, 1 point en 2032","Type à une ligne. Valeur du point : 7,40 Md€ (calcul sur la masse salariale privée de 2025), alors que la ligne T-plafond cite 7,1 Md€ pour le point déplafonné (rapport de la Sécurité sociale 2024)."
+tondelier,T-ISF,isf_retabli,,"Même repère que chez Villepin (4,5 ; autre bout 1,9)."
+tondelier,T-TTF,taxe_transactions_financieres_hausse,"taux de 0,7 %","Proportion sur 2,5 Md€ au taux de 0,4 % ; chez Mélenchon, aucun repère retenu (seule une borne haute de 9,3, Institut Montaigne, autre périmètre) : règle 6."
+tondelier,T-TSN,taxe_services_numeriques_hausse,taux de 3 à 5 %,"Base : 881 M€ prévus en 2026 (785 en 2024) ; le texte de Mélenchon écrit 0,882 pour la même prévision : écart d'arrondi à vérifier (règle 6)."
+tondelier,T-HS,heures_supplementaires_exonerations_suppression,,"Type à une ligne (données officielles). Mesure inverse de celle de Philippe (P-hs, exonération élargie) : objets différents, types différents (règle 4)."
+tondelier,T-CVAE,cvae_retablie,niveau de 2025,"4,02 Md€, même valeur que le retrait opéré chez Philippe (A2)."
+tondelier,T-gazole,gazole_poids_lourds_tarif_normal,,Type à une ligne (dépense fiscale).
+tondelier,T-Cope,niche_cope_suppression,,Type à une ligne (Cour des comptes).
+tondelier,T-prive,enseignement_prive_financement_baisse,50 % de financement public,Type à une ligne (calcul sur données de la DEPP).
+tondelier,T-zucman,taxe_zucman,2 % au-delà de 100 M€,"Même repère que chez Glucksmann et Mélenchon (20 ; 18,26)."
+tondelier,T-RLS,rls_suppression,,Type à une ligne (cible de la loi de finances).
+tondelier,T-naissance,conge_naissance_supplementaire,3 mois par parent à 80 %,Type à une ligne. Distinct du congé du second parent (T-conge) : autre dispositif.
+tondelier,T-AF14,allocations_familiales_majoration_14_ans,,"Même repère que chez Mélenchon (1,2 Md€)."
+tondelier,T-CIR,cir_recentrage,,"Type à une ligne (CAE : 2,5 à 0,4)."
+tondelier,T-16smic,exonerations_cotisations_plafond_smic,"au-delà de 1,6 SMIC","Même repère que chez Mélenchon (8 Md€ au-delà de 2 SMIC ; 6 selon G. Cette), pris comme borne basse faute de chiffrage à 1,6 SMIC."
+tondelier,T-plafond,cotisation_deplafonnee_hausse,+1 point,Type à une ligne. Voir T-cotis pour la valeur du point.
+tondelier,T-mico,,,"Repère non trouvé, paramètre ambigu (règle 2)."
+tondelier,T-chercheurs,chercheurs_revalorisation,+10 %,"Type à une ligne (calcul de l'auteur de l'audit). Autre choix écarté : enseignants_revalorisation (autre population, autre base)."
+tondelier,T-AESH,aesh_titularisation,144 000 AESH,"Même repère que chez Mélenchon (4,0 ; 4,4)."
+tondelier,T-equip,,,Coût unitaire non trouvé (règle 2).
+tondelier,T-av,,,"Rendement non trouvé ; le seul chiffre cité (CAE, 3,5 à 5) porte sur une autre mesure. Autre choix : successions_reforme_hausse."
+tondelier,T-60,,,Rendement non trouvé (règle 2).
+tondelier,T-dutreil,,,"Ligne composite (pacte Dutreil et malus poids), rendements non trouvés. Le pacte Dutreil apparaît aussi chez Glucksmann (G-succ, dégressif) et, en sens inverse, chez Le Pen et Lisnard (transmission_entreprise_exoneration)."
+tondelier,T-mayotte,,,Non trouvé (règle 2).
+tondelier,T-MFS,maisons_france_services,500 structures,Type à une ligne (calcul sur un coût unitaire).
+tondelier,T-CVEC,cvec_suppression,,"Même repère que chez Le Pen et Mélenchon (0,170 ; 0,179)."
+tondelier,T-congeclim,,,texte_repere non vide mais sans chiffre de comparaison propre à la mesure : non rattachée (lecture littérale de la règle 1 b : type à une ligne).
+tondelier,T-cotisclim,cotisation_employeur_conge_climatique,"0,1 %","Type à une ligne (calcul sur la masse salariale privée de 2025, 739,9 Md€, même assiette que T-cotis)."
+tondelier,T-reconv,projet_transition_professionnelle_doublement,,Type à une ligne (France compétences : 490 M€).
+tondelier,T-continu,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+tondelier,T-ordo,ordonnances_vertes,400 € par naissance,Type à une ligne. Naissances de 2025 : 643 905 (Insee).
+tondelier,T-SSA,,,Chiffre de la candidate seul (règle 2).
+philippe,A1,retraites_age_legal_recul,65 ans et 45 annuités,"Repère de l'Institut Montaigne (20,7 pour 62 à 65 ans ; effet propre de 64 à 65 ans : 10 à 13,7). Zemmour, qui annonce aussi 65 ans, n'est pas chiffré, et Retailleau est crédité à son propre chiffre : règle 6."
+philippe,P-postes,postes_publics_suppression,250 000 postes,59 700 € par poste.
+philippe,A2,impots_production_baisse,50 Md€,"CVAE retirée de l'enveloppe (4,02) parce qu'elle est nulle en 2032 en droit actuel ; chez Lisnard (A4), dont l'enveloppe de 40 comprend aussi la CVAE, aucun retrait : règle 6."
+philippe,A3,,,"Économie floue, sans instrument (règle 2)."
+philippe,A4,adaptation_climat_enveloppe,2 Md€ par an,"Coût net des crédits actuels du fonds Barnier (0,229) et du Fonds vert (1,086) ; chez Tondelier (M1) l'enveloppe est comptée en entier : règle 6."
+philippe,A5,enseignants_revalorisation,+20 %,"5,1 retenu (estimation basse, Institut Montaigne 2022), 7,3 à l'autre bout ; Tondelier et Villepin utilisent 3,3 par tranche de 10 % ; Lisnard, même mesure, cite 5,8 et 11,1 : règle 6."
+philippe,P-hs,heures_supplementaires_exoneration_extension,heures au-delà de 35 h et de 37 h,"Type à une ligne ; seul repère cité : 4,5 (TEPA), jugé trop haut. Mesure inverse de T-HS (Tondelier)."
+philippe,P-croiss,,,"Effet de croissance, pas une mesure."
+philippe,P-total,,,Total non détaillé (règle 2).
+philippe,P-PER,per_dotation_etat,500 € au premier emploi,"Calcul de l'auteur ; chez Attal (A-naissance), même sorte de versement compté au chiffre du candidat : règle 6. Voisin de retraites_capitalisation_comptes_individuels (même règle 12 de la méthode)."
+philippe,P-carence,carence_fonction_publique_trois_jours,3 jours,"Même repère que chez Retailleau (0,289 ; 0,112)."
+philippe,P-reserve,reservistes_hausse,de 45 000 à 250 000,Type à une ligne (calcul de l'auteur de l'audit).
+philippe,P-service,service_national_civique_obligatoire,"600 000 jeunes par an, durée non publiée","Même repère (SNU généralisé, 3,5 à 5 Md€) que chez Glucksmann et Attal, pris tel quel malgré des durées très différentes."
+philippe,P-prisons,places_prison,30 000 places,"129,33 € par jour, comme chez tous."
+philippe,P-planchers,peines_planchers,,"0,189, même calcul que chez Lisnard et Zemmour."
+philippe,P-chomage,assurance_chomage_duree_maximale,12 mois avant 50 ans,Scénario de l'Unédic de mai 2024 (près de 6 Md€) ramené aux moins de 50 ans ; même base que le chiffrage de l'auteur chez Zemmour.
+retailleau,F3-1,postes_publics_suppression,400 000 postes,59 700 € par poste (le candidat compte 62 000 €).
+retailleau,F3-3a,agences_operateurs_suppression,,"Repère : 2 à 3 Md€ (gouvernement, 2025). La ligne voisine de Le Pen (RN25-37) n'est confrontée à aucun repère : règle 6."
+retailleau,F7,arrets_maladie_economies,,Type à une ligne (objectif du gouvernement : 2 Md€). Des économies sur les arrêts maladie figurent aussi dans le total non détaillé d'Attal.
+retailleau,F10-2,travail_dissimule_recouvrement,recouvrer 50 % des redressements,"Repère Urssaf (1,6 Md€ redressés, 10 % recouvrés). La ligne RN26-09 de Le Pen, même objet, n'a pas de repère : règle 6."
+retailleau,F8-1,assurance_chomage_reforme_2024,,"Repère de l'Unédic seul (4 à 5,4) ; chez Attal, le repère commence à 3,6 (ministère du Travail) : règle 6."
+retailleau,F8-3,assurance_chomage_frontaliers,,Type à une ligne (Unédic).
+retailleau,F6-5,rafp_cotisation_doublement,taux doublé,"Type à une ligne (cotisations RAFP : 2,06 Md€)."
+retailleau,F8-4,retour_is_mecanique,25 % de la baisse,Même test que chez Le Pen (RN24-14).
+retailleau,F14-C3S,c3s_suppression,,"Même repère que chez Le Pen (5,364 à 5,466)."
+retailleau,F14-CVAE,cvae_suppression,,Même vérification que chez Le Pen : coût nul en 2032.
+retailleau,F3-2,agences_operateurs_suppression,,Hésitation : aucun levier décrit ; rattachée par l'objet (opérateurs). Autre choix : vide.
+retailleau,F3-3b,,,Enveloppe de coupe. texte_repere non vide mais sans chiffre de comparaison propre à la mesure : non rattachée (lecture littérale de la règle 1 b : type à une ligne).
+retailleau,F3-4,,,"Méthode, pas mesure. texte_repere non vide mais sans chiffre de comparaison propre à la mesure : non rattachée (lecture littérale de la règle 1 b : type à une ligne)."
+retailleau,F3-5,doublons_etat_collectivites,,Rapprochée de la ligne RN24-05 de Le Pen (application stricte des compétences) ; aucun chiffre de comparaison des deux côtés. Autre choix : vide.
+retailleau,F3-6,carence_fonction_publique_trois_jours,"3 jours, plus les autorisations d'absence","Même repère que chez Philippe (0,289 ; 0,112) ; la ligne contient en plus les autorisations d'absence (0,067)."
+retailleau,F4,,,"Lot de huit enveloppes de coupe (APD, culture, MaPrimeRénov', niches, formation) : à éclater avant tout rattachement ; l'APD renverrait à aide_publique_developpement_baisse. texte_repere non vide mais sans chiffre de comparaison propre à la mesure : non rattachée (lecture littérale de la règle 1 b : type à une ligne)."
+retailleau,F4-autres,,,Montant sans mesure (règle 2).
+retailleau,F5-1,fraude_fiscale_lutte,"grands montages, gel des avoirs",Levier nommé ; aucun chiffre de comparaison commun avec Mélenchon (R-fraude).
+retailleau,F5-2,fraude_fiscale_lutte,contrôles par l'IA,Sans paramètre ni base.
+retailleau,F5-3,fraude_prestations_aides_lutte,,Hésitation : « aides publiques » sans précision. Autre choix : vide.
+retailleau,F5-4,subventions_associations_baisse,,"Créditée sur un scénario IGF-IGÉSR cité par le livret ; les lignes voisines de Le Pen (RN24-06, RN25-26) et de Zemmour (L22) ne sont confrontées à rien : règle 6."
+retailleau,F6-1,retraites_age_legal_recul,"63 ans, taux plein à 65 ans","Créditée au chiffre du candidat (9 ; 12), sans repère, alors que Philippe est confronté à l'Institut Montaigne : règle 6. Hésitation : dispositif propre (63 ans) ; autre choix : vide."
+retailleau,F6-6,,,Le texte ne donne qu'une assiette (environ 6 Md€). texte_repere non vide mais sans chiffre de comparaison propre à la mesure : non rattachée (lecture littérale de la règle 1 b : type à une ligne).
+retailleau,F6-7,fraude_prestations_aides_lutte,,"Hésitation : ligne mêlant fraude, indus et gestion des retraites. Autre choix : vide."
+retailleau,F8-2,,,texte_repere non vide mais sans chiffre de comparaison propre à la mesure : non rattachée (lecture littérale de la règle 1 b : type à une ligne).
+retailleau,F8-1b,assurance_chomage_ruptures_conventionnelles,"6 mois d'indemnisation, plafond","Le texte cite 9,4 Md€ (Unédic), base aussi utilisée chez Zemmour ; la ligne de Le Pen (RN25-21) est dite sans repère : règle 6."
+retailleau,F8-1c,,,Voisine du paramètre « trois mois de travail pour un mois indemnisé » de Zemmour. texte_repere non vide mais sans chiffre de comparaison propre à la mesure : non rattachée (lecture littérale de la règle 1 b : type à une ligne).
+retailleau,F8-5,,,texte_repere non vide mais sans chiffre de comparaison propre à la mesure : non rattachée (lecture littérale de la règle 1 b : type à une ligne).
+retailleau,F9,,,"Lot de six lignes chiffrées par l'OID : à éclater avant rattachement (non rattaché, bien que la ligne porte un chiffrage de tiers). Deux de ses postes existent ailleurs sans chiffre : droits des étudiants étrangers (Zemmour L16, Le Pen RN24-27, dits non chiffrables) et hébergement d'urgence (Zemmour L19, sans repère), alors qu'ils sont chiffrés ici : règle 6."
+retailleau,F10-1,fraude_prestations_aides_lutte,,"Taux de recouvrement supposé ; le chiffre du HCFiPS (0,68 Md€ recouvrés en 2024) cité chez Zemmour (L5) n'apparaît pas ici : règle 6."
+retailleau,F11,securite_sociale_couts_gestion,,Même traitement que la ligne RN25-51 de Le Pen ; aucun repère.
+retailleau,F12,,,Objectif sans levier. texte_repere non vide mais sans chiffre de comparaison propre à la mesure : non rattachée (lecture littérale de la règle 1 b : type à une ligne).
+retailleau,F8-arr,,,"Ajustement d'arrondi, pas une mesure."
+retailleau,F6-2,,,texte_repere non vide mais sans chiffre de comparaison propre à la mesure : non rattachée (lecture littérale de la règle 1 b : type à une ligne).
+retailleau,F6-3,,,texte_repere non vide mais sans chiffre de comparaison propre à la mesure : non rattachée (lecture littérale de la règle 1 b : type à une ligne).
+retailleau,F6-4,retraites_capitalisation_comptes_individuels,cotisation nouvelle de 1 % des salaires,"Cotisation nouvelle, neutre pour le solde, alors que les autres lignes du type (prélèvements existants ou argent public) dégradent le solde."
+retailleau,F9-sejour,prestations_condition_residence_5_ans,5 ans de séjour,"Même repère que chez Lisnard (2,1 ; 1,6 à 2,7)."
+retailleau,F9-asile,asile_reforme,,"Aucun chiffre ici ; chez Le Pen (RN24-23) le texte cite 1,2 (Institut Montaigne) pour mémoire : règle 6."
+retailleau,R-rendus,cotisations_sociales_baisse,"30 Md€ de cotisations sur 41,4","Lot composite (cotisations salariales et patronales, familles, MaPrimeRénov' et CEE, autres impôts de production 5,4) : rattaché par sa part principale ; les 5,4 relèveraient de impots_production_baisse."
+retailleau,R-seuil0,cotisations_sociales_baisse,seuil « zéro cotisation »,"Hésitation : dispositif propre, coût statique du candidat (4,3). Autre choix : vide."
+retailleau,R-CEE,certificats_economies_energie_reforme,fin des CEE,"Hésitation (règle 4) : fin du dispositif ici, rebudgétisation chez Le Pen (RN25-39) ; rapprochées parce que le volume annuel des CEE est la donnée utile aux deux. Compté 0 ici, 8 Md€ de gain annoncés chez Le Pen."
+retailleau,R-RF,revenu_familial_fusion_prestations,,"Type à une ligne (vérification sur données DREES, Cour des comptes, DGFiP)."
+retailleau,R-hors,,,"Lot composite (IA, Fonds France Production, éloignements) ; la part IA renverrait à plan_ia_public."
+retailleau,R-9000,prime_communes_logement_neuf,9 000 € par logement,Type à une ligne (calcul sur 264 800 logements mis en chantier).
+retailleau,R-profs,enseignants_revalorisation,+135 à +300 € nets par mois,Calcul par tête (898 400 enseignants) ; la mesure de même forme d'Attal (+200 € nets) n'est pas confrontée par ce calcul : règle 6.
+lisnard,A6,prestations_condition_residence_5_ans,5 ans de résidence,Même repère que chez Retailleau.
+lisnard,A1,,,Total non détaillé (règle 2).
+lisnard,A7,ame_remplacement_aide_urgence,,"Confrontée à 0,7 (Institut Montaigne 2024) ; chez Le Pen, depuis le 05/12/2026, 1,1 retenu et 0,7 à l'autre bout : règle 6 (sans effet ici, économie réaffectée)."
+lisnard,A3,cotisations_sociales_baisse,,"Baisse décidée, sans chiffre de comparaison ; rapprochée des baisses de cotisations de Retailleau."
+lisnard,A4,impots_production_baisse,40 Md€ (dont C3S et CVAE),"Aucun retrait pour la CVAE, déjà supprimée en 2030, contrairement à Philippe (A2) : règle 6. Contient la C3S (voir c3s_suppression)."
+lisnard,A5,,,Enveloppe à l'affectation indéterminée (règle 2).
+lisnard,L-ens,enseignants_revalorisation,+20 %,"Le texte cite 5,8 (version modulée) et jusqu'à 11,1, puis 5,1 et 7,3 ; Philippe, même mesure, retient 5,1 et 7,3 et écarte 11,1 : règle 6."
+lisnard,L-transm,transmission_entreprise_exoneration,exonération totale,"Repère : 2,6 à 7,9 (Institut Montaigne 2022). La ligne de Le Pen (RN24-09) est comptée au chiffre de la candidate, sans repère : règle 6."
+lisnard,L-IS,is_taux_baisse,"taux de 20 %, part locale de 0 à 5 points","Type à une ligne : 11 Md€ pour 8,3 points (PLF 2018). Distinct du barème progressif (Le Pen, Mélenchon)."
+lisnard,L-prisons,places_prison,20 000 places,"129,33 € par jour."
+lisnard,L-procureurs,postes_publics_creation,2 225 postes (procureurs seuls),59 700 € par poste.
+lisnard,L-succ,droits_succession_baisse,ligne directe,"Même calcul que chez Zemmour (8,53)."
+lisnard,L-CSGded,,,Coût non trouvé (règle 2).
+lisnard,L-IFI,ifi_suppression,,Même repère que chez Zemmour (recettes de 2025).
+lisnard,L-DMTO,dmto_suppression,,"Type à une ligne (donnée officielle : 15,7 Md€)."
+lisnard,L-planchers,peines_planchers,,"0,189."
+lisnard,L-fonct,postes_publics_suppression,400 000 à 450 000 postes,59 700 € par poste.
+lisnard,L-capi,retraites_capitalisation_comptes_individuels,"3 points de cotisation, un point de PIB par an",Cotisations existantes déplacées : dégrade le solde.
+villepin,V-niches,niches_fiscales_sociales_reduction,"175 Md€ en cinquième année, un tiers au déficit","Créditée au montant du candidat, bornée par le total des niches (88,3 et 88,5 Md€) ; chez Mélenchon (R-niches), non créditée : règle 6. Hésitation : extinction totale ici, tri sans liste chez Mélenchon."
+villepin,V-ISF,isf_retabli,barème proche de celui de 2016,Même repère que chez Tondelier.
+villepin,V-succ,successions_reforme_hausse,"exonération jusqu'à 1 M€, 50 à 60 % au-delà","Rendement non chiffré, recette reversée ; la fourchette du CAE (9 à 19) utilisée chez Mélenchon et Glucksmann n'est pas citée ici : règle 6."
+villepin,V-decarb,,,Enveloppe annoncée (règle 2). La part « adaptation » serait voisine de adaptation_climat_enveloppe.
+villepin,V-violences,plan_violences_sexistes_sexuelles,3 Md€ par an,Couvre aussi les violences faites aux enfants.
+villepin,V-capi,retraites_capitalisation_comptes_individuels,15 Md€ par an,Argent public versé sur des comptes individuels.
+villepin,V-rech,recherche_budget_hausse,5 Md€ par an,Enveloppe ; rapprochée de la ligne RN25-16 de Le Pen ; aucun chiffre de comparaison. Autre choix : vide.
+villepin,V-agri,,,Enveloppe annoncée (règle 2).
+villepin,V-scol,enseignants_revalorisation,+10 %,"3,3 (Institut Montaigne 2022), comme chez Tondelier."
+villepin,V-prod,impots_production_baisse,périmètre non précisé,"Chiffrée sur le périmètre CFE et C3S, 9,1 à 10,1 (Institut Montaigne 2022), alors que la C3S seule est chiffrée 5,364 à 5,466 ailleurs et que Le Pen annonce 8,1 pour la CFE : règle 6."
+villepin,V-APD,aide_publique_developpement_hausse,"0,7 % du PIB",Même repère que chez Tondelier.
+villepin,V-leasing,leasing_social_voitures_electriques,1 million de véhicules sur le quinquennat,Même traitement que chez Glucksmann. Distinct du parc public de Tondelier et de Mélenchon (règle 4).
+villepin,V-bascule,bascule_cotisations_csg,200 Md€ sur dix ans,"Type à une ligne (calcul à l'autre bout avec la valeur du point de CSG, voir csg_hausse_taux)."
+villepin,V-fonds,,,Opération financière (règle 2).
+villepin,V-fonc,,,Enveloppe annoncée (règle 2).
+villepin,V-IA,plan_ia_public,1 Md€ de dotation initiale,"Hésitation : dotation européenne ponctuelle, rapprochée du plan IA d'Attal. Autre choix : vide."
+villepin,V-prev,prevention_sante_hausse,+50 %,Type à une ligne (DREES).
+villepin,V-heberg,hebergement_places_creation,30 000 places,"Coût par place et par jour (22,10 à 41,80 €)."
+villepin,V-epide,epide_places,5 000 places,Type à une ligne (Cour des comptes).
+zemmour,L1,postes_publics_suppression,800 000 postes,59 700 € par poste.
+zemmour,L7,politique_ville_baisse,fin,"Même repère que chez Le Pen, qui s'en sert comme borne haute pour une réforme. Hésitation (règle 4) : fin contre réforme."
+zemmour,L8,anah_suppression,,Type à une ligne (budget de l'Anah). Le remplacement de MaPrimeRénov' chez Le Pen (RN25-07) est un autre objet.
+zemmour,L9,ademe_suppression,,Type à une ligne.
+zemmour,L14,aide_publique_developpement_baisse,suppression,"Repère : crédits de la mission, 3,17 Md€."
+zemmour,L16,etudiants_etrangers_droits_inscription,droits non publiés,"Même traitement que chez Le Pen (plafond de 3,7, Campus France). Le lot F9 de Retailleau chiffre le même poste par l'OID : règle 6."
+zemmour,L17,ame_suppression,,Type à une ligne. Suppression sans remplacement : distincte du remplacement par une aide d'urgence (règle 4).
+zemmour,L21,audiovisuel_public_privatisation,,"Même repère que chez Le Pen (3,82 ; 2)."
+zemmour,L3,prestations_preference_nationale,"RSA, APL, allocations familiales","Aucun chiffre ici ; chez Le Pen (RN24-25) le texte cite 3,8 (Institut Montaigne), et le repère de Lisnard (A6) cite 6,7 pour le retrait de toutes les aides aux étrangers extra-européens : règle 6."
+zemmour,L4,,,"Calcul du programme, sans repère de tiers. texte_repere non vide mais sans chiffre de comparaison propre à la mesure : non rattachée (lecture littérale de la règle 1 b : type à une ligne)."
+zemmour,L6,renouvelables_soutien_public_fin,,"Type à une ligne (CRE : 10,67 Md€)."
+zemmour,L15,contribution_ue_baisse,retour au niveau de 2014-2020,"Repère : environ 31 Md€ en 2027 contre 20,1 ; les lignes de Le Pen sur la contribution n'ont aucun chiffre : règle 6."
+zemmour,L2,,,texte_repere non vide mais sans chiffre de comparaison propre à la mesure : non rattachée (lecture littérale de la règle 1 b : type à une ligne).
+zemmour,L5,fraude_prestations_aides_lutte,,"Seule ligne du type à citer le HCFiPS (0,68 Md€) : règle 6. Contient aussi le retrait des aides aux délinquants (voir RN26-08 chez Le Pen)."
+zemmour,L10,,,"Le coût total de France Travail est une assiette, pas un chiffrage. texte_repere non vide mais sans chiffre de comparaison propre à la mesure : non rattachée (lecture littérale de la règle 1 b : type à une ligne)."
+zemmour,L11,ars_suppression,,"Type à une ligne (0,809)."
+zemmour,L12,agences_operateurs_suppression,liste ouverte,Hésitation : liste ouverte de structures. Autre choix : vide.
+zemmour,L13,cese_ceser_suppression,,"Type à une ligne (donnée officielle). Le CESE et les Ceser figurent aussi dans la ligne RN25-38 de Le Pen, non confrontée."
+zemmour,L18,visas_hausse_droits,,Même traitement que le timbre de Le Pen (RN24-39) ; aucun chiffre.
+zemmour,L19,,,"Le lot F9 de Retailleau contient un poste voisin chiffré par l'OID (hébergement, 0,19). texte_repere non vide mais sans chiffre de comparaison propre à la mesure : non rattachée (lecture littérale de la règle 1 b : type à une ligne)."
+zemmour,L20,,,texte_repere non vide mais sans chiffre de comparaison propre à la mesure : non rattachée (lecture littérale de la règle 1 b : type à une ligne).
+zemmour,L22,subventions_associations_baisse,associations « politisées »,Non créditée ; voir F5-4 (Retailleau).
+zemmour,L23,aides_presse_baisse,suppression,"Donnée officielle : 0,178 (PLF 2027). La ligne de Le Pen (RN25-28) est dite sans repère : règle 6."
+zemmour,L24,subventions_syndicats_suppression,,Type à une ligne (donnée officielle).
+zemmour,Z-CSG,csg_salaires_baisse,suppression pour tous les actifs,"Base : 107,1 Md€ de CSG d'activité (DREES 2024), commune à Attal et Glucksmann."
+zemmour,Z-succ,droits_succession_baisse,ligne directe,"Même calcul que chez Lisnard (8,53)."
+zemmour,Z-carb,accise_carburants_baisse,40 centimes par litre,"Calcul sur 47,5 Md de litres ; la ligne de Le Pen (RN24-50) est comptée au chiffre de la candidate, sans ce calcul : règle 6."
+zemmour,Z-IFI,ifi_suppression,,Recettes de 2025.
+zemmour,Z-prisons,places_prison,100 000 places,"129,33 € par jour."
+zemmour,Z-total,,,Total non détaillé (règle 2).
+zemmour,Z-prod,impots_production_baisse,non publié,"Ligne floue, non chiffrée."
+zemmour,Z-chomage,assurance_chomage_duree_maximale,12 mois,"Lot de quatre paramètres ; contient aussi la fin de l'indemnisation après une rupture conventionnelle (9,4 Md€, voir assurance_chomage_ruptures_conventionnelles)."
+zemmour,Z-retraites,retraites_age_legal_recul,"64 ans, puis 65 ans à partir de 2032","Non chiffrée, alors que Philippe est confronté à un repère pour 65 ans : règle 6. Contient aussi un passage à la capitalisation (voir retraites_capitalisation_comptes_individuels)."
+zemmour,Z-planchers,peines_planchers,,"0,189."
+le-pen,RN24-01,,,"Levier nommé, montant de la candidate. Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN24-02,,,"Sans paramètre. Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN24-03,postes_publics_suppression,nombre de postes non publié,"Baisse d'effectifs des collectivités créditée comme une enveloppe, sans le coût de 59 700 € par poste appliqué aux autres candidats : règle 6. Autre choix : vide."
+le-pen,RN24-05,doublons_etat_collectivites,,Rapprochée de F3-5 (Retailleau) ; aucun chiffre. Autre choix : vide.
+le-pen,RN24-06,subventions_associations_baisse,collectivités,Non créditée ; chez Retailleau la ligne voisine (F5-4) s'appuie sur un scénario IGF-IGÉSR : règle 6.
+le-pen,RN24-07,,,Transfert entre administrations publiques.
+le-pen,RN24-08,,,Transfert entre administrations publiques.
+le-pen,RN24-09,transmission_entreprise_exoneration,exonération contre détention de 10 ans,"Coût de la candidate (1,75), sans repère, alors que Lisnard (L-transm) est borné par 2,6 à 7,9 (Institut Montaigne 2022) : règle 6."
+le-pen,RN24-10,impots_production_baisse,"CFE (8,1 Md€ annoncés)","Coût de la candidate, sans repère ; le périmètre CFE et C3S est chiffré 9,1 à 10,1 chez Villepin (V-prod) : règle 6. Autre choix : type propre à la CFE."
+le-pen,RN24-11,cvae_suppression,,Même vérification que chez Retailleau : coût nul en 2032.
+le-pen,RN24-12,c3s_suppression,,"Même repère que chez Retailleau (5,364 à 5,466)."
+le-pen,RN24-13,,,Mécanisme non décrit (règle 2).
+le-pen,RN24-14,retour_is_mecanique,,Même test que chez Retailleau (F8-4).
+le-pen,RN24-15,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN24-16,adaptation_climat_enveloppe,"0,1 Md€ par an","Hausse du Fonds vert comptée au chiffre de la candidate ; les crédits actuels du Fonds vert (1,086) sont cités chez Philippe (A4). Hésitation ; autre choix : vide."
+le-pen,RN24-17,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN24-18,tva_prelevement_source,,"Type à une ligne (Cour des comptes, DGFiP)."
+le-pen,RN24-19,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN24-20,is_multinationales_chiffre_affaires,,"Hésitation : rapprochée de la taxe universelle sur les multinationales de Mélenchon (R-multi) ; le texte renvoie, pour le traitement, à sa ligne R-is. Autre choix : is_bareme_progressif ou vide."
+le-pen,RN24-21,prestations_condition_5_ans_travail,5 ans d'emploi en équivalent temps plein,"Type à une ligne : repère propre (2,6 ; 0,6 à 3,0, Institut Montaigne 2024). Distinct de la condition de résidence (2,1 ; 1,6 à 2,7), qui lui a servi de repère jusqu'au 04/12/2026 (règle 4)."
+le-pen,RN24-22,ame_remplacement_aide_urgence,,"1,1 retenu, 0,7 à l'autre bout ; chez Lisnard, 0,7 : règle 6."
+le-pen,RN24-23,asile_reforme,,"Le texte cite 1,2 (Institut Montaigne) pour mémoire ; rien chez Retailleau (F9-asile) : règle 6."
+le-pen,RN24-24,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN24-25,prestations_preference_nationale,prestations familiales,"3,8 (2,6 à 3,9, Institut Montaigne) cité pour mémoire ; aucun chiffre chez Zemmour (L3) : règle 6."
+le-pen,RN24-26,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN24-27,etudiants_etrangers_droits_inscription,droits non publiés,Même traitement que chez Zemmour. Voir F9 (Retailleau) : règle 6.
+le-pen,RN24-28,,,"Effet indirect, pas une mesure."
+le-pen,RN24-29,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN24-30,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN24-31,csg_capital_taux,"-1,4 point","Mesure inverse (baisse de prélèvement) de la hausse de 1,4 point dont le rendement est donné chez Tondelier (2,7 à 2,8 Md€) ; ici 1,5 annoncé, sans repère : règle 6."
+le-pen,RN24-32,,,Effet de comportement.
+le-pen,RN24-33,,,Effet indirect sur la charge de la dette.
+le-pen,RN24-34,,,Sans paramètre (règle 2).
+le-pen,RN24-35,,,Sans paramètre (règle 2). Voisine de fraude_fiscale_lutte.
+le-pen,RN24-36,,,Sans paramètre (règle 2).
+le-pen,RN24-37,,,Sans taux ni assiette (règle 2).
+le-pen,RN24-38,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN24-39,visas_hausse_droits,timbre sur les visas touristiques,Même traitement que chez Zemmour (L18) ; aucun chiffre.
+le-pen,RN24-40,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN24-41,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN24-42,,,"Sans taux ni assiette (règle 2). Voisine de taxe_services_numeriques_hausse, autre objet."
+le-pen,RN24-43,impot_fortune_financiere,,"Type à une ligne ; son repère est celui de isf_retabli (4,5), pris comme borne haute. Impôt de remplacement à l'assiette différente : type distinct (règle 4)."
+le-pen,RN24-44,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN24-45,taxe_rachats_actions,taux non publié,Même traitement que chez Mélenchon (R-rachats) ; aucun chiffre.
+le-pen,RN24-46,,,"Taxe ponctuelle sur les superdividendes, sans paramètre. Autre choix : taxe_superprofits."
+le-pen,RN24-47,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN24-48,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN24-49,tva_energie_baisse,"5,5 % sur toutes les énergies","Type à une ligne (12 à 17, Terra Nova ; 16,8, Bercy)."
+le-pen,RN24-50,accise_carburants_baisse,niveau de 2017,"Chiffre de la candidate (3,9), sans le calcul par litre fait chez Zemmour (Z-carb) : règle 6."
+le-pen,RN25-01,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN25-02,ir_exoneration_jeunes_actifs,jusqu'à 30 ans et 4 SMIC,"Type à une ligne (borne haute de 3,7, Institut Montaigne 2024)."
+le-pen,RN25-03,droits_succession_baisse,immobilier exonéré jusqu'à 300 000 €,"Coût de la candidate, sans le calcul sur les droits de 2025 fait chez Lisnard et Zemmour : règle 6. Hésitation : périmètre très différent ; autre choix : vide."
+le-pen,RN25-04,donations_abattements_extension,100 000 € tous les dix ans,"Type à une ligne (1,0 ; 1,13, Institut Montaigne 2024)."
+le-pen,RN25-05,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN25-06,pret_jeunes_menages_subvention,,Type à une ligne (Institut Montaigne).
+le-pen,RN25-07,,,"Remplacement de MaPrimeRénov' par un dispositif sans paramètre : objet distinct de la suppression de l'Anah (Zemmour L8, règle 4) ; le gain annoncé pour 2027 (5,1) n'est pas rapproché du budget d'aides de l'Anah cité chez Zemmour (4,01)."
+le-pen,RN25-08,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN25-09,,,"Effet mécanique non crédité, pas une mesure."
+le-pen,RN25-10,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN25-11,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN25-12,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN25-13,cvec_suppression,,"Même repère que chez Tondelier et Mélenchon (0,170 ; 0,179)."
+le-pen,RN25-14,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN25-15,,,Transfert entre administrations publiques.
+le-pen,RN25-16,recherche_budget_hausse,9 Md€ en 2031,Enveloppe ; rapprochée de V-rech (Villepin) ; aucun chiffre. Autre choix : vide.
+le-pen,RN25-17,,,"Enveloppe. Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN25-18,permis_conduire_gratuit_jeunes,700 000 jeunes,Type à une ligne (coût du permis : 1 335 à 1 800 €).
+le-pen,RN25-19,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN25-20,places_prison,30 000 places,"129,33 € par jour."
+le-pen,RN25-21,assurance_chomage_ruptures_conventionnelles,une rupture tous les 10 ans,"Dite sans repère, alors que les textes de Retailleau (F8-1b) et de Zemmour citent 9,4 Md€ d'allocations après rupture conventionnelle (Unédic) : règle 6."
+le-pen,RN25-22,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN25-23,,,"Vente d'actifs, sans effet sur le solde."
+le-pen,RN25-24,,,Enveloppe (règle 2).
+le-pen,RN25-25,aide_publique_developpement_baisse,"rationalisation (2,1 Md€)","Borne haute : crédits de la mission (3,17), repère de Zemmour ; la ligne couvre aussi l'action extérieure de l'État."
+le-pen,RN25-26,subventions_associations_baisse,État,Non créditée ; voir F5-4 (Retailleau) : règle 6.
+le-pen,RN25-27,audiovisuel_public_privatisation,hors franceinfo et Arte,Même repère que chez Zemmour.
+le-pen,RN25-28,aides_presse_baisse,hors avantage postal,"Dite sans repère, alors que la donnée officielle (0,178, PLF 2027) est utilisée chez Zemmour (L23) : règle 6."
+le-pen,RN25-29,politique_ville_baisse,réforme,"Repère de Zemmour (0,751 à 1,707) pris comme borne haute."
+le-pen,RN25-30,apprentissage_aides_recentrage,,"Type à une ligne (CAE : 0,6)."
+le-pen,RN25-31,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN25-32,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN25-33,,,Sans effet sur le solde.
+le-pen,RN25-34,,,Sans paramètre (règle 2).
+le-pen,RN25-35,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN25-36,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN25-37,agences_operateurs_suppression,,Aucune agence nommée ; non confrontée au repère du gouvernement (2 à 3 Md€) utilisé chez Retailleau (F3-3a) : règle 6.
+le-pen,RN25-38,,,"Propre à ce programme, sans chiffre de comparaison (règle 2). Contient le CESE et les Ceser (voir cese_ceser_suppression, Zemmour L13)."
+le-pen,RN25-39,certificats_economies_energie_reforme,rebudgétisation,"Voir R-CEE (Retailleau) : traitements opposés (8 Md€ de gain annoncés ici, 0 chez Retailleau). Hésitation ; autre choix : vide."
+le-pen,RN25-40,,,Tarif hors administrations publiques.
+le-pen,RN25-41,,,"Même cas que les CEE, propre au programme."
+le-pen,RN25-42,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN25-43,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN25-44,quotient_familial_part_deuxieme_enfant,,"Type à une ligne (3,4, Institut Montaigne 2024)."
+le-pen,RN25-45,aah_hausse,au-dessus du seuil de pauvreté,"Coût de la candidate (0,95) ; l'autre bout reprend le calcul de Tondelier (4,19)."
+le-pen,RN25-46,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN25-47,remboursement_100_pct_assurance_maladie,soins dentaires,"Hésitation : périmètre partiel du « 100 % Sécu » de Mélenchon, chiffré par le HCAAM ; ici coût de la candidate, sans repère. Autre choix : vide."
+le-pen,RN25-48,retraites_depart_selon_age_premier_emploi,,Ligne remplacée par LP-62.
+le-pen,RN25-49,postes_publics_suppression,10 % des postes administratifs hospitaliers,"Créditée au chiffre de la candidate, sans nombre de postes ni coût de 59 700 € par poste : règle 6. Autre choix : vide."
+le-pen,RN25-50,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN25-51,securite_sociale_couts_gestion,,Même traitement que F11 (Retailleau) ; aucun repère.
+le-pen,RN26-01,,,Sans liste (règle 2).
+le-pen,RN26-02,,,Liste ouverte (règle 2).
+le-pen,RN26-03,,,Sans paramètre (règle 2).
+le-pen,RN26-04,,,Sans paramètre (règle 2). Voisine de fraude_prestations_aides_lutte (dépenses indues).
+le-pen,RN26-05,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN26-06,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN26-07,securite_sociale_couts_gestion,,"Hésitation : modernisation de la gestion, sans paramètre. Autre choix : vide."
+le-pen,RN26-08,,,"Propre à ce programme, sans chiffre de comparaison (règle 2). Voisine du retrait des aides aux délinquants de Zemmour (L5)."
+le-pen,RN26-09,travail_dissimule_recouvrement,,Sans paramètre ; non confrontée au repère Urssaf utilisé chez Retailleau (F10-2) : règle 6.
+le-pen,RN26-10,,,Mesures non décrites (règle 2).
+le-pen,RN26-11,,,Sans paramètre (règle 2).
+le-pen,RN26-12,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN26-13,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN26-14,fraude_prestations_aides_lutte,carte Vitale biométrique,Sans base ni taux.
+le-pen,RN26-15,fraude_prestations_aides_lutte,cartes Vitale inactives,Sans base ni taux.
+le-pen,RN26-16,,,Sans paramètre (règle 2).
+le-pen,RN26-17,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,RN26-18,,,"Ligne remplacée par LP-decote et LP-160, elles-mêmes sans repère."
+le-pen,RN26-19,,,Barème non publié (règle 2).
+le-pen,RN26-20,contribution_ue_baisse,pondération climatique,Aucun chiffre ; voir L15 (Zemmour) : règle 6.
+le-pen,RN26-21,contribution_ue_baisse,"13,12 Md€ en 2031","Aucun chiffre de comparaison, alors que Zemmour (L15) est borné par la contribution de 2027 (environ 31 Md€ contre 20,1) : règle 6."
+le-pen,RN26-22,,,Sans paramètre (règle 2).
+le-pen,RN26-23,,,Part des droits de douane : autre levier que la contribution. Autre choix : contribution_ue_baisse.
+le-pen,RN26-24,,,Total non détaillé (règle 2).
+le-pen,LP-62,retraites_depart_selon_age_premier_emploi,"60 à 62 ans, 40 à 42 annuités","Coût annoncé (18,6) ; repère voisin : 31,5 à 34,7 (Institut Montaigne 2024), présenté comme le chiffrage d'un « retour à 62 ans », alors que le retour à 62 ans de Tondelier et de Glucksmann est chiffré 8,2 : deux chiffres pour un même intitulé (règle 6). Distinct de l'abrogation simple (règle 4)."
+le-pen,LP-decote,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,LP-160,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+le-pen,LP-capi,retraites_capitalisation_comptes_individuels,12 Md€ par an,Prélèvements existants réaffectés : dégrade le solde.
+le-pen,LP-IS,is_bareme_progressif,cinq tranches,"Coût annoncé des tranches basses (6,2), compensation non créditée ; rapproché du barème progressif de Mélenchon (R-is), de nature inverse. Autre choix : is_taux_baisse."
+melenchon,R-isf,isf_renforce,,"Type à une ligne : fourchette de 3,5 à 17 pour un barème renforcé ; le repère de isf_retabli (4,5) y est cité. Rétablir et renforcer : types distincts (règle 4)."
+melenchon,R-flat,pfu_suppression,,"Type à une ligne (3,2 ; jusqu'à 9)."
+melenchon,R-zucman,taxe_zucman,,"Mêmes repères (18,26 ; 20) ; montant du candidat (15) gardé."
+melenchon,R-succ,successions_reforme_hausse,,"Fourchette du CAE (9 à 19) et 9 (Institut Montaigne 2024), comme chez Glucksmann."
+melenchon,R-ttf,taxe_transactions_financieres_hausse,taux non publié,"Aucun repère retenu, alors que Tondelier est chiffrée en proportion du taux : règle 6."
+melenchon,D-indice,point_indice,+10 %,"2 Md€ par point (Institut Montaigne) et 2,4 (Bercy)."
+melenchon,D-autonomie,garantie_autonomie,"1 337 € par mois, jeunes","Repère : 12,3 Md€ (Institut Montaigne 2024, seuil de 1 063 €) ; voir T-autonomie : règle 6."
+melenchon,D-retraites,retraites_abrogation_reforme_2023,62 ans,"8,2 comme chez Tondelier et Glucksmann, mais autre bout à 10,3 (objectif du gouvernement, iFRAP) au lieu de 14,1 : règle 6."
+melenchon,D-ens,postes_publics_creation,10 000 postes,59 700 € par poste.
+melenchon,D-univ,universite_places_creation,250 000 places,Type à une ligne (13 300 € par étudiant).
+melenchon,R-niches,niches_fiscales_sociales_reduction,sans liste,Non créditée ; voir V-niches (Villepin).
+melenchon,R-gafam,taxe_services_numeriques_hausse,taux de 3 à 15 %,"Mêmes bases que chez Tondelier ; 0,882 ici, 881 M€ chez Tondelier."
+melenchon,R-cvae,cvae_retablie,"grandes entreprises, barème non publié","Hésitation : nouvel impôt progressif et non simple rétablissement ; non créditée, alors que Tondelier est créditée de 4,02. Autre choix : vide."
+melenchon,R-is,is_bareme_progressif,barème non publié,Non créditée.
+melenchon,R-multi,is_multinationales_chiffre_affaires,,Non créditée ; rapprochée de RN24-20 (hésitation).
+melenchon,R-superprofits,taxe_superprofits,seuil non publié,Non créditée ; voir M3 (Tondelier).
+melenchon,R-rachats,taxe_rachats_actions,taux non publié,"Non créditée, comme chez Le Pen."
+melenchon,R-crypto,,,texte_repere non vide mais sans chiffre de comparaison propre à la mesure : non rattachée (lecture littérale de la règle 1 b : type à une ligne).
+melenchon,R-fraude,fraude_fiscale_lutte,,Non créditée.
+melenchon,D-prest,prestations_pensions_revalorisation,+10 %,"Type à une ligne (calcul sur 400 Md€ de pensions). Contient les APL à +10 %, chiffrées 1,5 chez Tondelier (apl_hausse), sans que ce repère soit cité ici."
+melenchon,D-cantine,gratuite_education_cantine,cantine,"3,86 dans le chiffrage de 2022 de l'Institut Montaigne (total 7,17) ; la ligne D-gratuite part du chiffrage de 2024 (total 11,8) et en retire la cantine de 2022 : deux millésimes pour une même mesure (règle 6)."
+melenchon,D-chomage,assurance_chomage_abrogation_reformes,,"Même repère que chez Tondelier (6,46 à 6,76)."
+melenchon,D-urgence,hebergement_places_creation,nombre de places non publié,"Hésitation : coût du candidat, sans le coût par place utilisé chez Villepin (règle 6). Autre choix : vide."
+melenchon,D-hopital,postes_publics_creation,au moins 10 000 soignants,"Hésitation : enveloppe pour l'hôpital comptée au chiffre du candidat, sans le coût de 59 700 € par poste appliqué à ses autres créations de postes (règle 6). Autre choix : vide."
+melenchon,D-vss,plan_violences_sexistes_sexuelles,,Coût du candidat.
+melenchon,D-enfants,,,Coût du candidat. L'enveloppe de Villepin (V-violences) couvre aussi les enfants ; autre choix : plan_violences_sexistes_sexuelles.
+melenchon,D-indexation,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+melenchon,D-climat,,,Enveloppe de plans d'investissement propre au programme (règle 2).
+melenchon,T-SMIC à 1 700,smic_hausse,"1 700 € net (+13,19 %)","Proportion sur 15,5 Md€, plus une part publique résiduelle ; voir G-SMIC : règle 6."
+melenchon,T-Retraite à 6,retraites_60_ans_40_annuites,"60 ans, 40 annuités","Type à une ligne (Institut Montaigne 2024 : 49, moins 8,2). Lot : contient aussi le minimum vieillesse au seuil de pauvreté (voir aspa_seuil_pauvrete)."
+melenchon,T-« 100 % Sécu,remboursement_100_pct_assurance_maladie,tous les soins prescrits,"HCAAM : 18,8 ; 22,5."
+melenchon,M-ajust,,,"Résultat annoncé, pas une mesure."
+melenchon,M-renov,renovation_energetique_logements,700 000 rénovations par an,Même calcul que chez Tondelier.
+melenchon,M-chauffage,chauffage_remplacement_aides,750 000 par an,Même calcul que chez Tondelier.
+melenchon,M-location,parc_public_location_voitures_electriques,"1,4 million de véhicules","350 M€ par million de véhicules, comme chez Tondelier."
+melenchon,M-exo2smic,exonerations_cotisations_plafond_smic,au-delà de 2 SMIC,Même repère que chez Tondelier.
+melenchon,M-indexation,point_indice,indexation sur l'inflation,Voir T-indice (Tondelier).
+melenchon,M-garantie,garantie_autonomie,"1 337 € par mois, chaque personne","Extension de D-autonomie ; repère propre (26 Md€, OFCE). Autre choix : type à part."
+melenchon,M-franchises,franchises_medicales_suppression,franchises et participations forfaitaires,"2,5 (Cour des comptes), compté 0 pour éviter un double compte avec le « 100 % Sécu »."
+melenchon,M-carence,carence_suppression_indemnisation_100,,"Type à une ligne ; même source (IGF-IGAS) que carence_fonction_publique_trois_jours, mesure inverse (règle 4)."
+melenchon,D-classes,classes_effectifs_reduits,"19 élèves, premier et second degrés",Même méthode que chez Tondelier et Attal.
+melenchon,D-gratuite,gratuite_education_cantine,hors cantine,Voir D-cantine : règle 6.
+melenchon,D-creches,creches_places_creation,500 000 places,Type à une ligne (Institut Montaigne 2022).
+melenchon,M-creches-privees,creches_privees_aides_suppression,,"Type à une ligne (Cnaf : 0,52)."
+melenchon,M-r80-aah,aah_hausse,1 700 € net (SMIC du candidat),Même base que chez Tondelier.
+melenchon,M-r80-conge,conge_second_parent_allongement,20 semaines par parent,Même base que chez Tondelier ; couvre aussi les mères.
+melenchon,M-r80-af14,allocations_familiales_majoration_14_ans,,"Même repère que chez Tondelier (1,2)."
+melenchon,M-r80-aesh,aesh_titularisation,"catégorie B, temps plein","Même repère que chez Tondelier (4,0 ; 4,4)."
+melenchon,M-r80-cvec,cvec_suppression,,"Même repère (0,170 ; 0,179)."
+melenchon,M-r80-pjj,postes_publics_creation,10 000 postes,59 700 € par poste.
+melenchon,M-r80-juges,postes_publics_creation,470 postes,Compté 0 (double compte possible) ; 59 700 € par poste à l'autre bout.
+melenchon,M-r80-psy,postes_publics_creation,2 500 postes,Compté 0 (double compte possible) ; 59 700 € par poste à l'autre bout.
+melenchon,M-mer,,,"Propre à ce programme, sans chiffre de comparaison (règle 2)."
+melenchon,M-culture,culture_depense_1_pct_pib,1 % du PIB,Type à une ligne (calcul sur données Insee).
+melenchon,M-racisme,,,Enveloppe (règle 2).
+glucksmann,G-invest,,,Enveloppe (règle 2).
+glucksmann,G-cepic,contribution_exceptionnelle_patrimoine,"5 % au-delà de 100 M€, une seule année",Type à une ligne ; repère dérivé de l'assiette de taxe_zucman.
+glucksmann,G-succ,successions_reforme_hausse,successions de plus de 2 M€,"Lot (successions, pacte Dutreil dégressif, plus-values latentes) ; fourchette du CAE (9 à 19), comme chez Mélenchon."
+glucksmann,G-secu,,,Investissement ponctuel (règle 2).
+glucksmann,G-SMIC,smic_hausse,"2 040,65 € brut (+7,55 %)","Proportion sur 19,2 Md€, masse salariale publique comprise, alors que Tondelier et Mélenchon partent de 15,5 : règle 6."
+glucksmann,G-cheque,cheque_energie_exceptionnel,"500 € x 6 millions, 200 € x 10 millions",Type à une ligne (calcul sur les paramètres du candidat). Autre choix : vide.
+glucksmann,G-zucman,taxe_zucman,,"Même repère (20 ; 18,26)."
+glucksmann,G-leasing,leasing_social_voitures_electriques,1 million de véhicules en cinq ans,Même traitement que chez Villepin.
+glucksmann,G-62,retraites_abrogation_reforme_2023,62 ans,"Même repère que chez Tondelier (8,2 ; 14,1)."
+glucksmann,G-ens,enseignants_revalorisation,"au moins +10 %, jusqu'à +25 %","Chiffre du candidat (6), non confronté."
+glucksmann,G-service,service_national_civique_obligatoire,"10 mois, tous les jeunes","Même repère que chez Philippe et Attal (3,5 à 5), pris comme plancher."
+glucksmann,G-CSG,csg_salaires_baisse,jusqu'à 4 000 € net par mois,"Même base que chez Attal et Zemmour (107,1)."
+attal,A-postes,postes_publics_suppression,100 000 postes,"Chiffre du candidat gardé (0,75 par an), alors que le repère commun donne 5,97 : seule ligne du type où le coût par poste ne remplace pas l'annonce (règle 6)."
+attal,A-chomage,assurance_chomage_reforme_2024,,"Repère : 3,6 (ministère du Travail) et 4 à 5,4 (Unédic) ; chez Retailleau, Unédic seul : règle 6."
+attal,A-total,,,Total de douze lignes sans levier (règle 2). texte_repere non vide mais sans chiffre de comparaison propre à la mesure : non rattachée (lecture littérale de la règle 1 b : type à une ligne).
+attal,A-brut,csg_salaires_baisse,jusqu'à 3 000 € bruts,Même base que chez Zemmour et Glucksmann.
+attal,A-ia,plan_ia_public,100 Md€ sur dix ans,Enveloppe ; rapprochée de V-IA (hésitation) ; le lot R-hors de Retailleau contient aussi un plan IA. Autre choix : vide.
+attal,A-gel,annee_blanche_gel,prestations sociales,"Repère : 7,1 (année blanche de 2026, périmètre plus large)."
+attal,A-magistrats,postes_publics_creation,3 000 postes,59 700 € par poste.
+attal,A-naissance,per_dotation_etat,1 000 € par naissance,"Coût du candidat (660 M€), sans calcul de l'auteur, alors que la mesure voisine de Philippe est calculée ; les naissances de 2025 utilisées chez Tondelier (643 905) n'y sont pas rapprochées : règle 6."
+attal,A-classes,classes_effectifs_reduits,moins de 20 élèves en primaire,Même méthode que chez Tondelier et Mélenchon.
+attal,A-profs,enseignants_revalorisation,+200 à +500 € nets par mois,"Chiffre de l'entourage (2,5), non confronté ; voir R-profs (Retailleau) : règle 6."
+attal,A-eau,,,Redéploiement de crédits (règle 2).
+attal,A-geo,,,Redéploiement de crédits (règle 2).
+attal,A-etat,annee_blanche_gel,État et opérateurs,"Hésitation : sans repère propre ; rapprochée de A-gel, dont le repère (7,1) couvre toute l'année blanche de 2026. Autre choix : vide."
+attal,A-pensions,pensions_alimentaires_defiscalisation,,Type à une ligne (121 M€).
+attal,A-civique,service_national_civique_obligatoire,1 mois avant 25 ans,Même repère que chez Philippe et Glucksmann.

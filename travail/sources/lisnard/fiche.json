@@ -1,0 +1,445 @@
+{
+ "candidat": "lisnard",
+ "nom": "David Lisnard",
+ "parti": "Nouvelle Énergie",
+ "etape": "5",
+ "methode": "METHODE_V6.md",
+ "date_programme": "FAQ mise à jour le 16/10/2026 (rubriques chiffrage) et jusqu'au 13/11/2026 ; axes 1 et 2 en partie anciens (Covid, plan de relance)",
+ "consulte_le": "2026-11-15",
+ "montants_annonces": [
+  {
+   "id": "A1",
+   "mesure": "Baisse de la dépense publique « en année pleine en fin de quinquennat »",
+   "montant": 200,
+   "unite": "Md€/an",
+   "source": "L10, L11",
+   "precision": "« documentés », non publiés ligne à ligne ; 300 « visés » ; 100 dans une publication du 23/04/2026"
+  },
+  {
+   "id": "A2",
+   "mesure": "Première année",
+   "montant": 80,
+   "unite": "Md€",
+   "source": "L11, L12",
+   "precision": "« selon la même clé de partage »"
+  },
+  {
+   "id": "A3",
+   "mesure": "Rendu aux actifs par la baisse des cotisations",
+   "montant": 120,
+   "unite": "Md€/an",
+   "source": "L11",
+   "precision": "enveloppe (60 %) ; « plus de 200 € nets par mois pour un salarié à 2 000 € nets », 250 € sur 2 500 €, « près de 400 € » selon les interventions"
+  },
+  {
+   "id": "A4",
+   "mesure": "Baisse des impôts de production, « à commencer par la C3S »",
+   "montant": 40,
+   "unite": "Md€/an",
+   "source": "L11",
+   "precision": "enveloppe (20 %)"
+  },
+  {
+   "id": "A5",
+   "mesure": "Désendettement « ou la modernisation de l'État »",
+   "montant": 40,
+   "unite": "Md€/an",
+   "source": "L11",
+   "precision": "enveloppe (20 %) ; la seconde formulation (Saint-Raphaël, 03/07/2026) finance des hausses de rémunération"
+  },
+  {
+   "id": "A6",
+   "mesure": "Cinq ans de résidence pour les allocations non contributives",
+   "montant": 8,
+   "unite": "Md€/an",
+   "source": "L10",
+   "precision": "seule économie rattachée à une mesure"
+  },
+  {
+   "id": "A7",
+   "mesure": "Suppression de l'AME remplacée par une aide d'urgence",
+   "montant": 0.7,
+   "unite": "Md€/an",
+   "source": "L4, L15 p. 9",
+   "precision": "« 600 à 900 M€ » selon le Livre noir, « réaffectés intégralement » aux déserts médicaux"
+  },
+  {
+   "id": "A8",
+   "mesure": "Suppression de la C3S et de la CVAE",
+   "montant": 11.5,
+   "unite": "Md€/an (coût)",
+   "source": "L2",
+   "precision": "texte de l'époque du plan de relance"
+  }
+ ],
+ "totaux": {
+  "economies": "200 Md€/an en fin de quinquennat (« documentés », non publiés) ; 300 visés ; 100 en avril 2026",
+  "premiere_annee": 80,
+  "usages": "120 cotisations (60 %) / 40 impôts de production (20 %) / 40 dette ou « modernisation de l'État » (20 %)",
+  "horizon": "année pleine en fin de quinquennat",
+  "croissance": "non publiée",
+  "cible": "aucune (« le niveau des prélèvements, et non le solde »)",
+  "regle": "« interdit d'utiliser les économies pour financer de nouvelles dépenses »"
+ },
+ "fact_check": {
+  "confrontes": [
+   {
+    "id": "A6",
+    "ligne": "Cinq ans de résidence pour les allocations non contributives",
+    "montant": 8.0,
+    "ecart_min": 5.3,
+    "ecart_max": 6.4,
+    "verdict": "surestimé",
+    "repere": "Institut Montaigne (2022), même mesure (5 ans, prestations non contributives) : 2,1 Md€ par an, fourchette 1,6 à 2,7. Même le retrait de toutes les aides non contributives aux étrangers extra-européens était chiffré à 6,7 Md€. Repère en euros 2022, non revalorisé (l'inflation ajouterait environ 0,3 au haut de fourchette). Second repère de 5,8 Md€ attribué à l'OID par le livret Retailleau : non trouvé dans le livret lu ni par recherche (15/11/2026).",
+    "sources": [
+     "Y1",
+     "Y2"
+    ],
+    "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne)",
+    "annee_comparaison": "2022"
+   },
+   {
+    "id": "A8",
+    "ligne": "Suppression de la C3S et de la CVAE (coût)",
+    "montant": 11.5,
+    "ecart_min": 0.0,
+    "ecart_max": 0.0,
+    "verdict": "favorable au solde",
+    "repere": "C3S : 5,36 à 5,47 Md€ (PLFSS 2027, annexe 3). La CVAE disparaît déjà au 1er janvier 2030 en droit actuel : coût réel en fin de mandat d'environ 5,4 Md€, donc coût annoncé surestimé, sans effet défavorable sur le solde. Texte daté (« s'ajouteraient à la baisse de 10 milliards déjà prévue »).",
+    "sources": [
+     "Y3",
+     "Y4"
+    ],
+    "origine_comparaison": "donnée officielle (PLFSS 2026 ; loi 2025-127)",
+    "annee_comparaison": "2025 et 2026"
+   },
+   {
+    "id": "A7",
+    "ligne": "AME remplacée par une aide d'urgence",
+    "montant": 0.7,
+    "ecart_min": 0.0,
+    "ecart_max": 0.0,
+    "verdict": "cohérent ; effet nul sur le solde (montant réaffecté)",
+    "repere": "Même mesure (AME remplacée par une aide d'urgence) : 0,7 Md€ (Institut Montaigne, 2024, S110), repère retenu dans la fiche Zemmour ; 0,4 Md€ (LR) et 1,3 Md€ (RN) : amendements d'élus, année non trouvée.",
+    "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne)",
+    "annee_comparaison": "2024"
+   }
+  ],
+  "non_verifiables": [
+   {
+    "id": "A1",
+    "ligne": "200 Md€ d'économies",
+    "montant": 200.0,
+    "raison": "non ventilés ; seule la condition de résidence (8 Md€) est rattachée à une mesure"
+   },
+   {
+    "id": "A2",
+    "ligne": "80 Md€ la première année",
+    "montant": 80.0,
+    "raison": "aucune ventilation"
+   }
+  ],
+  "enveloppes_non_confrontees": [
+   {
+    "id": "A3",
+    "montant": 120.0
+   },
+   {
+    "id": "A4",
+    "montant": 40.0
+   },
+   {
+    "id": "A5",
+    "montant": 40.0
+   }
+  ],
+  "controles": [
+   "200 Md€ « soit environ sept points de PIB » : 200 / ~2 900 Md€ de PIB 2026 = 6,9 points ; cohérent (calcul de l'auteur).",
+   "Écart de 350 Md€ avec les Pays-Bas « soit 12 points » : cohérent avec un PIB d'environ 2 900 Md€.",
+   "Agences : « 83 à 100 Md€ » de dépenses et suppression de « la moitié des 1 200 agences » ; la commission d'enquête du Sénat chiffrait à 540 M€ au plus les économies de fonctionnement, l'essentiel de ces dépenses finançant des missions qui ne disparaissent pas avec la structure (Y11).",
+   "« Cinq cent mille départs annuels » non remplacés : la DGAFP compte 144 000 départs à la retraite en 2025 ; 481 600 correspond à toutes les sorties de la fonction publique civile en 2024, fins de contrat comprises (Y8).",
+   "Minimum vieillesse à 1 000 €/mois (axe 2) : sous le niveau actuel de l'ASPA, 1 043,59 € au 01/01/2026 (Y9) ; texte daté."
+  ]
+ },
+ "mesures_sans_montant": [
+  "IS ramené à 20 % « avec une part de 0 à 5 % aux collectivités » (effet net incertain ; repère d'ordre de grandeur : la baisse de 33,3 à 25 % a coûté 11 Md€, Institut Montaigne)",
+  "droits de succession : taux marginal à 20 % (contre 45 %), abattements unifiés, 100 000 € des grands-parents aux petits-enfants",
+  "alignement de la CSG des actifs (9,2 %) sur les inactifs (6,6 %), dans l'enveloppe de 120 Md€ ou financé par la réduction des organismes",
+  "hausse du budget de la défense « incontournable », sans montant",
+  "20 000 places de prison (repère : 5,55 Md€ d'investissement pour le plan 15 000, Y7)",
+  "doublement des effectifs dans les juridictions correctionnelles (page Sécurité), « financés par la baisse des effectifs administratifs »",
+  "doubler les étudiants en médecine d'ici 2030 ; maisons de santé par canton ; meilleur remboursement en zones sous-dotées",
+  "versement automatique des prestations vérifiables (« le non-recours représente 30 à 50 % »)",
+  "exonération de cotisations Urssaf et de CFE pour toute entreprise nouvelle les douze premiers mois",
+  "heures supplémentaires majorées à 10 % « sans supplément de charges patronales » ; charges négatives pour l'embauche au RSA ; employeurs à domicile au SMIC",
+  "suppression de l'IFI remplacé par une fiscalité foncière ; exonération des plus-values en cas de reprise par les salariés ; fonds MDR",
+  "capitalisation (~40 % ou un tiers des retraites, 116 Md€), « amorcée par un investissement public temporaire » non chiffré ; socle de 1 000 ou 1 200 €",
+  "désindexation des pensions au-dessus d'environ 2 000 €, allocation unique plafonnée, dégressivité du chômage (économies non chiffrées, comprises dans les 200)",
+  "chèque éducation « neutre financièrement », plan d'infrastructures, accueil des enfants, déplafonnement du quotient familial"
+ ],
+ "incoherences": [
+  "Horizon : 200 Md€ « en année pleine en fin de quinquennat » (FAQ chiffrage) contre « 200 milliards d'euros d'économies par an » et dépense « sous 50 % du PIB en dix ans » (livre, cité par la FAQ).",
+  "Montant : 100 Md€ (publication du 23/04/2026), 200 « documentés », 300 « visés » ; « les 300 milliards visés ne sont pas encore établis ».",
+  "Les 40 derniers Md€ vont à la dette (FAQ) ou à « la modernisation de l'État », c'est-à-dire à des hausses de rémunération (Saint-Raphaël, 03/07/2026), alors que la règle interdit de financer des dépenses nouvelles.",
+  "Agences : 420 000, 440 000, 480 000 ou 500 000 agents ; 83 ou 100 Md€ de dépenses.",
+  "« Cinq cent mille départs annuels » : ordre de grandeur des sorties toutes causes, pas des départs à la retraite (144 000 en 2025).",
+  "Âge légal : 65 ans « impératif national urgent » (axe 2) contre « aucun âge chiffré » et refus de revenir sur la réforme de 2023 (FAQ retraites).",
+  "Capitalisation : un tiers (FAQ) ou environ 40 % (axe 2) ; socle de 1 200 € (FAQ) ou minimum vieillesse à 1 000 € (axe 2), sous l'ASPA actuelle.",
+  "C3S et CVAE : 11,5 Md€ « qui s'ajouteraient à la baisse de 10 milliards déjà prévue » (texte de 2020-2021) alors que la CVAE disparaît déjà en 2030.",
+  "Gain salarial : 250 € sur 2 500 €, « plus de 200 € sur 2 000 € », « près de 400 € » selon les interventions.",
+  "AME : « 700 millions d'euros d'économies » (page Immigration) contre « 600 à 900 M€ » réaffectés intégralement aux déserts médicaux (Livre noir) : l'économie ne réduit pas le déficit.",
+  "Prestations : versement automatique pour réduire le non-recours (Livre noir) et dépenses sociales présentées comme gisement d'économies (FAQ), sans chiffrage de l'un ni de l'autre.",
+  "Axe 1 daté : référence au Covid, dette de 3 417 Md€ à 120 % du PIB, dépense de 55,6 % du PIB en 2019."
+ ],
+ "notes": {
+  "exactitude": {
+   "lignes_confrontees": 2,
+   "montant_confronte": 19.5,
+   "couverture": 0.054,
+   "ecart_milieu": 5.85,
+   "taux_erreur_lignes": 0.3,
+   "seuil_atteint": false,
+   "note": 19.6,
+   "valeur_par_defaut": true,
+   "mention": "Pas assez de montants vérifiables pour juger. Valeur par défaut : on suppose que ce programme se trompe autant que la moyenne des programmes vérifiés (27,9 %). Ce n'est pas une mesure.",
+   "provisoire": "moyenne des taux vérifiés après l'étape 4 (Retailleau 21,56 ; Mélenchon 30,3 ; Ruffin 24,79 ; Knafo 34,9) ; recalcul à l'étape 9"
+  },
+  "transparence": {
+   "criteres": [
+    {
+     "valeur": 1,
+     "critere": "Plan chiffré publié en ligne",
+     "justification": "FAQ officielle « Le programme est-il chiffré ? » (16/10/2026) : 200 Md€, clé 120/40/40, 8 Md€ pour la résidence"
+    },
+    {
+     "valeur": 1,
+     "critere": "Total en euros",
+     "justification": "200 Md€ d'économies ; 120 Md€ de cotisations, 40 Md€ d'impôts de production, 40 Md€ pour la dette"
+    },
+    {
+     "valeur": 0,
+     "critere": "Total détaillé à plus de moitié",
+     "justification": "Côté économies, 8 Md€ rattachés sur 200 (4 %) ; la clé 120/40/40 ventile les usages, pas les mesures"
+    },
+    {
+     "valeur": 1,
+     "critere": "Horizon précisé",
+     "justification": "« En année pleine en fin de quinquennat », 80 Md€ la première année (le livre parle de dix ans pour passer sous 50 % du PIB : sensibilité)"
+    },
+    {
+     "valeur": 0,
+     "critere": "Hypothèse de croissance publiée",
+     "justification": "Aucune (vérifié sur les 3 axes, 5 pages, 105 questions et 4 PDF le 15/11/2026)"
+    },
+    {
+     "valeur": 0,
+     "critere": "Sources ou méthode indiquées",
+     "justification": "Montants dits « documentés », sans source ni calcul publiés"
+    },
+    {
+     "valeur": 0,
+     "critere": "Cible chiffrée de solde ou de déficit",
+     "justification": "Aucune cible de déficit ni d'année (FAQ dette) ; la cible est « le niveau des prélèvements, et non le solde » ; 40 Md€ au désendettement (sensibilité)"
+    }
+   ],
+   "note": 42.9
+  },
+  "trous": {
+   "reference": "totaux du candidat : 200 Md€ d'économies, dont 8 rattachés à une mesure",
+   "non_rattache": 192,
+   "hors_totaux_bas": {
+    "transmission_entreprises": 5.0
+   },
+   "hors_totaux_haut": {
+    "transmission_entreprises": 5.0,
+    "enseignants_20_pourcent": 11.1
+   },
+   "hors_totaux_calc": "transmission d'entreprise « totalement libérée » : plus de 5 Md€/an (Institut Montaigne 2022, mesure identique) ; enseignants +20 % : 0 en borne basse (si financé par les 40 Md€ « modernisation de l'État »), 11,1 Md€ en borne haute (Institut Montaigne 2022, +20 % pour tous ; 5,8 en version modulée)",
+   "non_chiffres_comptes_zero": "IS à 20 %, barème des successions, défense, prisons, magistrats, médecins, versement automatique des prestations, exonérations de création, capitalisation : pas de repère public pour la mesure telle que décrite",
+   "trou_bas": 197.0,
+   "trou_haut": 208.1,
+   "note": 0.0
+  },
+  "globale": 22.8,
+  "bande": "D",
+  "sensibilite": {
+   "cible_40_Md_au_solde_comptee": {
+    "T": 57.1,
+    "G": 27.8
+   },
+   "horizon_retire_contradiction_5_ou_10_ans": {
+    "T": 28.6,
+    "G": 17.8
+   },
+   "seuils_2_montants_5_pourcent": {
+    "couverture": 0.054,
+    "taux_erreur": 0.3,
+    "E": 16.0,
+    "G": 21.4
+   },
+   "si_les_200_Md_etaient_publies_et_justes": {
+    "trous": [
+     5.0,
+     16.1
+    ],
+    "C": 85.4,
+    "G": 44.2
+   },
+   "etalon_100_Md": {
+    "C": 0.0,
+    "note": "trou supérieur à 100 Md€ : note de trous nulle avec tout étalon testé"
+   }
+  }
+ },
+ "corrections_pour_autres_etapes": [
+  "Étapes 9 et 10a : Lisnard passe de 33,3 (v5, bande C) à 22,8 (bande D) ; exactitude par défaut (19,6*, à recalculer à l'étape 9), transparence 3/7, trous nuls (192 Md€ non rattachés).",
+  "Étape 9, cohérence entre candidats : le repère Montaigne 2022 sur les 5 ans de résidence (1,6 à 2,7 Md€) permet de confronter la ligne de Retailleau « 5 ans de séjour » (3,6 Md€), classée non vérifiable à l'étape 4.",
+  "Étape 9, cohérence entre candidats : le repère Montaigne 2022 sur les enseignants +20 % (5,8 à 11,1 Md€/an) permet de confronter la ligne de Philippe A5 (2,5 à 3 Md€, entourage), classée non vérifiable à l'étape 3, si l'on retient la lecture annuelle.",
+  "Étape 7 (Zemmour) : repère Montaigne 2022 de 6,7 Md€ pour le retrait des aides non contributives aux étrangers extra-européens.",
+  "Jeu de données (étape 9) : ajouter AME 0,7 Md€ réaffectés, enseignants +20 % sur cinq ans, IS à 20 %, successions (taux marginal 20 %, transmission d'entreprise libérée), 20 000 places de prison, CSG des actifs alignée sur 6,6 %, exonération de 12 mois pour les créations, versement automatique des prestations ; corriger « cotisations 120 non vérifiables » en « enveloppe ».",
+  "Cas-types (étape 9) : C1, gain de 10 % du salaire net (250 € sur 2 500 €, fourchette 200 à 400 € selon les interventions) ; C4, pension au-dessus d'environ 2 000 € désindexée ; minimum vieillesse 1 000 ou 1 200 € à trancher."
+ ],
+ "solde_2032_verifie": {
+  "liste_a_part": false,
+  "solde_2032": -202.3,
+  "solde_2032_points": -6.7,
+  "solde_avec_fragiles": -202.3,
+  "solde_avec_fragiles_points": -6.7,
+  "composantes": [
+   {
+    "id": "A6",
+    "libelle": "Cinq ans de résidence pour les prestations non contributives",
+    "source": "lisnard/fiche.json fact_check.confrontes A6",
+    "nature": "économie ou recette",
+    "montant_candidat": 8.0,
+    "categorie": "confrontée",
+    "traitement": "confrontée : 8.0 - écart min 5.3 (notre incertitude profite au candidat) ; autre bout 8.0 - 6.4",
+    "retenu": 2.7,
+    "favorable": 2.7,
+    "defavorable": 1.6,
+    "milieu": 2.15,
+    "fragile": false,
+    "ecart_max_applique": 1.6
+   },
+   {
+    "id": "A1",
+    "libelle": "200 Md€ d'économies « documentées », non ventilées (hors A6)",
+    "source": "lisnard/fiche.json fact_check.non_verifiables A1 ; notes.trous.non_rattache",
+    "nature": "économie",
+    "montant_candidat": 192,
+    "categorie": "non rattaché",
+    "traitement": "total annoncé non détaillé (192 sur 200) : non crédité ; crédité au bout favorable",
+    "retenu": 0,
+    "favorable": 192,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "A7",
+    "libelle": "AME remplacée, économie « réaffectée intégralement »",
+    "source": "lisnard/fiche.json fact_check.non_verifiables A7",
+    "nature": "neutre",
+    "montant_candidat": 0.7,
+    "categorie": "neutre",
+    "traitement": "réaffectée aux déserts médicaux : nulle pour le solde",
+    "retenu": 0,
+    "favorable": 0,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "A3",
+    "libelle": "Baisse des cotisations des actifs",
+    "source": "lisnard/fiche.json fact_check.enveloppes_non_confrontees A3",
+    "nature": "coût",
+    "montant_candidat": 120,
+    "categorie": "enveloppe",
+    "traitement": "baisse décidée : coût certain",
+    "retenu": -120,
+    "favorable": -120,
+    "defavorable": -120,
+    "milieu": -120,
+    "fragile": false
+   },
+   {
+    "id": "A4",
+    "libelle": "Baisse des impôts de production (dont C3S et CVAE, ligne A8 incluse)",
+    "source": "lisnard/fiche.json fact_check.enveloppes_non_confrontees A4",
+    "nature": "coût",
+    "montant_candidat": 40,
+    "categorie": "enveloppe",
+    "traitement": "enveloppe de 40 ; la ligne A8 (11,5, texte ancien) est comprise dedans",
+    "retenu": -40,
+    "favorable": -40,
+    "defavorable": -40,
+    "milieu": -40,
+    "fragile": false
+   },
+   {
+    "id": "A5",
+    "libelle": "40 Md€ « au désendettement ou à la modernisation de l'État »",
+    "source": "lisnard/fiche.json fact_check.enveloppes_non_confrontees A5 ; incoherences",
+    "nature": "coût",
+    "montant_candidat": 40,
+    "categorie": "lecture du candidat",
+    "traitement": "deux affectations dites par le candidat (dette dans la FAQ, hausses de rémunération à Saint-Raphaël) : la moins favorable, dépense de 40, est retenue ; 0 au bout favorable",
+    "retenu": -40,
+    "favorable": 0,
+    "defavorable": -40,
+    "milieu": -40,
+    "fragile": false
+   },
+   {
+    "id": "L-ens",
+    "libelle": "Enseignants +20 %",
+    "source": "lisnard/fiche.json notes.trous.hors_totaux_calc",
+    "nature": "coût",
+    "montant_candidat": null,
+    "categorie": "chiffrage de l'auteur",
+    "traitement": "compris dans les 40 de « modernisation » retenus en dépense : 0 (de même au bout défavorable, pour ne pas compter deux fois) ; si les 40 vont à la dette (bout favorable), 5,8 (Montaigne, version modulée), jusqu'à 11,1",
+    "retenu": 0,
+    "favorable": -5.8,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "L-transm",
+    "libelle": "Transmission d'entreprise « totalement libérée »",
+    "source": "lisnard/fiche.json notes.trous.hors_totaux_bas",
+    "nature": "coût",
+    "montant_candidat": null,
+    "categorie": "chiffrage de l'auteur",
+    "traitement": "plus de 5 Md€/an (Institut Montaigne 2022, mesure identique)",
+    "retenu": -5.0,
+    "favorable": -5.0,
+    "defavorable": -5.0,
+    "milieu": -5.0,
+    "fragile": false
+   },
+   {
+    "id": "L-IS",
+    "libelle": "IS ramené à 20 % avec une part de 0 à 5 % aux collectivités",
+    "source": "lisnard/fiche.json mesures_sans_montant",
+    "nature": "coût",
+    "montant_candidat": null,
+    "categorie": "non chiffrée",
+    "traitement": "effet net incertain (part locale) : 0 ; autre bout 6,6 (5 points au coût de la baisse de 33,3 à 25 %, 11 Md€ pour 8,3 points, règle de proportion de l'auteur)",
+    "retenu": 0,
+    "favorable": 0,
+    "defavorable": -6.6,
+    "milieu": 0,
+    "fragile": false
+   }
+  ],
+  "source": "synthese/grille_finale.json (choix de Nicolas du 15/11/2026, 3 h 45)"
+ },
+ "modifications_relecture_r5": [
+  "AME confrontée, cohérente (point 4) ; OID 5,8 non trouvé (point 5) ; transmission 2,6 (point 22) ; IS 6,6 (point 23) ; prisons 0,77 (point 24) ; enseignants 7,3 pour les actifs (point 39)"
+ ],
+ "modifications_r10": [
+  "15/11/2026, v6.7 (A_REPRENDRE n° 90, décision de Nicolas) : la condition de cinq ans de résidence (A6) est classée juridiquement fragile, comme chez Retailleau ; exclue de la lettre « Ça tient », toujours confrontée pour « Il dit vrai »."
+ ]
+}

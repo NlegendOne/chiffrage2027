@@ -1,0 +1,566 @@
+[
+ {
+  "cle": "retailleau:F3-6",
+  "mesure": "Absentéisme (3 jours de carence, autorisations d'absence)",
+  "chiffre_candidat_md": 3.0,
+  "texte_du_repere": "Revue de dépenses IGF-IGAS (juillet 2024) : deuxième et troisième jours de carence, 0,289 Md€ pour les trois versants de la fonction publique (0,112 pour l'État seul) ; alignement des autorisations spéciales d'absence sur le privé : 0,067 Md€ (chiffre de l'IGF, cité par la Fondation iFRAP le 05/05/2026). Total : 0,356 Md€ (0,179 à l'autre bout). Le livret compte 3,0 Md€, avec pour sources « Cour des comptes 2023 ; DGAFP », sans référence précise. Même repère du jour de carence que pour les fiches Philippe et Mélenchon. Revue connue par un compte rendu (Localtis, 06/09/2024)."
+ },
+ {
+  "cle": "villepin:V-niches",
+  "mesure": "Extinction de l'ensemble des niches fiscales et sociales en cinq ans : part au déficit",
+  "chiffre_candidat_md": "paliers de l'ordre de 35 Md€ par an, par tiers",
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "zemmour:L11",
+  "mesure": "Suppression des ARS",
+  "chiffre_candidat_md": 1.0,
+  "texte_du_repere": "Fonctionnement des agences régionales de santé : subvention pour charges de service public de 627,1 M€ au PLF 2026 (programme 155, connue par l'exposé de l'amendement II-2909 ; document budgétaire non ouvert). Le fonds d'intervention régional finance des soins et des actions de prévention que le plan ne dit pas arrêter : non compté. Le plan compte 1 Md€."
+ },
+ {
+  "cle": "le-pen:RN24-11",
+  "mesure": "Compétitivité : Baisse de l'impôt de production : suppression totale de la CVAE",
+  "chiffre_candidat_md": 3.7,
+  "texte_du_repere": "La CVAE est déjà supprimée au 1er janvier 2030 en droit actuel : le coût réel en 2032 est nul par rapport au tendanciel. Même vérification que pour la fiche Retailleau. Le coût de 3,7 Md€ inscrit au dossier gonfle l'affichage des baisses d'impôts, sans effet sur le déficit."
+ },
+ {
+  "cle": "le-pen:RN24-12",
+  "mesure": "Compétitivité : Baisse de l'impôt de production : suppression de la C3S",
+  "chiffre_candidat_md": 5.3,
+  "texte_du_repere": "Rendement de la C3S d'environ 5 Md€ ; coût annoncé (5,3 Md€) légèrement supérieur. Même repère que pour la fiche Retailleau."
+ },
+ {
+  "cle": "le-pen:RN24-14",
+  "mesure": "Compétitivité : Retour d'IS lié à la baisse des impôts de production",
+  "chiffre_candidat_md": 4.59,
+  "texte_du_repere": "Le dossier attend 4,59 Md€ d'impôt sur les sociétés en retour de la baisse des impôts de production. Même test que pour la fiche Retailleau, dont le livret compte un retour de 25 % de la baisse : écart de 0,32 à 1,24 Md€. Ce retour n'est pas crédité au solde (méthode § 2, règle 11)."
+ },
+ {
+  "cle": "le-pen:RN24-18",
+  "mesure": "Fraude : Mise en place du prélèvement de la TVA à la source",
+  "chiffre_candidat_md": 18.0,
+  "texte_du_repere": "Le dossier attend 18 Md€ du prélèvement de la TVA à la source. Fraude totale à la TVA : « de l'ordre de 15 milliards d'euros » (Cour des comptes, rapport remis le 06/12/2019) ; 6 à 10 Md€, présentés comme un minimum (DGFiP Analyses n° 7, 03/09/2024). Ce sont des mesures de toute la fraude, pas du gain de la mesure : l'IGF (2019) juge les gains du paiement scindé « très incertains ». La ligne n'est pas créditée au solde (décision du 23/11/2026)."
+ },
+ {
+  "cle": "le-pen:RN24-21",
+  "mesure": "Immigration : Réserver les prestations de solidarité aux étrangers ayant au moins 5 ans ETP travaillés en France",
+  "chiffre_candidat_md": 12.2,
+  "texte_du_repere": "Institut Montaigne (2022) : condition de cinq ans de séjour pour les prestations non contributives, 1,6 à 2,7 Md€ par an (même repère que pour les fiches Lisnard et Retailleau) ; retrait de toutes les aides non contributives aux étrangers extra-européens : 6,7 Md€. La condition du dossier (cinq ans d'emploi) est plus stricte que le séjour : 6,7 est retenu comme haut de repère. Repère en euros de 2022. Mesure juridiquement fragile, hors lettre."
+ },
+ {
+  "cle": "le-pen:RN24-22",
+  "mesure": "Immigration : Remplacement de l'AME par l'AMU",
+  "chiffre_candidat_md": 1.3,
+  "texte_du_repere": "Même mesure (AME remplacée par une aide d'urgence) : 0,7 Md€ (Institut Montaigne, 2024), repère retenu pour les fiches Lisnard et Zemmour. Le dossier compte 1,3 Md€."
+ },
+ {
+  "cle": "le-pen:RN24-43",
+  "mesure": "Justice fiscale et sociale : IFF en remplacement de l'IFI",
+  "chiffre_candidat_md": 5.0,
+  "texte_du_repere": "L'impôt sur la fortune financière taxe une assiette plus étroite que l'ISF. Le repère de l'ISF rétabli (4,5 Md€, Institut Avant-garde, 2026, même repère que pour les fiches Tondelier et Villepin) est donc une borne haute ; le dossier compte 5,0 Md€. Écart de 0,5 à 3,0 Md€."
+ },
+ {
+  "cle": "le-pen:RN24-49",
+  "mesure": "Pouvoir d'achat : Baisse de la TVA sur les énergies (gaz, électricité, carburants, bois, fioul)",
+  "chiffre_candidat_md": 12.2,
+  "texte_du_repere": "TVA à 5,5 % sur toutes les énergies : 12 à 17 Md€ (Terra Nova, note de novembre 2026) ; 17 Md€ (gouvernement). Même repère que celui déjà utilisé pour la baisse de TVA sur les carburants de la fiche précédente. Le dossier compte 12,2 Md€, au bas du repère. Le taux réduit sur les carburants et le fioul est contraire à la directive 2006/112/CE : mesure juridiquement fragile, hors lettre."
+ },
+ {
+  "cle": "le-pen:RN25-18",
+  "mesure": "Programme présidentiel : Un permis de conduire gratuit pour les jeunes avec casier judiciaire vierge",
+  "chiffre_candidat_md": 0.7,
+  "texte_du_repere": "Coût du permis B : 1 335 € en boîte manuelle (Codes Rousseau, février 2026, cité par Sud Radio) ; 1 800 € (coût moyen retenu par la CAF, 2025). 700 000 x 1 335 € = 0,93 Md€, x 1 800 € = 1,26 Md€ (calcul de l'auteur). Le dossier compte 0,7 Md€."
+ },
+ {
+  "cle": "le-pen:RN25-27",
+  "mesure": "Rationalisation des dépenses : Baisse de la dotation à l'audiovisuel public, puis privatisation (sauf FranceInfo, Arte, OM, etc)",
+  "chiffre_candidat_md": 3.5,
+  "texte_du_repere": "Concours publics à l'audiovisuel public : 3,82 Md€ au PLF 2027 ; privatisation hors France Médias Monde : 2 Md€ (Institut Montaigne, programme du RN, 2024). Même repère que pour la fiche Zemmour. Le dossier compte 3,5 Md€, sur un périmètre plus étroit (franceinfo et Arte exclus)."
+ },
+ {
+  "cle": "le-pen:RN25-29",
+  "mesure": "Rationalisation des dépenses : Réforme de la politique de la ville + Quartiers 2030",
+  "chiffre_candidat_md": 0.65,
+  "texte_du_repere": "Le programme 147 Politique de la ville pèse 0,65 Md€ en 2026 (Sénat). Même repère que pour la fiche Zemmour ; le dossier compte 0,65 Md€."
+ },
+ {
+  "cle": "le-pen:RN25-30",
+  "mesure": "Rationalisation des dépenses : Réserver les chèques apprentissage aux étudiants avant la licence",
+  "chiffre_candidat_md": 1.6,
+  "texte_du_repere": "Réforme des aides à l'apprentissage : 0,6 Md€ selon le CAE (2025), qui juge « en partie surévalué » le chiffre de 6,2 Md€ de l'OFCE (2024). Même repère que pour la fiche Ruffin. Le dossier compte 1,6 Md€ : écart de 0 à 1,0 Md€."
+ },
+ {
+  "cle": "le-pen:RN25-44",
+  "mesure": "Sécurité sociale : Part fiscale pleine dès le deuxième enfant",
+  "chiffre_candidat_md": 3.5,
+  "texte_du_repere": "Institut Montaigne : 3,4 Md€ par an (2024). Le coût annoncé (3,5 Md€) est supérieur au repère."
+ },
+ {
+  "cle": "le-pen:RN25-13",
+  "mesure": "Programme présidentiel : Suppression de la CVEC compensée aux universités",
+  "chiffre_candidat_md": 0.19,
+  "texte_du_repere": "Rendement de la CVEC : 0,170 à 0,179 Md€ (calcul de l'auteur, même repère que pour le programme de Marine Tondelier). Le dossier compte 0,19 Md€, au-dessus du repère : un coût surestimé n'enjolive pas le programme."
+ },
+ {
+  "cle": "le-pen:RN24-01",
+  "mesure": "Collectivités territoriales : Application des 35 h dans la fonction publique territoriale (fin du clientélisme des élus - impliquant une",
+  "chiffre_candidat_md": 1.3,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN24-02",
+  "mesure": "Collectivités territoriales : Optimisation du FCTVA",
+  "chiffre_candidat_md": 0.4,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN24-03",
+  "mesure": "Collectivités territoriales : Ajustement des effectifs à la suite de la rationalisation des compétences des collectivités",
+  "chiffre_candidat_md": 3.75,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN24-04",
+  "mesure": "Collectivités territoriales : Suppression des EPCI et des métropoles",
+  "chiffre_candidat_md": 1.25,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN24-05",
+  "mesure": "Collectivités territoriales : Application stricte des compétences pour les collectivités territoriales",
+  "chiffre_candidat_md": 2.1,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN24-06",
+  "mesure": "Collectivités territoriales : Baisser les dépenses des collectivités à destination des associations de relevant pas de l'intérêt général",
+  "chiffre_candidat_md": 3.0,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN24-13",
+  "mesure": "Compétitivité : Création d'un prix national de l'électricité",
+  "chiffre_candidat_md": 9.34,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN24-15",
+  "mesure": "Compétitivité : Exporter en Europe le surplus de production d'électricité (via dividendes EDF)",
+  "chiffre_candidat_md": 3.7,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN24-17",
+  "mesure": "Fraude : Réforme du cartel des marchés publics",
+  "chiffre_candidat_md": 5.8,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN24-19",
+  "mesure": "Fraude : Renforcer l'Autorité de la concurrence pour lutter contre les ententes, cartels et la concurrence",
+  "chiffre_candidat_md": 1.2,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN24-20",
+  "mesure": "Fraude : Mécanisme de correction de l'impôt sur les sociétés assis sur le chiffre d'affaires et non sur le bénéfice",
+  "chiffre_candidat_md": 7.5,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN24-23",
+  "mesure": "Immigration : Réformer la politique de l'asile",
+  "chiffre_candidat_md": 1.7,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN24-24",
+  "mesure": "Immigration : Suppression du visa pour soins",
+  "chiffre_candidat_md": 1.0,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN24-25",
+  "mesure": "Immigration : Réserver les prestations familiales aux foyer dont au moins un des parents est français",
+  "chiffre_candidat_md": 5.9,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN24-26",
+  "mesure": "Immigration : Départ des étrangers sans emploi depuis [3mois x année de résidence] ne pouvant subvenir à leurs",
+  "chiffre_candidat_md": 0.9,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN24-27",
+  "mesure": "Immigration : Hausse des frais de scolarité des étudiants étrangers (sauf conventions interétatiques)",
+  "chiffre_candidat_md": 1.1,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN24-28",
+  "mesure": "Immigration : Mesures indirectes : baisse des dépenses liées à l'insécurité (effet de la baisse de l'immigration)",
+  "chiffre_candidat_md": 2.0,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN24-29",
+  "mesure": "Immigration : Taxe de 1000 €/an à l'embauche d'un extra-européen",
+  "chiffre_candidat_md": 1.0,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN24-30",
+  "mesure": "Immigration : Taxation à 14 % des transferts d'argent vers les pays tiers",
+  "chiffre_candidat_md": 1.92,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN24-34",
+  "mesure": "Justice fiscale et sociale : Application du principe de casseur-payeur",
+  "chiffre_candidat_md": 0.1,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN24-35",
+  "mesure": "Justice fiscale et sociale : Régularisation des rapatriés fiscaux",
+  "chiffre_candidat_md": 0.3,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN24-36",
+  "mesure": "Justice fiscale et sociale : Récupération des aides pour les entreprises qui délocalisent",
+  "chiffre_candidat_md": 0.2,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN24-37",
+  "mesure": "Justice fiscale et sociale : Redevance d'accès au marché historique électrique et gazier français",
+  "chiffre_candidat_md": 0.1,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN24-38",
+  "mesure": "Justice fiscale et sociale : Supprimer l'exonération de taxe foncière sur l'éolien et augmenter la taxe éolienne en mer",
+  "chiffre_candidat_md": 0.2,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN24-39",
+  "mesure": "Justice fiscale et sociale : Timbre sur les visas touristiques",
+  "chiffre_candidat_md": 0.1,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN24-40",
+  "mesure": "Justice fiscale et sociale : Transfert aux banques du financement de l'accessibilité bancaire",
+  "chiffre_candidat_md": 0.3,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN24-41",
+  "mesure": "Justice fiscale et sociale : Augmenter le ticket modérateur d'accès à la justice prévu par le Gouvernement",
+  "chiffre_candidat_md": 0.15,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN24-42",
+  "mesure": "Justice fiscale et sociale : Financement d'une part des réseaux numériques par les géants du numérique",
+  "chiffre_candidat_md": 0.8,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN24-44",
+  "mesure": "Justice fiscale et sociale : Passer du mécénat d'entreprise à un régime de déductibilité fiscale",
+  "chiffre_candidat_md": 0.52,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN24-45",
+  "mesure": "Justice fiscale et sociale : Taxe sur les rachats d'actions",
+  "chiffre_candidat_md": 0.34,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN25-07",
+  "mesure": "Pouvoir d'achat : Remplacement de MaPrimeRenov par le 100 % Renov'",
+  "chiffre_candidat_md": 2.9,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN25-08",
+  "mesure": "Pouvoir d'achat : Plan 100% Clim'",
+  "chiffre_candidat_md": -0.87,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN25-21",
+  "mesure": "Programme présidentiel : Limiter à une rupture conventionnelle tous les 10 ans",
+  "chiffre_candidat_md": 0.9,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN25-22",
+  "mesure": "Programme présidentiel : Rendement des autoroutes nationalisées (50 % des recettes actuelles)",
+  "chiffre_candidat_md": 4.4,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN25-25",
+  "mesure": "Rationalisation des dépenses : Rationalisation de l'Aide publique au développement et de l'action extérieure de l'Etat",
+  "chiffre_candidat_md": 2.1,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN25-26",
+  "mesure": "Rationalisation des dépenses : Baisser les subventions de l'Etat aux associations ne relevant pas de l'intérêt général",
+  "chiffre_candidat_md": 3.7,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN25-28",
+  "mesure": "Rationalisation des dépenses : Diminution et rationalisation des aides à la presse (hors avantage postal)",
+  "chiffre_candidat_md": 0.18,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN25-31",
+  "mesure": "Rationalisation des dépenses : Plafonner les aides au logement à part de loyer à 90 % du loyer",
+  "chiffre_candidat_md": 1.0,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN25-32",
+  "mesure": "Rationalisation des dépenses : Suppression des coûts indirects du carbone pour les activités électro-intensives exposées à la",
+  "chiffre_candidat_md": 0.81,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN25-34",
+  "mesure": "Rationalisation des dépenses : Meilleure gestion du parc immobilier de l'Etat",
+  "chiffre_candidat_md": 5.1,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN25-35",
+  "mesure": "Rationalisation des dépenses : Economies sur la politique de logement social - dont la fin d'exonération de TF sur les bailleurs sociaux",
+  "chiffre_candidat_md": 3.2,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN25-36",
+  "mesure": "Rationalisation des dépenses : Fin de la subvention d'équilibre à France Compétences",
+  "chiffre_candidat_md": 0.27,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN25-37",
+  "mesure": "Rationalisation des dépenses : Suppressions et réinternalisations d'agences et d'opérateurs",
+  "chiffre_candidat_md": 10.1,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN25-38",
+  "mesure": "Rationalisation des dépenses : Baisse du train de vie de l'État (Élysée, AN, Sénat, CESE, CESER, etc.)",
+  "chiffre_candidat_md": 0.54,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN25-39",
+  "mesure": "Rationalisation des dépenses : Rebudgétisation des certificats d'économie d'énergie",
+  "chiffre_candidat_md": 8.0,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN25-40",
+  "mesure": "Rationalisation des dépenses : Économies sur le TURPE",
+  "chiffre_candidat_md": 2.0,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN25-41",
+  "mesure": "Rationalisation des dépenses : Rebudgétisation des CPB Certificats de production de biogaz",
+  "chiffre_candidat_md": 1.26,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN25-42",
+  "mesure": "Rationalisation des dépenses : Suppression de la niche journalistes / conseillers régionaux",
+  "chiffre_candidat_md": 0.1,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN25-49",
+  "mesure": "Sécurité sociale : Diminuer le de 10 % les postes administratifs dans les hôpitaux publics",
+  "chiffre_candidat_md": 0.8,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN25-50",
+  "mesure": "Sécurité sociale : Supprimer le passage obligé par le médecin avant d'aller chez le kiné et autres spécialistes",
+  "chiffre_candidat_md": 1.4,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN25-51",
+  "mesure": "Sécurité sociale : Rationalisation des systèmes d'information et de la gouvernance de la Sécurité sociale (rapport Mélin)",
+  "chiffre_candidat_md": 2.0,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN26-01",
+  "mesure": "Sécurité sociale : Transfert de remboursements sanitaires aux mutuelles financé par la suppression de leurs dépenses",
+  "chiffre_candidat_md": 3.0,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN26-02",
+  "mesure": "Sécurité sociale : Rationaliser les structures et les aides aux professionnels (supprimer les CPTS, usage du DPC, etc)",
+  "chiffre_candidat_md": 0.42,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN26-03",
+  "mesure": "Sécurité sociale : Réduire les coûts hospitaliers et fluidifier les parcours",
+  "chiffre_candidat_md": 8.25,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN26-04",
+  "mesure": "Sécurité sociale : Lutter contre les dépenses indues (juste prescription, contrôle automatisé des factures avant paiement,",
+  "chiffre_candidat_md": 9.51,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN26-05",
+  "mesure": "Sécurité sociale : Réduire le coût des produits de santé (recentrage du 100 % Santé optique sur des lunettes fabriquées",
+  "chiffre_candidat_md": 0.41,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN26-06",
+  "mesure": "Sécurité sociale : Suppression des salles de shoot et autres politiques contestables",
+  "chiffre_candidat_md": 0.01,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN26-07",
+  "mesure": "Sécurité sociale : Fusion URSSAF-DGFiP, mutualiser les achats de la CNSA et autres mesures de modernisation dont IA",
+  "chiffre_candidat_md": 1.72,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN26-08",
+  "mesure": "Sécurité sociale : Suspendre les prestations familiales des parents d'enfants délinquants ou criminels",
+  "chiffre_candidat_md": 0.22,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN26-09",
+  "mesure": "Sécurité sociale : Renforcer les contrôles et le retour à l'emploi (détecter le travail dissimulé par analyse de la DSN)",
+  "chiffre_candidat_md": 1.96,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN26-10",
+  "mesure": "Sécurité sociale : Mesures de freinage des dépenses de biologie médicale",
+  "chiffre_candidat_md": 0.89,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN26-11",
+  "mesure": "Sécurité sociale : Systématiser un entretien pour l'ensemble des primo-demandeurs d'AAH 2",
+  "chiffre_candidat_md": 0.5,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN26-12",
+  "mesure": "Sécurité sociale : Réduction des forfaits techniques d'IRM et scanners à hauteur des coûts estimés",
+  "chiffre_candidat_md": 0.39,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN26-13",
+  "mesure": "Sécurité sociale : Conversion en radiographie des IRM des membres inférieurs",
+  "chiffre_candidat_md": 0.25,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN26-14",
+  "mesure": "Sécurité sociale : Mise en place de la carte vitale biométrique",
+  "chiffre_candidat_md": 3.0,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN26-15",
+  "mesure": "Sécurité sociale : Désactiver les cartes vitales après 2 ans d'inactivité",
+  "chiffre_candidat_md": 0.2,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN26-16",
+  "mesure": "Sécurité sociale : Rationalisation des ALD",
+  "chiffre_candidat_md": 3.0,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN26-17",
+  "mesure": "Sécurité sociale : Généraliser la délivrance à l'unité des médicaments",
+  "chiffre_candidat_md": 0.85,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN26-19",
+  "mesure": "Sécurité sociale : Réformer le barème de l'APA pour en renforcer la dégressivité, le cas échéant en tenant compte des",
+  "chiffre_candidat_md": 0.5,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN26-20",
+  "mesure": "Union européenne : Instauration d'une pondération climatique dans la contribution à l'UE",
+  "chiffre_candidat_md": 1.18,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN26-21",
+  "mesure": "Union européenne : Baisse de la contribution de la France à l'Union européenne",
+  "chiffre_candidat_md": 13.12,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN26-22",
+  "mesure": "Union européenne : Harmoniser au niveau européen la fiscalité sur les tabacs et l'alcool afin d'éteindre la fraude",
+  "chiffre_candidat_md": 3.0,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:RN26-23",
+  "mesure": "Union européenne : Rendre à la France sa part des droits de douane collectés par l'UE",
+  "chiffre_candidat_md": 2.2,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:LP-decote",
+  "mesure": "Retraites : décote renforcée, plafonnée à 50 %",
+  "chiffre_candidat_md": 2.7,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "le-pen:LP-160",
+  "mesure": "Retraites : plancher de 160 trimestres pour liquider",
+  "chiffre_candidat_md": 5.8,
+  "texte_du_repere": ""
+ },
+ {
+  "cle": "melenchon:R-gafam",
+  "mesure": "Taxe numérique portée à 15 % (annonce orale, connue par la presse)",
+  "chiffre_candidat_md": 3.9,
+  "texte_du_repere": "Taxe sur les services numériques portée de 3 % à 15 % (annonce orale, rapportée par LCP et par l'AFP le 14/10/2026) : rendement actuel de 0,785 à 0,882 Md€, soit 3,14 à 3,53 Md€ de plus à 15 % (calcul de l'auteur, mêmes bases que pour le programme de Marine Tondelier). Le candidat annonce 3,9 Md€."
+ },
+ {
+  "cle": "attal:A-orga",
+  "mesure": "Organisation de l'État et des collectivités, suppression d'échelons : « plus de 7 milliards » par an",
+  "chiffre_candidat_md": 7.0,
+  "texte_du_repere": ""
+ }
+]

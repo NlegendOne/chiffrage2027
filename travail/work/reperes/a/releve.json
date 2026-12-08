@@ -1,0 +1,734 @@
+[
+ {
+  "cle": "le-pen:J2",
+  "repere_min_md": 3.4,
+  "repere_max_md": 3.4,
+  "statut": "relevé"
+ },
+ {
+  "cle": "le-pen:J3",
+  "repere_min_md": 0.93,
+  "repere_max_md": 1.26,
+  "statut": "relevé"
+ },
+ {
+  "cle": "le-pen:E1",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "le-pen:E4",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "le-pen:E2",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère"
+ },
+ {
+  "cle": "le-pen:E3",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "le-pen:E5-det",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "le-pen:E5-reste",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "le-pen:E6",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "le-pen:J1-sur",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "melenchon:R-isf",
+  "repere_min_md": 3.5,
+  "repere_max_md": 17,
+  "statut": "relevé"
+ },
+ {
+  "cle": "melenchon:R-flat",
+  "repere_min_md": 3.2,
+  "repere_max_md": 9,
+  "statut": "relevé"
+ },
+ {
+  "cle": "melenchon:R-zucman",
+  "repere_min_md": 5,
+  "repere_max_md": 20,
+  "statut": "relevé"
+ },
+ {
+  "cle": "melenchon:R-succ",
+  "repere_min_md": 9,
+  "repere_max_md": 19,
+  "statut": "relevé"
+ },
+ {
+  "cle": "melenchon:R-ttf",
+  "repere_min_md": 3,
+  "repere_max_md": 3,
+  "statut": "relevé"
+ },
+ {
+  "cle": "melenchon:D-indice",
+  "repere_min_md": 20,
+  "repere_max_md": 24,
+  "statut": "relevé"
+ },
+ {
+  "cle": "melenchon:D-autonomie",
+  "repere_min_md": 12.3,
+  "repere_max_md": 12.3,
+  "statut": "relevé"
+ },
+ {
+  "cle": "melenchon:D-retraites",
+  "repere_min_md": 8.2,
+  "repere_max_md": 10.3,
+  "statut": "relevé"
+ },
+ {
+  "cle": "melenchon:D-ens",
+  "repere_min_md": 0.506,
+  "repere_max_md": 0.506,
+  "statut": "relevé"
+ },
+ {
+  "cle": "melenchon:D-univ",
+  "repere_min_md": 3.3,
+  "repere_max_md": 3.3,
+  "statut": "relevé"
+ },
+ {
+  "cle": "melenchon:D-prest",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "ambigu"
+ },
+ {
+  "cle": "melenchon:D-chomage",
+  "repere_min_md": 6.46,
+  "repere_max_md": 6.76,
+  "statut": "relevé"
+ },
+ {
+  "cle": "melenchon:R-niches",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "melenchon:R-gafam",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "melenchon:R-cvae",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "melenchon:R-is",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "melenchon:R-multi",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "melenchon:R-superprofits",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "melenchon:R-rachats",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "melenchon:R-crypto",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "melenchon:R-fraude",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère"
+ },
+ {
+  "cle": "glucksmann:G-cepic",
+  "repere_min_md": 23,
+  "repere_max_md": 50,
+  "statut": "relevé"
+ },
+ {
+  "cle": "glucksmann:G-succ",
+  "repere_min_md": 9,
+  "repere_max_md": 19,
+  "statut": "relevé"
+ },
+ {
+  "cle": "philippe:A1",
+  "repere_min_md": 10,
+  "repere_max_md": 13.7,
+  "statut": "relevé"
+ },
+ {
+  "cle": "philippe:A5",
+  "repere_min_md": 5.1,
+  "repere_max_md": 7.3,
+  "statut": "relevé"
+ },
+ {
+  "cle": "philippe:A6",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "attal:A-postes",
+  "repere_min_md": 5.06,
+  "repere_max_md": 5.06,
+  "statut": "relevé"
+ },
+ {
+  "cle": "attal:A-chomage",
+  "repere_min_md": 3.6,
+  "repere_max_md": 5.4,
+  "statut": "relevé"
+ },
+ {
+  "cle": "attal:A-frein",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "retailleau:F3-1",
+  "repere_min_md": 20.2,
+  "repere_max_md": 20.2,
+  "statut": "relevé"
+ },
+ {
+  "cle": "retailleau:F3-3a",
+  "repere_min_md": 0.54,
+  "repere_max_md": 3,
+  "statut": "relevé"
+ },
+ {
+  "cle": "retailleau:F7",
+  "repere_min_md": 2,
+  "repere_max_md": 2,
+  "statut": "relevé"
+ },
+ {
+  "cle": "retailleau:F10-2",
+  "repere_min_md": 0.64,
+  "repere_max_md": 0.64,
+  "statut": "relevé"
+ },
+ {
+  "cle": "retailleau:F8-1",
+  "repere_min_md": 4,
+  "repere_max_md": 5.4,
+  "statut": "relevé"
+ },
+ {
+  "cle": "retailleau:F8-3",
+  "repere_min_md": 0.25,
+  "repere_max_md": 0.86,
+  "statut": "relevé"
+ },
+ {
+  "cle": "retailleau:F6-5",
+  "repere_min_md": 1,
+  "repere_max_md": 2.06,
+  "statut": "relevé"
+ },
+ {
+  "cle": "retailleau:F8-4",
+  "repere_min_md": 3.75,
+  "repere_max_md": 3.75,
+  "statut": "relevé"
+ },
+ {
+  "cle": "retailleau:F14-C3S",
+  "repere_min_md": 5,
+  "repere_max_md": 5,
+  "statut": "relevé"
+ },
+ {
+  "cle": "retailleau:F14-CVAE",
+  "repere_min_md": 0,
+  "repere_max_md": 0,
+  "statut": "relevé"
+ },
+ {
+  "cle": "retailleau:F9-sejour",
+  "repere_min_md": 1.6,
+  "repere_max_md": 2.7,
+  "statut": "relevé"
+ },
+ {
+  "cle": "retailleau:F3-2",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "retailleau:F3-3b",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "retailleau:F3-4",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "retailleau:F3-5",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "retailleau:F3-6",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "retailleau:F4",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "retailleau:F4-autres",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère"
+ },
+ {
+  "cle": "retailleau:F5-1",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "retailleau:F5-2",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "retailleau:F5-3",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "retailleau:F5-4",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "retailleau:F6-1",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "retailleau:F6-6",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "retailleau:F6-7",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "retailleau:F8-2",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "retailleau:F8-1b",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "retailleau:F8-1c",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "retailleau:F8-5",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "retailleau:F9",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "retailleau:F10-1",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "retailleau:F11",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère"
+ },
+ {
+  "cle": "retailleau:F12",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "retailleau:F6-2",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "retailleau:F6-3",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "retailleau:F6-4",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "retailleau:F9-asile",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "lisnard:A6",
+  "repere_min_md": 1.6,
+  "repere_max_md": 2.7,
+  "statut": "relevé"
+ },
+ {
+  "cle": "lisnard:A8",
+  "repere_min_md": 5,
+  "repere_max_md": 5,
+  "statut": "relevé"
+ },
+ {
+  "cle": "lisnard:A7",
+  "repere_min_md": 0.4,
+  "repere_max_md": 1.3,
+  "statut": "relevé"
+ },
+ {
+  "cle": "zemmour:L1",
+  "repere_min_md": 40.5,
+  "repere_max_md": 40.5,
+  "statut": "relevé"
+ },
+ {
+  "cle": "zemmour:L7",
+  "repere_min_md": 0.65,
+  "repere_max_md": 0.65,
+  "statut": "relevé"
+ },
+ {
+  "cle": "zemmour:L8",
+  "repere_min_md": 1.2,
+  "repere_max_md": 4.4,
+  "statut": "relevé"
+ },
+ {
+  "cle": "zemmour:L9",
+  "repere_min_md": 2.094,
+  "repere_max_md": 3.4,
+  "statut": "relevé"
+ },
+ {
+  "cle": "zemmour:L14",
+  "repere_min_md": 3.17,
+  "repere_max_md": 3.17,
+  "statut": "relevé"
+ },
+ {
+  "cle": "zemmour:L16",
+  "repere_min_md": 3.7,
+  "repere_max_md": 3.7,
+  "statut": "relevé"
+ },
+ {
+  "cle": "zemmour:L17",
+  "repere_min_md": 1.21,
+  "repere_max_md": 1.57,
+  "statut": "relevé"
+ },
+ {
+  "cle": "zemmour:L21",
+  "repere_min_md": 2,
+  "repere_max_md": 3.82,
+  "statut": "relevé"
+ },
+ {
+  "cle": "zemmour:L3",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "zemmour:L4",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "zemmour:L6",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "zemmour:L15",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "zemmour:L2",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "zemmour:L5",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "zemmour:L10",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "zemmour:L11",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère"
+ },
+ {
+  "cle": "zemmour:L12",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "zemmour:L13",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "zemmour:L18",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère"
+ },
+ {
+  "cle": "zemmour:L19",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère"
+ },
+ {
+  "cle": "zemmour:L20",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère"
+ },
+ {
+  "cle": "zemmour:L22",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "zemmour:L23",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "zemmour:L24",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère"
+ },
+ {
+  "cle": "ruffin:E1",
+  "repere_min_md": 0.4,
+  "repere_max_md": 2.5,
+  "statut": "relevé"
+ },
+ {
+  "cle": "ruffin:E2a",
+  "repere_min_md": 2.2,
+  "repere_max_md": 2.9,
+  "statut": "relevé"
+ },
+ {
+  "cle": "ruffin:E3",
+  "repere_min_md": 0.6,
+  "repere_max_md": 6.2,
+  "statut": "relevé"
+ },
+ {
+  "cle": "ruffin:E4",
+  "repere_min_md": 9,
+  "repere_max_md": 9,
+  "statut": "relevé"
+ },
+ {
+  "cle": "ruffin:R1m",
+  "repere_min_md": 5,
+  "repere_max_md": 20,
+  "statut": "relevé"
+ },
+ {
+  "cle": "ruffin:R2m",
+  "repere_min_md": 8,
+  "repere_max_md": 25,
+  "statut": "relevé"
+ },
+ {
+  "cle": "ruffin:R3m",
+  "repere_min_md": 6.01,
+  "repere_max_md": 6.01,
+  "statut": "relevé"
+ },
+ {
+  "cle": "ruffin:D3",
+  "repere_min_md": 1.76,
+  "repere_max_md": 1.76,
+  "statut": "relevé"
+ },
+ {
+  "cle": "ruffin:D5",
+  "repere_min_md": 3.0,
+  "repere_max_md": 4.2,
+  "statut": "relevé"
+ },
+ {
+  "cle": "ruffin:D6",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "ambigu"
+ },
+ {
+  "cle": "ruffin:E2-hors-E2a",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère"
+ },
+ {
+  "cle": "ruffin:D1",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "ruffin:D4",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "sans repère"
+ },
+ {
+  "cle": "villepin:M5",
+  "repere_min_md": 15,
+  "repere_max_md": 22,
+  "statut": "relevé"
+ },
+ {
+  "cle": "villepin:M3",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "villepin:M6",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "villepin:M7",
+  "repere_min_md": null,
+  "repere_max_md": null,
+  "statut": "non trouvé"
+ },
+ {
+  "cle": "roussel:R2",
+  "repere_min_md": 25.3,
+  "repere_max_md": 25.3,
+  "statut": "relevé"
+ },
+ {
+  "cle": "roussel:R10",
+  "repere_min_md": 6.01,
+  "repere_max_md": 6.01,
+  "statut": "relevé"
+ }
+]

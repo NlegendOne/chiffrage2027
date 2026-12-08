@@ -1,0 +1,1476 @@
+{
+ "parametres": {
+  "insee": {
+   "2024": {
+    "remuneration_md": 363.038,
+    "eqtp_milliers": 6189.8,
+    "cout_par_eqtp": 58651.00649455556
+   },
+   "2025": {
+    "remuneration_md": 370.012,
+    "eqtp_milliers": 6201.1,
+    "cout_par_eqtp": 59668.76844430827
+   }
+  },
+  "cout_poste": 58700.0,
+  "cout_jour": 129.33,
+  "smic_net": 1501.94,
+  "smic_pct_avant": 13.18,
+  "smic_pct_apres": 13.19,
+  "classes_nouvelles_20": [
+   10887,
+   13638
+  ],
+  "part_ligne_directe": 0.5298507462686567,
+  "succ_ligne_directe": 8.318656716417909,
+  "succ_ld_et_donations": 13.41865671641791,
+  "montaigne_hors_cantine": [
+   3.3100000000000005,
+   4.0200000000000005
+  ],
+  "z_total": 108.13
+ },
+ "verification_avant": [
+  {
+   "candidat": "tondelier",
+   "ok": true,
+   "recalcul": {
+    "solde_2032": -35.494,
+    "solde_avec_fragiles": -15.494,
+    "solde_strict": -35.494,
+    "lettre": "D",
+    "lettre_avec_fragiles": "D",
+    "il_dit_vrai": {
+     "ecarts": 0.0,
+     "montants": 0.0,
+     "taux": null,
+     "lettre": "rien à vérifier",
+     "lignes_confrontees": 0
+    },
+    "solde_annonce": null,
+    "annonces_chiffrees": 2
+   },
+   "publie": {
+    "solde_2032": -35.49,
+    "solde_avec_fragiles": -15.49,
+    "solde_strict": -35.49,
+    "lettre": "D",
+    "lettre_avec_fragiles": "D",
+    "idv_ecarts": null,
+    "idv_montants": null,
+    "idv_lettre": "rien à vérifier",
+    "solde_annonce": null
+   }
+  },
+  {
+   "candidat": "philippe",
+   "ok": true,
+   "recalcul": {
+    "solde_2032": -30.492,
+    "solde_avec_fragiles": -30.492,
+    "solde_strict": -30.492,
+    "lettre": "D",
+    "lettre_avec_fragiles": "D",
+    "il_dit_vrai": {
+     "ecarts": 0.0,
+     "montants": 0.0,
+     "taux": null,
+     "lettre": "rien à vérifier",
+     "lignes_confrontees": 0
+    },
+    "solde_annonce": 144.25,
+    "annonces_chiffrees": 7
+   },
+   "publie": {
+    "solde_2032": -30.49,
+    "solde_avec_fragiles": -30.49,
+    "solde_strict": -30.49,
+    "lettre": "D",
+    "lettre_avec_fragiles": "D",
+    "idv_ecarts": null,
+    "idv_montants": null,
+    "idv_lettre": "rien à vérifier",
+    "solde_annonce": 144.25
+   }
+  },
+  {
+   "candidat": "retailleau",
+   "ok": true,
+   "recalcul": {
+    "solde_2032": 47.656,
+    "solde_avec_fragiles": 51.256,
+    "solde_strict": -19.644,
+    "lettre": "B",
+    "lettre_avec_fragiles": "B",
+    "il_dit_vrai": {
+     "ecarts": 14.794,
+     "montants": 64.2,
+     "taux": 0.23044,
+     "lettre": "B",
+     "lignes_confrontees": 12
+    },
+    "solde_annonce": 141.44,
+    "annonces_chiffrees": 40
+   },
+   "publie": {
+    "solde_2032": 47.66,
+    "solde_avec_fragiles": 51.26,
+    "solde_strict": -19.64,
+    "lettre": "B",
+    "lettre_avec_fragiles": "B",
+    "idv_ecarts": 14.794,
+    "idv_montants": 64.2,
+    "idv_lettre": "B",
+    "solde_annonce": 141.44
+   }
+  },
+  {
+   "candidat": "lisnard",
+   "ok": true,
+   "recalcul": {
+    "solde_2032": -210.083,
+    "solde_avec_fragiles": -207.383,
+    "solde_strict": -210.083,
+    "lettre": "D",
+    "lettre_avec_fragiles": "D",
+    "il_dit_vrai": {
+     "ecarts": 5.3,
+     "montants": 20.2,
+     "taux": 0.26238,
+     "lettre": "C",
+     "lignes_confrontees": 3
+    },
+    "solde_annonce": 40.0,
+    "annonces_chiffrees": 5
+   },
+   "publie": {
+    "solde_2032": -210.08,
+    "solde_avec_fragiles": -207.38,
+    "solde_strict": -210.08,
+    "lettre": "D",
+    "lettre_avec_fragiles": "D",
+    "idv_ecarts": 5.3,
+    "idv_montants": 20.2,
+    "idv_lettre": "C",
+    "solde_annonce": 40.0
+   }
+  },
+  {
+   "candidat": "villepin",
+   "ok": true,
+   "recalcul": {
+    "solde_2032": -7.9,
+    "solde_avec_fragiles": -7.9,
+    "solde_strict": -7.9,
+    "lettre": "D",
+    "lettre_avec_fragiles": "D",
+    "il_dit_vrai": {
+     "ecarts": 0.0,
+     "montants": 0.0,
+     "taux": null,
+     "lettre": "rien à vérifier",
+     "lignes_confrontees": 0
+    },
+    "solde_annonce": 9.33,
+    "annonces_chiffrees": 8
+   },
+   "publie": {
+    "solde_2032": -7.9,
+    "solde_avec_fragiles": -7.9,
+    "solde_strict": -7.9,
+    "lettre": "D",
+    "lettre_avec_fragiles": "D",
+    "idv_ecarts": null,
+    "idv_montants": null,
+    "idv_lettre": "rien à vérifier",
+    "solde_annonce": 9.33
+   }
+  },
+  {
+   "candidat": "roussel",
+   "ok": true,
+   "recalcul": {
+    "solde_2032": -271.99,
+    "solde_avec_fragiles": -277.59,
+    "solde_strict": -271.99,
+    "lettre": "D",
+    "lettre_avec_fragiles": "D",
+    "il_dit_vrai": {
+     "ecarts": 0.0,
+     "montants": 29.0,
+     "taux": null,
+     "lettre": "rien à vérifier",
+     "lignes_confrontees": 2
+    },
+    "solde_annonce": -68.0,
+    "annonces_chiffrees": 3
+   },
+   "publie": {
+    "solde_2032": -271.99,
+    "solde_avec_fragiles": -277.59,
+    "solde_strict": -271.99,
+    "lettre": "D",
+    "lettre_avec_fragiles": "D",
+    "idv_ecarts": null,
+    "idv_montants": null,
+    "idv_lettre": "rien à vérifier",
+    "solde_annonce": -68.0
+   }
+  },
+  {
+   "candidat": "zemmour",
+   "ok": true,
+   "recalcul": {
+    "solde_2032": -61.567,
+    "solde_avec_fragiles": -41.067,
+    "solde_strict": -71.167,
+    "lettre": "D",
+    "lettre_avec_fragiles": "D",
+    "il_dit_vrai": {
+     "ecarts": 20.333,
+     "montants": 77.7,
+     "taux": 0.26169,
+     "lettre": "C",
+     "lignes_confrontees": 8
+    },
+    "solde_annonce": 139.996,
+    "annonces_chiffrees": 27
+   },
+   "publie": {
+    "solde_2032": -61.57,
+    "solde_avec_fragiles": -41.07,
+    "solde_strict": -71.17,
+    "lettre": "D",
+    "lettre_avec_fragiles": "D",
+    "idv_ecarts": 20.333,
+    "idv_montants": 77.7,
+    "idv_lettre": "C",
+    "solde_annonce": 140.0
+   }
+  },
+  {
+   "candidat": "le-pen",
+   "ok": true,
+   "recalcul": {
+    "solde_2032": -68.79,
+    "solde_avec_fragiles": -49.97,
+    "solde_strict": -101.09,
+    "lettre": "D",
+    "lettre_avec_fragiles": "D",
+    "il_dit_vrai": {
+     "ecarts": 10.145,
+     "montants": 72.43,
+     "taux": 0.14007,
+     "lettre": "B",
+     "lignes_confrontees": 14
+    },
+    "solde_annonce": 112.72,
+    "annonces_chiffrees": 123
+   },
+   "publie": {
+    "solde_2032": -68.79,
+    "solde_avec_fragiles": -49.97,
+    "solde_strict": -101.09,
+    "lettre": "D",
+    "lettre_avec_fragiles": "D",
+    "idv_ecarts": 10.145,
+    "idv_montants": 72.43,
+    "idv_lettre": "B",
+    "solde_annonce": 112.72
+   }
+  },
+  {
+   "candidat": "melenchon",
+   "ok": true,
+   "recalcul": {
+    "solde_2032": -167.98,
+    "solde_avec_fragiles": -152.98,
+    "solde_strict": -167.98,
+    "lettre": "D",
+    "lettre_avec_fragiles": "D",
+    "il_dit_vrai": {
+     "ecarts": 44.636,
+     "montants": 113.4,
+     "taux": 0.39362,
+     "lettre": "C",
+     "lignes_confrontees": 13
+    },
+    "solde_annonce": 49.7,
+    "annonces_chiffrees": 29
+   },
+   "publie": {
+    "solde_2032": -167.98,
+    "solde_avec_fragiles": -152.98,
+    "solde_strict": -167.98,
+    "lettre": "D",
+    "lettre_avec_fragiles": "D",
+    "idv_ecarts": 44.636,
+    "idv_montants": 113.4,
+    "idv_lettre": "C",
+    "solde_annonce": 49.7
+   }
+  },
+  {
+   "candidat": "glucksmann",
+   "ok": true,
+   "recalcul": {
+    "solde_2032": -75.29,
+    "solde_avec_fragiles": -55.29,
+    "solde_strict": -75.29,
+    "lettre": "D",
+    "lettre_avec_fragiles": "D",
+    "il_dit_vrai": {
+     "ecarts": 0.0,
+     "montants": 65.0,
+     "taux": null,
+     "lettre": "rien à vérifier",
+     "lignes_confrontees": 2
+    },
+    "solde_annonce": -46.0,
+    "annonces_chiffrees": 4
+   },
+   "publie": {
+    "solde_2032": -75.29,
+    "solde_avec_fragiles": -55.29,
+    "solde_strict": -75.29,
+    "lettre": "D",
+    "lettre_avec_fragiles": "D",
+    "idv_ecarts": null,
+    "idv_montants": null,
+    "idv_lettre": "rien à vérifier",
+    "solde_annonce": -46.0
+   }
+  },
+  {
+   "candidat": "attal",
+   "ok": true,
+   "recalcul": {
+    "solde_2032": -84.65,
+    "solde_avec_fragiles": -84.65,
+    "solde_strict": -84.65,
+    "lettre": "D",
+    "lettre_avec_fragiles": "D",
+    "il_dit_vrai": {
+     "ecarts": 42.94,
+     "montants": 62.0,
+     "taux": 0.69258,
+     "lettre": "D",
+     "lignes_confrontees": 3
+    },
+    "solde_annonce": 89.34,
+    "annonces_chiffrees": 8
+   },
+   "publie": {
+    "solde_2032": -84.65,
+    "solde_avec_fragiles": -84.65,
+    "solde_strict": -84.65,
+    "lettre": "D",
+    "lettre_avec_fragiles": "D",
+    "idv_ecarts": 42.94,
+    "idv_montants": 62.0,
+    "idv_lettre": "D",
+    "solde_annonce": 89.34
+   }
+  }
+ ],
+ "reprise_lignes_anciennes_valeurs": [
+  {
+   "candidat": "tondelier",
+   "ligne": "T-postes",
+   "champ": "retenu",
+   "recalcul": -17.71,
+   "publie": -17.71,
+   "ecart": 0.0
+  },
+  {
+   "candidat": "tondelier",
+   "ligne": "T-postes",
+   "champ": "favorable",
+   "recalcul": -12.65,
+   "publie": -12.65,
+   "ecart": 0.0
+  },
+  {
+   "candidat": "tondelier",
+   "ligne": "T-classes",
+   "champ": "defavorable",
+   "recalcul": -1.3979,
+   "publie": -1.398,
+   "ecart": 0.0001
+  },
+  {
+   "candidat": "philippe",
+   "ligne": "P-postes",
+   "champ": "retenu",
+   "recalcul": 12.65,
+   "publie": 12.65,
+   "ecart": 0.0
+  },
+  {
+   "candidat": "philippe",
+   "ligne": "P-total",
+   "champ": "favorable",
+   "recalcul": 86.15,
+   "publie": 86.15,
+   "ecart": -0.0
+  },
+  {
+   "candidat": "lisnard",
+   "ligne": "L-procureurs",
+   "champ": "retenu",
+   "recalcul": -0.1126,
+   "publie": -0.113,
+   "ecart": 0.0004
+  },
+  {
+   "candidat": "melenchon",
+   "ligne": "D-ens",
+   "champ": "retenu",
+   "recalcul": -0.506,
+   "publie": -0.506,
+   "ecart": 0.0
+  },
+  {
+   "candidat": "melenchon",
+   "ligne": "D-classes",
+   "champ": "retenu",
+   "recalcul": -0.7453,
+   "publie": -0.745,
+   "ecart": -0.0003
+  },
+  {
+   "candidat": "melenchon",
+   "ligne": "D-classes",
+   "champ": "defavorable",
+   "recalcul": -0.8919,
+   "publie": -0.892,
+   "ecart": 0.0001
+  },
+  {
+   "candidat": "attal",
+   "ligne": "A-postes",
+   "champ": "retenu",
+   "recalcul": 5.06,
+   "publie": 5.06,
+   "ecart": 0.0
+  },
+  {
+   "candidat": "attal",
+   "ligne": "A-magistrats",
+   "champ": "retenu",
+   "recalcul": -0.1518,
+   "publie": -0.15,
+   "ecart": -0.0018
+  },
+  {
+   "candidat": "retailleau",
+   "ligne": "F3-1",
+   "champ": "retenu",
+   "recalcul": 20.24,
+   "publie": 20.2,
+   "ecart": 0.04
+  },
+  {
+   "candidat": "zemmour",
+   "ligne": "L1",
+   "champ": "retenu",
+   "recalcul": 40.48,
+   "publie": 40.0,
+   "ecart": 0.48
+  },
+  {
+   "candidat": "roussel",
+   "ligne": "R1",
+   "champ": "retenu",
+   "recalcul": -300.0,
+   "publie": -300,
+   "ecart": 0.0
+  },
+  {
+   "candidat": "roussel",
+   "ligne": "R1 (R2 au repère, règle écrite)",
+   "champ": null,
+   "recalcul": -298.3,
+   "publie": null,
+   "ecart": null
+  },
+  {
+   "candidat": "le-pen",
+   "ligne": "RN25-20",
+   "champ": "retenu",
+   "recalcul": -1.1498,
+   "publie": -1.15,
+   "ecart": 0.0002
+  },
+  {
+   "candidat": "lisnard",
+   "ligne": "L-prisons",
+   "champ": "retenu",
+   "recalcul": -0.7665,
+   "publie": -0.77,
+   "ecart": 0.0035
+  },
+  {
+   "candidat": "zemmour",
+   "ligne": "Z-prisons",
+   "champ": "retenu",
+   "recalcul": -3.8325,
+   "publie": -3.8,
+   "ecart": -0.0325
+  },
+  {
+   "candidat": "melenchon",
+   "ligne": "T-SMIC à 1 700",
+   "champ": "retenu",
+   "recalcul": -15.0143,
+   "publie": -15.02,
+   "ecart": 0.0057
+  },
+  {
+   "candidat": "glucksmann",
+   "ligne": "G-SMIC",
+   "champ": "retenu",
+   "recalcul": -17.5855,
+   "publie": -17.59,
+   "ecart": 0.0045
+  }
+ ],
+ "lignes_touchees": {
+  "tondelier": [
+   {
+    "id": "T-postes",
+    "avant": {
+     "retenu": -17.71,
+     "favorable": -12.65,
+     "defavorable": -17.71,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 0.0
+    },
+    "apres": {
+     "retenu": -20.545,
+     "favorable": -14.675,
+     "defavorable": -20.545,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 0.0
+    }
+   },
+   {
+    "id": "T-classes",
+    "avant": {
+     "retenu": 0,
+     "favorable": 0,
+     "defavorable": -1.398,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 0.0
+    },
+    "apres": {
+     "retenu": 0,
+     "favorable": 0,
+     "defavorable": -1.622,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 0.0
+    }
+   }
+  ],
+  "philippe": [
+   {
+    "id": "P-postes",
+    "avant": {
+     "retenu": 12.65,
+     "favorable": 12.65,
+     "defavorable": 12.1,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 0.0
+    },
+    "apres": {
+     "retenu": 14.675,
+     "favorable": 14.675,
+     "defavorable": 12.1,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 0.0
+    }
+   },
+   {
+    "id": "P-total",
+    "avant": {
+     "retenu": 0,
+     "favorable": 86.15,
+     "defavorable": 0,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 120.0
+    },
+    "apres": {
+     "retenu": 0,
+     "favorable": 84.125,
+     "defavorable": 0,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 120.0
+    }
+   }
+  ],
+  "retailleau": [
+   {
+    "id": "F3-1",
+    "avant": {
+     "retenu": 20.2,
+     "favorable": 20.2,
+     "defavorable": 20.2,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 25.0
+    },
+    "apres": {
+     "retenu": 23.48,
+     "favorable": 23.48,
+     "defavorable": 23.48,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 25.0
+    }
+   }
+  ],
+  "lisnard": [
+   {
+    "id": "L-procureurs",
+    "avant": {
+     "retenu": -0.113,
+     "favorable": -0.113,
+     "defavorable": -0.113,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 0.0
+    },
+    "apres": {
+     "retenu": -0.131,
+     "favorable": -0.131,
+     "defavorable": -0.131,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 0.0
+    }
+   },
+   {
+    "id": "L-prisons",
+    "avant": {
+     "retenu": -0.77,
+     "favorable": -0.77,
+     "defavorable": -0.93,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 0.0
+    },
+    "apres": {
+     "retenu": -0.944,
+     "favorable": -0.944,
+     "defavorable": -0.944,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 0.0
+    }
+   },
+   {
+    "id": "L-succ",
+    "avant": null,
+    "apres": {
+     "retenu": -8.319,
+     "favorable": -8.319,
+     "defavorable": -8.319,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 0.0
+    }
+   },
+   {
+    "id": "L-transm",
+    "avant": {
+     "retenu": -2.6,
+     "favorable": -2.6,
+     "defavorable": -7.9,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 0.0
+    },
+    "apres": {
+     "retenu": 0,
+     "favorable": 0,
+     "defavorable": -7.9,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 0.0
+    }
+   },
+   {
+    "id": "L-CSGded",
+    "avant": null,
+    "apres": {
+     "retenu": null,
+     "favorable": null,
+     "defavorable": null,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 0.0
+    }
+   }
+  ],
+  "villepin": [],
+  "roussel": [
+   {
+    "id": "R1",
+    "avant": {
+     "retenu": -300,
+     "favorable": -300,
+     "defavorable": -300,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": -300
+    },
+    "apres": {
+     "retenu": -302.35,
+     "favorable": -302.35,
+     "defavorable": -302.35,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": -300
+    }
+   }
+  ],
+  "zemmour": [
+   {
+    "id": "L1",
+    "avant": {
+     "retenu": 40.0,
+     "favorable": 40.0,
+     "defavorable": 40.0,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 40.0
+    },
+    "apres": {
+     "retenu": 46.96,
+     "favorable": 46.96,
+     "defavorable": 40.0,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 40.0
+    }
+   },
+   {
+    "id": "Z-prisons",
+    "avant": {
+     "retenu": -3.8,
+     "favorable": -3.8,
+     "defavorable": -4.7,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 0.0
+    },
+    "apres": {
+     "retenu": -4.721,
+     "favorable": -4.721,
+     "defavorable": -4.721,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 0.0
+    }
+   },
+   {
+    "id": "Z-chomage",
+    "avant": null,
+    "apres": {
+     "retenu": 30.0,
+     "favorable": 30.0,
+     "defavorable": 30.0,
+     "fragile": false,
+     "strict_sortie": 30.0,
+     "annonce_2032": 30.0
+    }
+   },
+   {
+    "id": "Z-total",
+    "avant": {
+     "retenu": 0,
+     "favorable": 138.13,
+     "defavorable": 0,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 138.13
+    },
+    "apres": {
+     "retenu": 0,
+     "favorable": 108.13,
+     "defavorable": 0,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 108.13
+    }
+   },
+   {
+    "id": "Z-succ",
+    "avant": {
+     "retenu": -15.7,
+     "favorable": -15.7,
+     "defavorable": -20.8,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 0.0
+    },
+    "apres": {
+     "retenu": -8.319,
+     "favorable": -8.319,
+     "defavorable": -13.419,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 0.0
+    }
+   },
+   {
+    "id": "Z-prod",
+    "avant": {
+     "retenu": 0,
+     "favorable": 0,
+     "defavorable": 0,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 0.0
+    },
+    "apres": {
+     "retenu": 0,
+     "favorable": 0,
+     "defavorable": 0,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 0.0
+    }
+   }
+  ],
+  "le-pen": [
+   {
+    "id": "RN25-20",
+    "avant": {
+     "retenu": -1.15,
+     "favorable": -1.15,
+     "defavorable": -1.4,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": -1.0
+    },
+    "apres": {
+     "retenu": -1.416,
+     "favorable": -1.416,
+     "defavorable": -1.416,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": -1.0
+    }
+   },
+   {
+    "id": "RN24-04",
+    "avant": {
+     "retenu": 1.25,
+     "favorable": 1.25,
+     "defavorable": 1.25,
+     "fragile": false,
+     "strict_sortie": 1.25,
+     "annonce_2032": 1.25
+    },
+    "apres": {
+     "retenu": 0,
+     "favorable": 0,
+     "defavorable": 0,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 0.0
+    }
+   },
+   {
+    "id": "LP-IS",
+    "avant": null,
+    "apres": {
+     "retenu": -6.2,
+     "favorable": -6.2,
+     "defavorable": -6.2,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": -6.2
+    }
+   }
+  ],
+  "melenchon": [
+   {
+    "id": "D-ens",
+    "avant": {
+     "retenu": -0.506,
+     "favorable": -0.506,
+     "defavorable": -0.506,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": -0.5
+    },
+    "apres": {
+     "retenu": -0.587,
+     "favorable": -0.587,
+     "defavorable": -0.587,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": -0.5
+    }
+   },
+   {
+    "id": "D-classes",
+    "avant": {
+     "retenu": -0.745,
+     "favorable": -0.745,
+     "defavorable": -0.892,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 0.0
+    },
+    "apres": {
+     "retenu": -0.865,
+     "favorable": -0.865,
+     "defavorable": -1.035,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 0.0
+    }
+   },
+   {
+    "id": "D-cantine",
+    "avant": {
+     "retenu": -3.6,
+     "favorable": -3.6,
+     "defavorable": -3.6,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": -3.6
+    },
+    "apres": {
+     "retenu": -3.86,
+     "favorable": -3.86,
+     "defavorable": -4.65,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": -3.6
+    }
+   },
+   {
+    "id": "D-gratuite",
+    "avant": null,
+    "apres": {
+     "retenu": -3.31,
+     "favorable": -3.31,
+     "defavorable": -4.02,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 0.0
+    }
+   },
+   {
+    "id": "T-SMIC à 1 700",
+    "avant": {
+     "retenu": -15.02,
+     "favorable": -15.02,
+     "defavorable": -20.05,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 0.0
+    },
+    "apres": {
+     "retenu": -15.028,
+     "favorable": -15.028,
+     "defavorable": -20.05,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 0.0
+    }
+   }
+  ],
+  "glucksmann": [
+   {
+    "id": "G-SMIC",
+    "avant": {
+     "retenu": -17.59,
+     "favorable": -17.59,
+     "defavorable": -20.05,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 0.0
+    },
+    "apres": {
+     "retenu": -17.599,
+     "favorable": -17.599,
+     "defavorable": -20.05,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 0.0
+    }
+   }
+  ],
+  "attal": [
+   {
+    "id": "A-postes",
+    "avant": {
+     "retenu": 5.06,
+     "favorable": 5.06,
+     "defavorable": 5.06,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 7.0
+    },
+    "apres": {
+     "retenu": 5.87,
+     "favorable": 5.87,
+     "defavorable": 5.87,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 7.0
+    }
+   },
+   {
+    "id": "A-magistrats",
+    "avant": {
+     "retenu": -0.15,
+     "favorable": -0.15,
+     "defavorable": -0.15,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 0.0
+    },
+    "apres": {
+     "retenu": -0.176,
+     "favorable": -0.176,
+     "defavorable": -0.176,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 0.0
+    }
+   },
+   {
+    "id": "A-classes",
+    "avant": null,
+    "apres": {
+     "retenu": -0.639,
+     "favorable": -0.639,
+     "defavorable": -0.801,
+     "fragile": false,
+     "strict_sortie": null,
+     "annonce_2032": 0.0
+    }
+   }
+  ]
+ },
+ "avant": {
+  "tondelier": {
+   "solde_2032": -35.494,
+   "solde_avec_fragiles": -15.494,
+   "solde_strict": -35.494,
+   "lettre": "D",
+   "lettre_avec_fragiles": "D",
+   "il_dit_vrai": {
+    "ecarts": 0.0,
+    "montants": 0.0,
+    "taux": null,
+    "lettre": "rien à vérifier",
+    "lignes_confrontees": 0
+   },
+   "solde_annonce": null,
+   "annonces_chiffrees": 2
+  },
+  "philippe": {
+   "solde_2032": -30.492,
+   "solde_avec_fragiles": -30.492,
+   "solde_strict": -30.492,
+   "lettre": "D",
+   "lettre_avec_fragiles": "D",
+   "il_dit_vrai": {
+    "ecarts": 0.0,
+    "montants": 0.0,
+    "taux": null,
+    "lettre": "rien à vérifier",
+    "lignes_confrontees": 0
+   },
+   "solde_annonce": 144.25,
+   "annonces_chiffrees": 7
+  },
+  "retailleau": {
+   "solde_2032": 47.656,
+   "solde_avec_fragiles": 51.256,
+   "solde_strict": -19.644,
+   "lettre": "B",
+   "lettre_avec_fragiles": "B",
+   "il_dit_vrai": {
+    "ecarts": 14.794,
+    "montants": 64.2,
+    "taux": 0.23044,
+    "lettre": "B",
+    "lignes_confrontees": 12
+   },
+   "solde_annonce": 141.44,
+   "annonces_chiffrees": 40
+  },
+  "lisnard": {
+   "solde_2032": -210.083,
+   "solde_avec_fragiles": -207.383,
+   "solde_strict": -210.083,
+   "lettre": "D",
+   "lettre_avec_fragiles": "D",
+   "il_dit_vrai": {
+    "ecarts": 5.3,
+    "montants": 20.2,
+    "taux": 0.26238,
+    "lettre": "C",
+    "lignes_confrontees": 3
+   },
+   "solde_annonce": 40.0,
+   "annonces_chiffrees": 5
+  },
+  "villepin": {
+   "solde_2032": -7.9,
+   "solde_avec_fragiles": -7.9,
+   "solde_strict": -7.9,
+   "lettre": "D",
+   "lettre_avec_fragiles": "D",
+   "il_dit_vrai": {
+    "ecarts": 0.0,
+    "montants": 0.0,
+    "taux": null,
+    "lettre": "rien à vérifier",
+    "lignes_confrontees": 0
+   },
+   "solde_annonce": 9.33,
+   "annonces_chiffrees": 8
+  },
+  "roussel": {
+   "solde_2032": -271.99,
+   "solde_avec_fragiles": -277.59,
+   "solde_strict": -271.99,
+   "lettre": "D",
+   "lettre_avec_fragiles": "D",
+   "il_dit_vrai": {
+    "ecarts": 0.0,
+    "montants": 29.0,
+    "taux": null,
+    "lettre": "rien à vérifier",
+    "lignes_confrontees": 2
+   },
+   "solde_annonce": -68.0,
+   "annonces_chiffrees": 3
+  },
+  "zemmour": {
+   "solde_2032": -61.567,
+   "solde_avec_fragiles": -41.067,
+   "solde_strict": -71.167,
+   "lettre": "D",
+   "lettre_avec_fragiles": "D",
+   "il_dit_vrai": {
+    "ecarts": 20.333,
+    "montants": 77.7,
+    "taux": 0.26169,
+    "lettre": "C",
+    "lignes_confrontees": 8
+   },
+   "solde_annonce": 139.996,
+   "annonces_chiffrees": 27
+  },
+  "le-pen": {
+   "solde_2032": -68.79,
+   "solde_avec_fragiles": -49.97,
+   "solde_strict": -101.09,
+   "lettre": "D",
+   "lettre_avec_fragiles": "D",
+   "il_dit_vrai": {
+    "ecarts": 10.145,
+    "montants": 72.43,
+    "taux": 0.14007,
+    "lettre": "B",
+    "lignes_confrontees": 14
+   },
+   "solde_annonce": 112.72,
+   "annonces_chiffrees": 123
+  },
+  "melenchon": {
+   "solde_2032": -167.98,
+   "solde_avec_fragiles": -152.98,
+   "solde_strict": -167.98,
+   "lettre": "D",
+   "lettre_avec_fragiles": "D",
+   "il_dit_vrai": {
+    "ecarts": 44.636,
+    "montants": 113.4,
+    "taux": 0.39362,
+    "lettre": "C",
+    "lignes_confrontees": 13
+   },
+   "solde_annonce": 49.7,
+   "annonces_chiffrees": 29
+  },
+  "glucksmann": {
+   "solde_2032": -75.29,
+   "solde_avec_fragiles": -55.29,
+   "solde_strict": -75.29,
+   "lettre": "D",
+   "lettre_avec_fragiles": "D",
+   "il_dit_vrai": {
+    "ecarts": 0.0,
+    "montants": 65.0,
+    "taux": null,
+    "lettre": "rien à vérifier",
+    "lignes_confrontees": 2
+   },
+   "solde_annonce": -46.0,
+   "annonces_chiffrees": 4
+  },
+  "attal": {
+   "solde_2032": -84.65,
+   "solde_avec_fragiles": -84.65,
+   "solde_strict": -84.65,
+   "lettre": "D",
+   "lettre_avec_fragiles": "D",
+   "il_dit_vrai": {
+    "ecarts": 42.94,
+    "montants": 62.0,
+    "taux": 0.69258,
+    "lettre": "D",
+    "lignes_confrontees": 3
+   },
+   "solde_annonce": 89.34,
+   "annonces_chiffrees": 8
+  }
+ },
+ "apres": {
+  "tondelier": {
+   "solde_2032": -38.329,
+   "solde_avec_fragiles": -18.329,
+   "solde_strict": -38.329,
+   "lettre": "D",
+   "lettre_avec_fragiles": "D",
+   "il_dit_vrai": {
+    "ecarts": 0.0,
+    "montants": 0.0,
+    "taux": null,
+    "lettre": "rien à vérifier",
+    "lignes_confrontees": 0
+   },
+   "solde_annonce": null,
+   "annonces_chiffrees": 2
+  },
+  "philippe": {
+   "solde_2032": -28.467,
+   "solde_avec_fragiles": -28.467,
+   "solde_strict": -28.467,
+   "lettre": "D",
+   "lettre_avec_fragiles": "D",
+   "il_dit_vrai": {
+    "ecarts": 0.0,
+    "montants": 0.0,
+    "taux": null,
+    "lettre": "rien à vérifier",
+    "lignes_confrontees": 0
+   },
+   "solde_annonce": 144.25,
+   "annonces_chiffrees": 7
+  },
+  "retailleau": {
+   "solde_2032": 50.936,
+   "solde_avec_fragiles": 54.536,
+   "solde_strict": -16.364,
+   "lettre": "B",
+   "lettre_avec_fragiles": "B",
+   "il_dit_vrai": {
+    "ecarts": 11.514,
+    "montants": 64.2,
+    "taux": 0.17935,
+    "lettre": "B",
+    "lignes_confrontees": 12
+   },
+   "solde_annonce": 141.44,
+   "annonces_chiffrees": 40
+  },
+  "lisnard": {
+   "solde_2032": -215.994,
+   "solde_avec_fragiles": -213.294,
+   "solde_strict": -215.994,
+   "lettre": "D",
+   "lettre_avec_fragiles": "D",
+   "il_dit_vrai": {
+    "ecarts": 5.3,
+    "montants": 20.2,
+    "taux": 0.26238,
+    "lettre": "C",
+    "lignes_confrontees": 3
+   },
+   "solde_annonce": 40.0,
+   "annonces_chiffrees": 5
+  },
+  "villepin": {
+   "solde_2032": -7.9,
+   "solde_avec_fragiles": -7.9,
+   "solde_strict": -7.9,
+   "lettre": "D",
+   "lettre_avec_fragiles": "D",
+   "il_dit_vrai": {
+    "ecarts": 0.0,
+    "montants": 0.0,
+    "taux": null,
+    "lettre": "rien à vérifier",
+    "lignes_confrontees": 0
+   },
+   "solde_annonce": 9.33,
+   "annonces_chiffrees": 8
+  },
+  "roussel": {
+   "solde_2032": -274.34,
+   "solde_avec_fragiles": -279.94,
+   "solde_strict": -274.34,
+   "lettre": "D",
+   "lettre_avec_fragiles": "D",
+   "il_dit_vrai": {
+    "ecarts": 2.35,
+    "montants": 29.0,
+    "taux": null,
+    "lettre": "rien à vérifier",
+    "lignes_confrontees": 2
+   },
+   "solde_annonce": -68.0,
+   "annonces_chiffrees": 3
+  },
+  "zemmour": {
+   "solde_2032": -18.147,
+   "solde_avec_fragiles": 2.353,
+   "solde_strict": -57.747,
+   "lettre": "D",
+   "lettre_avec_fragiles": "C",
+   "il_dit_vrai": {
+    "ecarts": 20.333,
+    "montants": 77.7,
+    "taux": 0.26169,
+    "lettre": "C",
+    "lignes_confrontees": 8
+   },
+   "solde_annonce": 139.996,
+   "annonces_chiffrees": 28
+  },
+  "le-pen": {
+   "solde_2032": -76.506,
+   "solde_avec_fragiles": -57.686,
+   "solde_strict": -107.556,
+   "lettre": "D",
+   "lettre_avec_fragiles": "D",
+   "il_dit_vrai": {
+    "ecarts": 10.145,
+    "montants": 72.43,
+    "taux": 0.14007,
+    "lettre": "B",
+    "lignes_confrontees": 14
+   },
+   "solde_annonce": 105.27,
+   "annonces_chiffrees": 123
+  },
+  "melenchon": {
+   "solde_2032": -171.759,
+   "solde_avec_fragiles": -156.759,
+   "solde_strict": -171.759,
+   "lettre": "D",
+   "lettre_avec_fragiles": "D",
+   "il_dit_vrai": {
+    "ecarts": 44.977,
+    "montants": 117.0,
+    "taux": 0.38442,
+    "lettre": "C",
+    "lignes_confrontees": 14
+   },
+   "solde_annonce": 49.7,
+   "annonces_chiffrees": 29
+  },
+  "glucksmann": {
+   "solde_2032": -75.299,
+   "solde_avec_fragiles": -55.299,
+   "solde_strict": -75.299,
+   "lettre": "D",
+   "lettre_avec_fragiles": "D",
+   "il_dit_vrai": {
+    "ecarts": 0.0,
+    "montants": 65.0,
+    "taux": null,
+    "lettre": "rien à vérifier",
+    "lignes_confrontees": 2
+   },
+   "solde_annonce": -46.0,
+   "annonces_chiffrees": 4
+  },
+  "attal": {
+   "solde_2032": -84.505,
+   "solde_avec_fragiles": -84.505,
+   "solde_strict": -84.505,
+   "lettre": "D",
+   "lettre_avec_fragiles": "D",
+   "il_dit_vrai": {
+    "ecarts": 42.13,
+    "montants": 62.0,
+    "taux": 0.67952,
+    "lettre": "D",
+    "lignes_confrontees": 3
+   },
+   "solde_annonce": 89.34,
+   "annonces_chiffrees": 8
+  }
+ },
+ "variantes": [
+  {
+   "candidat": "tondelier",
+   "variante": "Postes au programme de juillet seulement (30 200)",
+   "solde": -19.557,
+   "lettre": "D",
+   "solde_avec_fragiles": 0.443,
+   "lettre_avec_fragiles": "C"
+  },
+  {
+   "candidat": "tondelier",
+   "variante": "Classes de 19 et de 12 comptées en plus des créations de postes",
+   "solde": -39.951,
+   "lettre": "D",
+   "solde_avec_fragiles": -19.951,
+   "lettre_avec_fragiles": "D"
+  },
+  {
+   "candidat": "philippe",
+   "variante": "Postes à l'échelle de la fiche (12,1)",
+   "solde": -31.042,
+   "lettre": "D",
+   "solde_avec_fragiles": -31.042,
+   "lettre_avec_fragiles": "D"
+  },
+  {
+   "candidat": "philippe",
+   "variante": "Totaux non détaillés crédités (A3 et P-total au bout favorable)",
+   "solde": 105.658,
+   "lettre": "A",
+   "solde_avec_fragiles": 105.658,
+   "lettre_avec_fragiles": "A"
+  },
+  {
+   "candidat": "le-pen",
+   "variante": "200 000 postes ajoutés aux lignes du dossier",
+   "solde": -64.766,
+   "lettre": "D",
+   "solde_avec_fragiles": -45.946,
+   "lettre_avec_fragiles": "D"
+  },
+  {
+   "candidat": "zemmour",
+   "variante": "Total de 280 Md€ crédité en entier (Z-total au bout favorable)",
+   "solde": 89.983,
+   "lettre": "A",
+   "solde_avec_fragiles": 110.483,
+   "lettre_avec_fragiles": "A"
+  }
+ ]
+}

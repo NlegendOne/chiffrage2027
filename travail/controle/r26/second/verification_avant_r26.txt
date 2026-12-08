@@ -1,0 +1,35 @@
+Contrôle du point de départ : soldes recalculés ligne à ligne sur la grille publiée du 26/11/2026
+
+tondelier   conforme | solde   -35.494 (publié -35.49) | fragiles   -15.494 (-15.49) | strict   -35.494 (-35.49) | lettres D/D (D/D) | idv 0.0/0.0 rien à vérifier (None/None rien à vérifier) | annoncé None n=2 (None)
+philippe    conforme | solde   -30.492 (publié -30.49) | fragiles   -30.492 (-30.49) | strict   -30.492 (-30.49) | lettres D/D (D/D) | idv 0.0/0.0 rien à vérifier (None/None rien à vérifier) | annoncé 144.25 n=7 (144.25)
+retailleau  conforme | solde    47.656 (publié 47.66) | fragiles    51.256 (51.26) | strict   -19.644 (-19.64) | lettres B/B (B/B) | idv 14.794/64.2 B (14.794/64.2 B) | annoncé 141.44 n=40 (141.44)
+lisnard     conforme | solde  -210.083 (publié -210.08) | fragiles  -207.383 (-207.38) | strict  -210.083 (-210.08) | lettres D/D (D/D) | idv 5.3/20.2 C (5.3/20.2 C) | annoncé 40.0 n=5 (40.0)
+villepin    conforme | solde    -7.900 (publié -7.9) | fragiles    -7.900 (-7.9) | strict    -7.900 (-7.9) | lettres D/D (D/D) | idv 0.0/0.0 rien à vérifier (None/None rien à vérifier) | annoncé 9.33 n=8 (9.33)
+roussel     conforme | solde  -271.990 (publié -271.99) | fragiles  -277.590 (-277.59) | strict  -271.990 (-271.99) | lettres D/D (D/D) | idv 0.0/29.0 rien à vérifier (None/None rien à vérifier) | annoncé -68.0 n=3 (-68.0)
+zemmour     conforme | solde   -61.567 (publié -61.57) | fragiles   -41.067 (-41.07) | strict   -71.167 (-71.17) | lettres D/D (D/D) | idv 20.333/77.7 C (20.333/77.7 C) | annoncé 139.996 n=27 (140.0)
+le-pen      conforme | solde   -68.790 (publié -68.79) | fragiles   -49.970 (-49.97) | strict  -101.090 (-101.09) | lettres D/D (D/D) | idv 10.145/72.43 B (10.145/72.43 B) | annoncé 112.72 n=123 (112.72)
+melenchon   conforme | solde  -167.980 (publié -167.98) | fragiles  -152.980 (-152.98) | strict  -167.980 (-167.98) | lettres D/D (D/D) | idv 44.636/113.4 C (44.636/113.4 C) | annoncé 49.7 n=29 (49.7)
+glucksmann  conforme | solde   -75.290 (publié -75.29) | fragiles   -55.290 (-55.29) | strict   -75.290 (-75.29) | lettres D/D (D/D) | idv 0.0/65.0 rien à vérifier (None/None rien à vérifier) | annoncé -46.0 n=4 (-46.0)
+attal       conforme | solde   -84.650 (publié -84.65) | fragiles   -84.650 (-84.65) | strict   -84.650 (-84.65) | lettres D/D (D/D) | idv 42.94/62.0 D (42.94/62.0 D) | annoncé 89.34 n=8 (89.34)
+
+Lignes dépendantes recalculées avec les anciennes valeurs (50 600 €, 105 €, 1 502 €) :
+  tondelier   T-postes                         retenu       recalcul   -17.7100 publié -17.71 écart 0.0
+  tondelier   T-postes                         favorable    recalcul   -12.6500 publié -12.65 écart 0.0
+  tondelier   T-classes                        defavorable  recalcul    -1.3979 publié -1.398 écart 0.0001
+  philippe    P-postes                         retenu       recalcul    12.6500 publié 12.65 écart 0.0
+  philippe    P-total                          favorable    recalcul    86.1500 publié 86.15 écart -0.0
+  lisnard     L-procureurs                     retenu       recalcul    -0.1126 publié -0.113 écart 0.0004
+  melenchon   D-ens                            retenu       recalcul    -0.5060 publié -0.506 écart 0.0
+  melenchon   D-classes                        retenu       recalcul    -0.7453 publié -0.745 écart -0.0003
+  melenchon   D-classes                        defavorable  recalcul    -0.8919 publié -0.892 écart 0.0001
+  attal       A-postes                         retenu       recalcul     5.0600 publié 5.06 écart 0.0
+  attal       A-magistrats                     retenu       recalcul    -0.1518 publié -0.15 écart -0.0018
+  retailleau  F3-1                             retenu       recalcul    20.2400 publié 20.2 écart 0.04
+  zemmour     L1                               retenu       recalcul    40.4800 publié 40.0 écart 0.48
+  roussel     R1                               retenu       recalcul  -300.0000 publié -300 écart 0.0
+  roussel     R1 (R2 au repère, règle écrite)  None         recalcul  -298.3000 publié None écart None
+  le-pen      RN25-20                          retenu       recalcul    -1.1498 publié -1.15 écart 0.0002
+  lisnard     L-prisons                        retenu       recalcul    -0.7665 publié -0.77 écart 0.0035
+  zemmour     Z-prisons                        retenu       recalcul    -3.8325 publié -3.8 écart -0.0325
+  melenchon   T-SMIC à 1 700                   retenu       recalcul   -15.0143 publié -15.02 écart 0.0057
+  glucksmann  G-SMIC                           retenu       recalcul   -17.5855 publié -17.59 écart 0.0045

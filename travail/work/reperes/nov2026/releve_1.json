@@ -1,0 +1,472 @@
+[
+ {
+  "cle": "retailleau:F3-6",
+  "repere_min_md": 0.179,
+  "repere_max_md": 0.356
+ },
+ {
+  "cle": "villepin:V-niches",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "zemmour:L11",
+  "repere_min_md": 0.627,
+  "repere_max_md": 0.627
+ },
+ {
+  "cle": "le-pen:RN24-11",
+  "repere_min_md": 0.0,
+  "repere_max_md": 0.0
+ },
+ {
+  "cle": "le-pen:RN24-12",
+  "repere_min_md": 5.0,
+  "repere_max_md": 5.0
+ },
+ {
+  "cle": "le-pen:RN24-14",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-18",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-21",
+  "repere_min_md": 1.6,
+  "repere_max_md": 6.7
+ },
+ {
+  "cle": "le-pen:RN24-22",
+  "repere_min_md": 0.7,
+  "repere_max_md": 0.7
+ },
+ {
+  "cle": "le-pen:RN24-43",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-49",
+  "repere_min_md": 12.0,
+  "repere_max_md": 17.0
+ },
+ {
+  "cle": "le-pen:RN25-18",
+  "repere_min_md": 0.93,
+  "repere_max_md": 1.26
+ },
+ {
+  "cle": "le-pen:RN25-27",
+  "repere_min_md": 2.0,
+  "repere_max_md": 3.82
+ },
+ {
+  "cle": "le-pen:RN25-29",
+  "repere_min_md": 0.65,
+  "repere_max_md": 0.65
+ },
+ {
+  "cle": "le-pen:RN25-30",
+  "repere_min_md": 0.6,
+  "repere_max_md": 6.2
+ },
+ {
+  "cle": "le-pen:RN25-44",
+  "repere_min_md": 3.4,
+  "repere_max_md": 3.4
+ },
+ {
+  "cle": "le-pen:RN25-13",
+  "repere_min_md": 0.17,
+  "repere_max_md": 0.179
+ },
+ {
+  "cle": "le-pen:RN24-01",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-02",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-03",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-04",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-05",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-06",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-13",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-15",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-17",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-19",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-20",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-23",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-24",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-25",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-26",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-27",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-28",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-29",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-30",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-34",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-35",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-36",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-37",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-38",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-39",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-40",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-41",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-42",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-44",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN24-45",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN25-07",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN25-08",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN25-21",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN25-22",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN25-25",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN25-26",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN25-28",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN25-31",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN25-32",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN25-34",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN25-35",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN25-36",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN25-37",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN25-38",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN25-39",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN25-40",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN25-41",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN25-42",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN25-49",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN25-50",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN25-51",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN26-01",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN26-02",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN26-03",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN26-04",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN26-05",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN26-06",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN26-07",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN26-08",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN26-09",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN26-10",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN26-11",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN26-12",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN26-13",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN26-14",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN26-15",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN26-16",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN26-17",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN26-19",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN26-20",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN26-21",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN26-22",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:RN26-23",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:LP-decote",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "le-pen:LP-160",
+  "repere_min_md": null,
+  "repere_max_md": null
+ },
+ {
+  "cle": "melenchon:R-gafam",
+  "repere_min_md": 3.14,
+  "repere_max_md": 3.53
+ },
+ {
+  "cle": "attal:A-orga",
+  "repere_min_md": null,
+  "repere_max_md": null
+ }
+]

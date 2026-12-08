@@ -1,0 +1,114 @@
+{
+ "candidat": "Dominique de Villepin (La France humaniste), candidat déclaré le 20/11/2026",
+ "consulte_le": "2026-11-23",
+ "sources": [
+  {
+   "id": "VP",
+   "titre": "Programme « Réussir à nouveau. Une ambition pour la France » (258 propositions, 25 chapitres)",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+   "publie": "2026-11-20",
+   "lecture": "27 pages lues deux fois le 23/11/2026 (deux relevés rapprochés) ; chapitres archivés le 23/11/2026"
+  },
+  {
+   "id": "V0",
+   "titre": "Projet économique : 20 propositions (PDF, 5 p.), identique à la page programme/economie",
+   "url": "https://lafrancehumaniste.fr/programme/economie",
+   "fichier": "e4d9c2a8-Programme__conomique_de_Dominique_de_Villepin___20_propositions.pdf",
+   "lecture": "PDF lu en entier ; page vérifiée par l'outil de lecture automatique"
+  },
+  {
+   "id": "V1",
+   "titre": "Projet France 2027 (sommaire du programme)",
+   "url": "https://lafrancehumaniste.fr/france2027.html",
+   "lecture": "outil de lecture automatique"
+  },
+  {
+   "id": "V2",
+   "titre": "Chronique « Big Bang : la règle républicaine » (chantier Fiscalité)",
+   "url": "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html",
+   "publie": "2026-08-28",
+   "lecture": "navigateur, texte intégral",
+   "role": "seul texte chiffré du programme"
+  },
+  {
+   "id": "V3",
+   "titre": "« La dette c'est la défaite : choisir le sursaut »",
+   "url": "https://lafrancehumaniste.fr/articles/la-dette-cest-la-defaite.html",
+   "publie": "2026-08-21",
+   "lecture": "outil de lecture automatique"
+  },
+  {
+   "id": "V4",
+   "titre": "« Le moment français » (texte socle)",
+   "url": "https://lafrancehumaniste.fr/articles/le-moment-francais-sorbonne.html",
+   "publie": "2026-03-27",
+   "lecture": "outil de lecture automatique"
+  },
+  {
+   "id": "V5",
+   "titre": "« Le sursaut budgétaire »",
+   "url": "https://lafrancehumaniste.fr/articles/le-sursaut-budgetaire.html",
+   "publie": "2025-09-08",
+   "lecture": "outil de lecture automatique"
+  },
+  {
+   "id": "V6",
+   "titre": "« Vers une protection sociale rénovée »",
+   "url": "https://lafrancehumaniste.fr/articles/protection-sociale.html",
+   "publie": "2025-12-04",
+   "lecture": "outil de lecture automatique"
+  },
+  {
+   "id": "V7",
+   "titre": "« Un nouveau monde du travail »",
+   "url": "https://lafrancehumaniste.fr/articles/un-nouveau-monde-du-travail.html",
+   "publie": "2025-12-08",
+   "lecture": "outil de lecture automatique"
+  },
+  {
+   "id": "V8",
+   "titre": "Chantiers : école, écologie, agriculture, IA (2), culture, institutions, Europe",
+   "url": "https://lafrancehumaniste.fr/articles/<slug>.html",
+   "publie": "2026-02 à 2026-09",
+   "lecture": "outil de lecture automatique, un par un"
+  },
+  {
+   "id": "V9",
+   "titre": "Liste des 53 chroniques",
+   "url": "https://lafrancehumaniste.fr/chroniques.html",
+   "lecture": "outil de lecture automatique"
+  }
+ ],
+ "reperes": [
+  {
+   "id": "W1",
+   "titre": "Institut Montaigne 2022 : ISF progressif renforcé, seuil 2 M€, assiette large = +15 à +22 Md€/an (17 au centre)",
+   "url": "https://www.institutmontaigne.org/presidentielle-2022/yannick-jadot/retablir-lisf-et-le-transformer-en-isf-climatique"
+  },
+  {
+   "id": "W2",
+   "titre": "Institut Montaigne 2022 : ISF rétabli à l'identique (2017) = +3 Md€/an",
+   "url": "https://www.institutmontaigne.org/presidentielle-2022/anne-hidalgo/instaurer-un-isf-climatique"
+  },
+  {
+   "id": "W3",
+   "titre": "Cour des comptes (12/2025) : fraude fiscale « mal chiffrée », niveau global « méconnu »",
+   "url": "https://www.actu-juridique.fr/fiscalite/fiscal-finances/la-lutte-contre-la-fraude-fiscale-un-chiffrage-impossible/"
+  },
+  {
+   "id": "W4",
+   "titre": "Institut Montaigne 2022 : enseignants +10 % = 5 Md€/an (4,1 à 5,8)",
+   "url": "https://www.institutmontaigne.org/presidentielle-2022/legislatives-2022/ensemble/revaloriser-les-salaires-des-enseignants-de-10"
+  },
+  {
+   "id": "W5",
+   "titre": "Observatoire des inégalités (12/11/2025) : deux points de CSG sur tous les revenus = 28 Md€",
+   "url": "https://www.inegalites.fr/Budget-la-CSG-est-le-seul-impot-qui-puisse-assurer-un-effort-commun-et-nous"
+  },
+  {
+   "id": "W6",
+   "titre": "Institut Montaigne 2022 : baisse supplémentaire de 30 Md€ des impôts de production = 25,2 Md€ (23,8 à 30)",
+   "url": "https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour/baisser-les-impots-de-production-de-30-milliards-deuros-supplementaires/"
+  }
+ ]
+}

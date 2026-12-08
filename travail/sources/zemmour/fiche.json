@@ -1,0 +1,1073 @@
+{
+ "candidat": "zemmour",
+ "nom": "Éric Zemmour",
+ "parti": "Reconquête",
+ "etape": "7",
+ "methode": "METHODE_V6.md",
+ "mention": "programme non officialisé par le candidat ; chiffres mis en avant par Reconquête",
+ "statut": "candidature déclarée le 10/11/2026 (TF1) ; programme complet non publié (meeting de lancement le 21/11/2026)",
+ "date_programme": "site de campagne (priorités, novembre 2026) ; plan Knafo sans date (© 2026)",
+ "consulte_le": "2026-11-15",
+ "montants_annonces": {
+  "plan_knafo": [
+   {
+    "id": "L1",
+    "mesure": "Non-remplacement de 800 000 départs administratifs sur le quinquennat (sur 2,3 millions de départs naturels)",
+    "montant_bas": 40,
+    "montant_haut": 40,
+    "source": "Z3"
+   },
+   {
+    "id": "L2",
+    "mesure": "Gains de productivité de l'IA dans les fonctions administratives (rapport IGF-IGAS 2025 cité)",
+    "montant_bas": 5,
+    "montant_haut": 5,
+    "source": "Z3"
+   },
+   {
+    "id": "L3",
+    "mesure": "Prestations non contributives (RSA, APL, allocations familiales) réservées aux citoyens français",
+    "montant_bas": 15,
+    "montant_haut": 20,
+    "source": "Z3"
+   },
+   {
+    "id": "L4",
+    "mesure": "RSA limité à trois ans pour les personnes en capacité de travailler",
+    "montant_bas": 4.8,
+    "montant_haut": 4.8,
+    "source": "Z3"
+   },
+   {
+    "id": "L5",
+    "mesure": "Fraude sociale et retrait des aides aux délinquants et criminels",
+    "montant_bas": 2,
+    "montant_haut": 3,
+    "source": "Z3"
+   },
+   {
+    "id": "L6",
+    "mesure": "Fin du soutien public aux renouvelables intermittentes",
+    "montant_bas": 8,
+    "montant_haut": 8,
+    "source": "Z3"
+   },
+   {
+    "id": "L7",
+    "mesure": "Fin de la politique de la ville",
+    "montant_bas": 8,
+    "montant_haut": 8,
+    "source": "Z3"
+   },
+   {
+    "id": "L8",
+    "mesure": "Suppression de l'Anah",
+    "montant_bas": 6,
+    "montant_haut": 6,
+    "source": "Z3"
+   },
+   {
+    "id": "L9",
+    "mesure": "Suppression de l'Ademe, hors renouvelables (ligne 6)",
+    "montant_bas": 3.4,
+    "montant_haut": 3.4,
+    "source": "Z3"
+   },
+   {
+    "id": "L10",
+    "mesure": "Suppression de la mise en relation de France Travail",
+    "montant_bas": 4,
+    "montant_haut": 4,
+    "source": "Z3"
+   },
+   {
+    "id": "L11",
+    "mesure": "Suppression des ARS",
+    "montant_bas": 1,
+    "montant_haut": 1,
+    "source": "Z3"
+   },
+   {
+    "id": "L12",
+    "mesure": "Suppression d'autres structures (Arcom, Conseil national du bruit, HCE, Observatoire de la laïcité, Haut Comité pour le logement…)",
+    "montant_bas": 1,
+    "montant_haut": 1,
+    "source": "Z3"
+   },
+   {
+    "id": "L13",
+    "mesure": "Suppression du CESE et des Ceser",
+    "montant_bas": 0.066,
+    "montant_haut": 0.066,
+    "source": "Z3"
+   },
+   {
+    "id": "L14",
+    "mesure": "Suppression de l'aide publique au développement et de l'AFD",
+    "montant_bas": 14,
+    "montant_haut": 14,
+    "source": "Z3"
+   },
+   {
+    "id": "L15",
+    "mesure": "Retour au budget de l'UE d'avant le Covid et dotation française",
+    "montant_bas": 14,
+    "montant_haut": 14,
+    "source": "Z3"
+   },
+   {
+    "id": "L16",
+    "mesure": "Fin de la gratuité des études pour les étudiants étrangers",
+    "montant_bas": 4,
+    "montant_haut": 4,
+    "source": "Z3"
+   },
+   {
+    "id": "L17",
+    "mesure": "Fin de l'AME",
+    "montant_bas": 1.3,
+    "montant_haut": 1.3,
+    "source": "Z3"
+   },
+   {
+    "id": "L18",
+    "mesure": "Hausse du coût des visas",
+    "montant_bas": 0.7,
+    "montant_haut": 0.7,
+    "source": "Z3"
+   },
+   {
+    "id": "L19",
+    "mesure": "Hébergement d'urgence interdit aux étrangers en situation irrégulière",
+    "montant_bas": 0.7,
+    "montant_haut": 0.7,
+    "source": "Z3"
+   },
+   {
+    "id": "L20",
+    "mesure": "Aide juridictionnelle réservée aux Français",
+    "montant_bas": 0.1,
+    "montant_haut": 0.1,
+    "source": "Z3"
+   },
+   {
+    "id": "L21",
+    "mesure": "Privatisation de l'audiovisuel public (+ cession d'actifs non chiffrée)",
+    "montant_bas": 4,
+    "montant_haut": 4,
+    "source": "Z3"
+   },
+   {
+    "id": "L22",
+    "mesure": "Subventions aux associations « politisées »",
+    "montant_bas": 1,
+    "montant_haut": 2,
+    "source": "Z3"
+   },
+   {
+    "id": "L23",
+    "mesure": "Subventions à la presse",
+    "montant_bas": 0.2,
+    "montant_haut": 0.2,
+    "source": "Z3"
+   },
+   {
+    "id": "L24",
+    "mesure": "Subventions aux syndicats",
+    "montant_bas": 0.1,
+    "montant_haut": 0.1,
+    "source": "Z3"
+   }
+  ],
+  "candidat": [
+   {
+    "mesure": "Baisse de la dépense publique",
+    "montant": "au moins 100 Md€ par an",
+    "source": "Z5 (19/05/2026)"
+   },
+   {
+    "mesure": "Baisse des dépenses et des impôts",
+    "montant": "280 Md€ (selon i24NEWS, non retrouvé en source primaire)",
+    "source": "Z6"
+   },
+   {
+    "mesure": "Suppression de la CSG des actifs",
+    "montant": "« 10 % de hausse de revenus », sans coût",
+    "source": "Z1"
+   },
+   {
+    "mesure": "Taxes sur les carburants",
+    "montant": "« 40 centimes de baisse » (novembre 2026) ; « baisser d'un tiers l'accise » (mai 2026), sans coût",
+    "source": "Z1, Z5"
+   },
+   {
+    "mesure": "Fin des droits de succession et de l'impôt sur la fortune",
+    "montant": "sans coût",
+    "source": "Z1"
+   },
+   {
+    "mesure": "100 000 places de prison en 24 mois",
+    "montant": "sans coût",
+    "source": "Z1"
+   }
+  ],
+  "livre_selon_la_presse": [
+   {
+    "mesure": "Suppression de la CSG sur les revenus d'activité",
+    "montant": 87.5,
+    "source": "S103 (tribune), non vérifié"
+   },
+   {
+    "mesure": "Baisse des impôts de production",
+    "montant": 16,
+    "source": "S103 (tribune), non vérifié"
+   },
+   {
+    "mesure": "Plan d'économies du livre",
+    "montant": "130 Md€ en 15 mesures",
+    "source": "AFP (La Gazette, Public Sénat)"
+   }
+  ]
+ },
+ "totaux": {
+  "economies": "140 Md€ par an « au minimum » ; somme des lignes 138,4 à 145,4 Md€ (calcul de l'auteur)",
+  "candidat": "au moins 100 Md€ de baisse des dépenses par an",
+  "baisses_d_impots": "non chiffrées par le candidat",
+  "croissance": "aucune",
+  "cible": "aucune",
+  "horizon": "non précisé"
+ },
+ "fact_check": {
+  "confrontes": [
+   {
+    "id": "L7",
+    "ligne": "Fin de la politique de la ville",
+    "montant": 8.0,
+    "ecart_min": 6.293,
+    "ecart_max": 7.249,
+    "verdict": "surestimé",
+    "repere": "Ce qui disparaît avec la politique de la ville, ce sont ses dépenses propres, pas les crédits de droit commun que le document de politique transversale « Ville » recense dans les quartiers (prestations, écoles, police : 19,98 Md€ au PLF 2026, dont 12,62 Md€ de prime d'activité et autres prestations ; selon le Sénat, cette « évaluation ne peut pas être considérée comme un chiffrage réel »). Repère de 0,751 Md€, crédits de l'État au PLF 2027 (programme 147, 0,6191 ; dotation politique de la ville, 0,1316 en crédits de paiement ; Sénat, rapports généraux du 19/11/2026), à 1,707 Md€ en 2032 (calcul de l'auteur) : programme 147 hors contribution de l'État au renouvellement urbain (0,4905), paiements du nouveau programme national de renouvellement urbain (NPNRU) par l'ANRU, quelle que soit leur ressource (État, Action Logement, bailleurs ; 4,6 Md€ de 2028 à 2032 selon le Sénat, rapport d'information n° 616, soit 0,92 par an), dotation politique de la ville (0,1316) et dépenses fiscales de la politique de la ville encore en vigueur en 2032 (0,165 : nouvelle exonération en quartier prioritaire, 0,155 à terme, et foncière solidaire, 0,010 ; l'abattement de taxe foncière prend fin en 2031 et le coût de l'exonération des zones franches en 2032 n'est pas trouvé). L'ANRU, Action Logement Services et la Caisse de garantie du logement locatif social sont des administrations publiques (Insee, liste des ODAC, 2023). Écart : 8 - 1,707 à 8 - 0,751.",
+    "origine_comparaison": "données officielles (Sénat, PLF 2027 et rapport n° 616) ; calcul de l'auteur",
+    "annee_comparaison": "2027 et 2032",
+    "modification": " ; 06/12/2026, R93 : repère en fourchette (jusqu'au 06/12/2026 : programme 147, 0,65)"
+   },
+   {
+    "id": "L8",
+    "ligne": "Suppression de l'Anah",
+    "montant": 6.0,
+    "ecart_min": 1.99,
+    "ecart_max": 4.8,
+    "verdict": "surestimé",
+    "repere": "Anah : 4,01 Md€ de budget d'aides en 2026 après un gel de crédits (délibération du 14/10/2026, LCP du 15/10/2026 ; 4,38 Md€ votés à l'origine), dont 1,4 Md€ de dotation de l'État en 2026 et 1,2 Md€ en 2027 (annexe au projet de loi de finances pour 2027, d'après l'AFP). Écart : 6 - 4,01 à 6 - 1,2.",
+    "origine_comparaison": "donnée officielle relayée par LCP et l'AFP",
+    "annee_comparaison": "2026",
+    "modification": "mise à jour du 05/12/2026 (R41)"
+   },
+   {
+    "id": "L9",
+    "ligne": "Suppression de l'Ademe, hors renouvelables (ligne 6)",
+    "montant": 3.4,
+    "ecart_min": 0.0,
+    "ecart_max": 1.31,
+    "verdict": "surestimé possible",
+    "repere": "Ademe : 2,094 Md€ d'autorisations d'engagement au PLF 2026 ; 3,4 Md€ de crédits gérés pour le compte de l'État selon l'agence (Reporterre, 2025). Écart : 0 à 3,4 - 2,094.",
+    "origine_comparaison": "donnée officielle (PLF 2026) ; chiffre de l'agence relayé par la presse",
+    "annee_comparaison": "2025 et 2026"
+   },
+   {
+    "id": "L14",
+    "ligne": "Suppression de l'aide publique au développement et de l'AFD",
+    "montant": 14.0,
+    "ecart_min": 10.83,
+    "ecart_max": 10.83,
+    "verdict": "surestimé",
+    "repere": "Crédits de la mission Aide publique au développement : 3,17 Md€ en 2027 (Sénat). Les 13,9 Md€ d'APD au sens de l'OCDE (2023) comprennent des dépenses hors de cette mission (allègements de dette, étudiants, réfugiés, part européenne) que la suppression de l'APD et de l'AFD ne fait pas disparaître du budget.",
+    "origine_comparaison": "donnée officielle (Sénat, PLF 2027)",
+    "annee_comparaison": "2026"
+   },
+   {
+    "id": "L16",
+    "ligne": "Fin de la gratuité des études pour les étudiants étrangers",
+    "montant": 4.0,
+    "ecart_min": 0.3,
+    "ecart_max": 0.3,
+    "verdict": "surestimé",
+    "repere": "Le coût total des étudiants étrangers est de 3,7 Md€, Européens compris (Campus France), que le droit de l'Union interdit de traiter différemment : l'économie est inférieure à 3,7 Md€. Écart d'au moins 0,3.",
+    "origine_comparaison": "chiffrage d'un tiers (Campus France)",
+    "annee_comparaison": "2022"
+   },
+   {
+    "id": "L17",
+    "ligne": "Fin de l'AME",
+    "montant": 1.3,
+    "ecart_min": 0.0,
+    "ecart_max": 0.6,
+    "verdict": "cohérent (fourchette de 1,21 à 1,57 Md€)",
+    "repere": "Fin de l'AME sans remplacement : 1,21 Md€ de crédits et environ 1,57 Md€ de dépense réelle attendue en 2027 (Sénat, PLF 2027, mission Santé) ; 0,7 Md€ pour une AME remplacée par une aide d'urgence, autre mesure (Institut Montaigne, 2024). 1,3 Md€ entre dans la fourchette.",
+    "origine_comparaison": "donnée officielle (Sénat) ; chiffrage d'un tiers (Institut Montaigne)",
+    "annee_comparaison": "2024 et 2026"
+   },
+   {
+    "id": "L21",
+    "ligne": "Privatisation de l'audiovisuel public (+ cession d'actifs non chiffrée)",
+    "montant": 4.0,
+    "ecart_min": 0.18,
+    "ecart_max": 2.0,
+    "verdict": "surestimé",
+    "repere": "Privatisation hors France Médias Monde : 2 Md€ (Institut Montaigne, programme du RN, 2024) ; concours publics à l'audiovisuel public : 3,82 Md€ au PLF 2027. Écart : 4 - 3,82 à 4 - 2.",
+    "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne) ; donnée officielle (PLF 2027)",
+    "annee_comparaison": "2024 et 2026"
+   },
+   {
+    "id": "L11",
+    "ligne": "Suppression des ARS",
+    "montant": 1.0,
+    "ecart_min": 0.191,
+    "ecart_max": 0.191,
+    "verdict": "surestimé",
+    "repere": "Fonctionnement des agences régionales de santé en 2026 : subvention de l'État de 625,9 M€ en loi de finances pour 2026 (commission des finances du Sénat, note de présentation du PLF 2027, mission « Travail et emploi », p. 47, d'après les documents budgétaires) et contribution des régimes obligatoires d'assurance maladie de 183,2 M€ (arrêté du 19/01/2026, JO du 23/01/2026), soit 0,809 Md€ (calcul de l'auteur). Selon le projet annuel de performances 2026 (p. 238, lu sur le document), ce sont les deux financements du fonctionnement des agences ; les subventions d'autres programmes et la contribution de la CNSA qu'il cite (p. 240) : montants non trouvés. Le fonds d'intervention régional finance des soins et des actions de prévention que le plan ne dit pas arrêter : non compté. Le plan compte 1 Md€.",
+    "origine_comparaison": "données officielles (loi de finances pour 2026, d'après la commission des finances du Sénat ; arrêté du 19/01/2026), additionnées par l'auteur",
+    "annee_comparaison": "2026",
+    "ajout": "mise à jour de novembre 2026"
+   },
+   {
+    "id": "L1",
+    "ligne": "Non-remplacement de 800 000 départs administratifs sur le quinquennat (sur 2,3 millions de départs naturels)",
+    "montant": 40.0,
+    "ecart_min": 0.0,
+    "ecart_max": 0.0,
+    "verdict": "favorable au solde (montant annoncé inférieur au repère)",
+    "repere": "800 000 postes x 59 700 € par poste (calcul de l'auteur, méthode § 2.9 : rémunération des salariés des administrations publiques en 2025, cotisations employeur comprises, divisée par leur emploi en équivalent temps plein, Insee, comptes nationaux ; même coût par poste pour tous les candidats) = 47,76 Md€. Le plan compte 40 Md€ : montant inférieur au repère, sans effet défavorable sur le solde. Il compte 800 000 départs sur 2,3 millions de départs naturels, toutes causes (DGAFP : 481 600 sorties en 2024), et non sur les seuls départs à la retraite.",
+    "origine_comparaison": "calcul de l'auteur à partir de données officielles (Insee)",
+    "annee_comparaison": "2025",
+    "modification": "mise à jour du 27/11/2026"
+   }
+  ],
+  "a_risque": [
+   {
+    "id": "L3",
+    "ligne": "Prestations non contributives (RSA, APL, allocations familiales) réservées aux citoyens français",
+    "montant": 17.5,
+    "raison": "Préférence nationale pour des prestations non contributives : obstacle constitutionnel et conventionnel (Conseil constitutionnel, 1990 ; CEDH, 1996), comme pour le RN.",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "L6",
+    "ligne": "Fin du soutien public aux renouvelables intermittentes",
+    "montant": 8.0,
+    "raison": "Soutien public aux renouvelables : 10,67 Md€ à la charge de l'État en 2027 (CRE), engagés par contrats pluriannuels ; seule une partie des nouveaux contrats peut être évitée pendant le mandat.",
+    "origine_comparaison": "donnée officielle (CRE)",
+    "annee_comparaison": "2026"
+   },
+   {
+    "id": "L15",
+    "ligne": "Retour au budget de l'UE d'avant le Covid et dotation française",
+    "montant": 14.0,
+    "raison": "Contribution française d'environ 31 Md€ en 2027 contre 20,1 Md€ par an sur 2014-2020 ; le budget pluriannuel de l'Union est fixé par une décision révisable à l'unanimité : rien sans accord européen.",
+    "origine_comparaison": "donnée officielle (Sénat) et presse spécialisée",
+    "annee_comparaison": "2024 et 2026"
+   }
+  ],
+  "non_verifiables": [
+   {
+    "id": "L2",
+    "ligne": "Gains de productivité de l'IA dans les fonctions administratives (rapport IGF-IGAS 2025 cité)",
+    "montant": 5.0,
+    "raison": "Le plan cite un rapport IGF-IGAS de 2025 sans en donner le chiffre ; aucun chiffrage public de cette économie trouvé (à vérifier à l'étape 9).",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "L5",
+    "ligne": "Fraude sociale et retrait des aides aux délinquants et criminels",
+    "montant": 2.5,
+    "raison": "HCFiPS : près de 0,68 Md€ recouvrés en 2024 (note de janvier 2026) ; ce n'est pas le gain de la mesure. La v5 utilisait le ratio de l'Institut Montaigne sur la fraude, abandonné comme repère à l'étape 4 (sensibilité seulement).",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "L10",
+    "ligne": "Suppression de la mise en relation de France Travail",
+    "montant": 4.0,
+    "raison": "France Travail coûte environ 6,4 Md€ de fonds publics en 2026 (1,16 Md€ de subvention de l'État et 5,2 Md€ de contribution de l'Unédic) ; aucune donnée sur la part de la mise en relation.",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "L12",
+    "ligne": "Suppression d'autres structures (Arcom, Conseil national du bruit, HCE, Observatoire de la laïcité, Haut Comité pour le logement…)",
+    "montant": 1.0,
+    "raison": "Liste ouverte (« … ») : le périmètre n'est pas vérifiable.",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "L13",
+    "ligne": "Suppression du CESE et des Ceser",
+    "montant": 0.066,
+    "raison": "Non vérifié (montant marginal).",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "L18",
+    "ligne": "Hausse du coût des visas",
+    "montant": 0.7,
+    "raison": "Aucun repère trouvé sur le rendement d'une hausse des visas.",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "L19",
+    "ligne": "Hébergement d'urgence interdit aux étrangers en situation irrégulière",
+    "montant": 0.7,
+    "raison": "Aucun repère trouvé sur la part des étrangers en situation irrégulière dans l'hébergement d'urgence.",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "L20",
+    "ligne": "Aide juridictionnelle réservée aux Français",
+    "montant": 0.1,
+    "raison": "Aucun repère trouvé.",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "L22",
+    "ligne": "Subventions aux associations « politisées »",
+    "montant": 1.5,
+    "raison": "Critère « politisées » non défini : périmètre non vérifiable.",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "L23",
+    "ligne": "Subventions à la presse",
+    "montant": 0.2,
+    "raison": "Aides à la presse : montant non vérifié.",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "L24",
+    "ligne": "Subventions aux syndicats",
+    "montant": 0.1,
+    "raison": "Aucun repère trouvé.",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "L4",
+    "ligne": "RSA limité à trois ans pour les personnes en capacité de travailler",
+    "montant": 4.8,
+    "raison": "Calcul du programme (13,7 Md€ de RSA, dont 5,5 pour les allocataires de plus de trois ans, moins 13 % d'étrangers), sans repère de tiers ; les allocataires inaptes au travail, exclus de la mesure, ne sont pas retirés du calcul. Plus classée « à risque » depuis la v6.8 : aucun obstacle juridique documenté trouvé (ni décision du Conseil constitutionnel ni avis du Conseil d'État sur une durée maximale du RSA ; la conditionnalité du RSA a été validée sous réserve le 14/12/2023, loi pour le plein emploi).",
+    "origine_comparaison": "calcul de la candidate à partir de données DREES (page des preuves)",
+    "annee_comparaison": "2024"
+   },
+   {
+    "id": "Z-chomage",
+    "ligne": "Assurance chômage : douze mois d'indemnisation au plus (dix-huit aujourd'hui), allocation de 75 % du salaire puis 50 %, trois mois de travail pour un mois indemnisé, aucune indemnisation après une rupture conventionnelle",
+    "montant": 30.0,
+    "raison": "Chiffrage de l'auteur sur les données de l'Unédic : deux des quatre paramètres sont chiffrables. La fin de l'indemnisation après une rupture conventionnelle porte sur 9,4 Md€ de dépenses d'allocation en 2024 ; une durée ramenée à douze mois économiserait près de 6 Md€ (scénario interne de l'Unédic de mai 2024, rapporté par Le Monde et l'AFP), en partie sur les mêmes allocataires. Trois mois de travail pour un mois indemnisé et une allocation de 75 % puis 50 % du salaire, plus élevée au départ qu'aujourd'hui, ne sont pas chiffrables avec les données publiées. Ces chiffres ne permettent pas de dire si les 30 Md€ sont surestimés.",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null,
+    "ajout": "mise à jour du 27/11/2026"
+   }
+  ]
+ },
+ "incoherences": [
+  "Trois totaux d'économies : au moins 100 Md€ (le candidat, mai 2026), 130 Md€ en 15 mesures (le livre, selon l'AFP), 140 Md€ en 24 mesures (le site) ; 280 Md€ de baisse des dépenses et des impôts selon la presse (TF1, 10/11/2026).",
+  "« Au minimum 140 » : la somme des bornes basses des 24 lignes fait 138,4 Md€.",
+  "Carburants : « un tiers de l'accise » (mai 2026), puis « 40 centimes » (novembre 2026), soit davantage.",
+  "Le plan est titré « Budget 2026 » sur le site budget2027.fr ; aucune date de publication.",
+  "Votons 2027 présente comme programme 2027 des mesures tirées du programme européen de 2024 de Reconquête."
+ ],
+ "mesures_sans_montant": [
+  "remigration et immigration négative",
+  "logement social réservé aux Français",
+  "déserts médicaux",
+  "100 000 places de prison en 24 mois",
+  "suppression de la CSG des actifs",
+  "baisse de 40 centimes des taxes sur les carburants",
+  "fin des droits de succession",
+  "fin de l'impôt sur la fortune immobilière",
+  "fin du collège unique",
+  "cession d'actifs de l'audiovisuel public"
+ ],
+ "parametres_menages": [
+  "CSG supprimée sur les revenus d'activité (« 10 % de hausse de revenus pour tous les actifs »)",
+  "carburants : 40 centimes de taxes en moins par litre",
+  "droits de succession supprimés",
+  "IFI supprimé",
+  "prestations non contributives, allocations familiales et logement social réservés aux Français"
+ ],
+ "notes": {
+  "exactitude": {
+   "lignes_confrontees": 8,
+   "montant_confronte": 80.7,
+   "couverture": 0.576,
+   "ecart_milieu": 24.025,
+   "taux_erreur": 0.2977,
+   "seuil_atteint": true,
+   "note": 16.4,
+   "valeur_par_defaut": false,
+   "mention_perimetre": "programme non officialisé par le candidat ; chiffres mis en avant par Reconquête"
+  },
+  "transparence": {
+   "criteres": [
+    {
+     "valeur": 1,
+     "critere": "Plan chiffré publié en ligne",
+     "justification": "budget2027.fr : 24 lignes chiffrées du plan de Sarah Knafo, vice-présidente de Reconquête, lié depuis le site du parti et repris à son compte par le candidat à Toulon le 21/11/2026 ; le site du candidat n'a aucun montant. Règle appliquée (méthode, § 1, précision du 28/11/2026) : oui si le document porte plus de la moitié des montants retenus et s'il est publié en ligne par le candidat ou son parti, ou sur un site vers lequel l'un des deux renvoie"
+    },
+    {
+     "valeur": 1,
+     "critere": "Total en euros",
+     "justification": "« Un grand plan d'économie de 280 milliards d'euros, 140 milliards pour financer les baisses d'impôts [...], 140 milliards pour combler le déficit public » (discours de Toulon du 21/11/2026 (vidéo de la chaîne du candidat, transcription archivée))"
+    },
+    {
+     "valeur": 0,
+     "critere": "Total détaillé à plus de moitié",
+     "justification": "Les 24 lignes du plan font 138,4 à 145,4 Md€ (calcul de l'auteur), soit 49 à 52 % des 280 Md€ annoncés : entre deux lectures, la moins favorable (méthode, § 1)"
+    },
+    {
+     "valeur": 1,
+     "critere": "Horizon précisé",
+     "justification": "« À l'horizon 2032 » (discours de Toulon du 21/11/2026 (vidéo de la chaîne du candidat, transcription archivée))"
+    },
+    {
+     "valeur": 0,
+     "critere": "Hypothèse de croissance publiée",
+     "justification": "Aucune"
+    },
+    {
+     "valeur": 0,
+     "critere": "Sources ou méthode indiquées",
+     "justification": "Une source sur le plan (ligne 2, sans chiffre) ; la page des preuves du livre sourcée pour trois autres lignes (RSA, APD, renouvelables) : 4 lignes sur 24. Même seuil que Villepin (une seule référence : non). La v5 comptait oui"
+    },
+    {
+     "valeur": 1,
+     "critere": "Cible chiffrée de solde ou de déficit",
+     "justification": "Équilibre des comptes publics « et même en excédent » à l'horizon 2032 (discours de Toulon du 21/11/2026 (vidéo de la chaîne du candidat, transcription archivée))"
+    }
+   ],
+   "note": 42.9
+  },
+  "trous": {
+   "reference": "total du plan : 140 Md€ d'économies par an",
+   "non_rattache": [
+    0.0,
+    1.63
+   ],
+   "sans_chiffrage": [
+    {
+     "mesure": "Suppression de la CSG des actifs (« 10 % de hausse de revenus »)",
+     "cout": [
+      108.1,
+      108.1
+     ],
+     "calcul": "DREES : 70,3 % des 153,8 Md€ de CSG de 2024 (calcul de l'auteur) ; le livre dirait 87,5 Md€ (presse, non vérifié)",
+     "origine_comparaison": "calcul de l'auteur à partir d'une donnée officielle",
+     "annee_comparaison": "2024"
+    },
+    {
+     "mesure": "Fin des droits de succession",
+     "cout": [
+      15.7,
+      20.8
+     ],
+     "calcul": "15,7 Md€ de droits de succession (2023) ; 20,8 Md€ avec les donations (2024)",
+     "origine_comparaison": "donnée officielle",
+     "annee_comparaison": "2023 et 2024"
+    },
+    {
+     "mesure": "Baisse de 40 centimes des taxes sur les carburants",
+     "cout": [
+      10.5,
+      10.5
+     ],
+     "calcul": "au moins le tiers de l'accise (31,6 Md€ en 2024, soit 10,5 Md€, calcul de l'auteur), montant de la promesse du 19/05/2026 ; 40 centimes vont au-delà, coût exact non trouvé",
+     "origine_comparaison": "calcul de l'auteur à partir d'une donnée officielle",
+     "annee_comparaison": "2024"
+    },
+    {
+     "mesure": "Fin de l'impôt sur la fortune immobilière",
+     "cout": [
+      2.3,
+      2.3
+     ],
+     "calcul": "recettes de l'IFI en 2025 (DGFiP)",
+     "origine_comparaison": "donnée officielle",
+     "annee_comparaison": "2025"
+    }
+   ],
+   "non_chiffres_comptes_zero": "100 000 places de prison en 24 mois (aucun repère public pour la mesure telle que décrite ; plan de 15 000 places à 5,55 Md€, Sénat 2023), logement social réservé aux Français, déserts médicaux, remigration, école : comptés zéro",
+   "trou_bas": 136.6,
+   "trou_haut": 143.3,
+   "note": 0.0
+  },
+  "globale": 21.5,
+  "bande": "D",
+  "sensibilite": {
+   "departs_au_plafond_v5": {
+    "note": "L1 écart 3,6 à 21,8 (départs à la retraite seuls, v5)",
+    "taux": 0.4551,
+    "E": 0.8,
+    "G": 15.3
+   },
+   "critere_sources_compte": {
+    "T": 57.1,
+    "G": 26.5
+   },
+   "baisses_d_impot_imputees_sur_les_140": {
+    "note": "lecture où les baisses d'impôts sont financées par les économies annoncées : trou = coût des baisses moins 140, s'il est positif",
+    "C": 97.7,
+    "G": 46.0
+   },
+   "csg_au_chiffre_du_livre": {
+    "note": "CSG à 87,5 Md€ (livre, selon la presse) : trous toujours supérieurs à 72,5 Md€, note de trous nulle"
+   }
+  }
+ },
+ "corrections_pour_autres_etapes": [
+  "Jeu de données (étape 9) : fusionner l'entrée Knafo dans Zemmour avec la mention « programme non officialisé par le candidat ; chiffres mis en avant par Reconquête » ; date du programme : site de campagne de novembre 2026 ; 280 Md€ : chiffre de presse non retrouvé en source primaire.",
+  "Valeur par défaut (étape 9) : remplacer le taux des chiffres Knafo (34,9 %) par le taux calculé ici.",
+  "Cas-types (étape 9) : C1 (CSG des actifs supprimée, 40 centimes de moins par litre de carburant) ; C6 (droits de succession et IFI supprimés) ; ménages étrangers : prestations non contributives retirées.",
+  "Étape 9 : revérifier le programme après le meeting de lancement du 21/11/2026.",
+  "Étape 9, cohérence entre candidats : repère IFI (2,3 Md€ en 2025, DGFiP) et repère Ademe (PLF 2026) disponibles pour les autres programmes."
+ ],
+ "solde_2032_verifie": {
+  "liste_a_part": false,
+  "solde_2032": -79.09,
+  "solde_2032_points": -2.62,
+  "solde_avec_fragiles": -34.79,
+  "solde_avec_fragiles_points": -1.15,
+  "composantes": [
+   {
+    "id": "L1",
+    "libelle": "Non-remplacement de 800 000 départs administratifs sur le quinquennat (sur 2,3 millions de départs naturels)",
+    "source": "zemmour/fiche.json fact_check.confrontes L1",
+    "nature": "économie ou recette",
+    "montant_candidat": 40.0,
+    "categorie": "confrontée",
+    "traitement": "confrontée : 40.0 - écart min 0.0 (notre incertitude profite au candidat) ; autre bout 40.0 - 0.0",
+    "retenu": 40.0,
+    "favorable": 40.0,
+    "defavorable": 40.0,
+    "milieu": 40.0,
+    "fragile": false,
+    "ecart_max_applique": 40.0
+   },
+   {
+    "id": "L7",
+    "libelle": "Fin de la politique de la ville",
+    "source": "zemmour/fiche.json fact_check.confrontes L7",
+    "nature": "économie ou recette",
+    "montant_candidat": 8.0,
+    "categorie": "confrontée",
+    "traitement": "confrontée : 8.0 - écart min 7.35 (notre incertitude profite au candidat) ; autre bout 8.0 - 7.35",
+    "retenu": 0.65,
+    "favorable": 0.65,
+    "defavorable": 0.65,
+    "milieu": 0.65,
+    "fragile": false,
+    "ecart_max_applique": 0.65
+   },
+   {
+    "id": "L8",
+    "libelle": "Suppression de l'Anah",
+    "source": "zemmour/fiche.json fact_check.confrontes L8",
+    "nature": "économie ou recette",
+    "montant_candidat": 6.0,
+    "categorie": "confrontée",
+    "traitement": "confrontée : 6.0 - écart min 1.6 (notre incertitude profite au candidat) ; autre bout 6.0 - 4.8",
+    "retenu": 4.4,
+    "favorable": 4.4,
+    "defavorable": 1.2,
+    "milieu": 2.8,
+    "fragile": false,
+    "ecart_max_applique": 1.2
+   },
+   {
+    "id": "L9",
+    "libelle": "Suppression de l'Ademe, hors renouvelables (ligne 6)",
+    "source": "zemmour/fiche.json fact_check.confrontes L9",
+    "nature": "économie ou recette",
+    "montant_candidat": 3.4,
+    "categorie": "confrontée",
+    "traitement": "confrontée : 3.4 - écart min 0.0 (notre incertitude profite au candidat) ; autre bout 3.4 - 1.31",
+    "retenu": 3.4,
+    "favorable": 3.4,
+    "defavorable": 2.09,
+    "milieu": 2.745,
+    "fragile": false,
+    "ecart_max_applique": 2.09
+   },
+   {
+    "id": "L14",
+    "libelle": "Suppression de l'aide publique au développement et de l'AFD",
+    "source": "zemmour/fiche.json fact_check.confrontes L14",
+    "nature": "économie ou recette",
+    "montant_candidat": 14.0,
+    "categorie": "confrontée",
+    "traitement": "confrontée : 14.0 - écart min 10.83 (notre incertitude profite au candidat) ; autre bout 14.0 - 10.83",
+    "retenu": 3.17,
+    "favorable": 3.17,
+    "defavorable": 3.17,
+    "milieu": 3.17,
+    "fragile": false,
+    "ecart_max_applique": 3.17
+   },
+   {
+    "id": "L16",
+    "libelle": "Fin de la gratuité des études pour les étudiants étrangers",
+    "source": "zemmour/fiche.json fact_check.confrontes L16",
+    "nature": "économie ou recette",
+    "montant_candidat": 4.0,
+    "categorie": "confrontée",
+    "traitement": "confrontée : 4.0 - écart min 0.3 (notre incertitude profite au candidat) ; autre bout 4.0 - 0.3",
+    "retenu": 3.7,
+    "favorable": 3.7,
+    "defavorable": 3.7,
+    "milieu": 3.7,
+    "fragile": false,
+    "ecart_max_applique": 3.7
+   },
+   {
+    "id": "L17",
+    "libelle": "Fin de l'AME",
+    "source": "zemmour/fiche.json fact_check.confrontes L17",
+    "nature": "économie ou recette",
+    "montant_candidat": 1.3,
+    "categorie": "confrontée",
+    "traitement": "confrontée : 1.3 - écart min 0.6 (notre incertitude profite au candidat) ; autre bout 1.3 - 0.6",
+    "retenu": 0.7,
+    "favorable": 0.7,
+    "defavorable": 0.7,
+    "milieu": 0.7,
+    "fragile": false,
+    "ecart_max_applique": 0.7
+   },
+   {
+    "id": "L21",
+    "libelle": "Privatisation de l'audiovisuel public (+ cession d'actifs non chiffrée)",
+    "source": "zemmour/fiche.json fact_check.confrontes L21",
+    "nature": "économie ou recette",
+    "montant_candidat": 4.0,
+    "categorie": "confrontée",
+    "traitement": "confrontée : 4.0 - écart min 0.18 (notre incertitude profite au candidat) ; autre bout 4.0 - 2.0",
+    "retenu": 3.82,
+    "favorable": 3.82,
+    "defavorable": 2.0,
+    "milieu": 2.91,
+    "fragile": false,
+    "ecart_max_applique": 2.0
+   },
+   {
+    "id": "L3",
+    "libelle": "Prestations non contributives (RSA, APL, allocations familiales) réservées aux citoyens français",
+    "source": "zemmour/fiche.json fact_check.a_risque L3",
+    "nature": "économie",
+    "montant_candidat": 17.5,
+    "categorie": "à risque",
+    "traitement": "à risque (fiche) : exclu de la lettre ; compté au montant du candidat (milieu de fourchette pour L3) avec fragiles",
+    "retenu": 17.5,
+    "favorable": 17.5,
+    "defavorable": 17.5,
+    "milieu": 17.5,
+    "fragile": true
+   },
+   {
+    "id": "L4",
+    "libelle": "RSA limité à trois ans pour les personnes en capacité de travailler",
+    "source": "zemmour/fiche.json fact_check.a_risque L4",
+    "nature": "économie",
+    "montant_candidat": 4.8,
+    "categorie": "à risque",
+    "traitement": "à risque (fiche) : exclu de la lettre ; compté au montant du candidat (milieu de fourchette pour L3) avec fragiles",
+    "retenu": 4.8,
+    "favorable": 4.8,
+    "defavorable": 4.8,
+    "milieu": 4.8,
+    "fragile": true
+   },
+   {
+    "id": "L6",
+    "libelle": "Fin du soutien public aux renouvelables intermittentes",
+    "source": "zemmour/fiche.json fact_check.a_risque L6",
+    "nature": "économie",
+    "montant_candidat": 8.0,
+    "categorie": "à risque",
+    "traitement": "à risque (fiche) : exclu de la lettre ; compté au montant du candidat (milieu de fourchette pour L3) avec fragiles",
+    "retenu": 8.0,
+    "favorable": 8.0,
+    "defavorable": 8.0,
+    "milieu": 8.0,
+    "fragile": true
+   },
+   {
+    "id": "L15",
+    "libelle": "Retour au budget de l'UE d'avant le Covid et dotation française",
+    "source": "zemmour/fiche.json fact_check.a_risque L15",
+    "nature": "économie",
+    "montant_candidat": 14.0,
+    "categorie": "à risque",
+    "traitement": "à risque (fiche) : exclu de la lettre ; compté au montant du candidat (milieu de fourchette pour L3) avec fragiles",
+    "retenu": 14.0,
+    "favorable": 14.0,
+    "defavorable": 14.0,
+    "milieu": 14.0,
+    "fragile": true
+   },
+   {
+    "id": "L2",
+    "libelle": "Gains de productivité de l'IA dans les fonctions administratives (rapport IGF-IGAS 2025 cité)",
+    "source": "zemmour/fiche.json fact_check.non_verifiables L2",
+    "nature": "économie",
+    "montant_candidat": 5.0,
+    "categorie": "non vérifiable floue",
+    "traitement": "non crédité : gains de productivité de l'IA sans paramètre, rapport cité sans chiffre ; bout favorable",
+    "retenu": 0,
+    "favorable": 5.0,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "L5",
+    "libelle": "Fraude sociale et retrait des aides aux délinquants et criminels",
+    "source": "zemmour/fiche.json fact_check.non_verifiables L5",
+    "nature": "économie",
+    "montant_candidat": 2.5,
+    "categorie": "non vérifiable floue",
+    "traitement": "non crédité : fraude sans instrument chiffrable ; bout favorable",
+    "retenu": 0,
+    "favorable": 2.5,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "L10",
+    "libelle": "Suppression de la mise en relation de France Travail",
+    "source": "zemmour/fiche.json fact_check.non_verifiables L10",
+    "nature": "économie",
+    "montant_candidat": 4.0,
+    "categorie": "non vérifiable précise",
+    "traitement": "crédité : mesure précise (suppression de la mise en relation), sans repère public",
+    "retenu": 4.0,
+    "favorable": 4.0,
+    "defavorable": 4.0,
+    "milieu": 4.0,
+    "fragile": false
+   },
+   {
+    "id": "L11",
+    "libelle": "Suppression des ARS",
+    "source": "zemmour/fiche.json fact_check.non_verifiables L11",
+    "nature": "économie",
+    "montant_candidat": 1.0,
+    "categorie": "non vérifiable précise",
+    "traitement": "crédité : mesure précise (suppression des ARS), sans repère public",
+    "retenu": 1.0,
+    "favorable": 1.0,
+    "defavorable": 1.0,
+    "milieu": 1.0,
+    "fragile": false
+   },
+   {
+    "id": "L12",
+    "libelle": "Suppression d'autres structures (Arcom, Conseil national du bruit, HCE, Observatoire de la laïcité, Haut Comité pour le logement…)",
+    "source": "zemmour/fiche.json fact_check.non_verifiables L12",
+    "nature": "économie",
+    "montant_candidat": 1.0,
+    "categorie": "non vérifiable floue",
+    "traitement": "non crédité : liste ouverte (« … »), périmètre non défini ; bout favorable",
+    "retenu": 0,
+    "favorable": 1.0,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "L13",
+    "libelle": "Suppression du CESE et des Ceser",
+    "source": "zemmour/fiche.json fact_check.non_verifiables L13",
+    "nature": "économie",
+    "montant_candidat": 0.066,
+    "categorie": "non vérifiable précise",
+    "traitement": "crédité : mesure précise (CESE et Ceser), sans repère public",
+    "retenu": 0.066,
+    "favorable": 0.066,
+    "defavorable": 0.066,
+    "milieu": 0.066,
+    "fragile": false
+   },
+   {
+    "id": "L18",
+    "libelle": "Hausse du coût des visas",
+    "source": "zemmour/fiche.json fact_check.non_verifiables L18",
+    "nature": "économie",
+    "montant_candidat": 0.7,
+    "categorie": "non vérifiable floue",
+    "traitement": "non crédité : hausse des visas sans montant de hausse ; bout favorable",
+    "retenu": 0,
+    "favorable": 0.7,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "L19",
+    "libelle": "Hébergement d'urgence interdit aux étrangers en situation irrégulière",
+    "source": "zemmour/fiche.json fact_check.non_verifiables L19",
+    "nature": "économie",
+    "montant_candidat": 0.7,
+    "categorie": "non vérifiable précise",
+    "traitement": "crédité : mesure précise, sans repère public",
+    "retenu": 0.7,
+    "favorable": 0.7,
+    "defavorable": 0.7,
+    "milieu": 0.7,
+    "fragile": false
+   },
+   {
+    "id": "L20",
+    "libelle": "Aide juridictionnelle réservée aux Français",
+    "source": "zemmour/fiche.json fact_check.non_verifiables L20",
+    "nature": "économie",
+    "montant_candidat": 0.1,
+    "categorie": "non vérifiable précise",
+    "traitement": "crédité : mesure précise, sans repère public",
+    "retenu": 0.1,
+    "favorable": 0.1,
+    "defavorable": 0.1,
+    "milieu": 0.1,
+    "fragile": false
+   },
+   {
+    "id": "L22",
+    "libelle": "Subventions aux associations « politisées »",
+    "source": "zemmour/fiche.json fact_check.non_verifiables L22",
+    "nature": "économie",
+    "montant_candidat": 1.5,
+    "categorie": "non vérifiable floue",
+    "traitement": "non crédité : critère « politisées » non défini ; bout favorable",
+    "retenu": 0,
+    "favorable": 1.5,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "L23",
+    "libelle": "Subventions à la presse",
+    "source": "zemmour/fiche.json fact_check.non_verifiables L23",
+    "nature": "économie",
+    "montant_candidat": 0.2,
+    "categorie": "non vérifiable précise",
+    "traitement": "crédité : mesure précise (aides à la presse), sans repère public",
+    "retenu": 0.2,
+    "favorable": 0.2,
+    "defavorable": 0.2,
+    "milieu": 0.2,
+    "fragile": false
+   },
+   {
+    "id": "L24",
+    "libelle": "Subventions aux syndicats",
+    "source": "zemmour/fiche.json fact_check.non_verifiables L24",
+    "nature": "économie",
+    "montant_candidat": 0.1,
+    "categorie": "non vérifiable précise",
+    "traitement": "crédité : mesure précise, sans repère public",
+    "retenu": 0.1,
+    "favorable": 0.1,
+    "defavorable": 0.1,
+    "milieu": 0.1,
+    "fragile": false
+   },
+   {
+    "id": "Z-CSG",
+    "libelle": "Suppression de la CSG des actifs",
+    "source": "zemmour/fiche.json notes.trous.sans_chiffrage",
+    "nature": "coût",
+    "montant_candidat": null,
+    "categorie": "chiffrage de l'auteur",
+    "traitement": "70,3 % des 153,8 Md€ de CSG 2024 (DREES) = 108,1 ; bout favorable 87,5 (chiffre attribué au livre par la presse, non vérifié)",
+    "retenu": -108.1,
+    "favorable": -87.5,
+    "defavorable": -108.1,
+    "milieu": -108.1,
+    "fragile": false
+   },
+   {
+    "id": "Z-succ",
+    "libelle": "Fin des droits de succession",
+    "source": "zemmour/fiche.json notes.trous.sans_chiffrage",
+    "nature": "coût",
+    "montant_candidat": null,
+    "categorie": "chiffrage de l'auteur",
+    "traitement": "15,7 (successions seules, le plus favorable) ; 20,8 avec les donations",
+    "retenu": -15.7,
+    "favorable": -15.7,
+    "defavorable": -20.8,
+    "milieu": -15.7,
+    "fragile": false
+   },
+   {
+    "id": "Z-carb",
+    "libelle": "Baisse de 40 centimes des taxes sur les carburants",
+    "source": "zemmour/fiche.json notes.trous.sans_chiffrage ; volume Ufip 47,5 Md de litres (ruffin/fiche.json D6)",
+    "nature": "coût",
+    "montant_candidat": null,
+    "categorie": "chiffrage de l'auteur",
+    "traitement": "deux promesses (un tiers de l'accise en mai, 40 centimes en novembre) : la plus récente et la moins favorable ; 0,40 x 47,5 Md de litres = 19,0 (calcul de l'auteur) ; 10,5 au bout favorable",
+    "retenu": -19.0,
+    "favorable": -10.5,
+    "defavorable": -19.0,
+    "milieu": -19.0,
+    "fragile": false
+   },
+   {
+    "id": "Z-IFI",
+    "libelle": "Fin de l'IFI",
+    "source": "zemmour/fiche.json notes.trous.sans_chiffrage",
+    "nature": "coût",
+    "montant_candidat": null,
+    "categorie": "chiffrage de l'auteur",
+    "traitement": "recettes 2025 (DGFiP)",
+    "retenu": -2.3,
+    "favorable": -2.3,
+    "defavorable": -2.3,
+    "milieu": -2.3,
+    "fragile": false
+   },
+   {
+    "id": "Z-prisons",
+    "libelle": "100 000 places de prison en 24 mois",
+    "source": "zemmour/fiche.json notes.trous.non_chiffres_comptes_zero",
+    "nature": "coût",
+    "montant_candidat": null,
+    "categorie": "non chiffrée",
+    "traitement": "investissement achevé avant 2032 ; coût de fonctionnement non trouvé : 0",
+    "retenu": 0,
+    "favorable": 0,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   }
+  ],
+  "source": "synthese/grille_finale.json (choix de Nicolas du 15/11/2026, 3 h 45)"
+ },
+ "modifications_relecture_r5": [
+  "AME cohérente (point 25) ; prisons 3,8 (point 26) ; carburants fragiles (point 27) ; CSG 152,4 (point 50) ; APD : borne de 13,9 rejetée (point 12)",
+  "50 600 € par poste étiqueté « calcul de l'auteur, méthode § 2.9 » (point 33)"
+ ],
+ "modifications_r11": [
+  "15/11/2026, v6.8 (R11, corrections de symétrie, décision de Nicolas) : L4 (RSA limité à trois ans) passe de « à risque » à « non vérifiable » ; plus fragile, comptée dans la lettre (4,8), faute d'obstacle juridique documenté (même traitement que la durée du RSA limitée chez Philippe ; limite 14 de la méthode, premier point)."
+ ],
+ "maj_2026-11-23": "Critères de transparence relus après le discours de Toulon du 21/11/2026 (transcription fournie par Nicolas, archivée)."
+}

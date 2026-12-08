@@ -1,0 +1,521 @@
+{
+ "meta": {
+  "date": "2026-11-27",
+  "objet": "second calcul de contrôle R28, écrit sans voir le premier",
+  "point_de_depart": "controle/r28/entree/grille_r27.json",
+  "regles": "solde 2032 = somme des retenus non fragiles ; avec fragiles = toutes ; strict = solde moins strict_sortie ; A >= 72,48 ; B >= 36,24 ; C >= 0 ; D < 0"
+ },
+ "philippe": {
+  "lignes_modifiees": [
+   {
+    "id": "P-chomage",
+    "libelle": "Assurance chômage : douze mois d'indemnisation au plus avant 50 ans",
+    "categorie": "chiffrage de l'auteur",
+    "retenu": 5.663,
+    "favorable": 5.663,
+    "defavorable": 5.571,
+    "traitement": "mesure précise non chiffrée par le candidat ; scénario de l'Unédic de mai 2024 : durée ramenée de 18 à 12 mois pour les moins de 53 ans, « près de 6 milliards » de dépenses en moins ; ramené aux moins de 50 ans par la part des 50 à 52 ans parmi les allocataires de moins de 53 ans sortant de droit en 2023 (Unédic, juin 2025, graphique 1 : 4 + 37 + 25 + 18 = 84 % sur 89 %) : 6 x 84 / 89 = 5.663 (calcul de l'auteur) ; autre bout 5.571, pondération par les mois de droit potentiel au-delà du douzième (455 sur 490) ; pondération par les mois indemnisés : 5.596 (830 sur 890) ; R28 (réponses du 27/11/2026, 23 h 04)"
+   },
+   {
+    "id": "P-postes",
+    "libelle": "250 000 postes en moins sur le quinquennat",
+    "categorie": "chiffrage de l'auteur",
+    "retenu": 14.925,
+    "favorable": 14.925,
+    "defavorable": 14.925,
+    "traitement": "mesure précise : 250 000 x 59 700 € = 14,93 (même coût par poste que pour les autres candidats, § 2.9) ; autre bout 12,1 (fiche, échelle v5) ; R26 (mise à jour du 27/11/2026) ; R28 : autre bout 12,1 retiré, comme les autres lignes de postes chiffrées par l'auteur"
+   },
+   {
+    "id": "P-total",
+    "libelle": "Économies annoncées au-delà des mesures détaillées (« près de 150 milliards d'économies »)",
+    "categorie": "non rattaché",
+    "retenu": 0,
+    "favorable": 78.212,
+    "defavorable": 0,
+    "traitement": "« Ramener le déficit sous 2,5 % de la richesse nationale à la fin du quinquennat, soit près de 150 milliards d'économies » ; moitié dépenses sociales, un quart État et collectivités, un quart croissance ; aucun montant par mesure : non crédité (N4, même règle que le total d'Attal) ; le candidat ne dit pas si ce total est un cumul ou un niveau annuel ; règle de lecture du 23/11/2026 (18 h 31) : économie sur une année, à la fin du quinquennat, ce que dit aussi la phrase du site, qui relie le total à la cible de déficit ; 150, moins le quart attendu de la croissance (37,5), moins les retraites (13,7) et les postes (14,93) comptés à part = 83,88 à l'autre bout ; lecture en cumul : 150 / 5 = 30 par an, rien ne reste (variante) ; R13 (mise à jour du 23/11/2026) ; R13 (mise à jour du 23/11/2026) ; R26 (mise à jour du 27/11/2026) ; R28 : chômage (5.663) compté à part, retiré comme les retraites et les postes : 78.212 à l'autre bout"
+   }
+  ],
+  "solde_2032": -24.16,
+  "solde_2032_points": -0.8,
+  "solde_avec_fragiles": -24.16,
+  "solde_avec_fragiles_points": -0.8,
+  "solde_strict": -24.16,
+  "lettre": "D",
+  "lettre_avec_fragiles": "D",
+  "r27": {
+   "solde_2032": -29.82,
+   "solde_avec_fragiles": -29.82,
+   "lettre": "D",
+   "lettre_avec_fragiles": "D"
+  },
+  "il_dit_vrai": {
+   "lignes_confrontees": 0,
+   "lettre": "rien à vérifier",
+   "mention": "moins de 3 montants confrontés",
+   "taux": null
+  },
+  "variantes": [
+   {
+    "variante": "floues créditées au montant du candidat",
+    "solde": -24.16,
+    "lettre": "D",
+    "solde_avec_fragiles": -24.16,
+    "lettre_avec_fragiles": "D",
+    "change_la_lettre": false,
+    "change_la_lettre_avec_fragiles": false
+   },
+   {
+    "variante": "totaux non détaillés crédités",
+    "solde": 104.05,
+    "lettre": "A",
+    "solde_avec_fragiles": 104.05,
+    "lettre_avec_fragiles": "A",
+    "change_la_lettre": true,
+    "change_la_lettre_avec_fragiles": true
+   },
+   {
+    "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
+    "solde": -24.16,
+    "lettre": "D",
+    "solde_avec_fragiles": -24.16,
+    "lettre_avec_fragiles": "D",
+    "change_la_lettre": false,
+    "change_la_lettre_avec_fragiles": false
+   },
+   {
+    "variante": "floues et totaux non détaillés crédités",
+    "solde": 104.05,
+    "lettre": "A",
+    "solde_avec_fragiles": 104.05,
+    "lettre_avec_fragiles": "A",
+    "change_la_lettre": true,
+    "change_la_lettre_avec_fragiles": true
+   },
+   {
+    "variante": "écarts confrontés au milieu",
+    "solde": -24.16,
+    "lettre": "D",
+    "solde_avec_fragiles": -24.16,
+    "lettre_avec_fragiles": "D",
+    "change_la_lettre": false,
+    "change_la_lettre_avec_fragiles": false
+   },
+   {
+    "variante": "écarts confrontés au maximum",
+    "solde": -24.16,
+    "lettre": "D",
+    "solde_avec_fragiles": -24.16,
+    "lettre_avec_fragiles": "D",
+    "change_la_lettre": false,
+    "change_la_lettre_avec_fragiles": false
+   },
+   {
+    "variante": "chiffrages de l'auteur à l'autre bout",
+    "solde": -26.41,
+    "lettre": "D",
+    "solde_avec_fragiles": -26.41,
+    "lettre_avec_fragiles": "D",
+    "change_la_lettre": false,
+    "change_la_lettre_avec_fragiles": false
+   },
+   {
+    "variante": "Retraites à 30 Md€ (année pleine, après 2032)",
+    "solde": -7.86,
+    "lettre": "D",
+    "solde_avec_fragiles": -7.86,
+    "lettre_avec_fragiles": "D",
+    "change_la_lettre": false,
+    "change_la_lettre_avec_fragiles": false
+   },
+   {
+    "variante": "150 Md€ lus comme un cumul sur cinq ans : rien ne reste hors croissance, retraites, postes et chômage (0)",
+    "solde": -24.16,
+    "lettre": "D",
+    "solde_avec_fragiles": -24.16,
+    "lettre_avec_fragiles": "D",
+    "change_la_lettre": false,
+    "change_la_lettre_avec_fragiles": false
+   }
+  ],
+  "variantes_qui_changent_la_lettre": [
+   "totaux non détaillés crédités",
+   "floues et totaux non détaillés crédités"
+  ]
+ },
+ "melenchon": {
+  "lignes_modifiees": [
+   {
+    "id": "D-classes",
+    "libelle": "19 élèves par classe, partout (premier et second degrés)",
+    "categorie": "chiffrage de l'auteur",
+    "retenu": -4.069,
+    "favorable": -4.069,
+    "defavorable": -4.069,
+    "traitement": "second degré public : part du public dans la baisse 2025-2035 (DEPP, DT 2026-E08, tableau 1 : collège 0.7949, formations GT 0.7972) appliquée aux baisses annuelles nationales 2026-2032 du texte (collège 340600, GT 107500) ; taux public : collège 10.2677 %, GT 6.8293 % ; collège public hors Segpa (ULIS comprises) 2557116 -> 120767 classes de 19 pour 100994 ; GT 1254794 -> 61532 pour 41102 ; 40203 classes x 1.9442 poste par classe = 78165 postes, moins 10 000 déjà comptés : 68165 x 59 700 € = 4.069 (calcul de l'auteur) ; premier degré public : aucune classe à créer ; R28"
+   }
+  ],
+  "solde_2032": -183.81,
+  "solde_2032_points": -6.09,
+  "solde_avec_fragiles": -168.81,
+  "solde_avec_fragiles_points": -5.59,
+  "solde_strict": -183.81,
+  "lettre": "D",
+  "lettre_avec_fragiles": "D",
+  "r27": {
+   "solde_2032": -183.83,
+   "solde_avec_fragiles": -168.83,
+   "lettre": "D",
+   "lettre_avec_fragiles": "D"
+  },
+  "il_dit_vrai": {
+   "lignes_confrontees": 14,
+   "lettre": "C",
+   "mention": null,
+   "taux": 0.3845
+  },
+  "variantes": [
+   {
+    "variante": "floues créditées au montant du candidat",
+    "solde": -148.31,
+    "lettre": "D",
+    "solde_avec_fragiles": -133.31,
+    "lettre_avec_fragiles": "D",
+    "change_la_lettre": false,
+    "change_la_lettre_avec_fragiles": false
+   },
+   {
+    "variante": "totaux non détaillés crédités",
+    "solde": -158.81,
+    "lettre": "D",
+    "solde_avec_fragiles": -143.81,
+    "lettre_avec_fragiles": "D",
+    "change_la_lettre": false,
+    "change_la_lettre_avec_fragiles": false
+   },
+   {
+    "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
+    "solde": -183.81,
+    "lettre": "D",
+    "solde_avec_fragiles": -168.81,
+    "lettre_avec_fragiles": "D",
+    "change_la_lettre": false,
+    "change_la_lettre_avec_fragiles": false
+   },
+   {
+    "variante": "floues et totaux non détaillés crédités",
+    "solde": -123.31,
+    "lettre": "D",
+    "solde_avec_fragiles": -108.31,
+    "lettre_avec_fragiles": "D",
+    "change_la_lettre": false,
+    "change_la_lettre_avec_fragiles": false
+   },
+   {
+    "variante": "écarts confrontés au milieu",
+    "solde": -198.34,
+    "lettre": "D",
+    "solde_avec_fragiles": -188.34,
+    "lettre_avec_fragiles": "D",
+    "change_la_lettre": false,
+    "change_la_lettre_avec_fragiles": false
+   },
+   {
+    "variante": "écarts confrontés au maximum",
+    "solde": -212.88,
+    "lettre": "D",
+    "solde_avec_fragiles": -207.88,
+    "lettre_avec_fragiles": "D",
+    "change_la_lettre": false,
+    "change_la_lettre_avec_fragiles": false
+   },
+   {
+    "variante": "chiffrages de l'auteur à l'autre bout",
+    "solde": -255.28,
+    "lettre": "D",
+    "solde_avec_fragiles": -240.28,
+    "lettre_avec_fragiles": "D",
+    "change_la_lettre": false,
+    "change_la_lettre_avec_fragiles": false
+   },
+   {
+    "variante": "Taxe Zucman comptée sans être classée fragile",
+    "solde": -168.81,
+    "lettre": "D",
+    "solde_avec_fragiles": -168.81,
+    "lettre_avec_fragiles": "D",
+    "change_la_lettre": false,
+    "change_la_lettre_avec_fragiles": false
+   },
+   {
+    "variante": "Rénovations financées hors budget par le pôle public bancaire (0)",
+    "solde": -162.78,
+    "lettre": "D",
+    "solde_avec_fragiles": -147.78,
+    "lettre_avec_fragiles": "D",
+    "change_la_lettre": false,
+    "change_la_lettre_avec_fragiles": false
+   },
+   {
+    "variante": "Point d'indice gelé jusqu'en 2032 en l'absence de mesure (27,2)",
+    "solde": -211.0,
+    "lettre": "D",
+    "solde_avec_fragiles": -196.0,
+    "lettre_avec_fragiles": "D",
+    "change_la_lettre": false,
+    "change_la_lettre_avec_fragiles": false
+   }
+  ],
+  "variantes_qui_changent_la_lettre": []
+ },
+ "lisnard": {
+  "lignes_modifiees": [
+   {
+    "id": "L-planchers",
+    "libelle": "Rétablir les peines planchers pour les récidivistes",
+    "categorie": "chiffrage de l'auteur",
+    "retenu": -0.189,
+    "favorable": -0.189,
+    "defavorable": -0.189,
+    "traitement": "la mesure de la loi du 10 août 2007 : 4 000 années de détention de plus par an (Infostat Justice n° 118, 2012) x 365 x 129,33 € = 0,189 ; R27 (réponses du 27/11/2026, 22 h 04) ; R28 : source primaire trouvée, montant inchangé"
+   }
+  ],
+  "solde_2032": -234.19,
+  "solde_2032_points": -7.75,
+  "solde_avec_fragiles": -231.49,
+  "solde_avec_fragiles_points": -7.67,
+  "solde_strict": -234.19,
+  "lettre": "D",
+  "lettre_avec_fragiles": "D",
+  "r27": {
+   "solde_2032": -234.19,
+   "solde_avec_fragiles": -231.49,
+   "lettre": "D",
+   "lettre_avec_fragiles": "D"
+  },
+  "il_dit_vrai": {
+   "lignes_confrontees": 3,
+   "lettre": "C",
+   "mention": null,
+   "taux": 0.26238
+  },
+  "variantes": [
+   {
+    "variante": "floues créditées au montant du candidat",
+    "solde": -234.19,
+    "lettre": "D",
+    "solde_avec_fragiles": -231.49,
+    "lettre_avec_fragiles": "D",
+    "change_la_lettre": false,
+    "change_la_lettre_avec_fragiles": false
+   },
+   {
+    "variante": "totaux non détaillés crédités",
+    "solde": -42.19,
+    "lettre": "D",
+    "solde_avec_fragiles": -39.49,
+    "lettre_avec_fragiles": "D",
+    "change_la_lettre": false,
+    "change_la_lettre_avec_fragiles": false
+   },
+   {
+    "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
+    "solde": -234.19,
+    "lettre": "D",
+    "solde_avec_fragiles": -231.49,
+    "lettre_avec_fragiles": "D",
+    "change_la_lettre": false,
+    "change_la_lettre_avec_fragiles": false
+   },
+   {
+    "variante": "floues et totaux non détaillés crédités",
+    "solde": -42.19,
+    "lettre": "D",
+    "solde_avec_fragiles": -39.49,
+    "lettre_avec_fragiles": "D",
+    "change_la_lettre": false,
+    "change_la_lettre_avec_fragiles": false
+   },
+   {
+    "variante": "écarts confrontés au milieu",
+    "solde": -234.19,
+    "lettre": "D",
+    "solde_avec_fragiles": -232.03,
+    "lettre_avec_fragiles": "D",
+    "change_la_lettre": false,
+    "change_la_lettre_avec_fragiles": false
+   },
+   {
+    "variante": "écarts confrontés au maximum",
+    "solde": -234.19,
+    "lettre": "D",
+    "solde_avec_fragiles": -232.59,
+    "lettre_avec_fragiles": "D",
+    "change_la_lettre": false,
+    "change_la_lettre_avec_fragiles": false
+   },
+   {
+    "variante": "chiffrages de l'auteur à l'autre bout",
+    "solde": -242.09,
+    "lettre": "D",
+    "solde_avec_fragiles": -239.39,
+    "lettre_avec_fragiles": "D",
+    "change_la_lettre": false,
+    "change_la_lettre_avec_fragiles": false
+   }
+  ],
+  "variantes_qui_changent_la_lettre": []
+ },
+ "calculs": {
+  "P-chomage": {
+   "economie_unedic_moins_53_ans": 6.0,
+   "graphique_1_unedic": {
+    "moins de 20 ans": {
+     "part_sortants_pct": 4,
+     "mois_indemnises": 6,
+     "droit_potentiel_mois": 15
+    },
+    "20 à 29 ans": {
+     "part_sortants_pct": 37,
+     "mois_indemnises": 9,
+     "droit_potentiel_mois": 17
+    },
+    "30 à 39 ans": {
+     "part_sortants_pct": 25,
+     "mois_indemnises": 11,
+     "droit_potentiel_mois": 18
+    },
+    "40 à 49 ans": {
+     "part_sortants_pct": 18,
+     "mois_indemnises": 11,
+     "droit_potentiel_mois": 18
+    },
+    "50 à 52 ans": {
+     "part_sortants_pct": 5,
+     "mois_indemnises": 12,
+     "droit_potentiel_mois": 19
+    },
+    "53 à 56 ans": {
+     "part_sortants_pct": 5,
+     "mois_indemnises": 15,
+     "droit_potentiel_mois": 24
+    },
+    "57 à 59 ans": {
+     "part_sortants_pct": 4,
+     "mois_indemnises": 17,
+     "droit_potentiel_mois": 28
+    },
+    "60 ans et plus": {
+     "part_sortants_pct": 2,
+     "mois_indemnises": 15,
+     "droit_potentiel_mois": 29
+    }
+   },
+   "parts_moins_50_dans_moins_53": {
+    "effectifs (part des sortants)": 0.94382,
+    "mois indemnisés (part x mois indemnisés)": 0.93258,
+    "mois de droit au-delà du 12e (part x (droit potentiel - 12))": 0.92857
+   },
+   "economies": {
+    "effectifs (part des sortants)": 5.663,
+    "mois indemnisés (part x mois indemnisés)": 5.596,
+    "mois de droit au-delà du 12e (part x (droit potentiel - 12))": 5.571
+   },
+   "retenu": 5.663,
+   "autre_bout": 5.571
+  },
+  "P-total": {
+   "favorable_r27": 83.875,
+   "favorable_r28": 78.212,
+   "retrait": 5.663,
+   "favorable_si_carence_aussi_retiree": 77.923
+  },
+  "D-classes": {
+   "part_public_baisse_college_2025_2035": 0.79488,
+   "part_public_baisse_gt_2025_2035": 0.79715,
+   "baisses_nationales_college_2026_2032": {
+    "2026": 37400,
+    "2027": 52200,
+    "2028": 56800,
+    "2029": 64200,
+    "2030": 50000,
+    "2031": 50000,
+    "2032": 30000
+   },
+   "baisses_nationales_gt_2026_2032": {
+    "2026": 4700,
+    "2027": 2300,
+    "2028": 13300,
+    "2029": 10800,
+    "2030": 20800,
+    "2031": 24700,
+    "2032": 30900
+   },
+   "baisse_publique_college": 270737,
+   "baisse_publique_gt": 85694,
+   "taux_public_college": 0.102677,
+   "taux_public_gt": 0.068293,
+   "eleves_college_public_hors_segpa_2032": 2294560,
+   "eleves_gt_public_2032": 1169100,
+   "classes_college_19": 120767,
+   "classes_gt_19": 61532,
+   "classes_a_creer": 40203,
+   "postes_par_classe": 1.94425,
+   "postes": 78165,
+   "postes_nets": 68165,
+   "cout_md": 4.069,
+   "r27_md": -4.097,
+   "lecture_a_baisse_en_effectif_retranchee_hors_segpa": {
+    "classes": 39772,
+    "cout_md": 4.019
+   },
+   "lecture_b_taux_national_pour_memoire": {
+    "classes": 40446,
+    "cout_md": 4.098
+   },
+   "lecture_c_ulis_hors_classes": {
+    "classes": 37858,
+    "cout_md": 3.797
+   },
+   "premier_degre_public_classes_19_max": 243699,
+   "premier_degre_classes_2025": 252144
+  }
+ },
+ "autres_candidats_inchanges": {
+  "tondelier": {
+   "solde_2032": -38.68,
+   "lettre": "D"
+  },
+  "retailleau": {
+   "solde_2032": 51.34,
+   "lettre": "B"
+  },
+  "lisnard": {
+   "solde_2032": -234.19,
+   "lettre": "D"
+  },
+  "villepin": {
+   "solde_2032": -7.9,
+   "lettre": "D"
+  },
+  "roussel": {
+   "solde_2032": -274.84,
+   "lettre": "D"
+  },
+  "zemmour": {
+   "solde_2032": -17.54,
+   "lettre": "D"
+  },
+  "le-pen": {
+   "solde_2032": -76.51,
+   "lettre": "D"
+  },
+  "glucksmann": {
+   "solde_2032": -75.3,
+   "lettre": "D"
+  },
+  "attal": {
+   "solde_2032": -83.77,
+   "lettre": "D"
+  }
+ }
+}

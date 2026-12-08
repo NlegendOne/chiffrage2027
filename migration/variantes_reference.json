@@ -1,0 +1,313 @@
+{
+ "ruffin": [
+  {
+   "libelle": "Taxe Zucman comptée sans être classée fragile",
+   "substitutions": {
+    "R1m": 18.5
+   },
+   "fragiles_comptees": [
+    "R1m"
+   ]
+  }
+ ],
+ "philippe": [
+  {
+   "libelle": "Retraites à 30 Md€ (année pleine, après 2032)",
+   "substitutions": {
+    "A1": 30.0
+   },
+   "fragiles_comptees": null
+  },
+  {
+   "libelle": "150 Md€ lus comme un cumul sur cinq ans : rien ne reste hors croissance, retraites et postes (0)",
+   "substitutions": {
+    "P-total": 0
+   },
+   "fragiles_comptees": null
+  }
+ ],
+ "retailleau": [
+  {
+   "libelle": "Âge de départ à 12 (livret)",
+   "substitutions": {
+    "F6-1": 12
+   },
+   "fragiles_comptees": null
+  },
+  {
+   "libelle": "CVAE au coût annoncé (4,3)",
+   "substitutions": {
+    "F14-CVAE": -4.3
+   },
+   "fragiles_comptees": null
+  },
+  {
+   "libelle": "Seuil zéro cotisation autofinancé (0)",
+   "substitutions": {
+    "R-seuil0": 0
+   },
+   "fragiles_comptees": null
+  },
+  {
+   "libelle": "9 000 € par logement non comptés (fiche)",
+   "substitutions": {
+    "R-9000": 0
+   },
+   "fragiles_comptees": null
+  },
+  {
+   "libelle": "Retour mécanique d'impôt sur les sociétés crédité (3,75)",
+   "substitutions": {
+    "F8-4": 3.75
+   },
+   "fragiles_comptees": null
+  }
+ ],
+ "lisnard": [
+  {
+   "libelle": "40 Md€ affectés à la dette (FAQ)",
+   "substitutions": {
+    "A5": 0,
+    "L-ens": -5.1
+   },
+   "fragiles_comptees": null
+  }
+ ],
+ "villepin": [
+  {
+   "libelle": "Niches à 43,3 (deux tiers de 65)",
+   "substitutions": {
+    "M3": 43.3
+   },
+   "fragiles_comptees": null
+  },
+  {
+   "libelle": "Niches : un seul palier de 35 Md€ (11,7 au déficit)",
+   "substitutions": {
+    "V-niches": 11.67
+   },
+   "fragiles_comptees": null
+  },
+  {
+   "libelle": "Budget de décarbonation lu comme un niveau annuel (4,5)",
+   "substitutions": {
+    "V-decarb": -4.5
+   },
+   "fragiles_comptees": null
+  },
+  {
+   "libelle": "Transfert vers la CSG au calcul d'août (10)",
+   "substitutions": {
+    "V-bascule": -10.0
+   },
+   "fragiles_comptees": null
+  }
+ ],
+ "roussel": [
+  {
+   "libelle": "Hors méthode : recettes du plein emploi créditées (+230)",
+   "substitutions": {
+    "R4": 230
+   },
+   "fragiles_comptees": null
+  }
+ ],
+ "zemmour": [
+  {
+   "libelle": "CSG au chiffre du livre (87,5)",
+   "substitutions": {
+    "Z-CSG": -87.5
+   },
+   "fragiles_comptees": null
+  },
+  {
+   "libelle": "Carburants au tiers de l'accise (10,5)",
+   "substitutions": {
+    "Z-carb": -10.5
+   },
+   "fragiles_comptees": null
+  },
+  {
+   "libelle": "Total de 280 Md€ crédité en entier",
+   "substitutions": {
+    "Z-total": null
+   },
+   "fragiles_comptees": null
+  }
+ ],
+ "melenchon": [
+  {
+   "libelle": "Taxe Zucman comptée sans être classée fragile",
+   "substitutions": {
+    "R-zucman": 15
+   },
+   "fragiles_comptees": [
+    "R-zucman"
+   ]
+  },
+  {
+   "libelle": "Point d'indice gelé jusqu'en 2032 en l'absence de mesure (27,2)",
+   "substitutions": {
+    "M-indexation": -27.19
+   },
+   "fragiles_comptees": null
+  }
+ ],
+ "glucksmann": [
+  {
+   "libelle": "Contribution de 50 étalée sur cinq ans (+10)",
+   "substitutions": {
+    "G-cepic": 10
+   },
+   "fragiles_comptees": null
+  },
+  {
+   "libelle": "Chèque énergie annuel (-5)",
+   "substitutions": {
+    "G-cheque": -5.0
+   },
+   "fragiles_comptees": null
+  },
+  {
+   "libelle": "SMIC à 1 600 € en deux ans (annonce précédente, 8,6)",
+   "substitutions": {
+    "G-SMIC": -8.6
+   },
+   "fragiles_comptees": null
+  }
+ ],
+ "attal": [
+  {
+   "libelle": "150 lus comme un cumul sur dix ans, crédités (13,8 par an)",
+   "substitutions": {
+    "A-total": 13.8
+   },
+   "fragiles_comptees": null
+  },
+  {
+   "libelle": "Total de 150 Md€ crédité en entier (138 hors postes et chômage)",
+   "substitutions": {
+    "A-total": 138.0
+   },
+   "fragiles_comptees": null
+  },
+  {
+   "libelle": "150 Md€ lus comme un cumul sur cinq ans, crédités (12)",
+   "substitutions": {
+    "A-total": 12.0
+   },
+   "fragiles_comptees": null
+  }
+ ],
+ "tondelier": [
+  {
+   "libelle": "Taxe Zucman comptée sans être classée fragile",
+   "substitutions": {
+    "T-zucman": 20.0
+   },
+   "fragiles_comptees": [
+    "T-zucman"
+   ]
+  },
+  {
+   "libelle": "Niche Copé non comptée (choix du calcul de contrôle)",
+   "substitutions": {
+    "T-Cope": 0
+   },
+   "fragiles_comptees": null
+  },
+  {
+   "libelle": "Aide au développement comptée en entier (8,46, contrôle)",
+   "substitutions": {
+    "T-APD": -8.46
+   },
+   "fragiles_comptees": null
+  },
+  {
+   "libelle": "ISF climatique au chiffrage de la NUPES (17, premier calcul)",
+   "substitutions": {
+    "T-ISF": 17.0
+   },
+   "fragiles_comptees": null
+  },
+  {
+   "libelle": "Retraites au niveau 2030 (14,1)",
+   "substitutions": {
+    "T-62": -14.1
+   },
+   "fragiles_comptees": null
+  },
+  {
+   "libelle": "Point d'indice gelé jusqu'en 2032 en l'absence de mesure (24,8)",
+   "substitutions": {
+    "T-indice": -24.76
+   },
+   "fragiles_comptees": null
+  },
+  {
+   "libelle": "Plan climat du contre-budget 2027 ajouté (-10)",
+   "substitutions": {
+    "M4": -10.0
+   },
+   "fragiles_comptees": null
+  },
+  {
+   "libelle": "Postes au programme de juillet seulement (30 200, 1,80)",
+   "substitutions": {
+    "T-postes": -1.803
+   },
+   "fragiles_comptees": null
+  },
+  {
+   "libelle": "AESH hors contributions de pension (1,5)",
+   "substitutions": {
+    "T-AESH": -1.5
+   },
+   "fragiles_comptees": null
+  },
+  {
+   "libelle": "classes de 19 et de 12 comptées en plus des créations de postes (0,00)",
+   "substitutions": {
+    "T-classes": 0.0
+   },
+   "fragiles_comptees": null
+  }
+ ],
+ "le-pen": [
+  {
+   "libelle": "Retraites au repère de la mesure voisine (Institut Montaigne, 31,5)",
+   "substitutions": {
+    "LP-62": -31.5
+   },
+   "fragiles_comptees": null
+  },
+  {
+   "libelle": "TVA prélevée à la source créditée 15 (fraude totale à la TVA, Cour des comptes, 2019)",
+   "substitutions": {
+    "RN24-18": 15.0
+   },
+   "fragiles_comptees": null
+  },
+  {
+   "libelle": "TVA prélevée à la source créditée 10 (DGFiP, 2024)",
+   "substitutions": {
+    "RN24-18": 10.0
+   },
+   "fragiles_comptees": null
+  },
+  {
+   "libelle": "retour de la TICPE au niveau de 2017 ponctuel, comme le tableau du RN (0)",
+   "substitutions": {
+    "RN24-50": 0
+   },
+   "fragiles_comptees": null
+  },
+  {
+   "libelle": "200 000 postes ajoutés aux lignes du dossier (double compte probable, 11,94)",
+   "substitutions": {
+    "RN24-03": 15.69
+   },
+   "fragiles_comptees": null
+  }
+ ]
+}

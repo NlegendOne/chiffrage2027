@@ -1,0 +1,11 @@
+// Site chiffrage2027.fr : fichiers statiques du dossier site/, servis par Cloudflare Workers (sans code).
+// Le nom doit être celui du projet créé dans Cloudflare.
+{
+  "name": "chiffrage2027",
+  "compatibility_date": "2026-11-27",
+  "assets": {
+    "directory": "./site",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}

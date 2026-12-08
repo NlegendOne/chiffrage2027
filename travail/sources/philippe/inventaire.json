@@ -1,0 +1,187 @@
+{
+ "candidat": "Édouard Philippe (Horizons)",
+ "consulte_le": "2026-11-15",
+ "sources": [
+  {
+   "id": "P0",
+   "titre": "Page d'accueil du programme",
+   "url": "https://www.edouardphilippe.fr/programme",
+   "publie": "mise à jour du 12/11/2026",
+   "lecture": "outil de lecture automatique",
+   "role": "liste des 15 thèmes, bandeau des chiffres clés"
+  },
+  {
+   "id": "P1",
+   "titre": "Programme : comptes-publics",
+   "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+   "publie": "mise à jour du 12/11/2026",
+   "lecture": "outil de lecture automatique : mesures, 12 questions-réponses, citation exacte de chaque phrase chiffrée",
+   "role": "page thématique"
+  },
+  {
+   "id": "P2",
+   "titre": "Programme : retraites",
+   "url": "https://www.edouardphilippe.fr/programme/retraites",
+   "publie": "mise à jour du 12/11/2026",
+   "lecture": "outil de lecture automatique : mesures, 18 questions-réponses, citation exacte de chaque phrase chiffrée",
+   "role": "page thématique"
+  },
+  {
+   "id": "P3",
+   "titre": "Programme : entreprises",
+   "url": "https://www.edouardphilippe.fr/programme/entreprises",
+   "publie": "mise à jour du 12/11/2026",
+   "lecture": "outil de lecture automatique : mesures, 14 questions-réponses, citation exacte de chaque phrase chiffrée",
+   "role": "page thématique"
+  },
+  {
+   "id": "P4",
+   "titre": "Programme : travail",
+   "url": "https://www.edouardphilippe.fr/programme/travail",
+   "publie": "mise à jour du 12/11/2026",
+   "lecture": "outil de lecture automatique : mesures, 16 questions-réponses, citation exacte de chaque phrase chiffrée",
+   "role": "page thématique"
+  },
+  {
+   "id": "P5",
+   "titre": "Programme : famille",
+   "url": "https://www.edouardphilippe.fr/programme/famille",
+   "publie": "mise à jour du 12/11/2026",
+   "lecture": "outil de lecture automatique : mesures, 11 questions-réponses, citation exacte de chaque phrase chiffrée",
+   "role": "page thématique"
+  },
+  {
+   "id": "P6",
+   "titre": "Programme : ecole",
+   "url": "https://www.edouardphilippe.fr/programme/ecole",
+   "publie": "mise à jour du 12/11/2026",
+   "lecture": "outil de lecture automatique : mesures, 19 questions-réponses, citation exacte de chaque phrase chiffrée",
+   "role": "page thématique"
+  },
+  {
+   "id": "P7",
+   "titre": "Programme : securite",
+   "url": "https://www.edouardphilippe.fr/programme/securite",
+   "publie": "mise à jour du 12/11/2026",
+   "lecture": "outil de lecture automatique : mesures, 14 questions-réponses, citation exacte de chaque phrase chiffrée",
+   "role": "page thématique"
+  },
+  {
+   "id": "P8",
+   "titre": "Programme : justice",
+   "url": "https://www.edouardphilippe.fr/programme/justice",
+   "publie": "mise à jour du 12/11/2026",
+   "lecture": "outil de lecture automatique : mesures, 10 questions-réponses, citation exacte de chaque phrase chiffrée",
+   "role": "page thématique"
+  },
+  {
+   "id": "P9",
+   "titre": "Programme : defense",
+   "url": "https://www.edouardphilippe.fr/programme/defense",
+   "publie": "mise à jour du 12/11/2026",
+   "lecture": "outil de lecture automatique : mesures, 9 questions-réponses, citation exacte de chaque phrase chiffrée",
+   "role": "page thématique"
+  },
+  {
+   "id": "P10",
+   "titre": "Programme : immigration",
+   "url": "https://www.edouardphilippe.fr/programme/immigration",
+   "publie": "mise à jour du 12/11/2026",
+   "lecture": "outil de lecture automatique : mesures, 15 questions-réponses, citation exacte de chaque phrase chiffrée",
+   "role": "page thématique"
+  },
+  {
+   "id": "P11",
+   "titre": "Programme : energie",
+   "url": "https://www.edouardphilippe.fr/programme/energie",
+   "publie": "mise à jour du 12/11/2026",
+   "lecture": "outil de lecture automatique : mesures, 12 questions-réponses, citation exacte de chaque phrase chiffrée",
+   "role": "page thématique"
+  },
+  {
+   "id": "P12",
+   "titre": "Programme : adaptation-climatique",
+   "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+   "publie": "mise à jour du 12/11/2026",
+   "lecture": "outil de lecture automatique : mesures, 17 questions-réponses, citation exacte de chaque phrase chiffrée",
+   "role": "page thématique"
+  },
+  {
+   "id": "P13",
+   "titre": "Programme : protection-de-l-enfance",
+   "url": "https://www.edouardphilippe.fr/programme/protection-de-l-enfance",
+   "publie": "mise à jour du 12/11/2026",
+   "lecture": "outil de lecture automatique : mesures, 10 questions-réponses, citation exacte de chaque phrase chiffrée",
+   "role": "page thématique"
+  },
+  {
+   "id": "P14",
+   "titre": "Programme : intelligence-artificielle",
+   "url": "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
+   "publie": "mise à jour du 12/11/2026",
+   "lecture": "outil de lecture automatique : mesures, 12 questions-réponses, citation exacte de chaque phrase chiffrée",
+   "role": "page thématique"
+  },
+  {
+   "id": "P15",
+   "titre": "Programme : outre-mer",
+   "url": "https://www.edouardphilippe.fr/programme/outre-mer",
+   "publie": "mise à jour du 12/11/2026",
+   "lecture": "outil de lecture automatique : mesures, 16 questions-réponses, citation exacte de chaque phrase chiffrée",
+   "role": "page thématique"
+  },
+  {
+   "id": "P16",
+   "titre": "AFP via La Gazette France, réforme des retraites (vidéo du candidat)",
+   "url": "https://www.lagazettefrance.fr/article/age-de-depart-a-65-ans-45-annuites-de-cotisation-edouard-philippe-devoile-son-projet-de-reforme-des-retraites",
+   "publie": "2026-09-29",
+   "lecture": "outil de lecture automatique",
+   "role": "gain « en année pleine d'environ 30 milliards d'euros » (le candidat)"
+  },
+  {
+   "id": "P17",
+   "titre": "Public Sénat, politique familiale des candidats",
+   "url": "https://www.publicsenat.fr/actualites/politique/politique-familiale-allocations-creches-que-proposent-les-candidats-a-la-presidentielle",
+   "publie": "2026-10",
+   "lecture": "extrait de recherche",
+   "role": "allocation de 350 € : « Autour d'un milliard d'euros » (le candidat)"
+  },
+  {
+   "id": "P18",
+   "titre": "L'Essentiel de l'éco, « Faut-il vraiment augmenter les enseignants ? »",
+   "url": "https://lessentieldeleco.fr/8146-faut-il-vraiment-augmenter-les-enseignants/",
+   "publie": "2026-08-27",
+   "lecture": "navigateur, texte intégral, 28/11/2026 (copie archivée)",
+   "role": "+20 % de la rémunération moyenne des enseignants : le candidat « n'a produit aucun chiffrage » ; la fourchette « entre 2,5 et 3 milliards d'euros » de l'article est celle de l'entourage de Gabriel Attal"
+  },
+  {
+   "id": "P19",
+   "titre": "Moneyvox, Attal et Philippe (déficit à 2 % en 2032)",
+   "url": "https://www.moneyvox.fr/impot/actualites/109548/attal-veut-100-000-departs-volontaires-de-fonctionnaires-et-impunite-budgetaire-zero",
+   "publie": "2026",
+   "lecture": "extrait de recherche",
+   "role": "horizon 2032 de la cible de 2 %"
+  }
+ ],
+ "non_lu": [
+  "page « L'école : vos 50 questions » (réunion du 15 octobre), liée depuis la page École, hors des 205 questions du programme"
+ ],
+ "decompte_questions": {
+  "comptes-publics": 12,
+  "retraites": 18,
+  "entreprises": 14,
+  "travail": 16,
+  "famille": 11,
+  "ecole": 19,
+  "securite": 14,
+  "justice": 10,
+  "defense": 9,
+  "immigration": 15,
+  "energie": 12,
+  "adaptation-climatique": 17,
+  "protection-de-l-enfance": 10,
+  "intelligence-artificielle": 12,
+  "outre-mer": 16
+ },
+ "total_questions": 205
+}

@@ -1,0 +1,126 @@
+{
+ "candidat": "cazeneuve",
+ "nom": "Bernard Cazeneuve",
+ "parti": "La Convention",
+ "etape": "6b",
+ "methode": "METHODE_V6.md",
+ "date_programme": "lettre du 15/07/2026",
+ "consulte_le": "2026-11-15",
+ "montants_annonces": [
+  {
+   "id": "C1",
+   "mesure": "Aide supplémentaire par étudiant boursier, deux premières années",
+   "montant": "au moins 2 000 €",
+   "unite": "€ par bénéficiaire",
+   "source": "Z1 p. 48 et prop. 23"
+  },
+  {
+   "id": "C2",
+   "mesure": "Avance jeunesse, 18-24 ans sans diplôme ni emploi, sous conditions de ressources",
+   "montant": "3 000 €",
+   "unite": "€ par bénéficiaire",
+   "source": "Z1 p. 48 et prop. 23"
+  }
+ ],
+ "totaux": {
+  "total": "aucun",
+  "cible": "aucune",
+  "croissance": "aucune",
+  "horizon": "aucun"
+ },
+ "fact_check": {
+  "confrontes": [],
+  "non_verifiables": [],
+  "controles": [
+   "Dette à 117,5 % du PIB au 1er trimestre 2026 (p. 36) : exact (Insee, Q1).",
+   "Aides jeunesse : coût impossible à calculer sans nombre de bénéficiaires ni périodicité (l'« avance » est-elle remboursable ?).",
+   "Règle d'or sociale rétroactive depuis 2019 : la compensation est un transfert de l'État vers la Sécurité sociale, neutre pour le déficit de l'ensemble des administrations publiques mais lourde pour le budget de l'État ; montant non chiffré."
+  ]
+ },
+ "mesures_sans_montant": [
+  "règle d'or sociale (compensation intégrale et rétroactive des exonérations depuis 2019)",
+  "retraites : durée de cotisation plutôt que l'âge, pénibilité, carrières longues",
+  "baisse des impôts de production gagée par une réduction des aides fiscales",
+  "fiscalité des très grandes fortunes et des revenus du capital",
+  "petite enfance, protection de l'enfance, santé mentale, grand âge, police de proximité, outre-mer",
+  "plan logement, aides automatisées, enseignants mieux payés",
+  "plans de dix ans : réindustrialisation et École-Climat-Solidarité",
+  "réarmement « à proportion de la menace », réserve citoyenne"
+ ],
+ "incoherences": [
+  "Refus revendiqué de chiffrer (« le politique d'abord, l'expert ensuite ») alors que la lettre promet « vérité budgétaire » et « maîtrise de la dette » sans cible."
+ ],
+ "notes": {
+  "exactitude": {
+   "lignes_confrontees": 0,
+   "montant_confronte": 0,
+   "couverture": 0,
+   "note": 19.6,
+   "valeur_par_defaut": true,
+   "mention": "Pas assez de montants vérifiables pour juger. Valeur par défaut : on suppose que ce programme se trompe autant que la moyenne des programmes vérifiés (27,9 %). Ce n'est pas une mesure.",
+   "provisoire": "recalcul à l'étape 9"
+  },
+  "transparence": {
+   "criteres": [
+    {
+     "valeur": 0,
+     "critere": "Plan chiffré publié en ligne",
+     "justification": "Lettre de 86 p. sans aucun coût ; seuls 2 000 € et 3 000 € par bénéficiaire"
+    },
+    {
+     "valeur": 0,
+     "critere": "Total en euros",
+     "justification": "Aucun"
+    },
+    {
+     "valeur": 0,
+     "critere": "Total détaillé à plus de moitié",
+     "justification": "Pas de total"
+    },
+    {
+     "valeur": 0,
+     "critere": "Horizon précisé",
+     "justification": "« Plan sur dix ans » pour l'industrie et les écoles, sans montant ni horizon budgétaire"
+    },
+    {
+     "valeur": 0,
+     "critere": "Hypothèse de croissance publiée",
+     "justification": "Aucune"
+    },
+    {
+     "valeur": 0,
+     "critere": "Sources ou méthode indiquées",
+     "justification": "« Plus de cent cinquante experts », sans méthode ni chiffrage publiés"
+    },
+    {
+     "valeur": 0,
+     "critere": "Cible chiffrée de solde ou de déficit",
+     "justification": "« Vérité budgétaire et maîtrise de la dette », sans cible"
+    }
+   ],
+   "note": 0.0
+  },
+  "trous": {
+   "reference": "aucune (ni total ni cible)",
+   "note": null,
+   "mention": "noté sur deux critères"
+  },
+  "globale": 10.4,
+  "bande": "D",
+  "sensibilite": {
+   "sans_reference_note_0_aux_trous": {
+    "G": 7.8
+   },
+   "lecture": "la note repose entièrement sur la valeur par défaut de l'exactitude : aucun montant du programme n'est vérifiable"
+  }
+ },
+ "corrections_pour_autres_etapes": [
+  "Étapes 9 et 10a : Cazeneuve, non classé en v5, reçoit 10,4 (bande D), noté sur deux critères ; mention obligatoire : note fondée sur la seule valeur par défaut.",
+  "Jeu de données : inchangé sur le fond (aucun montant budgétaire) ; ajouter les deux montants par bénéficiaire comme paramètres ménages non chiffrables."
+ ],
+ "solde_2032_verifie": {
+  "liste_a_part": true,
+  "raison": "liste à part : solde non reconstituable, même en fourchette",
+  "source": "synthese/grille_finale.json (choix de Nicolas du 15/11/2026, 3 h 45)"
+ }
+}

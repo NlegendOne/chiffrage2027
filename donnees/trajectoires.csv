@@ -1,0 +1,9 @@
+candidat_id,ordre,annee,deficit_pct_pib,comparateur,dette_pct_pib,source,note
+le-pen,1,2030,3.0,<,,S32,
+le-pen,2,2032,2.5,<,112.0,S33,"dette ramenée de 119,3 % du PIB en 2027 selon le dossier du RN (S331 ; « 121 % » selon S184) à 112 % en 2032"
+philippe,1,2032,2.0,=,,S49,
+attal,1,2031,3.0,<,,S50,sous 3 % avant 2032
+attal,2,2037,0.0,=,,S50,
+retailleau,1,2031,3.0,<,,S54,
+retailleau,2,2032,2.2,=,,S54,fin de mandat
+villepin,1,2032,3.0,=,,S67,"fin de quinquennat ; programme du 20/11/2026 : déficit à 2,9 % du PIB en 2031 (proposition 2)"

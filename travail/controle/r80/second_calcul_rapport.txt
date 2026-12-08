@@ -1,0 +1,34 @@
+**Mesure 1. AAH au niveau du SMIC à 1 700 € net**
+
+Formule : coût = N × (1 700 − AAH max) × 12.
+- N = 1 397 800 allocataires fin 2024 ([DREES, Minima sociaux, édition 2025](https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2025-12/MS2025%20-%20Vue%20d%27ensemble.pdf), parue le 04/12/2025).
+- AAH max = 1 041,59 €/mois depuis le 01/04/2026 (page fournie).
+- Écart : 658,41 €/mois, 7 900,92 €/an.
+
+Différentiel : AAH = plafond − ressources, le plafond valant le montant maximal (12 499 €/an, personne seule). Relever le maximum de 658,41 € relève d'autant l'allocation de chaque allocataire, à taux plein (60 %) comme à taux réduit (40 %, [fiche 26](https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-12/MS2025%20-%20Fiche%2026%20-%20L%27allocation%20aux%20adultes%20handicap%C3%A9s%20%28AAH%29.pdf), fin 2023). L'écart s'applique donc à tout le stock.
+
+Résultat (calcul de l'auteur) : 11,04 Md€ par an (repère : dépense d'AAH 2023, 12,717 Md€, DREES fiche 07).
+
+Nouveaux entrants : le plafond passe de 12 499 € à 20 400 €/an ; les personnes reconnues handicapées dont les ressources sont entre ces bornes deviennent éligibles. Leur nombre : non trouvé. 11,04 Md€ est donc un minimum. Non traités : hospitalisation, effets sur APL et prime d'activité, revalorisation d'avril 2027.
+
+**Mesure 2. Congé d'accueil de 20 semaines par parent**
+
+Formule par parent : surcoût = D × (140 jours / durée actuelle) / r − D ; r = recours actuel si l'obligation porte le recours à 100 %, r = 1 si le recours ne change pas.
+- D : IJ maternité 3,2 Md€, IJ paternité et accueil 0,7 Md€, en 2023 (compte rendu AN du 15/10/2025).
+- Recours 2021 : 93 % des mères éligibles, 71 % des pères (même source).
+- Durées : maternité 16 semaines pour un 1er ou 2e enfant, 26 au 3e ([F2265](https://www.service-public.gouv.fr/particuliers/vosdroits/F2265?quest0=0&quest1=0), vérifié le 01/12/2026) ; paternité 25 jours calendaires indemnisés, dont 4 obligatoires ([F3156](https://www.service-public.gouv.fr/particuliers/vosdroits/F3156?lang=fr), vérifié le 01/06/2026).
+
+Résultats (calcul de l'auteur) :
+- Mères (+4 semaines) : 0,80 Md€ (recours inchangé) à 1,10 Md€ (recours de 100 %). Recoupement : le rapport chiffre 2 semaines de postnatal à 0,4 Md€, soit 0,2 Md€ par semaine, comme 3,2 / 16.
+- Seconds parents (facteur 140 / 25 = 5,6) : 3,22 à 4,82 Md€.
+- Total : 4,02 à 5,92 Md€ ; hypothèse centrale (obligation = recours de tous les éligibles) : 5,92 Md€.
+
+Ce que je ne sais pas :
+- Durée moyenne réellement indemnisée des pères (65 % prenaient les 25 jours) : non trouvé. Si elle est inférieure à 25 jours, 4,82 Md€ est un minimum.
+- Part des 3,2 Md€ due aux 3e enfants, naissances multiples, congés pathologiques : non trouvé. 3,2 / 16 surestime le coût par semaine ; l'économie si le 3e enfant passe de 26 à 20 semaines n'est pas chiffrée.
+- Indemnisation du nouveau congé : non précisée ; hypothèse, règles actuelles des IJ.
+- Agents publics payés par leur employeur : coût hors IJ, non trouvé.
+- Congé supplémentaire de naissance, en vigueur depuis le 01/07/2026 ([solidarites.gouv.fr](https://solidarites.gouv.fr/index%2Ephp/conge-supplementaire-de-naissance)) : maintien non précisé par le plan ; non pris en compte.
+- Montants 2023 non actualisés.
+
+Calcul : /tmp/r80_c2/calc/calc.py.

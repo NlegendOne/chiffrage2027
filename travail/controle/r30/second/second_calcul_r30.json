@@ -1,0 +1,1185 @@
+{
+ "date": "2026-11-28",
+ "calcul": "second calcul de contrôle R30, écrit sans voir le premier",
+ "point_de_depart": "controle/r30/entree/grille_r29.json",
+ "reproduction_r29": "soldes, variantes génériques, variantes propres et solde annoncé de R29 retrouvés à l'identique pour les quatre candidats avant les changements",
+ "resultats": {
+  "philippe": {
+   "lecture": null,
+   "solde_2032": -24.16,
+   "solde_2032_points": -0.8,
+   "ca_tient": "D",
+   "solde_avec_fragiles": -24.16,
+   "solde_avec_fragiles_points": -0.8,
+   "ca_tient_avec_fragiles": "D",
+   "solde_strict": -24.16,
+   "solde_strict_avec_fragiles": -24.16,
+   "il_dit_vrai": {
+    "lignes_confrontees": 0,
+    "lignes": [],
+    "lettre": "rien à vérifier",
+    "mention": "moins de 3 montants confrontés"
+   },
+   "variantes": [
+    {
+     "variante": "floues créditées au montant du candidat",
+     "solde": -24.16,
+     "lettre": "D",
+     "solde_avec_fragiles": -24.16,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "totaux non détaillés crédités",
+     "solde": 104.05,
+     "lettre": "A",
+     "solde_avec_fragiles": 104.05,
+     "lettre_avec_fragiles": "A",
+     "change_la_lettre": true,
+     "change_la_lettre_avec_fragiles": true
+    },
+    {
+     "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
+     "solde": -24.16,
+     "lettre": "D",
+     "solde_avec_fragiles": -24.16,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "floues et totaux non détaillés crédités",
+     "solde": 104.05,
+     "lettre": "A",
+     "solde_avec_fragiles": 104.05,
+     "lettre_avec_fragiles": "A",
+     "change_la_lettre": true,
+     "change_la_lettre_avec_fragiles": true
+    },
+    {
+     "variante": "écarts confrontés au milieu",
+     "solde": -24.16,
+     "lettre": "D",
+     "solde_avec_fragiles": -24.16,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "écarts confrontés au maximum",
+     "solde": -24.16,
+     "lettre": "D",
+     "solde_avec_fragiles": -24.16,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "chiffrages de l'auteur à l'autre bout",
+     "solde": -28.58,
+     "lettre": "D",
+     "solde_avec_fragiles": -28.58,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "Retraites à 30 Md€ (année pleine, après 2032)",
+     "solde": -7.86,
+     "lettre": "D",
+     "solde_avec_fragiles": -7.86,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "150 Md€ lus comme un cumul sur cinq ans : rien ne reste hors croissance, retraites et postes (0)",
+     "solde": -24.16,
+     "lettre": "D",
+     "solde_avec_fragiles": -24.16,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    }
+   ],
+   "variantes_qui_changent_la_lettre": [
+    "totaux non détaillés crédités",
+    "floues et totaux non détaillés crédités"
+   ],
+   "solde_annonce": {
+    "solde_md": 147.0,
+    "annonces_chiffrees": 6,
+    "ecart_md": 171.16,
+    "postes": {
+     "économies et recettes non détaillées ou non créditées": 170.0,
+     "mesures juridiquement fragiles": 0.0,
+     "chiffres corrigés par un repère": 12.0,
+     "mesures que le candidat ne chiffre pas": -9.53,
+     "autres lectures de l'auteur": -1.31
+    }
+   },
+   "r29": {
+    "solde_2032": -24.16,
+    "solde_avec_fragiles": -24.16,
+    "ca_tient": "D",
+    "ca_tient_avec_fragiles": "D",
+    "il_dit_vrai": "rien à vérifier",
+    "solde_annonce": 144.25
+   }
+  },
+  "attal": {
+   "lecture_a_geoenergie_cout_comptee": {
+    "lecture": "a",
+    "solde_2032": -86.85,
+    "solde_2032_points": -2.88,
+    "ca_tient": "D",
+    "solde_avec_fragiles": -86.85,
+    "solde_avec_fragiles_points": -2.88,
+    "ca_tient_avec_fragiles": "D",
+    "solde_strict": -86.85,
+    "solde_strict_avec_fragiles": -86.85,
+    "il_dit_vrai": {
+     "lignes_confrontees": 3,
+     "lignes": [
+      {
+       "id": "A-postes",
+       "montant": 7.0,
+       "ecart_min": 1.03,
+       "ecart_max": 1.03
+      },
+      {
+       "id": "A-chomage",
+       "montant": 5.0,
+       "ecart_min": 0.0,
+       "ecart_max": 1.4
+      },
+      {
+       "id": "A-brut",
+       "montant": 50.0,
+       "ecart_min": 41.0,
+       "ecart_max": 45.0
+      }
+     ],
+     "montant_confronte": 62.0,
+     "ecarts_min": 42.03,
+     "taux": 0.6779,
+     "lettre": "D",
+     "taux_milieu": 0.72145,
+     "lettre_milieu": "D",
+     "taux_max": 0.765,
+     "lettre_max": "D"
+    },
+    "variantes": [
+     {
+      "variante": "floues créditées au montant du candidat",
+      "solde": -86.85,
+      "lettre": "D",
+      "solde_avec_fragiles": -86.85,
+      "lettre_avec_fragiles": "D",
+      "change_la_lettre": false,
+      "change_la_lettre_avec_fragiles": false
+     },
+     {
+      "variante": "totaux non détaillés crédités",
+      "solde": 21.15,
+      "lettre": "C",
+      "solde_avec_fragiles": 21.15,
+      "lettre_avec_fragiles": "C",
+      "change_la_lettre": true,
+      "change_la_lettre_avec_fragiles": true
+     },
+     {
+      "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
+      "solde": -86.85,
+      "lettre": "D",
+      "solde_avec_fragiles": -86.85,
+      "lettre_avec_fragiles": "D",
+      "change_la_lettre": false,
+      "change_la_lettre_avec_fragiles": false
+     },
+     {
+      "variante": "floues et totaux non détaillés crédités",
+      "solde": 21.15,
+      "lettre": "C",
+      "solde_avec_fragiles": 21.15,
+      "lettre_avec_fragiles": "C",
+      "change_la_lettre": true,
+      "change_la_lettre_avec_fragiles": true
+     },
+     {
+      "variante": "écarts confrontés au milieu",
+      "solde": -87.55,
+      "lettre": "D",
+      "solde_avec_fragiles": -87.55,
+      "lettre_avec_fragiles": "D",
+      "change_la_lettre": false,
+      "change_la_lettre_avec_fragiles": false
+     },
+     {
+      "variante": "écarts confrontés au maximum",
+      "solde": -88.25,
+      "lettre": "D",
+      "solde_avec_fragiles": -88.25,
+      "lettre_avec_fragiles": "D",
+      "change_la_lettre": false,
+      "change_la_lettre_avec_fragiles": false
+     },
+     {
+      "variante": "chiffrages de l'auteur à l'autre bout",
+      "solde": -86.85,
+      "lettre": "D",
+      "solde_avec_fragiles": -86.85,
+      "lettre_avec_fragiles": "D",
+      "change_la_lettre": false,
+      "change_la_lettre_avec_fragiles": false
+     },
+     {
+      "variante": "Total de 150 Md€ crédité en entier (138 hors postes et chômage)",
+      "solde": 51.15,
+      "lettre": "B",
+      "solde_avec_fragiles": 51.15,
+      "lettre_avec_fragiles": "B",
+      "change_la_lettre": true,
+      "change_la_lettre_avec_fragiles": true
+     },
+     {
+      "variante": "150 Md€ lus comme un cumul sur cinq ans, crédités (12)",
+      "solde": -74.85,
+      "lettre": "D",
+      "solde_avec_fragiles": -74.85,
+      "lettre_avec_fragiles": "D",
+      "change_la_lettre": false,
+      "change_la_lettre_avec_fragiles": false
+     }
+    ],
+    "variantes_qui_changent_la_lettre": [
+     "totaux non détaillés crédités",
+     "floues et totaux non détaillés crédités",
+     "Total de 150 Md€ crédité en entier (138 hors postes et chômage)"
+    ],
+    "solde_annonce": {
+     "solde_md": 86.59,
+     "annonces_chiffrees": 10,
+     "ecart_md": 173.44,
+     "postes": {
+      "économies et recettes non détaillées ou non créditées": 138.08,
+      "mesures juridiquement fragiles": 0.0,
+      "chiffres corrigés par un repère": 42.03,
+      "mesures que le candidat ne chiffre pas": -6.92,
+      "autres lectures de l'auteur": 0.25
+     }
+    },
+    "r29": {
+     "solde_2032": -83.77,
+     "solde_avec_fragiles": -83.77,
+     "ca_tient": "D",
+     "ca_tient_avec_fragiles": "D",
+     "il_dit_vrai": "D",
+     "solde_annonce": 89.34
+    }
+   },
+   "lecture_b_geoenergie_effet_nul": {
+    "lecture": "b",
+    "solde_2032": -86.77,
+    "solde_2032_points": -2.87,
+    "ca_tient": "D",
+    "solde_avec_fragiles": -86.77,
+    "solde_avec_fragiles_points": -2.87,
+    "ca_tient_avec_fragiles": "D",
+    "solde_strict": -86.77,
+    "solde_strict_avec_fragiles": -86.77,
+    "il_dit_vrai": {
+     "lignes_confrontees": 3,
+     "lignes": [
+      {
+       "id": "A-postes",
+       "montant": 7.0,
+       "ecart_min": 1.03,
+       "ecart_max": 1.03
+      },
+      {
+       "id": "A-chomage",
+       "montant": 5.0,
+       "ecart_min": 0.0,
+       "ecart_max": 1.4
+      },
+      {
+       "id": "A-brut",
+       "montant": 50.0,
+       "ecart_min": 41.0,
+       "ecart_max": 45.0
+      }
+     ],
+     "montant_confronte": 62.0,
+     "ecarts_min": 42.03,
+     "taux": 0.6779,
+     "lettre": "D",
+     "taux_milieu": 0.72145,
+     "lettre_milieu": "D",
+     "taux_max": 0.765,
+     "lettre_max": "D"
+    },
+    "variantes": [
+     {
+      "variante": "floues créditées au montant du candidat",
+      "solde": -86.77,
+      "lettre": "D",
+      "solde_avec_fragiles": -86.77,
+      "lettre_avec_fragiles": "D",
+      "change_la_lettre": false,
+      "change_la_lettre_avec_fragiles": false
+     },
+     {
+      "variante": "totaux non détaillés crédités",
+      "solde": 21.23,
+      "lettre": "C",
+      "solde_avec_fragiles": 21.23,
+      "lettre_avec_fragiles": "C",
+      "change_la_lettre": true,
+      "change_la_lettre_avec_fragiles": true
+     },
+     {
+      "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
+      "solde": -86.77,
+      "lettre": "D",
+      "solde_avec_fragiles": -86.77,
+      "lettre_avec_fragiles": "D",
+      "change_la_lettre": false,
+      "change_la_lettre_avec_fragiles": false
+     },
+     {
+      "variante": "floues et totaux non détaillés crédités",
+      "solde": 21.23,
+      "lettre": "C",
+      "solde_avec_fragiles": 21.23,
+      "lettre_avec_fragiles": "C",
+      "change_la_lettre": true,
+      "change_la_lettre_avec_fragiles": true
+     },
+     {
+      "variante": "écarts confrontés au milieu",
+      "solde": -87.47,
+      "lettre": "D",
+      "solde_avec_fragiles": -87.47,
+      "lettre_avec_fragiles": "D",
+      "change_la_lettre": false,
+      "change_la_lettre_avec_fragiles": false
+     },
+     {
+      "variante": "écarts confrontés au maximum",
+      "solde": -88.17,
+      "lettre": "D",
+      "solde_avec_fragiles": -88.17,
+      "lettre_avec_fragiles": "D",
+      "change_la_lettre": false,
+      "change_la_lettre_avec_fragiles": false
+     },
+     {
+      "variante": "chiffrages de l'auteur à l'autre bout",
+      "solde": -86.77,
+      "lettre": "D",
+      "solde_avec_fragiles": -86.77,
+      "lettre_avec_fragiles": "D",
+      "change_la_lettre": false,
+      "change_la_lettre_avec_fragiles": false
+     },
+     {
+      "variante": "Total de 150 Md€ crédité en entier (138 hors postes et chômage)",
+      "solde": 51.23,
+      "lettre": "B",
+      "solde_avec_fragiles": 51.23,
+      "lettre_avec_fragiles": "B",
+      "change_la_lettre": true,
+      "change_la_lettre_avec_fragiles": true
+     },
+     {
+      "variante": "150 Md€ lus comme un cumul sur cinq ans, crédités (12)",
+      "solde": -74.77,
+      "lettre": "D",
+      "solde_avec_fragiles": -74.77,
+      "lettre_avec_fragiles": "D",
+      "change_la_lettre": false,
+      "change_la_lettre_avec_fragiles": false
+     }
+    ],
+    "variantes_qui_changent_la_lettre": [
+     "totaux non détaillés crédités",
+     "floues et totaux non détaillés crédités",
+     "Total de 150 Md€ crédité en entier (138 hors postes et chômage)"
+    ],
+    "solde_annonce": {
+     "solde_md": 86.59,
+     "annonces_chiffrees": 9,
+     "ecart_md": 173.36,
+     "postes": {
+      "économies et recettes non détaillées ou non créditées": 138.0,
+      "mesures juridiquement fragiles": 0.0,
+      "chiffres corrigés par un repère": 42.03,
+      "mesures que le candidat ne chiffre pas": -6.92,
+      "autres lectures de l'auteur": 0.25
+     }
+    },
+    "r29": {
+     "solde_2032": -83.77,
+     "solde_avec_fragiles": -83.77,
+     "ca_tient": "D",
+     "ca_tient_avec_fragiles": "D",
+     "il_dit_vrai": "D",
+     "solde_annonce": 89.34
+    }
+   }
+  },
+  "glucksmann": {
+   "lecture": null,
+   "solde_2032": -87.66,
+   "solde_2032_points": -2.9,
+   "ca_tient": "D",
+   "solde_avec_fragiles": -67.66,
+   "solde_avec_fragiles_points": -2.24,
+   "ca_tient_avec_fragiles": "D",
+   "solde_strict": -87.66,
+   "solde_strict_avec_fragiles": -67.66,
+   "il_dit_vrai": {
+    "lignes_confrontees": 2,
+    "lignes": [
+     {
+      "id": "G-cepic",
+      "montant": 50.0,
+      "ecart_min": 0.0,
+      "ecart_max": 27.0
+     },
+     {
+      "id": "G-succ",
+      "montant": 15.0,
+      "ecart_min": 0.0,
+      "ecart_max": 6.0
+     }
+    ],
+    "lettre": "rien à vérifier",
+    "mention": "moins de 3 montants confrontés"
+   },
+   "variantes": [
+    {
+     "variante": "floues créditées au montant du candidat",
+     "solde": -74.76,
+     "lettre": "D",
+     "solde_avec_fragiles": -54.76,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "totaux non détaillés crédités",
+     "solde": -87.66,
+     "lettre": "D",
+     "solde_avec_fragiles": -67.66,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
+     "solde": -87.66,
+     "lettre": "D",
+     "solde_avec_fragiles": -67.66,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "floues et totaux non détaillés crédités",
+     "solde": -74.76,
+     "lettre": "D",
+     "solde_avec_fragiles": -54.76,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "écarts confrontés au milieu",
+     "solde": -87.66,
+     "lettre": "D",
+     "solde_avec_fragiles": -67.66,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "écarts confrontés au maximum",
+     "solde": -87.66,
+     "lettre": "D",
+     "solde_avec_fragiles": -67.66,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "chiffrages de l'auteur à l'autre bout",
+     "solde": -108.86,
+     "lettre": "D",
+     "solde_avec_fragiles": -103.86,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "Contribution de 50 étalée sur cinq ans (+10)",
+     "solde": -87.66,
+     "lettre": "D",
+     "solde_avec_fragiles": -57.66,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "Chèque énergie annuel (-5)",
+     "solde": -92.66,
+     "lettre": "D",
+     "solde_avec_fragiles": -72.66,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "SMIC à 1 600 € en deux ans (annonce précédente, 8,6), à la place de G-SMIC",
+     "solde": -86.19,
+     "lettre": "D",
+     "solde_avec_fragiles": -66.19,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "Baisse de CSG prolongée au-delà de 4 000 € net, base 91,0",
+     "solde": -88.45,
+     "lettre": "D",
+     "solde_avec_fragiles": -68.45,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "Plus-values latentes non créditées (0)",
+     "solde": -89.76,
+     "lettre": "D",
+     "solde_avec_fragiles": -69.76,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "Successions (15) créditées en entier, plus-values latentes comprises",
+     "solde": -74.76,
+     "lettre": "D",
+     "solde_avec_fragiles": -54.76,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    }
+   ],
+   "variantes_qui_changent_la_lettre": [],
+   "solde_annonce": {
+    "solde_md": -46.0,
+    "annonces_chiffrees": 5,
+    "ecart_md": 41.66,
+    "postes": {
+     "économies et recettes non détaillées ou non créditées": 0.0,
+     "mesures juridiquement fragiles": 0.0,
+     "chiffres corrigés par un repère": 0.0,
+     "mesures que le candidat ne chiffre pas": 41.66,
+     "autres lectures de l'auteur": 0.0
+    }
+   },
+   "r29": {
+    "solde_2032": -75.3,
+    "solde_avec_fragiles": -55.3,
+    "ca_tient": "D",
+    "ca_tient_avec_fragiles": "D",
+    "il_dit_vrai": "rien à vérifier",
+    "solde_annonce": -46.0
+   }
+  },
+  "tondelier": {
+   "lecture": null,
+   "solde_2032": -38.68,
+   "solde_2032_points": -1.28,
+   "ca_tient": "D",
+   "solde_avec_fragiles": -18.68,
+   "solde_avec_fragiles_points": -0.62,
+   "ca_tient_avec_fragiles": "D",
+   "solde_strict": -38.68,
+   "solde_strict_avec_fragiles": -18.68,
+   "il_dit_vrai": {
+    "lignes_confrontees": 0,
+    "lignes": [],
+    "lettre": "rien à vérifier",
+    "mention": "moins de 3 montants confrontés"
+   },
+   "variantes": [
+    {
+     "variante": "floues créditées au montant du candidat",
+     "solde": -38.68,
+     "lettre": "D",
+     "solde_avec_fragiles": -18.68,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "totaux non détaillés crédités",
+     "solde": -38.68,
+     "lettre": "D",
+     "solde_avec_fragiles": -18.68,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
+     "solde": -38.68,
+     "lettre": "D",
+     "solde_avec_fragiles": -18.68,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "floues et totaux non détaillés crédités",
+     "solde": -38.68,
+     "lettre": "D",
+     "solde_avec_fragiles": -18.68,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "écarts confrontés au milieu",
+     "solde": -38.68,
+     "lettre": "D",
+     "solde_avec_fragiles": -18.68,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "écarts confrontés au maximum",
+     "solde": -38.68,
+     "lettre": "D",
+     "solde_avec_fragiles": -18.68,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "chiffrages de l'auteur à l'autre bout",
+     "solde": -105.58,
+     "lettre": "D",
+     "solde_avec_fragiles": -100.58,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "Taxe Zucman comptée sans être classée fragile",
+     "solde": -18.68,
+     "lettre": "D",
+     "solde_avec_fragiles": -18.68,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "Niche Copé non comptée (choix du calcul de contrôle)",
+     "solde": -45.78,
+     "lettre": "D",
+     "solde_avec_fragiles": -25.78,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "Aide au développement comptée en entier (8,46, contrôle)",
+     "solde": -41.44,
+     "lettre": "D",
+     "solde_avec_fragiles": -21.44,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "ISF climatique au chiffrage de la NUPES (17, premier calcul)",
+     "solde": -26.18,
+     "lettre": "D",
+     "solde_avec_fragiles": -6.18,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "Retraites au niveau 2030 (14,1)",
+     "solde": -44.58,
+     "lettre": "D",
+     "solde_avec_fragiles": -24.58,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "Point d'indice gelé jusqu'en 2032 en l'absence de mesure (24,8)",
+     "solde": -63.44,
+     "lettre": "D",
+     "solde_avec_fragiles": -43.44,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "Plan climat du contre-budget 2027 ajouté (-10)",
+     "solde": -48.68,
+     "lettre": "D",
+     "solde_avec_fragiles": -28.68,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "Postes au programme de juillet seulement (30 200, 1,80)",
+     "solde": -19.59,
+     "lettre": "D",
+     "solde_avec_fragiles": 0.41,
+     "lettre_avec_fragiles": "C",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": true
+    },
+    {
+     "variante": "AESH hors contributions de pension (1,5)",
+     "solde": -36.18,
+     "lettre": "D",
+     "solde_avec_fragiles": -16.18,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "classes de 19 et de 12 comptées en plus des créations de postes (0,00)",
+     "solde": -38.68,
+     "lettre": "D",
+     "solde_avec_fragiles": -18.68,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    }
+   ],
+   "variantes_qui_changent_la_lettre": [
+    "Postes au programme de juillet seulement (30 200, 1,80)"
+   ],
+   "solde_annonce": {
+    "solde_md": null,
+    "annonces_chiffrees": 2,
+    "mention": "trop peu d'annonces chiffrées"
+   },
+   "r29": {
+    "solde_2032": -38.68,
+    "solde_avec_fragiles": -18.68,
+    "ca_tient": "D",
+    "ca_tient_avec_fragiles": "D",
+    "il_dit_vrai": "rien à vérifier",
+    "solde_annonce": null
+   }
+  }
+ },
+ "lignes_touchees": {
+  "philippe/A5": {
+   "id": "A5",
+   "libelle": "Enseignants +20 % en moyenne sur le quinquennat (non chiffré par le candidat)",
+   "source": "philippe/fiche.json montants_annonces A5 ; repère Y5 de lisnard/fiche.json",
+   "nature": "coût",
+   "montant_candidat": null,
+   "categorie": "chiffrage de l'auteur",
+   "traitement": "correction de fait (décision du 28/11/2026) : les « 2,5 à 3 Md€ » sont ceux de l'entourage de G. Attal (L'Essentiel de l'Éco, 27/08/2026 : « Édouard Philippe n'a produit aucun chiffrage ») ; mesure précise non chiffrée par le candidat (§ 2, règle 5), comptée au repère commun : Institut Montaigne (2022), +20 % modulés selon la carrière, 5,1 en estimation basse (§ 2, règle 6), 7,3 à l'autre bout (+20 % à tous les enseignants en activité) ; aucun montant du candidat : pas de confrontation ; R30",
+   "retenu": -5.1,
+   "favorable": -5.1,
+   "defavorable": -7.3,
+   "milieu": -5.1,
+   "fragile": false,
+   "annonce_2032": 0.0,
+   "annonce_note": "fourchette de l'entourage, 2,5 à 3 : milieu"
+  },
+  "glucksmann/G-succ": {
+   "id": "G-succ",
+   "libelle": "Successions de plus de 2 M€ (taux marginaux) et pacte Dutreil dégressif : 15 Md€ annoncés pour la taxation des successions du 1 %",
+   "source": "Public Sénat, 24/08/2026 (15 Md€) ; monsalaire.glucks2027.fr, « Comment c'est financé » (copie du 28/11/2026)",
+   "nature": "recette",
+   "montant_candidat": 15,
+   "categorie": "non vérifiable floue",
+   "traitement": "n'est plus neutre : la mesure de salaire qu'elle finance est chiffrée à part (G-SMIC, G-CSG) ; hausse des droits au-delà de 2 M€ et réforme du pacte Dutreil sans taux ni paramètre : lignes floues, non créditées (§ 2, règle 3) ; créditée au bout favorable pour 15 moins les plus-values latentes comptées à part (2,1) = 12,9 ; confrontation gardée (CAE, 2021 : 9 à 19 Md€, écart 0 à 6) ; annonce : zéro, recette affectée par le candidat à la mesure de salaire ; R30",
+   "retenu": 0,
+   "favorable": 12.9,
+   "defavorable": 0,
+   "milieu": 0,
+   "fragile": false,
+   "annonce_2032": 0.0,
+   "annonce_note": "recette reversée en salaire net : neutre selon le candidat"
+  },
+  "glucksmann/G-SMIC": {
+   "id": "G-SMIC",
+   "libelle": "SMIC brut porté à 2 040,65 € au 1er septembre 2027 (1 700 € net avec la baisse de CSG)",
+   "source": "monsalaire.glucks2027.fr (code de la page, copie du 28/11/2026) ; Institut Montaigne (2024)",
+   "nature": "coût",
+   "montant_candidat": null,
+   "categorie": "chiffrage de l'auteur",
+   "traitement": "hausse du SMIC brut du simulateur : 2 040,65 € (22 404,2 / 12 x 1,093) ; même règle de proportion que chez Mélenchon : Institut Montaigne (2024), 19,2 Md€ pour +14,39 % ; +7,55 % depuis 1 897,35 € brut (1er décembre 2026) : 19,2 x 7,5526 / 14,39 = 10,08 ; autre bout +9,30 % depuis 1 867,02 € : 12,41 ; aucune mesure du candidat sur le point d'indice : masse publique comprise ; R30",
+   "retenu": -10.077,
+   "favorable": -10.077,
+   "defavorable": -12.408,
+   "milieu": -10.077,
+   "fragile": false,
+   "annonce_2032": 0.0
+  },
+  "glucksmann/G-CSG": {
+   "id": "G-CSG",
+   "libelle": "Baisse de la CSG des salariés jusqu'à 4 000 € net par mois (barème du simulateur)",
+   "nature": "coût",
+   "montant_candidat": null,
+   "categorie": "chiffrage de l'auteur",
+   "retenu": -21.987,
+   "favorable": -21.987,
+   "defavorable": -23.748,
+   "milieu": -21.987,
+   "fragile": false,
+   "annonce_2032": 0.0,
+   "source": "monsalaire.glucks2027.fr (code de la page, copie du 28/11/2026) ; Insee Première n° 2132 (2026), figures 1 et 4 ; Insee Références 2026, fiche « Salaires dans la fonction publique » (2024), figures 1 et 2 ; DREES (2024) et CCSS (juin 2025), base de la ligne A-brut",
+   "traitement": "calcul de l'auteur (§ 2, règle 5) : coût = base de CSG sur les salaires x baisse moyenne / CSG moyenne, par secteur ; privé 0,2355 x 71,40 ; public 0,2639 x 19,60 ; total 21,99 ; rien au-delà de 4 000 € net (lecture la plus favorable, § 2, règle 6) ; autre bout 23,75 : décroissance prolongée jusqu'à extinction (5787 € net) et base de 95,0 ; effets sur l'impôt sur le revenu et la prime d'activité non comptés (§ 2, règle 11) ; R30"
+  },
+  "glucksmann/G-pvlat": {
+   "id": "G-pvlat",
+   "libelle": "Imposition des plus-values latentes transmises par héritage",
+   "nature": "recette",
+   "montant_candidat": null,
+   "categorie": "chiffrage de l'auteur",
+   "retenu": 2.1,
+   "favorable": 2.1,
+   "defavorable": 0.0,
+   "milieu": 2.1,
+   "fragile": false,
+   "annonce_2032": 0.0,
+   "source": "Terra Nova, G. Hannezo, 09/02/2022, p. 1, 10 et 11 (note 36)",
+   "traitement": "levier identifié, taux non dit ; chiffrage d'un tiers, promoteur de la mesure (Terra Nova, 2022) : base annuelle taxable des seules successions 15 Md€, taux moyen 20 %, droits de mutation imputés à 30 % : 15 x 0,2 x (1 - 0,3) = 2,1, rendement « de croisière » ; autre bout 0 : taux non dit par le candidat, montée en charge non publiée (traitement prévu à défaut de chiffrage) ; l'ordre de grandeur de 4,5 transposé des États-Unis (p. 10) vise une mesure plus large (donations, tous patrimoines) et n'est pas retenu ; R30"
+  },
+  "tondelier/T-Cope": {
+   "id": "T-Cope",
+   "libelle": "Suppression de la niche Copé",
+   "source": "Cour des comptes, observations définitives S2026-0514 (juin 2026), p. 8, 11, 27, 30, 31 et 43",
+   "nature": "recette",
+   "montant_candidat": null,
+   "categorie": "chiffrage de l'auteur",
+   "traitement": "7,1 Md€ par an en moyenne de 2019 à 2024, à comportement constant, série fiabilisée avec la DLF (Cour des comptes, juin 2026, p. 27, 30-31 et 43 ; « autour de 7 Md€ » dans la synthèse, p. 8), valeur sourcée la plus favorable ; autre bout 5,7 Md€ pour 2025 (PLF 2026, chiffre de la DLF cité par la Cour, p. 8 et 11), à la place des 5 Md€ de 2019 ; R30",
+   "retenu": 7.1,
+   "favorable": 7.1,
+   "defavorable": 5.7,
+   "milieu": 7.1,
+   "fragile": false,
+   "annonce_2032": 0.0
+  },
+  "attal/A-ens": {
+   "id": "A-ens",
+   "libelle": "Enseignants : +200 € nets par mois dès la rentrée 2027, jusqu'à +500 € en milieu de carrière (2,5 à 3 Md€, entourage)",
+   "nature": "coût",
+   "montant_candidat": "2,5 à 3",
+   "categorie": "coût du candidat",
+   "retenu": -3.0,
+   "favorable": -2.5,
+   "defavorable": -3.0,
+   "milieu": -3.0,
+   "fragile": false,
+   "annonce_2032": -2.75,
+   "source": "attalpresident.fr, mesure du 01/09/2026 (copie du 28/11/2026) ; L'Essentiel de l'Éco, 27/08/2026 ; Public Sénat, 25/08/2026 et 31/08/2026 ; AFP (La Gazette France), 25/08/2026",
+   "traitement": "coût de l'entourage « entre 2,5 et 3 milliards d'euros » par an (L'Essentiel de l'Éco, 27/08/2026), 2,5 (Public Sénat et AFP, 25/08/2026 ; Public Sénat, 31/08/2026) : fourchette du candidat, bout le moins favorable au solde, 3 (§ 2, règle 7), 2,5 à l'autre bout ; compté en entier (§ 2, règle 5) ; financement « notamment par des économies sur les dépenses sociales » non détaillé, non crédité ; non confronté, comme G-ens : le repère commun (Institut Montaigne, 2022) ne couvre que le plancher pour tous, la part modulée jusqu'à 500 € n'a pas de paramètre publié ; annonce : milieu de la fourchette, 2,75 ; R30"
+  },
+  "attal/A-eau": {
+   "id": "A-eau",
+   "libelle": "Plan eau : 600 M€ de crédits redéployés (400 du Plan eau, 200 du Fonds vert)",
+   "nature": "neutre",
+   "montant_candidat": 0.6,
+   "categorie": "neutre",
+   "retenu": 0.0,
+   "favorable": 0.0,
+   "defavorable": 0.0,
+   "milieu": 0.0,
+   "fragile": false,
+   "annonce_2032": 0.0,
+   "source": "attalpresident.fr, mesure du 10/08/2026 (copie du 28/11/2026)",
+   "traitement": "crédits existants nommés, changés d'affectation (levier précis) : effet nul ; prêts de la Banque des Territoires remboursés sur la durée des ouvrages : sans effet retenu ; R30"
+  },
+  "attal/A-geo (lecture a)": {
+   "id": "A-geo",
+   "libelle": "Géoénergie : subventions doublées, portées à 160 M€ par an dès 2027 (« sans dépense supplémentaire »)",
+   "nature": "coût",
+   "montant_candidat": 0.16,
+   "categorie": "autofinancement non crédité",
+   "retenu": -0.08,
+   "favorable": 0.0,
+   "defavorable": -0.08,
+   "milieu": -0.08,
+   "fragile": false,
+   "annonce_2032": 0.0,
+   "source": "attalpresident.fr, mesure du 25/06/2026 (copie du 28/11/2026)",
+   "traitement": "lecture (a), non arbitrée : hausse de 160 - 80 = 0,08 (niveau actuel déduit du doublement, calcul de l'auteur sur les chiffres du candidat ; niveau de 2026 non trouvé dans une source officielle) ; financement par des budgets sous-consommés « notamment la biomasse » : liste ouverte, non crédité ; annonce : zéro, « sans dépense supplémentaire » selon le candidat ; R30"
+  },
+  "attal/A-geo (lecture b)": {
+   "id": "A-geo",
+   "libelle": "Géoénergie : subventions doublées, portées à 160 M€ par an dès 2027 (« sans dépense supplémentaire »)",
+   "nature": "neutre",
+   "montant_candidat": 0.16,
+   "categorie": "neutre",
+   "retenu": 0.0,
+   "favorable": 0.0,
+   "defavorable": 0.0,
+   "milieu": 0.0,
+   "fragile": false,
+   "annonce_2032": 0.0,
+   "source": "attalpresident.fr, mesure du 25/06/2026 (copie du 28/11/2026)",
+   "traitement": "lecture (b), non arbitrée : effet nul (redéploiement de crédits sous-consommés) ; R30"
+  }
+ },
+ "calculs": {
+  "g_smic": {
+   "hausse_depuis_1897_35": 0.075526,
+   "retenu": 10.077,
+   "hausse_depuis_1867_02": 0.092998,
+   "autre_bout": 12.408
+  },
+  "g_csg": {
+   "bareme": {
+    "smic_brut_modele": 1867.0167,
+    "nouveau_smic_brut": 2040.6492,
+    "net_du_nouveau_smic_avant_baisse": 1615.37,
+    "seuils_assiette": [
+     2568.08,
+     2934.95,
+     3668.69,
+     4035.56,
+     4769.29,
+     5503.03
+    ],
+    "taux": [
+     0.026,
+     0.081,
+     0.091,
+     0.091,
+     0.093,
+     0.093
+    ],
+    "baisse_au_nouveau_smic": 84.2074,
+    "baisse_a_4000": 54.7143,
+    "baisse_au_seuil_3_smic": 41.0893,
+    "extinction_assiette": 7146.6,
+    "extinction_brut": 7273.9,
+    "extinction_net": 5786.72
+   },
+   "formule": "coût = sum_secteur base_CSG_secteur x (baisse moyenne par EQTP / CSG moyenne par EQTP) ; baisse moyenne = intégrale sur p de baisse(q(p)), q interpolé entre les quantiles publiés",
+   "prive": {
+    "plafond": {
+     "baisse_moyenne": 78.6149,
+     "csg_moyenne": 333.8103,
+     "part": 0.23551
+    },
+    "prolongation": {
+     "baisse_moyenne": 81.6943,
+     "csg_moyenne": 333.8103,
+     "part": 0.24473
+    }
+   },
+   "public": {
+    "plafond": {
+     "baisse_moyenne": 82.5616,
+     "csg_moyenne": 312.8719,
+     "part": 0.26388
+    },
+    "prolongation": {
+     "baisse_moyenne": 84.5218,
+     "csg_moyenne": 312.8719,
+     "part": 0.27015
+    }
+   },
+   "public_q1_cale": 6444.0,
+   "bases": {
+    "prive": 71.4,
+    "public": 19.5993,
+    "total": 90.9993,
+    "autre_bout": 95.0
+   },
+   "eqtp_implicites_millions": {
+    "prive": 17.82,
+    "public": 5.22
+   },
+   "retenu": 21.987,
+   "autre_bout": 23.748,
+   "sensibilites": {
+    "seuils réindexés sur le SMIC du 1er décembre 2026 (1 897,35 €)": 22.334,
+    "seuils réindexés sur le nouveau SMIC (2 040,65 €)": 23.794,
+    "prolongation seule (base 91,0)": 22.769,
+    "base 95,0 seule (plafond de 4 000 €)": 22.929,
+    "privé placé au SMIC du 1er décembre 2026 (plafond)": 21.673,
+    "privé placé au SMIC du 1er décembre 2026 (autre bout)": 23.488,
+    "CSG moyenne du privé recalculée par le modèle (net moyen 2 797 €)": 22.747
+   }
+  },
+  "g_pvlat": {
+   "formule": "15 x 0,2 x (1 - 0,3)",
+   "retenu": 2.1,
+   "autre_bout": 0.0
+  }
+ },
+ "et_pour_moi": {
+  "fichier": "simulateur/calc2/calc2.py (t_glucksmann)",
+  "situations": [
+   {
+    "net_mensuel": 1501.94,
+    "niveau": "paramètres publiés",
+    "brut_avant": 1897.35,
+    "brut_apres": 2040.65,
+    "hausse_nette_mensuelle": 197.64,
+    "dont_baisse_csg_mensuelle": 84.21,
+    "gain_annuel": 1714.23,
+    "gain_annuel_max": 1714.23,
+    "base_prime_activite_annuelle": 2654.81,
+    "base_impot_annuel": 0.0,
+    "gain_annuel_affiche_par_la_page": 1676.77
+   },
+   {
+    "net_mensuel": 1600,
+    "niveau": "paramètres publiés",
+    "brut_avant": 2021.23,
+    "brut_apres": 2040.65,
+    "hausse_nette_mensuelle": 99.58,
+    "dont_baisse_csg_mensuelle": 84.21,
+    "gain_annuel": 833.35,
+    "gain_annuel_max": 833.35,
+    "base_prime_activite_annuelle": 2468.87,
+    "base_impot_annuel": 109.9,
+    "gain_annuel_affiche_par_la_page": 1082.4
+   },
+   {
+    "net_mensuel": 1650,
+    "niveau": "paramètres publiés",
+    "brut_avant": 2084.39,
+    "brut_apres": 2084.39,
+    "hausse_nette_mensuelle": 86.01,
+    "dont_baisse_csg_mensuelle": 86.01,
+    "gain_annuel": 692.49,
+    "gain_annuel_max": 692.49,
+    "base_prime_activite_annuelle": 2374.05,
+    "base_impot_annuel": 199.28,
+    "gain_annuel_affiche_par_la_page": 1009.32
+   },
+   {
+    "net_mensuel": 2000,
+    "niveau": "paramètres publiés",
+    "brut_avant": 2526.54,
+    "brut_apres": 2526.54,
+    "hausse_nette_mensuelle": 104.26,
+    "dont_baisse_csg_mensuelle": 104.26,
+    "gain_annuel": 568.87,
+    "gain_annuel_max": 568.87,
+    "base_prime_activite_annuelle": 910.92,
+    "base_impot_annuel": 824.97,
+    "gain_annuel_affiche_par_la_page": 1108.87
+   },
+   {
+    "net_mensuel": 2500,
+    "niveau": "paramètres publiés",
+    "brut_avant": 3158.17,
+    "brut_apres": 3158.17,
+    "hausse_nette_mensuelle": 99.23,
+    "dont_baisse_csg_mensuelle": 99.23,
+    "gain_annuel": 1019.5,
+    "gain_annuel_max": 1019.5,
+    "base_prime_activite_annuelle": 0.0,
+    "base_impot_annuel": 1718.81,
+    "gain_annuel_affiche_par_la_page": 1019.5
+   },
+   {
+    "net_mensuel": 3000,
+    "niveau": "paramètres publiés",
+    "brut_avant": 3789.8,
+    "brut_apres": 3789.8,
+    "hausse_nette_mensuelle": 84.95,
+    "dont_baisse_csg_mensuelle": 84.95,
+    "gain_annuel": 744.2,
+    "gain_annuel_max": 744.2,
+    "base_prime_activite_annuelle": 0.0,
+    "base_impot_annuel": 3173.85,
+    "gain_annuel_affiche_par_la_page": 744.2
+   },
+   {
+    "net_mensuel": 3999,
+    "niveau": "paramètres publiés",
+    "brut_avant": 5045.1,
+    "brut_apres": 5045.1,
+    "hausse_nette_mensuelle": 54.74,
+    "dont_baisse_csg_mensuelle": 54.74,
+    "gain_annuel": 479.57,
+    "gain_annuel_max": 479.57,
+    "base_prime_activite_annuelle": 0.0,
+    "base_impot_annuel": 6526.49,
+    "gain_annuel_affiche_par_la_page": 479.57
+   },
+   {
+    "net_mensuel": 4000,
+    "niveau": "paramètres publiés",
+    "brut_avant": 5046.34,
+    "brut_apres": 5046.34,
+    "hausse_nette_mensuelle": 54.71,
+    "dont_baisse_csg_mensuelle": 54.71,
+    "gain_annuel": 479.3,
+    "gain_annuel_max": 479.3,
+    "base_prime_activite_annuelle": 0.0,
+    "base_impot_annuel": 6529.85,
+    "gain_annuel_affiche_par_la_page": 479.3
+   },
+   {
+    "net_mensuel": 4001,
+    "niveau": "lecture de l'auteur (pas de baisse au-delà de 4 000 € net)",
+    "brut_avant": 5047.59,
+    "brut_apres": 5047.59,
+    "hausse_nette_mensuelle": 0.0,
+    "dont_baisse_csg_mensuelle": 0.0,
+    "gain_annuel": 0.0,
+    "gain_annuel_max": 0.0,
+    "base_prime_activite_annuelle": 0.0,
+    "base_impot_annuel": 6533.2,
+    "gain_annuel_affiche_par_la_page": null
+   },
+   {
+    "net_mensuel": 6000,
+    "niveau": "lecture de l'auteur (pas de baisse au-delà de 4 000 € net)",
+    "brut_avant": 7539.81,
+    "brut_apres": 7539.81,
+    "hausse_nette_mensuelle": 0.0,
+    "dont_baisse_csg_mensuelle": 0.0,
+    "gain_annuel": 0.0,
+    "gain_annuel_max": 0.0,
+    "base_prime_activite_annuelle": 0.0,
+    "base_impot_annuel": 13240.03,
+    "gain_annuel_affiche_par_la_page": null
+   }
+  ]
+ },
+ "cas_sans_regle": [
+  "Attal, A-ens : le haut de la fourchette (3 Md€) n'est rapporté que par un titre (L'Essentiel de l'Éco) ; 2,5 Md€ l'est par trois (Public Sénat deux fois, AFP). Si la règle des deux sources (§ 4) s'applique bout par bout, seul 2,5 vaut : solde +0,5 (-86,35 en lecture a, -86,27 en lecture b), aucune lettre ne change.",
+  "Attal, A-ens : contrôle du seul plancher (+200 € nets pour tous) contre le repère commun non fait, comme pour G-ens ; indication : 200 € font 6,5 % du salaire net moyen des enseignants de 2024 (3 090 €, DEPP, cité par L'Essentiel de l'Éco), soit environ 2,4 Md€ sur les 7,3 Md€ de Montaigne pour +20 % (salaires de 2019) : sous la fourchette de l'entourage ; non utilisé.",
+  "Attal, A-geo : lecture (a) ou (b), non arbitrée ; niveau de 2026 des subventions à la géoénergie non trouvé (80 M€ déduits du doublement).",
+  "Glucksmann, G-CSG : distributions prises telles que publiées (privé 2025, public 2024), sans revalorisation, comme la base de CSG de 2024 ; placées au SMIC du 1er décembre 2026, le coût baisse de 0,31 (21,67).",
+  "Glucksmann, G-CSG : seuils du barème en euros du modèle (multiples du SMIC de juin 2026, 1 867,02 €), comme dans le code ; réindexés sur le SMIC du 1er décembre 2026 : 22,33 ; sur le nouveau SMIC : 23,79.",
+  "Glucksmann, G-CSG : net en EQTP de l'Insee (après contributions salariales de complémentaire santé et de prévoyance) lu comme le net du simulateur (sans mutuelle) ; CSG moyenne du privé tirée du brut moyen publié (3 693 €) ; recalculée par le modèle sur le net moyen : 22,75.",
+  "Glucksmann, G-CSG : temps partiel : la distribution en EQTP revient à proratiser les seuils ; la page ne vaut que pour le temps plein et ne dit rien du temps partiel.",
+  "Glucksmann, G-CSG : agents publics traités avec le modèle de cotisations du privé non cadre ; bornes de la distribution publique de l'auteur : q(0) = 1 426 € (SMIC net 2025), q(1) = 6 444 € calé sur le net moyen ; apprentis et stagiaires sous le SMIC comptés à la baisse du nouveau SMIC, leur exonération de CSG non isolée.",
+  "Glucksmann, G-CSG : l'autre bout cumule la prolongation (décision 5) et la base de 95,0 (autre bout de A-brut) : 23,75 ; prolongation seule : 22,77 ; base de 95,0 seule : 22,93.",
+  "Glucksmann, G-pvlat : chiffrage d'un promoteur (Terra Nova, 2022) fait sur ses propres paramètres (taux de 20 %, anciens redevables de l'ISF, droits imputés à 30 %), le candidat ne donnant pas de taux ; niveau de 2032 d'un rendement « de croisière » perçu à la revente, montée en charge non trouvée ; autre bout 0 (traitement prévu à défaut de chiffrage) ou 2,0 (« autour de 2 milliards ») ; chiffre de 2022 non revalorisé ; interaction avec la hausse des droits de succession non chiffrée.",
+  "Glucksmann, G-succ : ligne floue (règle 3) ou total sans les mesures qui le composent (règle 4) : la lettre ne change dans aucun cas ; confrontation au repère du CAE gardée ; annonce comptée zéro (recette affectée par le candidat à la mesure de salaire), +15 sinon (solde annoncé -31,0) ; comptée parmi les annonces chiffrées (5), 4 si elle ne l'était pas.",
+  "Glucksmann, prime d'activité (décision 8) : aucune ligne n'en résulte (la règle 11 ne compte ni la baisse mécanique de la prime ni son retour ; repère du SMIC pris tel qu'écrit) ; mais le contenu du repère de l'Institut Montaigne (19,2 Md€) pour la prime d'activité n'est pas dans les copies locales : s'il déduit une économie de prime, le recalibrage la reprendrait ; le code de la page ajoute 45 € au montant forfaitaire (personne seule), paramètre absent du texte, ni chiffré au solde ni appliqué dans « Et pour moi ? ».",
+  "Glucksmann, variante « SMIC à 1 600 € en deux ans (annonce précédente, 8,6) » : gardée telle quelle à la place de G-SMIC, son sens a changé (la hausse publiée est en brut, avec une baisse de CSG à part) ; à garder ou retirer par la production."
+ ]
+}

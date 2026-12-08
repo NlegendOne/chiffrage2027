@@ -1,0 +1,12 @@
+conforme solde              attendu   -76.610  obtenu   -76.610
+conforme avec_fragiles      attendu   -61.490  obtenu   -61.490
+conforme strict             attendu  -107.660  obtenu  -107.660
+conforme ecarts             attendu    13.945  obtenu    13.945
+conforme montant            attendu    76.830  obtenu    76.830
+conforme ecarts_autre_bout  attendu    63.996  obtenu    63.996
+conforme lignes             attendu    16.000  obtenu    16.000
+conforme part, bout retenu  attendu  18.15 % (B)  lettre obtenue B
+conforme part, autre bout   attendu  83.30 % (D)  lettre obtenue D
+avant : part 14.01 % (B), autre bout 48.97 % (C)
+autres candidats dont la grille change : aucun
+R62 : tout est conforme

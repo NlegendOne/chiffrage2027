@@ -1,0 +1,347 @@
+{
+ "candidat": "roussel",
+ "nom": "Fabien Roussel",
+ "parti": "PCF",
+ "etape": "6c",
+ "methode": "METHODE_V6.md",
+ "statut": "candidat du PCF (candidature validée le 06/09/2026) ; aucun programme 2027 publié au 28/11/2026",
+ "date_programme": "aucun programme 2027 publié au 28/11/2026 ; livre-programme de 2022 lu jusqu'au 28/11/2026, plus compté (décision du 28/11/2026, 23 h 47)",
+ "consulte_le": "2026-11-15",
+ "montants_annonces": [
+  {
+   "id": "R1",
+   "mesure": "Dépenses publiques annuelles du programme",
+   "montant": 300,
+   "unite": "Md€/an",
+   "source": "P2 p. 93",
+   "precision": "« de l'ordre de 300 milliards, chaque année » ; autant pour les entreprises"
+  },
+  {
+   "id": "R2",
+   "mesure": "500 000 embauches publiques",
+   "montant": 27,
+   "unite": "Md€/an",
+   "source": "P2 p. 93",
+   "precision": ""
+  },
+  {
+   "id": "R3",
+   "mesure": "Plan de développement des services publics",
+   "montant": 60,
+   "unite": "Md€/an",
+   "source": "P2 p. 93",
+   "precision": ""
+  },
+  {
+   "id": "R4",
+   "mesure": "Recettes publiques supplémentaires grâce au plein emploi",
+   "montant": 230,
+   "unite": "Md€/an en année pleine",
+   "source": "P2 p. 95",
+   "precision": "PIB +500 Md€ si les 6 millions de chômeurs et sous-employés travaillent"
+  },
+  {
+   "id": "R5",
+   "mesure": "Climat",
+   "montant": 140,
+   "unite": "Md€/an",
+   "source": "P2 prop. 47 ; P3",
+   "precision": "dont 65 Md€ d'investissements publics supplémentaires en 2027 (P3)"
+  },
+  {
+   "id": "R6",
+   "mesure": "Éducation nationale",
+   "montant": 80,
+   "unite": "Md€ (+45 %)",
+   "source": "P2 prop. 19",
+   "precision": "niveau visé"
+  },
+  {
+   "id": "R7",
+   "mesure": "Enseignement supérieur",
+   "montant": 20,
+   "unite": "Md€ (contre 14)",
+   "source": "P2 prop. 34",
+   "precision": "niveau visé"
+  },
+  {
+   "id": "R8",
+   "mesure": "Rénovation énergétique",
+   "montant": 10,
+   "unite": "Md€/an",
+   "source": "P2 prop. 53 et 99",
+   "precision": "700 000 logements par an"
+  },
+  {
+   "id": "R9",
+   "mesure": "Fonds alimentaire (repas à un euro)",
+   "montant": 10,
+   "unite": "Md€",
+   "source": "P2 prop. 106",
+   "precision": ""
+  },
+  {
+   "id": "R10",
+   "mesure": "Contribution de 2 % des dividendes (Ehpad, autonomie)",
+   "montant": 2,
+   "unite": "Md€ (2021)",
+   "source": "P2 prop. 16",
+   "precision": ""
+  },
+  {
+   "id": "R11",
+   "mesure": "Lutte contre les violences sexistes",
+   "montant": 1,
+   "unite": "Md€",
+   "source": "P2 prop. 75",
+   "precision": ""
+  }
+ ],
+ "totaux": {
+  "depenses": "300 Md€/an pour les finances publiques (+ autant pour les entreprises)",
+  "recettes": "+230 Md€/an en année pleine par le plein emploi",
+  "solde_implicite": "300 - 230 = 70 Md€/an de déficit supplémentaire au moins (calcul de l'auteur), sans cible",
+  "cible": "aucune",
+  "croissance": "PIB +500 Md€ en cinq ans"
+ },
+ "fact_check": {
+  "confrontes": [
+   {
+    "id": "R10",
+    "ligne": "Contribution de solidarité CASA-ACT : 2 % des dividendes perçus",
+    "montant": 2.0,
+    "ecart_min": 0.0,
+    "ecart_max": 0.0,
+    "verdict": "favorable au solde (montant annoncé inférieur au repère)",
+    "repere": "« Votre mesure rapporterait ainsi 6,01 milliards » (Th. Bazin, rapporteur général de la commission des affaires sociales, sur l'amendement n° 246 du groupe GDR, « contribution de solidarité des actionnaires pour l'autonomie » au taux de 2 % sur les revenus distribués, PLFSS 2026, 1re séance du 06/11/2025) ; 2,4 Md€ si la taxe ne visait que les sociétés du CAC 40 (même intervention). Même repère que pour la même mesure chez Ruffin. Le candidat annonçait 2 Md€ (2021) : montant inférieur au repère, sans effet défavorable sur le solde.",
+    "sources": [
+     "Assemblée nationale, compte rendu intégral de la 1re séance du 06/11/2025 : https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2025-2026/premiere-seance-du-jeudi-06-novembre-2025.pdf",
+     "Amendement n° 246, PLFSS 2026 : https://www.assemblee-nationale.fr/dyn/17/amendements/1907/AN/246.pdf"
+    ],
+    "origine_comparaison": "chiffrage d'un tiers (rapporteur général de l'Assemblée nationale)",
+    "annee_comparaison": "2025"
+   },
+   {
+    "id": "R2",
+    "ligne": "500 000 embauches publiques",
+    "montant": 27.0,
+    "ecart_min": 2.85,
+    "ecart_max": 2.85,
+    "verdict": "sous-estimé",
+    "repere": "500 000 postes x 59 700 € par poste (calcul de l'auteur, méthode § 2.9 : rémunération des salariés des administrations publiques en 2025, cotisations employeur comprises, divisée par leur emploi en équivalent temps plein, Insee, comptes nationaux ; même coût par poste pour tous les candidats) = 29,85 Md€ ; l'annonce (27) sous-estime le coût de 2,85 Md€. Le livre en détaille 530 000, plus 300 000 en Ehpad et 100 000 emplois associatifs hors de ce montant.",
+    "origine_comparaison": "calcul de l'auteur à partir de données officielles (Insee)",
+    "annee_comparaison": "2025",
+    "modification": "mise à jour du 27/11/2026",
+    "sources": [
+     "K1"
+    ]
+   }
+  ],
+  "non_verifiables": [
+   {
+    "id": "R1",
+    "ligne": "300 Md€/an de dépenses publiques",
+    "montant": 300.0,
+    "raison": "total non ventilé au-delà de 27 + 60 Md€"
+   },
+   {
+    "id": "R4",
+    "ligne": "+230 Md€ de recettes par le plein emploi",
+    "montant": 230.0,
+    "raison": "hypothèse macroéconomique (PIB +500 Md€ en cinq ans) sans repère public comparable"
+   }
+  ],
+  "enveloppes_non_confrontees": [
+   {
+    "id": "R3",
+    "montant": 60.0
+   },
+   {
+    "id": "R5",
+    "montant": 140.0
+   },
+   {
+    "id": "R6",
+    "montant": 80.0
+   },
+   {
+    "id": "R7",
+    "montant": 20.0
+   },
+   {
+    "id": "R8",
+    "montant": 10.0
+   },
+   {
+    "id": "R9",
+    "montant": 10.0
+   },
+   {
+    "id": "R11",
+    "montant": 1.0
+   }
+  ],
+  "controles": [
+   "Éducation : 80 Md€ = +45 % suppose un budget de départ de 55 Md€, ordre de grandeur de la mission Enseignement scolaire en 2022 ; cohérent (calcul de l'auteur).",
+   "Recettes : 230 Md€ pour 500 Md€ de PIB supplémentaire = 46 %, proche du taux de prélèvements obligatoires ; mais l'hypothèse suppose que les 6 millions de chômeurs et sous-employés produisent la productivité moyenne en cinq ans.",
+   "Climat (I4CE, 2022) : 65 Md€ d'investissements publics en 2027 pour 55 Md€ de financements listés (22 identifiés + 33 de fiscalité générale et d'emprunt).",
+   "Votons attribue au livre deux mesures absentes du texte : carburant bloqué à 1,60 € et « fonds d'avenir » de 500 Md€."
+  ]
+ },
+ "mesures_sans_montant": [
+  "retraite à 60 ans à taux plein, 75 % du revenu net, pension minimale 1 200 €",
+  "32 heures sans baisse de salaire",
+  "Smic à 1 500 € net",
+  "fonction publique +30 %",
+  "revenu étudiant de 850 €/mois",
+  "RSA aux moins de 25 ans",
+  "transports et permis gratuits pour les moins de 25 ans",
+  "Crous de 175 000 à 525 000 logements",
+  "200 000 logements sociaux par an",
+  "nationalisations (banques, assurances, EDF, Engie, SNCF, Total, Sanofi)",
+  "6 EPR",
+  "culture 1 % du PIB, sport 1 % du budget, APD 0,7 % du RNB",
+  "chèque énergie à 700 € par an (dépense supposée comprise dans le total de 300 Md€, compté en entier), baisse générale de la TVA et de la TICPE (sans paramètre)",
+  "IR à 15 tranches (barème non publié), nouvel IS progressif et impôt sur le capital des entreprises (taux non publiés), fin des exonérations « n'ayant pour effet que de gonfler les profits » et du CICE (sans liste), CIR remplacé par un crédit bonifié (sans paramètre), réforme des successions (barème non publié), disparition progressive de la CSG (sans calendrier)"
+ ],
+ "incoherences": [
+  "500 000 embauches pour 27 Md€, mais 530 000 postes listés, plus 300 000 en Ehpad et 100 000 emplois associatifs.",
+  "300 Md€ de dépenses pour 230 Md€ de recettes attendues de la croissance : au moins 70 Md€ par an non financés, sans cible de déficit.",
+  "La contribution de 2 % des dividendes (2 Md€) doit financer 300 000 emplois en Ehpad et 100 000 aides à domicile."
+ ],
+ "notes": {
+  "exactitude": {
+   "lignes_confrontees": 1,
+   "montant_confronte": 27.0,
+   "couverture": 0.09,
+   "seuil_atteint": false,
+   "note": 19.6,
+   "valeur_par_defaut": true,
+   "mention": "Pas assez de montants vérifiables pour juger. Valeur par défaut : on suppose que ce programme se trompe autant que la moyenne des programmes vérifiés (27,9 %). Ce n'est pas une mesure.",
+   "provisoire": "recalcul à l'étape 9"
+  },
+  "transparence": {
+   "criteres": [
+    {
+     "valeur": 0,
+     "critere": "Plan chiffré publié en ligne",
+     "justification": "Aucun programme 2027 publié au 28/11/2026 (site de campagne vérifié ; page « programme » du site du PCF introuvable) ; un document de campagne partiel seulement (Plan Jeunesse 2027-2032). Règle appliquée (méthode, § 1, précision du 28/11/2026) : oui si le document porte plus de la moitié des montants retenus et s'il est publié en ligne par le candidat ou son parti, ou sur un site vers lequel l'un des deux renvoie"
+    },
+    {
+     "valeur": 0,
+     "critere": "Total en euros",
+     "justification": "Aucun total d'ensemble pour 2027 (le Plan Jeunesse chiffre son seul volet scolaire, 8,5 Md€ par an)"
+    },
+    {
+     "valeur": 0,
+     "critere": "Total détaillé à plus de moitié",
+     "justification": "Pas de total"
+    },
+    {
+     "valeur": 0,
+     "critere": "Horizon précisé",
+     "justification": "Aucun programme 2027"
+    },
+    {
+     "valeur": 0,
+     "critere": "Hypothèse de croissance publiée",
+     "justification": "Aucune pour 2027"
+    },
+    {
+     "valeur": 0,
+     "critere": "Sources ou méthode indiquées",
+     "justification": "Aucune pour 2027"
+    },
+    {
+     "valeur": 0,
+     "critere": "Cible chiffrée de solde ou de déficit",
+     "justification": "Aucune"
+    }
+   ],
+   "note": 57.1
+  },
+  "trous": {
+   "reference": "total du candidat : 300 Md€/an de dépenses publiques",
+   "non_rattache": 213,
+   "calc": "300 - 27 - 60 = 213 Md€ non rattachés à un montant",
+   "trou_bas": 213,
+   "trou_haut": 213,
+   "note": 0.0
+  },
+  "globale": 27.8,
+  "bande": "C",
+  "sensibilite": {
+   "croissance_non_comptee": {
+    "T": 42.9,
+    "G": 22.8
+   },
+   "non_classe_programme_2022": {
+    "note": "option : ne pas classer un programme de 2022 non confirmé (statut v5)"
+   }
+  },
+  "mention": "Programme 2022 non confirmé pour 2027 : note indicative."
+ },
+ "corrections_pour_autres_etapes": [
+  "Étapes 9 et 10a : Roussel, non classé en v5, reçoit 27,8 (bande C) avec la mention « programme 2022 non confirmé » ; décider à l'étape 9 s'il entre au classement ou reste en note indicative.",
+  "Sources : signaler que Votons attribue au livre de 2022 deux mesures absentes du texte (carburant à 1,60 €, fonds d'avenir de 500 Md€).",
+  "Cas-types (étape 9) : paramètres 2022 non confirmés (Smic 1 500 € net, retraite à 60 ans, pension minimale 1 200 €, revenu étudiant 850 €) : à ne pas utiliser sans mention."
+ ],
+ "solde_2032_verifie": {
+  "liste_a_part": false,
+  "solde_2032": -298,
+  "solde_2032_points": -9.87,
+  "solde_avec_fragiles": -298,
+  "solde_avec_fragiles_points": -9.87,
+  "composantes": [
+   {
+    "id": "R1",
+    "libelle": "Dépenses publiques du programme, « de l'ordre de 300 milliards chaque année » (dont R2 27 et R3 60)",
+    "source": "roussel/fiche.json fact_check.non_verifiables R1 ; montants_annonces",
+    "nature": "coût",
+    "montant_candidat": 300,
+    "categorie": "coût du candidat",
+    "traitement": "total de dépenses du candidat : compté en entier (un coût non détaillé reste un coût) ; R2 (27, cohérent) et R3 (60) sont dedans",
+    "retenu": -300,
+    "favorable": -300,
+    "defavorable": -300,
+    "milieu": -300,
+    "fragile": false
+   },
+   {
+    "id": "R4",
+    "libelle": "Recettes du plein emploi (+230 Md€)",
+    "source": "roussel/fiche.json fact_check.non_verifiables R4",
+    "nature": "croissance",
+    "montant_candidat": 230,
+    "categorie": "croissance",
+    "traitement": "gain de croissance très au-delà du consensus : non crédité",
+    "retenu": 0,
+    "favorable": 0,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "R10",
+    "libelle": "Contribution de 2 % sur les dividendes",
+    "source": "roussel/fiche.json montants_annonces R10",
+    "nature": "recette",
+    "montant_candidat": 2,
+    "categorie": "non vérifiable précise",
+    "traitement": "paramètre précis : 2 Md€ (chiffre du candidat, 2021)",
+    "retenu": 2,
+    "favorable": 2,
+    "defavorable": 2,
+    "milieu": 2,
+    "fragile": false
+   }
+  ],
+  "source": "synthese/grille_finale.json (choix de Nicolas du 15/11/2026, 3 h 45)"
+ },
+ "modifications_relecture_r5": [
+  "500 000 embauches : « favorable au solde » au lieu de « cohérent » ; 50 600 € étiqueté calcul de l'auteur (point 33)"
+ ],
+ "modifications_r11": [
+  "15/11/2026, v6.8 (R11, corrections de symétrie, décision de Nicolas) : R10 (contribution de 2 % sur les dividendes) confrontée au même repère que chez Ruffin (6,01 Md€, S242), favorable au solde, repère retenu, 2 à l'autre bout ; chiffrés par l'auteur avec des repères de tiers (méthode § 2.5) : ISF triplé (+13, Fondation iFRAP, 26/01/2022 ; +8 à l'autre bout, Fondation iFRAP, mars 2022), fin du prélèvement forfaitaire unique (+9, Institut Avant-garde 2026 ; 3,2 à l'autre bout, Institut Montaigne 2024), TVA à 5,5 % sur l'électricité et le gaz et fin de la TVA sur les taxes (-5,6, Fondation iFRAP, mars 2022 ; fragile : directive (UE) 2022/542 pour le gaz à partir de 2030, directive 2006/112/CE art. 78) ; mesures sans paramètre toujours non chiffrées (limite 14 de la méthode, deuxième et troisième points)."
+ ]
+}

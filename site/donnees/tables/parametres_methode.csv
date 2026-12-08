@@ -1,0 +1,19 @@
+cle,valeur,unite,libelle,paragraphe_methode,source,source_id,date_valeur,date_decision
+point_pib_md,30.2,Md€,Un point de PIB de 2026 (convention du rapport),§ 1,"Calcul de l'auteur : 3 595,5 Md€ de dette fin juin 2026 / 119,0 % du PIB = environ 3 020 Md€ ; convention fixée le 15/11/2026 et gardée le 05/12/2026 (le PLF 2027 retient 3 051,4 Md€)",S13,2026,2026-11-15
+pib_reference_md,3020,Md€,PIB de 2026 retenu pour convertir les montants en points de PIB,§ 1,Calcul de l'auteur : dette fin juin 2026 / ratio de dette (Insee),S13,2026,2026-11-15
+deficit_depart_pct_pib,5.4,% du PIB,"Déficit public de 2026, point de départ du chemin",§ 1,"Prévision pour 2026 (PLF 2027, avis du HCFP)",S15,2026,2026-11-15
+deficit_cible_pct_pib,3.0,% du PIB,Cible de déficit en 2032,§ 1,"Engagement européen de revenir sous 3 %, mesuré en fin de mandat pour tous (parti pris affiché)",S182,2032,2026-11-15
+chemin_points_pib,2.4,points de PIB,Chemin entre le déficit de 2026 et 3 % en 2032,§ 1,Différence des deux lignes précédentes,,,2026-11-15
+seuil_solde_a,1.0,part du chemin,Lettre A de « Ça tient » : au moins tout le chemin,§ 1,Méthode,,,2026-11-15
+seuil_solde_b,0.5,part du chemin,Lettre B de « Ça tient » : au moins la moitié du chemin,§ 1,Méthode,,,2026-11-15
+seuil_fiable_a,0.1,part des montants confrontés,"« Il dit vrai », lettre A : moins de 10 %",§ 1,Méthode,,,2026-11-15
+seuil_fiable_b,0.25,part des montants confrontés,"« Il dit vrai », lettre B : de 10 à 25 %",§ 1,Méthode,,,2026-11-15
+seuil_fiable_c,0.5,part des montants confrontés,"« Il dit vrai », lettre C : de 25 à 50 % ; D au-delà",§ 1,Méthode,,,2026-11-15
+seuil_nombre_montants,3,montants,"Seuil de trois montants : liste à part, « rien à vérifier », « trop peu d'annonces chiffrées »","§ 1 et § 9, règle 14","Méthode (règle du 15/11/2026, après-midi)",,,2026-11-15
+seuil_ecart_nul,0.03,part du montant confronté,Écart inférieur à 3 % du montant confronté : tenu pour nul,§ 3,"Décision du 05/12/2026 : la prévision officielle d'une même recette a été révisée de 1,6 % d'un projet de loi au suivant",,,2026-12-05
+cout_poste_public,59700,€ par emploi en équivalent temps plein et par an,Même coût par poste public pour tous,"§ 2, règle 9","Insee, comptes nationaux annuels, base 2020, publication du 28/08/2026 : rémunération des salariés des administrations publiques en 2025 (370,012 Md€, tableau 7.301) divisée par leur emploi en équivalent temps plein (6 201,1 milliers, tableau 1.109) ; 59 669 €, arrondi à la centaine ; calcul de l'auteur",,2025,2026-11-27
+cout_journee_detention,129.33,€ par jour,Même coût d'une journée de détention pour tous,"§ 2, règle 13","Ministère de la Justice, coût moyen de 2024, réponse à la question écrite n° 13927, JO du 26/05/2026",,2024,2026-11-27
+point_indice_min_md,2.0,Md€ par point,"Repère commun du point d'indice, bout retenu","§ 2, règle 11","Institut Montaigne, 2024",,2024,2026-11-15
+point_indice_max_md,2.4,Md€ par point,"Repère commun du point d'indice, autre bout (brut)","§ 2, règle 11","Bercy, 2026",,2026,2026-11-15
+nombre_menages,31930000,ménages,Nombre de ménages (« gain contre facture »),§ 5,Insee Focus n° 388 : résidences principales au 1er janvier 2026,S357,2026-01-01,2026-12-05
+smic_horaire,12.51,€ par heure,SMIC horaire de référence des cas-types,§ 5,Décret n° 2026-1082 du 25/11/2026 (SMIC au 1er décembre 2026),S338,2026-12-01,

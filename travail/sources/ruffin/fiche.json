@@ -1,0 +1,887 @@
+{
+ "candidat": "ruffin",
+ "nom": "François Ruffin",
+ "parti": "Debout !",
+ "etape": "1",
+ "methode": "METHODE_V6.md (verrouillée le 14/11/2026, 23 h 51)",
+ "date_programme": "2026-10-21 (plan de redressement)",
+ "consulte_le": "2026-11-15",
+ "mesures": [
+  {
+   "id": "E1",
+   "bloc": "économie",
+   "mesure": "Recentrer le crédit d'impôt recherche sur les TPE, PME et ETI",
+   "montant_2027": 3,
+   "montant_terme": 3,
+   "page": 19,
+   "citation": "rapporterait 3 Md€ d'économies",
+   "source_candidat": "CAE, « Renforcer l'impact du CIR », 2022"
+  },
+  {
+   "id": "E2",
+   "bloc": "économie",
+   "mesure": "Rationaliser les aides aux entreprises (dont E2a)",
+   "montant_2027": 10,
+   "montant_terme": 10,
+   "page": 19,
+   "citation": "10 Md€ dans l'immédiat",
+   "source_candidat": "Rapport sénatorial Gay-Rietmann, 2025"
+  },
+  {
+   "id": "E2a",
+   "bloc": "économie (inclus dans E2)",
+   "mesure": "Lisser et geler les allègements de cotisations patronales au niveau de 2026",
+   "montant_2027": 5,
+   "montant_terme": 5,
+   "page": 20,
+   "citation": "l'économie sera d'au moins 5 Md d'euros dès 2027",
+   "source_candidat": "CAE, « Maîtriser les finances publiques », 2026 ; France Stratégie 2024"
+  },
+  {
+   "id": "E3",
+   "bloc": "économie",
+   "mesure": "Réduire l'apprentissage dans le supérieur (environ 30 % de contrats en moins)",
+   "montant_2027": 6,
+   "montant_terme": 6,
+   "page": 21,
+   "citation": "il est possible d'économiser au moins 6 Mds/an",
+   "source_candidat": "Céreq, OFCE, Cour des comptes ; « proche de l'estimation récente du CAE » (2025)"
+  },
+  {
+   "id": "E4",
+   "bloc": "économie",
+   "mesure": "Santé : prix des produits de santé, prévention, tarifs des secteurs très rentables",
+   "montant_2027": 3,
+   "montant_terme": 9,
+   "page": 22,
+   "citation": "9 Mds€ en 2030, 3 Mds€ en 2027",
+   "source_candidat": "CAE 2025 et 2026 ; Cour des comptes 2025 ; Assurance maladie 2026"
+  },
+  {
+   "id": "R1m",
+   "bloc": "recette",
+   "mesure": "Taxe Zucman : 2 % sur les patrimoines de plus de 100 M€",
+   "montant_2027": 18.5,
+   "montant_terme": 18.5,
+   "page": 24,
+   "citation": "25 Md€ bruts, soit environ 18,5 Md€",
+   "source_candidat": "Zucman ; Jakobsen et al. (2020)"
+  },
+  {
+   "id": "R2m",
+   "bloc": "recette",
+   "mesure": "Impôt sur les grandes successions (abattement à 200 000 €, taux marginal de 50 % au-delà de 6 M€, plus-values latentes taxées au décès avec report)",
+   "montant_2027": 20,
+   "montant_terme": 20,
+   "page": 25,
+   "citation": "20 Md€ en 2026",
+   "source_candidat": "CAE 2021 ; Hémisphère gauche et Fondation Jean-Jaurès 2024"
+  },
+  {
+   "id": "R3m",
+   "bloc": "recette",
+   "mesure": "Dividende climatique de 2 % sur tous les dividendes",
+   "montant_2027": 6,
+   "montant_terme": 6,
+   "page": 27,
+   "citation": "pourrait rapporter plus de 6 Md€",
+   "source_candidat": "Th. Bazin, Assemblée nationale, 06/11/2025 (6,01 Md€)"
+  },
+  {
+   "id": "D1",
+   "bloc": "dépense",
+   "mesure": "Rénovation et adaptation des logements (15 Md€/an d'aides ; 600 000 rénovations d'ampleur par an en moyenne)",
+   "montant_2027": 1.9,
+   "montant_terme": 5.8,
+   "page": 59,
+   "citation": "1,9 Md€ / 5,8 Md€",
+   "source_candidat": "Cour des comptes ; Anah"
+  },
+  {
+   "id": "D2",
+   "bloc": "dépense",
+   "mesure": "Rénovation et adaptation des bâtiments publics",
+   "montant_2027": 1.6,
+   "montant_terme": 2.4,
+   "page": 59,
+   "citation": "1,6 Md€ / 2,4 Md€",
+   "source_candidat": "I4CE ; IGAS"
+  },
+  {
+   "id": "D3",
+   "bloc": "dépense",
+   "mesure": "Sécurité civile : 21 000 pompiers professionnels, 16 Canadair, camions-citernes",
+   "montant_2027": 0.9,
+   "montant_terme": 1.3,
+   "page": 59,
+   "citation": "0,9 Md€ / 1,3 Md€",
+   "source_candidat": "Cour des comptes ; IGA ; syndicats"
+  },
+  {
+   "id": "D4",
+   "bloc": "dépense",
+   "mesure": "Gestion publique des forêts (ONF), hors acquisitions et paiements pour services environnementaux",
+   "montant_2027": 0.04,
+   "montant_terme": 0.2,
+   "page": 59,
+   "citation": "0,04 Md€ / 0,2 Md€",
+   "source_candidat": "ONF"
+  },
+  {
+   "id": "D5",
+   "bloc": "dépense",
+   "mesure": "Leasing social public : 3 millions de voitures électriques en 5 ans",
+   "montant_2027": 0.8,
+   "montant_terme": 2.5,
+   "page": 59,
+   "citation": "0,8 Md€ / 2,5 Md€",
+   "source_candidat": "Ministère de la Transition écologique"
+  },
+  {
+   "id": "D6",
+   "bloc": "dépense",
+   "mesure": "Taxe flottante sur les carburants et crédit d'impôt domicile-travail (net de la suppression d'avantages)",
+   "montant_2027": 0.5,
+   "montant_terme": 0.5,
+   "page": 59,
+   "citation": "0,5* Md€ / 0,5 Md€ (* dépendant de la conjoncture)",
+   "source_candidat": "CPO ; DGFiP"
+  }
+ ],
+ "hors_chiffrage_officiel": [
+  {
+   "mesure": "Contribution sur les surprofits du raffinage",
+   "montant": "environ 2 Md€",
+   "page": 57
+  },
+  {
+   "mesure": "Lutte contre la fraude fiscale",
+   "montant": "au moins 7 Md€/an à 3 à 5 ans",
+   "page": 57
+  },
+  {
+   "mesure": "Lutte contre la fraude aux cotisations",
+   "montant": "au moins 1 Md€/an à 3 à 5 ans",
+   "page": 58
+  }
+ ],
+ "totaux": {
+  "annonce_2027": "48 à 62 Md€ d'économies et de recettes par rapport à 2026, soit 1,5 à 2 points de PIB (p. 17)",
+  "economies": "22 Md€ en 2027 (p. 18) ; 28 Md€ à terme si la santé atteint 9 Md€ en 2030 (calcul de l'auteur : 3 + 10 + 6 + 9)",
+  "recettes": "26 à 44,5 Md€ (p. 23) ; 26 = successions + dividendes, sans la taxe Zucman (calcul de l'auteur)",
+  "depenses_nouvelles": "5,7 Md€ en 2027 ; 12,6 Md€ en moyenne annuelle sur 5 ans (annexe 2, p. 59)",
+  "effet_net_annonce": "2027 : 42,3 à 56,3 Md€ (48 à 62, moins 5,7) ; moyenne du mandat : 35,4 à 59,9 Md€ (22 à 28 + 26 à 44,5, moins 12,6). Calcul de l'auteur.",
+  "total_valeurs_absolues": 85.1,
+  "total_calc": "28 + 44,5 + 12,6 (fin de mandat, borne haute des recettes) ; base de la couverture",
+  "horizon": "budget 2027 par rapport à 2026 ; dépenses : 2027 et moyenne annuelle sur 5 ans ; santé : 2030",
+  "hypothese_croissance": "non trouvée (le plan cite la projection à politique inchangée de l'IGF : 5,9 % de déficit en 2027, 6,8 % en 2030)",
+  "cible_deficit": "aucune ; le plan écrit vouloir des marges « non pas pour réduire le déficit public pour lui-même » (p. 15)",
+  "sources_methode": "une source par ligne (annexes 1 et 2) et notes de bas de page"
+ },
+ "incoherences": [
+  "Total : la page 17 annonce 48 à 62 Md€, mais 22 Md€ d'économies et 44,5 Md€ de recettes font 66,5 Md€ (écart de 4,5 Md€, en défaveur du candidat : sans effet sur la note).",
+  "Successions : « 20 Md€ en 2026 » dans un plan pour le budget 2027 (coquille probable).",
+  "Leasing social : 200 000 véhicules en 2027 à 7 000 € d'aide font 1,4 Md€, contre 0,8 Md€ annoncés, si l'aide est versée à la livraison (calcul de l'auteur ; le plan dit que le coût dépend du modèle de financement).",
+  "Dividendes : 2 % pour toutes les entreprises dans le plan (p. 27) ; 4 % au-delà de 10 M€ de dividendes et 2 % en dessous dans le cahier « travaillisme écologique ».",
+  "Moyens aériens : flotte portée à 16 Canadair, soit 4 de plus (plan, p. 44) ; « 18 avions supplémentaires » pour 900 M€ dans le plan « Urgence climat ».",
+  "Camions-citernes : 250 000 € l'unité (plan, p. 44) ; 1 000 camions pour 500 M€, soit 500 000 € l'unité (plan « Urgence climat »)."
+ ],
+ "fact_check": [
+  {
+   "id": "E1",
+   "montant": 3,
+   "ecart": [
+    0.5,
+    2.6
+   ],
+   "verdict": "surestimé",
+   "repere": "Le CAE (2022) décrit un redéploiement à enveloppe constante de 0,4 à 2,5 Md€ vers les PME, pas une économie ; le CAE (2024) chiffre une réforme du CIR des grandes entreprises à 2,5 Md€ ; le CAE (2025) retient 0,4 Md€ (suppression du taux de 5 %).",
+   "sources": [
+    "CAE Focus 090, sept. 2022",
+    "IFRAP sur la note CAE n° 82, juil. 2024",
+    "CAE Focus 124, oct. 2025, tableau 5"
+   ],
+   "origine_comparaison": "chiffrage d'un tiers (CAE)",
+   "annee_comparaison": "2022, 2024 et 2025"
+  },
+  {
+   "id": "E2 hors E2a",
+   "montant": 5,
+   "ecart": null,
+   "verdict": "non vérifiable",
+   "repere": "Aucun instrument ni montant par instrument : « suivi des recommandations » du rapport Gay-Rietmann et « déclassement de certaines niches ». Volume des aides : 59,8 Md€ (périmètre socle) à 166,1 Md€ (périmètre élargi) en 2024, État et opérateurs, hors collectivités et Union européenne (rapport sur les aides publiques aux entreprises annexé au PLF 2027, octobre 2026) ; estimations antérieures : 82 à 187 Md€ sur les données de 2023, collectivités comprises (Haut-commissariat à la stratégie et au plan, juillet 2026), 108 à 211 Md€ (commission d'enquête du Sénat, 2025).",
+   "sources": [
+    "vie-publique.fr, juil. 2025 (S143)"
+   ],
+   "origine_comparaison": "aucun chiffre de comparaison",
+   "annee_comparaison": null,
+   "annee_comparaison_note": "non trouvé"
+  },
+  {
+   "id": "E2a",
+   "montant": 5,
+   "ecart": [
+    0.0,
+    2.8
+   ],
+   "verdict": "surestimé possible (partiellement vérifiable)",
+   "repere": "Le gel du barème décidé en juin 2026 vaut 2,2 à 2,9 Md€ en 2027 (HCFP, avis 2026-5, cité par l'IFRAP ; Sénat) et figure déjà parmi les mesures du budget 2027 du gouvernement. Le lissage n'est chiffré par aucune source publique trouvée ; la note du CAE de 2026 citée par le candidat n'a pas été retrouvée.",
+   "sources": [
+    "IFRAP, premier bilan du budget 2027",
+    "Sénat, rapport a25-747"
+   ],
+   "origine_comparaison": "chiffrage d'un tiers (HCFP, avis 2026-5 ; Sénat)",
+   "annee_comparaison": "2026"
+  },
+  {
+   "id": "E3",
+   "montant": 6,
+   "ecart": [
+    0.0,
+    5.4
+   ],
+   "verdict": "surestimé possible",
+   "repere": "Le CAE (2025) retient 0,6 Md€ pour la réforme des aides à l'apprentissage et juge « partiellement surévalué » le chiffre de 6,2 Md€ de l'OFCE (2024), qui n'intègre pas la réforme de 2025 ; le CAE (2024) disait 4 Md€. Le plan affirme que ses 6 Md€ sont « proches de l'estimation récente du CAE » : c'est inexact. Limite : la borne de 6,2 date d'avant les réformes ; la dépense totale d'apprentissage est passée de 24,1 Md€ (2024) à 22,2 (2025) et 20,5 attendus en 2026, les aides directes à l'embauche de 4,1 à 3,4 puis 2,3 Md€ (OFCE, Policy brief n° 157, 2026). Coût propre au supérieur après réforme : non trouvé. Faute de repère plus récent, 6,2 reste la valeur sourcée la plus favorable (méthode § 2.6).",
+   "sources": [
+    "CAE Focus 124, oct. 2025, tableau 4 et note 10",
+    "IFRAP sur la note CAE n° 82, juil. 2024",
+    "OFCE, Policy brief n° 157, 2026 : https://www.ofce.fr/pdf/pbrief/2026/OFCEpbrief157.pdf"
+   ],
+   "origine_comparaison": "chiffrage d'un tiers (CAE ; OFCE)",
+   "annee_comparaison": "2024 et 2025"
+  },
+  {
+   "id": "E4",
+   "montant": 9,
+   "ecart": [
+    0.0,
+    0.0
+   ],
+   "verdict": "cohérent (à l'horizon 2030)",
+   "repere": "CAE (2025) : produits de santé 2,7 Md€, prévention 4,3 Md€, tarifs des secteurs très rentables 2 Md€ en 2030, soit 9 Md€. En première année, le CAE retient 1,8 Md€ (0,5 + 0,9 + 0,4), contre 3 Md€ annoncés pour 2027.",
+   "sources": [
+    "CAE Focus 124, oct. 2025, tableau 4 et annexe 2"
+   ],
+   "origine_comparaison": "chiffrage d'un tiers (CAE), total additionné par l'auteur",
+   "annee_comparaison": "2025"
+  },
+  {
+   "id": "R1m",
+   "montant": 18.5,
+   "ecart": [
+    0.0,
+    0.0
+   ],
+   "verdict": "cohérent",
+   "repere": "18,26 Md€ de rendement mécanique selon le CAE (Focus n° 124, octobre 2025, p. 15, encadré 4, S343) ; 20 Md€ selon G. Zucman (promoteur). Le montant du plan, 18,5 Md€, est entre les deux. Le plan applique le coefficient de Jakobsen et al. comme une conservation de 74 % (25 Md€ bruts, 18,5 Md€) ; le CAE l'applique comme une perte de 74 %. Après réactions, selon le CAE (Focus n° 124, 2025) : 4,75 Md€, non compté (règle 10). Environ 5 Md€ selon des économistes contradicteurs (tribune, Le Monde, 2025, S118), chiffre après réactions, non compté. Risque constitutionnel signalé par le plan lui-même (décision 2012-662 DC).",
+   "sources": [
+    "CAE Focus 124, encadré 4 (S343)",
+    "Le Monde, 09/09/2025 (S118)",
+    "Public Sénat (S117)"
+   ],
+   "origine_comparaison": "chiffrage d'un tiers (CAE) ; chiffrage d'un promoteur (G. Zucman)",
+   "annee_comparaison": "2025"
+  },
+  {
+   "id": "R2m",
+   "montant": 20,
+   "ecart": [
+    0.0,
+    11.0
+   ],
+   "verdict": "surestimé possible",
+   "repere": "Réforme voisine du NFP : 9 Md€ (Institut Montaigne, 2024) ; révision des allègements successoraux : 8 Md€ (CAE, 2025) ; impôt sur les grandes successions : 400 Md€ sur 2025-2040 selon ses auteurs (FJJ, 2024), soit 25 Md€ par an en moyenne (calcul de l'auteur), avec une montée en charge. La taxation des plus-values latentes avec report automatique jusqu'à la vente ne rapporte presque rien la première année.",
+   "sources": [
+    "Institut Montaigne (S111)",
+    "CAE Focus 124, tableau 5",
+    "Fondation Jean-Jaurès, nov. 2024"
+   ],
+   "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne ; CAE) ; chiffrage d'un promoteur (FJJ) ramené à l'année par l'auteur",
+   "annee_comparaison": "2024 et 2025"
+  },
+  {
+   "id": "R3m",
+   "montant": 6,
+   "ecart": [
+    0.0,
+    0.0
+   ],
+   "verdict": "cohérent",
+   "repere": "« Votre mesure rapporterait ainsi 6,01 milliards » (Th. Bazin, rapporteur général de la commission des affaires sociales, sur l'amendement n° 246 (groupe GDR, 2 % sur tous les dividendes), PLFSS 2026, 1re séance du 06/11/2025) ; 2,4 Md€ si la taxe ne visait que les sociétés du CAC 40 (même intervention).",
+   "sources": [
+    "Assemblée nationale, compte rendu intégral de la 1re séance du 06/11/2025 : https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2025-2026/premiere-seance-du-jeudi-06-novembre-2025.pdf"
+   ],
+   "origine_comparaison": "chiffrage d'un tiers (rapporteur général de l'Assemblée nationale)",
+   "annee_comparaison": "2025"
+  },
+  {
+   "id": "D1",
+   "montant": 5.8,
+   "ecart": null,
+   "verdict": "non vérifiable (sous-estimation probable)",
+   "repere": "15 Md€ d'aides par an, dont 2 Md€ de « gestes » : 13 Md€ pour 600 000 rénovations d'ampleur, soit 21 700 € par logement (calcul de l'auteur). L'aide moyenne de MaPrimeRénov' pour une rénovation d'ampleur était de 40 429 € en 2025 (Anah) : les 300 000 maisons coûteraient 12,1 Md€, et il resterait 0,9 Md€, soit 3 000 € par logement, pour les 300 000 logements en copropriété et HLM. Aucun repère national trouvé pour ces derniers : écart non chiffré. Avec la valeur la plus favorable, 25 819 € pour les ménages intermédiaires et supérieurs (Anah, bilan du 3e trimestre 2025), les maisons coûteraient 7,7 Md€ et il resterait 5,3 Md€, soit 17 700 € par logement, pour les copropriétés et HLM, auxquels l'aide individuelle ne s'applique pas : sous-estimation non établie.",
+   "sources": [
+    "Anah, bilan 2025, via Effy",
+    "Plan, p. 35 à 37"
+   ],
+   "origine_comparaison": "donnée officielle (aide moyenne de MaPrimeRénov') ; calcul de l'auteur",
+   "annee_comparaison": "2025"
+  },
+  {
+   "id": "D2",
+   "montant": 2.4,
+   "ecart": null,
+   "verdict": "enveloppe (non confrontée)",
+   "repere": "Montant choisi par le candidat (part de besoins estimés par I4CE et l'IGAS) : il ne peut pas être faux, il peut seulement ne pas suffire.",
+   "sources": [],
+   "origine_comparaison": "aucun chiffre de comparaison (enveloppe)",
+   "annee_comparaison": null,
+   "annee_comparaison_note": "non trouvé"
+  },
+  {
+   "id": "D3",
+   "montant": 1.3,
+   "ecart": [
+    0.65,
+    0.65
+   ],
+   "verdict": "sous-estimé de 0,65 Md€",
+   "repere": "21 000 pompiers x 59 700 € par poste (méthode, § 2.9 ; Insee, 2025) = 1,25 Md€, plus 3,5 Md€ d'investissements supplémentaires répartis sur cinq ans (0,7 Md€ par an), d'après le texte du plan : 1,95 Md€ en 2032 (calcul de l'auteur ; durée de cinq ans non précisée par le plan). Le plan attribue le milliard des effectifs à une « demande syndicale, estimation IGA », année non trouvée ; les camions (0,29 Md€) sont compris dans les 3,5.",
+   "sources": [
+    "Plan, p. 43 et 44, notes 38 et 39"
+   ],
+   "origine_comparaison": "calcul de l'auteur",
+   "annee_comparaison": "2025"
+  },
+  {
+   "id": "D4",
+   "montant": 0.2,
+   "ecart": null,
+   "verdict": "non vérifiable",
+   "repere": "Aucun repère public sur le coût de la gestion de 3 millions d'hectares par l'ONF.",
+   "sources": [],
+   "origine_comparaison": "aucun chiffre de comparaison",
+   "annee_comparaison": null,
+   "annee_comparaison_note": "non trouvé"
+  },
+  {
+   "id": "D5",
+   "montant": 2.5,
+   "ecart": [
+    0.5,
+    1.7
+   ],
+   "verdict": "sous-estimé de 0,5 Md€",
+   "repere": "Avec les paramètres du plan, 3 millions de véhicules à 5 000 € font 3,0 Md€ par an si l'aide est versée à la livraison (calcul de l'auteur, seul repère : écart de 0,5) ; 4,2 Md€ avec l'aide réelle de l'édition 2025, environ 7 000 € par véhicule (Sénat : 239 M€ pour 35 000 véhicules livrés). Le plan annonce 2 à 3 Md€.",
+   "sources": [
+    "Sénat, rapport r25-504",
+    "Journal de l'Automobile, 20/11/2025"
+   ],
+   "origine_comparaison": "calcul de l'auteur ; donnée officielle (Sénat)",
+   "annee_comparaison": "2025"
+  },
+  {
+   "id": "D6",
+   "montant": 0.5,
+   "ecart": [
+    0.0,
+    0.0
+   ],
+   "verdict": "cohérent (hors taxe flottante)",
+   "repere": "Crédit d'impôt : 120 Md de km x 6,25 l/100 km x 2 €/l x 30 % = 4,5 Md€ (recalcul conforme) ; avantages supprimés : plus de 4 Md€ (voitures de fonction, Transport & Environnement 2024) et plus de 4 Md€ (frais kilométriques, SGPE 2024). La taxe flottante n'est pas chiffrée : une baisse de 20 centimes par litre sur 47,5 Md de litres coûte environ 9,5 Md€ une année de prix hauts, TVA en sus (calcul de l'auteur ; remise de 2022 : 7,6 Md€).",
+   "sources": [
+    "Ufip, 47,5 Mm³ en 2025",
+    "Plan, p. 55 et 56"
+   ],
+   "origine_comparaison": "calcul de l'auteur ; chiffrage d'un tiers (Transport & Environnement, ONG favorable ; SGPE)",
+   "annee_comparaison": "2024"
+  }
+ ],
+ "notes": {
+  "exactitude": {
+   "lignes_confrontees": 10,
+   "montants_confrontes": 71.8,
+   "couverture": 0.844,
+   "seuils_atteints": true,
+   "ecarts_milieu": 17.8,
+   "ecarts_bas": 0.5,
+   "ecarts_haut": 35.1,
+   "taux_erreur": 0.2479,
+   "note": 25.4,
+   "note_bas": 97.2,
+   "note_haut": 0.0,
+   "exclus": "E2 hors allègements (5, non vérifiable), D1 logement (5,8, non vérifiable), D2 bâtiments publics (2,4, enveloppe), D4 forêts (0,2, non vérifiable)"
+  },
+  "transparence": {
+   "criteres": [
+    {
+     "valeur": 1,
+     "critere": "Plan chiffré publié en ligne",
+     "justification": "Plan de redressement de 60 pages sur nouspresident.fr (21/10/2026)"
+    },
+    {
+     "valeur": 1,
+     "critere": "Total en euros",
+     "justification": "48 à 62 Md€ ; 22 Md€ d'économies ; 26 à 44,5 Md€ de recettes ; 5,7 et 12,6 Md€ de dépenses nouvelles"
+    },
+    {
+     "valeur": 1,
+     "critere": "Total détaillé à plus de moitié",
+     "justification": "Toutes les lignes sont chiffrées dans les annexes 1 et 2"
+    },
+    {
+     "valeur": 1,
+     "critere": "Horizon précisé",
+     "justification": "2027 par rapport à 2026 ; moyenne annuelle sur 5 ans pour les dépenses ; 2030 pour la santé"
+    },
+    {
+     "valeur": 0,
+     "critere": "Hypothèse de croissance publiée",
+     "justification": "Non trouvée (vérifié le 15/11/2026)"
+    },
+    {
+     "valeur": 1,
+     "critere": "Sources ou méthode indiquées",
+     "justification": "Une source par ligne et des notes de calcul (carburant, leasing, CIR)"
+    },
+    {
+     "valeur": 0,
+     "critere": "Cible chiffrée de solde ou de déficit",
+     "justification": "Aucune ; effort de 1,5 à 2 points de PIB, présenté comme une marge à réallouer, pas comme une cible"
+    }
+   ],
+   "note": 71.4
+  },
+  "trous": {
+   "mesures": [
+    {
+     "mesure": "Retraite à 60 ans",
+     "source": "R4 : « des mesures fortes, concrètes, comme le SMIC à 1 600€ ou la retraite à 60 ans »",
+     "cout": [
+      27.0,
+      35.2
+     ],
+     "calc": "Institut Montaigne (2024, horizon 2027) : annulation du recul de 2010, 27 Md€ ; abrogation de la réforme de 2023, 8,2 Md€. Borne basse : 60 ans seul. Le minimum contributif au SMIC (13,9) et les trimestres RSA (8,4), propres au NFP, ne sont pas comptés."
+    },
+    {
+     "mesure": "SMIC à 1 600 € (net ou brut non précisé ; 1 600 € brut serait sous le SMIC actuel, lecture nette de l'auteur)",
+     "source": "R4",
+     "cout": [
+      8.6,
+      10.9
+     ],
+     "calc": "19 Md€ pour une hausse de 14,4 % (Institut Montaigne, 2024), ramenés à la hausse restante (calcul de l'auteur, proportionnel) : +8,3 % depuis 1 477,93 € (mai 2026) donne 10,9 ; +6,5 % depuis 1 502 € (décembre 2026) donne 8,6. Si le SMIC visé est 1 700 € net, comme le dit la presse : 17,4 à 19,8."
+    },
+    {
+     "mesure": "Plan salles des fêtes",
+     "source": "R6 : « un milliard d'euros par an pendant cinq ans »",
+     "cout": [
+      1.0,
+      1.0
+     ],
+     "calc": "montant du candidat, absent des totaux du plan"
+    },
+    {
+     "mesure": "Logement des jeunes : 200 000 places d'ici 2032",
+     "source": "R9 : 8 à 12 Md€ sur 5 ans",
+     "cout": [
+      1.6,
+      2.4
+     ],
+     "calc": "8 à 12 divisés par 5 (calcul de l'auteur)"
+    },
+    {
+     "mesure": "Dépollution des friches prise en charge à 100 % par l'État",
+     "source": "R10 : environ 1 Md€ par an",
+     "cout": [
+      1.0,
+      1.0
+     ],
+     "calc": "montant du candidat"
+    },
+    {
+     "mesure": "Fonds Barnier porté de 0,3 à 1 Md€",
+     "source": "R14",
+     "cout": [
+      0.7,
+      0.7
+     ],
+     "calc": "1 - 0,3"
+    },
+    {
+     "mesure": "Acquisition de 25 % des forêts privées les moins entretenues",
+     "source": "R1, p. 49 : 4 à 5 Md€ sur cinq ans, coût budgétaire « très inférieur » et « à préciser »",
+     "cout": [
+      0.0,
+      0.9
+     ],
+     "calc": "0 si le véhicule de financement est hors administrations publiques ; 4,5 / 5 si l'État ou les communes achètent (calcul de l'auteur)"
+    }
+   ],
+   "trou_bas": 39.9,
+   "trou_haut": 52.1,
+   "note_bas": 45.0,
+   "note_haut": 28.1,
+   "note": 36.5,
+   "non_chiffrables_non_comptes": [
+    "Indexation des salaires sur l'inflation (champ public non précisé ; repère : 3,5 % de point d'indice coûtaient 7,5 Md€ en 2022)",
+    "Heures atypiques payées double ; un trimestre de retraite offert par tranche de 4 dans un métier pénible (4,4 millions de salariés exposés)",
+    "200 000 logements sociaux par an ; bailleurs sociaux +2 à 3 Md€/an, financés « en partie » par la fin de l'abattement sur les plus-values immobilières (au moins 3 Md€) : effet net supposé nul",
+    "Prêt à taux zéro doublé pour 1,5 million de ménages ; billet de train d'été à 29 € ; colonie de vacances garantie à chaque enfant ; 60 000 emplois aidés associatifs",
+    "Grand plan de revalorisation des enseignants ; infirmière et psychologue dans chaque établissement ; budget de l'école ramené au moins au niveau des années 2000",
+    "Fin des concessions autoroutières avec tarification publique ; congé citoyen remboursé par l'État ; paiements pour services environnementaux"
+   ],
+   "montants_non_rattaches": 0,
+   "montants_non_rattaches_detail": "aucun : les 48 à 62 Md€ sont entièrement ventilés"
+  },
+  "globale": 44.3,
+  "bande": "C"
+ },
+ "effet_solde_indicatif": {
+  "plan_seul_apres_fact_check": "30,3 à 42,1 Md€ par an (sans ou avec la taxe Zucman, écarts au milieu)",
+  "programme_complet": "-21,8 à 2,2 Md€ par an",
+  "lecture": "Le plan finance ses propres dépenses ; le reste du programme (retraite à 60 ans, SMIC) absorbe l'essentiel de la marge. Ordre de grandeur : horizons mêlés (repères 2027 et fin de mandat), calcul statique."
+ },
+ "corrections_pour_autres_etapes": [
+  "Ruffin (étape 9) : le site officiel dit « SMIC à 1 600€ », pas 1 700 € net (source presse S59) ; cas-type C1 à recalculer (+1 129 € comme pour un SMIC à 1 600 €). Prime de 1 000 € et ISF : non retrouvés sur le site officiel.",
+  "Mélenchon (étape 8a) : les 58 Md€ de l'Institut Montaigne pour la retraite à 60 ans incluent l'abrogation de 2023 (8,2, déjà chiffrée 9 par le candidat), le minimum contributif au SMIC (13,9), les trimestres RSA (8,4) et le minimum vieillesse (0,7) : à vérifier contre L'Avenir en commun, sinon 27 Md€.",
+  "Mélenchon (étape 8a) : SMIC à 1 700 € net, même règle de proportion que pour Ruffin : 17,4 à 19,8 Md€ au lieu de « au moins 19 ».",
+  "Philippe (étape 3) : « 50 Md€ d'aides aux entreprises » noté cohérent « en volume » ; la règle écrite dit « non vérifiable » sans instrument ni détail, comme les 5 Md€ non détaillés de Ruffin.",
+  "Taxe Zucman (tous) : ajouter le repère du CAE (4,75 Md€ effectifs, oct. 2025) ; haut de fourchette : 20 Md€ (G. Zucman)."
+ ],
+ "solde_2032_verifie": {
+  "liste_a_part": false,
+  "solde_2032": -4.5,
+  "solde_2032_points": -0.15,
+  "solde_avec_fragiles": 14.0,
+  "solde_avec_fragiles_points": 0.46,
+  "composantes": [
+   {
+    "id": "E1",
+    "libelle": "Recentrer le CIR sur TPE, PME, ETI",
+    "source": "ruffin/fiche.json fact_check E1",
+    "nature": "économie ou recette",
+    "montant_candidat": 3,
+    "categorie": "confrontée",
+    "traitement": "confrontée : 3 - écart min 0.5 (notre incertitude profite au candidat) ; autre bout 3 - 2.6",
+    "retenu": 2.5,
+    "favorable": 2.5,
+    "defavorable": 0.4,
+    "milieu": 1.45,
+    "fragile": false,
+    "ecart_max_applique": 0.4
+   },
+   {
+    "id": "E2a",
+    "libelle": "Gel et lissage des allègements patronaux",
+    "source": "ruffin/fiche.json fact_check E2a",
+    "nature": "économie ou recette",
+    "montant_candidat": 5,
+    "categorie": "confrontée",
+    "traitement": "confrontée : 5 - écart min 0.0 (notre incertitude profite au candidat) ; autre bout 5 - 2.8",
+    "retenu": 5.0,
+    "favorable": 5.0,
+    "defavorable": 2.2,
+    "milieu": 3.6,
+    "fragile": false,
+    "ecart_max_applique": 2.2
+   },
+   {
+    "id": "E3",
+    "libelle": "Apprentissage dans le supérieur",
+    "source": "ruffin/fiche.json fact_check E3",
+    "nature": "économie ou recette",
+    "montant_candidat": 6,
+    "categorie": "confrontée",
+    "traitement": "confrontée : 6 - écart min 0.0 (notre incertitude profite au candidat) ; autre bout 6 - 5.4",
+    "retenu": 6.0,
+    "favorable": 6.0,
+    "defavorable": 0.6,
+    "milieu": 3.3,
+    "fragile": false,
+    "ecart_max_applique": 0.6
+   },
+   {
+    "id": "E4",
+    "libelle": "Santé (9 Md€ en 2030)",
+    "source": "ruffin/fiche.json fact_check E4",
+    "nature": "économie ou recette",
+    "montant_candidat": 9,
+    "categorie": "confrontée",
+    "traitement": "confrontée : 9 - écart min 0.0 (notre incertitude profite au candidat) ; autre bout 9 - 0.0",
+    "retenu": 9.0,
+    "favorable": 9.0,
+    "defavorable": 9.0,
+    "milieu": 9.0,
+    "fragile": false,
+    "ecart_max_applique": 9.0
+   },
+   {
+    "id": "E2-hors-E2a",
+    "libelle": "Rationaliser les aides aux entreprises, hors gel des allègements",
+    "source": "ruffin/fiche.json fact_check « E2 hors E2a »",
+    "nature": "économie",
+    "montant_candidat": 5,
+    "categorie": "non vérifiable floue",
+    "traitement": "non vérifiable, « aucun instrument ni montant par instrument » : mesure floue, non créditée (l'imprécision du candidat ne le protège pas) ; créditée au bout favorable",
+    "retenu": 0,
+    "favorable": 5,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "R1m",
+    "libelle": "Taxe Zucman 2 % au-delà de 100 M€",
+    "source": "ruffin/fiche.json fact_check R1m",
+    "nature": "économie ou recette",
+    "montant_candidat": 18.5,
+    "categorie": "confrontée",
+    "traitement": "confrontée (écart 0 à 13,5) ; juridiquement fragile : le plan lui-même signale le risque constitutionnel (décision 2012-662 DC) et exclut la taxe du bas de sa fourchette de recettes (26 Md€) ; exclue de la lettre, comptée dans la lettre avec fragiles",
+    "retenu": 18.5,
+    "favorable": 18.5,
+    "defavorable": 5.0,
+    "milieu": 11.75,
+    "fragile": true,
+    "ecart_max_applique": 5.0
+   },
+   {
+    "id": "R2m",
+    "libelle": "Impôt sur les grandes successions",
+    "source": "ruffin/fiche.json fact_check R2m",
+    "nature": "économie ou recette",
+    "montant_candidat": 20,
+    "categorie": "confrontée",
+    "traitement": "confrontée : 20 - écart min 0.0 (notre incertitude profite au candidat) ; autre bout 20 - 11.0",
+    "retenu": 20.0,
+    "favorable": 20.0,
+    "defavorable": 9.0,
+    "milieu": 14.5,
+    "fragile": false,
+    "ecart_max_applique": 9.0
+   },
+   {
+    "id": "R3m",
+    "libelle": "Dividende climatique 2 %",
+    "source": "ruffin/fiche.json fact_check R3m",
+    "nature": "économie ou recette",
+    "montant_candidat": 6,
+    "categorie": "confrontée",
+    "traitement": "confrontée : 6 - écart min 0.0 (notre incertitude profite au candidat) ; autre bout 6 - 0.0",
+    "retenu": 6.0,
+    "favorable": 6.0,
+    "defavorable": 6.0,
+    "milieu": 6.0,
+    "fragile": false,
+    "ecart_max_applique": 6.0
+   },
+   {
+    "id": "D1",
+    "libelle": "Rénovation des logements (moyenne annuelle sur 5 ans)",
+    "source": "ruffin/fiche.json fact_check D1",
+    "nature": "coût",
+    "montant_candidat": 5.8,
+    "categorie": "non vérifiable (coût)",
+    "traitement": "coût du candidat, moyenne annuelle du mandat faute de valeur 2032 ; sous-estimation probable non chiffrable",
+    "retenu": -5.8,
+    "favorable": -5.8,
+    "defavorable": -5.8,
+    "milieu": -5.8,
+    "fragile": false
+   },
+   {
+    "id": "D2",
+    "libelle": "Bâtiments publics",
+    "source": "ruffin/fiche.json fact_check D2",
+    "nature": "coût",
+    "montant_candidat": 2.4,
+    "categorie": "enveloppe",
+    "traitement": "enveloppe du candidat",
+    "retenu": -2.4,
+    "favorable": -2.4,
+    "defavorable": -2.4,
+    "milieu": -2.4,
+    "fragile": false
+   },
+   {
+    "id": "D3",
+    "libelle": "Sécurité civile",
+    "source": "ruffin/fiche.json fact_check D3",
+    "nature": "coût",
+    "montant_candidat": 1.3,
+    "categorie": "confrontée",
+    "traitement": "coût confronté : -(1.3 + écart min 0.0) ; autre bout -(1.3 + 0.0)",
+    "retenu": -1.3,
+    "favorable": -1.3,
+    "defavorable": -1.3,
+    "milieu": -1.3,
+    "fragile": false,
+    "ecart_max_applique": -1.3
+   },
+   {
+    "id": "D4",
+    "libelle": "Gestion publique des forêts",
+    "source": "ruffin/fiche.json fact_check D4",
+    "nature": "coût",
+    "montant_candidat": 0.2,
+    "categorie": "non vérifiable (coût)",
+    "traitement": "coût du candidat",
+    "retenu": -0.2,
+    "favorable": -0.2,
+    "defavorable": -0.2,
+    "milieu": -0.2,
+    "fragile": false
+   },
+   {
+    "id": "D5",
+    "libelle": "Leasing social",
+    "source": "ruffin/fiche.json fact_check D5",
+    "nature": "coût",
+    "montant_candidat": 2.5,
+    "categorie": "confrontée",
+    "traitement": "coût confronté : -(2.5 + écart min 0.0) ; autre bout -(2.5 + 0.5)",
+    "retenu": -2.5,
+    "favorable": -2.5,
+    "defavorable": -3.0,
+    "milieu": -2.75,
+    "fragile": false,
+    "ecart_max_applique": -3.0
+   },
+   {
+    "id": "D6",
+    "libelle": "Carburants : crédit d'impôt net (hors taxe flottante)",
+    "source": "ruffin/fiche.json fact_check D6",
+    "nature": "coût",
+    "montant_candidat": 0.5,
+    "categorie": "confrontée",
+    "traitement": "coût confronté, cohérent ; la taxe flottante dépend des prix (aucun coût en année de prix normaux), non comptée en 2032",
+    "retenu": -0.5,
+    "favorable": -0.5,
+    "defavorable": -0.5,
+    "milieu": -0.5,
+    "fragile": false,
+    "ecart_max_applique": -0.5
+   },
+   {
+    "id": "HC",
+    "libelle": "Hors chiffrage officiel : fraude fiscale 7, fraude aux cotisations 1, surprofits du raffinage 2",
+    "source": "ruffin/fiche.json hors_chiffrage_officiel",
+    "nature": "recette",
+    "montant_candidat": 10,
+    "categorie": "hors total du candidat",
+    "traitement": "exclus par le candidat de ses propres totaux ; fraude sans instrument (floue) ; raffinage ponctuel, nul en 2032 ; bout favorable : fraude 8 créditée",
+    "retenu": 0,
+    "favorable": 8,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "T-60ans",
+    "libelle": "Retraite à 60 ans",
+    "source": "ruffin/fiche.json notes.trous",
+    "nature": "coût",
+    "montant_candidat": null,
+    "categorie": "chiffrage de l'auteur",
+    "traitement": "mesure précise non chiffrée par le candidat : hypothèse sourcée la plus favorable 27.0, autre bout 35.2",
+    "retenu": -27.0,
+    "favorable": -27.0,
+    "defavorable": -35.2,
+    "milieu": -27.0,
+    "fragile": false
+   },
+   {
+    "id": "T-SMIC",
+    "libelle": "SMIC à 1 600 € (lecture nette)",
+    "source": "ruffin/fiche.json notes.trous",
+    "nature": "coût",
+    "montant_candidat": null,
+    "categorie": "chiffrage de l'auteur",
+    "traitement": "mesure précise non chiffrée par le candidat : hypothèse sourcée la plus favorable 8.6, autre bout 10.9",
+    "retenu": -8.6,
+    "favorable": -8.6,
+    "defavorable": -10.9,
+    "milieu": -8.6,
+    "fragile": false
+   },
+   {
+    "id": "T-salles",
+    "libelle": "Plan salles des fêtes",
+    "source": "ruffin/fiche.json notes.trous",
+    "nature": "coût",
+    "montant_candidat": 1.0,
+    "categorie": "chiffrage du candidat hors total",
+    "traitement": "montant du candidat, absent de ses totaux",
+    "retenu": -1.0,
+    "favorable": -1.0,
+    "defavorable": -1.0,
+    "milieu": -1.0,
+    "fragile": false
+   },
+   {
+    "id": "T-logjeunes",
+    "libelle": "Logement des jeunes (8 à 12 Md€ sur 5 ans)",
+    "source": "ruffin/fiche.json notes.trous",
+    "nature": "coût",
+    "montant_candidat": "1.6 à 2.4",
+    "categorie": "chiffrage du candidat hors total",
+    "traitement": "montant du candidat hors de ses totaux, ramené à l'année ; fourchette du candidat : milieu 2.0",
+    "retenu": -2.0,
+    "favorable": -1.6,
+    "defavorable": -2.4,
+    "milieu": -2.0,
+    "fragile": false
+   },
+   {
+    "id": "T-friches",
+    "libelle": "Friches",
+    "source": "ruffin/fiche.json notes.trous",
+    "nature": "coût",
+    "montant_candidat": 1.0,
+    "categorie": "chiffrage du candidat hors total",
+    "traitement": "montant du candidat, absent de ses totaux",
+    "retenu": -1.0,
+    "favorable": -1.0,
+    "defavorable": -1.0,
+    "milieu": -1.0,
+    "fragile": false
+   },
+   {
+    "id": "T-barnier",
+    "libelle": "Fonds Barnier",
+    "source": "ruffin/fiche.json notes.trous",
+    "nature": "coût",
+    "montant_candidat": 0.7,
+    "categorie": "chiffrage du candidat hors total",
+    "traitement": "montant du candidat, absent de ses totaux",
+    "retenu": -0.7,
+    "favorable": -0.7,
+    "defavorable": -0.7,
+    "milieu": -0.7,
+    "fragile": false
+   },
+   {
+    "id": "T-forets",
+    "libelle": "Acquisition de forêts",
+    "source": "ruffin/fiche.json notes.trous",
+    "nature": "coût",
+    "montant_candidat": null,
+    "categorie": "chiffrage de l'auteur",
+    "traitement": "mesure précise non chiffrée par le candidat : hypothèse sourcée la plus favorable 0.0, autre bout 0.9",
+    "retenu": -0.0,
+    "favorable": -0.0,
+    "defavorable": -0.9,
+    "milieu": -0.0,
+    "fragile": false
+   }
+  ],
+  "source": "synthese/grille_finale.json (choix de Nicolas du 15/11/2026, 3 h 45)"
+ },
+ "modifications_relecture_r5": [
+  "retraite à 60 ans 35,2 (point 28) ; leasing et pompiers sous-estimés (point 29) ; apprentissage, rénovations et dividende climatique vérifiés, verdicts inchangés (point 30)",
+  "Zucman : 4,75 Md€ attribués au CAE retirés, introuvables (point 34)"
+ ],
+ "modifications_r12": [
+  "16/11/2026, v6.9 (passation de la refonte éditoriale) : verdicts des lignes dont l'écart minimum est nul (E2a, E3, R1m, R2m) libellés « surestimé possible », comme pour les mêmes cas chez les autres candidats ; aucune valeur ne change."
+ ]
+}

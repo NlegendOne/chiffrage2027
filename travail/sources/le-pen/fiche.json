@@ -1,0 +1,868 @@
+{
+ "candidat": "le-pen",
+ "nom": "Marine Le Pen",
+ "parti": "Rassemblement national",
+ "etape": "8a",
+ "methode": "METHODE_V6.md",
+ "statut": "candidate déclarée",
+ "date_programme": "conférence du 06/10/2026 (trajectoire 2027-2032), sans document écrit publié",
+ "consulte_le": "2026-11-15",
+ "montants_annonces": {
+  "composantes_des_140": [
+   {
+    "id": "E1",
+    "mesure": "Immigration : priorité nationale sur des prestations",
+    "montant_bas": 29,
+    "montant_haut": 29,
+    "horizon": "15 en 2027, 29 en année pleine",
+    "source": "P3"
+   },
+   {
+    "id": "E2",
+    "mesure": "Réorganisation de l'État, dont centralisation des recettes de TVA",
+    "montant_bas": 20.7,
+    "montant_haut": 20.7,
+    "horizon": "dès 2027",
+    "source": "P3"
+   },
+   {
+    "id": "E3",
+    "mesure": "Retraites : « corrections de mesures injustes »",
+    "montant_bas": 15,
+    "montant_haut": 20,
+    "horizon": "à terme",
+    "source": "P3"
+   },
+   {
+    "id": "E4",
+    "mesure": "Baisse de la contribution au budget de l'UE (J. Bardella)",
+    "montant_bas": 9,
+    "montant_haut": 9,
+    "horizon": "non précisé",
+    "source": "P3"
+   },
+   {
+    "id": "E5",
+    "mesure": "Collectivités locales (dont EPCI et métropoles 0,25 ; effectifs 0,8)",
+    "montant_bas": 8.2,
+    "montant_haut": 8.2,
+    "horizon": "2027",
+    "source": "P3"
+   },
+   {
+    "id": "E6",
+    "mesure": "Agences et « organismes parasites »",
+    "montant_bas": 3.4,
+    "montant_haut": 3.4,
+    "horizon": "2027",
+    "source": "P3"
+   }
+  ],
+  "autres": [
+   {
+    "mesure": "Économies nettes d'ici 2032, par rapport à 2026",
+    "montant": 140,
+    "source": "P3, P4"
+   },
+   {
+    "mesure": "Baisses d'impôts, dont 20 Md€ d'impôts de production",
+    "montant": "au moins 30",
+    "source": "P4"
+   },
+   {
+    "mesure": "Droits nouveaux provisionnés",
+    "montant": 15,
+    "source": "P4"
+   },
+   {
+    "mesure": "Exonération d'IR jusqu'à 30 ans (quatre SMIC)",
+    "montant": 2,
+    "source": "P5"
+   },
+   {
+    "mesure": "Part fiscale pleine dès le deuxième enfant",
+    "montant": 3.5,
+    "source": "P5"
+   },
+   {
+    "mesure": "Permis de conduire gratuit",
+    "montant": 0.7,
+    "source": "P5"
+   },
+   {
+    "mesure": "Prime d'activité étudiante",
+    "montant": 0.6,
+    "source": "P5"
+   },
+   {
+    "mesure": "Au moins 200 000 postes en moins sur cinq ans",
+    "montant": "sans montant",
+    "source": "P4"
+   },
+   {
+    "mesure": "Déficit public",
+    "montant": "sous 3 % du PIB en 2030",
+    "source": "P4"
+   },
+   {
+    "mesure": "Dette publique",
+    "montant": "121 % du PIB en 2027, 112 % en 2032",
+    "source": "P3"
+   }
+  ]
+ },
+ "totaux": {
+  "economies": "140 Md€ nets d'ici 2032 ; composantes chiffrées 85,3 à 90,3 Md€ (calcul de l'auteur)",
+  "baisses_d_impots": "au moins 30 Md€",
+  "droits_nouveaux": "15 Md€",
+  "solde_deduit": "140 - 30 - 15 = 95 Md€ (calcul de l'auteur, v5 ; définition du « net » non publiée)",
+  "croissance": "aucune",
+  "cible": "déficit sous 3 % en 2030",
+  "horizon": "2032"
+ },
+ "fact_check": {
+  "confrontes": [
+   {
+    "id": "J2",
+    "ligne": "Part fiscale pleine dès le deuxième enfant",
+    "montant": 3.5,
+    "ecart_min": 0.0,
+    "ecart_max": 0.0,
+    "verdict": "cohérent",
+    "repere": "Institut Montaigne : 3,4 Md€ par an (2024). Le coût annoncé est supérieur au repère.",
+    "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne)",
+    "annee_comparaison": "2024"
+   },
+   {
+    "id": "J3",
+    "ligne": "Permis de conduire gratuit (700 000 jeunes et 0,7 Md€ selon le parti ; les 1 000 € par permis sont une déduction de LCP)",
+    "montant": 0.7,
+    "ecart_min": 0.23,
+    "ecart_max": 0.56,
+    "verdict": "sous-estimé de 0,23 à 0,56 Md€",
+    "repere": "Coût du permis B : 1 335 € en boîte manuelle (Codes Rousseau, février 2026, cité par Sud Radio, S188 ; 1 029 € en boîte automatique, permis restreint, autre assiette) ; 1 800 € (coût moyen retenu par la CAF, 2025). 700 000 x 1 335 € = 0,93 Md€, x 1 800 € = 1,26 Md€ (calcul de l'auteur). La candidate présente 0,7 comme une « fourchette basse ».",
+    "origine_comparaison": "calcul de l'auteur à partir d'un prix de marché (Codes Rousseau) et d'une donnée officielle (CAF)",
+    "annee_comparaison": "2025 et 2026"
+   },
+   {
+    "id": "RN24-11",
+    "ligne": "Compétitivité : Baisse de l'impôt de production : suppression totale de la CVAE",
+    "montant": 3.7,
+    "ecart_min": 0,
+    "ecart_max": 0,
+    "verdict": "favorable au solde",
+    "repere": "La CVAE est déjà supprimée au 1er janvier 2030 en droit actuel : le coût réel en 2032 est nul par rapport au tendanciel. Même vérification que pour la fiche Retailleau. Le coût de 3,7 Md€ inscrit au dossier gonfle l'affichage des baisses d'impôts, sans effet sur le déficit.",
+    "origine_comparaison": "donnée officielle (loi 2025-127, art. 62)",
+    "annee_comparaison": "2025",
+    "ajout": "mise à jour de novembre 2026",
+    "source_annonce": "dossier du RN du 6 octobre 2026 (hébergé par un tiers, réserve C16)"
+   },
+   {
+    "id": "RN24-12",
+    "ligne": "Compétitivité : Baisse de l'impôt de production : suppression de la C3S",
+    "montant": 5.3,
+    "ecart_min": 0,
+    "ecart_max": 0.166,
+    "verdict": "sous-estimé possible",
+    "repere": "Rendement de la C3S prévu : 5 364 M€ pour 2026 et 5 466 M€ pour 2027 (PLFSS 2027, annexe 3, tableau des impositions affectées). Le coût annoncé (5,3 Md€) est inférieur de 0,064 Md€ au bas de cette fourchette, soit 1,2 % du montant : sous le seuil de 3 %, l'écart est tenu pour nul et le coût annoncé est compté. À l'autre bout, l'écart est de 0,166 Md€. Même repère que pour la fiche Retailleau.",
+    "origine_comparaison": "donnée officielle (PLFSS 2027, annexe 3)",
+    "annee_comparaison": "2026 et 2027",
+    "ajout": "mise à jour de novembre 2026",
+    "source_annonce": "dossier du RN du 6 octobre 2026 (hébergé par un tiers, réserve C16)",
+    "modification": "mise à jour du 05/12/2026 (R42, R44, R45)"
+   },
+   {
+    "id": "RN24-14",
+    "ligne": "Compétitivité : Retour d'IS lié à la baisse des impôts de production",
+    "montant": 4.59,
+    "ecart_min": 0.315,
+    "ecart_max": 1.24,
+    "verdict": "surestimé",
+    "repere": "Le dossier attend 4,59 Md€ d'impôt sur les sociétés en retour de la baisse des impôts de production. Même test que pour la fiche Retailleau, dont le livret compte un retour de 25 % de la baisse : écart de 0,32 à 1,24 Md€. Ce retour n'est pas crédité au solde (méthode § 2, règle 11).",
+    "origine_comparaison": "calcul de l'auteur (même test que pour le livret Retailleau)",
+    "annee_comparaison": "2026",
+    "ajout": "mise à jour de novembre 2026",
+    "source_annonce": "dossier du RN du 6 octobre 2026 (hébergé par un tiers, réserve C16)"
+   },
+   {
+    "id": "RN24-18",
+    "ligne": "Fraude : Mise en place du prélèvement de la TVA à la source",
+    "montant": 18.0,
+    "ecart_min": 3.0,
+    "ecart_max": 12.0,
+    "verdict": "surestimé",
+    "repere": "Le dossier attend 18 Md€ du prélèvement de la TVA à la source. Fraude totale à la TVA : « de l'ordre de 15 milliards d'euros » (Cour des comptes, rapport de décembre 2019) ; 6 à 10 Md€ de TVA non perçue du fait d'erreurs ou d'omissions déclaratives, volontaires ou non, présentés comme un minimum (DGFiP Analyses n° 7, 03/09/2024). Ce sont des mesures de toute la fraude, pas du gain de la mesure : l'IGF (2019) juge les gains du paiement scindé « très incertains ». La ligne n'est pas créditée au solde (décision du 23/11/2026).",
+    "origine_comparaison": "données officielles (Cour des comptes ; DGFiP)",
+    "annee_comparaison": "2019 et 2024",
+    "ajout": "mise à jour de novembre 2026",
+    "source_annonce": "dossier du RN du 6 octobre 2026 (hébergé par un tiers, réserve C16)"
+   },
+   {
+    "id": "RN24-21",
+    "ligne": "Immigration : Réserver les prestations de solidarité aux étrangers ayant au moins 5 ans ETP travaillés en France",
+    "montant": 12.2,
+    "ecart_min": 9.2,
+    "ecart_max": 11.6,
+    "verdict": "surestimé",
+    "repere": "Même mesure chiffrée par l'Institut Montaigne (législatives 2024) : 2,6 Md€ par an, entre 0,6 et 3,0. Le dossier compte 12,2 Md€. Jusqu'au 4 décembre 2026, le repère était celui de mesures voisines (cinq ans de séjour, 1,6 à 2,7 Md€ ; retrait de toutes les aides aux étrangers extra-européens, 6,7 Md€). Mesure juridiquement fragile, hors lettre.",
+    "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne)",
+    "annee_comparaison": "2024",
+    "ajout": "mise à jour de novembre 2026",
+    "source_annonce": "dossier du RN du 6 octobre 2026 (hébergé par un tiers, réserve C16)"
+   },
+   {
+    "id": "RN24-22",
+    "ligne": "Immigration : Remplacement de l'AME par l'AMU",
+    "montant": 1.3,
+    "ecart_min": 0.2,
+    "ecart_max": 0.6,
+    "verdict": "surestimé",
+    "repere": "Même mesure (AME remplacée par une aide d'urgence) : 0,7 Md€, estimation haute 1,1 Md€ (Institut Montaigne, 2024, S110). Le dossier compte 1,3 Md€.",
+    "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne)",
+    "annee_comparaison": "2024",
+    "ajout": "mise à jour de novembre 2026",
+    "source_annonce": "dossier du RN du 6 octobre 2026 (hébergé par un tiers, réserve C16)"
+   },
+   {
+    "id": "RN24-43",
+    "ligne": "Justice fiscale et sociale : IFF en remplacement de l'IFI",
+    "montant": 5.0,
+    "ecart_min": 0.5,
+    "ecart_max": 3.0,
+    "verdict": "surestimé",
+    "repere": "L'impôt sur la fortune financière taxe une assiette plus étroite que l'ISF. Le repère de l'ISF rétabli (4,5 Md€, Institut Avant-garde, 2026, même repère que pour les fiches Tondelier et Villepin) est donc une borne haute ; le dossier compte 5,0 Md€. Écart de 0,5 à 3,0 Md€.",
+    "origine_comparaison": "chiffrage d'un tiers (Institut Avant-garde), pris comme borne haute",
+    "annee_comparaison": "2026",
+    "ajout": "mise à jour de novembre 2026",
+    "source_annonce": "dossier du RN du 6 octobre 2026 (hébergé par un tiers, réserve C16)"
+   },
+   {
+    "id": "RN24-49",
+    "ligne": "Pouvoir d'achat : Baisse de la TVA sur les énergies (gaz, électricité, carburants, bois, fioul)",
+    "montant": 12.2,
+    "ecart_min": 0,
+    "ecart_max": 4.8,
+    "verdict": "sous-estimé possible",
+    "repere": "TVA à 5,5 % sur toutes les énergies : 12 à 17 Md€ (Terra Nova, note de novembre 2026) ; 16,8 Md€ (Bercy, 14/06/2024, d'après Public Sénat). Le dossier compte 12,2 Md€, au bas du repère. Le taux réduit sur les carburants et le fioul est contraire à la directive 2006/112/CE : mesure juridiquement fragile, hors lettre.",
+    "origine_comparaison": "chiffrage d'un tiers (Terra Nova) ; chiffre du gouvernement",
+    "annee_comparaison": "2026",
+    "ajout": "mise à jour de novembre 2026",
+    "source_annonce": "dossier du RN du 6 octobre 2026 (hébergé par un tiers, réserve C16)"
+   },
+   {
+    "id": "RN25-18",
+    "ligne": "Programme présidentiel : Un permis de conduire gratuit pour les jeunes avec casier judiciaire vierge",
+    "montant": 0.7,
+    "ecart_min": 0.23,
+    "ecart_max": 0.56,
+    "verdict": "sous-estimé de 0,23 à 0,56 Md€",
+    "repere": "Coût du permis B : 1 335 € en boîte manuelle (Codes Rousseau, février 2026, cité par Sud Radio) ; 1 800 € (coût moyen retenu par la CAF, 2025). 700 000 x 1 335 € = 0,93 Md€, x 1 800 € = 1,26 Md€ (calcul de l'auteur). Le dossier compte 0,7 Md€.",
+    "origine_comparaison": "calcul de l'auteur à partir de prix publiés",
+    "annee_comparaison": "2025 et 2026",
+    "ajout": "mise à jour de novembre 2026",
+    "source_annonce": "dossier du RN du 6 octobre 2026 (hébergé par un tiers, réserve C16)"
+   },
+   {
+    "id": "RN25-27",
+    "ligne": "Rationalisation des dépenses : Baisse de la dotation à l'audiovisuel public, puis privatisation (sauf FranceInfo, Arte, OM, etc)",
+    "montant": 3.5,
+    "ecart_min": 0,
+    "ecart_max": 1.5,
+    "verdict": "surestimé possible",
+    "repere": "Concours publics à l'audiovisuel public : 3,82 Md€ au PLF 2027 ; privatisation hors France Médias Monde : 2 Md€ (Institut Montaigne, programme du RN, 2024). Même repère que pour la fiche Zemmour. Le dossier compte 3,5 Md€, sur un périmètre plus étroit (franceinfo et Arte exclus).",
+    "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne) ; donnée officielle (PLF 2027)",
+    "annee_comparaison": "2024 et 2026",
+    "ajout": "mise à jour de novembre 2026",
+    "source_annonce": "dossier du RN du 6 octobre 2026 (hébergé par un tiers, réserve C16)"
+   },
+   {
+    "id": "RN25-29",
+    "ligne": "Rationalisation des dépenses : Réforme de la politique de la ville + Quartiers 2030",
+    "montant": 0.65,
+    "ecart_min": 0.0,
+    "ecart_max": 0.0,
+    "verdict": "cohérent",
+    "repere": "Réforme, et non fin, de la politique de la ville : la fourchette de la fin de la politique de la ville (fiche Zemmour : 0,751 à 1,707 Md€ ; crédits de l'État au PLF 2027 à dépenses propres en 2032, renouvellement urbain compris) sert de borne haute. Le dossier compte 0,65 Md€, en dessous : écart nul.",
+    "origine_comparaison": "données officielles (Sénat, PLF 2027 et rapport n° 616) ; calcul de l'auteur",
+    "annee_comparaison": "2027 et 2032",
+    "ajout": "mise à jour de novembre 2026",
+    "source_annonce": "dossier du RN du 6 octobre 2026 (hébergé par un tiers, réserve C16)",
+    "modification": " ; 06/12/2026, R93 : réforme, fourchette de la fin en borne haute (jusqu'au 06/12/2026 : programme 147, 0,65)"
+   },
+   {
+    "id": "RN25-30",
+    "ligne": "Rationalisation des dépenses : Réserver les chèques apprentissage aux étudiants avant la licence",
+    "montant": 1.6,
+    "ecart_min": 0,
+    "ecart_max": 1.0,
+    "verdict": "surestimé possible",
+    "repere": "Réforme des aides à l'apprentissage : 0,6 Md€ selon le CAE (Focus n° 124, octobre 2025, S343), qui juge « partiellement surévalué » le chiffre de 6,2 Md€ de l'OFCE (2024). Même repère que pour la fiche Ruffin. Le dossier compte 1,6 Md€ : écart de 0 à 1,0 Md€.",
+    "origine_comparaison": "chiffrage d'un tiers (CAE ; OFCE)",
+    "annee_comparaison": "2024 et 2025",
+    "ajout": "mise à jour de novembre 2026",
+    "source_annonce": "dossier du RN du 6 octobre 2026 (hébergé par un tiers, réserve C16)"
+   },
+   {
+    "id": "RN25-44",
+    "ligne": "Sécurité sociale : Part fiscale pleine dès le deuxième enfant",
+    "montant": 3.5,
+    "ecart_min": 0,
+    "ecart_max": 0,
+    "verdict": "cohérent",
+    "repere": "Institut Montaigne : 3,4 Md€ par an (2024). Le coût annoncé (3,5 Md€) est supérieur au repère.",
+    "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne)",
+    "annee_comparaison": "2024",
+    "ajout": "mise à jour de novembre 2026",
+    "source_annonce": "dossier du RN du 6 octobre 2026 (hébergé par un tiers, réserve C16)"
+   },
+   {
+    "id": "RN25-13",
+    "ligne": "Programme présidentiel : Suppression de la CVEC compensée aux universités",
+    "montant": 0.19,
+    "ecart_min": 0.0,
+    "ecart_max": 0.0,
+    "verdict": "cohérent",
+    "repere": "Rendement de la CVEC : 0,170 à 0,179 Md€ (calcul de l'auteur, même repère que pour le programme de Marine Tondelier). Le dossier compte 0,19 Md€, au-dessus du repère : un coût surestimé n'enjolive pas le programme.",
+    "origine_comparaison": "calcul de l'auteur",
+    "annee_comparaison": "2026",
+    "ajout": "mise à jour de novembre 2026",
+    "source_annonce": "dossier du RN du 6 octobre 2026 (hébergé par un tiers, réserve C16)"
+   },
+   {
+    "id": "RN25-04",
+    "ligne": "Pouvoir d'achat : Réformer la fiscalité des donations (alignement grands-parents/parents ; 100 k€/enfant tous les 10 ans)",
+    "montant": 0.5,
+    "ecart_min": 0.5,
+    "ecart_max": 0.63,
+    "verdict": "sous-estimé",
+    "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne)",
+    "annee_comparaison": "2024",
+    "repere": "Même mesure (donations des parents et des grands-parents exonérées jusqu'à 100 000 € tous les dix ans) : coût de 1 Md€, estimation haute 1,13 Md€ (Institut Montaigne, législatives 2024). Le dossier compte 0,5 Md€.",
+    "ajout": "correction du 5 décembre 2026",
+    "source_annonce": "dossier du RN du 6 octobre 2026 (hébergé par un tiers, réserve C16)"
+   },
+   {
+    "id": "RN25-06",
+    "ligne": "Pouvoir d'achat : Prêt « jeunes ménages français » transformé en subvention à la naissance du 3e enfant",
+    "montant": 3.9,
+    "ecart_min": 0.0,
+    "ecart_max": 4.4,
+    "verdict": "sous-estimé possible",
+    "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne)",
+    "annee_comparaison": "2022",
+    "repere": "Le dossier ne publie ni le montant ni la durée du prêt. Sa version de 2022 (prêt de l'État jusqu'à 100 000 € à taux zéro, plus remboursé après le troisième enfant) est chiffrée 12,6 Md€ par an par l'Institut Montaigne, entre 3,5 et 30,8 ; l'Institut a repris 12,6 Md€ en 2024 pour le même intitulé. Ces montants comprennent une hausse des taux d'intérêt sur toute la dette publique (7,5 Md€ au centre, 22,5 en haut), que notre calcul statique ne compte pas (méthode, § 2, règle 10). Hors cet effet : 5,1 Md€, entre 3,5 et 8,3 (calcul de l'auteur sur les composantes publiées). Le coût du dossier (3,9 Md€ en 2031) entre dans cette fourchette.",
+    "ajout": "correction du 5 décembre 2026",
+    "source_annonce": "dossier du RN du 6 octobre 2026 (hébergé par un tiers, réserve C16)"
+   }
+  ],
+  "a_risque": [
+   {
+    "id": "E1",
+    "ligne": "Immigration : priorité nationale sur des prestations",
+    "montant": 29.0,
+    "raison": "Priorité nationale sur des prestations : obstacle constitutionnel et conventionnel (Conseil constitutionnel, décision 89-269 DC, 1990 ; CEDH, Gaygusuz c. Autriche, 1996).",
+    "origine_comparaison": "aucun chiffre de comparaison (obstacle juridique)",
+    "annee_comparaison": null
+   },
+   {
+    "id": "E4",
+    "ligne": "Baisse de la contribution au budget de l'UE (J. Bardella)",
+    "montant": 9.0,
+    "raison": "La contribution (environ 31 Md€ en 2027) est fixée par la décision européenne sur les ressources propres, révisable à l'unanimité : pas de baisse unilatérale.",
+    "origine_comparaison": "donnée officielle relayée par la presse spécialisée (Banque des Territoires)",
+    "annee_comparaison": "2026"
+   }
+  ],
+  "non_verifiables": [
+   {
+    "id": "E2",
+    "montant": 20.7,
+    "raison": "Aucun détail publié ; aucun repère public pour une « réorganisation de l'État » de ce montant.",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "E3",
+    "montant": 17.5,
+    "raison": "Mesures « injustes » non nommées ; annoncées en même temps que le retour à 62 ans, qui coûte (voir les trous).",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "E5",
+    "montant": 8.2,
+    "raison": "Seuls 1,05 Md€ sont détaillés (EPCI et métropoles 0,25 ; effectifs 0,8, annexes non publiées) ; rien pour les 7,15 restants. Les effectifs recoupent les 200 000 postes en moins.",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "E6",
+    "montant": 3.4,
+    "raison": "Les missions supprimées ne sont pas listées. Une commission d'enquête du Sénat estimait le gain à environ 0,5 Md€ sans supprimer de politique publique (Public Sénat) : périmètre différent, non retenu comme repère. La v5 comptait 0,5 Md€ comme « part vérifiable ».",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "B1",
+    "montant": 20.0,
+    "raison": "Baisse de 20 Md€ des impôts de production : impôts visés non précisés ; montant fixé par la candidate (enveloppe).",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "B2",
+    "montant": 10.0,
+    "raison": "Reste des 30 Md€ de baisses d'impôts : non détaillé.",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "N1",
+    "montant": 15.0,
+    "raison": "Droits nouveaux « provisionnés » : enveloppe fixée par la candidate, non détaillée.",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "J4",
+    "montant": 0.6,
+    "raison": "Prime d'activité étudiante : aucun repère trouvé.",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "J1",
+    "ligne": "Exonération d'IR jusqu'à 30 ans, dans la limite de quatre SMIC",
+    "montant": 2.0,
+    "verdict": "non vérifiable",
+    "raison": "Aucun chiffre sur la même assiette : l'Institut Montaigne chiffre à 3,7 Md€ par an (2024 ; 3,6 en 2022) une exonération « générale et absolue », sans plafond ; la mesure de 2027 est plafonnée à quatre SMIC : ce repère n'est qu'une borne haute.",
+    "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne), autre assiette",
+    "annee_comparaison": "2024"
+   }
+  ],
+  "retire_par_rapport_a_la_v5": [
+   "200 000 postes en moins : pas de montant de la candidate, donc rien à confronter (la v5 notait « cohérent » contre un calcul de l'auteur)",
+   "Retraites 15 à 20 Md€ : « surestimé » sans repère dans la v5 ; non vérifiable ici",
+   "Retour à 62 ans : confronté dans la v5 au chiffre du RN de 2024 (9 Md€) ; sans montant en 2026, il passe dans les trous",
+   "Agences : la « part vérifiable » de 0,5 Md€ n'est plus confrontée (périmètre différent)"
+  ]
+ },
+ "incoherences": [
+  "« 140 milliards nets » : la définition du net n'est pas publiée (nets des 30 de baisses d'impôts et des 15 de droits nouveaux, ou non).",
+  "Retraites : 15 à 20 Md€ d'économies annoncées en même temps que le retour à 62 ans, chiffré 31,5 à 34,7 Md€ par l'Institut Montaigne (2024).",
+  "Horizons mêlés : total à 2032, État, collectivités et agences en 2027, immigration en année pleine.",
+  "Total porté de 125 Md€ environ (fin août) à 140 Md€ (06/10/2026), selon Public Sénat.",
+  "TVA sur les carburants : le RN la chiffrait à 10 Md€ (T. Ménagé) ou 12 Md€ avec fioul et gaz (J. Bardella), sans la rattacher à la trajectoire présentée."
+ ],
+ "mesures_sans_montant": [
+  "retour à 62 ans (60 ans pour les carrières commencées avant 20 ans)",
+  "TVA à 5,5 % sur les carburants",
+  "200 000 postes en moins sur cinq ans",
+  "CVEC supprimée",
+  "plafond des dons familiaux relevé",
+  "pilier de capitalisation",
+  "règle d'or par référendum",
+  "priorité nationale pour le logement étudiant"
+ ],
+ "parametres_menages": [
+  "TVA de 20 % à 5,5 % sur les carburants (électricité et gaz : programmes antérieurs, non confirmés en 2026)",
+  "part fiscale pleine dès le deuxième enfant",
+  "IR exonéré jusqu'à 30 ans dans la limite de quatre SMIC",
+  "âge légal 62 ans, 60 ans pour une carrière commencée avant 20 ans",
+  "permis gratuit dans la dix-huitième année (casier vierge)"
+ ],
+ "notes": {
+  "exactitude": {
+   "lignes_confrontees": 3,
+   "montant_confronte": 6.2,
+   "base_couverture": "185,0 Md€ (140 + 30 + 15, calcul de l'auteur)",
+   "couverture": 0.034,
+   "ecart_milieu": 1.41,
+   "taux_calcule_sur_les_lignes": 0.2274,
+   "seuil_atteint": false,
+   "valeur_par_defaut": true,
+   "taux_retenu": 0.2789,
+   "mention": "valeur par défaut provisoire (27,89 %, moyenne des taux calculés), à recalculer à l'étape 9",
+   "note": 19.6
+  },
+  "transparence": {
+   "criteres": [
+    {
+     "valeur": 0,
+     "critere": "Plan chiffré publié en ligne",
+     "justification": "Le dossier chiffré daté du 6 octobre 2026 est en ligne chez un tiers ; ni le site de la candidate ni celui du parti ne le publient ni n'y renvoient (vérifié le 23/11/2026, et sur le site du parti le 28/11/2026). Règle appliquée (méthode, § 1, précision du 28/11/2026) : oui si le document porte plus de la moitié des montants retenus et s'il est publié en ligne par le candidat ou son parti, ou sur un site vers lequel l'un des deux renvoie"
+    },
+    {
+     "valeur": 1,
+     "critere": "Total en euros",
+     "justification": "Solde net d'environ 140 Md€ en 2031 ; le dossier en donne trois valeurs qui ne concordent pas (140,3 par la somme des lignes, 141,7 et 136,2 selon les diapositives)"
+    },
+    {
+     "valeur": 1,
+     "critere": "Total détaillé à plus de moitié",
+     "justification": "125 lignes de mesures chiffrées année par année, de 2027 à 2031"
+    },
+    {
+     "valeur": 1,
+     "critere": "Horizon précisé",
+     "justification": "Montants donnés année par année de 2027 à 2031 ; trajectoire jusqu'en 2032"
+    },
+    {
+     "valeur": 1,
+     "critere": "Hypothèse de croissance publiée",
+     "justification": "« Hypothèses de croissance et d'inflation reprises des Perspectives de l'économie mondiale du FMI d'avril 2026 » ; le dossier ajoute 2,3 points de croissance sur le quinquennat par l'effet de ses mesures"
+    },
+    {
+     "valeur": 0,
+     "critere": "Sources ou méthode indiquées",
+     "justification": "Un seul calcul explicite (permis : 700 000 jeunes et 0,7 Md€ selon le parti ; les 1 000 € par permis sont une déduction de LCP). Même seuil que Villepin et Zemmour : non. La v5 comptait oui"
+    },
+    {
+     "valeur": 1,
+     "critere": "Cible chiffrée de solde ou de déficit",
+     "justification": "Déficit « sous les 5,0 % dès 2027 avec un retour prévu sous la barre des 3,0 % en 2032 au plus tard » (dossier, p. 9) ; la presse rapportait « sous 3 % en 2030 » en octobre 2026"
+    }
+   ],
+   "note": 57.1
+  },
+  "trous": {
+   "reference": "140 Md€ d'économies nettes d'ici 2032",
+   "non_rattache": [
+    49.7,
+    54.7
+   ],
+   "non_rattache_calcul": "140 - 90,3 à 140 - 85,3 (calcul de l'auteur)",
+   "sans_chiffrage": [
+    {
+     "mesure": "Retour à 62 ans, 60 ans pour les carrières commencées avant 20 ans",
+     "cout": [
+      31.5,
+      34.7
+     ],
+     "calcul": "Institut Montaigne (programme du RN, 2024) : 34,7 Md€ par an à horizon 2027 ; 31,5 si seuls ceux qui ont commencé avant 20 ans en bénéficient. Aucun coût publié en 2026 (le RN donnait 9 Md€ en 2024)",
+     "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne)",
+     "annee_comparaison": "2024"
+    },
+    {
+     "mesure": "TVA de 20 % à 5,5 % sur les carburants",
+     "cout": [
+      10.0,
+      10.3
+     ],
+     "calcul": "Gouvernement : environ 10 Md€ pour les carburants seuls ; Institut Montaigne : 10,3 Md€ (8,2 à 12,4), relayés par l'iFRAP. Le RN chiffrait lui-même 10 Md€ (T. Ménagé) hors de la trajectoire présentée. Mesure contraire au taux minimal européen de 15 % selon le gouvernement",
+     "origine_comparaison": "chiffrage d'un tiers (gouvernement ; Institut Montaigne), relayé par l'iFRAP",
+     "annee_comparaison": "2026"
+    }
+   ],
+   "non_chiffres_comptes_zero": "CVEC supprimée (105 € par étudiant), plafond des dons familiaux relevé, pilier de capitalisation, priorité nationale pour le logement étudiant : aucun paramètre ou repère, comptés zéro",
+   "trou_bas": 91.2,
+   "trou_haut": 99.7,
+   "note": 0.0
+  },
+  "globale": 27.8,
+  "bande": "C",
+  "sensibilite": {
+   "plan_video_compte": {
+    "note": "critère « plan chiffré publié » compté pour la vidéo",
+    "T": 71.4,
+    "G": 32.8
+   },
+   "critere_sources_compte_v5": {
+    "note": "un calcul explicite suffit (v5)",
+    "T": 71.4,
+    "G": 32.8
+   },
+   "cout_62_ans_inclus_dans_les_140": {
+    "note": "lecture où les 140 nets comprennent déjà le coût du retour à 62 ans (non dit)",
+    "trou": [
+     59.7,
+     65.0
+    ],
+    "C": 14.0,
+    "G": 31.3
+   },
+   "tva_toutes_energies": {
+    "note": "TVA à 5,5 % aussi sur l'électricité et le gaz (programmes antérieurs) : 16,8 Md€ (Bercy, 14/06/2024, d'après Public Sénat) ; trous toujours supérieurs à 72,5 Md€",
+    "C": 0.0
+   },
+   "composantes_2027_reevaluees_en_2032": {
+    "note": "les lignes datées 2027 (État, collectivités, agences) peuvent peser plus en 2032 : le non-rattaché est alors surestimé, d'un montant non publié"
+   }
+  }
+ },
+ "corrections_pour_autres_etapes": [
+  "Jeu de données (étape 9) : « 200 000 postes » sans montant ; retraites 15 à 20 non vérifiables ; agences sans « part vérifiable » ; retour à 62 ans et TVA carburants dans les trous.",
+  "Cas-types (étape 9) : paramètres v5 inchangés (TVA carburants, part fiscale, IR des moins de 30 ans).",
+  "Étape 9 : rechercher un document écrit de la trajectoire (annexes du contre-budget) et l'article d'Acteurs publics, non lu."
+ ],
+ "solde_2032_verifie": {
+  "liste_a_part": false,
+  "solde_2032": -76.69,
+  "solde_2032_points": -2.54,
+  "solde_avec_fragiles": -38.69,
+  "solde_avec_fragiles_points": -1.28,
+  "composantes": [
+   {
+    "id": "E1",
+    "libelle": "Immigration : priorité nationale sur des prestations",
+    "source": "le-pen/fiche.json fact_check.a_risque E1",
+    "nature": "économie",
+    "montant_candidat": 29.0,
+    "categorie": "à risque",
+    "traitement": "à risque (fiche) : exclu de la lettre, compté avec fragiles",
+    "retenu": 29.0,
+    "favorable": 29.0,
+    "defavorable": 29.0,
+    "milieu": 29.0,
+    "fragile": true
+   },
+   {
+    "id": "E4",
+    "libelle": "Baisse de la contribution au budget de l'UE (J. Bardella)",
+    "source": "le-pen/fiche.json fact_check.a_risque E4",
+    "nature": "économie",
+    "montant_candidat": 9.0,
+    "categorie": "à risque",
+    "traitement": "à risque (fiche) : exclu de la lettre, compté avec fragiles",
+    "retenu": 9.0,
+    "favorable": 9.0,
+    "defavorable": 9.0,
+    "milieu": 9.0,
+    "fragile": true
+   },
+   {
+    "id": "E2",
+    "libelle": "Réorganisation de l'État, dont centralisation de la TVA",
+    "source": "le-pen/fiche.json fact_check.non_verifiables E2",
+    "nature": "économie",
+    "montant_candidat": 20.7,
+    "categorie": "non vérifiable floue",
+    "traitement": "« aucun détail publié » : non créditée ; bout favorable",
+    "retenu": 0,
+    "favorable": 20.7,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "E3",
+    "libelle": "Retraites : « corrections de mesures injustes » (15 à 20)",
+    "source": "le-pen/fiche.json fact_check.non_verifiables E3",
+    "nature": "économie",
+    "montant_candidat": 17.5,
+    "categorie": "non vérifiable floue",
+    "traitement": "mesures non nommées : non créditée ; bout favorable 20",
+    "retenu": 0,
+    "favorable": 20,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "E5-det",
+    "libelle": "Collectivités : part détaillée (EPCI et métropoles 0,25)",
+    "source": "le-pen/fiche.json fact_check.non_verifiables E5",
+    "nature": "économie",
+    "montant_candidat": 0.25,
+    "categorie": "non vérifiable précise",
+    "traitement": "seule part détaillée hors effectifs (les 0,8 d'effectifs sont dans les 200 000 postes ci-dessous)",
+    "retenu": 0.25,
+    "favorable": 0.25,
+    "defavorable": 0.25,
+    "milieu": 0.25,
+    "fragile": false
+   },
+   {
+    "id": "E5-reste",
+    "libelle": "Collectivités : reste non détaillé (7,15) et effectifs (0,8, dans les postes)",
+    "source": "le-pen/fiche.json fact_check.non_verifiables E5",
+    "nature": "économie",
+    "montant_candidat": 7.95,
+    "categorie": "non vérifiable floue",
+    "traitement": "7,15 sans détail : non crédités ; 0,8 d'effectifs comptés dans la ligne des postes",
+    "retenu": 0,
+    "favorable": 7.95,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "E6",
+    "libelle": "Agences et « organismes parasites »",
+    "source": "le-pen/fiche.json fact_check.non_verifiables E6",
+    "nature": "économie",
+    "montant_candidat": 3.4,
+    "categorie": "non vérifiable floue",
+    "traitement": "missions non listées : non créditée",
+    "retenu": 0,
+    "favorable": 3.4,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "NR",
+    "libelle": "Non rattaché des 140 Md€",
+    "source": "le-pen/fiche.json notes.trous.non_rattache",
+    "nature": "économie",
+    "montant_candidat": "49,7 à 54,7",
+    "categorie": "non rattaché",
+    "traitement": "total annoncé non détaillé : non crédité ; au bout favorable, 140 - 85,3 - 5 = 49,7 (E3 étant déjà pris à 20)",
+    "retenu": 0,
+    "favorable": 49.7,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "LP-postes",
+    "libelle": "Au moins 200 000 postes en moins sur cinq ans",
+    "source": "le-pen/fiche.json montants_annonces.autres ; repère K1 Cour des comptes (zemmour/fiche.json)",
+    "nature": "économie",
+    "montant_candidat": null,
+    "categorie": "chiffrage de l'auteur",
+    "traitement": "mesure précise sans montant de la candidate : 200 000 x 50 600 € = 10,12 (calcul de l'auteur) ; au bout favorable, comprise dans E2 (créditée à 20,7)",
+    "retenu": 10.12,
+    "favorable": 0,
+    "defavorable": 10.12,
+    "milieu": 10.12,
+    "fragile": false,
+    "si_floues_creditees": 0.0
+   },
+   {
+    "id": "B1",
+    "libelle": "Baisse de 20 Md€ des impôts de production",
+    "source": "le-pen/fiche.json fact_check.non_verifiables B1",
+    "nature": "coût",
+    "montant_candidat": 20,
+    "categorie": "enveloppe",
+    "traitement": "baisse décidée",
+    "retenu": -20,
+    "favorable": -20,
+    "defavorable": -20,
+    "milieu": -20,
+    "fragile": false
+   },
+   {
+    "id": "B2",
+    "libelle": "Reste des 30 Md€ de baisses d'impôts (dont IR des moins de 30 ans et part fiscale)",
+    "source": "le-pen/fiche.json fact_check.non_verifiables B2",
+    "nature": "coût",
+    "montant_candidat": 10,
+    "categorie": "coût du candidat",
+    "traitement": "coût non détaillé compté ; J1 et J2 supposés compris",
+    "retenu": -10,
+    "favorable": -10,
+    "defavorable": -10,
+    "milieu": -10,
+    "fragile": false
+   },
+   {
+    "id": "N1",
+    "libelle": "Droits nouveaux provisionnés (dont permis et prime d'activité étudiante)",
+    "source": "le-pen/fiche.json fact_check.non_verifiables N1",
+    "nature": "coût",
+    "montant_candidat": 15,
+    "categorie": "enveloppe",
+    "traitement": "J3 et J4 supposés compris",
+    "retenu": -15,
+    "favorable": -15,
+    "defavorable": -15,
+    "milieu": -15,
+    "fragile": false
+   },
+   {
+    "id": "J1-sur",
+    "libelle": "Correction du coût de Exonération d'IR jusqu'à 30 ans, dans la limite de (compris dans B2 ou N1)",
+    "source": "le-pen/fiche.json fact_check.confrontes J1",
+    "nature": "coût",
+    "montant_candidat": 2.0,
+    "categorie": "confrontée",
+    "traitement": "sous-estimation confrontée : -0.0 retenu (écart min), -1.7 à l'autre bout",
+    "retenu": -0.0,
+    "favorable": -0.0,
+    "defavorable": -1.7,
+    "milieu": -0.85,
+    "fragile": false,
+    "ecart_max_applique": -1.7
+   },
+   {
+    "id": "J2-sur",
+    "libelle": "Correction du coût de Part fiscale pleine dès le deuxième enfant (compris dans B2 ou N1)",
+    "source": "le-pen/fiche.json fact_check.confrontes J2",
+    "nature": "coût",
+    "montant_candidat": 3.5,
+    "categorie": "confrontée",
+    "traitement": "sous-estimation confrontée : -0.0 retenu (écart min), -0.0 à l'autre bout",
+    "retenu": -0.0,
+    "favorable": -0.0,
+    "defavorable": -0.0,
+    "milieu": -0.0,
+    "fragile": false,
+    "ecart_max_applique": -0.0
+   },
+   {
+    "id": "J3-sur",
+    "libelle": "Correction du coût de Permis de conduire gratuit (700 000 jeunes à 1 000 (compris dans B2 ou N1)",
+    "source": "le-pen/fiche.json fact_check.confrontes J3",
+    "nature": "coût",
+    "montant_candidat": 0.7,
+    "categorie": "confrontée",
+    "traitement": "sous-estimation confrontée : -0.56 retenu (écart min), -0.56 à l'autre bout",
+    "retenu": -0.56,
+    "favorable": -0.56,
+    "defavorable": -0.56,
+    "milieu": -0.56,
+    "fragile": false,
+    "ecart_max_applique": -0.56
+   },
+   {
+    "id": "J-hors",
+    "libelle": "Mesures jeunes hors des enveloppes (lecture défavorable)",
+    "source": "le-pen/fiche.json montants_annonces.autres",
+    "nature": "coût",
+    "montant_candidat": 6.8,
+    "categorie": "lecture du candidat",
+    "traitement": "si J1 à J4 s'ajoutent aux 30 et 15 : -6,8 à l'autre bout",
+    "retenu": 0,
+    "favorable": 0,
+    "defavorable": -6.8,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "LP-62",
+    "libelle": "Retour à 62 ans, 60 ans pour les carrières commencées avant 20 ans",
+    "source": "le-pen/fiche.json notes.trous.sans_chiffrage",
+    "nature": "coût",
+    "montant_candidat": null,
+    "categorie": "chiffrage de l'auteur",
+    "traitement": "31,5 (le plus favorable) à 34,7 (Institut Montaigne 2024) ; rien ne dit que les 140 nets l'incluent",
+    "retenu": -31.5,
+    "favorable": -31.5,
+    "defavorable": -34.7,
+    "milieu": -31.5,
+    "fragile": false
+   },
+   {
+    "id": "LP-TVA",
+    "libelle": "TVA à 5,5 % sur les carburants",
+    "source": "le-pen/fiche.json notes.trous.sans_chiffrage",
+    "nature": "coût",
+    "montant_candidat": null,
+    "categorie": "chiffrage de l'auteur",
+    "traitement": "10 (gouvernement) à 10,3 (Montaigne) ; mesure contraire au droit européen selon le gouvernement, mais un coût promis reste compté",
+    "retenu": -10.0,
+    "favorable": -10.0,
+    "defavorable": -10.3,
+    "milieu": -10.0,
+    "fragile": false
+   }
+  ],
+  "source": "synthese/grille_finale.json (choix de Nicolas du 15/11/2026, 3 h 45)"
+ },
+ "modifications_relecture_r5": [
+  "J1 non vérifiable (point 1) ; J3 à 1 335 € (point 13) ; TVA sur les carburants classée fragile (point 14)"
+ ],
+ "maj_2026-11-23": "Critères de transparence relus dans le texte du dossier du 06/10/2026 (copie archivée)."
+}

@@ -1,0 +1,213 @@
+{
+ "tondelier": {
+  "sorties": {},
+  "restent": {},
+  "solde": -35.49,
+  "solde_avec_fragiles": -15.49,
+  "lettre": "D",
+  "lettre_avec_fragiles": "D",
+  "solde_avant": -35.49,
+  "solde_avec_fragiles_avant": -15.49,
+  "lettre_avant": "D",
+  "lettre_avec_fragiles_avant": "D",
+  "total_sorti": 0
+ },
+ "philippe": {
+  "sorties": {},
+  "restent": {
+   "A1": "confrontée à un chiffrage de tiers (Institut Montaigne 2022) : le retenu de 13,7 vient du repère, pas des 30 du candidat"
+  },
+  "solde": -29.81,
+  "solde_avec_fragiles": -29.81,
+  "lettre": "D",
+  "lettre_avec_fragiles": "D",
+  "solde_avant": -29.81,
+  "solde_avec_fragiles_avant": -29.81,
+  "lettre_avant": "D",
+  "lettre_avec_fragiles_avant": "D",
+  "total_sorti": 0
+ },
+ "retailleau": {
+  "sorties": {
+   "F3-3b": 3.5,
+   "F3-5": 4.0,
+   "F4": 24.1,
+   "F5-1": 2.7,
+   "F6-1": 9,
+   "F6-6": 3.0,
+   "F8-2": 10.0,
+   "F8-1b": 7.5,
+   "F8-1c": 1.5,
+   "F8-5": 2.0
+  },
+  "restent": {
+   "F5-4": "le montant reprend le scénario 3 du rapport IGF-IGÉSR, chiffrage d'un tiers officiel (cas limite : le rapport est cité par le candidat, à relire)",
+   "F9": "montants de l'OID, organisme tiers, et une ligne déjà ramenée au chiffre de la source (cas limite : l'OID est la source du candidat)"
+  },
+  "solde": -19.64,
+  "solde_avec_fragiles": -16.04,
+  "lettre": "D",
+  "lettre_avec_fragiles": "D",
+  "solde_avant": 47.66,
+  "solde_avec_fragiles_avant": 51.26,
+  "lettre_avant": "B",
+  "lettre_avec_fragiles_avant": "B",
+  "total_sorti": 67.3
+ },
+ "lisnard": {
+  "sorties": {},
+  "restent": {},
+  "solde": -210.08,
+  "solde_avec_fragiles": -207.38,
+  "lettre": "D",
+  "lettre_avec_fragiles": "D",
+  "solde_avant": -210.08,
+  "solde_avec_fragiles_avant": -207.38,
+  "lettre_avant": "D",
+  "lettre_avec_fragiles_avant": "D",
+  "total_sorti": 0
+ },
+ "villepin": {
+  "sorties": {},
+  "restent": {
+   "V-niches": "calcul de l'auteur (175 / 3 = 58,3) sur les paramètres publiés du programme, l'assiette de 175 étant fondée par deux données officielles (Cour des comptes 88,3 ; CCSS 88,2)"
+  },
+  "solde": -7.9,
+  "solde_avec_fragiles": -7.9,
+  "lettre": "D",
+  "lettre_avec_fragiles": "D",
+  "solde_avant": -7.9,
+  "solde_avec_fragiles_avant": -7.9,
+  "lettre_avant": "D",
+  "lettre_avec_fragiles_avant": "D",
+  "total_sorti": 0
+ },
+ "roussel": {
+  "sorties": {},
+  "restent": {},
+  "solde": -271.99,
+  "solde_avec_fragiles": -277.59,
+  "lettre": "D",
+  "lettre_avec_fragiles": "D",
+  "solde_avant": -271.99,
+  "solde_avec_fragiles_avant": -277.59,
+  "lettre_avant": "D",
+  "lettre_avec_fragiles_avant": "D",
+  "total_sorti": 0
+ },
+ "zemmour": {
+  "sorties": {
+   "L4": 4.8,
+   "L10": 4.0,
+   "L13": 0.066,
+   "L19": 0.7,
+   "L20": 0.1,
+   "L16": 3.7
+  },
+  "restent": {
+   "L23": "suppression d'une ligne budgétaire dont le montant officiel est cité (aides directes à la presse, 0,178 au PLF 2027) ; seuls 0,178 sur 0,2 sont fondés",
+   "L24": "suppression d'une subvention dont le montant officiel est cité (fonds paritaire, 0,035 en 2025) ; cas limite : seuls 0,035 sur 0,1 sont fondés"
+  },
+  "solde": -71.236,
+  "solde_avec_fragiles": -50.736,
+  "lettre": "D",
+  "lettre_avec_fragiles": "D",
+  "solde_avant": -57.87,
+  "solde_avec_fragiles_avant": -37.37,
+  "lettre_avant": "D",
+  "lettre_avec_fragiles_avant": "D",
+  "total_sorti": 13.366,
+  "il_dit_vrai": {
+   "lignes": 8,
+   "ecarts_min": 20.333,
+   "montant_confronte": 77.7,
+   "taux": 0.26169,
+   "lettre": "C",
+   "taux_avant": 0.25255,
+   "lettre_avant": "C"
+  }
+ },
+ "le-pen": {
+  "sorties": {
+   "RN24-01": 1.3,
+   "RN24-03": 3.75,
+   "RN24-04": 1.25,
+   "RN24-24": 1.0,
+   "RN24-26": 0.9,
+   "RN24-29": 1.0,
+   "RN24-30": 1.92,
+   "RN24-38": 0.2,
+   "RN24-40": 0.3,
+   "RN24-41": 0.15,
+   "RN24-44": 0.52,
+   "RN25-21": 0.9,
+   "RN25-25": 2.1,
+   "RN25-28": 0.18,
+   "RN25-31": 1.0,
+   "RN25-32": 0.81,
+   "RN25-35": 3.2,
+   "RN25-36": 0.27,
+   "RN25-38": 0.54,
+   "RN25-42": 0.1,
+   "RN25-49": 0.8,
+   "RN25-50": 1.4,
+   "RN26-05": 0.41,
+   "RN26-06": 0.01,
+   "RN26-08": 0.22,
+   "RN26-12": 0.39,
+   "RN26-13": 0.25,
+   "RN26-17": 0.85,
+   "LP-decote": 2.7,
+   "LP-160": 5.8
+  },
+  "restent": {},
+  "solde": -89.09,
+  "solde_avec_fragiles": -72.19,
+  "lettre": "D",
+  "lettre_avec_fragiles": "D",
+  "solde_avant": -56.79,
+  "solde_avec_fragiles_avant": -37.97,
+  "lettre_avant": "D",
+  "lettre_avec_fragiles_avant": "D",
+  "total_sorti": 34.22
+ },
+ "melenchon": {
+  "sorties": {},
+  "restent": {},
+  "solde": -167.87,
+  "solde_avec_fragiles": -152.87,
+  "lettre": "D",
+  "lettre_avec_fragiles": "D",
+  "solde_avant": -167.87,
+  "solde_avec_fragiles_avant": -152.87,
+  "lettre_avant": "D",
+  "lettre_avec_fragiles_avant": "D",
+  "total_sorti": 0
+ },
+ "glucksmann": {
+  "sorties": {},
+  "restent": {},
+  "solde": -57.59,
+  "solde_avec_fragiles": -37.59,
+  "lettre": "D",
+  "lettre_avec_fragiles": "D",
+  "solde_avant": -57.59,
+  "solde_avec_fragiles_avant": -37.59,
+  "lettre_avant": "D",
+  "lettre_avec_fragiles_avant": "D",
+  "total_sorti": 0
+ },
+ "attal": {
+  "sorties": {},
+  "restent": {},
+  "solde": -42.99,
+  "solde_avec_fragiles": -42.99,
+  "lettre": "D",
+  "lettre_avec_fragiles": "D",
+  "solde_avant": -42.99,
+  "solde_avec_fragiles_avant": -42.99,
+  "lettre_avant": "D",
+  "lettre_avec_fragiles_avant": "D",
+  "total_sorti": 0
+ }
+}

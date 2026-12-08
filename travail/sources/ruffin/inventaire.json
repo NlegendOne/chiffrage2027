@@ -1,0 +1,130 @@
+{
+ "candidat": "François Ruffin (Debout !)",
+ "consulte_le": "2026-11-15",
+ "sources": [
+  {
+   "id": "R1",
+   "titre": "Plan de redressement 2026 (PDF, 60 pages)",
+   "url": "https://nouspresident.fr/plan-de-redressement/",
+   "publie": "2026-10-21",
+   "lecture": "intégrale, page par page (fichier fourni par l'utilisateur, texte extrait)",
+   "role": "document principal"
+  },
+  {
+   "id": "R2",
+   "titre": "Page web « Plan de redressement »",
+   "url": "https://nouspresident.fr/plan-de-redressement/",
+   "publie": "2026-10-21",
+   "lecture": "outil de lecture automatique, 100 000 caractères sur 122 730 ; chiffres identiques au PDF",
+   "role": "contrôle de concordance"
+  },
+  {
+   "id": "R3",
+   "titre": "Page « Notre programme » (9 cahiers, 3 plans d'action)",
+   "url": "https://nouspresident.fr/notre-programme/",
+   "publie": "2026-10-12",
+   "lecture": "outil de lecture automatique (synthèse)",
+   "role": "inventaire du programme"
+  },
+  {
+   "id": "R4",
+   "titre": "Cahier « Pour les travailleurs essentiels »",
+   "url": "https://nouspresident.fr/statut-travailleurs-essentiels/",
+   "publie": "2026-04-13 (modifié le 2026-06-03)",
+   "lecture": "outil de lecture automatique, puis citations exactes vérifiées",
+   "role": "SMIC à 1 600 €, retraite à 60 ans"
+  },
+  {
+   "id": "R5",
+   "titre": "Cahier « Pour séparer l'argent de l'État »",
+   "url": "https://nouspresident.fr/separation-argent-etat/",
+   "publie": "2026-07-02",
+   "lecture": "outil de lecture automatique (synthèse)",
+   "role": "20 M€ d'économies sur l'Élysée"
+  },
+  {
+   "id": "R6",
+   "titre": "Cahier « Pour renouer avec le temps des loisirs »",
+   "url": "https://nouspresident.fr/temps-loisirs/",
+   "publie": "2026-07-17",
+   "lecture": "outil de lecture automatique (synthèse)",
+   "role": "plan salles des fêtes 1 Md€/an"
+  },
+  {
+   "id": "R7",
+   "titre": "Cahier « Pour une exception agriculturelle française »",
+   "url": "https://nouspresident.fr/pour-une-exception-agriculturelle-francaise/",
+   "publie": "2026-10-07",
+   "lecture": "outil de lecture automatique (synthèse)",
+   "role": "aucune mesure chiffrée"
+  },
+  {
+   "id": "R8",
+   "titre": "Cahier « Pour un travaillisme écologique »",
+   "url": "https://nouspresident.fr/travaillisme-ecologique/",
+   "publie": "2026-09-09",
+   "lecture": "outil de lecture automatique (synthèse)",
+   "role": "dividendes 4 % et 2 % (référendum)"
+  },
+  {
+   "id": "R9",
+   "titre": "Cahier « Face à la crise du logement »",
+   "url": "https://nouspresident.fr/face-a-la-crise-du-logement-faire-sauter-le-verrou/",
+   "publie": "2026-09-24",
+   "lecture": "outil de lecture automatique (synthèse)",
+   "role": "logement des jeunes 8 à 12 Md€ sur 5 ans ; bailleurs sociaux 2 à 3 Md€/an"
+  },
+  {
+   "id": "R10",
+   "titre": "Cahier « Relocaliser 100 produits stratégiques »",
+   "url": "https://nouspresident.fr/pour-proteger-notre-industrie-relocaliser-100-produits-strategiques/",
+   "publie": "2026-10-15",
+   "lecture": "outil de lecture automatique (synthèse)",
+   "role": "friches : environ 1 Md€/an"
+  },
+  {
+   "id": "R11",
+   "titre": "Cahier « Éducation : une école de tous les savoirs »",
+   "url": "https://nouspresident.fr/education-une-ecole-de-tous-les-savoirs/",
+   "publie": "2026-10-28",
+   "lecture": "outil de lecture automatique (synthèse)",
+   "role": "aucun montant"
+  },
+  {
+   "id": "R12",
+   "titre": "Cahier « Pour une démocratie en continu »",
+   "url": "https://nouspresident.fr/pour-une-democratie-en-continu-vive-les-etats-generaux/",
+   "publie": "2026-11-12",
+   "lecture": "outil de lecture automatique (synthèse)",
+   "role": "aucun montant"
+  },
+  {
+   "id": "R13",
+   "titre": "Plan d'action « Data centers »",
+   "url": "https://nouspresident.fr/plan-data-centers/",
+   "publie": "2026-10-08",
+   "lecture": "outil de lecture automatique (synthèse)",
+   "role": "aucun montant"
+  },
+  {
+   "id": "R14",
+   "titre": "Plan d'action « Urgence climat »",
+   "url": "https://nouspresident.fr/plan-urgence-climat/",
+   "publie": "2026-10-12",
+   "lecture": "outil de lecture automatique (synthèse) ; livret PDF non lu",
+   "role": "Fonds Barnier de 0,3 à 1 Md€"
+  },
+  {
+   "id": "R15",
+   "titre": "Agrégateur Votons 2027, page Ruffin",
+   "url": "https://votons-2027.fr/candidats/ruffin/programme",
+   "publie": "non daté",
+   "lecture": "outil de lecture automatique ; 31 mesures sur 287 visibles",
+   "role": "contrôle : aucun SMIC chiffré dans la partie visible"
+  }
+ ],
+ "limites": [
+  "Seul le plan de redressement a été lu en entier, mot à mot. Les cahiers ont été lus par un outil qui résume : une mesure chiffrée a pu échapper.",
+  "Le livret PDF du plan « Urgence climat » n'a pas été ouvert."
+ ]
+}

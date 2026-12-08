@@ -1,0 +1,19 @@
+{
+  "note": "Sites de campagne relus par leur plan (sitemap) pour la mise à jour planifiée. Établi le 06/12/2026 à partir des sources du jeu de données (documents lus) et du relevé du 05/12/2026, § 58, 65 et 69. « relu_le » : dernière lecture du plan par la production. La tâche planifiée écrit chaque semaine un instantané dans veille/plans/<AAAA-MM-JJ>.json (adresse, date de mise à jour de chaque page) et compare au précédent ; à défaut d'instantané, la date de référence est « relu_le ». Un site absent ici se cherche et s'ajoute, avec sa source.",
+  "sites": [
+    {"candidat": "attal", "site": "https://attalpresident.fr/", "plan": "à lire par robots.txt ou /sitemap.xml", "relu_le": "2026-12-06", "remarque": "document de parti aussi sur doc.parti.re"},
+    {"candidat": "glucksmann", "site": "https://glucks2027.fr/", "plan": "à lire par robots.txt ou /sitemap.xml", "relu_le": "2026-12-06", "remarque": "meeting de lancement du 06/12/2026 à relire"},
+    {"candidat": "le-pen", "site": "https://rassemblementnational.fr/", "plan": null, "relu_le": "2026-12-06", "remarque": "pas de plan du site : pages Vidéos, Conférences de presse, Communiqués ; vidéos sans texte ; s'ouvre dans le navigateur intégré de Nicolas"},
+    {"candidat": "lisnard", "site": "https://www.unenouvelleenergie.fr/", "plan": "à lire par robots.txt ou /sitemap.xml", "relu_le": "2026-12-06", "remarque": "mouvement Nouvelle Énergie ; pages de programme et réponses aux questions"},
+    {"candidat": "melenchon", "site": "https://melenchon2027.fr/", "plan": "à lire par robots.txt ou /sitemap.xml", "relu_le": "2026-12-06", "remarque": "livre-programme, document budgétaire et douze plans lus le 06/12/2026"},
+    {"candidat": "philippe", "site": "https://www.edouardphilippe.fr/", "plan": "à lire par robots.txt ou /sitemap.xml", "relu_le": "2026-12-06", "remarque": null},
+    {"candidat": "retailleau", "site": "https://www.avecretailleau.fr/", "plan": "à lire par robots.txt ou /sitemap.xml", "relu_le": "2026-12-06", "remarque": "pages de mesures et livrets"},
+    {"candidat": "tondelier", "site": "https://lesecologistes.fr/", "plan": "à lire par robots.txt ou /sitemap.xml", "relu_le": "2026-12-06", "remarque": "site fermé aux robots (non contourné) : plan lisible seulement dans le navigateur intégré de Nicolas ; vote des adhérents sur l'accord avec LFI du 10 au 13/12/2026"},
+    {"candidat": "villepin", "site": "https://lafrancehumaniste.fr/", "plan": "à lire par robots.txt ou /sitemap.xml", "relu_le": "2026-12-06", "remarque": null},
+    {"candidat": "zemmour", "site": "https://www.ericzemmour.fr/", "plan": "à lire par robots.txt ou /sitemap.xml", "relu_le": "2026-12-06", "remarque": "chiffrage publié sur https://www.budget2027.fr/ (Sarah Knafo), à relire aussi"},
+    {"candidat": "cazeneuve", "site": "https://www.la-convention.fr/", "plan": "à lire par robots.txt ou /sitemap.xml", "relu_le": "2026-12-06", "remarque": "documents hébergés sur assets.nationbuilder.com"},
+    {"candidat": "roussel", "site": null, "plan": null, "relu_le": null, "remarque": "liste à part ; aucun programme 2027 publié au 06/12/2026 ; site de campagne à chercher"},
+    {"candidat": "polony", "site": null, "plan": null, "relu_le": null, "remarque": "site de campagne non trouvé au 06/12/2026 ; à chercher"},
+    {"candidat": "riner", "site": null, "plan": null, "relu_le": null, "remarque": "site de campagne non trouvé au 06/12/2026 ; à chercher"}
+  ]
+}

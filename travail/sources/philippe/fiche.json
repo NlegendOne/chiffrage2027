@@ -1,0 +1,324 @@
+{
+ "candidat": "philippe",
+ "nom": "Édouard Philippe",
+ "parti": "Horizons",
+ "etape": "3",
+ "methode": "METHODE_V6.md",
+ "date_programme": "site mis à jour le 12/11/2026",
+ "consulte_le": "2026-11-15",
+ "montants_annonces": [
+  {
+   "id": "A1",
+   "mesure": "65 ans et 45 annuités, en moins de dix ans",
+   "montant": 30,
+   "unite": "Md€/an en année pleine",
+   "source": "P16 (le candidat)",
+   "sur_le_site": false
+  },
+  {
+   "id": "A2",
+   "mesure": "Impôts de production en moins",
+   "montant": -50,
+   "unite": "Md€",
+   "source": "P3 (site)",
+   "sur_le_site": true
+  },
+  {
+   "id": "A3",
+   "mesure": "Aides aux entreprises en moins",
+   "montant": 50,
+   "unite": "Md€",
+   "source": "P3 (site)",
+   "sur_le_site": true
+  },
+  {
+   "id": "A4",
+   "mesure": "Fonds d'adaptation réunissant le fonds Barnier et le Fonds vert",
+   "montant": -2,
+   "unite": "Md€/an",
+   "source": "P12 (site)",
+   "sur_le_site": true
+  },
+  {
+   "id": "A5",
+   "mesure": "Enseignants +20 % en moyenne sur le quinquennat",
+   "montant": null,
+   "unite": "non chiffré par le candidat",
+   "source": "aucun chiffrage du candidat (P18, lu le 28/11/2026 : « n'a produit aucun chiffrage » ; la fourchette de 2,5 à 3 Md€ est celle de l'entourage de Gabriel Attal)",
+   "sur_le_site": false
+  }
+ ],
+ "mesures_sans_montant": [
+  "250 000 postes de fonctionnaires en moins (1 départ sur 3 non remplacé)",
+  "chômage limité à 12 mois pour les moins de 50 ans",
+  "3 jours de carence dans le privé et le public",
+  "durée du RSA limitée",
+  "fusion ou privatisation d'agences",
+  "heures au-delà de 35 h sans cotisation salariale ni impôt ; plus de cotisation patronale au-delà de 37 h",
+  "IR nul pendant 3 ans après une naissance pour les classes moyennes ; 3 000 € de réduction par an pour les familles plus aisées",
+  "500 € versés par l'État au premier emploi",
+  "plafonds de donation doublés pendant 3 ans",
+  "service militaire volontaire de 50 000 jeunes, 250 000 réservistes, nouvelle LPM",
+  "8 EPR supplémentaires",
+  "classes allégées, soutien scolaire universel",
+  "convergence du SMIC et des pensions de Mayotte",
+  "aucun nouvel impôt pendant cinq ans",
+  "allocation familiale unique de 350 € par mois dès le premier enfant, dégressive avec le revenu (aucun coût publié ; barème et prestations fusionnées non publiés ; jusqu'au 29/11/2026, un coût d'un milliard lui était attribué par erreur)"
+ ],
+ "fact_check": [
+  {
+   "id": "A1",
+   "montant": 30,
+   "ecart": null,
+   "verdict": "non vérifiable",
+   "repere": "Les repères ne portent que sur l'âge : 20,7 Md€ à l'horizon 2032 pour le report de 62 à 65 ans, dont environ 7 Md€ déjà acquis à 64 ans (Institut Montaigne, 2022 : « autour de 7 Md€ au lieu des 17 espérés » si l'âge s'arrête à 64 ans) ; 32 Md€ par an en 2035 (chiffrages du gouvernement présentés aux partenaires sociaux en 2023, Public Sénat). 64 ans étant déjà la loi (réforme de 2023, suspendue jusqu'en janvier 2028), l'effet propre du passage à 65 ans est de 10 à 13,7 Md€ en 2032. Effet des 45 annuités : non trouvé. 13,7 Md€ retenus pour 2032 (10 à l'autre bout).",
+   "note": "ne compte pas dans Il dit vrai : assiette différente (45 annuités sans repère)",
+   "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne) ; chiffrage d'un promoteur (gouvernement, partenaires sociaux)",
+   "annee_comparaison": "2022 et 2023"
+  },
+  {
+   "id": "A2",
+   "verdict": "enveloppe (non confrontée)",
+   "repere": "Baisse d'impôt choisie : son coût statique est son montant.",
+   "origine_comparaison": "aucun chiffre de comparaison (enveloppe)",
+   "annee_comparaison": null,
+   "annee_comparaison_note": "non trouvé"
+  },
+  {
+   "id": "A3",
+   "verdict": "non vérifiable",
+   "repere": "Aucun instrument ni montant par dispositif ; volume des aides : 59,8 Md€ (périmètre socle) à 166,1 Md€ (périmètre élargi) en 2024, État et opérateurs, hors collectivités et Union européenne (rapport sur les aides publiques aux entreprises annexé au PLF 2027, octobre 2026) ; estimations antérieures : 82 à 187 Md€ sur les données de 2023, collectivités comprises (Haut-commissariat à la stratégie et au plan, juillet 2026), 108 à 211 Md€ (commission d'enquête du Sénat, 2025). La v5 disait « cohérent en volume » : contraire à la règle écrite (pas de détail), corrigé ici comme pour Ruffin.",
+   "origine_comparaison": "donnée officielle (vie-publique.fr)",
+   "annee_comparaison": null,
+   "annee_comparaison_note": "non trouvé"
+  },
+  {
+   "id": "A4",
+   "verdict": "enveloppe (non confrontée)",
+   "repere": "Réunit des fonds existants : coût net nouveau compris entre 0 et 2 Md€.",
+   "origine_comparaison": "aucun chiffre de comparaison (enveloppe)",
+   "annee_comparaison": null,
+   "annee_comparaison_note": "non trouvé"
+  },
+  {
+   "id": "A5",
+   "verdict": "non vérifiable",
+   "repere": "Le candidat ne chiffre pas sa mesure (correction du 28/11/2026 : les 2,5 à 3 Md€ cités jusque-là sont le chiffrage de l'entourage de Gabriel Attal pour sa propre mesure, L'Essentiel de l'Éco, 27/08/2026). La hausse de 20 % est inscrite sur le site, paramètre précis (méthode § 2.5) : 5,1 Md€ en estimation basse et 5,8 au centre pour +20 % modulés selon la carrière, 7,3 Md€ pour +20 % à tous les enseignants en activité du public et du privé, 11,1 Md€ avec les retraités et le supérieur (Institut Montaigne, 2022, page « Recruter 65 000 enseignants et revaloriser leur salaire », salaires de 2019). Coût de 5,1 Md€ retenu (7,3 à l'autre bout).",
+   "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne)",
+   "annee_comparaison": "2022"
+  }
+ ],
+ "totaux": {
+  "total": "aucun",
+  "cible": "environ 2 % du PIB à la fin du quinquennat (2032 selon la presse)",
+  "effort_cible": 102.7,
+  "effort_calc": "(5,4 - 2) x 30,2 Md€ (calcul de l'auteur, mêmes conventions que la v5)",
+  "repartition": "moitié dépenses sociales, un quart État et collectivités, un quart croissance",
+  "croissance": "non chiffrée",
+  "sources_methode": "aucune"
+ },
+ "incoherences": [
+  "Page École : lien vers « 50 questions » quand la page en compte 19.",
+  "Énergie : « 8 EPR supplémentaires en plus des 6 prévus » puis « 14 nouveaux réacteurs »."
+ ],
+ "notes": {
+  "exactitude": {
+   "lignes_confrontees": 1,
+   "valeur_par_defaut": true,
+   "taux_retenu": 0.2702,
+   "note": 21.1,
+   "mention": "Pas assez de montants vérifiables pour juger. Valeur par défaut : on suppose que ce programme se trompe autant que la moyenne des programmes vérifiés (27,0 %). Ce n'est pas une mesure.",
+   "changement_v5": "la v5 comptait les 50 Md€ d'aides comme cohérents : la règle écrite les classe non vérifiables, il ne reste qu'un montant confronté"
+  },
+  "transparence": {
+   "criteres": [
+    {
+     "valeur": 1,
+     "critere": "Plan chiffré publié en ligne",
+     "justification": "Le site donne 252 des 282 Md€ de montants retenus ici (150 + 50 + 50 + 2) ; les 30 Md€ des retraites viennent de la presse"
+    },
+    {
+     "valeur": 1,
+     "critere": "Total en euros",
+     "justification": "« Près de 150 milliards d'économies » (site, page « Comptes publics », mise à jour du 18/11/2026) ; avant cette date, le site ne donnait aucun total"
+    },
+    {
+     "valeur": 0,
+     "critere": "Total détaillé à plus de moitié",
+     "justification": "Aucun montant par mesure pour ces 150 Md€ : l'effort est réparti en parts (moitié dépenses sociales, un quart État et collectivités, un quart croissance), sans montant"
+    },
+    {
+     "valeur": 1,
+     "critere": "Horizon précisé",
+     "justification": "Cible et total datés : déficit « sous 2,5 % de la richesse nationale à la fin du quinquennat », « près de 150 milliards d'économies » (page « Comptes publics », mise à jour du 18/11/2026), retraites « en moins de dix ans » ; même lecture que pour Attal et Glucksmann (décision du 28/11/2026, 10 h 32) ; les 50 Md€ d'aides aux entreprises et les 50 Md€ d'impôts de production restent sans année"
+    },
+    {
+     "valeur": 0,
+     "critere": "Hypothèse de croissance publiée",
+     "justification": "« Un quart » de l'effort par la croissance, sans taux"
+    },
+    {
+     "valeur": 0,
+     "critere": "Sources ou méthode indiquées",
+     "justification": "Aucune (vérifié sur les 15 pages le 15/11/2026)"
+    },
+    {
+     "valeur": 1,
+     "critere": "Cible chiffrée de solde ou de déficit",
+     "justification": "Déficit « sous 2,5 % de la richesse nationale à la fin du quinquennat » (site, page « Comptes publics », mise à jour du 18/11/2026) ; « environ 2 % du PIB » avant cette date"
+    }
+   ],
+   "note": 28.6
+  },
+  "trous": {
+   "reference": "cible de déficit",
+   "effort_cible": 102.7,
+   "effets_retenus": "retraites +30 (candidat) ; 250 000 postes +12,1 (fact-check v5, échelle de la Cour des comptes) ; fonds d'adaptation 0 à -2 ; enseignants -5,1 (Institut Montaigne, 2022 ; non chiffré par le candidat) ; allocation -1 (candidat) ; 50/50 neutre",
+   "non_chiffres_comptes_zero": "heures au-delà de 35 et 37 h, IR des jeunes parents et 3 000 €, 500 € au premier emploi, donations, défense, chômage, carence, agences : aucun repère public trouvé pour la mesure telle que décrite",
+   "trou_bas": 64.1,
+   "trou_haut": 66.6,
+   "note_bas": 11.6,
+   "note_haut": 8.1,
+   "note": 9.9
+  },
+  "globale": 20.9,
+  "bande": "D",
+  "sensibilite": {
+   "heures_sup_au_repere_TEPA": "trous 3,4, note 19,3 (exonération TEPA 2007-2012 : 4,5 à 4,9 Md€ en année pleine, rapport parlementaire et question écrite ; repère trop haut, le droit actuel exonère déjà les heures sup de cotisations salariales et d'impôt jusqu'à 7 500 €)",
+   "moyenne_sans_Knafo": 23.0,
+   "quart_croissance_credite": "trous 45,3, note 29,8, bande C (si l'on crédite le quart d'effort que le candidat attribue à la croissance, 25,7 Md€ ; non retenu car la croissance n'est pas une mesure et aucun taux n'est publié)"
+  }
+ },
+ "corrections_pour_autres_etapes": [
+  "Rapport et jeu de données (étapes 9 et 10a) : Philippe passe de 52 (v5) à environ 21 ; les 50 Md€ d'aides deviennent « non vérifiables » ; la cible de 2 % est désormais datée sur le site (« à la fin du mandat »).",
+  "Jeu de données : ajouter l'allocation de 350 € (« autour d'un milliard », le candidat), les enseignants +20 % (non chiffrés par le candidat ; correction du 28/11/2026), le dispositif heures sup (35 h salarié, 37 h employeur), l'IR des jeunes parents (exonération ou 3 000 €), 500 € au premier emploi, la défense (50 000 volontaires, 250 000 réservistes).",
+  "Règle à trancher à l'étape 9 : un chiffre dans la fourchette des repères vaut-il « cohérent » (écart nul) ou « écart de 0 à annonce - bas » ? La v5 et l'étape 1 appliquent la seconde lecture (Zucman) ; le texte des verdicts dit la première. Effet ici : nul (valeur par défaut).",
+  "Cas-types (étape 9) : allocation de 350 € et IR des jeunes parents touchent C2 ; heures au-delà de 35 h touchent C1 (« environ 1 000 € » selon le candidat, à recalculer)."
+ ],
+ "solde_2032_verifie": {
+  "liste_a_part": false,
+  "solde_2032": -20.4,
+  "solde_2032_points": -0.68,
+  "solde_avec_fragiles": -20.4,
+  "solde_avec_fragiles_points": -0.68,
+  "composantes": [
+   {
+    "id": "A1",
+    "libelle": "Retraites : 65 ans et 45 annuités (« année pleine »)",
+    "source": "philippe/fiche.json fact_check A1",
+    "nature": "économie ou recette",
+    "montant_candidat": 30,
+    "categorie": "confrontée",
+    "traitement": "confrontée (écart 0 à 9,3) : 30 retenus ; autre bout 20,7 (repère daté 2032) ; la montée en charge « en moins de dix ans » n'est pas chiffrée par le candidat ; R3 : niveau 2032 de l'Institut Montaigne (20,7) retenu, 30 en autre bout",
+    "retenu": 20.7,
+    "favorable": 30.0,
+    "defavorable": 20.7,
+    "milieu": 25.35,
+    "fragile": false,
+    "ecart_max_applique": 20.7
+   },
+   {
+    "id": "P-postes",
+    "libelle": "250 000 postes en moins sur le quinquennat",
+    "source": "philippe/fiche.json notes.trous.effets_retenus ; repère K1 (Cour des comptes, 50 600 € par poste) des fiches retailleau, zemmour, attal, melenchon",
+    "nature": "économie",
+    "montant_candidat": null,
+    "categorie": "chiffrage de l'auteur",
+    "traitement": "mesure précise : 250 000 x 50 600 € = 12,65 (même coût par poste que pour les autres candidats, hypothèse la plus favorable) ; autre bout 12,1 (fiche, échelle v5)",
+    "retenu": 12.65,
+    "favorable": 12.65,
+    "defavorable": 12.1,
+    "milieu": 12.65,
+    "fragile": false
+   },
+   {
+    "id": "A2",
+    "libelle": "50 Md€ d'impôts de production en moins",
+    "source": "philippe/fiche.json montants_annonces A2",
+    "nature": "coût",
+    "montant_candidat": 50,
+    "categorie": "enveloppe",
+    "traitement": "baisse d'impôt décidée : coût certain",
+    "retenu": -50,
+    "favorable": -50,
+    "defavorable": -50,
+    "milieu": -50,
+    "fragile": false
+   },
+   {
+    "id": "A3",
+    "libelle": "50 Md€ d'aides aux entreprises en moins",
+    "source": "philippe/fiche.json fact_check A3",
+    "nature": "économie",
+    "montant_candidat": 50,
+    "categorie": "non vérifiable floue",
+    "traitement": "« aucun instrument ni montant par dispositif » : économie floue, non créditée ; créditée au bout favorable",
+    "retenu": 0,
+    "favorable": 50,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "A4",
+    "libelle": "Fonds d'adaptation de 2 Md€ (Barnier + Fonds vert)",
+    "source": "philippe/fiche.json fact_check A4",
+    "nature": "coût",
+    "montant_candidat": 2,
+    "categorie": "enveloppe",
+    "traitement": "coût net nouveau entre 0 et 2 selon la fiche (notre incertitude) : 0 retenu, -2 à l'autre bout",
+    "retenu": 0,
+    "favorable": 0,
+    "defavorable": -2,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "A5",
+    "libelle": "Enseignants +20 % (non chiffré par le candidat)",
+    "source": "philippe/fiche.json montants_annonces A5 ; repère Y5 de lisnard/fiche.json",
+    "nature": "coût",
+    "montant_candidat": null,
+    "categorie": "non vérifiable (coût)",
+    "traitement": "fourchette du candidat : milieu 2,75 ; autre bout 11,1 (Institut Montaigne 2022, +20 % pour tous, repère Y5 de la fiche Lisnard)",
+    "retenu": -2.75,
+    "favorable": -2.5,
+    "defavorable": -11.1,
+    "milieu": -2.75,
+    "fragile": false
+   },
+   {
+    "id": "P-hs",
+    "libelle": "Heures au-delà de 35 h et 37 h exonérées",
+    "source": "philippe/fiche.json notes.sensibilite.heures_sup_au_repere_TEPA",
+    "nature": "coût",
+    "montant_candidat": null,
+    "categorie": "non chiffrée",
+    "traitement": "aucun repère pour la mesure telle que décrite (fiche) : 0 ; autre bout 4,5 (TEPA, repère jugé trop haut par la fiche)",
+    "retenu": 0,
+    "favorable": 0,
+    "defavorable": -4.5,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "P-croiss",
+    "libelle": "« Un quart » de l'effort par la croissance",
+    "source": "philippe/fiche.json totaux.repartition",
+    "nature": "croissance",
+    "montant_candidat": null,
+    "categorie": "croissance",
+    "traitement": "aucun taux publié ; aucun gain de croissance au-delà du consensus : 0",
+    "retenu": 0,
+    "favorable": 0,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   }
+  ],
+  "source": "synthese/grille_finale.json (choix de Nicolas du 15/11/2026, 3 h 45)"
+ },
+ "modifications_relecture_r5": [
+  "retraites 13,7, non vérifiable (point 15) ; CVAE retirée des 50 Md€ (point 16) ; enseignants 5,1 (point 17) ; aides aux entreprises = total non détaillé (point 6)"
+ ]
+}

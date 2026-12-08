@@ -1,0 +1,322 @@
+{
+ "meta": {
+  "objet": "second calcul de contrôle R15, écrit sans voir le premier",
+  "date": "2026-11-23",
+  "depart": "/tmp/grille_r14.json",
+  "seuils_ca_tient": {
+   "A": 72.48,
+   "B": 36.24,
+   "C": 0
+  },
+  "conventions": "Md€ ; coût négatif ; soldes arrondis à 2 décimales après somme non arrondie ; taux arrondis à 5 décimales"
+ },
+ "candidats": {
+  "tondelier": {
+   "solde_2032_avant": -30.29,
+   "solde_2032": -35.49,
+   "solde_2032_non_arrondi": -35.494,
+   "variation_solde": -5.204,
+   "solde_avec_fragiles_avant": -10.29,
+   "solde_avec_fragiles": -15.49,
+   "solde_avec_fragiles_non_arrondi": -15.494,
+   "ca_tient_avant": "D",
+   "ca_tient": "D",
+   "ca_tient_avec_fragiles_avant": "D",
+   "ca_tient_avec_fragiles": "D",
+   "changements": [
+    {
+     "id": "T-AESH",
+     "retenu_avant": null,
+     "retenu": -4.0,
+     "autre_bout": -4.4,
+     "effet_solde": -4.0
+    },
+    {
+     "id": "T-chercheurs",
+     "retenu_avant": null,
+     "retenu": -1.01,
+     "autre_bout": -1.53,
+     "effet_solde": -1.01
+    },
+    {
+     "id": "T-classes",
+     "retenu_avant": null,
+     "retenu": 0.0,
+     "autre_bout": -1.398,
+     "effet_solde": 0.0
+    },
+    {
+     "id": "NOUVELLE-4",
+     "retenu_avant": null,
+     "retenu": -0.024,
+     "autre_bout": -0.1,
+     "effet_solde": -0.024
+    },
+    {
+     "id": "NOUVELLE-5",
+     "retenu_avant": null,
+     "retenu": -0.17,
+     "autre_bout": -0.179,
+     "effet_solde": -0.17
+    }
+   ],
+   "il_dit_vrai": {
+    "lignes_confrontees": 0,
+    "lettre_avant": "rien à vérifier",
+    "taux_avant": null,
+    "lettre": "rien à vérifier",
+    "taux": null,
+    "taux_milieu": null,
+    "taux_max": null,
+    "lettre_milieu": null,
+    "lettre_max": null,
+    "lignes_ajoutees": []
+   }
+  },
+  "lisnard": {
+   "solde_2032_avant": -209.97,
+   "solde_2032": -210.08,
+   "solde_2032_non_arrondi": -210.083,
+   "variation_solde": -0.113,
+   "solde_avec_fragiles_avant": -207.27,
+   "solde_avec_fragiles": -207.38,
+   "solde_avec_fragiles_non_arrondi": -207.383,
+   "ca_tient_avant": "D",
+   "ca_tient": "D",
+   "ca_tient_avec_fragiles_avant": "D",
+   "ca_tient_avec_fragiles": "D",
+   "changements": [
+    {
+     "id": "NOUVELLE-1",
+     "retenu_avant": null,
+     "retenu": -0.113,
+     "autre_bout": -0.113,
+     "effet_solde": -0.113
+    }
+   ],
+   "il_dit_vrai": {
+    "lignes_confrontees": 3,
+    "lettre_avant": "C",
+    "taux_avant": 0.26238,
+    "montant_confronte": 20.2,
+    "ecarts_min": 5.3,
+    "ecarts_milieu": 5.85,
+    "ecarts_max": 6.4,
+    "taux": 0.26238,
+    "lettre": "C",
+    "taux_milieu": 0.2896,
+    "lettre_milieu": "C",
+    "taux_max": 0.31683,
+    "lettre_max": "C",
+    "lignes_ajoutees": []
+   }
+  },
+  "melenchon": {
+   "solde_2032_avant": -169.62,
+   "solde_2032": -167.87,
+   "solde_2032_non_arrondi": -167.865,
+   "variation_solde": 1.751,
+   "solde_avec_fragiles_avant": -154.62,
+   "solde_avec_fragiles": -152.87,
+   "solde_avec_fragiles_non_arrondi": -152.865,
+   "ca_tient_avant": "D",
+   "ca_tient": "D",
+   "ca_tient_avec_fragiles_avant": "D",
+   "ca_tient_avec_fragiles": "D",
+   "changements": [
+    {
+     "id": "NOUVELLE-1",
+     "retenu_avant": null,
+     "retenu": -0.745,
+     "autre_bout": -0.892,
+     "effet_solde": -0.745
+    },
+    {
+     "id": "R-gafam",
+     "retenu_avant": 0,
+     "retenu": 3.53,
+     "autre_bout": 3.14,
+     "effet_solde": 3.53
+    },
+    {
+     "id": "NOUVELLE-3",
+     "retenu_avant": null,
+     "retenu": -1.034,
+     "autre_bout": -1.034,
+     "effet_solde": -1.034
+    }
+   ],
+   "il_dit_vrai": {
+    "lignes_confrontees": 13,
+    "lettre_avant": "C",
+    "taux_avant": 0.40426,
+    "montant_confronte": 113.4,
+    "ecarts_min": 44.636,
+    "ecarts_milieu": 63.781,
+    "ecarts_max": 82.926,
+    "taux": 0.39362,
+    "lettre": "C",
+    "taux_milieu": 0.56244,
+    "lettre_milieu": "D",
+    "taux_max": 0.73127,
+    "lettre_max": "D",
+    "lignes_ajoutees": [
+     {
+      "id": "R-gafam",
+      "montant": 3.9,
+      "ecart_min": 0.37,
+      "ecart_max": 0.76,
+      "nouvelle": true
+     }
+    ]
+   }
+  },
+  "philippe": {
+   "solde_2032_avant": -25.45,
+   "solde_2032": -29.81,
+   "solde_2032_non_arrondi": -29.807,
+   "variation_solde": -4.357,
+   "solde_avec_fragiles_avant": -25.45,
+   "solde_avec_fragiles": -29.81,
+   "solde_avec_fragiles_non_arrondi": -29.807,
+   "ca_tient_avant": "D",
+   "ca_tient": "D",
+   "ca_tient_avec_fragiles_avant": "D",
+   "ca_tient_avec_fragiles": "D",
+   "changements": [
+    {
+     "id": "NOUVELLE-1",
+     "retenu_avant": null,
+     "retenu": -0.375,
+     "autre_bout": -0.414,
+     "effet_solde": -0.375
+    },
+    {
+     "id": "NOUVELLE-2",
+     "retenu_avant": null,
+     "retenu": 0.289,
+     "autre_bout": 0.112,
+     "effet_solde": 0.289
+    },
+    {
+     "id": "NOUVELLE-3",
+     "retenu_avant": null,
+     "retenu": -0.771,
+     "autre_bout": -1.212,
+     "effet_solde": -0.771
+    },
+    {
+     "id": "NOUVELLE-4",
+     "retenu_avant": null,
+     "retenu": -3.5,
+     "autre_bout": -5.0,
+     "effet_solde": -3.5
+    }
+   ],
+   "il_dit_vrai": {
+    "lignes_confrontees": 0,
+    "lettre_avant": "rien à vérifier",
+    "taux_avant": null,
+    "lettre": "rien à vérifier",
+    "taux": null,
+    "taux_milieu": null,
+    "taux_max": null,
+    "lettre_milieu": null,
+    "lettre_max": null,
+    "lignes_ajoutees": []
+   }
+  },
+  "le-pen": {
+   "solde_2032_avant": -39.89,
+   "solde_2032": -39.87,
+   "solde_2032_non_arrondi": -39.87,
+   "variation_solde": 0.02,
+   "solde_avec_fragiles_avant": -22.99,
+   "solde_avec_fragiles": -22.97,
+   "solde_avec_fragiles_non_arrondi": -22.97,
+   "ca_tient_avant": "D",
+   "ca_tient": "D",
+   "ca_tient_avec_fragiles_avant": "D",
+   "ca_tient_avec_fragiles": "D",
+   "changements": [
+    {
+     "id": "RN25-13",
+     "retenu_avant": -0.19,
+     "retenu": -0.17,
+     "autre_bout": -0.17,
+     "effet_solde": 0.02
+    }
+   ],
+   "il_dit_vrai": {
+    "lignes_confrontees": 14,
+    "lettre_avant": "B",
+    "taux_avant": 0.14043,
+    "montant_confronte": 72.43,
+    "ecarts_min": 10.145,
+    "ecarts_milieu": 22.7225,
+    "ecarts_max": 35.3,
+    "taux": 0.14007,
+    "lettre": "B",
+    "taux_milieu": 0.31372,
+    "lettre_milieu": "C",
+    "taux_max": 0.48737,
+    "lettre_max": "C",
+    "lignes_ajoutees": [
+     {
+      "id": "RN25-13",
+      "montant": 0.19,
+      "ecart_min": 0.0,
+      "ecart_max": 0.0,
+      "nouvelle": true
+     }
+    ]
+   }
+  },
+  "retailleau": {
+   "solde_2032_avant": 50.3,
+   "solde_2032": 47.66,
+   "solde_2032_non_arrondi": 47.656,
+   "variation_solde": -2.644,
+   "solde_avec_fragiles_avant": 53.9,
+   "solde_avec_fragiles": 51.26,
+   "solde_avec_fragiles_non_arrondi": 51.256,
+   "ca_tient_avant": "B",
+   "ca_tient": "B",
+   "ca_tient_avec_fragiles_avant": "B",
+   "ca_tient_avec_fragiles": "B",
+   "changements": [
+    {
+     "id": "F3-6",
+     "retenu_avant": 3.0,
+     "retenu": 0.356,
+     "autre_bout": 0.179,
+     "effet_solde": -2.644
+    }
+   ],
+   "il_dit_vrai": {
+    "lignes_confrontees": 12,
+    "lettre_avant": "B",
+    "taux_avant": 0.19853,
+    "montant_confronte": 64.2,
+    "ecarts_min": 14.794,
+    "ecarts_milieu": 16.8725,
+    "ecarts_max": 18.951,
+    "taux": 0.23044,
+    "lettre": "B",
+    "taux_milieu": 0.26281,
+    "lettre_milieu": "C",
+    "taux_max": 0.29519,
+    "lettre_max": "C",
+    "lignes_ajoutees": [
+     {
+      "id": "F3-6",
+      "montant": 3.0,
+      "ecart_min": 2.644,
+      "ecart_max": 2.821,
+      "nouvelle": true
+     }
+    ]
+   }
+  }
+ }
+}

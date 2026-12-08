@@ -1,0 +1,182 @@
+{
+ "candidat": "Éric Zemmour (Reconquête), avec le plan de Sarah Knafo",
+ "consulte_le": "2026-11-15",
+ "sources": [
+  {
+   "id": "Z1",
+   "titre": "« Nos priorités pour les Français » (site de campagne Éric Zemmour 2027)",
+   "url": "https://www.ericzemmour.fr/priorites",
+   "publie": "2026-11 (© 2026)",
+   "lecture": "navigateur, texte intégral",
+   "role": "seule page de programme du candidat ; aucun montant en euros"
+  },
+  {
+   "id": "Z2",
+   "titre": "Accueil du site de campagne",
+   "url": "https://www.ericzemmour.fr/",
+   "lecture": "outil de lecture automatique (synthèse)",
+   "role": "aucun chiffrage ni PDF ; meeting de lancement le 21/11/2026"
+  },
+  {
+   "id": "Z3",
+   "titre": "Plan de Sarah Knafo, « 140 milliards d'économies par an » (24 mesures)",
+   "url": "https://www.budget2027.fr/",
+   "publie": "sans date (© 2026), titré « Budget 2026 »",
+   "lecture": "navigateur, texte intégral",
+   "role": "seul chiffrage ligne à ligne ; programme non officialisé par le candidat ; chiffres mis en avant par Reconquête"
+  },
+  {
+   "id": "Z4",
+   "titre": "« Les preuves » : sources du livre « Le Casse du siècle » (Fayard, 02/09/2026), page par page",
+   "url": "https://sarahknafo.fr/preuves",
+   "lecture": "outil de lecture automatique",
+   "role": "sources de quelques montants (RSA, APD, renouvelables, UE)"
+  },
+  {
+   "id": "Z5",
+   "titre": "Europe 1, interview du 19/05/2026 (S60)",
+   "url": "https://www.europe1.fr/politique/en-direct-immigration-pouvoir-dachat-narcotrafic-ce-quil-faut-retenir-de-linterview-deric-zemmour-dans-la-france-en-face-936419",
+   "publie": "2026-05-19",
+   "lecture": "extrait de recherche",
+   "role": "« au minimum 100 milliards par an » ; accise réduite d'un tiers"
+  },
+  {
+   "id": "Z6",
+   "titre": "i24NEWS, déclaration de candidature (TF1, 10/11/2026)",
+   "url": "https://www.i24news.tv/fr/actu/france/artc-eric-zemmour-officialise-sa-candidature-a-l-election-presidentielle-2027",
+   "publie": "2026-11",
+   "lecture": "extrait de recherche",
+   "role": "280 Md€ de baisse des dépenses et des impôts, selon la presse ; non retrouvé en source primaire"
+  },
+  {
+   "id": "Z7",
+   "titre": "Sud Radio (AFP), déclaration de candidature du 10/11/2026",
+   "url": "https://www.sudradio.fr/societe/eric-zemmour-annonce-sa-candidature-a-la-presidentielle-pour-conserver-une-france-francaise",
+   "publie": "2026-11-10",
+   "lecture": "outil de lecture automatique",
+   "role": "aucun montant ; ligne économique confiée à Sarah Knafo"
+  },
+  {
+   "id": "Z8",
+   "titre": "Votons 2027, page économie de Zemmour",
+   "url": "https://votons-2027.fr/candidats/zemmour/programme/economie",
+   "lecture": "outil de lecture automatique",
+   "role": "16 mesures sourcées vers le programme européen de 2024 de Reconquête, pas un programme présidentiel ; non retenu"
+  }
+ ],
+ "limites": [
+  "Pages lues en texte intégral au navigateur : Z1 et Z3. Les autres pages ont été lues par un outil qui résume : un montant a pu échapper.",
+  "Le livre « Le Casse du siècle » n'a pas été consulté : les montants qu'on lui attribue (CSG 87,5 Md€, impôts de production 16 Md€) ne sont connus que par la presse.",
+  "Le programme complet du candidat n'existe pas encore : un meeting de lancement de campagne est annoncé le 21/11/2026."
+ ],
+ "reperes": [
+  {
+   "id": "K1",
+   "titre": "Cour des comptes, rapport sur la masse salariale (septembre 2026), via Acteurs publics (28/09/2026) : un départ sur deux non remplacé (360 000 postes) = 18,2 Md€ en 2032, soit ~50 600 € par poste",
+   "url": "https://acteurspublics.fr/articles/si-1-agent-sur-2-netait-pas-remplace-cela-fera-economise-182-milliards",
+   "annee": "2026"
+  },
+  {
+   "id": "K2",
+   "titre": "Sénat, PLF 2027, mission Aide publique au développement : 3,17 Md€ de crédits en 2027 ; OCDE : APD nette de 13,9 Md€ en 2023",
+   "url": "https://www.senat.fr/",
+   "annee": "2026 et 2023",
+   "source_v5": "S132, S133, S107"
+  },
+  {
+   "id": "K3",
+   "titre": "Sénat, PLF 2026, programme 147 Politique de la ville : 0,65 Md€ en 2026",
+   "url": "https://www.senat.fr/rap/l25-139-35-1/l25-139-35-1-syn.pdf",
+   "annee": "2025",
+   "source_v5": "S134"
+  },
+  {
+   "id": "K4",
+   "titre": "Batiweb avec l'AFP (05/10/2026) : Anah, 4,4 Md€ d'aides en 2026, dont 1,2 à 1,45 Md€ de dotation de l'État",
+   "url": "https://www.batiweb.com/actualites/legislation/budget-2027-anah-baisse-200-millions-maprimerenov-49378",
+   "annee": "2026",
+   "source_v5": "S135"
+  },
+  {
+   "id": "K5",
+   "titre": "Ademe : 2,094 Md€ d'autorisations d'engagement au PLF 2026 (Acteurs publics) ; 3,4 Md€ de crédits gérés (Reporterre, 2025)",
+   "url": "https://acteurspublics.fr/articles/lademe-ouvre-ses-comptes-au-parlement-dans-un-contexte-de-restrictions-budgetaires-budget-de-lademe-le-parlement-gagne-en-pouvoir-de-controle-le-gouvernement-modifie-le-regime-budgetaire-de-l/",
+   "annee": "2025"
+  },
+  {
+   "id": "K6",
+   "titre": "Campus France via L'Étudiant (2022) : coût total des étudiants étrangers de 3,7 Md€, Européens compris",
+   "url": "https://www.letudiant.fr/",
+   "annee": "2022",
+   "source_v5": "S138"
+  },
+  {
+   "id": "K7",
+   "titre": "Institut Montaigne, législatives 2024, programme du RN : AME remplacée par une aide d'urgence = 0,7 Md€ ; audiovisuel public privatisé hors France Médias Monde = 2 Md€",
+   "url": "https://www.institutmontaigne.org/",
+   "annee": "2024",
+   "source_v5": "S110, S175"
+  },
+  {
+   "id": "K8",
+   "titre": "The Media Leader (10/2026) : concours publics à l'audiovisuel public de 3,82 Md€ au PLF 2027",
+   "url": "https://www.themedialeader.fr/",
+   "annee": "2026",
+   "source_v5": "S179"
+  },
+  {
+   "id": "K9",
+   "titre": "CRE via AFP (20/07/2026) : soutien public aux renouvelables de 10,67 Md€ à la charge de l'État en 2027, sous contrats pluriannuels ; Cour des comptes (03/2026) : 7,3 Md€ en métropole",
+   "url": "https://www.connaissancedesenergies.org/",
+   "annee": "2026",
+   "source_v5": "S136"
+  },
+  {
+   "id": "K10",
+   "titre": "Banque des Territoires (10/2026) et Sénat (PLF 2025) : contribution française à l'UE d'environ 31 Md€ en 2027 contre 20,1 Md€ par an sur 2014-2020, décision révisable à l'unanimité",
+   "url": "https://www.banquedesterritoires.fr/budget-2027-la-facture-europeenne-continue-de-gonfler",
+   "annee": "2026 et 2024",
+   "source_v5": "S130, S131"
+  },
+  {
+   "id": "K11",
+   "titre": "DREES (05/2026) : CSG 153,8 Md€ en 2024, dont 70,3 % sur les revenus d'activité, soit ~108 Md€ (calcul de l'auteur)",
+   "url": "https://drees.solidarites-sante.gouv.fr/",
+   "annee": "2024 (publié en 2026)",
+   "source_v5": "S113, S109"
+  },
+  {
+   "id": "K12",
+   "titre": "Droits de succession : 15,7 Md€ en 2023 (Congrès des notaires, 01/2026) ; droits de mutation à titre gratuit 20,8 Md€ en 2024 (réponse ministérielle, 10/03/2026)",
+   "url": "https://www.assemblee-nationale.fr/",
+   "annee": "2023 et 2024",
+   "source_v5": "S149, S114"
+  },
+  {
+   "id": "K13",
+   "titre": "Accise sur les produits pétroliers : 31,6 Md€ bruts en 2024 (AFP, 22/09/2026)",
+   "url": "https://www.connaissancedesenergies.org/",
+   "annee": "2024",
+   "source_v5": "S137"
+  },
+  {
+   "id": "K14",
+   "titre": "DGFiP (14/04/2026) : IFI, 2,3 Md€ de recettes en 2025",
+   "url": "https://www.legifiscal.fr/actualites-fiscales/4486-impot-fortune-immobiliere-ifi-recettes-hausse-8.html",
+   "annee": "2025"
+  },
+  {
+   "id": "K15",
+   "titre": "France Travail : subvention de l'État 1,16 Md€ en 2026 (PLF 2026) ; contribution de l'Unédic 5,2 Md€ en 2026 (Sénat)",
+   "url": "https://www.senat.fr/rap/a25-142-6/a25-142-6-syn.pdf",
+   "annee": "2026"
+  },
+  {
+   "id": "K16",
+   "titre": "DGAFP (2026) : environ 144 000 départs à la retraite par an ; 481 600 sorties de la fonction publique civile en 2024, toutes causes",
+   "url": "https://www.fonction-publique.gouv.fr/",
+   "annee": "2025 et 2024",
+   "source_v5": "S122"
+  }
+ ]
+}

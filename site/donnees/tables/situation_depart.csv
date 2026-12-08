@@ -1,0 +1,18 @@
+cle,ordre,valeur,periode,source_id,en_tete
+deficit_pct_pib,1,5.1,2025 (observé),S14,oui
+deficit_2026_prevision_pct_pib,2,5.4,,S15,non
+deficit_2027_cible_plf_pct_pib,3,5.0,,S15,non
+deficit_2027_politique_inchangee_hcfp_pct_pib,4,6.5,,S15,non
+dette_pct_pib,5,119.0,fin juin 2026,S13,oui
+dette_mds,6,3595.5,fin juin 2026,S13,non
+dette_2027_prevision_pct_pib,7,121.7,,S15,non
+charge_dette_mds,8,79,2026 (PLF 2027),S15,oui
+charge_dette_2027_mds,9,91,,S15,non
+taux_oat10,10,4.57,2026-12-04,S24,oui
+taux_bund10,11,3.24,2026-12-04,S24,non
+ecart_oat_bund_pb,12,132.8,2026-12-04,S24,non
+prelevements_obligatoires_pct_pib,13,43.6,2025,S14,non
+depense_publique_pct_pib,14,57.2,2025,S22,non
+depense_publique_zone_euro_pct_pib,15,49.8,2025,S22,non
+deficit_stabilisant_dette_pct_pib,16,2.2,2025,S16,non
+inflation_octobre_2026_pct,17,3.4,"octobre 2026, définitif",S364,non

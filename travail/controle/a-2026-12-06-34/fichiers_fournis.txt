@@ -1,0 +1,14 @@
+dpt2026_tableau_resume.txt
+dpt2026_ville_extraits.txt
+insee_odac_2023_extraits.txt
+jaune2026_effort_construction_extraits.txt
+knafo_budget2027_extrait.txt
+lignes_actuelles.json
+methode_par1.md
+methode_par2_3.md
+pap2026_p147_depenses_fiscales.txt
+senat_avis157_t7_extraits.txt
+senat_rg156_ann26_dpv.txt
+senat_rg156_ann35_extraits.txt
+senat_ri616_extraits.txt
+senat_ri616_p89.png

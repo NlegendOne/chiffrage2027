@@ -1,0 +1,50 @@
+{
+ "candidat": "Marine Tondelier (Les Écologistes) ; candidature soumise au vote des adhérents du 10 au 13 décembre 2026",
+ "consulte_le": "2026-11-15",
+ "sources": [
+  {
+   "id": "T1",
+   "titre": "« Pour une prospérité écologique. Le nouveau programme des Écologistes » (PDF, 208 pages, 66 chapitres)",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+   "publie": "juillet 2026",
+   "lecture": "lu en entier le 15/11/2026 ; même fichier que le PDF public de lesecologistes.fr (empreinte SHA-256 identique, texte identique page par page, vérifié le 28/11/2026)",
+   "role": "document principal"
+  },
+  {
+   "id": "T2",
+   "titre": "Public Sénat, « Les Écologistes présentent leur plan de sortie de crise »",
+   "url": "https://www.publicsenat.fr/actualites/politique/les-ecologistes-presentent-leur-plan-de-sortie-de-crise-et-preparent-la-cohabitation",
+   "publie": "2025-09-04",
+   "lecture": "outil de lecture automatique",
+   "role": "plan antérieur au programme, pour le budget 2026 : déficit 5,2 % en 2026 et 3,7 % en 2030 ; +28,5 Md€ de recettes, -16,6 Md€ de dépenses, +33,4 Md€ de dépenses nouvelles"
+  },
+  {
+   "id": "T3",
+   "titre": "AFP via Connaissance des énergies, contre-budget 2027 des députés écologistes",
+   "url": "https://www.connaissancedesenergies.org/afp/budget-les-ecologistes-veulent-taxer-les-superprofits-des-entreprises-petro-gazieres-260930",
+   "publie": "2026-09-30",
+   "lecture": "outil de lecture automatique",
+   "role": "taxe de 33 % sur le chiffre d'affaires additionnel des pétroliers (2,8 Md€, reversés en chèques de 450 €) ; plan climat « de l'ordre de dix milliards » ; successions"
+  },
+  {
+   "id": "T4",
+   "titre": "Entrevue, « Budget 2027 : les écologistes proposent une taxe de 33 % »",
+   "url": "https://entrevue.fr/economie/budget-2027-les-ecologistes-proposent-une-taxe-de-33-sur-les-superprofits-petro-gaziers/",
+   "publie": "2026-09-30",
+   "lecture": "extrait de recherche",
+   "role": "successions : 10 % au-delà de 4 M€, 20 % au-delà de 13 M€"
+  },
+  {
+   "id": "T5",
+   "titre": "Fiscalonline, « Grande transmission, financer la grande transition »",
+   "url": "https://fiscalonline.com/patrimoine/grande-transmission-financer-grande-transition-contient-proposition",
+   "publie": "2026-08-26",
+   "lecture": "chapeau seulement (article réservé aux abonnés)",
+   "role": "successions : surtaxe sur le 1 %, Dutreil, plus-values latentes ; rendement non lisible"
+  }
+ ],
+ "recherches_sans_resultat": [
+  "chiffrage d'ensemble du programme 2027 par le parti ou la candidate (recherches du 15/11/2026)",
+  "document écrit du contre-budget 2027 avec totaux et cible de déficit"
+ ]
+}

@@ -1,0 +1,226 @@
+candidat,ligne_id,mesure_type_id,parametre_ligne
+tondelier,T-62,retraites_abrogation_reforme_2023,
+glucksmann,G-62,retraites_abrogation_reforme_2023,
+melenchon,D-retraites,retraites_abrogation_reforme_2023,
+melenchon,T-Retraite à 6,retraites_60_ans,
+philippe,A1,retraites_recul_age,65 ans et 45 annuités
+retailleau,F6-1,retraites_recul_age,"63 ans, taux plein à 65 ans"
+zemmour,Z-retraites,retraites_recul_age,64 puis 65 ans
+lisnard,L-capi,retraites_capitalisation,
+villepin,V-capi,retraites_capitalisation,
+le-pen,LP-capi,retraites_capitalisation,
+retailleau,F6-4,retraites_capitalisation,
+retailleau,F6-5,rafp_primes,
+tondelier,T-abat,abattement_10_pct_retraites,
+tondelier,T-ASPA,aspa_revalorisation,
+tondelier,T-cotis,cotisation_vieillesse_hausse,
+tondelier,T-plafond,cotisation_deplafonnee,
+tondelier,T-SMIC,smic_hausse,2 000 € brut
+melenchon,T-SMIC à 1 700,smic_hausse,1 700 € net
+glucksmann,G-SMIC,smic_hausse,"2 040,65 € brut"
+melenchon,D-indice,point_indice,+10 %
+tondelier,T-indice,point_indice,indexation sur l'inflation
+melenchon,M-indexation,point_indice,indexation sur l'inflation
+tondelier,T-BC,categories_c_b_remuneration,
+tondelier,T-ens,enseignants_revalorisation,+15 %
+philippe,A5,enseignants_revalorisation,+20 %
+lisnard,L-ens,enseignants_revalorisation,+20 %
+villepin,V-scol,enseignants_revalorisation,au moins +10 %
+glucksmann,G-ens,enseignants_revalorisation,+10 à +25 %
+attal,A-profs,enseignants_revalorisation,+200 à +500 € nets
+retailleau,R-profs,enseignants_revalorisation,+135 à +300 € nets
+tondelier,T-chercheurs,chercheurs_salaires,
+tondelier,T-AESH,aesh_statut,
+melenchon,M-r80-aesh,aesh_statut,
+tondelier,T-postes,postes_publics,+250 000 à +350 000
+philippe,P-postes,postes_publics,-250 000
+retailleau,F3-1,postes_publics,-400 000
+lisnard,L-fonct,postes_publics,-400 000 à -450 000
+zemmour,L1,postes_publics,-800 000
+attal,A-postes,postes_publics,-100 000
+melenchon,D-ens,postes_publics,+10 000
+melenchon,M-r80-pjj,postes_publics,+10 000
+attal,A-magistrats,postes_publics,+3 000
+lisnard,L-procureurs,postes_publics,+2 225
+melenchon,M-r80-juges,postes_publics,+470
+melenchon,M-r80-psy,postes_publics,+2 500
+philippe,P-carence,carence_fonction_publique,3 jours
+retailleau,F3-6,carence_fonction_publique,3 jours et autorisations d'absence
+melenchon,M-carence,carence_fonction_publique,fin des jours de carence
+tondelier,T-classes,classes_effectifs,19
+melenchon,D-classes,classes_effectifs,19
+attal,A-classes,classes_effectifs,moins de 20
+tondelier,T-autonomie,garantie_autonomie_jeunes,50 % du SMIC net
+melenchon,D-autonomie,garantie_autonomie_jeunes,1 337 € par mois
+tondelier,T-APL,apl_revalorisation,
+tondelier,T-AAH,aah_revalorisation,+250 € par mois
+le-pen,RN25-45,aah_revalorisation,au-dessus du seuil de pauvreté
+melenchon,M-r80-aah,aah_revalorisation,au SMIC du candidat
+tondelier,T-conge,conge_second_parent,16 semaines
+melenchon,M-r80-conge,conge_second_parent,20 semaines
+tondelier,T-naissance,conge_naissance,
+tondelier,T-AF14,allocations_familiales_14_ans,
+melenchon,M-r80-af14,allocations_familiales_14_ans,
+melenchon,D-prest,prestations_revalorisation,
+attal,A-gel,prestations_gel,
+lisnard,A6,prestations_cinq_ans_residence,
+retailleau,F9-sejour,prestations_cinq_ans_residence,
+le-pen,RN24-21,prestations_cinq_ans_residence,cinq ans de travail à temps plein
+zemmour,L3,prestations_reservees_francais,
+le-pen,RN24-25,prestations_reservees_francais,prestations familiales
+lisnard,A7,ame,remplacée
+le-pen,RN24-22,ame,remplacée par une aide d'urgence
+zemmour,L17,ame,supprimée
+zemmour,L4,rsa_duree_limitee,
+retailleau,R-RF,revenu_familial,
+le-pen,RN25-44,part_fiscale_deuxieme_enfant,
+le-pen,RN25-06,pret_jeunes_menages,
+le-pen,RN25-04,donations_fiscalite,
+le-pen,RN25-18,permis_gratuit,
+le-pen,RN25-02,ir_exoneration_jeunes_actifs,
+le-pen,RN25-30,apprentissage_aides,
+tondelier,T-franchises,franchises_medicales_suppression,
+melenchon,M-franchises,franchises_medicales_suppression,
+melenchon,T-« 100 % Sécu,secu_100_pct,
+retailleau,F7,arrets_maladie,
+melenchon,D-cantine,cantine_gratuite,
+melenchon,D-gratuite,gratuite_education,
+melenchon,D-creches,creches_places,
+melenchon,M-creches-privees,creches_privees_aides,
+attal,A-pensions,pensions_alimentaires_defiscalisation,
+philippe,P-PER,epargne_retraite_versement_etat,500 € au premier emploi
+attal,A-naissance,epargne_retraite_versement_etat,1 000 € à la naissance
+tondelier,T-chomage,assurance_chomage_abrogation_reformes,
+melenchon,D-chomage,assurance_chomage_abrogation_reformes,
+retailleau,F8-1,assurance_chomage_regles_2024,
+attal,A-chomage,assurance_chomage_regles_2024,
+philippe,P-chomage,assurance_chomage_duree_12_mois,
+zemmour,Z-chomage,assurance_chomage_duree_12_mois,
+retailleau,F8-3,assurance_chomage_frontaliers,
+retailleau,F8-1b,ruptures_conventionnelles,
+le-pen,RN25-21,ruptures_conventionnelles,
+tondelier,T-HS,heures_sup_exonerations_suppression,
+philippe,P-hs,heures_sup_exonerations_extension,
+tondelier,T-16smic,exonerations_cotisations_seuil,"1,6 SMIC"
+melenchon,M-exo2smic,exonerations_cotisations_seuil,2 SMIC
+philippe,P-service,service_national_civique,
+glucksmann,G-service,service_national_civique,dix mois
+attal,A-civique,service_national_civique,un mois
+philippe,P-reserve,reservistes,
+tondelier,T-ISF,isf_retabli,
+villepin,V-ISF,isf_retabli,
+melenchon,R-isf,isf_retabli,rétabli et renforcé
+lisnard,L-IFI,ifi_suppression,
+zemmour,Z-IFI,ifi_suppression,
+le-pen,RN24-43,iff_remplace_ifi,
+tondelier,T-zucman,taxe_zucman,
+glucksmann,G-zucman,taxe_zucman,
+melenchon,R-zucman,taxe_zucman,
+glucksmann,G-cepic,contribution_exceptionnelle_patrimoine,
+tondelier,T-PFU,pfu_taux,+3 points
+le-pen,RN24-31,pfu_taux,"-1,4 point"
+melenchon,R-flat,pfu_suppression,
+melenchon,R-succ,successions_hausse,
+glucksmann,G-succ,successions_hausse,
+lisnard,L-succ,successions_suppression_ligne_directe,
+zemmour,Z-succ,successions_suppression_ligne_directe,
+lisnard,L-transm,transmission_entreprise,
+tondelier,T-TTF,ttf,"0,7 %"
+melenchon,R-ttf,ttf,
+tondelier,T-TSN,taxe_numerique,de 3 à 5 %
+melenchon,R-gafam,taxe_numerique,15 %
+tondelier,T-CSG,csg_hausse,+1 point
+tondelier,T-CSGcap,csg_capital,+3 points
+zemmour,Z-CSG,csg_salaires_baisse,suppression pour les actifs
+attal,A-brut,csg_salaires_baisse,jusqu'à 3 000 € bruts
+glucksmann,G-CSG,csg_salaires_baisse,jusqu'à 4 000 € nets
+tondelier,T-CVAE,cvae,rétablie
+retailleau,F14-CVAE,cvae,supprimée
+le-pen,RN24-11,cvae,supprimée
+melenchon,R-cvae,cvae,grandes entreprises
+retailleau,F14-C3S,c3s_suppression,
+le-pen,RN24-12,c3s_suppression,
+philippe,A2,impots_production_baisse,
+villepin,V-prod,impots_production_baisse,
+lisnard,A4,impots_production_baisse,
+zemmour,Z-prod,impots_production_baisse,
+le-pen,RN24-10,cfe_suppression,
+lisnard,L-IS,is_taux,20 %
+le-pen,LP-IS,is_taux,cinq tranches
+melenchon,R-is,is_taux,
+retailleau,F8-4,retour_mecanique_is,
+le-pen,RN24-14,retour_mecanique_is,
+tondelier,T-Cope,niche_cope,
+tondelier,T-CIR,cir_recentrage,
+tondelier,T-gazole,gazole_poids_lourds,
+villepin,V-niches,niches_fiscales,
+melenchon,R-niches,niches_fiscales,
+lisnard,L-DMTO,dmto_suppression,
+le-pen,RN24-49,tva_energie_baisse,
+zemmour,Z-carb,carburants_taxes_baisse,40 centimes
+le-pen,RN24-50,carburants_taxes_baisse,niveau de 2017
+le-pen,RN24-18,tva_a_la_source,
+tondelier,T-renov,renovations_energetiques,500 000
+melenchon,M-renov,renovations_energetiques,700 000
+tondelier,T-chauffage,chauffage_remplacement,300 000
+melenchon,M-chauffage,chauffage_remplacement,750 000
+villepin,V-leasing,leasing_social,1 million
+glucksmann,G-leasing,leasing_social,1 million
+tondelier,T-leasing,location_sociale_vehicules,1 million
+melenchon,M-location,location_sociale_vehicules,"1,4 million"
+tondelier,T-RLS,rls_suppression,
+retailleau,R-9000,aide_communes_logement_neuf,
+villepin,V-heberg,hebergement_places,
+zemmour,L8,anah_suppression,
+zemmour,L9,ademe_suppression,
+glucksmann,G-cheque,cheque_energie,
+tondelier,M1,fonds_adaptation_climat,
+philippe,A4,fonds_adaptation_climat,
+villepin,V-decarb,fonds_adaptation_climat,
+le-pen,RN24-16,fonds_adaptation_climat,
+retailleau,F3-3a,agences_operateurs,
+le-pen,RN25-37,agences_operateurs,
+zemmour,L7,politique_ville,
+le-pen,RN25-29,politique_ville,
+zemmour,L21,audiovisuel_public,
+le-pen,RN25-27,audiovisuel_public,
+tondelier,T-APD,apd_hausse,
+villepin,V-APD,apd_hausse,
+zemmour,L14,apd_baisse,
+le-pen,RN25-25,apd_baisse,
+zemmour,L11,ars_suppression,
+zemmour,L23,aides_presse,
+le-pen,RN25-28,aides_presse,
+zemmour,L24,subventions_syndicats,
+retailleau,F10-2,travail_dissimule_recouvrement,
+zemmour,L15,contribution_ue_baisse,
+le-pen,RN26-21,contribution_ue_baisse,
+zemmour,L16,etudiants_etrangers_droits,
+le-pen,RN24-27,etudiants_etrangers_droits,
+retailleau,F9,immigration_economies,
+philippe,P-prisons,prisons_places,30 000
+lisnard,L-prisons,prisons_places,20 000
+zemmour,Z-prisons,prisons_places,100 000
+le-pen,RN25-20,prisons_places,30 000
+philippe,P-planchers,peines_planchers,
+lisnard,L-planchers,peines_planchers,
+zemmour,Z-planchers,peines_planchers,
+tondelier,M2,violences_femmes_plan,
+villepin,V-violences,violences_femmes_plan,
+melenchon,D-vss,violences_femmes_plan,
+attal,A-ia,plan_ia_public,
+villepin,V-IA,plan_ia_public,
+tondelier,T-MFS,maisons_france_services,
+tondelier,T-CVEC,cvec_suppression,
+melenchon,M-r80-cvec,cvec_suppression,
+le-pen,RN25-13,cvec_suppression,
+melenchon,D-univ,universite_places,
+villepin,V-rech,recherche_credits,
+le-pen,RN25-16,recherche_credits,
+villepin,V-epide,epide_places,
+villepin,V-prev,prevention_sante,
+melenchon,M-culture,culture_budget,
+tondelier,T-cotisclim,cotisation_conge_climatique,
+tondelier,T-reconv,reconversion_transition_pro,
+tondelier,T-ordo,ordonnances_vertes,
+tondelier,T-prive,enseignement_prive_financement,

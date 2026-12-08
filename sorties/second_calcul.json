@@ -1,0 +1,3989 @@
+{
+ "candidats": {
+  "le-pen": {
+   "solde_2032": -83.79,
+   "solde_2032_points": -2.77,
+   "solde_avec_fragiles": -70.67,
+   "solde_avec_fragiles_points": -2.34,
+   "ca_tient": "D",
+   "ca_tient_avec_fragiles": "D",
+   "lignes": {
+    "RN24-01": {
+     "retenu": 1.3,
+     "favorable": 1.3,
+     "defavorable": 1.3,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-02": {
+     "retenu": 0.0,
+     "favorable": 0.4,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-03": {
+     "retenu": 0.0,
+     "favorable": 3.75,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-05": {
+     "retenu": 0.0,
+     "favorable": 2.1,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-06": {
+     "retenu": 0.0,
+     "favorable": 3.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-07": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-08": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-09": {
+     "retenu": -2.6,
+     "favorable": -2.6,
+     "defavorable": -7.9,
+     "ecart_min": 0.85,
+     "ecart_max": 6.15
+    },
+    "RN24-10": {
+     "retenu": -8.381,
+     "favorable": -8.381,
+     "defavorable": -8.381,
+     "ecart_min": 0.281,
+     "ecart_max": 0.281
+    },
+    "RN24-11": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": -3.7,
+     "ecart_min": 0.0,
+     "ecart_max": 0.0
+    },
+    "RN24-12": {
+     "retenu": -5.3,
+     "favorable": -5.3,
+     "defavorable": -5.466,
+     "ecart_min": 0.0,
+     "ecart_max": 0.166
+    },
+    "RN24-13": {
+     "retenu": 0.0,
+     "favorable": 9.34,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-14": {
+     "retenu": 0.0,
+     "favorable": 4.59,
+     "defavorable": 0.0,
+     "ecart_min": 0.315,
+     "ecart_max": 1.24
+    },
+    "RN24-15": {
+     "retenu": 0.0,
+     "favorable": 3.7,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-16": {
+     "retenu": -0.1,
+     "favorable": -0.1,
+     "defavorable": -0.1,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-17": {
+     "retenu": 0.0,
+     "favorable": 5.8,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-18": {
+     "retenu": 0.0,
+     "favorable": 15.0,
+     "defavorable": 0.0,
+     "ecart_min": 3.0,
+     "ecart_max": 12.0
+    },
+    "RN24-19": {
+     "retenu": 0.0,
+     "favorable": 1.2,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-20": {
+     "retenu": 0.0,
+     "favorable": 7.5,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-21": {
+     "retenu": 3.0,
+     "favorable": 3.0,
+     "defavorable": 0.6,
+     "ecart_min": 9.2,
+     "ecart_max": 11.6
+    },
+    "RN24-22": {
+     "retenu": 1.1,
+     "favorable": 1.1,
+     "defavorable": 0.7,
+     "ecart_min": 0.2,
+     "ecart_max": 0.6
+    },
+    "RN24-23": {
+     "retenu": 0.0,
+     "favorable": 1.7,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-24": {
+     "retenu": 1.0,
+     "favorable": 1.0,
+     "defavorable": 1.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-25": {
+     "retenu": 3.9,
+     "favorable": 3.9,
+     "defavorable": 2.6,
+     "ecart_min": 2.0,
+     "ecart_max": 3.3
+    },
+    "RN24-26": {
+     "retenu": 0.9,
+     "favorable": 0.9,
+     "defavorable": 0.9,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-27": {
+     "retenu": 0.0,
+     "favorable": 1.1,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-28": {
+     "retenu": 0.0,
+     "favorable": 2.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-29": {
+     "retenu": 1.0,
+     "favorable": 1.0,
+     "defavorable": 1.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-30": {
+     "retenu": 1.92,
+     "favorable": 1.92,
+     "defavorable": 1.92,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-31": {
+     "retenu": -1.5,
+     "favorable": -1.5,
+     "defavorable": -1.5,
+     "ecart_min": 0.0,
+     "ecart_max": 0.0
+    },
+    "RN24-32": {
+     "retenu": 0.0,
+     "favorable": 0.15,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-33": {
+     "retenu": 0.0,
+     "favorable": 3.04,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-34": {
+     "retenu": 0.0,
+     "favorable": 0.1,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-35": {
+     "retenu": 0.0,
+     "favorable": 0.3,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-36": {
+     "retenu": 0.0,
+     "favorable": 0.2,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-37": {
+     "retenu": 0.0,
+     "favorable": 0.1,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-38": {
+     "retenu": 0.2,
+     "favorable": 0.2,
+     "defavorable": 0.2,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-39": {
+     "retenu": 0.0,
+     "favorable": 0.1,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-40": {
+     "retenu": 0.3,
+     "favorable": 0.3,
+     "defavorable": 0.3,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-41": {
+     "retenu": 0.15,
+     "favorable": 0.15,
+     "defavorable": 0.15,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-42": {
+     "retenu": 0.0,
+     "favorable": 0.8,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-43": {
+     "retenu": 4.5,
+     "favorable": 4.5,
+     "defavorable": 2.0,
+     "ecart_min": 0.5,
+     "ecart_max": 3.0
+    },
+    "RN24-44": {
+     "retenu": 0.52,
+     "favorable": 0.52,
+     "defavorable": 0.52,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-45": {
+     "retenu": 0.0,
+     "favorable": 0.34,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-46": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-47": {
+     "retenu": -0.1,
+     "favorable": -0.1,
+     "defavorable": -0.1,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-48": {
+     "retenu": -3.5,
+     "favorable": -3.5,
+     "defavorable": -3.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN24-49": {
+     "retenu": -12.2,
+     "favorable": -12.2,
+     "defavorable": -17.0,
+     "ecart_min": 0.0,
+     "ecart_max": 4.8
+    },
+    "RN24-50": {
+     "retenu": -3.9,
+     "favorable": 0.0,
+     "defavorable": -3.9,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-01": {
+     "retenu": -1.0,
+     "favorable": -1.0,
+     "defavorable": -1.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-02": {
+     "retenu": -2.0,
+     "favorable": -2.0,
+     "defavorable": -3.7,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-03": {
+     "retenu": -3.5,
+     "favorable": -3.5,
+     "defavorable": -4.0,
+     "ecart_min": 2.3,
+     "ecart_max": 2.8
+    },
+    "RN25-04": {
+     "retenu": -1.0,
+     "favorable": -1.0,
+     "defavorable": -1.13,
+     "ecart_min": 0.5,
+     "ecart_max": 0.63
+    },
+    "RN25-05": {
+     "retenu": -0.6,
+     "favorable": -0.6,
+     "defavorable": -0.6,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-06": {
+     "retenu": -3.9,
+     "favorable": -3.9,
+     "defavorable": -8.3,
+     "ecart_min": 0.0,
+     "ecart_max": 4.4
+    },
+    "RN25-07": {
+     "retenu": 0.0,
+     "favorable": 2.9,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-08": {
+     "retenu": -0.87,
+     "favorable": -0.87,
+     "defavorable": -0.87,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-09": {
+     "retenu": 0.0,
+     "favorable": 0.33,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-10": {
+     "retenu": -0.2,
+     "favorable": 0.0,
+     "defavorable": -0.2,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-11": {
+     "retenu": -1.8,
+     "favorable": -1.8,
+     "defavorable": -1.8,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-12": {
+     "retenu": -0.42,
+     "favorable": -0.42,
+     "defavorable": -0.42,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-13": {
+     "retenu": -0.17,
+     "favorable": -0.17,
+     "defavorable": -0.19,
+     "ecart_min": 0.0,
+     "ecart_max": 0.0
+    },
+    "RN25-14": {
+     "retenu": -2.1,
+     "favorable": -2.1,
+     "defavorable": -2.1,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-15": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": -1.2,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-16": {
+     "retenu": -9.0,
+     "favorable": -9.0,
+     "defavorable": -9.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-17": {
+     "retenu": -3.0,
+     "favorable": -3.0,
+     "defavorable": -3.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-18": {
+     "retenu": -0.93,
+     "favorable": -0.93,
+     "defavorable": -1.26,
+     "ecart_min": 0.23,
+     "ecart_max": 0.56
+    },
+    "RN25-19": {
+     "retenu": -5.3,
+     "favorable": -5.3,
+     "defavorable": -5.3,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-20": {
+     "retenu": -1.416,
+     "favorable": -1.416,
+     "defavorable": -1.416,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-21": {
+     "retenu": 0.9,
+     "favorable": 0.9,
+     "defavorable": 0.9,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-22": {
+     "retenu": 0.0,
+     "favorable": 4.4,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-23": {
+     "retenu": 0.0,
+     "favorable": 0.83,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-24": {
+     "retenu": -15.0,
+     "favorable": -15.0,
+     "defavorable": -15.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-25": {
+     "retenu": 2.1,
+     "favorable": 2.1,
+     "defavorable": 2.1,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-26": {
+     "retenu": 0.0,
+     "favorable": 3.7,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-27": {
+     "retenu": 3.5,
+     "favorable": 3.5,
+     "defavorable": 2.0,
+     "ecart_min": 0.0,
+     "ecart_max": 1.5
+    },
+    "RN25-28": {
+     "retenu": 0.18,
+     "favorable": 0.18,
+     "defavorable": 0.18,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-29": {
+     "retenu": 0.65,
+     "favorable": 0.65,
+     "defavorable": 0.65,
+     "ecart_min": 0.0,
+     "ecart_max": 0.0
+    },
+    "RN25-30": {
+     "retenu": 1.6,
+     "favorable": 1.6,
+     "defavorable": 0.6,
+     "ecart_min": 0.0,
+     "ecart_max": 1.0
+    },
+    "RN25-31": {
+     "retenu": 1.0,
+     "favorable": 1.0,
+     "defavorable": 1.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-32": {
+     "retenu": 0.81,
+     "favorable": 0.81,
+     "defavorable": 0.81,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-33": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-34": {
+     "retenu": 0.0,
+     "favorable": 5.1,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-35": {
+     "retenu": 3.2,
+     "favorable": 3.2,
+     "defavorable": 3.2,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-36": {
+     "retenu": 0.27,
+     "favorable": 0.27,
+     "defavorable": 0.27,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-37": {
+     "retenu": 0.0,
+     "favorable": 10.1,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-38": {
+     "retenu": 0.54,
+     "favorable": 0.54,
+     "defavorable": 0.54,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-39": {
+     "retenu": 0.0,
+     "favorable": 8.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-40": {
+     "retenu": 0.0,
+     "favorable": 2.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-41": {
+     "retenu": 0.0,
+     "favorable": 1.26,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-42": {
+     "retenu": 0.1,
+     "favorable": 0.1,
+     "defavorable": 0.1,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-43": {
+     "retenu": -0.2,
+     "favorable": -0.2,
+     "defavorable": -0.2,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-44": {
+     "retenu": -3.5,
+     "favorable": -3.5,
+     "defavorable": -3.5,
+     "ecart_min": 0.0,
+     "ecart_max": 0.0
+    },
+    "RN25-45": {
+     "retenu": -0.95,
+     "favorable": -0.95,
+     "defavorable": -4.19,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-46": {
+     "retenu": -2.0,
+     "favorable": -2.0,
+     "defavorable": -2.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-47": {
+     "retenu": -1.4,
+     "favorable": -1.4,
+     "defavorable": -1.4,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-48": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-49": {
+     "retenu": 0.8,
+     "favorable": 0.8,
+     "defavorable": 0.8,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-50": {
+     "retenu": 1.4,
+     "favorable": 1.4,
+     "defavorable": 1.4,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN25-51": {
+     "retenu": 0.0,
+     "favorable": 2.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN26-01": {
+     "retenu": 0.0,
+     "favorable": 3.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN26-02": {
+     "retenu": 0.0,
+     "favorable": 0.42,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN26-03": {
+     "retenu": 0.0,
+     "favorable": 8.25,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN26-04": {
+     "retenu": 0.0,
+     "favorable": 9.51,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN26-05": {
+     "retenu": 0.41,
+     "favorable": 0.41,
+     "defavorable": 0.41,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN26-06": {
+     "retenu": 0.01,
+     "favorable": 0.01,
+     "defavorable": 0.01,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN26-07": {
+     "retenu": 0.0,
+     "favorable": 1.72,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN26-08": {
+     "retenu": 0.22,
+     "favorable": 0.22,
+     "defavorable": 0.22,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN26-09": {
+     "retenu": 0.0,
+     "favorable": 1.96,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN26-10": {
+     "retenu": 0.0,
+     "favorable": 0.89,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN26-11": {
+     "retenu": 0.0,
+     "favorable": 0.5,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN26-12": {
+     "retenu": 0.39,
+     "favorable": 0.39,
+     "defavorable": 0.39,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN26-13": {
+     "retenu": 0.25,
+     "favorable": 0.25,
+     "defavorable": 0.25,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN26-14": {
+     "retenu": 0.0,
+     "favorable": 3.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN26-15": {
+     "retenu": 0.0,
+     "favorable": 0.2,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN26-16": {
+     "retenu": 0.0,
+     "favorable": 3.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN26-17": {
+     "retenu": 0.85,
+     "favorable": 0.85,
+     "defavorable": 0.85,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN26-18": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN26-19": {
+     "retenu": 0.0,
+     "favorable": 0.5,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN26-20": {
+     "retenu": 1.18,
+     "favorable": 1.18,
+     "defavorable": 1.18,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN26-21": {
+     "retenu": 13.12,
+     "favorable": 13.12,
+     "defavorable": 13.12,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN26-22": {
+     "retenu": 0.0,
+     "favorable": 3.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "RN26-23": {
+     "retenu": 2.2,
+     "favorable": 2.2,
+     "defavorable": 2.132,
+     "ecart_min": 0.0,
+     "ecart_max": 0.068
+    },
+    "RN26-24": {
+     "retenu": 0.0,
+     "favorable": 3.6,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "LP-62": {
+     "retenu": -18.6,
+     "favorable": -18.6,
+     "defavorable": -18.6,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "LP-decote": {
+     "retenu": 2.7,
+     "favorable": 2.7,
+     "defavorable": 2.7,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "LP-160": {
+     "retenu": 5.8,
+     "favorable": 5.8,
+     "defavorable": 5.8,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "LP-capi": {
+     "retenu": -12.0,
+     "favorable": 0.0,
+     "defavorable": -12.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "LP-IS": {
+     "retenu": -6.2,
+     "favorable": 0.0,
+     "defavorable": -6.2,
+     "ecart_min": null,
+     "ecart_max": null
+    }
+   },
+   "il_dit_vrai": {
+    "lignes_confrontees": 22,
+    "lettre": "B",
+    "montant_confronte": 97.48,
+    "ecarts_min": 19.376,
+    "ecarts_milieu": 36.736,
+    "ecarts_max": 54.095,
+    "taux": 0.19877,
+    "taux_milieu": 0.37686,
+    "taux_max": 0.55493,
+    "lettre_milieu": "C",
+    "lettre_max": "D"
+   },
+   "solde_annonce": {
+    "solde_md": 105.27,
+    "annonces_chiffrees": 123,
+    "ecart_md": 189.06,
+    "postes": {
+     "économies et recettes non détaillées ou non créditées": 148.65,
+     "mesures juridiquement fragiles": 24.32,
+     "chiffres corrigés par un repère": 1.14,
+     "mesures que le candidat ne chiffre pas": 0.0,
+     "autres lectures de l'auteur": 14.95
+    }
+   },
+   "solde_strict": -111.09,
+   "variantes": [
+    {
+     "variante": "floues créditées au montant du candidat",
+     "solde": 35.15,
+     "lettre": "C",
+     "solde_avec_fragiles": 48.27,
+     "lettre_avec_fragiles": "B"
+    },
+    {
+     "variante": "totaux non détaillés crédités",
+     "solde": -80.19,
+     "lettre": "D",
+     "solde_avec_fragiles": -67.07,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
+     "solde": -111.09,
+     "lettre": "D",
+     "solde_avec_fragiles": -99.89,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "floues et totaux non détaillés crédités",
+     "solde": 38.75,
+     "lettre": "B",
+     "solde_avec_fragiles": 51.87,
+     "lettre_avec_fragiles": "B"
+    },
+    {
+     "variante": "écarts confrontés au milieu",
+     "solde": -93.76,
+     "lettre": "D",
+     "solde_avec_fragiles": -84.92,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "écarts confrontés au maximum",
+     "solde": -103.73,
+     "lettre": "D",
+     "solde_avec_fragiles": -99.18,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "chiffrages de l'auteur à l'autre bout",
+     "solde": -83.79,
+     "lettre": "D",
+     "solde_avec_fragiles": -70.67,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "Retraites au repère de la mesure voisine (Institut Montaigne, 31,5)",
+     "solde": -96.69,
+     "lettre": "D",
+     "solde_avec_fragiles": -83.57,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "TVA prélevée à la source créditée 15 (fraude totale à la TVA, Cour des comptes, 2019)",
+     "solde": -68.79,
+     "lettre": "D",
+     "solde_avec_fragiles": -55.67,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "TVA prélevée à la source créditée 10 (DGFiP, 2024)",
+     "solde": -73.79,
+     "lettre": "D",
+     "solde_avec_fragiles": -60.67,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "retour de la TICPE au niveau de 2017 ponctuel, comme le tableau du RN (0)",
+     "solde": -79.89,
+     "lettre": "D",
+     "solde_avec_fragiles": -66.77,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "200 000 postes ajoutés aux lignes du dossier (double compte probable, 11,94)",
+     "solde": -71.85,
+     "lettre": "D",
+     "solde_avec_fragiles": -58.73,
+     "lettre_avec_fragiles": "D"
+    }
+   ]
+  },
+  "melenchon": {
+   "solde_2032": -195.86,
+   "solde_2032_points": -6.49,
+   "solde_avec_fragiles": -180.86,
+   "solde_avec_fragiles_points": -5.99,
+   "ca_tient": "D",
+   "ca_tient_avec_fragiles": "D",
+   "lignes": {
+    "R-isf": {
+     "retenu": 10.0,
+     "favorable": 10.0,
+     "defavorable": 3.5,
+     "ecart_min": 0.0,
+     "ecart_max": 6.5
+    },
+    "R-flat": {
+     "retenu": 9.0,
+     "favorable": 9.0,
+     "defavorable": 3.2,
+     "ecart_min": 0.0,
+     "ecart_max": 5.8
+    },
+    "R-zucman": {
+     "retenu": 15.0,
+     "favorable": 15.0,
+     "defavorable": 15.0,
+     "ecart_min": 0.0,
+     "ecart_max": 0.0
+    },
+    "R-succ": {
+     "retenu": 19.0,
+     "favorable": 19.0,
+     "defavorable": 9.0,
+     "ecart_min": 1.0,
+     "ecart_max": 11.0
+    },
+    "R-ttf": {
+     "retenu": 5.0,
+     "favorable": 5.0,
+     "defavorable": 5.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "D-indice": {
+     "retenu": -20.0,
+     "favorable": -20.0,
+     "defavorable": -24.0,
+     "ecart_min": 3.0,
+     "ecart_max": 7.0
+    },
+    "D-autonomie": {
+     "retenu": -12.3,
+     "favorable": -12.3,
+     "defavorable": -12.3,
+     "ecart_min": 2.8,
+     "ecart_max": 2.8
+    },
+    "D-retraites": {
+     "retenu": -9.0,
+     "favorable": -9.0,
+     "defavorable": -14.1,
+     "ecart_min": 0.0,
+     "ecart_max": 5.1
+    },
+    "D-ens": {
+     "retenu": -0.597,
+     "favorable": -0.597,
+     "defavorable": -0.597,
+     "ecart_min": 0.097,
+     "ecart_max": 0.097
+    },
+    "D-univ": {
+     "retenu": -3.5,
+     "favorable": -3.5,
+     "defavorable": -3.5,
+     "ecart_min": 0.0,
+     "ecart_max": 0.0
+    },
+    "R-niches": {
+     "retenu": 22.0,
+     "favorable": 22.0,
+     "defavorable": 22.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "R-gafam": {
+     "retenu": 3.524,
+     "favorable": 3.524,
+     "defavorable": 3.14,
+     "ecart_min": 0.376,
+     "ecart_max": 0.76
+    },
+    "R-cvae": {
+     "retenu": 0.0,
+     "favorable": 3.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "R-is": {
+     "retenu": 0.0,
+     "favorable": 3.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "R-multi": {
+     "retenu": 0.0,
+     "favorable": 5.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "R-superprofits": {
+     "retenu": 0.0,
+     "favorable": 5.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "R-rachats": {
+     "retenu": 0.0,
+     "favorable": 2.5,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "R-crypto": {
+     "retenu": 0.0,
+     "favorable": 1.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "R-fraude": {
+     "retenu": 0.0,
+     "favorable": 2.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "D-prest": {
+     "retenu": -40.0,
+     "favorable": -40.0,
+     "defavorable": -40.0,
+     "ecart_min": 32.0,
+     "ecart_max": 32.0
+    },
+    "D-cantine": {
+     "retenu": -3.86,
+     "favorable": -3.86,
+     "defavorable": -4.65,
+     "ecart_min": 0.26,
+     "ecart_max": 1.05
+    },
+    "D-chomage": {
+     "retenu": -6.46,
+     "favorable": -6.46,
+     "defavorable": -6.76,
+     "ecart_min": 3.46,
+     "ecart_max": 3.76
+    },
+    "D-urgence": {
+     "retenu": -3.0,
+     "favorable": -3.0,
+     "defavorable": -3.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "D-hopital": {
+     "retenu": -3.0,
+     "favorable": -3.0,
+     "defavorable": -3.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "D-vss": {
+     "retenu": -2.6,
+     "favorable": -2.6,
+     "defavorable": -2.6,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "D-enfants": {
+     "retenu": -2.0,
+     "favorable": -2.0,
+     "defavorable": -2.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "D-indexation": {
+     "retenu": -7.0,
+     "favorable": -7.0,
+     "defavorable": -7.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "D-climat": {
+     "retenu": -6.7,
+     "favorable": -6.7,
+     "defavorable": -6.7,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-SMIC à 1 700": {
+     "retenu": -15.03,
+     "favorable": -15.03,
+     "defavorable": -20.05,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-Retraite à 6": {
+     "retenu": -40.8,
+     "favorable": -40.8,
+     "defavorable": -58.8,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-« 100 % Sécu": {
+     "retenu": -18.8,
+     "favorable": -18.8,
+     "defavorable": -22.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "M-ajust": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "M-renov": {
+     "retenu": -21.03,
+     "favorable": -21.03,
+     "defavorable": -23.44,
+     "ecart_min": 15.33,
+     "ecart_max": 17.74
+    },
+    "M-chauffage": {
+     "retenu": -2.038,
+     "favorable": -2.038,
+     "defavorable": -2.038,
+     "ecart_min": 1.038,
+     "ecart_max": 1.038
+    },
+    "M-location": {
+     "retenu": -0.3,
+     "favorable": -0.3,
+     "defavorable": -0.49,
+     "ecart_min": 0.0,
+     "ecart_max": 0.19
+    },
+    "M-exo2smic": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "M-indexation": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": -27.19,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "M-garantie": {
+     "retenu": null,
+     "favorable": null,
+     "defavorable": null,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "M-franchises": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "M-carence": {
+     "retenu": -1.149,
+     "favorable": -1.149,
+     "defavorable": -1.17,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "D-classes": {
+     "retenu": -4.069,
+     "favorable": -4.069,
+     "defavorable": -4.069,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "D-gratuite": {
+     "retenu": -7.94,
+     "favorable": -7.94,
+     "defavorable": -9.65,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "D-creches": {
+     "retenu": -6.51,
+     "favorable": -6.51,
+     "defavorable": -13.225,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "M-creches-privees": {
+     "retenu": 0.52,
+     "favorable": 0.52,
+     "defavorable": 0.52,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "M-r80-aah": {
+     "retenu": -11.044,
+     "favorable": -11.044,
+     "defavorable": -11.044,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "M-r80-conge": {
+     "retenu": -5.922,
+     "favorable": -5.922,
+     "defavorable": -5.922,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "M-r80-af14": {
+     "retenu": -1.2,
+     "favorable": -1.2,
+     "defavorable": -1.2,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "M-r80-aesh": {
+     "retenu": -4.0,
+     "favorable": -4.0,
+     "defavorable": -4.4,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "M-r80-cvec": {
+     "retenu": -0.17,
+     "favorable": -0.17,
+     "defavorable": -0.179,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "M-r80-pjj": {
+     "retenu": -0.597,
+     "favorable": -0.597,
+     "defavorable": -0.597,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "M-r80-juges": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": -0.028,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "M-r80-psy": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": -0.149,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "M-mer": {
+     "retenu": -0.15,
+     "favorable": -0.15,
+     "defavorable": -0.15,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "M-culture": {
+     "retenu": -3.14,
+     "favorable": -3.14,
+     "defavorable": -10.68,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "M-racisme": {
+     "retenu": -1.0,
+     "favorable": -1.0,
+     "defavorable": -1.0,
+     "ecart_min": null,
+     "ecart_max": null
+    }
+   },
+   "il_dit_vrai": {
+    "lignes_confrontees": 16,
+    "lettre": "C",
+    "montant_confronte": 119.0,
+    "ecarts_min": 59.361,
+    "ecarts_milieu": 77.098,
+    "ecarts_max": 94.835,
+    "taux": 0.49883,
+    "taux_milieu": 0.64788,
+    "taux_max": 0.79693,
+    "lettre_milieu": "D",
+    "lettre_max": "D"
+   },
+   "solde_annonce": {
+    "solde_md": 19.85,
+    "annonces_chiffrees": 33,
+    "ecart_md": 215.71,
+    "postes": {
+     "économies et recettes non détaillées ou non créditées": 21.5,
+     "mesures juridiquement fragiles": 15.0,
+     "chiffres corrigés par un repère": 59.36,
+     "mesures que le candidat ne chiffre pas": 119.85,
+     "autres lectures de l'auteur": 0.0
+    }
+   },
+   "solde_strict": -222.86,
+   "variantes": [
+    {
+     "variante": "floues créditées au montant du candidat",
+     "solde": -174.36,
+     "lettre": "D",
+     "solde_avec_fragiles": -159.36,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "totaux non détaillés crédités",
+     "solde": -195.86,
+     "lettre": "D",
+     "solde_avec_fragiles": -180.86,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
+     "solde": -222.86,
+     "lettre": "D",
+     "solde_avec_fragiles": -207.86,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "floues et totaux non détaillés crédités",
+     "solde": -174.36,
+     "lettre": "D",
+     "solde_avec_fragiles": -159.36,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "écarts confrontés au milieu",
+     "solde": -213.6,
+     "lettre": "D",
+     "solde_avec_fragiles": -198.6,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "écarts confrontés au maximum",
+     "solde": -231.34,
+     "lettre": "D",
+     "solde_avec_fragiles": -216.34,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "chiffrages de l'auteur à l'autre bout",
+     "solde": -266.34,
+     "lettre": "D",
+     "solde_avec_fragiles": -251.34,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "Taxe Zucman comptée sans être classée fragile",
+     "solde": -180.86,
+     "lettre": "D",
+     "solde_avec_fragiles": -180.86,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "Point d'indice gelé jusqu'en 2032 en l'absence de mesure (27,2)",
+     "solde": -223.05,
+     "lettre": "D",
+     "solde_avec_fragiles": -208.05,
+     "lettre_avec_fragiles": "D"
+    }
+   ]
+  },
+  "glucksmann": {
+   "solde_2032": -89.77,
+   "solde_2032_points": -2.97,
+   "solde_avec_fragiles": -69.77,
+   "solde_avec_fragiles_points": -2.31,
+   "ca_tient": "D",
+   "ca_tient_avec_fragiles": "D",
+   "lignes": {
+    "G-invest": {
+     "retenu": -40.0,
+     "favorable": -40.0,
+     "defavorable": -40.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "G-cepic": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": 0.0,
+     "ecart_max": 0.0
+    },
+    "G-succ": {
+     "retenu": 0.0,
+     "favorable": 15.0,
+     "defavorable": 0.0,
+     "ecart_min": 0.0,
+     "ecart_max": 6.0
+    },
+    "G-secu": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": -1.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "G-SMIC": {
+     "retenu": -10.08,
+     "favorable": -10.08,
+     "defavorable": -12.41,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "G-cheque": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": -5.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "G-zucman": {
+     "retenu": 20.0,
+     "favorable": 20.0,
+     "defavorable": 18.26,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "G-leasing": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": -1.9,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "G-62": {
+     "retenu": -8.2,
+     "favorable": -8.2,
+     "defavorable": -14.1,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "G-ens": {
+     "retenu": -6.0,
+     "favorable": -6.0,
+     "defavorable": -6.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "G-service": {
+     "retenu": -3.5,
+     "favorable": -3.5,
+     "defavorable": -5.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "G-CSG": {
+     "retenu": -21.99,
+     "favorable": -21.99,
+     "defavorable": -23.76,
+     "ecart_min": null,
+     "ecart_max": null
+    }
+   },
+   "il_dit_vrai": {
+    "lignes_confrontees": 2,
+    "lettre": null,
+    "montant_confronte": null,
+    "ecarts_min": null,
+    "ecarts_milieu": null,
+    "ecarts_max": null,
+    "taux": null,
+    "taux_milieu": null,
+    "taux_max": null,
+    "lettre_milieu": null,
+    "lettre_max": null
+   },
+   "solde_annonce": {
+    "solde_md": -46.0,
+    "annonces_chiffrees": 5,
+    "ecart_md": 43.77,
+    "postes": {
+     "économies et recettes non détaillées ou non créditées": 0.0,
+     "mesures juridiquement fragiles": 0.0,
+     "chiffres corrigés par un repère": 0.0,
+     "mesures que le candidat ne chiffre pas": 43.77,
+     "autres lectures de l'auteur": 0.0
+    }
+   },
+   "solde_strict": -89.77,
+   "variantes": [
+    {
+     "variante": "floues créditées au montant du candidat",
+     "solde": -74.77,
+     "lettre": "D",
+     "solde_avec_fragiles": -54.77,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "totaux non détaillés crédités",
+     "solde": -89.77,
+     "lettre": "D",
+     "solde_avec_fragiles": -69.77,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
+     "solde": -89.77,
+     "lettre": "D",
+     "solde_avec_fragiles": -69.77,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "floues et totaux non détaillés crédités",
+     "solde": -74.77,
+     "lettre": "D",
+     "solde_avec_fragiles": -54.77,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "écarts confrontés au milieu",
+     "solde": -89.77,
+     "lettre": "D",
+     "solde_avec_fragiles": -69.77,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "écarts confrontés au maximum",
+     "solde": -89.77,
+     "lettre": "D",
+     "solde_avec_fragiles": -69.77,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "chiffrages de l'auteur à l'autre bout",
+     "solde": -108.17,
+     "lettre": "D",
+     "solde_avec_fragiles": -89.91,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "Contribution de 50 étalée sur cinq ans (+10)",
+     "solde": -89.77,
+     "lettre": "D",
+     "solde_avec_fragiles": -59.77,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "Chèque énergie annuel (-5)",
+     "solde": -94.77,
+     "lettre": "D",
+     "solde_avec_fragiles": -74.77,
+     "lettre_avec_fragiles": "D"
+    }
+   ]
+  },
+  "philippe": {
+   "solde_2032": -25.91,
+   "solde_2032_points": -0.86,
+   "solde_avec_fragiles": -25.91,
+   "solde_avec_fragiles_points": -0.86,
+   "ca_tient": "D",
+   "ca_tient_avec_fragiles": "D",
+   "lignes": {
+    "A1": {
+     "retenu": 13.7,
+     "favorable": 13.7,
+     "defavorable": 10.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "P-postes": {
+     "retenu": 14.925,
+     "favorable": 14.925,
+     "defavorable": 14.925,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "A2": {
+     "retenu": -45.98,
+     "favorable": -45.98,
+     "defavorable": -45.98,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "A3": {
+     "retenu": 0.0,
+     "favorable": 50.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "A4": {
+     "retenu": -0.685,
+     "favorable": -0.685,
+     "defavorable": -2.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "A5": {
+     "retenu": -6.67,
+     "favorable": -6.67,
+     "defavorable": -7.3,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "P-hs": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": -4.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "P-croiss": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "P-total": {
+     "retenu": 0.0,
+     "favorable": 78.212,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "P-PER": {
+     "retenu": -0.375,
+     "favorable": -0.375,
+     "defavorable": -0.414,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "P-carence": {
+     "retenu": 0.289,
+     "favorable": 0.289,
+     "defavorable": 0.112,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "P-reserve": {
+     "retenu": -0.771,
+     "favorable": -0.771,
+     "defavorable": -1.212,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "P-service": {
+     "retenu": -3.5,
+     "favorable": -3.5,
+     "defavorable": -5.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "P-prisons": {
+     "retenu": -1.416,
+     "favorable": -1.416,
+     "defavorable": -1.416,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "P-planchers": {
+     "retenu": -0.189,
+     "favorable": -0.189,
+     "defavorable": -0.189,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "P-chomage": {
+     "retenu": 5.663,
+     "favorable": 5.663,
+     "defavorable": 5.596,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "P-rls": {
+     "retenu": -0.9,
+     "favorable": -0.9,
+     "defavorable": -1.3,
+     "ecart_min": null,
+     "ecart_max": null
+    }
+   },
+   "il_dit_vrai": {
+    "lignes_confrontees": 0,
+    "lettre": null,
+    "montant_confronte": null,
+    "ecarts_min": null,
+    "ecarts_milieu": null,
+    "ecarts_max": null,
+    "taux": null,
+    "taux_milieu": null,
+    "taux_max": null,
+    "lettre_milieu": null,
+    "lettre_max": null
+   },
+   "solde_annonce": {
+    "solde_md": 148.0,
+    "annonces_chiffrees": 5,
+    "ecart_md": 173.91,
+    "postes": {
+     "économies et recettes non détaillées ou non créditées": 170.0,
+     "mesures juridiquement fragiles": 0.0,
+     "chiffres corrigés par un repère": 12.28,
+     "mesures que le candidat ne chiffre pas": -7.06,
+     "autres lectures de l'auteur": -1.32
+    }
+   },
+   "solde_strict": -25.91,
+   "variantes": [
+    {
+     "variante": "floues créditées au montant du candidat",
+     "solde": -25.91,
+     "lettre": "D",
+     "solde_avec_fragiles": -25.91,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "totaux non détaillés crédités",
+     "solde": 102.3,
+     "lettre": "A",
+     "solde_avec_fragiles": 102.3,
+     "lettre_avec_fragiles": "A"
+    },
+    {
+     "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
+     "solde": -25.91,
+     "lettre": "D",
+     "solde_avec_fragiles": -25.91,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "floues et totaux non détaillés crédités",
+     "solde": 102.3,
+     "lettre": "A",
+     "solde_avec_fragiles": 102.3,
+     "lettre_avec_fragiles": "A"
+    },
+    {
+     "variante": "écarts confrontés au milieu",
+     "solde": -25.91,
+     "lettre": "D",
+     "solde_avec_fragiles": -25.91,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "écarts confrontés au maximum",
+     "solde": -25.91,
+     "lettre": "D",
+     "solde_avec_fragiles": -25.91,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "chiffrages de l'auteur à l'autre bout",
+     "solde": -29.16,
+     "lettre": "D",
+     "solde_avec_fragiles": -29.16,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "Retraites à 30 Md€ (année pleine, après 2032)",
+     "solde": -9.61,
+     "lettre": "D",
+     "solde_avec_fragiles": -9.61,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "150 Md€ lus comme un cumul sur cinq ans : rien ne reste hors croissance, retraites et postes (0)",
+     "solde": -25.91,
+     "lettre": "D",
+     "solde_avec_fragiles": -25.91,
+     "lettre_avec_fragiles": "D"
+    }
+   ]
+  },
+  "attal": {
+   "solde_2032": -60.94,
+   "solde_2032_points": -2.02,
+   "solde_avec_fragiles": -60.94,
+   "solde_avec_fragiles_points": -2.02,
+   "ca_tient": "D",
+   "ca_tient_avec_fragiles": "D",
+   "lignes": {
+    "A-postes": {
+     "retenu": 0.75,
+     "favorable": 1.2,
+     "defavorable": 0.75,
+     "ecart_min": 0.0,
+     "ecart_max": 0.0
+    },
+    "A-chomage": {
+     "retenu": 4.0,
+     "favorable": 4.0,
+     "defavorable": 3.6,
+     "ecart_min": 0.0,
+     "ecart_max": 1.4
+    },
+    "A-total": {
+     "retenu": 0.0,
+     "favorable": 53.75,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "A-brut": {
+     "retenu": -65.83,
+     "favorable": -65.83,
+     "defavorable": -68.72,
+     "ecart_min": 25.83,
+     "ecart_max": 28.72
+    },
+    "A-ia": {
+     "retenu": -10.0,
+     "favorable": -10.0,
+     "defavorable": -10.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "A-gel": {
+     "retenu": 7.1,
+     "favorable": 7.1,
+     "defavorable": 7.1,
+     "ecart_min": 0.9,
+     "ecart_max": 0.9
+    },
+    "A-magistrats": {
+     "retenu": -0.179,
+     "favorable": -0.179,
+     "defavorable": -0.179,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "A-naissance": {
+     "retenu": -0.66,
+     "favorable": -0.66,
+     "defavorable": -0.66,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "A-classes": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "A-profs": {
+     "retenu": -2.5,
+     "favorable": -2.5,
+     "defavorable": -2.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "A-eau": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "A-geo": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "A-etat": {
+     "retenu": 10.0,
+     "favorable": 10.0,
+     "defavorable": 10.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "A-pensions": {
+     "retenu": -0.12,
+     "favorable": -0.12,
+     "defavorable": -0.12,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "A-civique": {
+     "retenu": -3.5,
+     "favorable": -3.5,
+     "defavorable": -5.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "A-cvae": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    }
+   },
+   "il_dit_vrai": {
+    "lignes_confrontees": 4,
+    "lettre": "C",
+    "montant_confronte": 53.75,
+    "ecarts_min": 26.73,
+    "ecarts_milieu": 28.875,
+    "ecarts_max": 31.02,
+    "taux": 0.4973,
+    "taux_milieu": 0.53721,
+    "taux_max": 0.57712,
+    "lettre_milieu": "D",
+    "lettre_max": "D"
+   },
+   "solde_annonce": {
+    "solde_md": 23.34,
+    "annonces_chiffrees": 9,
+    "ecart_md": 84.28,
+    "postes": {
+     "économies et recettes non détaillées ou non créditées": 53.75,
+     "mesures juridiquement fragiles": 0.0,
+     "chiffres corrigés par un repère": 26.73,
+     "mesures que le candidat ne chiffre pas": 3.8,
+     "autres lectures de l'auteur": 0.0
+    }
+   },
+   "solde_strict": -70.94,
+   "variantes": [
+    {
+     "variante": "floues créditées au montant du candidat",
+     "solde": -7.19,
+     "lettre": "D",
+     "solde_avec_fragiles": -7.19,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "totaux non détaillés crédités",
+     "solde": -60.94,
+     "lettre": "D",
+     "solde_avec_fragiles": -60.94,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
+     "solde": -70.94,
+     "lettre": "D",
+     "solde_avec_fragiles": -70.94,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "floues et totaux non détaillés crédités",
+     "solde": -7.19,
+     "lettre": "D",
+     "solde_avec_fragiles": -7.19,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "écarts confrontés au milieu",
+     "solde": -62.58,
+     "lettre": "D",
+     "solde_avec_fragiles": -62.58,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "écarts confrontés au maximum",
+     "solde": -64.23,
+     "lettre": "D",
+     "solde_avec_fragiles": -64.23,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "chiffrages de l'auteur à l'autre bout",
+     "solde": -62.44,
+     "lettre": "D",
+     "solde_avec_fragiles": -62.44,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "Les trois étages du tableau lus comme des niveaux annuels et crédités en entier (150 Md€)",
+     "solde": 67.21,
+     "lettre": "B",
+     "solde_avec_fragiles": 67.21,
+     "lettre_avec_fragiles": "B"
+    },
+    {
+     "variante": "CSG supprimée seulement pour les salaires inférieurs à 3 000 € bruts (autre lecture du texte)",
+     "solde": -25.8,
+     "lettre": "D",
+     "solde_avec_fragiles": -25.8,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "Troisième étage du tableau lu avec une montée en charge régulière (dernière année : 40 % du cumul)",
+     "solde": -59.49,
+     "lettre": "D",
+     "solde_avec_fragiles": -59.49,
+     "lettre_avec_fragiles": "D"
+    }
+   ]
+  },
+  "retailleau": {
+   "solde_2032": 41.34,
+   "solde_2032_points": 1.37,
+   "solde_avec_fragiles": 44.94,
+   "solde_avec_fragiles_points": 1.49,
+   "ca_tient": "B",
+   "ca_tient_avec_fragiles": "B",
+   "lignes": {
+    "F3-1": {
+     "retenu": 23.88,
+     "favorable": 23.88,
+     "defavorable": 23.88,
+     "ecart_min": 1.12,
+     "ecart_max": 1.12
+    },
+    "F3-3a": {
+     "retenu": 3.0,
+     "favorable": 3.0,
+     "defavorable": 2.0,
+     "ecart_min": 1.0,
+     "ecart_max": 2.0
+    },
+    "F7": {
+     "retenu": 2.0,
+     "favorable": 2.0,
+     "defavorable": 2.0,
+     "ecart_min": 2.0,
+     "ecart_max": 2.0
+    },
+    "F10-2": {
+     "retenu": 0.64,
+     "favorable": 0.64,
+     "defavorable": 0.64,
+     "ecart_min": 0.96,
+     "ecart_max": 0.96
+    },
+    "F8-1": {
+     "retenu": 4.5,
+     "favorable": 4.5,
+     "defavorable": 3.6,
+     "ecart_min": 0.0,
+     "ecart_max": 0.9
+    },
+    "F8-3": {
+     "retenu": 0.6,
+     "favorable": 0.6,
+     "defavorable": 0.25,
+     "ecart_min": 0.0,
+     "ecart_max": 0.35
+    },
+    "F6-5": {
+     "retenu": 2.06,
+     "favorable": 2.06,
+     "defavorable": 1.03,
+     "ecart_min": 2.24,
+     "ecart_max": 3.27
+    },
+    "F8-4": {
+     "retenu": 0.0,
+     "favorable": 3.75,
+     "defavorable": 0.0,
+     "ecart_min": 0.25,
+     "ecart_max": 0.25
+    },
+    "F14-C3S": {
+     "retenu": -5.3,
+     "favorable": -5.3,
+     "defavorable": -5.466,
+     "ecart_min": 0.0,
+     "ecart_max": 0.166
+    },
+    "F14-CVAE": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": -4.3,
+     "ecart_min": 0.0,
+     "ecart_max": 0.0
+    },
+    "F3-2": {
+     "retenu": 0.0,
+     "favorable": 5.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "F3-3b": {
+     "retenu": 3.5,
+     "favorable": 3.5,
+     "defavorable": 3.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "F3-4": {
+     "retenu": 0.0,
+     "favorable": 11.5,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "F3-5": {
+     "retenu": 4.0,
+     "favorable": 4.0,
+     "defavorable": 4.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "F3-6": {
+     "retenu": 0.289,
+     "favorable": 0.289,
+     "defavorable": 0.112,
+     "ecart_min": 2.644,
+     "ecart_max": 2.856
+    },
+    "F4": {
+     "retenu": 24.1,
+     "favorable": 24.1,
+     "defavorable": 22.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "F4-autres": {
+     "retenu": 0.0,
+     "favorable": 4.9,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "F5-1": {
+     "retenu": 2.7,
+     "favorable": 2.7,
+     "defavorable": 2.7,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "F5-2": {
+     "retenu": 0.0,
+     "favorable": 1.6,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "F5-3": {
+     "retenu": 0.0,
+     "favorable": 0.7,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "F5-4": {
+     "retenu": 2.072,
+     "favorable": 2.072,
+     "defavorable": 2.072,
+     "ecart_min": 0.928,
+     "ecart_max": 0.928
+    },
+    "F6-1": {
+     "retenu": 9.0,
+     "favorable": 12.0,
+     "defavorable": 9.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "F6-6": {
+     "retenu": 3.0,
+     "favorable": 3.0,
+     "defavorable": 3.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "F6-7": {
+     "retenu": 0.0,
+     "favorable": 2.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "F8-2": {
+     "retenu": 10.0,
+     "favorable": 10.0,
+     "defavorable": 10.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "F8-1b": {
+     "retenu": 7.5,
+     "favorable": 7.5,
+     "defavorable": 7.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "F8-1c": {
+     "retenu": 1.5,
+     "favorable": 1.5,
+     "defavorable": 1.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "F8-5": {
+     "retenu": 2.0,
+     "favorable": 2.0,
+     "defavorable": 2.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "F9": {
+     "retenu": 5.0,
+     "favorable": 5.6,
+     "defavorable": 5.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "F10-1": {
+     "retenu": 0.0,
+     "favorable": 2.4,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "F11": {
+     "retenu": 0.0,
+     "favorable": 4.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "F12": {
+     "retenu": 0.0,
+     "favorable": 10.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "F8-arr": {
+     "retenu": -0.1,
+     "favorable": -0.1,
+     "defavorable": -0.1,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "F6-2": {
+     "retenu": 0.0,
+     "favorable": 7.5,
+     "defavorable": 7.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "F6-3": {
+     "retenu": 0.0,
+     "favorable": 7.2,
+     "defavorable": 7.2,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "F6-4": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "F9-sejour": {
+     "retenu": 2.7,
+     "favorable": 2.7,
+     "defavorable": 1.6,
+     "ecart_min": 0.9,
+     "ecart_max": 2.0
+    },
+    "F9-asile": {
+     "retenu": 0.9,
+     "favorable": 0.9,
+     "defavorable": 0.9,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "R-rendus": {
+     "retenu": -41.4,
+     "favorable": -41.4,
+     "defavorable": -41.4,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "R-seuil0": {
+     "retenu": -4.3,
+     "favorable": 0.0,
+     "defavorable": -4.3,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "R-CEE": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "R-RF": {
+     "retenu": -10.498,
+     "favorable": -10.498,
+     "defavorable": -15.312,
+     "ecart_min": 10.498,
+     "ecart_max": 15.312
+    },
+    "R-hors": {
+     "retenu": -4.56,
+     "favorable": -4.56,
+     "defavorable": -4.56,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "R-9000": {
+     "retenu": -2.38,
+     "favorable": -2.38,
+     "defavorable": -4.1,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "R-profs": {
+     "retenu": -1.46,
+     "favorable": -1.46,
+     "defavorable": -3.23,
+     "ecart_min": null,
+     "ecart_max": null
+    }
+   },
+   "il_dit_vrai": {
+    "lignes_confrontees": 14,
+    "lettre": "C",
+    "montant_confronte": 67.2,
+    "ecarts_min": 22.54,
+    "ecarts_milieu": 27.326,
+    "ecarts_max": 32.112,
+    "taux": 0.33542,
+    "taux_milieu": 0.40664,
+    "taux_max": 0.47786,
+    "lettre_milieu": "C",
+    "lettre_max": "C"
+   },
+   "solde_annonce": {
+    "solde_md": 141.54,
+    "annonces_chiffrees": 41,
+    "ecart_md": 100.2,
+    "postes": {
+     "économies et recettes non détaillées ou non créditées": 65.1,
+     "mesures juridiquement fragiles": 4.5,
+     "chiffres corrigés par un repère": 17.76,
+     "mesures que le candidat ne chiffre pas": 3.84,
+     "autres lectures de l'auteur": 9.0
+    }
+   },
+   "solde_strict": -25.96,
+   "variantes": [
+    {
+     "variante": "floues créditées au montant du candidat",
+     "solde": 98.14,
+     "lettre": "A",
+     "solde_avec_fragiles": 101.74,
+     "lettre_avec_fragiles": "A"
+    },
+    {
+     "variante": "totaux non détaillés crédités",
+     "solde": 41.34,
+     "lettre": "B",
+     "solde_avec_fragiles": 44.94,
+     "lettre_avec_fragiles": "B"
+    },
+    {
+     "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
+     "solde": -25.96,
+     "lettre": "D",
+     "solde_avec_fragiles": -22.36,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "floues et totaux non détaillés crédités",
+     "solde": 98.14,
+     "lettre": "A",
+     "solde_avec_fragiles": 101.74,
+     "lettre_avec_fragiles": "A"
+    },
+    {
+     "variante": "écarts confrontés au milieu",
+     "solde": 34.97,
+     "lettre": "C",
+     "solde_avec_fragiles": 38.02,
+     "lettre_avec_fragiles": "B"
+    },
+    {
+     "variante": "écarts confrontés au maximum",
+     "solde": 28.61,
+     "lettre": "C",
+     "solde_avec_fragiles": 31.11,
+     "lettre_avec_fragiles": "C"
+    },
+    {
+     "variante": "chiffrages de l'auteur à l'autre bout",
+     "solde": 37.85,
+     "lettre": "B",
+     "solde_avec_fragiles": 41.45,
+     "lettre_avec_fragiles": "B"
+    },
+    {
+     "variante": "Âge de départ à 12 (livret)",
+     "solde": 44.34,
+     "lettre": "B",
+     "solde_avec_fragiles": 47.94,
+     "lettre_avec_fragiles": "B"
+    },
+    {
+     "variante": "CVAE au coût annoncé (4,3)",
+     "solde": 37.04,
+     "lettre": "B",
+     "solde_avec_fragiles": 40.64,
+     "lettre_avec_fragiles": "B"
+    },
+    {
+     "variante": "Seuil zéro cotisation autofinancé (0)",
+     "solde": 45.64,
+     "lettre": "B",
+     "solde_avec_fragiles": 49.24,
+     "lettre_avec_fragiles": "B"
+    },
+    {
+     "variante": "9 000 € par logement non comptés (fiche)",
+     "solde": 43.72,
+     "lettre": "B",
+     "solde_avec_fragiles": 47.32,
+     "lettre_avec_fragiles": "B"
+    },
+    {
+     "variante": "Retour mécanique d'impôt sur les sociétés crédité (3,75)",
+     "solde": 45.09,
+     "lettre": "B",
+     "solde_avec_fragiles": 48.69,
+     "lettre_avec_fragiles": "B"
+    }
+   ]
+  },
+  "lisnard": {
+   "solde_2032": -245.62,
+   "solde_2032_points": -8.13,
+   "solde_avec_fragiles": -242.92,
+   "solde_avec_fragiles_points": -8.04,
+   "ca_tient": "D",
+   "ca_tient_avec_fragiles": "D",
+   "lignes": {
+    "A6": {
+     "retenu": 2.7,
+     "favorable": 2.7,
+     "defavorable": 1.6,
+     "ecart_min": 5.3,
+     "ecart_max": 6.4
+    },
+    "A1": {
+     "retenu": 0.0,
+     "favorable": 168.12,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "A7": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": 0.0,
+     "ecart_max": 0.0
+    },
+    "A3": {
+     "retenu": -120.0,
+     "favorable": -120.0,
+     "defavorable": -120.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "A4": {
+     "retenu": -40.0,
+     "favorable": -40.0,
+     "defavorable": -40.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "A5": {
+     "retenu": -40.0,
+     "favorable": 0.0,
+     "defavorable": -40.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "L-ens": {
+     "retenu": 0.0,
+     "favorable": -6.67,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "L-transm": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": -7.9,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "L-IS": {
+     "retenu": -6.6,
+     "favorable": -6.6,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "L-prisons": {
+     "retenu": -0.944,
+     "favorable": -0.944,
+     "defavorable": -0.944,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "L-procureurs": {
+     "retenu": -0.133,
+     "favorable": -0.133,
+     "defavorable": -0.133,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "L-succ": {
+     "retenu": -8.531,
+     "favorable": -8.531,
+     "defavorable": -8.531,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "L-CSGded": {
+     "retenu": null,
+     "favorable": null,
+     "defavorable": null,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "L-IFI": {
+     "retenu": -2.3,
+     "favorable": -2.3,
+     "defavorable": -2.3,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "L-DMTO": {
+     "retenu": -15.7,
+     "favorable": -15.7,
+     "defavorable": -15.7,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "L-planchers": {
+     "retenu": -0.189,
+     "favorable": -0.189,
+     "defavorable": -0.189,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "L-fonct": {
+     "retenu": 23.88,
+     "favorable": 26.865,
+     "defavorable": 23.88,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "L-capi": {
+     "retenu": -30.2,
+     "favorable": -22.2,
+     "defavorable": -30.2,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "A8": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": 0.0,
+     "ecart_max": 0.0
+    },
+    "L-QF": {
+     "retenu": -4.9,
+     "favorable": -4.9,
+     "defavorable": -4.9,
+     "ecart_min": null,
+     "ecart_max": null
+    }
+   },
+   "il_dit_vrai": {
+    "lignes_confrontees": 3,
+    "lettre": "C",
+    "montant_confronte": 20.2,
+    "ecarts_min": 5.3,
+    "ecarts_milieu": 5.85,
+    "ecarts_max": 6.4,
+    "taux": 0.26238,
+    "taux_milieu": 0.2896,
+    "taux_max": 0.31683,
+    "lettre_milieu": "C",
+    "lettre_max": "C"
+   },
+   "solde_annonce": {
+    "solde_md": 9.8,
+    "annonces_chiffrees": 6,
+    "ecart_md": 255.42,
+    "postes": {
+     "économies et recettes non détaillées ou non créditées": 192.0,
+     "mesures juridiquement fragiles": 8.0,
+     "chiffres corrigés par un repère": 0.0,
+     "mesures que le candidat ne chiffre pas": 15.42,
+     "autres lectures de l'auteur": 40.0
+    }
+   },
+   "solde_strict": -245.62,
+   "variantes": [
+    {
+     "variante": "floues créditées au montant du candidat",
+     "solde": -245.62,
+     "lettre": "D",
+     "solde_avec_fragiles": -242.92,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "totaux non détaillés crédités",
+     "solde": -77.5,
+     "lettre": "D",
+     "solde_avec_fragiles": -74.8,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
+     "solde": -245.62,
+     "lettre": "D",
+     "solde_avec_fragiles": -242.92,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "floues et totaux non détaillés crédités",
+     "solde": -77.5,
+     "lettre": "D",
+     "solde_avec_fragiles": -74.8,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "écarts confrontés au milieu",
+     "solde": -245.62,
+     "lettre": "D",
+     "solde_avec_fragiles": -243.47,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "écarts confrontés au maximum",
+     "solde": -245.62,
+     "lettre": "D",
+     "solde_avec_fragiles": -244.02,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "chiffrages de l'auteur à l'autre bout",
+     "solde": -246.92,
+     "lettre": "D",
+     "solde_avec_fragiles": -244.22,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "40 Md€ affectés à la dette (FAQ)",
+     "solde": -212.29,
+     "lettre": "D",
+     "solde_avec_fragiles": -209.59,
+     "lettre_avec_fragiles": "D"
+    }
+   ]
+  },
+  "zemmour": {
+   "solde_2032": -17.0,
+   "solde_2032_points": -0.56,
+   "solde_avec_fragiles": 3.6,
+   "solde_avec_fragiles_points": 0.12,
+   "ca_tient": "D",
+   "ca_tient_avec_fragiles": "C",
+   "lignes": {
+    "L1": {
+     "retenu": 47.76,
+     "favorable": 47.76,
+     "defavorable": 40.0,
+     "ecart_min": 0.0,
+     "ecart_max": 0.0
+    },
+    "L7": {
+     "retenu": 1.707,
+     "favorable": 1.707,
+     "defavorable": 0.751,
+     "ecart_min": 6.293,
+     "ecart_max": 7.249
+    },
+    "L8": {
+     "retenu": 4.01,
+     "favorable": 4.01,
+     "defavorable": 1.2,
+     "ecart_min": 1.99,
+     "ecart_max": 4.8
+    },
+    "L9": {
+     "retenu": 3.4,
+     "favorable": 3.4,
+     "defavorable": 2.09,
+     "ecart_min": 0.0,
+     "ecart_max": 1.31
+    },
+    "L14": {
+     "retenu": 3.17,
+     "favorable": 3.17,
+     "defavorable": 3.17,
+     "ecart_min": 10.83,
+     "ecart_max": 10.83
+    },
+    "L16": {
+     "retenu": 0.0,
+     "favorable": 3.7,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "L17": {
+     "retenu": 1.3,
+     "favorable": 1.3,
+     "defavorable": 1.21,
+     "ecart_min": 0.0,
+     "ecart_max": 0.09
+    },
+    "L21": {
+     "retenu": 3.82,
+     "favorable": 3.82,
+     "defavorable": 2.0,
+     "ecart_min": 0.18,
+     "ecart_max": 2.0
+    },
+    "L3": {
+     "retenu": 17.5,
+     "favorable": 17.5,
+     "defavorable": 17.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "L4": {
+     "retenu": 4.8,
+     "favorable": 4.8,
+     "defavorable": 4.8,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "L6": {
+     "retenu": 8.0,
+     "favorable": 8.0,
+     "defavorable": 8.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "L15": {
+     "retenu": 14.0,
+     "favorable": 14.0,
+     "defavorable": 14.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "L2": {
+     "retenu": 0.0,
+     "favorable": 5.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "L5": {
+     "retenu": 0.0,
+     "favorable": 2.5,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "L10": {
+     "retenu": 4.0,
+     "favorable": 4.0,
+     "defavorable": 4.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "L11": {
+     "retenu": 0.809,
+     "favorable": 0.809,
+     "defavorable": 0.809,
+     "ecart_min": 0.191,
+     "ecart_max": 0.191
+    },
+    "L12": {
+     "retenu": 0.0,
+     "favorable": 1.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "L13": {
+     "retenu": 0.066,
+     "favorable": 0.066,
+     "defavorable": 0.066,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "L18": {
+     "retenu": 0.0,
+     "favorable": 0.7,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "L19": {
+     "retenu": 0.7,
+     "favorable": 0.7,
+     "defavorable": 0.7,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "L20": {
+     "retenu": 0.1,
+     "favorable": 0.1,
+     "defavorable": 0.1,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "L22": {
+     "retenu": 0.0,
+     "favorable": 1.5,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "L23": {
+     "retenu": 0.2,
+     "favorable": 0.2,
+     "defavorable": 0.178,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "L24": {
+     "retenu": 0.1,
+     "favorable": 0.1,
+     "defavorable": 0.035,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "Z-CSG": {
+     "retenu": -107.1,
+     "favorable": -87.5,
+     "defavorable": -108.1,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "Z-succ": {
+     "retenu": -8.531,
+     "favorable": -8.531,
+     "defavorable": -13.631,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "Z-carb": {
+     "retenu": -19.0,
+     "favorable": -12.0,
+     "defavorable": -19.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "Z-IFI": {
+     "retenu": -2.3,
+     "favorable": -2.3,
+     "defavorable": -2.3,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "Z-prisons": {
+     "retenu": -4.721,
+     "favorable": -4.721,
+     "defavorable": -4.721,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "Z-total": {
+     "retenu": 0.0,
+     "favorable": 108.13,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "Z-prod": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "Z-chomage": {
+     "retenu": 30.0,
+     "favorable": 30.0,
+     "defavorable": 30.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "Z-retraites": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "Z-planchers": {
+     "retenu": -0.189,
+     "favorable": -0.189,
+     "defavorable": -0.189,
+     "ecart_min": null,
+     "ecart_max": null
+    }
+   },
+   "il_dit_vrai": {
+    "lignes_confrontees": 8,
+    "lettre": "C",
+    "montant_confronte": 77.7,
+    "ecarts_min": 19.484,
+    "ecarts_milieu": 22.977,
+    "ecarts_max": 26.47,
+    "taux": 0.25076,
+    "taux_milieu": 0.29571,
+    "taux_max": 0.34067,
+    "lettre_milieu": "C",
+    "lettre_max": "C"
+   },
+   "solde_annonce": {
+    "solde_md": 140.0,
+    "annonces_chiffrees": 28,
+    "ecart_md": 157.0,
+    "postes": {
+     "économies et recettes non détaillées ou non créditées": 122.83,
+     "mesures juridiquement fragiles": 27.6,
+     "chiffres corrigés par un repère": 11.72,
+     "mesures que le candidat ne chiffre pas": -5.16,
+     "autres lectures de l'auteur": 0.0
+    }
+   },
+   "solde_strict": -56.5,
+   "variantes": [
+    {
+     "variante": "floues créditées au montant du candidat",
+     "solde": -2.6,
+     "lettre": "D",
+     "solde_avec_fragiles": 18.0,
+     "lettre_avec_fragiles": "C"
+    },
+    {
+     "variante": "totaux non détaillés crédités",
+     "solde": 91.13,
+     "lettre": "A",
+     "solde_avec_fragiles": 111.73,
+     "lettre_avec_fragiles": "A"
+    },
+    {
+     "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
+     "solde": -56.5,
+     "lettre": "D",
+     "solde_avec_fragiles": -35.9,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "floues et totaux non détaillés crédités",
+     "solde": 105.53,
+     "lettre": "A",
+     "solde_avec_fragiles": 126.13,
+     "lettre_avec_fragiles": "A"
+    },
+    {
+     "variante": "écarts confrontés au milieu",
+     "solde": -24.37,
+     "lettre": "D",
+     "solde_avec_fragiles": -3.77,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "écarts confrontés au maximum",
+     "solde": -31.75,
+     "lettre": "D",
+     "solde_avec_fragiles": -11.15,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "chiffrages de l'auteur à l'autre bout",
+     "solde": -23.1,
+     "lettre": "D",
+     "solde_avec_fragiles": -2.5,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "CSG au chiffre du livre (87,5)",
+     "solde": 2.6,
+     "lettre": "C",
+     "solde_avec_fragiles": 23.2,
+     "lettre_avec_fragiles": "C"
+    },
+    {
+     "variante": "Carburants au tiers de l'accise (10,5)",
+     "solde": -17.0,
+     "lettre": "D",
+     "solde_avec_fragiles": 12.1,
+     "lettre_avec_fragiles": "C"
+    },
+    {
+     "variante": "Total de 280 Md€ crédité en entier",
+     "solde": 91.13,
+     "lettre": "A",
+     "solde_avec_fragiles": 111.73,
+     "lettre_avec_fragiles": "A"
+    }
+   ]
+  },
+  "tondelier": {
+   "solde_2032": -38.93,
+   "solde_2032_points": -1.29,
+   "solde_avec_fragiles": -18.93,
+   "solde_avec_fragiles_points": -0.63,
+   "ca_tient": "D",
+   "ca_tient_avec_fragiles": "D",
+   "lignes": {
+    "M1": {
+     "retenu": -7.0,
+     "favorable": -7.0,
+     "defavorable": -7.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "M2": {
+     "retenu": -3.0,
+     "favorable": -3.0,
+     "defavorable": -3.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "M3": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "M4": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": -10.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-62": {
+     "retenu": -8.2,
+     "favorable": -8.2,
+     "defavorable": -14.1,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-SMIC": {
+     "retenu": -5.82,
+     "favorable": -5.82,
+     "defavorable": -9.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-indice": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": -24.76,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-BC": {
+     "retenu": -10.4,
+     "favorable": -10.4,
+     "defavorable": -14.64,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-ens": {
+     "retenu": -4.95,
+     "favorable": -4.95,
+     "defavorable": -5.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-autonomie": {
+     "retenu": -7.08,
+     "favorable": -7.08,
+     "defavorable": -7.69,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-APL": {
+     "retenu": -1.5,
+     "favorable": -1.5,
+     "defavorable": -1.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-AAH": {
+     "retenu": -4.19,
+     "favorable": -4.19,
+     "defavorable": -4.19,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-conge": {
+     "retenu": -3.717,
+     "favorable": -3.717,
+     "defavorable": -3.717,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-ASPA": {
+     "retenu": -2.44,
+     "favorable": -2.44,
+     "defavorable": -2.66,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-franchises": {
+     "retenu": -1.3,
+     "favorable": -1.3,
+     "defavorable": -2.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-postes": {
+     "retenu": -20.895,
+     "favorable": -14.925,
+     "defavorable": -20.895,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-leasing": {
+     "retenu": -0.35,
+     "favorable": -0.35,
+     "defavorable": -0.35,
+     "ecart_min": 0.0,
+     "ecart_max": 0.0
+    },
+    "T-renov": {
+     "retenu": -13.77,
+     "favorable": -13.77,
+     "defavorable": -15.35,
+     "ecart_min": 2.38,
+     "ecart_max": 3.96
+    },
+    "T-chauffage": {
+     "retenu": -0.408,
+     "favorable": -0.408,
+     "defavorable": -0.408,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-chomage": {
+     "retenu": -6.46,
+     "favorable": -6.46,
+     "defavorable": -6.76,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-classes": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-APD": {
+     "retenu": -5.7,
+     "favorable": -5.7,
+     "defavorable": -9.52,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-CSG": {
+     "retenu": 18.0,
+     "favorable": 18.0,
+     "defavorable": 15.06,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-CSGcap": {
+     "retenu": 6.0,
+     "favorable": 6.0,
+     "defavorable": 5.79,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-PFU": {
+     "retenu": 0.8,
+     "favorable": 0.8,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-abat": {
+     "retenu": 5.3,
+     "favorable": 5.3,
+     "defavorable": 4.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-cotis": {
+     "retenu": 7.4,
+     "favorable": 7.4,
+     "defavorable": 5.92,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-ISF": {
+     "retenu": 4.5,
+     "favorable": 4.5,
+     "defavorable": 1.9,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-TTF": {
+     "retenu": 1.88,
+     "favorable": 1.88,
+     "defavorable": 1.43,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-TSN": {
+     "retenu": 0.59,
+     "favorable": 0.59,
+     "defavorable": 0.52,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-HS": {
+     "retenu": 3.39,
+     "favorable": 3.39,
+     "defavorable": 2.4,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-CVAE": {
+     "retenu": 4.02,
+     "favorable": 15.0,
+     "defavorable": 4.02,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-gazole": {
+     "retenu": 1.35,
+     "favorable": 1.35,
+     "defavorable": 1.27,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-Cope": {
+     "retenu": 7.1,
+     "favorable": 7.1,
+     "defavorable": 5.7,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-prive": {
+     "retenu": 3.49,
+     "favorable": 3.49,
+     "defavorable": 2.83,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-zucman": {
+     "retenu": 20.0,
+     "favorable": 20.0,
+     "defavorable": 18.26,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-RLS": {
+     "retenu": -0.9,
+     "favorable": -0.9,
+     "defavorable": -1.3,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-naissance": {
+     "retenu": -0.51,
+     "favorable": -0.51,
+     "defavorable": -0.51,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-AF14": {
+     "retenu": -1.2,
+     "favorable": -1.2,
+     "defavorable": -1.2,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-CIR": {
+     "retenu": 2.5,
+     "favorable": 2.5,
+     "defavorable": 0.4,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-16smic": {
+     "retenu": 8.0,
+     "favorable": 10.0,
+     "defavorable": 6.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-plafond": {
+     "retenu": 0.9,
+     "favorable": 0.9,
+     "defavorable": 0.9,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-mico": {
+     "retenu": null,
+     "favorable": null,
+     "defavorable": null,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-chercheurs": {
+     "retenu": -1.01,
+     "favorable": -1.01,
+     "defavorable": -1.53,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-AESH": {
+     "retenu": -4.0,
+     "favorable": -4.0,
+     "defavorable": -4.4,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-equip": {
+     "retenu": null,
+     "favorable": null,
+     "defavorable": null,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-av": {
+     "retenu": null,
+     "favorable": null,
+     "defavorable": null,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-60": {
+     "retenu": null,
+     "favorable": null,
+     "defavorable": null,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-dutreil": {
+     "retenu": null,
+     "favorable": null,
+     "defavorable": null,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-mayotte": {
+     "retenu": null,
+     "favorable": null,
+     "defavorable": null,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-MFS": {
+     "retenu": -0.038,
+     "favorable": -0.038,
+     "defavorable": -0.1,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-CVEC": {
+     "retenu": -0.17,
+     "favorable": -0.17,
+     "defavorable": -0.179,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-congeclim": {
+     "retenu": -1.5,
+     "favorable": -1.5,
+     "defavorable": -1.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-cotisclim": {
+     "retenu": 0.74,
+     "favorable": 0.74,
+     "defavorable": 0.74,
+     "ecart_min": 0.0,
+     "ecart_max": 0.26
+    },
+    "T-reconv": {
+     "retenu": -0.5,
+     "favorable": -0.5,
+     "defavorable": -0.5,
+     "ecart_min": 0.0,
+     "ecart_max": 0.0
+    },
+    "T-continu": {
+     "retenu": -0.75,
+     "favorable": -0.75,
+     "defavorable": -0.75,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-ordo": {
+     "retenu": -0.7,
+     "favorable": -0.7,
+     "defavorable": -0.7,
+     "ecart_min": 0.145,
+     "ecart_max": 0.366
+    },
+    "T-SSA": {
+     "retenu": -0.009,
+     "favorable": -0.009,
+     "defavorable": -0.009,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-pensions": {
+     "retenu": -0.12,
+     "favorable": -0.12,
+     "defavorable": -0.12,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "T-epsal": {
+     "retenu": 3.7,
+     "favorable": 3.7,
+     "defavorable": 3.7,
+     "ecart_min": null,
+     "ecart_max": null
+    }
+   },
+   "il_dit_vrai": {
+    "lignes_confrontees": 5,
+    "lettre": "B",
+    "montant_confronte": 13.498,
+    "ecarts_min": 2.525,
+    "ecarts_milieu": 3.556,
+    "ecarts_max": 4.586,
+    "taux": 0.18706,
+    "taux_milieu": 0.26345,
+    "taux_max": 0.33975,
+    "lettre_milieu": "C",
+    "lettre_max": "C"
+   },
+   "solde_annonce": {
+    "solde_md": -24.24,
+    "annonces_chiffrees": 11,
+    "ecart_md": 14.69,
+    "postes": {
+     "économies et recettes non détaillées ou non créditées": 0.0,
+     "mesures juridiquement fragiles": 0.0,
+     "chiffres corrigés par un repère": 2.64,
+     "mesures que le candidat ne chiffre pas": 12.05,
+     "autres lectures de l'auteur": 0.0
+    }
+   },
+   "solde_strict": -38.93,
+   "variantes": [
+    {
+     "variante": "floues créditées au montant du candidat",
+     "solde": -38.93,
+     "lettre": "D",
+     "solde_avec_fragiles": -18.93,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "totaux non détaillés crédités",
+     "solde": -38.93,
+     "lettre": "D",
+     "solde_avec_fragiles": -18.93,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
+     "solde": -38.93,
+     "lettre": "D",
+     "solde_avec_fragiles": -18.93,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "floues et totaux non détaillés crédités",
+     "solde": -38.93,
+     "lettre": "D",
+     "solde_avec_fragiles": -18.93,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "écarts confrontés au milieu",
+     "solde": -39.72,
+     "lettre": "D",
+     "solde_avec_fragiles": -19.72,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "écarts confrontés au maximum",
+     "solde": -40.51,
+     "lettre": "D",
+     "solde_avec_fragiles": -20.51,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "chiffrages de l'auteur à l'autre bout",
+     "solde": -102.12,
+     "lettre": "D",
+     "solde_avec_fragiles": -83.86,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "Taxe Zucman comptée sans être classée fragile",
+     "solde": -18.93,
+     "lettre": "D",
+     "solde_avec_fragiles": -18.93,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "Niche Copé non comptée (choix du calcul de contrôle)",
+     "solde": -46.03,
+     "lettre": "D",
+     "solde_avec_fragiles": -26.03,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "Aide au développement comptée en entier (8,46, contrôle)",
+     "solde": -41.69,
+     "lettre": "D",
+     "solde_avec_fragiles": -21.69,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "ISF climatique au chiffrage de la NUPES (17, premier calcul)",
+     "solde": -26.43,
+     "lettre": "D",
+     "solde_avec_fragiles": -6.43,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "Retraites au niveau 2030 (14,1)",
+     "solde": -44.83,
+     "lettre": "D",
+     "solde_avec_fragiles": -24.83,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "Point d'indice gelé jusqu'en 2032 en l'absence de mesure (24,8)",
+     "solde": -63.69,
+     "lettre": "D",
+     "solde_avec_fragiles": -43.69,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "Plan climat du contre-budget 2027 ajouté (-10)",
+     "solde": -48.93,
+     "lettre": "D",
+     "solde_avec_fragiles": -28.93,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "Postes au programme de juillet seulement (30 200, 1,80)",
+     "solde": -19.84,
+     "lettre": "D",
+     "solde_avec_fragiles": 0.16,
+     "lettre_avec_fragiles": "C"
+    },
+    {
+     "variante": "AESH hors contributions de pension (1,5)",
+     "solde": -36.43,
+     "lettre": "D",
+     "solde_avec_fragiles": -16.43,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "classes de 19 et de 12 comptées en plus des créations de postes (0,00)",
+     "solde": -38.93,
+     "lettre": "D",
+     "solde_avec_fragiles": -18.93,
+     "lettre_avec_fragiles": "D"
+    }
+   ]
+  },
+  "villepin": {
+   "solde_2032": -12.55,
+   "solde_2032_points": -0.42,
+   "solde_avec_fragiles": -12.55,
+   "solde_avec_fragiles_points": -0.42,
+   "ca_tient": "D",
+   "ca_tient_avec_fragiles": "D",
+   "lignes": {
+    "V-niches": {
+     "retenu": 58.33,
+     "favorable": 58.33,
+     "defavorable": 11.67,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "V-ISF": {
+     "retenu": 4.5,
+     "favorable": 4.5,
+     "defavorable": 1.9,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "V-succ": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "V-decarb": {
+     "retenu": -22.5,
+     "favorable": -4.5,
+     "defavorable": -22.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "V-violences": {
+     "retenu": -3.0,
+     "favorable": -3.0,
+     "defavorable": -3.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "V-capi": {
+     "retenu": -15.0,
+     "favorable": -15.0,
+     "defavorable": -15.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "V-rech": {
+     "retenu": -5.0,
+     "favorable": -5.0,
+     "defavorable": -5.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "V-agri": {
+     "retenu": -1.5,
+     "favorable": -1.5,
+     "defavorable": -1.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "V-scol": {
+     "retenu": -3.3,
+     "favorable": -3.3,
+     "defavorable": -3.65,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "V-prod": {
+     "retenu": -13.745,
+     "favorable": -13.745,
+     "defavorable": -23.8,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "V-APD": {
+     "retenu": -5.7,
+     "favorable": -5.7,
+     "defavorable": -9.52,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "V-leasing": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": -1.9,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "V-bascule": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": -10.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "V-fonds": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": -20.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "V-fonc": {
+     "retenu": -2.0,
+     "favorable": 0.0,
+     "defavorable": -2.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "V-IA": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": -1.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "V-prev": {
+     "retenu": -3.2,
+     "favorable": -3.2,
+     "defavorable": -4.6,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "V-heberg": {
+     "retenu": -0.24,
+     "favorable": -0.24,
+     "defavorable": -0.46,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "V-epide": {
+     "retenu": -0.19,
+     "favorable": -0.19,
+     "defavorable": -0.245,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "V-indice": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": -24.76,
+     "ecart_min": null,
+     "ecart_max": null
+    }
+   },
+   "il_dit_vrai": {
+    "lignes_confrontees": 0,
+    "lettre": null,
+    "montant_confronte": null,
+    "ecarts_min": null,
+    "ecarts_milieu": null,
+    "ecarts_max": null,
+    "taux": null,
+    "taux_milieu": null,
+    "taux_max": null,
+    "lettre_milieu": null,
+    "lettre_max": null
+   },
+   "solde_annonce": {
+    "solde_md": 9.33,
+    "annonces_chiffrees": 8,
+    "ecart_md": 21.88,
+    "postes": {
+     "économies et recettes non détaillées ou non créditées": 0.0,
+     "mesures juridiquement fragiles": 0.0,
+     "chiffres corrigés par un repère": 0.0,
+     "mesures que le candidat ne chiffre pas": 21.88,
+     "autres lectures de l'auteur": 0.0
+    }
+   },
+   "solde_strict": -12.55,
+   "variantes": [
+    {
+     "variante": "floues créditées au montant du candidat",
+     "solde": -12.55,
+     "lettre": "D",
+     "solde_avec_fragiles": -12.55,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "totaux non détaillés crédités",
+     "solde": -12.55,
+     "lettre": "D",
+     "solde_avec_fragiles": -12.55,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
+     "solde": -12.55,
+     "lettre": "D",
+     "solde_avec_fragiles": -12.55,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "floues et totaux non détaillés crédités",
+     "solde": -12.55,
+     "lettre": "D",
+     "solde_avec_fragiles": -12.55,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "écarts confrontés au milieu",
+     "solde": -12.55,
+     "lettre": "D",
+     "solde_avec_fragiles": -12.55,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "écarts confrontés au maximum",
+     "solde": -12.55,
+     "lettre": "D",
+     "solde_avec_fragiles": -12.55,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "chiffrages de l'auteur à l'autre bout",
+     "solde": -57.71,
+     "lettre": "D",
+     "solde_avec_fragiles": -57.71,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "Niches : un seul palier de 35 Md€ (11,7 au déficit)",
+     "solde": -59.21,
+     "lettre": "D",
+     "solde_avec_fragiles": -59.21,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "Budget de décarbonation lu comme un niveau annuel (4,5)",
+     "solde": 5.46,
+     "lettre": "C",
+     "solde_avec_fragiles": 5.46,
+     "lettre_avec_fragiles": "C"
+    },
+    {
+     "variante": "Transfert vers la CSG au calcul d'août (10)",
+     "solde": -22.55,
+     "lettre": "D",
+     "solde_avec_fragiles": -22.55,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "Point d'indice gelé jusqu'en 2032 en l'absence de mesure (24,8)",
+     "solde": -37.31,
+     "lettre": "D",
+     "solde_avec_fragiles": -37.31,
+     "lettre_avec_fragiles": "D"
+    }
+   ]
+  }
+ }
+}

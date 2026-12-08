@@ -1,0 +1,110 @@
+{
+ "melenchon": {
+  "58": "chiffre de source : Institut Montaigne, coût d'ensemble de la retraite à 60 ans (estimation basse retenue pour la ligne)",
+  "5,4": "chiffre de source : HCAAM (2022), scénario 3 du « 100 % Sécu », 5,4 Md€ de frais de gestion en moins, p. 79 (trouvé jusqu'au 06/12/2026 par hasard dans la prévision de déficit de 5,4 % du PIB ; R87)"
+ },
+ "glucksmann": {},
+ "attal": {
+  "66,4": "calcul de contrôle indépendant de la CSG (controle/r35/rapprochement_r35.md : 66,37)",
+  "31,2": "calcul de contrôle indépendant de la CSG, lecture au seuil (controle/r35/rapprochement_r35.md : 31,22)"
+ },
+ "retailleau": {
+  "0,07": "gains d'efficience de la revue IGF-IGAS (0,067 Md€), arrondis",
+  "36,2": "somme des dix lignes du livret énumérées dans la même phrase (vérifiée le 05/12/2026)",
+  "28,0": "arrondi de 28,03 Md€, dispositifs supprimés par le revenu familial à l'autre bout (AF 13,8 + CF 2,5 + quotient familial 11,73), repère de la ligne R-RF (R95, registre A-2026-12-06-37)",
+  "32,8": "arrondi de 32,844 Md€, dispositifs supprimés par le revenu familial au bout favorable (AF 13,8 + CF 2,5 + quotient familial 16,544), repère de la ligne R-RF (R95, registre A-2026-12-06-37)"
+ },
+ "lisnard": {
+  "43": "effort du PLF 2027, cité dans la situation de départ du rapport"
+ },
+ "zemmour": {
+  "141,9": "somme des 24 lignes annoncées du plan (vérifiée sur la grille le 05/12/2026)",
+  "9,3": "chiffre de source : solde net envers l'UE cité par le livre",
+  "130": "chiffre de source : tribune d'Économie Matin du 10/11/2026 (S103), déficit annuel restant après les économies du plan selon son auteur (registre, 07/12/2026)",
+  "100": "annonce du candidat de mai 2026, citée comme historique",
+  "31,6": "chiffre de source : accise brute de 2024 (AFP)",
+  "7,3": "chiffre de source : soutien aux renouvelables en métropole selon la Cour des comptes (mars 2026, p. 105), cité par la page des preuves"
+ },
+ "tondelier": {
+  "30,7": "valeur d'un point de RNB tirée des chiffres de l'OCDE (registre A-2026-12-05-30)",
+  "43,7": "somme recalculée par l'outil R86 sur six lignes de la grille (CSG +1 point, CSG sur le capital, cotisation vieillesse, cotisation au-delà du plafond, exonérations au-delà de 1,6 SMIC, heures supplémentaires) : « prélèvements sociaux » de la fiche courte"
+ },
+ "ruffin": {
+  "19,2": "chiffre de source : Institut Montaigne, coût de la hausse du SMIC",
+  "0,1": "ordre de grandeur d'un arrondi, écrit dans la fiche gelée",
+  "25,9": "variante recalculée par les outils R46, R57 et R60 sur la grille du 16/11",
+  "38,2": "variante recalculée par les outils R46, R57 et R60 sur la grille du 16/11"
+ },
+ "cazeneuve": {
+  "1,3": "calcul de l'auteur écrit dans la phrase (656 000 boursiers x 2 000 €)",
+  "66": "constat chiffré de sa lettre",
+  "80": "constat chiffré de sa lettre",
+  "1400": "constat chiffré de sa lettre"
+ },
+ "roussel": {
+  "80": "chiffre de son programme de 2022, cité comme tel"
+ },
+ "pourcentages": {
+  "melenchon": {
+   "14,4": "chiffre de source : Institut Montaigne (2024), 19,2 Md€ pour +14,39 % de SMIC, arrondi",
+   "50,0": "variante publiée (R92) : valeur unique pour la location abordable, scénario 5 de T&E rapporté au parc maximal (0,35 x 1,4 / 1,02), (59,355 - 0 + 0,18) / 119 ; registre A-2026-12-06-31",
+   "50,4": "variante publiée (R92) : rénovations confrontées sur la seule isolation, (59,355 - 15,33 + 15,73) / 118,6 ; registre A-2026-12-06-21",
+   "49,4": "variante publiée (R92) : sortie des chaudières non confrontée, (59,355 - 1,038) / 118 ; registre A-2026-12-06-30",
+   "45,8": "variante publiée (R92) : repère des rénovations limité aux 550 000 logements privés, (59,355 - 15,33 + 10,285) / 118,6 ; contre-avis de A-2026-12-06-30, remarque A"
+  },
+  "tondelier": {
+   "14,4": "chiffre de source : Institut Montaigne (2024), 19,2 Md€ pour +14,39 % de SMIC, arrondi"
+  },
+  "ruffin": {
+   "14,4": "chiffre de source : Institut Montaigne (2024), +14,39 % de SMIC, arrondi (fiche gelée)",
+   "8,3": "calcul de l'auteur dans la fiche gelée : 1 600 / 1 477,93 - 1 (SMIC de juin 2026)",
+   "5,9": "chiffre de source : projection de l'IGF citée par le plan (déficit)",
+   "6,8": "chiffre de source : projection de l'IGF citée par le plan (déficit)"
+  },
+  "glucksmann": {
+   "0,7": "objectif d'aide publique au développement (0,7 % du revenu national), texte du parti",
+   "66,13": "résultat de la primaire du PS (octobre 2026), chiffre de source"
+  },
+  "attal": {
+   "50,7": "calcul de contrôle indépendant (controle/r35/second : 66,37 Md€ pour la CSG), écrit par l'outil R35"
+  },
+  "retailleau": {
+   "73,8": "résultat du vote des adhérents des Républicains, chiffre de source"
+  },
+  "cazeneuve": {
+   "117,5": "dette publique citée par la lettre du candidat, chiffre de source"
+  },
+  "roussel": {
+   "72": "résultat du vote des adhérents du PCF, chiffre de source",
+   "30": "paramètre du candidat : point d'indice relevé de 20 à 30 % en cinq ans"
+  },
+  "zemmour": {
+   "24,97": "variantes publiées (R93) : paiements du NPNRU à 1 Md€ en 2032, (19,484 - 0,08) / 77,7 ; exonération des ZFU-TE au niveau de 2027, (19,484 - 0,086) / 77,7 ; registre A-2026-12-06-34",
+   "24,89": "variante publiée (R93) : abattement de taxe foncière en QPV supposé prolongé après 2031, (19,484 - 0,141) / 77,7 ; registre A-2026-12-06-34"
+  }
+ },
+ "euros": {
+  "attal": {
+   "250": "historique : gain annoncé en juillet 2026 (AFP), cité pour une attribution"
+  },
+  "retailleau": {
+   "50000": "paramètre du candidat : déduction de 50 000 € de l'épargne retraite (mesure non chiffrée)",
+   "1000": "paramètre du candidat : droits d'inscription d'environ 1 000 € en licence (recette non créditée)",
+   "2500": "paramètre du candidat : droits d'inscription d'environ 2 500 € en master (recette non créditée)"
+  },
+  "zemmour": {
+   "359": "minimum européen d'accise de l'essence (directive 2003/96/CE), 359 € pour 1 000 litres",
+   "117": "historique : coût d'une journée en maison d'arrêt (Cour des comptes)"
+  },
+  "tondelier": {
+   "1897": "SMIC brut mensuel du 1er décembre 2026 (1 897,35 €), donnée de référence",
+   "1867": "SMIC brut mensuel de juin 2026 (1 867 €), donnée de référence"
+  },
+  "ruffin": {
+   "1477,93": "SMIC net de juin 2026, donnée de référence (fiche gelée)"
+  },
+  "roussel": {
+   "38700": "coût par poste écrit par le document du candidat (programme de 2022)"
+  }
+ }
+}

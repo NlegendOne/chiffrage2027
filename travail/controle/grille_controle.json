@@ -1,0 +1,4412 @@
+{
+ "meta": {
+  "objet": "Calcul de contrôle indépendant, écrit sans voir le premier calcul (dossier synthese non lu)",
+  "date": "2026-11-15",
+  "methode": "grille à deux axes du 15/11/2026",
+  "donnees": "/home/claude/sources/<candidat>/fiche.json (build_fiche.py et notes_lecture.md pour comprendre les champs)",
+  "conventions": [
+   "Md€ par an en 2032, signe + = réduction du déficit",
+   "chemin : 5,4 % (2026) à 3 % (2032) = 72,5 Md€ ; A >= 72,5 ; B >= 36,25 ; C >= 0 ; D < 0",
+   "Il dit vrai : taux = somme des écarts min / somme des montants confrontés ; A < 10 % ; B 10 à 25 % inclus ; C plus de 25 à 50 % inclus ; D > 50 % ; moins de 3 lignes : rien à vérifier",
+   "retenu = règles principales ; favorable et defavorable = bouts de fourchette affichés ; les fragiles sont hors de la lettre et comptés dans la lettre avec fragiles",
+   "choix d'interprétation détaillés dans choix_controle.md"
+  ]
+ },
+ "candidats": {
+  "ruffin": {
+   "nom": "François Ruffin",
+   "liste_a_part": false,
+   "composantes": [
+    {
+     "id": "E1",
+     "libelle": "Recentrer le CIR sur TPE, PME, ETI",
+     "source": "ruffin/fiche.json fact_check E1",
+     "nature": "économie ou recette",
+     "montant_candidat": 3,
+     "categorie": "confrontée",
+     "traitement": "confrontée : 3 - écart min 0.5 (notre incertitude profite au candidat) ; autre bout 3 - 2.6",
+     "retenu": 2.5,
+     "favorable": 2.5,
+     "defavorable": 0.4,
+     "milieu": 1.45,
+     "fragile": false,
+     "ecart_max_applique": 0.4
+    },
+    {
+     "id": "E2a",
+     "libelle": "Gel et lissage des allègements patronaux",
+     "source": "ruffin/fiche.json fact_check E2a",
+     "nature": "économie ou recette",
+     "montant_candidat": 5,
+     "categorie": "confrontée",
+     "traitement": "confrontée : 5 - écart min 0.0 (notre incertitude profite au candidat) ; autre bout 5 - 2.1",
+     "retenu": 5.0,
+     "favorable": 5.0,
+     "defavorable": 2.9,
+     "milieu": 3.95,
+     "fragile": false,
+     "ecart_max_applique": 2.9
+    },
+    {
+     "id": "E3",
+     "libelle": "Apprentissage dans le supérieur",
+     "source": "ruffin/fiche.json fact_check E3",
+     "nature": "économie ou recette",
+     "montant_candidat": 6,
+     "categorie": "confrontée",
+     "traitement": "confrontée : 6 - écart min 0.0 (notre incertitude profite au candidat) ; autre bout 6 - 5.4",
+     "retenu": 6.0,
+     "favorable": 6.0,
+     "defavorable": 0.6,
+     "milieu": 3.3,
+     "fragile": false,
+     "ecart_max_applique": 0.6
+    },
+    {
+     "id": "E4",
+     "libelle": "Santé (9 Md€ en 2030)",
+     "source": "ruffin/fiche.json fact_check E4",
+     "nature": "économie ou recette",
+     "montant_candidat": 9,
+     "categorie": "confrontée",
+     "traitement": "confrontée : 9 - écart min 0.0 (notre incertitude profite au candidat) ; autre bout 9 - 0.0",
+     "retenu": 9.0,
+     "favorable": 9.0,
+     "defavorable": 9.0,
+     "milieu": 9.0,
+     "fragile": false,
+     "ecart_max_applique": 9.0
+    },
+    {
+     "id": "E2-hors-E2a",
+     "libelle": "Rationaliser les aides aux entreprises, hors gel des allègements",
+     "source": "ruffin/fiche.json fact_check « E2 hors E2a »",
+     "nature": "économie",
+     "montant_candidat": 5,
+     "categorie": "non vérifiable floue",
+     "traitement": "non vérifiable, « aucun instrument ni montant par instrument » : mesure floue, non créditée (l'imprécision du candidat ne le protège pas) ; créditée au bout favorable",
+     "retenu": 0,
+     "favorable": 5,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "R1m",
+     "libelle": "Taxe Zucman 2 % au-delà de 100 M€",
+     "source": "ruffin/fiche.json fact_check R1m",
+     "nature": "économie ou recette",
+     "montant_candidat": 18.5,
+     "categorie": "confrontée",
+     "traitement": "confrontée (écart 0 à 13,5) ; juridiquement fragile : le plan lui-même signale le risque constitutionnel (décision 2012-662 DC) et exclut la taxe du bas de sa fourchette de recettes (26 Md€) ; exclue de la lettre, comptée dans la lettre avec fragiles",
+     "retenu": 18.5,
+     "favorable": 18.5,
+     "defavorable": 5.0,
+     "milieu": 11.75,
+     "fragile": true,
+     "ecart_max_applique": 5.0
+    },
+    {
+     "id": "R2m",
+     "libelle": "Impôt sur les grandes successions",
+     "source": "ruffin/fiche.json fact_check R2m",
+     "nature": "économie ou recette",
+     "montant_candidat": 20,
+     "categorie": "confrontée",
+     "traitement": "confrontée : 20 - écart min 0.0 (notre incertitude profite au candidat) ; autre bout 20 - 11.0",
+     "retenu": 20.0,
+     "favorable": 20.0,
+     "defavorable": 9.0,
+     "milieu": 14.5,
+     "fragile": false,
+     "ecart_max_applique": 9.0
+    },
+    {
+     "id": "R3m",
+     "libelle": "Dividende climatique 2 %",
+     "source": "ruffin/fiche.json fact_check R3m",
+     "nature": "économie ou recette",
+     "montant_candidat": 6,
+     "categorie": "confrontée",
+     "traitement": "confrontée : 6 - écart min 0.0 (notre incertitude profite au candidat) ; autre bout 6 - 0.0",
+     "retenu": 6.0,
+     "favorable": 6.0,
+     "defavorable": 6.0,
+     "milieu": 6.0,
+     "fragile": false,
+     "ecart_max_applique": 6.0
+    },
+    {
+     "id": "D1",
+     "libelle": "Rénovation des logements (moyenne annuelle sur 5 ans)",
+     "source": "ruffin/fiche.json fact_check D1",
+     "nature": "coût",
+     "montant_candidat": 5.8,
+     "categorie": "non vérifiable (coût)",
+     "traitement": "coût du candidat, moyenne annuelle du mandat faute de valeur 2032 ; sous-estimation probable non chiffrable",
+     "retenu": -5.8,
+     "favorable": -5.8,
+     "defavorable": -5.8,
+     "milieu": -5.8,
+     "fragile": false
+    },
+    {
+     "id": "D2",
+     "libelle": "Bâtiments publics",
+     "source": "ruffin/fiche.json fact_check D2",
+     "nature": "coût",
+     "montant_candidat": 2.4,
+     "categorie": "enveloppe",
+     "traitement": "enveloppe du candidat",
+     "retenu": -2.4,
+     "favorable": -2.4,
+     "defavorable": -2.4,
+     "milieu": -2.4,
+     "fragile": false
+    },
+    {
+     "id": "D3",
+     "libelle": "Sécurité civile",
+     "source": "ruffin/fiche.json fact_check D3",
+     "nature": "coût",
+     "montant_candidat": 1.3,
+     "categorie": "confrontée",
+     "traitement": "coût confronté : -(1.3 + écart min 0.0) ; autre bout -(1.3 + 0.0)",
+     "retenu": -1.3,
+     "favorable": -1.3,
+     "defavorable": -1.3,
+     "milieu": -1.3,
+     "fragile": false,
+     "ecart_max_applique": -1.3
+    },
+    {
+     "id": "D4",
+     "libelle": "Gestion publique des forêts",
+     "source": "ruffin/fiche.json fact_check D4",
+     "nature": "coût",
+     "montant_candidat": 0.2,
+     "categorie": "non vérifiable (coût)",
+     "traitement": "coût du candidat",
+     "retenu": -0.2,
+     "favorable": -0.2,
+     "defavorable": -0.2,
+     "milieu": -0.2,
+     "fragile": false
+    },
+    {
+     "id": "D5",
+     "libelle": "Leasing social",
+     "source": "ruffin/fiche.json fact_check D5",
+     "nature": "coût",
+     "montant_candidat": 2.5,
+     "categorie": "confrontée",
+     "traitement": "coût confronté : -(2.5 + écart min 0.0) ; autre bout -(2.5 + 0.5)",
+     "retenu": -2.5,
+     "favorable": -2.5,
+     "defavorable": -3.0,
+     "milieu": -2.75,
+     "fragile": false,
+     "ecart_max_applique": -3.0
+    },
+    {
+     "id": "D6",
+     "libelle": "Carburants : crédit d'impôt net (hors taxe flottante)",
+     "source": "ruffin/fiche.json fact_check D6",
+     "nature": "coût",
+     "montant_candidat": 0.5,
+     "categorie": "confrontée",
+     "traitement": "coût confronté, cohérent ; la taxe flottante dépend des prix (aucun coût en année de prix normaux), non comptée en 2032",
+     "retenu": -0.5,
+     "favorable": -0.5,
+     "defavorable": -0.5,
+     "milieu": -0.5,
+     "fragile": false,
+     "ecart_max_applique": -0.5
+    },
+    {
+     "id": "HC",
+     "libelle": "Hors chiffrage officiel : fraude fiscale 7, fraude aux cotisations 1, surprofits du raffinage 2",
+     "source": "ruffin/fiche.json hors_chiffrage_officiel",
+     "nature": "recette",
+     "montant_candidat": 10,
+     "categorie": "hors total du candidat",
+     "traitement": "exclus par le candidat de ses propres totaux ; fraude sans instrument (floue) ; raffinage ponctuel, nul en 2032 ; bout favorable : fraude 8 créditée",
+     "retenu": 0,
+     "favorable": 8,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "T-60ans",
+     "libelle": "Retraite à 60 ans",
+     "source": "ruffin/fiche.json notes.trous",
+     "nature": "coût",
+     "montant_candidat": null,
+     "categorie": "chiffrage de l'auteur",
+     "traitement": "mesure précise non chiffrée par le candidat : hypothèse sourcée la plus favorable 27.0, autre bout 35.2",
+     "retenu": -27.0,
+     "favorable": -27.0,
+     "defavorable": -35.2,
+     "milieu": -27.0,
+     "fragile": false
+    },
+    {
+     "id": "T-SMIC",
+     "libelle": "SMIC à 1 600 € (lecture nette)",
+     "source": "ruffin/fiche.json notes.trous",
+     "nature": "coût",
+     "montant_candidat": null,
+     "categorie": "chiffrage de l'auteur",
+     "traitement": "mesure précise non chiffrée par le candidat : hypothèse sourcée la plus favorable 8.6, autre bout 10.9",
+     "retenu": -8.6,
+     "favorable": -8.6,
+     "defavorable": -10.9,
+     "milieu": -8.6,
+     "fragile": false
+    },
+    {
+     "id": "T-salles",
+     "libelle": "Plan salles des fêtes",
+     "source": "ruffin/fiche.json notes.trous",
+     "nature": "coût",
+     "montant_candidat": 1.0,
+     "categorie": "chiffrage du candidat hors total",
+     "traitement": "montant du candidat, absent de ses totaux",
+     "retenu": -1.0,
+     "favorable": -1.0,
+     "defavorable": -1.0,
+     "milieu": -1.0,
+     "fragile": false
+    },
+    {
+     "id": "T-logjeunes",
+     "libelle": "Logement des jeunes (8 à 12 Md€ sur 5 ans)",
+     "source": "ruffin/fiche.json notes.trous",
+     "nature": "coût",
+     "montant_candidat": "1.6 à 2.4",
+     "categorie": "chiffrage du candidat hors total",
+     "traitement": "montant du candidat hors de ses totaux, ramené à l'année ; fourchette du candidat : milieu 2.0",
+     "retenu": -2.0,
+     "favorable": -1.6,
+     "defavorable": -2.4,
+     "milieu": -2.0,
+     "fragile": false
+    },
+    {
+     "id": "T-friches",
+     "libelle": "Friches",
+     "source": "ruffin/fiche.json notes.trous",
+     "nature": "coût",
+     "montant_candidat": 1.0,
+     "categorie": "chiffrage du candidat hors total",
+     "traitement": "montant du candidat, absent de ses totaux",
+     "retenu": -1.0,
+     "favorable": -1.0,
+     "defavorable": -1.0,
+     "milieu": -1.0,
+     "fragile": false
+    },
+    {
+     "id": "T-barnier",
+     "libelle": "Fonds Barnier",
+     "source": "ruffin/fiche.json notes.trous",
+     "nature": "coût",
+     "montant_candidat": 0.7,
+     "categorie": "chiffrage du candidat hors total",
+     "traitement": "montant du candidat, absent de ses totaux",
+     "retenu": -0.7,
+     "favorable": -0.7,
+     "defavorable": -0.7,
+     "milieu": -0.7,
+     "fragile": false
+    },
+    {
+     "id": "T-forets",
+     "libelle": "Acquisition de forêts",
+     "source": "ruffin/fiche.json notes.trous",
+     "nature": "coût",
+     "montant_candidat": null,
+     "categorie": "chiffrage de l'auteur",
+     "traitement": "mesure précise non chiffrée par le candidat : hypothèse sourcée la plus favorable 0.0, autre bout 0.9",
+     "retenu": -0.0,
+     "favorable": -0.0,
+     "defavorable": -0.9,
+     "milieu": -0.0,
+     "fragile": false
+    }
+   ],
+   "remarques": [
+    "Horizon : moyenne annuelle du mandat pour les dépenses nouvelles (aucune valeur 2032 publiée) ; santé à 9 Md€ (2030).",
+    "Mesures floues non chiffrées : indexation des salaires, heures atypiques, 200 000 logements sociaux, PTZ, billets de train, école, autoroutes."
+   ],
+   "solde_2032": {
+    "sans_fragiles": -4.5,
+    "avec_fragiles": 14.0,
+    "fourchette_sans_fragiles": [
+     -37.4,
+     8.9
+    ],
+    "fourchette_avec_fragiles": [
+     -32.4,
+     27.4
+    ],
+    "part_du_chemin_sans_fragiles": -0.062,
+    "part_du_chemin_avec_fragiles": 0.193
+   },
+   "ca_tient": {
+    "lettre": "D",
+    "lettre_avec_fragiles": "C",
+    "lettres_aux_bouts_sans_fragiles": [
+     "D",
+     "C"
+    ],
+    "lettres_aux_bouts_avec_fragiles": [
+     "D",
+     "C"
+    ],
+    "choix_qui_changent_la_lettre": [
+     "floues créditées au montant du candidat : C (avec fragiles C)",
+     "floues et totaux non détaillés crédités : C (avec fragiles C)",
+     "écarts confrontés au milieu : D (avec fragiles D)",
+     "écarts confrontés au maximum : D (avec fragiles D)",
+     "Taxe Zucman non classée fragile (lecture de la fiche) : C (avec fragiles C)"
+    ]
+   },
+   "variantes_ca_tient": [
+    {
+     "variante": "floues créditées au montant du candidat",
+     "solde": 0.5,
+     "lettre": "C",
+     "solde_avec_fragiles": 19.0,
+     "lettre_avec_fragiles": "C",
+     "change_la_lettre": true,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "totaux non détaillés crédités",
+     "solde": -4.5,
+     "lettre": "D",
+     "solde_avec_fragiles": 14.0,
+     "lettre_avec_fragiles": "C",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "floues et totaux non détaillés crédités",
+     "solde": 0.5,
+     "lettre": "C",
+     "solde_avec_fragiles": 19.0,
+     "lettre_avec_fragiles": "C",
+     "change_la_lettre": true,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "écarts confrontés au milieu",
+     "solde": -15.05,
+     "lettre": "D",
+     "solde_avec_fragiles": -3.3,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": true
+    },
+    {
+     "variante": "écarts confrontés au maximum",
+     "solde": -25.6,
+     "lettre": "D",
+     "solde_avec_fragiles": -20.6,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": true
+    },
+    {
+     "variante": "chiffrages de l'auteur à l'autre bout",
+     "solde": -15.9,
+     "lettre": "D",
+     "solde_avec_fragiles": 2.6,
+     "lettre_avec_fragiles": "C",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "Taxe Zucman non classée fragile (lecture de la fiche)",
+     "solde": 14.0,
+     "lettre": "C",
+     "solde_avec_fragiles": 14.0,
+     "lettre_avec_fragiles": "C",
+     "change_la_lettre": true,
+     "change_la_lettre_avec_fragiles": false
+    }
+   ],
+   "il_dit_vrai": {
+    "lignes_confrontees": 10,
+    "lignes": [
+     {
+      "id": "E1",
+      "montant": 3,
+      "ecart_min": 0.5,
+      "ecart_max": 2.6
+     },
+     {
+      "id": "E2a",
+      "montant": 5,
+      "ecart_min": 0.0,
+      "ecart_max": 2.1
+     },
+     {
+      "id": "E3",
+      "montant": 6,
+      "ecart_min": 0.0,
+      "ecart_max": 5.4
+     },
+     {
+      "id": "E4",
+      "montant": 9,
+      "ecart_min": 0.0,
+      "ecart_max": 0.0
+     },
+     {
+      "id": "R1m",
+      "montant": 18.5,
+      "ecart_min": 0.0,
+      "ecart_max": 13.5
+     },
+     {
+      "id": "R2m",
+      "montant": 20,
+      "ecart_min": 0.0,
+      "ecart_max": 11.0
+     },
+     {
+      "id": "R3m",
+      "montant": 6,
+      "ecart_min": 0.0,
+      "ecart_max": 0.0
+     },
+     {
+      "id": "D3",
+      "montant": 1.3,
+      "ecart_min": 0.0,
+      "ecart_max": 0.0
+     },
+     {
+      "id": "D5",
+      "montant": 2.5,
+      "ecart_min": 0.0,
+      "ecart_max": 0.5
+     },
+     {
+      "id": "D6",
+      "montant": 0.5,
+      "ecart_min": 0.0,
+      "ecart_max": 0.0
+     }
+    ],
+    "montant_confronte": 71.8,
+    "ecarts_min": 0.5,
+    "ecarts_milieu": 17.8,
+    "ecarts_max": 35.1,
+    "taux": 0.00696,
+    "lettre": "A",
+    "taux_milieu": 0.24791,
+    "lettre_milieu": "B",
+    "taux_max": 0.48886,
+    "lettre_max": "C"
+   }
+  },
+  "tondelier": {
+   "nom": "Marine Tondelier",
+   "liste_a_part": true,
+   "composantes": [
+    {
+     "id": "M1",
+     "libelle": "Plan d'adaptation, 7 Md€ par an d'ici 2032",
+     "source": "tondelier/fiche.json montants_annonces M1",
+     "nature": "coût",
+     "montant_candidat": 7,
+     "categorie": "enveloppe",
+     "traitement": "enveloppe ; part nouvelle non dite",
+     "retenu": -7,
+     "favorable": -7,
+     "defavorable": -7,
+     "milieu": -7,
+     "fragile": false
+    },
+    {
+     "id": "M2",
+     "libelle": "Loi intégrale VSS, 3 Md€ (périodicité inconnue)",
+     "source": "tondelier/fiche.json montants_annonces M2",
+     "nature": "coût",
+     "montant_candidat": 3,
+     "categorie": "enveloppe",
+     "traitement": "enveloppe, horizon inconnu",
+     "retenu": -3,
+     "favorable": -3,
+     "defavorable": -3,
+     "milieu": -3,
+     "fragile": false
+    },
+    {
+     "id": "M3",
+     "libelle": "Taxe sur le chiffre d'affaires additionnel des pétroliers, reversée",
+     "source": "tondelier/fiche.json montants_annonces M3",
+     "nature": "neutre",
+     "montant_candidat": 2.8,
+     "categorie": "ponctuelle et neutre",
+     "traitement": "2026-2027 seulement, reversée : nulle en 2032",
+     "retenu": 0,
+     "favorable": 0,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "M4",
+     "libelle": "Plan climat du contre-budget, environ 10 Md€",
+     "source": "tondelier/fiche.json montants_annonces M4",
+     "nature": "coût",
+     "montant_candidat": 10,
+     "categorie": "enveloppe",
+     "traitement": "ordre de grandeur oral",
+     "retenu": -10,
+     "favorable": -10,
+     "defavorable": -10,
+     "milieu": -10,
+     "fragile": false
+    }
+   ],
+   "remarques": [
+    "Liste à part : ni total ni cible, et des mesures précises non chiffrées des deux côtés (CSG +1 point, CSG du capital et PFU +3 points, cotisations retraite ; SMIC 2 000 € brut, garantie d'autonomie, AAH +250 €, enseignants +15 %, fonctionnaires +10 %) : le signe du solde ne peut pas être établi avec les fiches.",
+    "Repères de la fiche (information non notée) : 62 ans 8,2 ; SMIC 7,2 à 9,4 ; APL 1,5 ; Zucman 5 à 20 ; abattement des retraités 5,3."
+   ],
+   "solde_2032": null,
+   "ca_tient": {
+    "lettre": null,
+    "lettre_avec_fragiles": null,
+    "mention": "liste à part : solde non reconstituable, même en fourchette"
+   },
+   "il_dit_vrai": {
+    "lignes_confrontees": 0,
+    "lignes": [],
+    "lettre": "rien à vérifier",
+    "mention": "moins de 3 montants confrontés"
+   }
+  },
+  "philippe": {
+   "nom": "Édouard Philippe",
+   "liste_a_part": false,
+   "composantes": [
+    {
+     "id": "A1",
+     "libelle": "Retraites : 65 ans et 45 annuités (« année pleine »)",
+     "source": "philippe/fiche.json fact_check A1",
+     "nature": "économie ou recette",
+     "montant_candidat": 30,
+     "categorie": "confrontée",
+     "traitement": "confrontée (écart 0 à 9,3) : 30 retenus ; autre bout 20,7 (repère daté 2032) ; la montée en charge « en moins de dix ans » n'est pas chiffrée par le candidat",
+     "retenu": 30.0,
+     "favorable": 30.0,
+     "defavorable": 20.7,
+     "milieu": 25.35,
+     "fragile": false,
+     "ecart_max_applique": 20.7
+    },
+    {
+     "id": "P-postes",
+     "libelle": "250 000 postes en moins sur le quinquennat",
+     "source": "philippe/fiche.json notes.trous.effets_retenus ; repère K1 (Cour des comptes, 50 600 € par poste) des fiches retailleau, zemmour, attal, melenchon",
+     "nature": "économie",
+     "montant_candidat": null,
+     "categorie": "chiffrage de l'auteur",
+     "traitement": "mesure précise : 250 000 x 50 600 € = 12,65 (même coût par poste que pour les autres candidats, hypothèse la plus favorable) ; autre bout 12,1 (fiche, échelle v5)",
+     "retenu": 12.65,
+     "favorable": 12.65,
+     "defavorable": 12.1,
+     "milieu": 12.65,
+     "fragile": false
+    },
+    {
+     "id": "A2",
+     "libelle": "50 Md€ d'impôts de production en moins",
+     "source": "philippe/fiche.json montants_annonces A2",
+     "nature": "coût",
+     "montant_candidat": 50,
+     "categorie": "enveloppe",
+     "traitement": "baisse d'impôt décidée : coût certain",
+     "retenu": -50,
+     "favorable": -50,
+     "defavorable": -50,
+     "milieu": -50,
+     "fragile": false
+    },
+    {
+     "id": "A3",
+     "libelle": "50 Md€ d'aides aux entreprises en moins",
+     "source": "philippe/fiche.json fact_check A3",
+     "nature": "économie",
+     "montant_candidat": 50,
+     "categorie": "non vérifiable floue",
+     "traitement": "« aucun instrument ni montant par dispositif » : économie floue, non créditée ; créditée au bout favorable",
+     "retenu": 0,
+     "favorable": 50,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "A4",
+     "libelle": "Fonds d'adaptation de 2 Md€ (Barnier + Fonds vert)",
+     "source": "philippe/fiche.json fact_check A4",
+     "nature": "coût",
+     "montant_candidat": 2,
+     "categorie": "enveloppe",
+     "traitement": "coût net nouveau entre 0 et 2 selon la fiche (notre incertitude) : 0 retenu, -2 à l'autre bout",
+     "retenu": 0,
+     "favorable": 0,
+     "defavorable": -2,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "A5",
+     "libelle": "Enseignants +20 % (2,5 à 3 Md€, entourage)",
+     "source": "philippe/fiche.json montants_annonces A5 ; repère Y5 de lisnard/fiche.json",
+     "nature": "coût",
+     "montant_candidat": "2,5 à 3",
+     "categorie": "non vérifiable (coût)",
+     "traitement": "fourchette du candidat : milieu 2,75 ; autre bout 11,1 (Institut Montaigne 2022, +20 % pour tous, repère Y5 de la fiche Lisnard)",
+     "retenu": -2.75,
+     "favorable": -2.5,
+     "defavorable": -11.1,
+     "milieu": -2.75,
+     "fragile": false
+    },
+    {
+     "id": "A6",
+     "libelle": "Allocation familiale de 350 € dès le 1er enfant",
+     "source": "philippe/fiche.json montants_annonces A6",
+     "nature": "coût",
+     "montant_candidat": 1,
+     "categorie": "non vérifiable (coût)",
+     "traitement": "« autour d'un milliard » (le candidat)",
+     "retenu": -1,
+     "favorable": -1,
+     "defavorable": -1,
+     "milieu": -1,
+     "fragile": false
+    },
+    {
+     "id": "P-hs",
+     "libelle": "Heures au-delà de 35 h et 37 h exonérées",
+     "source": "philippe/fiche.json notes.sensibilite.heures_sup_au_repere_TEPA",
+     "nature": "coût",
+     "montant_candidat": null,
+     "categorie": "non chiffrée",
+     "traitement": "aucun repère pour la mesure telle que décrite (fiche) : 0 ; autre bout 4,5 (TEPA, repère jugé trop haut par la fiche)",
+     "retenu": 0,
+     "favorable": 0,
+     "defavorable": -4.5,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "P-croiss",
+     "libelle": "« Un quart » de l'effort par la croissance",
+     "source": "philippe/fiche.json totaux.repartition",
+     "nature": "croissance",
+     "montant_candidat": null,
+     "categorie": "croissance",
+     "traitement": "aucun taux publié ; aucun gain de croissance au-delà du consensus : 0",
+     "retenu": 0,
+     "favorable": 0,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    }
+   ],
+   "remarques": [
+    "Mesures précises non chiffrées faute de donnée dans la fiche (comptées 0, ce qui flatte le solde) : IR nul 3 ans après une naissance, 3 000 € de réduction, 500 € au premier emploi, donations, chômage limité à 12 mois, 3 jours de carence, défense."
+   ],
+   "solde_2032": {
+    "sans_fragiles": -11.1,
+    "avec_fragiles": -11.1,
+    "fourchette_sans_fragiles": [
+     -35.8,
+     39.15
+    ],
+    "fourchette_avec_fragiles": [
+     -35.8,
+     39.15
+    ],
+    "part_du_chemin_sans_fragiles": -0.153,
+    "part_du_chemin_avec_fragiles": -0.153
+   },
+   "ca_tient": {
+    "lettre": "D",
+    "lettre_avec_fragiles": "D",
+    "lettres_aux_bouts_sans_fragiles": [
+     "D",
+     "B"
+    ],
+    "lettres_aux_bouts_avec_fragiles": [
+     "D",
+     "B"
+    ],
+    "choix_qui_changent_la_lettre": [
+     "floues créditées au montant du candidat : B (avec fragiles B)",
+     "floues et totaux non détaillés crédités : B (avec fragiles B)"
+    ]
+   },
+   "variantes_ca_tient": [
+    {
+     "variante": "floues créditées au montant du candidat",
+     "solde": 38.9,
+     "lettre": "B",
+     "solde_avec_fragiles": 38.9,
+     "lettre_avec_fragiles": "B",
+     "change_la_lettre": true,
+     "change_la_lettre_avec_fragiles": true
+    },
+    {
+     "variante": "totaux non détaillés crédités",
+     "solde": -11.1,
+     "lettre": "D",
+     "solde_avec_fragiles": -11.1,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "floues et totaux non détaillés crédités",
+     "solde": 38.9,
+     "lettre": "B",
+     "solde_avec_fragiles": 38.9,
+     "lettre_avec_fragiles": "B",
+     "change_la_lettre": true,
+     "change_la_lettre_avec_fragiles": true
+    },
+    {
+     "variante": "écarts confrontés au milieu",
+     "solde": -15.75,
+     "lettre": "D",
+     "solde_avec_fragiles": -15.75,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "écarts confrontés au maximum",
+     "solde": -20.4,
+     "lettre": "D",
+     "solde_avec_fragiles": -20.4,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "chiffrages de l'auteur à l'autre bout",
+     "solde": -11.65,
+     "lettre": "D",
+     "solde_avec_fragiles": -11.65,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "Retraites au repère daté 2032 (20,7)",
+     "solde": -20.4,
+     "lettre": "D",
+     "solde_avec_fragiles": -20.4,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "Postes à l'échelle de la fiche (12,1)",
+     "solde": -11.65,
+     "lettre": "D",
+     "solde_avec_fragiles": -11.65,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    }
+   ],
+   "il_dit_vrai": {
+    "lignes_confrontees": 1,
+    "lignes": [
+     {
+      "id": "A1",
+      "montant": 30,
+      "ecart_min": 0.0,
+      "ecart_max": 9.3
+     }
+    ],
+    "lettre": "rien à vérifier",
+    "mention": "moins de 3 montants confrontés"
+   }
+  },
+  "retailleau": {
+   "nom": "Bruno Retailleau",
+   "liste_a_part": false,
+   "composantes": [
+    {
+     "id": "F3-1",
+     "libelle": "400 000 départs à la retraite non remplacés",
+     "source": "retailleau/fiche.json fact_check.confrontes F3-1",
+     "nature": "économie ou recette",
+     "montant_candidat": 25.0,
+     "categorie": "confrontée",
+     "traitement": "confrontée : 25.0 - écart min 4.8 (notre incertitude profite au candidat) ; autre bout 25.0 - 4.8",
+     "retenu": 20.2,
+     "favorable": 20.2,
+     "defavorable": 20.2,
+     "milieu": 20.2,
+     "fragile": false,
+     "ecart_max_applique": 20.2
+    },
+    {
+     "id": "F3-3a",
+     "libelle": "Agences et opérateurs : structures",
+     "source": "retailleau/fiche.json fact_check.confrontes F3-3a",
+     "nature": "économie ou recette",
+     "montant_candidat": 4.0,
+     "categorie": "confrontée",
+     "traitement": "confrontée : 4.0 - écart min 1.0 (notre incertitude profite au candidat) ; autre bout 4.0 - 3.46",
+     "retenu": 3.0,
+     "favorable": 3.0,
+     "defavorable": 0.54,
+     "milieu": 1.77,
+     "fragile": false,
+     "ecart_max_applique": 0.54
+    },
+    {
+     "id": "F7",
+     "libelle": "Arrêts maladie",
+     "source": "retailleau/fiche.json fact_check.confrontes F7",
+     "nature": "économie ou recette",
+     "montant_candidat": 4.0,
+     "categorie": "confrontée",
+     "traitement": "confrontée : 4.0 - écart min 0.0 (notre incertitude profite au candidat) ; autre bout 4.0 - 2.0",
+     "retenu": 4.0,
+     "favorable": 4.0,
+     "defavorable": 2.0,
+     "milieu": 3.0,
+     "fragile": false,
+     "ecart_max_applique": 2.0
+    },
+    {
+     "id": "F10-2",
+     "libelle": "Travail dissimulé : « encaisser la moitié des redressements »",
+     "source": "retailleau/fiche.json fact_check.confrontes F10-2",
+     "nature": "économie ou recette",
+     "montant_candidat": 1.6,
+     "categorie": "confrontée",
+     "traitement": "confrontée : 1.6 - écart min 0.96 (notre incertitude profite au candidat) ; autre bout 1.6 - 0.96",
+     "retenu": 0.64,
+     "favorable": 0.64,
+     "defavorable": 0.64,
+     "milieu": 0.64,
+     "fragile": false,
+     "ecart_max_applique": 0.64
+    },
+    {
+     "id": "F8-1",
+     "libelle": "Assurance chômage : règles de juin 2024",
+     "source": "retailleau/fiche.json fact_check.confrontes F8-1",
+     "nature": "économie ou recette",
+     "montant_candidat": 4.5,
+     "categorie": "confrontée",
+     "traitement": "confrontée : 4.5 - écart min 0.0 (notre incertitude profite au candidat) ; autre bout 4.5 - 0.5",
+     "retenu": 4.5,
+     "favorable": 4.5,
+     "defavorable": 4.0,
+     "milieu": 4.25,
+     "fragile": false,
+     "ecart_max_applique": 4.0
+    },
+    {
+     "id": "F8-3",
+     "libelle": "Assurance chômage : frontaliers",
+     "source": "retailleau/fiche.json fact_check.confrontes F8-3",
+     "nature": "économie ou recette",
+     "montant_candidat": 0.6,
+     "categorie": "confrontée",
+     "traitement": "confrontée : 0.6 - écart min 0.0 (notre incertitude profite au candidat) ; autre bout 0.6 - 0.35",
+     "retenu": 0.6,
+     "favorable": 0.6,
+     "defavorable": 0.25,
+     "milieu": 0.425,
+     "fragile": false,
+     "ecart_max_applique": 0.25
+    },
+    {
+     "id": "F6-5",
+     "libelle": "RAFP doublée sur les primes",
+     "source": "retailleau/fiche.json fact_check.confrontes F6-5",
+     "nature": "économie ou recette",
+     "montant_candidat": 4.3,
+     "categorie": "confrontée",
+     "traitement": "confrontée : 4.3 - écart min 2.24 (notre incertitude profite au candidat) ; autre bout 4.3 - 3.27",
+     "retenu": 2.06,
+     "favorable": 2.06,
+     "defavorable": 1.03,
+     "milieu": 1.545,
+     "fragile": false,
+     "ecart_max_applique": 1.03
+    },
+    {
+     "id": "F8-4",
+     "libelle": "Hausse mécanique de l'impôt sur les sociétés",
+     "source": "retailleau/fiche.json fact_check.confrontes F8-4",
+     "nature": "économie ou recette",
+     "montant_candidat": 4.0,
+     "categorie": "confrontée",
+     "traitement": "confrontée : 4.0 - écart min 0.25 (notre incertitude profite au candidat) ; autre bout 4.0 - 0.25",
+     "retenu": 3.75,
+     "favorable": 3.75,
+     "defavorable": 3.75,
+     "milieu": 3.75,
+     "fragile": false,
+     "ecart_max_applique": 3.75
+    },
+    {
+     "id": "F14-C3S",
+     "libelle": "Suppression de la C3S",
+     "source": "retailleau/fiche.json fact_check.confrontes F14-C3S",
+     "nature": "coût",
+     "montant_candidat": 5.3,
+     "categorie": "confrontée",
+     "traitement": "coût confronté : -(5.3 + écart min 0.0) ; autre bout -(5.3 + 0.0)",
+     "retenu": -5.3,
+     "favorable": -5.3,
+     "defavorable": -5.3,
+     "milieu": -5.3,
+     "fragile": false,
+     "ecart_max_applique": -5.3
+    },
+    {
+     "id": "F14-CVAE",
+     "libelle": "Suppression « définitive » de la CVAE",
+     "source": "retailleau/fiche.json fact_check.confrontes F14-CVAE",
+     "nature": "coût",
+     "montant_candidat": 4.3,
+     "categorie": "confrontée",
+     "traitement": "la CVAE disparaît déjà en 2030 en droit actuel : coût réel nul en 2032 (vérification) ; autre bout : coût annoncé 4,3",
+     "retenu": 0,
+     "favorable": 0,
+     "defavorable": -4.3,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "F3-2",
+     "libelle": "Opérateurs hors départs",
+     "source": "retailleau/fiche.json fact_check.non_verifiables F3-2",
+     "nature": "économie",
+     "montant_candidat": 5.0,
+     "categorie": "non vérifiable floue",
+     "traitement": "non crédité : aucun levier décrit ni source ; crédité au bout favorable",
+     "retenu": 0,
+     "favorable": 5.0,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "F3-3b",
+     "libelle": "Agences : concours recentrés",
+     "source": "retailleau/fiche.json fact_check.non_verifiables F3-3b",
+     "nature": "économie",
+     "montant_candidat": 3.5,
+     "categorie": "non vérifiable précise",
+     "traitement": "crédité au montant du candidat : enveloppe de coupe (choix du candidat)",
+     "retenu": 3.5,
+     "favorable": 3.5,
+     "defavorable": 3.5,
+     "milieu": 3.5,
+     "fragile": false
+    },
+    {
+     "id": "F3-4",
+     "libelle": "Budget base zéro sur les interventions",
+     "source": "retailleau/fiche.json fact_check.non_verifiables F3-4",
+     "nature": "économie",
+     "montant_candidat": 11.5,
+     "categorie": "non vérifiable floue",
+     "traitement": "non crédité : « budget base zéro » : méthode, pas mesure ; gain non reconstituable ; crédité au bout favorable",
+     "retenu": 0,
+     "favorable": 11.5,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "F3-5",
+     "libelle": "Doublons État-collectivités",
+     "source": "retailleau/fiche.json fact_check.non_verifiables F3-5",
+     "nature": "économie",
+     "montant_candidat": 4.0,
+     "categorie": "non vérifiable précise",
+     "traitement": "crédité au montant du candidat : levier identifié (doublons du rapport Ravignon)",
+     "retenu": 4.0,
+     "favorable": 4.0,
+     "defavorable": 4.0,
+     "milieu": 4.0,
+     "fragile": false
+    },
+    {
+     "id": "F3-6",
+     "libelle": "Absentéisme (3 jours de carence, autorisations d'absence)",
+     "source": "retailleau/fiche.json fact_check.non_verifiables F3-6",
+     "nature": "économie",
+     "montant_candidat": 3.0,
+     "categorie": "non vérifiable précise",
+     "traitement": "crédité au montant du candidat : levier précis (3 jours de carence, autorisations d'absence)",
+     "retenu": 3.0,
+     "favorable": 3.0,
+     "defavorable": 3.0,
+     "milieu": 3.0,
+     "fragile": false
+    },
+    {
+     "id": "F4",
+     "libelle": "Périmètre de l'État : 8 lignes d'enveloppes (hors « autres » et hors volet État de l'immigration)",
+     "source": "retailleau/fiche.json fact_check.non_verifiables F4 ; notes_lecture fiche 4",
+     "nature": "économie",
+     "montant_candidat": 32,
+     "categorie": "non vérifiable précise",
+     "traitement": "enveloppes de coupe créditées (24,1) ; « immigration volet État 3 » retiré car déjà compté dans les lignes de la fiche 9 (le livret fait 200 pour 197) ; « autres 4,9 » traité à part (flou)",
+     "retenu": 24.1,
+     "favorable": 24.1,
+     "defavorable": 24.1,
+     "milieu": 24.1,
+     "fragile": false
+    },
+    {
+     "id": "F4-autres",
+     "libelle": "Périmètre de l'État : « autres »",
+     "source": "retailleau/fiche.json notes_lecture fiche 4",
+     "nature": "économie",
+     "montant_candidat": 4.9,
+     "categorie": "non vérifiable floue",
+     "traitement": "montant sans mesure : non crédité ; crédité au bout favorable",
+     "retenu": 0,
+     "favorable": 4.9,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "F5-1",
+     "libelle": "Fraude fiscale : grands montages",
+     "source": "retailleau/fiche.json fact_check.non_verifiables F5-1",
+     "nature": "économie",
+     "montant_candidat": 2.7,
+     "categorie": "non vérifiable précise",
+     "traitement": "crédité au montant du candidat : levier identifié (gel des avoirs), borné par l'écart notifié-recouvré",
+     "retenu": 2.7,
+     "favorable": 2.7,
+     "defavorable": 2.7,
+     "milieu": 2.7,
+     "fragile": false
+    },
+    {
+     "id": "F5-2",
+     "libelle": "Contrôles fiscaux par l'IA",
+     "source": "retailleau/fiche.json fact_check.non_verifiables F5-2",
+     "nature": "économie",
+     "montant_candidat": 1.6,
+     "categorie": "non vérifiable floue",
+     "traitement": "non crédité : contrôles par l'IA sans paramètre ni base ; crédité au bout favorable",
+     "retenu": 0,
+     "favorable": 1.6,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "F5-3",
+     "libelle": "Fraude aux aides publiques",
+     "source": "retailleau/fiche.json fact_check.non_verifiables F5-3",
+     "nature": "économie",
+     "montant_candidat": 0.7,
+     "categorie": "non vérifiable floue",
+     "traitement": "non crédité : sans base ni source ; crédité au bout favorable",
+     "retenu": 0,
+     "favorable": 0.7,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "F5-4",
+     "libelle": "Associations (3 x 1)",
+     "source": "retailleau/fiche.json fact_check.non_verifiables F5-4",
+     "nature": "économie",
+     "montant_candidat": 3.0,
+     "categorie": "non vérifiable précise",
+     "traitement": "crédité au montant du candidat : scénario 3 du rapport IGF-IGÉSR cité",
+     "retenu": 3.0,
+     "favorable": 3.0,
+     "defavorable": 3.0,
+     "milieu": 3.0,
+     "fragile": false
+    },
+    {
+     "id": "F6-1",
+     "libelle": "Retraites : mesures d'âge (63 ans, taux plein à 65 ans)",
+     "source": "retailleau/fiche.json fact_check.non_verifiables F6-1 ; incoherences",
+     "nature": "économie",
+     "montant_candidat": "12 ou 9",
+     "categorie": "non vérifiable précise",
+     "traitement": "deux chiffres du candidat (12 dans le livret, « près de 9 » sur la page de la mesure) : le moins favorable, 9, est retenu ; 12 au bout favorable",
+     "retenu": 9,
+     "favorable": 12,
+     "defavorable": 9,
+     "milieu": 9,
+     "fragile": false
+    },
+    {
+     "id": "F6-6",
+     "libelle": "Régimes spéciaux",
+     "source": "retailleau/fiche.json fact_check.non_verifiables F6-6",
+     "nature": "économie",
+     "montant_candidat": 3.0,
+     "categorie": "non vérifiable précise",
+     "traitement": "crédité au montant du candidat : levier précis (régimes spéciaux), effet progressif",
+     "retenu": 3.0,
+     "favorable": 3.0,
+     "defavorable": 3.0,
+     "milieu": 3.0,
+     "fragile": false
+    },
+    {
+     "id": "F6-7",
+     "libelle": "Retraites : fraude, indus, gestion",
+     "source": "retailleau/fiche.json fact_check.non_verifiables F6-7",
+     "nature": "économie",
+     "montant_candidat": 2.0,
+     "categorie": "non vérifiable floue",
+     "traitement": "non crédité : fraude, indus, gestion : sans source ni levier ; crédité au bout favorable",
+     "retenu": 0,
+     "favorable": 2.0,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "F8-2",
+     "libelle": "Compte social unique (plafond 70 % du SMIC)",
+     "source": "retailleau/fiche.json fact_check.non_verifiables F8-2",
+     "nature": "économie",
+     "montant_candidat": 10.0,
+     "categorie": "non vérifiable précise",
+     "traitement": "crédité au montant du candidat : paramètre publié (plafond de 70 % du SMIC net)",
+     "retenu": 10.0,
+     "favorable": 10.0,
+     "defavorable": 10.0,
+     "milieu": 10.0,
+     "fragile": false
+    },
+    {
+     "id": "F8-1b",
+     "libelle": "Chômage : ruptures conventionnelles",
+     "source": "retailleau/fiche.json fact_check.non_verifiables F8-1b",
+     "nature": "économie",
+     "montant_candidat": 7.5,
+     "categorie": "non vérifiable précise",
+     "traitement": "crédité au montant du candidat : paramètres publiés (6 mois, plafond) ; méthode du candidat erronée selon la fiche, écart non chiffrable",
+     "retenu": 7.5,
+     "favorable": 7.5,
+     "defavorable": 7.5,
+     "milieu": 7.5,
+     "fragile": false
+    },
+    {
+     "id": "F8-1c",
+     "libelle": "Chômage : fin de l'alternance emploi-chômage",
+     "source": "retailleau/fiche.json fact_check.non_verifiables F8-1c",
+     "nature": "économie",
+     "montant_candidat": 1.5,
+     "categorie": "non vérifiable précise",
+     "traitement": "crédité au montant du candidat : paramètres publiés (rechargement 9 ou 12 mois)",
+     "retenu": 1.5,
+     "favorable": 1.5,
+     "defavorable": 1.5,
+     "milieu": 1.5,
+     "fragile": false
+    },
+    {
+     "id": "F8-5",
+     "libelle": "Revenu d'incitation à l'activité",
+     "source": "retailleau/fiche.json fact_check.non_verifiables F8-5",
+     "nature": "économie",
+     "montant_candidat": 2.0,
+     "categorie": "non vérifiable précise",
+     "traitement": "crédité au montant du candidat : paramètres publiés (300 €, -30 % du salaire)",
+     "retenu": 2.0,
+     "favorable": 2.0,
+     "defavorable": 2.0,
+     "milieu": 2.0,
+     "fragile": false
+    },
+    {
+     "id": "F9",
+     "libelle": "Immigration hors référendum (6 lignes)",
+     "source": "retailleau/fiche.json fact_check.non_verifiables F9 ; incoherences",
+     "nature": "économie",
+     "montant_candidat": 5.5,
+     "categorie": "non vérifiable précise",
+     "traitement": "chiffres de l'OID crédités ; hébergement OQTF ramené de 0,5 à 0,19, chiffre de la propre source du candidat (incohérence relevée)",
+     "retenu": 5.19,
+     "favorable": 5.5,
+     "defavorable": 5.19,
+     "milieu": 5.19,
+     "fragile": false
+    },
+    {
+     "id": "F10-1",
+     "libelle": "Fraude aux prestations (2,7 moins l'ajustement de 0,3 du tableau de la fiche 10)",
+     "source": "retailleau/fiche.json fact_check.non_verifiables F10-1 ; notes_lecture fiche 10",
+     "nature": "économie",
+     "montant_candidat": 2.4,
+     "categorie": "non vérifiable floue",
+     "traitement": "taux de recouvrement supposé, sans instrument : non crédité ; 2,4 au bout favorable",
+     "retenu": 0,
+     "favorable": 2.4,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "F11",
+     "libelle": "Coûts de gestion de la Sécurité sociale",
+     "source": "retailleau/fiche.json fact_check.non_verifiables F11",
+     "nature": "économie",
+     "montant_candidat": 4.0,
+     "categorie": "non vérifiable floue",
+     "traitement": "non crédité : coûts de gestion : objectif sans levier ; crédité au bout favorable",
+     "retenu": 0,
+     "favorable": 4.0,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "F12",
+     "libelle": "Collectivités (fonctionnement hors personnel)",
+     "source": "retailleau/fiche.json fact_check.non_verifiables F12",
+     "nature": "économie",
+     "montant_candidat": 10.0,
+     "categorie": "non vérifiable floue",
+     "traitement": "non crédité : « objectif sans levier détaillé » (fiche) ; crédité au bout favorable",
+     "retenu": 0,
+     "favorable": 10.0,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "F8-arr",
+     "libelle": "Ajustement d'arrondi chômage (lignes 14,1, total du candidat 14)",
+     "source": "retailleau/fiche.json notes_lecture fiche 8",
+     "nature": "ajustement",
+     "montant_candidat": -0.1,
+     "categorie": "ajustement",
+     "traitement": "le candidat retient 14 dans son total",
+     "retenu": -0.1,
+     "favorable": -0.1,
+     "defavorable": -0.1,
+     "milieu": -0.1,
+     "fragile": false
+    },
+    {
+     "id": "F6-2",
+     "libelle": "Produits financiers des réserves",
+     "source": "retailleau/fiche.json fact_check.a_risque F6-2",
+     "nature": "économie",
+     "montant_candidat": 7.5,
+     "categorie": "à risque",
+     "traitement": "à risque selon la fiche (rendement de 4,2 % sur des réserves déjà placées : seuls les revenus distribués nouveaux a...) : exclu de la lettre, compté au montant du candidat avec fragiles",
+     "retenu": 7.5,
+     "favorable": 7.5,
+     "defavorable": 7.5,
+     "milieu": 7.5,
+     "fragile": true
+    },
+    {
+     "id": "F6-3",
+     "libelle": "Alignement sur l'Agirc-Arrco",
+     "source": "retailleau/fiche.json fact_check.a_risque F6-3",
+     "nature": "économie",
+     "montant_candidat": 7.2,
+     "categorie": "à risque",
+     "traitement": "à risque selon la fiche (régime géré par les partenaires sociaux, mécanisme non détaillé...) : exclu de la lettre, compté au montant du candidat avec fragiles",
+     "retenu": 7.2,
+     "favorable": 7.2,
+     "defavorable": 7.2,
+     "milieu": 7.2,
+     "fragile": true
+    },
+    {
+     "id": "F6-4",
+     "libelle": "Cotisation dédiée de 1 %",
+     "source": "retailleau/fiche.json fact_check.a_risque F6-4",
+     "nature": "économie",
+     "montant_candidat": 6.0,
+     "categorie": "à risque",
+     "traitement": "à risque selon la fiche (prélèvement nouveau de 1 % sur les salaires versé sur des comptes individuels : recette pu...) : exclu de la lettre, compté au montant du candidat avec fragiles",
+     "retenu": 6.0,
+     "favorable": 6.0,
+     "defavorable": 6.0,
+     "milieu": 6.0,
+     "fragile": true
+    },
+    {
+     "id": "F9-ref",
+     "libelle": "Immigration conditionnée au référendum",
+     "source": "retailleau/fiche.json fact_check.a_risque F9-ref",
+     "nature": "économie",
+     "montant_candidat": 4.5,
+     "categorie": "à risque",
+     "traitement": "à risque selon la fiche (5 ans de séjour (3,6) et asile (0,9)...) : exclu de la lettre, compté au montant du candidat avec fragiles",
+     "retenu": 4.5,
+     "favorable": 4.5,
+     "defavorable": 4.5,
+     "milieu": 4.5,
+     "fragile": true
+    },
+    {
+     "id": "R-rendus",
+     "libelle": "Baisses rendues hors C3S et CVAE (cotisations salariales 15, familles 3, MaPrimeRénov' et CEE 3, cotisations patronales 15, autres impôts de production 5,4)",
+     "source": "retailleau/fiche.json totaux.rendus_detail",
+     "nature": "coût",
+     "montant_candidat": 41.4,
+     "categorie": "enveloppe",
+     "traitement": "baisses décidées : coût certain",
+     "retenu": -41.4,
+     "favorable": -41.4,
+     "defavorable": -41.4,
+     "milieu": -41.4,
+     "fragile": false
+    },
+    {
+     "id": "R-seuil0",
+     "libelle": "Seuil « zéro cotisation » (dit autofinancé)",
+     "source": "retailleau/fiche.json totaux.autofinances ; notes_lecture 03.02 et livret Travail",
+     "nature": "coût",
+     "montant_candidat": 10,
+     "categorie": "autofinancement non crédité",
+     "traitement": "la neutralité repose sur 16 heures travaillées en plus (effet de comportement) : non créditée ; coût statique sur les heures déjà faites, 4,3 (chiffre du candidat) ; 0 au bout favorable (lecture de la fiche)",
+     "retenu": -4.3,
+     "favorable": 0,
+     "defavorable": -4.3,
+     "milieu": -4.3,
+     "fragile": false
+    },
+    {
+     "id": "R-CEE",
+     "libelle": "Fin des CEE (dite autofinancée)",
+     "source": "retailleau/fiche.json totaux.autofinances ; notes_lecture 08.07",
+     "nature": "neutre",
+     "montant_candidat": 4,
+     "categorie": "neutre",
+     "traitement": "« coût budgétaire nul » : les CEE ne passent pas par le budget",
+     "retenu": 0,
+     "favorable": 0,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "R-RF",
+     "libelle": "Revenu familial à budget constant (41 supprimés, 40,3 de coût, bonus du 3e enfant, gestion 0,6 à 0,8)",
+     "source": "retailleau/fiche.json totaux.hors_totaux_budget_constant ; incoherences",
+     "nature": "coût",
+     "montant_candidat": null,
+     "categorie": "chiffrage du candidat hors total",
+     "traitement": "bonus du 3e enfant : 3 (note du livret) ou 1,5 (texte) : le moins favorable, 3, est retenu ; gestion au milieu de la fourchette du candidat (0,7)",
+     "retenu": -1.6,
+     "favorable": -0.1,
+     "defavorable": -1.7,
+     "milieu": -1.6,
+     "fragile": false
+    },
+    {
+     "id": "R-hors",
+     "libelle": "Coûts chiffrés hors totaux : IA 9,8 sur 5 ans (1,96/an), Fonds France Production 0,2, éloignements 2,4",
+     "source": "retailleau/fiche.json notes.trous.hors_totaux",
+     "nature": "coût",
+     "montant_candidat": 4.56,
+     "categorie": "chiffrage du candidat hors total",
+     "traitement": "montants du candidat ; IA ramenée à l'année",
+     "retenu": -4.56,
+     "favorable": -4.56,
+     "defavorable": -4.56,
+     "milieu": -4.56,
+     "fragile": false
+    },
+    {
+     "id": "R-9000",
+     "libelle": "9 000 € par logement neuf versés aux communes",
+     "source": "retailleau/fiche.json notes.sensibilite.logement_9000_euros ; notes_lecture 06.02",
+     "nature": "coût",
+     "montant_candidat": null,
+     "categorie": "chiffrage de l'auteur",
+     "traitement": "mesure précise : 270 000 mises en chantier x 9 000 € = 2,4 (hypothèse la plus favorable) ; 450 000 visés = 4,1 ; le retour de TVA invoqué par le candidat est un effet de comportement, non crédité",
+     "retenu": -2.4,
+     "favorable": -2.4,
+     "defavorable": -4.1,
+     "milieu": -2.4,
+     "fragile": false
+    }
+   ],
+   "remarques": [
+    "Mesures précises non chiffrées faute de donnée dans la fiche (0) : épargne retraite, intérêts d'emprunt déductibles, dons de 150 000 €, statut du bailleur, indemnisation des expulsions, professeurs +135 à +300 €, seniors, stocks d'uranium ; thèmes Justice, Sécurité, Santé « à venir ».",
+    "Lignes « à risque » de la fiche : deux relèvent de la comptabilité nationale (réserves, cotisation de 1 % versée sur des comptes individuels) plus que du droit ; même traitement que les fragiles (exclues de la lettre)."
+   ],
+   "solde_2032": {
+    "sans_fragiles": 57.58,
+    "avec_fragiles": 82.78,
+    "fourchette_sans_fragiles": [
+     45.14,
+     108.79
+    ],
+    "fourchette_avec_fragiles": [
+     70.34,
+     133.99
+    ],
+    "part_du_chemin_sans_fragiles": 0.794,
+    "part_du_chemin_avec_fragiles": 1.142
+   },
+   "ca_tient": {
+    "lettre": "B",
+    "lettre_avec_fragiles": "A",
+    "lettres_aux_bouts_sans_fragiles": [
+     "B",
+     "A"
+    ],
+    "lettres_aux_bouts_avec_fragiles": [
+     "B",
+     "A"
+    ],
+    "choix_qui_changent_la_lettre": [
+     "floues créditées au montant du candidat : A (avec fragiles A)",
+     "floues et totaux non détaillés crédités : A (avec fragiles A)"
+    ]
+   },
+   "variantes_ca_tient": [
+    {
+     "variante": "floues créditées au montant du candidat",
+     "solde": 99.68,
+     "lettre": "A",
+     "solde_avec_fragiles": 124.88,
+     "lettre_avec_fragiles": "A",
+     "change_la_lettre": true,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "totaux non détaillés crédités",
+     "solde": 57.58,
+     "lettre": "B",
+     "solde_avec_fragiles": 82.78,
+     "lettre_avec_fragiles": "A",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "floues et totaux non détaillés crédités",
+     "solde": 99.68,
+     "lettre": "A",
+     "solde_avec_fragiles": 124.88,
+     "lettre_avec_fragiles": "A",
+     "change_la_lettre": true,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "écarts confrontés au milieu",
+     "solde": 54.41,
+     "lettre": "B",
+     "solde_avec_fragiles": 79.61,
+     "lettre_avec_fragiles": "A",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "écarts confrontés au maximum",
+     "solde": 51.24,
+     "lettre": "B",
+     "solde_avec_fragiles": 76.44,
+     "lettre_avec_fragiles": "A",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "chiffrages de l'auteur à l'autre bout",
+     "solde": 55.88,
+     "lettre": "B",
+     "solde_avec_fragiles": 81.08,
+     "lettre_avec_fragiles": "A",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "Âge de départ à 12 (livret)",
+     "solde": 60.58,
+     "lettre": "B",
+     "solde_avec_fragiles": 85.78,
+     "lettre_avec_fragiles": "A",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "CVAE au coût annoncé (4,3)",
+     "solde": 53.28,
+     "lettre": "B",
+     "solde_avec_fragiles": 78.48,
+     "lettre_avec_fragiles": "A",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "Seuil zéro cotisation autofinancé (0)",
+     "solde": 61.88,
+     "lettre": "B",
+     "solde_avec_fragiles": 87.08,
+     "lettre_avec_fragiles": "A",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "9 000 € par logement non comptés (fiche)",
+     "solde": 59.98,
+     "lettre": "B",
+     "solde_avec_fragiles": 85.18,
+     "lettre_avec_fragiles": "A",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    }
+   ],
+   "il_dit_vrai": {
+    "lignes_confrontees": 10,
+    "lignes": [
+     {
+      "id": "F3-1",
+      "montant": 25.0,
+      "ecart_min": 4.8,
+      "ecart_max": 4.8
+     },
+     {
+      "id": "F3-3a",
+      "montant": 4.0,
+      "ecart_min": 1.0,
+      "ecart_max": 3.46
+     },
+     {
+      "id": "F7",
+      "montant": 4.0,
+      "ecart_min": 0.0,
+      "ecart_max": 2.0
+     },
+     {
+      "id": "F10-2",
+      "montant": 1.6,
+      "ecart_min": 0.96,
+      "ecart_max": 0.96
+     },
+     {
+      "id": "F8-1",
+      "montant": 4.5,
+      "ecart_min": 0.0,
+      "ecart_max": 0.5
+     },
+     {
+      "id": "F8-3",
+      "montant": 0.6,
+      "ecart_min": 0.0,
+      "ecart_max": 0.35
+     },
+     {
+      "id": "F6-5",
+      "montant": 4.3,
+      "ecart_min": 2.24,
+      "ecart_max": 3.27
+     },
+     {
+      "id": "F8-4",
+      "montant": 4.0,
+      "ecart_min": 0.25,
+      "ecart_max": 0.25
+     },
+     {
+      "id": "F14-C3S",
+      "montant": 5.3,
+      "ecart_min": 0.0,
+      "ecart_max": 0.0
+     },
+     {
+      "id": "F14-CVAE",
+      "montant": 4.3,
+      "ecart_min": 0.0,
+      "ecart_max": 0.0
+     }
+    ],
+    "montant_confronte": 57.6,
+    "ecarts_min": 9.25,
+    "ecarts_milieu": 12.42,
+    "ecarts_max": 15.59,
+    "taux": 0.16059,
+    "lettre": "B",
+    "taux_milieu": 0.21562,
+    "lettre_milieu": "B",
+    "taux_max": 0.27066,
+    "lettre_max": "C",
+    "sensibilite_5_ans_de_sejour_confrontes": {
+     "taux": 0.16585,
+     "lettre": "B"
+    }
+   }
+  },
+  "lisnard": {
+   "nom": "David Lisnard",
+   "liste_a_part": false,
+   "composantes": [
+    {
+     "id": "A6",
+     "libelle": "Cinq ans de résidence pour les prestations non contributives",
+     "source": "lisnard/fiche.json fact_check.confrontes A6",
+     "nature": "économie ou recette",
+     "montant_candidat": 8.0,
+     "categorie": "confrontée",
+     "traitement": "confrontée : 8.0 - écart min 5.3 (notre incertitude profite au candidat) ; autre bout 8.0 - 6.4",
+     "retenu": 2.7,
+     "favorable": 2.7,
+     "defavorable": 1.6,
+     "milieu": 2.15,
+     "fragile": false,
+     "ecart_max_applique": 1.6
+    },
+    {
+     "id": "A1",
+     "libelle": "200 Md€ d'économies « documentées », non ventilées (hors A6)",
+     "source": "lisnard/fiche.json fact_check.non_verifiables A1 ; notes.trous.non_rattache",
+     "nature": "économie",
+     "montant_candidat": 192,
+     "categorie": "non rattaché",
+     "traitement": "total annoncé non détaillé (192 sur 200) : non crédité ; crédité au bout favorable",
+     "retenu": 0,
+     "favorable": 192,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "A7",
+     "libelle": "AME remplacée, économie « réaffectée intégralement »",
+     "source": "lisnard/fiche.json fact_check.non_verifiables A7",
+     "nature": "neutre",
+     "montant_candidat": 0.7,
+     "categorie": "neutre",
+     "traitement": "réaffectée aux déserts médicaux : nulle pour le solde",
+     "retenu": 0,
+     "favorable": 0,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "A3",
+     "libelle": "Baisse des cotisations des actifs",
+     "source": "lisnard/fiche.json fact_check.enveloppes_non_confrontees A3",
+     "nature": "coût",
+     "montant_candidat": 120,
+     "categorie": "enveloppe",
+     "traitement": "baisse décidée : coût certain",
+     "retenu": -120,
+     "favorable": -120,
+     "defavorable": -120,
+     "milieu": -120,
+     "fragile": false
+    },
+    {
+     "id": "A4",
+     "libelle": "Baisse des impôts de production (dont C3S et CVAE, ligne A8 incluse)",
+     "source": "lisnard/fiche.json fact_check.enveloppes_non_confrontees A4",
+     "nature": "coût",
+     "montant_candidat": 40,
+     "categorie": "enveloppe",
+     "traitement": "enveloppe de 40 ; la ligne A8 (11,5, texte ancien) est comprise dedans",
+     "retenu": -40,
+     "favorable": -40,
+     "defavorable": -40,
+     "milieu": -40,
+     "fragile": false
+    },
+    {
+     "id": "A5",
+     "libelle": "40 Md€ « au désendettement ou à la modernisation de l'État »",
+     "source": "lisnard/fiche.json fact_check.enveloppes_non_confrontees A5 ; incoherences",
+     "nature": "coût",
+     "montant_candidat": 40,
+     "categorie": "lecture du candidat",
+     "traitement": "deux affectations dites par le candidat (dette dans la FAQ, hausses de rémunération à Saint-Raphaël) : la moins favorable, dépense de 40, est retenue ; 0 au bout favorable",
+     "retenu": -40,
+     "favorable": 0,
+     "defavorable": -40,
+     "milieu": -40,
+     "fragile": false
+    },
+    {
+     "id": "L-ens",
+     "libelle": "Enseignants +20 %",
+     "source": "lisnard/fiche.json notes.trous.hors_totaux_calc",
+     "nature": "coût",
+     "montant_candidat": null,
+     "categorie": "chiffrage de l'auteur",
+     "traitement": "compris dans les 40 de « modernisation » retenus en dépense : 0 (de même au bout défavorable, pour ne pas compter deux fois) ; si les 40 vont à la dette (bout favorable), 5,8 (Montaigne, version modulée), jusqu'à 11,1",
+     "retenu": 0,
+     "favorable": -5.8,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "L-transm",
+     "libelle": "Transmission d'entreprise « totalement libérée »",
+     "source": "lisnard/fiche.json notes.trous.hors_totaux_bas",
+     "nature": "coût",
+     "montant_candidat": null,
+     "categorie": "chiffrage de l'auteur",
+     "traitement": "plus de 5 Md€/an (Institut Montaigne 2022, mesure identique)",
+     "retenu": -5.0,
+     "favorable": -5.0,
+     "defavorable": -5.0,
+     "milieu": -5.0,
+     "fragile": false
+    },
+    {
+     "id": "L-IS",
+     "libelle": "IS ramené à 20 % avec une part de 0 à 5 % aux collectivités",
+     "source": "lisnard/fiche.json mesures_sans_montant",
+     "nature": "coût",
+     "montant_candidat": null,
+     "categorie": "non chiffrée",
+     "traitement": "effet net incertain (part locale) : 0 ; autre bout 6,6 (5 points au coût de la baisse de 33,3 à 25 %, 11 Md€ pour 8,3 points, règle de proportion de l'auteur)",
+     "retenu": 0,
+     "favorable": 0,
+     "defavorable": -6.6,
+     "milieu": 0,
+     "fragile": false
+    }
+   ],
+   "remarques": [
+    "Non chiffrées (0) : barème des successions, défense, prisons, magistrats, médecins, versement automatique des prestations, capitalisation ; alignement de la CSG des actifs sur 6,6 % dit compris dans les 120.",
+    "La condition de cinq ans de résidence n'est pas classée « à risque » par la fiche, alors que la ligne voisine de Retailleau l'est (conditionnée à un référendum) : effet 2,7 Md€, sans effet sur la lettre."
+   ],
+   "solde_2032": {
+    "sans_fragiles": -202.3,
+    "avec_fragiles": -202.3,
+    "fourchette_sans_fragiles": [
+     -210.0,
+     23.9
+    ],
+    "fourchette_avec_fragiles": [
+     -210.0,
+     23.9
+    ],
+    "part_du_chemin_sans_fragiles": -2.79,
+    "part_du_chemin_avec_fragiles": -2.79
+   },
+   "ca_tient": {
+    "lettre": "D",
+    "lettre_avec_fragiles": "D",
+    "lettres_aux_bouts_sans_fragiles": [
+     "D",
+     "C"
+    ],
+    "lettres_aux_bouts_avec_fragiles": [
+     "D",
+     "C"
+    ],
+    "choix_qui_changent_la_lettre": []
+   },
+   "variantes_ca_tient": [
+    {
+     "variante": "floues créditées au montant du candidat",
+     "solde": -202.3,
+     "lettre": "D",
+     "solde_avec_fragiles": -202.3,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "totaux non détaillés crédités",
+     "solde": -10.3,
+     "lettre": "D",
+     "solde_avec_fragiles": -10.3,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "floues et totaux non détaillés crédités",
+     "solde": -10.3,
+     "lettre": "D",
+     "solde_avec_fragiles": -10.3,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "écarts confrontés au milieu",
+     "solde": -202.85,
+     "lettre": "D",
+     "solde_avec_fragiles": -202.85,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "écarts confrontés au maximum",
+     "solde": -203.4,
+     "lettre": "D",
+     "solde_avec_fragiles": -203.4,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "chiffrages de l'auteur à l'autre bout",
+     "solde": -202.3,
+     "lettre": "D",
+     "solde_avec_fragiles": -202.3,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "40 Md€ affectés à la dette (FAQ)",
+     "solde": -168.1,
+     "lettre": "D",
+     "solde_avec_fragiles": -168.1,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    }
+   ],
+   "il_dit_vrai": {
+    "lignes_confrontees": 2,
+    "lignes": [
+     {
+      "id": "A6",
+      "montant": 8.0,
+      "ecart_min": 5.3,
+      "ecart_max": 6.4
+     },
+     {
+      "id": "A8",
+      "montant": 11.5,
+      "ecart_min": 0.0,
+      "ecart_max": 0.0
+     }
+    ],
+    "lettre": "rien à vérifier",
+    "mention": "moins de 3 montants confrontés"
+   }
+  },
+  "villepin": {
+   "nom": "Dominique de Villepin",
+   "liste_a_part": false,
+   "composantes": [
+    {
+     "id": "M3",
+     "libelle": "Abolition des niches : part au déficit",
+     "source": "villepin/fiche.json fact_check.non_verifiables M3 ; fact_check.controles",
+     "nature": "économie",
+     "montant_candidat": "43,3 ou 12",
+     "categorie": "non vérifiable précise",
+     "traitement": "deux chiffres dans le même texte (deux tiers de 65 = 43,3 ; clé des tiers : 12 au déficit sur 34) : le moins favorable, 12, est retenu ; 43,3 au bout favorable",
+     "retenu": 12,
+     "favorable": 43.3,
+     "defavorable": 12,
+     "milieu": 12,
+     "fragile": false
+    },
+    {
+     "id": "M5",
+     "libelle": "Impôt unique sur le patrimoine",
+     "source": "villepin/fiche.json fact_check.confrontes M5",
+     "nature": "recette",
+     "montant_candidat": 8.0,
+     "categorie": "confrontée",
+     "traitement": "confrontée, prudente (écart nul) : 8 ; autre bout 3 (barème de l'ISF 2017, sensibilité de la fiche)",
+     "retenu": 8.0,
+     "favorable": 8.0,
+     "defavorable": 3.0,
+     "milieu": 8.0,
+     "fragile": false
+    },
+    {
+     "id": "M6",
+     "libelle": "Fiscalité environnementale 9 Md€",
+     "source": "villepin/fiche.json fact_check.non_verifiables M6",
+     "nature": "recette",
+     "montant_candidat": 9,
+     "categorie": "non vérifiable floue",
+     "traitement": "taux non publié et recettes annoncées comme redistribuées en dividende climat : non créditée ; 9 au bout favorable",
+     "retenu": 0,
+     "favorable": 9,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "M7",
+     "libelle": "Fraude fiscale et sociale 2,5 Md€",
+     "source": "villepin/fiche.json fact_check.non_verifiables M7",
+     "nature": "recette",
+     "montant_candidat": 2.5,
+     "categorie": "non vérifiable floue",
+     "traitement": "sans instrument (« préconisations de la Cour des comptes ») : non créditée ; bout favorable",
+     "retenu": 0,
+     "favorable": 2.5,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "M2-reste",
+     "libelle": "Reste des 65 Md€ « par les mesures » non rattaché",
+     "source": "villepin/fiche.json totaux ; fact_check.controles",
+     "nature": "économie",
+     "montant_candidat": 2.2,
+     "categorie": "non rattaché",
+     "traitement": "65 - 43,3 - 19,5 = 2,2 dans la lecture favorable : non crédité",
+     "retenu": 0,
+     "favorable": 2.2,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "M1-croiss",
+     "libelle": "Apport implicite de la croissance (environ 60 Md€)",
+     "source": "villepin/fiche.json totaux.croissance",
+     "nature": "croissance",
+     "montant_candidat": 60,
+     "categorie": "croissance",
+     "traitement": "non crédité : l'effort de 125 inclut le tendanciel, que la grille ne compte pas ; seules les mesures comptent",
+     "retenu": 0,
+     "favorable": 0,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "V-scol",
+     "libelle": "Personnels scolaires +10 % au moins",
+     "source": "villepin/fiche.json notes.trous.hors_totaux_bas/haut",
+     "nature": "coût",
+     "montant_candidat": null,
+     "categorie": "chiffrage de l'auteur",
+     "traitement": "repère enseignants +10 % : 4,1 (le plus favorable) à 5,8",
+     "retenu": -4.1,
+     "favorable": -4.1,
+     "defavorable": -5.8,
+     "milieu": -4.1,
+     "fragile": false
+    },
+    {
+     "id": "V-prod",
+     "libelle": "Abolition des impôts de production",
+     "source": "villepin/fiche.json mesures_sans_montant ; notes.sensibilite",
+     "nature": "coût",
+     "montant_candidat": null,
+     "categorie": "non chiffrée",
+     "traitement": "périmètre et calendrier non précisés, en partie couverte par les 11 Md€ de compensation : 0 ; autre bout 23,8 (repère W6)",
+     "retenu": 0,
+     "favorable": 0,
+     "defavorable": -23.8,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "V-bascule",
+     "libelle": "Bascule cotisations vers CSG (-20 Md€ de cotisations et « un peu plus d'un point » de CSG par an)",
+     "source": "villepin/fiche.json fact_check.controles",
+     "nature": "neutre",
+     "montant_candidat": 200,
+     "categorie": "lecture du candidat",
+     "traitement": "présentée comme neutre : 0 ; autre bout : un point = 14 Md€ (repère W5), soit 6 Md€ par an non couverts, 30 en 2032 après cinq marches (calcul de l'auteur)",
+     "retenu": 0,
+     "favorable": 0,
+     "defavorable": -30,
+     "milieu": 0,
+     "fragile": false
+    }
+   ],
+   "remarques": [
+    "Candidature non confirmée au 12/11/2026.",
+    "Non chiffrées (0) : électricité -15 %, logement, leasing, R&D, liaison horaire, successions, Fonds France, revenu des artistes."
+   ],
+   "solde_2032": {
+    "sans_fragiles": 15.9,
+    "avec_fragiles": 15.9,
+    "fourchette_sans_fragiles": [
+     -44.6,
+     60.9
+    ],
+    "fourchette_avec_fragiles": [
+     -44.6,
+     60.9
+    ],
+    "part_du_chemin_sans_fragiles": 0.219,
+    "part_du_chemin_avec_fragiles": 0.219
+   },
+   "ca_tient": {
+    "lettre": "C",
+    "lettre_avec_fragiles": "C",
+    "lettres_aux_bouts_sans_fragiles": [
+     "D",
+     "B"
+    ],
+    "lettres_aux_bouts_avec_fragiles": [
+     "D",
+     "B"
+    ],
+    "choix_qui_changent_la_lettre": [
+     "Niches à 43,3 (deux tiers de 65) : B (avec fragiles B)"
+    ]
+   },
+   "variantes_ca_tient": [
+    {
+     "variante": "floues créditées au montant du candidat",
+     "solde": 27.4,
+     "lettre": "C",
+     "solde_avec_fragiles": 27.4,
+     "lettre_avec_fragiles": "C",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "totaux non détaillés crédités",
+     "solde": 18.1,
+     "lettre": "C",
+     "solde_avec_fragiles": 18.1,
+     "lettre_avec_fragiles": "C",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "floues et totaux non détaillés crédités",
+     "solde": 29.6,
+     "lettre": "C",
+     "solde_avec_fragiles": 29.6,
+     "lettre_avec_fragiles": "C",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "écarts confrontés au milieu",
+     "solde": 15.9,
+     "lettre": "C",
+     "solde_avec_fragiles": 15.9,
+     "lettre_avec_fragiles": "C",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "écarts confrontés au maximum",
+     "solde": 15.9,
+     "lettre": "C",
+     "solde_avec_fragiles": 15.9,
+     "lettre_avec_fragiles": "C",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "chiffrages de l'auteur à l'autre bout",
+     "solde": 14.2,
+     "lettre": "C",
+     "solde_avec_fragiles": 14.2,
+     "lettre_avec_fragiles": "C",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "Niches à 43,3 (deux tiers de 65)",
+     "solde": 47.2,
+     "lettre": "B",
+     "solde_avec_fragiles": 47.2,
+     "lettre_avec_fragiles": "B",
+     "change_la_lettre": true,
+     "change_la_lettre_avec_fragiles": true
+    }
+   ],
+   "il_dit_vrai": {
+    "lignes_confrontees": 1,
+    "lignes": [
+     {
+      "id": "M5",
+      "montant": 8.0,
+      "ecart_min": 0.0,
+      "ecart_max": 0.0
+     }
+    ],
+    "lettre": "rien à vérifier",
+    "mention": "moins de 3 montants confrontés"
+   }
+  },
+  "cazeneuve": {
+   "nom": "Bernard Cazeneuve",
+   "liste_a_part": true,
+   "composantes": [],
+   "remarques": [
+    "Liste à part : aucun montant budgétaire (deux montants par bénéficiaire, sans nombre de bénéficiaires), ni total ni cible."
+   ],
+   "solde_2032": null,
+   "ca_tient": {
+    "lettre": null,
+    "lettre_avec_fragiles": null,
+    "mention": "liste à part : solde non reconstituable, même en fourchette"
+   },
+   "il_dit_vrai": {
+    "lignes_confrontees": 0,
+    "lignes": [],
+    "lettre": "rien à vérifier",
+    "mention": "moins de 3 montants confrontés"
+   }
+  },
+  "roussel": {
+   "nom": "Fabien Roussel",
+   "liste_a_part": false,
+   "composantes": [
+    {
+     "id": "R1",
+     "libelle": "Dépenses publiques du programme, « de l'ordre de 300 milliards chaque année » (dont R2 27 et R3 60)",
+     "source": "roussel/fiche.json fact_check.non_verifiables R1 ; montants_annonces",
+     "nature": "coût",
+     "montant_candidat": 300,
+     "categorie": "coût du candidat",
+     "traitement": "total de dépenses du candidat : compté en entier (un coût non détaillé reste un coût) ; R2 (27, cohérent) et R3 (60) sont dedans",
+     "retenu": -300,
+     "favorable": -300,
+     "defavorable": -300,
+     "milieu": -300,
+     "fragile": false
+    },
+    {
+     "id": "R4",
+     "libelle": "Recettes du plein emploi (+230 Md€)",
+     "source": "roussel/fiche.json fact_check.non_verifiables R4",
+     "nature": "croissance",
+     "montant_candidat": 230,
+     "categorie": "croissance",
+     "traitement": "gain de croissance très au-delà du consensus : non crédité",
+     "retenu": 0,
+     "favorable": 0,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "R10",
+     "libelle": "Contribution de 2 % sur les dividendes",
+     "source": "roussel/fiche.json montants_annonces R10",
+     "nature": "recette",
+     "montant_candidat": 2,
+     "categorie": "non vérifiable précise",
+     "traitement": "paramètre précis : 2 Md€ (chiffre du candidat, 2021)",
+     "retenu": 2,
+     "favorable": 2,
+     "defavorable": 2,
+     "milieu": 2,
+     "fragile": false
+    }
+   ],
+   "remarques": [
+    "Programme de 2022 non confirmé pour 2027 : résultat indicatif.",
+    "Recettes fiscales sans montant (ISF triplé, IR à 15 tranches, IS progressif, fin du CIR, des niches et du PFU) non chiffrées ; le candidat ne les présente pas comme le financement des 300 Md€ (financement : croissance et création monétaire)."
+   ],
+   "solde_2032": {
+    "sans_fragiles": -298,
+    "avec_fragiles": -298,
+    "fourchette_sans_fragiles": [
+     -298,
+     -298
+    ],
+    "fourchette_avec_fragiles": [
+     -298,
+     -298
+    ],
+    "part_du_chemin_sans_fragiles": -4.11,
+    "part_du_chemin_avec_fragiles": -4.11
+   },
+   "ca_tient": {
+    "lettre": "D",
+    "lettre_avec_fragiles": "D",
+    "lettres_aux_bouts_sans_fragiles": [
+     "D",
+     "D"
+    ],
+    "lettres_aux_bouts_avec_fragiles": [
+     "D",
+     "D"
+    ],
+    "choix_qui_changent_la_lettre": []
+   },
+   "variantes_ca_tient": [
+    {
+     "variante": "floues créditées au montant du candidat",
+     "solde": -298,
+     "lettre": "D",
+     "solde_avec_fragiles": -298,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "totaux non détaillés crédités",
+     "solde": -298,
+     "lettre": "D",
+     "solde_avec_fragiles": -298,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "floues et totaux non détaillés crédités",
+     "solde": -298,
+     "lettre": "D",
+     "solde_avec_fragiles": -298,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "écarts confrontés au milieu",
+     "solde": -298,
+     "lettre": "D",
+     "solde_avec_fragiles": -298,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "écarts confrontés au maximum",
+     "solde": -298,
+     "lettre": "D",
+     "solde_avec_fragiles": -298,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "chiffrages de l'auteur à l'autre bout",
+     "solde": -298,
+     "lettre": "D",
+     "solde_avec_fragiles": -298,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "Hors méthode : recettes du plein emploi créditées (+230)",
+     "solde": -68,
+     "lettre": "D",
+     "solde_avec_fragiles": -68,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    }
+   ],
+   "il_dit_vrai": {
+    "lignes_confrontees": 1,
+    "lignes": [
+     {
+      "id": "R2",
+      "montant": 27.0,
+      "ecart_min": 0.0,
+      "ecart_max": 0.0
+     }
+    ],
+    "lettre": "rien à vérifier",
+    "mention": "moins de 3 montants confrontés"
+   }
+  },
+  "zemmour": {
+   "nom": "Éric Zemmour",
+   "liste_a_part": false,
+   "composantes": [
+    {
+     "id": "L1",
+     "libelle": "Non-remplacement de 800 000 départs administratifs sur le quinquennat (sur 2,3 millions de départs naturels)",
+     "source": "zemmour/fiche.json fact_check.confrontes L1",
+     "nature": "économie ou recette",
+     "montant_candidat": 40.0,
+     "categorie": "confrontée",
+     "traitement": "confrontée : 40.0 - écart min 0.0 (notre incertitude profite au candidat) ; autre bout 40.0 - 0.0",
+     "retenu": 40.0,
+     "favorable": 40.0,
+     "defavorable": 40.0,
+     "milieu": 40.0,
+     "fragile": false,
+     "ecart_max_applique": 40.0
+    },
+    {
+     "id": "L7",
+     "libelle": "Fin de la politique de la ville",
+     "source": "zemmour/fiche.json fact_check.confrontes L7",
+     "nature": "économie ou recette",
+     "montant_candidat": 8.0,
+     "categorie": "confrontée",
+     "traitement": "confrontée : 8.0 - écart min 7.35 (notre incertitude profite au candidat) ; autre bout 8.0 - 7.35",
+     "retenu": 0.65,
+     "favorable": 0.65,
+     "defavorable": 0.65,
+     "milieu": 0.65,
+     "fragile": false,
+     "ecart_max_applique": 0.65
+    },
+    {
+     "id": "L8",
+     "libelle": "Suppression de l'Anah",
+     "source": "zemmour/fiche.json fact_check.confrontes L8",
+     "nature": "économie ou recette",
+     "montant_candidat": 6.0,
+     "categorie": "confrontée",
+     "traitement": "confrontée : 6.0 - écart min 1.6 (notre incertitude profite au candidat) ; autre bout 6.0 - 4.8",
+     "retenu": 4.4,
+     "favorable": 4.4,
+     "defavorable": 1.2,
+     "milieu": 2.8,
+     "fragile": false,
+     "ecart_max_applique": 1.2
+    },
+    {
+     "id": "L9",
+     "libelle": "Suppression de l'Ademe, hors renouvelables (ligne 6)",
+     "source": "zemmour/fiche.json fact_check.confrontes L9",
+     "nature": "économie ou recette",
+     "montant_candidat": 3.4,
+     "categorie": "confrontée",
+     "traitement": "confrontée : 3.4 - écart min 0.0 (notre incertitude profite au candidat) ; autre bout 3.4 - 1.31",
+     "retenu": 3.4,
+     "favorable": 3.4,
+     "defavorable": 2.09,
+     "milieu": 2.745,
+     "fragile": false,
+     "ecart_max_applique": 2.09
+    },
+    {
+     "id": "L14",
+     "libelle": "Suppression de l'aide publique au développement et de l'AFD",
+     "source": "zemmour/fiche.json fact_check.confrontes L14",
+     "nature": "économie ou recette",
+     "montant_candidat": 14.0,
+     "categorie": "confrontée",
+     "traitement": "confrontée : 14.0 - écart min 10.83 (notre incertitude profite au candidat) ; autre bout 14.0 - 10.83",
+     "retenu": 3.17,
+     "favorable": 3.17,
+     "defavorable": 3.17,
+     "milieu": 3.17,
+     "fragile": false,
+     "ecart_max_applique": 3.17
+    },
+    {
+     "id": "L16",
+     "libelle": "Fin de la gratuité des études pour les étudiants étrangers",
+     "source": "zemmour/fiche.json fact_check.confrontes L16",
+     "nature": "économie ou recette",
+     "montant_candidat": 4.0,
+     "categorie": "confrontée",
+     "traitement": "confrontée : 4.0 - écart min 0.3 (notre incertitude profite au candidat) ; autre bout 4.0 - 0.3",
+     "retenu": 3.7,
+     "favorable": 3.7,
+     "defavorable": 3.7,
+     "milieu": 3.7,
+     "fragile": false,
+     "ecart_max_applique": 3.7
+    },
+    {
+     "id": "L17",
+     "libelle": "Fin de l'AME",
+     "source": "zemmour/fiche.json fact_check.confrontes L17",
+     "nature": "économie ou recette",
+     "montant_candidat": 1.3,
+     "categorie": "confrontée",
+     "traitement": "confrontée : 1.3 - écart min 0.6 (notre incertitude profite au candidat) ; autre bout 1.3 - 0.6",
+     "retenu": 0.7,
+     "favorable": 0.7,
+     "defavorable": 0.7,
+     "milieu": 0.7,
+     "fragile": false,
+     "ecart_max_applique": 0.7
+    },
+    {
+     "id": "L21",
+     "libelle": "Privatisation de l'audiovisuel public (+ cession d'actifs non chiffrée)",
+     "source": "zemmour/fiche.json fact_check.confrontes L21",
+     "nature": "économie ou recette",
+     "montant_candidat": 4.0,
+     "categorie": "confrontée",
+     "traitement": "confrontée : 4.0 - écart min 0.18 (notre incertitude profite au candidat) ; autre bout 4.0 - 2.0",
+     "retenu": 3.82,
+     "favorable": 3.82,
+     "defavorable": 2.0,
+     "milieu": 2.91,
+     "fragile": false,
+     "ecart_max_applique": 2.0
+    },
+    {
+     "id": "L3",
+     "libelle": "Prestations non contributives (RSA, APL, allocations familiales) réservées aux citoyens français",
+     "source": "zemmour/fiche.json fact_check.a_risque L3",
+     "nature": "économie",
+     "montant_candidat": 17.5,
+     "categorie": "à risque",
+     "traitement": "à risque (fiche) : exclu de la lettre ; compté au montant du candidat (milieu de fourchette pour L3) avec fragiles",
+     "retenu": 17.5,
+     "favorable": 17.5,
+     "defavorable": 17.5,
+     "milieu": 17.5,
+     "fragile": true
+    },
+    {
+     "id": "L4",
+     "libelle": "RSA limité à trois ans pour les personnes en capacité de travailler",
+     "source": "zemmour/fiche.json fact_check.a_risque L4",
+     "nature": "économie",
+     "montant_candidat": 4.8,
+     "categorie": "à risque",
+     "traitement": "à risque (fiche) : exclu de la lettre ; compté au montant du candidat (milieu de fourchette pour L3) avec fragiles",
+     "retenu": 4.8,
+     "favorable": 4.8,
+     "defavorable": 4.8,
+     "milieu": 4.8,
+     "fragile": true
+    },
+    {
+     "id": "L6",
+     "libelle": "Fin du soutien public aux renouvelables intermittentes",
+     "source": "zemmour/fiche.json fact_check.a_risque L6",
+     "nature": "économie",
+     "montant_candidat": 8.0,
+     "categorie": "à risque",
+     "traitement": "à risque (fiche) : exclu de la lettre ; compté au montant du candidat (milieu de fourchette pour L3) avec fragiles",
+     "retenu": 8.0,
+     "favorable": 8.0,
+     "defavorable": 8.0,
+     "milieu": 8.0,
+     "fragile": true
+    },
+    {
+     "id": "L15",
+     "libelle": "Retour au budget de l'UE d'avant le Covid et dotation française",
+     "source": "zemmour/fiche.json fact_check.a_risque L15",
+     "nature": "économie",
+     "montant_candidat": 14.0,
+     "categorie": "à risque",
+     "traitement": "à risque (fiche) : exclu de la lettre ; compté au montant du candidat (milieu de fourchette pour L3) avec fragiles",
+     "retenu": 14.0,
+     "favorable": 14.0,
+     "defavorable": 14.0,
+     "milieu": 14.0,
+     "fragile": true
+    },
+    {
+     "id": "L2",
+     "libelle": "Gains de productivité de l'IA dans les fonctions administratives (rapport IGF-IGAS 2025 cité)",
+     "source": "zemmour/fiche.json fact_check.non_verifiables L2",
+     "nature": "économie",
+     "montant_candidat": 5.0,
+     "categorie": "non vérifiable floue",
+     "traitement": "non crédité : gains de productivité de l'IA sans paramètre, rapport cité sans chiffre ; bout favorable",
+     "retenu": 0,
+     "favorable": 5.0,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "L5",
+     "libelle": "Fraude sociale et retrait des aides aux délinquants et criminels",
+     "source": "zemmour/fiche.json fact_check.non_verifiables L5",
+     "nature": "économie",
+     "montant_candidat": 2.5,
+     "categorie": "non vérifiable floue",
+     "traitement": "non crédité : fraude sans instrument chiffrable ; bout favorable",
+     "retenu": 0,
+     "favorable": 2.5,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "L10",
+     "libelle": "Suppression de la mise en relation de France Travail",
+     "source": "zemmour/fiche.json fact_check.non_verifiables L10",
+     "nature": "économie",
+     "montant_candidat": 4.0,
+     "categorie": "non vérifiable précise",
+     "traitement": "crédité : mesure précise (suppression de la mise en relation), sans repère public",
+     "retenu": 4.0,
+     "favorable": 4.0,
+     "defavorable": 4.0,
+     "milieu": 4.0,
+     "fragile": false
+    },
+    {
+     "id": "L11",
+     "libelle": "Suppression des ARS",
+     "source": "zemmour/fiche.json fact_check.non_verifiables L11",
+     "nature": "économie",
+     "montant_candidat": 1.0,
+     "categorie": "non vérifiable précise",
+     "traitement": "crédité : mesure précise (suppression des ARS), sans repère public",
+     "retenu": 1.0,
+     "favorable": 1.0,
+     "defavorable": 1.0,
+     "milieu": 1.0,
+     "fragile": false
+    },
+    {
+     "id": "L12",
+     "libelle": "Suppression d'autres structures (Arcom, Conseil national du bruit, HCE, Observatoire de la laïcité, Haut Comité pour le logement…)",
+     "source": "zemmour/fiche.json fact_check.non_verifiables L12",
+     "nature": "économie",
+     "montant_candidat": 1.0,
+     "categorie": "non vérifiable floue",
+     "traitement": "non crédité : liste ouverte (« … »), périmètre non défini ; bout favorable",
+     "retenu": 0,
+     "favorable": 1.0,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "L13",
+     "libelle": "Suppression du CESE et des Ceser",
+     "source": "zemmour/fiche.json fact_check.non_verifiables L13",
+     "nature": "économie",
+     "montant_candidat": 0.066,
+     "categorie": "non vérifiable précise",
+     "traitement": "crédité : mesure précise (CESE et Ceser), sans repère public",
+     "retenu": 0.066,
+     "favorable": 0.066,
+     "defavorable": 0.066,
+     "milieu": 0.066,
+     "fragile": false
+    },
+    {
+     "id": "L18",
+     "libelle": "Hausse du coût des visas",
+     "source": "zemmour/fiche.json fact_check.non_verifiables L18",
+     "nature": "économie",
+     "montant_candidat": 0.7,
+     "categorie": "non vérifiable floue",
+     "traitement": "non crédité : hausse des visas sans montant de hausse ; bout favorable",
+     "retenu": 0,
+     "favorable": 0.7,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "L19",
+     "libelle": "Hébergement d'urgence interdit aux étrangers en situation irrégulière",
+     "source": "zemmour/fiche.json fact_check.non_verifiables L19",
+     "nature": "économie",
+     "montant_candidat": 0.7,
+     "categorie": "non vérifiable précise",
+     "traitement": "crédité : mesure précise, sans repère public",
+     "retenu": 0.7,
+     "favorable": 0.7,
+     "defavorable": 0.7,
+     "milieu": 0.7,
+     "fragile": false
+    },
+    {
+     "id": "L20",
+     "libelle": "Aide juridictionnelle réservée aux Français",
+     "source": "zemmour/fiche.json fact_check.non_verifiables L20",
+     "nature": "économie",
+     "montant_candidat": 0.1,
+     "categorie": "non vérifiable précise",
+     "traitement": "crédité : mesure précise, sans repère public",
+     "retenu": 0.1,
+     "favorable": 0.1,
+     "defavorable": 0.1,
+     "milieu": 0.1,
+     "fragile": false
+    },
+    {
+     "id": "L22",
+     "libelle": "Subventions aux associations « politisées »",
+     "source": "zemmour/fiche.json fact_check.non_verifiables L22",
+     "nature": "économie",
+     "montant_candidat": 1.5,
+     "categorie": "non vérifiable floue",
+     "traitement": "non crédité : critère « politisées » non défini ; bout favorable",
+     "retenu": 0,
+     "favorable": 1.5,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "L23",
+     "libelle": "Subventions à la presse",
+     "source": "zemmour/fiche.json fact_check.non_verifiables L23",
+     "nature": "économie",
+     "montant_candidat": 0.2,
+     "categorie": "non vérifiable précise",
+     "traitement": "crédité : mesure précise (aides à la presse), sans repère public",
+     "retenu": 0.2,
+     "favorable": 0.2,
+     "defavorable": 0.2,
+     "milieu": 0.2,
+     "fragile": false
+    },
+    {
+     "id": "L24",
+     "libelle": "Subventions aux syndicats",
+     "source": "zemmour/fiche.json fact_check.non_verifiables L24",
+     "nature": "économie",
+     "montant_candidat": 0.1,
+     "categorie": "non vérifiable précise",
+     "traitement": "crédité : mesure précise, sans repère public",
+     "retenu": 0.1,
+     "favorable": 0.1,
+     "defavorable": 0.1,
+     "milieu": 0.1,
+     "fragile": false
+    },
+    {
+     "id": "Z-CSG",
+     "libelle": "Suppression de la CSG des actifs",
+     "source": "zemmour/fiche.json notes.trous.sans_chiffrage",
+     "nature": "coût",
+     "montant_candidat": null,
+     "categorie": "chiffrage de l'auteur",
+     "traitement": "70,3 % des 153,8 Md€ de CSG 2024 (DREES) = 108,1 ; bout favorable 87,5 (chiffre attribué au livre par la presse, non vérifié)",
+     "retenu": -108.1,
+     "favorable": -87.5,
+     "defavorable": -108.1,
+     "milieu": -108.1,
+     "fragile": false
+    },
+    {
+     "id": "Z-succ",
+     "libelle": "Fin des droits de succession",
+     "source": "zemmour/fiche.json notes.trous.sans_chiffrage",
+     "nature": "coût",
+     "montant_candidat": null,
+     "categorie": "chiffrage de l'auteur",
+     "traitement": "15,7 (successions seules, le plus favorable) ; 20,8 avec les donations",
+     "retenu": -15.7,
+     "favorable": -15.7,
+     "defavorable": -20.8,
+     "milieu": -15.7,
+     "fragile": false
+    },
+    {
+     "id": "Z-carb",
+     "libelle": "Baisse de 40 centimes des taxes sur les carburants",
+     "source": "zemmour/fiche.json notes.trous.sans_chiffrage ; volume Ufip 47,5 Md de litres (ruffin/fiche.json D6)",
+     "nature": "coût",
+     "montant_candidat": null,
+     "categorie": "chiffrage de l'auteur",
+     "traitement": "deux promesses (un tiers de l'accise en mai, 40 centimes en novembre) : la plus récente et la moins favorable ; 0,40 x 47,5 Md de litres = 19,0 (calcul de l'auteur) ; 10,5 au bout favorable",
+     "retenu": -19.0,
+     "favorable": -10.5,
+     "defavorable": -19.0,
+     "milieu": -19.0,
+     "fragile": false
+    },
+    {
+     "id": "Z-IFI",
+     "libelle": "Fin de l'IFI",
+     "source": "zemmour/fiche.json notes.trous.sans_chiffrage",
+     "nature": "coût",
+     "montant_candidat": null,
+     "categorie": "chiffrage de l'auteur",
+     "traitement": "recettes 2025 (DGFiP)",
+     "retenu": -2.3,
+     "favorable": -2.3,
+     "defavorable": -2.3,
+     "milieu": -2.3,
+     "fragile": false
+    },
+    {
+     "id": "Z-prisons",
+     "libelle": "100 000 places de prison en 24 mois",
+     "source": "zemmour/fiche.json notes.trous.non_chiffres_comptes_zero",
+     "nature": "coût",
+     "montant_candidat": null,
+     "categorie": "non chiffrée",
+     "traitement": "investissement achevé avant 2032 ; coût de fonctionnement non trouvé : 0",
+     "retenu": 0,
+     "favorable": 0,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    }
+   ],
+   "remarques": [
+    "Programme non officialisé par le candidat ; chiffres mis en avant par Reconquête (plan Knafo).",
+    "Non-rattaché nul : les 24 lignes (138,4 à 145,4) couvrent le total de 140.",
+    "Non chiffrées (0) : remigration, logement social réservé, déserts médicaux, école."
+   ],
+   "solde_2032": {
+    "sans_fragiles": -79.09,
+    "avec_fragiles": -34.79,
+    "fourchette_sans_fragiles": [
+     -90.52,
+     -39.29
+    ],
+    "fourchette_avec_fragiles": [
+     -46.22,
+     5.01
+    ],
+    "part_du_chemin_sans_fragiles": -1.091,
+    "part_du_chemin_avec_fragiles": -0.48
+   },
+   "ca_tient": {
+    "lettre": "D",
+    "lettre_avec_fragiles": "D",
+    "lettres_aux_bouts_sans_fragiles": [
+     "D",
+     "D"
+    ],
+    "lettres_aux_bouts_avec_fragiles": [
+     "D",
+     "C"
+    ],
+    "choix_qui_changent_la_lettre": []
+   },
+   "variantes_ca_tient": [
+    {
+     "variante": "floues créditées au montant du candidat",
+     "solde": -68.39,
+     "lettre": "D",
+     "solde_avec_fragiles": -24.09,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "totaux non détaillés crédités",
+     "solde": -79.09,
+     "lettre": "D",
+     "solde_avec_fragiles": -34.79,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "floues et totaux non détaillés crédités",
+     "solde": -68.39,
+     "lettre": "D",
+     "solde_avec_fragiles": -24.09,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "écarts confrontés au milieu",
+     "solde": -82.26,
+     "lettre": "D",
+     "solde_avec_fragiles": -37.96,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "écarts confrontés au maximum",
+     "solde": -85.42,
+     "lettre": "D",
+     "solde_avec_fragiles": -41.12,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "chiffrages de l'auteur à l'autre bout",
+     "solde": -84.19,
+     "lettre": "D",
+     "solde_avec_fragiles": -39.89,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "CSG au chiffre du livre (87,5)",
+     "solde": -58.49,
+     "lettre": "D",
+     "solde_avec_fragiles": -14.19,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "Carburants au tiers de l'accise (10,5)",
+     "solde": -70.59,
+     "lettre": "D",
+     "solde_avec_fragiles": -26.29,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    }
+   ],
+   "il_dit_vrai": {
+    "lignes_confrontees": 8,
+    "lignes": [
+     {
+      "id": "L1",
+      "montant": 40.0,
+      "ecart_min": 0.0,
+      "ecart_max": 0.0
+     },
+     {
+      "id": "L7",
+      "montant": 8.0,
+      "ecart_min": 7.35,
+      "ecart_max": 7.35
+     },
+     {
+      "id": "L8",
+      "montant": 6.0,
+      "ecart_min": 1.6,
+      "ecart_max": 4.8
+     },
+     {
+      "id": "L9",
+      "montant": 3.4,
+      "ecart_min": 0.0,
+      "ecart_max": 1.31
+     },
+     {
+      "id": "L14",
+      "montant": 14.0,
+      "ecart_min": 10.83,
+      "ecart_max": 10.83
+     },
+     {
+      "id": "L16",
+      "montant": 4.0,
+      "ecart_min": 0.3,
+      "ecart_max": 0.3
+     },
+     {
+      "id": "L17",
+      "montant": 1.3,
+      "ecart_min": 0.6,
+      "ecart_max": 0.6
+     },
+     {
+      "id": "L21",
+      "montant": 4.0,
+      "ecart_min": 0.18,
+      "ecart_max": 2.0
+     }
+    ],
+    "montant_confronte": 80.7,
+    "ecarts_min": 20.86,
+    "ecarts_milieu": 24.025,
+    "ecarts_max": 27.19,
+    "taux": 0.25849,
+    "lettre": "C",
+    "taux_milieu": 0.29771,
+    "lettre_milieu": "C",
+    "taux_max": 0.33693,
+    "lettre_max": "C"
+   }
+  },
+  "le-pen": {
+   "nom": "Marine Le Pen",
+   "liste_a_part": false,
+   "composantes": [
+    {
+     "id": "E1",
+     "libelle": "Immigration : priorité nationale sur des prestations",
+     "source": "le-pen/fiche.json fact_check.a_risque E1",
+     "nature": "économie",
+     "montant_candidat": 29.0,
+     "categorie": "à risque",
+     "traitement": "à risque (fiche) : exclu de la lettre, compté avec fragiles",
+     "retenu": 29.0,
+     "favorable": 29.0,
+     "defavorable": 29.0,
+     "milieu": 29.0,
+     "fragile": true
+    },
+    {
+     "id": "E4",
+     "libelle": "Baisse de la contribution au budget de l'UE (J. Bardella)",
+     "source": "le-pen/fiche.json fact_check.a_risque E4",
+     "nature": "économie",
+     "montant_candidat": 9.0,
+     "categorie": "à risque",
+     "traitement": "à risque (fiche) : exclu de la lettre, compté avec fragiles",
+     "retenu": 9.0,
+     "favorable": 9.0,
+     "defavorable": 9.0,
+     "milieu": 9.0,
+     "fragile": true
+    },
+    {
+     "id": "E2",
+     "libelle": "Réorganisation de l'État, dont centralisation de la TVA",
+     "source": "le-pen/fiche.json fact_check.non_verifiables E2",
+     "nature": "économie",
+     "montant_candidat": 20.7,
+     "categorie": "non vérifiable floue",
+     "traitement": "« aucun détail publié » : non créditée ; bout favorable",
+     "retenu": 0,
+     "favorable": 20.7,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "E3",
+     "libelle": "Retraites : « corrections de mesures injustes » (15 à 20)",
+     "source": "le-pen/fiche.json fact_check.non_verifiables E3",
+     "nature": "économie",
+     "montant_candidat": 17.5,
+     "categorie": "non vérifiable floue",
+     "traitement": "mesures non nommées : non créditée ; bout favorable 20",
+     "retenu": 0,
+     "favorable": 20,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "E5-det",
+     "libelle": "Collectivités : part détaillée (EPCI et métropoles 0,25)",
+     "source": "le-pen/fiche.json fact_check.non_verifiables E5",
+     "nature": "économie",
+     "montant_candidat": 0.25,
+     "categorie": "non vérifiable précise",
+     "traitement": "seule part détaillée hors effectifs (les 0,8 d'effectifs sont dans les 200 000 postes ci-dessous)",
+     "retenu": 0.25,
+     "favorable": 0.25,
+     "defavorable": 0.25,
+     "milieu": 0.25,
+     "fragile": false
+    },
+    {
+     "id": "E5-reste",
+     "libelle": "Collectivités : reste non détaillé (7,15) et effectifs (0,8, dans les postes)",
+     "source": "le-pen/fiche.json fact_check.non_verifiables E5",
+     "nature": "économie",
+     "montant_candidat": 7.95,
+     "categorie": "non vérifiable floue",
+     "traitement": "7,15 sans détail : non crédités ; 0,8 d'effectifs comptés dans la ligne des postes",
+     "retenu": 0,
+     "favorable": 7.95,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "E6",
+     "libelle": "Agences et « organismes parasites »",
+     "source": "le-pen/fiche.json fact_check.non_verifiables E6",
+     "nature": "économie",
+     "montant_candidat": 3.4,
+     "categorie": "non vérifiable floue",
+     "traitement": "missions non listées : non créditée",
+     "retenu": 0,
+     "favorable": 3.4,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "NR",
+     "libelle": "Non rattaché des 140 Md€",
+     "source": "le-pen/fiche.json notes.trous.non_rattache",
+     "nature": "économie",
+     "montant_candidat": "49,7 à 54,7",
+     "categorie": "non rattaché",
+     "traitement": "total annoncé non détaillé : non crédité ; au bout favorable, 140 - 85,3 - 5 = 49,7 (E3 étant déjà pris à 20)",
+     "retenu": 0,
+     "favorable": 49.7,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "LP-postes",
+     "libelle": "Au moins 200 000 postes en moins sur cinq ans",
+     "source": "le-pen/fiche.json montants_annonces.autres ; repère K1 Cour des comptes (zemmour/fiche.json)",
+     "nature": "économie",
+     "montant_candidat": null,
+     "categorie": "chiffrage de l'auteur",
+     "traitement": "mesure précise sans montant de la candidate : 200 000 x 50 600 € = 10,12 (calcul de l'auteur) ; au bout favorable, comprise dans E2 (créditée à 20,7)",
+     "retenu": 10.12,
+     "favorable": 0,
+     "defavorable": 10.12,
+     "milieu": 10.12,
+     "fragile": false,
+     "si_floues_creditees": 0.0
+    },
+    {
+     "id": "B1",
+     "libelle": "Baisse de 20 Md€ des impôts de production",
+     "source": "le-pen/fiche.json fact_check.non_verifiables B1",
+     "nature": "coût",
+     "montant_candidat": 20,
+     "categorie": "enveloppe",
+     "traitement": "baisse décidée",
+     "retenu": -20,
+     "favorable": -20,
+     "defavorable": -20,
+     "milieu": -20,
+     "fragile": false
+    },
+    {
+     "id": "B2",
+     "libelle": "Reste des 30 Md€ de baisses d'impôts (dont IR des moins de 30 ans et part fiscale)",
+     "source": "le-pen/fiche.json fact_check.non_verifiables B2",
+     "nature": "coût",
+     "montant_candidat": 10,
+     "categorie": "coût du candidat",
+     "traitement": "coût non détaillé compté ; J1 et J2 supposés compris",
+     "retenu": -10,
+     "favorable": -10,
+     "defavorable": -10,
+     "milieu": -10,
+     "fragile": false
+    },
+    {
+     "id": "N1",
+     "libelle": "Droits nouveaux provisionnés (dont permis et prime d'activité étudiante)",
+     "source": "le-pen/fiche.json fact_check.non_verifiables N1",
+     "nature": "coût",
+     "montant_candidat": 15,
+     "categorie": "enveloppe",
+     "traitement": "J3 et J4 supposés compris",
+     "retenu": -15,
+     "favorable": -15,
+     "defavorable": -15,
+     "milieu": -15,
+     "fragile": false
+    },
+    {
+     "id": "J1-sur",
+     "libelle": "Correction du coût de Exonération d'IR jusqu'à 30 ans, dans la limite de (compris dans B2 ou N1)",
+     "source": "le-pen/fiche.json fact_check.confrontes J1",
+     "nature": "coût",
+     "montant_candidat": 2.0,
+     "categorie": "confrontée",
+     "traitement": "sous-estimation confrontée : -0.0 retenu (écart min), -1.7 à l'autre bout",
+     "retenu": -0.0,
+     "favorable": -0.0,
+     "defavorable": -1.7,
+     "milieu": -0.85,
+     "fragile": false,
+     "ecart_max_applique": -1.7
+    },
+    {
+     "id": "J2-sur",
+     "libelle": "Correction du coût de Part fiscale pleine dès le deuxième enfant (compris dans B2 ou N1)",
+     "source": "le-pen/fiche.json fact_check.confrontes J2",
+     "nature": "coût",
+     "montant_candidat": 3.5,
+     "categorie": "confrontée",
+     "traitement": "sous-estimation confrontée : -0.0 retenu (écart min), -0.0 à l'autre bout",
+     "retenu": -0.0,
+     "favorable": -0.0,
+     "defavorable": -0.0,
+     "milieu": -0.0,
+     "fragile": false,
+     "ecart_max_applique": -0.0
+    },
+    {
+     "id": "J3-sur",
+     "libelle": "Correction du coût de Permis de conduire gratuit (700 000 jeunes à 1 000 (compris dans B2 ou N1)",
+     "source": "le-pen/fiche.json fact_check.confrontes J3",
+     "nature": "coût",
+     "montant_candidat": 0.7,
+     "categorie": "confrontée",
+     "traitement": "sous-estimation confrontée : -0.56 retenu (écart min), -0.56 à l'autre bout",
+     "retenu": -0.56,
+     "favorable": -0.56,
+     "defavorable": -0.56,
+     "milieu": -0.56,
+     "fragile": false,
+     "ecart_max_applique": -0.56
+    },
+    {
+     "id": "J-hors",
+     "libelle": "Mesures jeunes hors des enveloppes (lecture défavorable)",
+     "source": "le-pen/fiche.json montants_annonces.autres",
+     "nature": "coût",
+     "montant_candidat": 6.8,
+     "categorie": "lecture du candidat",
+     "traitement": "si J1 à J4 s'ajoutent aux 30 et 15 : -6,8 à l'autre bout",
+     "retenu": 0,
+     "favorable": 0,
+     "defavorable": -6.8,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "LP-62",
+     "libelle": "Retour à 62 ans, 60 ans pour les carrières commencées avant 20 ans",
+     "source": "le-pen/fiche.json notes.trous.sans_chiffrage",
+     "nature": "coût",
+     "montant_candidat": null,
+     "categorie": "chiffrage de l'auteur",
+     "traitement": "31,5 (le plus favorable) à 34,7 (Institut Montaigne 2024) ; rien ne dit que les 140 nets l'incluent",
+     "retenu": -31.5,
+     "favorable": -31.5,
+     "defavorable": -34.7,
+     "milieu": -31.5,
+     "fragile": false
+    },
+    {
+     "id": "LP-TVA",
+     "libelle": "TVA à 5,5 % sur les carburants",
+     "source": "le-pen/fiche.json notes.trous.sans_chiffrage",
+     "nature": "coût",
+     "montant_candidat": null,
+     "categorie": "chiffrage de l'auteur",
+     "traitement": "10 (gouvernement) à 10,3 (Montaigne) ; mesure contraire au droit européen selon le gouvernement, mais un coût promis reste compté",
+     "retenu": -10.0,
+     "favorable": -10.0,
+     "defavorable": -10.3,
+     "milieu": -10.0,
+     "fragile": false
+    }
+   ],
+   "remarques": [
+    "Aucun document écrit : montants de presse (conférence du 06/10/2026).",
+    "Non chiffrées (0) : CVEC, dons familiaux, capitalisation."
+   ],
+   "solde_2032": {
+    "sans_fragiles": -76.69,
+    "avec_fragiles": -38.69,
+    "fourchette_sans_fragiles": [
+     -88.69,
+     14.94
+    ],
+    "fourchette_avec_fragiles": [
+     -50.69,
+     52.94
+    ],
+    "part_du_chemin_sans_fragiles": -1.058,
+    "part_du_chemin_avec_fragiles": -0.534
+   },
+   "ca_tient": {
+    "lettre": "D",
+    "lettre_avec_fragiles": "D",
+    "lettres_aux_bouts_sans_fragiles": [
+     "D",
+     "C"
+    ],
+    "lettres_aux_bouts_avec_fragiles": [
+     "D",
+     "B"
+    ],
+    "choix_qui_changent_la_lettre": [
+     "floues créditées au montant du candidat : D (avec fragiles C)",
+     "totaux non détaillés crédités : D (avec fragiles C)",
+     "floues et totaux non détaillés crédités : C (avec fragiles B)"
+    ]
+   },
+   "variantes_ca_tient": [
+    {
+     "variante": "floues créditées au montant du candidat",
+     "solde": -34.76,
+     "lettre": "D",
+     "solde_avec_fragiles": 3.24,
+     "lettre_avec_fragiles": "C",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": true
+    },
+    {
+     "variante": "totaux non détaillés crédités",
+     "solde": -26.99,
+     "lettre": "D",
+     "solde_avec_fragiles": 11.01,
+     "lettre_avec_fragiles": "C",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": true
+    },
+    {
+     "variante": "floues et totaux non détaillés crédités",
+     "solde": 14.94,
+     "lettre": "C",
+     "solde_avec_fragiles": 52.94,
+     "lettre_avec_fragiles": "B",
+     "change_la_lettre": true,
+     "change_la_lettre_avec_fragiles": true
+    },
+    {
+     "variante": "écarts confrontés au milieu",
+     "solde": -77.54,
+     "lettre": "D",
+     "solde_avec_fragiles": -39.54,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "écarts confrontés au maximum",
+     "solde": -78.39,
+     "lettre": "D",
+     "solde_avec_fragiles": -40.39,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "chiffrages de l'auteur à l'autre bout",
+     "solde": -80.19,
+     "lettre": "D",
+     "solde_avec_fragiles": -42.19,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "200 000 postes non chiffrés (fiche)",
+     "solde": -86.81,
+     "lettre": "D",
+     "solde_avec_fragiles": -48.81,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "Coût de 62 ans supposé inclus dans les 140",
+     "solde": -45.19,
+     "lettre": "D",
+     "solde_avec_fragiles": -7.19,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    }
+   ],
+   "il_dit_vrai": {
+    "lignes_confrontees": 3,
+    "lignes": [
+     {
+      "id": "J1",
+      "montant": 2.0,
+      "ecart_min": 0.0,
+      "ecart_max": 1.7
+     },
+     {
+      "id": "J2",
+      "montant": 3.5,
+      "ecart_min": 0.0,
+      "ecart_max": 0.0
+     },
+     {
+      "id": "J3",
+      "montant": 0.7,
+      "ecart_min": 0.56,
+      "ecart_max": 0.56
+     }
+    ],
+    "montant_confronte": 6.2,
+    "ecarts_min": 0.56,
+    "ecarts_milieu": 1.41,
+    "ecarts_max": 2.26,
+    "taux": 0.09032,
+    "lettre": "A",
+    "taux_milieu": 0.22742,
+    "lettre_milieu": "B",
+    "taux_max": 0.36452,
+    "lettre_max": "C"
+   }
+  },
+  "melenchon": {
+   "nom": "Jean-Luc Mélenchon",
+   "liste_a_part": false,
+   "composantes": [
+    {
+     "id": "R-isf",
+     "libelle": "ISF rétabli et renforcé",
+     "source": "melenchon/fiche.json fact_check.confrontes R-isf",
+     "nature": "économie ou recette",
+     "montant_candidat": 10.0,
+     "categorie": "confrontée",
+     "traitement": "confrontée : 10.0 - écart min 5.5 (notre incertitude profite au candidat) ; autre bout 10.0 - 6.5",
+     "retenu": 4.5,
+     "favorable": 4.5,
+     "defavorable": 3.5,
+     "milieu": 4.0,
+     "fragile": false,
+     "ecart_max_applique": 3.5
+    },
+    {
+     "id": "R-flat",
+     "libelle": "Suppression de la flat tax",
+     "source": "melenchon/fiche.json fact_check.confrontes R-flat",
+     "nature": "économie ou recette",
+     "montant_candidat": 9.0,
+     "categorie": "confrontée",
+     "traitement": "confrontée : 9.0 - écart min 0.0 (notre incertitude profite au candidat) ; autre bout 9.0 - 5.8",
+     "retenu": 9.0,
+     "favorable": 9.0,
+     "defavorable": 3.2,
+     "milieu": 6.1,
+     "fragile": false,
+     "ecart_max_applique": 3.2
+    },
+    {
+     "id": "R-zucman",
+     "libelle": "Taxe Zucman (> 100 M€)",
+     "source": "melenchon/fiche.json fact_check.confrontes R-zucman",
+     "nature": "économie ou recette",
+     "montant_candidat": 15.0,
+     "categorie": "confrontée",
+     "traitement": "confrontée (écart 0 à 10,25) ; même mesure que chez Ruffin, dont le plan signale le risque constitutionnel : classée fragile par souci d'une même grille ; exclue de la lettre",
+     "retenu": 15.0,
+     "favorable": 15.0,
+     "defavorable": 4.75,
+     "milieu": 9.875,
+     "fragile": true,
+     "ecart_max_applique": 4.75
+    },
+    {
+     "id": "R-succ",
+     "libelle": "Droits de succession (première année)",
+     "source": "melenchon/fiche.json fact_check.confrontes R-succ",
+     "nature": "économie ou recette",
+     "montant_candidat": 20.0,
+     "categorie": "confrontée",
+     "traitement": "confrontée : 20.0 - écart min 11.0 (notre incertitude profite au candidat) ; autre bout 20.0 - 11.0",
+     "retenu": 9.0,
+     "favorable": 9.0,
+     "defavorable": 9.0,
+     "milieu": 9.0,
+     "fragile": false,
+     "ecart_max_applique": 9.0
+    },
+    {
+     "id": "R-ttf",
+     "libelle": "Taxe sur les transactions financières",
+     "source": "melenchon/fiche.json fact_check.confrontes R-ttf",
+     "nature": "économie ou recette",
+     "montant_candidat": 5.0,
+     "categorie": "confrontée",
+     "traitement": "confrontée : 5.0 - écart min 2.0 (notre incertitude profite au candidat) ; autre bout 5.0 - 2.0",
+     "retenu": 3.0,
+     "favorable": 3.0,
+     "defavorable": 3.0,
+     "milieu": 3.0,
+     "fragile": false,
+     "ecart_max_applique": 3.0
+    },
+    {
+     "id": "D-indice",
+     "libelle": "Point d'indice +10 %",
+     "source": "melenchon/fiche.json fact_check.confrontes D-indice",
+     "nature": "coût",
+     "montant_candidat": 17.0,
+     "categorie": "confrontée",
+     "traitement": "coût confronté : -(17.0 + écart min 3.0) ; autre bout -(17.0 + 3.0)",
+     "retenu": -20.0,
+     "favorable": -20.0,
+     "defavorable": -20.0,
+     "milieu": -20.0,
+     "fragile": false,
+     "ecart_max_applique": -20.0
+    },
+    {
+     "id": "D-autonomie",
+     "libelle": "Garantie d'autonomie des jeunes (1 337 € par mois)",
+     "source": "melenchon/fiche.json fact_check.confrontes D-autonomie",
+     "nature": "coût",
+     "montant_candidat": 9.5,
+     "categorie": "confrontée",
+     "traitement": "coût confronté : -(9.5 + écart min 2.8) ; autre bout -(9.5 + 2.8)",
+     "retenu": -12.3,
+     "favorable": -12.3,
+     "defavorable": -12.3,
+     "milieu": -12.3,
+     "fragile": false,
+     "ecart_max_applique": -12.3
+    },
+    {
+     "id": "D-retraites",
+     "libelle": "Abrogation de la réforme de 2023",
+     "source": "melenchon/fiche.json fact_check.confrontes D-retraites",
+     "nature": "coût",
+     "montant_candidat": 9.0,
+     "categorie": "confrontée",
+     "traitement": "coût confronté : -(9.0 + écart min 0.0) ; autre bout -(9.0 + 1.3)",
+     "retenu": -9.0,
+     "favorable": -9.0,
+     "defavorable": -10.3,
+     "milieu": -9.65,
+     "fragile": false,
+     "ecart_max_applique": -10.3
+    },
+    {
+     "id": "D-ens",
+     "libelle": "10 000 postes d'enseignants",
+     "source": "melenchon/fiche.json fact_check.confrontes D-ens",
+     "nature": "coût",
+     "montant_candidat": 0.5,
+     "categorie": "confrontée",
+     "traitement": "coût confronté : -(0.5 + écart min 0.006) ; autre bout -(0.5 + 0.006)",
+     "retenu": -0.506,
+     "favorable": -0.506,
+     "defavorable": -0.506,
+     "milieu": -0.506,
+     "fragile": false,
+     "ecart_max_applique": -0.506
+    },
+    {
+     "id": "D-univ",
+     "libelle": "Université : 250 000 places",
+     "source": "melenchon/fiche.json fact_check.confrontes D-univ",
+     "nature": "coût",
+     "montant_candidat": 3.5,
+     "categorie": "confrontée",
+     "traitement": "coût confronté : -(3.5 + écart min 0.0) ; autre bout -(3.5 + 0.0)",
+     "retenu": -3.5,
+     "favorable": -3.5,
+     "defavorable": -3.5,
+     "milieu": -3.5,
+     "fragile": false,
+     "ecart_max_applique": -3.5
+    },
+    {
+     "id": "R-niches",
+     "libelle": "Niches fiscales et sociales",
+     "source": "melenchon/fiche.json fact_check.non_verifiables R-niches",
+     "nature": "recette",
+     "montant_candidat": 22.0,
+     "categorie": "non vérifiable floue",
+     "traitement": "non créditée : niches « à passer au crible », sans liste (impossible à chiffrer même avec des données) ; bout favorable",
+     "retenu": 0,
+     "favorable": 22.0,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "R-gafam",
+     "libelle": "Taxe GAFAM renforcée",
+     "source": "melenchon/fiche.json fact_check.non_verifiables R-gafam",
+     "nature": "recette",
+     "montant_candidat": 3.9,
+     "categorie": "non vérifiable floue",
+     "traitement": "non créditée : taux non publié (impossible à chiffrer même avec des données) ; bout favorable",
+     "retenu": 0,
+     "favorable": 3.9,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "R-cvae",
+     "libelle": "CVAE des grandes entreprises",
+     "source": "melenchon/fiche.json fact_check.non_verifiables R-cvae",
+     "nature": "recette",
+     "montant_candidat": 3.0,
+     "categorie": "non vérifiable floue",
+     "traitement": "non créditée : paramètres non publiés (impossible à chiffrer même avec des données) ; bout favorable",
+     "retenu": 0,
+     "favorable": 3.0,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "R-is",
+     "libelle": "Impôt sur les sociétés",
+     "source": "melenchon/fiche.json fact_check.non_verifiables R-is",
+     "nature": "recette",
+     "montant_candidat": 3.0,
+     "categorie": "non vérifiable floue",
+     "traitement": "non créditée : barème non publié (impossible à chiffrer même avec des données) ; bout favorable",
+     "retenu": 0,
+     "favorable": 3.0,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "R-multi",
+     "libelle": "Taxe universelle sur les multinationales",
+     "source": "melenchon/fiche.json fact_check.non_verifiables R-multi",
+     "nature": "recette",
+     "montant_candidat": 5.0,
+     "categorie": "non vérifiable floue",
+     "traitement": "non créditée : paramètres non publiés (impossible à chiffrer même avec des données) ; bout favorable",
+     "retenu": 0,
+     "favorable": 5.0,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "R-superprofits",
+     "libelle": "Superprofits",
+     "source": "melenchon/fiche.json fact_check.non_verifiables R-superprofits",
+     "nature": "recette",
+     "montant_candidat": 5.0,
+     "categorie": "non vérifiable floue",
+     "traitement": "non créditée : seuil non publié (impossible à chiffrer même avec des données) ; bout favorable",
+     "retenu": 0,
+     "favorable": 5.0,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "R-rachats",
+     "libelle": "Rachats d'actions",
+     "source": "melenchon/fiche.json fact_check.non_verifiables R-rachats",
+     "nature": "recette",
+     "montant_candidat": 2.5,
+     "categorie": "non vérifiable floue",
+     "traitement": "non créditée : taux et assiette non publiés (impossible à chiffrer même avec des données) ; bout favorable",
+     "retenu": 0,
+     "favorable": 2.5,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "R-crypto",
+     "libelle": "Crypto-actifs",
+     "source": "melenchon/fiche.json fact_check.non_verifiables R-crypto",
+     "nature": "recette",
+     "montant_candidat": 1.0,
+     "categorie": "non vérifiable floue",
+     "traitement": "non créditée : paramètres non publiés (impossible à chiffrer même avec des données) ; bout favorable",
+     "retenu": 0,
+     "favorable": 1.0,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "R-fraude",
+     "libelle": "Fraude fiscale (première année)",
+     "source": "melenchon/fiche.json fact_check.non_verifiables R-fraude",
+     "nature": "recette",
+     "montant_candidat": 2.0,
+     "categorie": "non vérifiable floue",
+     "traitement": "non créditée : fraude sans instrument (impossible à chiffrer même avec des données) ; bout favorable",
+     "retenu": 0,
+     "favorable": 2.0,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "D-prest",
+     "libelle": "Pensions, allocations familiales et APL indexées et +10 %",
+     "source": "melenchon/fiche.json fact_check.non_verifiables D-prest",
+     "nature": "coût",
+     "montant_candidat": 8.0,
+     "categorie": "non vérifiable (coût)",
+     "traitement": "coût du candidat (8), cohérent avec L'Avenir en commun qui ne cite que les APL à +10 % ; autre bout : lecture littérale, environ 40 (fiche)",
+     "retenu": -8,
+     "favorable": -8,
+     "defavorable": -40,
+     "milieu": -8,
+     "fragile": false
+    },
+    {
+     "id": "D-cantine",
+     "libelle": "Cantine gratuite",
+     "source": "melenchon/fiche.json fact_check.non_verifiables D-cantine",
+     "nature": "coût",
+     "montant_candidat": 3.6,
+     "categorie": "enveloppe ou coût du candidat",
+     "traitement": "coût du candidat",
+     "retenu": -3.6,
+     "favorable": -3.6,
+     "defavorable": -3.6,
+     "milieu": -3.6,
+     "fragile": false
+    },
+    {
+     "id": "D-chomage",
+     "libelle": "Abrogation des réformes de l'assurance chômage",
+     "source": "melenchon/fiche.json fact_check.non_verifiables D-chomage",
+     "nature": "coût",
+     "montant_candidat": 3.0,
+     "categorie": "enveloppe ou coût du candidat",
+     "traitement": "coût du candidat",
+     "retenu": -3.0,
+     "favorable": -3.0,
+     "defavorable": -3.0,
+     "milieu": -3.0,
+     "fragile": false
+    },
+    {
+     "id": "D-urgence",
+     "libelle": "Logement d'urgence et réquisitions",
+     "source": "melenchon/fiche.json fact_check.non_verifiables D-urgence",
+     "nature": "coût",
+     "montant_candidat": 3.0,
+     "categorie": "enveloppe ou coût du candidat",
+     "traitement": "coût du candidat",
+     "retenu": -3.0,
+     "favorable": -3.0,
+     "defavorable": -3.0,
+     "milieu": -3.0,
+     "fragile": false
+    },
+    {
+     "id": "D-hopital",
+     "libelle": "Hôpital (au moins 10 000 soignants)",
+     "source": "melenchon/fiche.json fact_check.non_verifiables D-hopital",
+     "nature": "coût",
+     "montant_candidat": 3.0,
+     "categorie": "enveloppe ou coût du candidat",
+     "traitement": "coût du candidat",
+     "retenu": -3.0,
+     "favorable": -3.0,
+     "defavorable": -3.0,
+     "milieu": -3.0,
+     "fragile": false
+    },
+    {
+     "id": "D-vss",
+     "libelle": "Violences sexistes et sexuelles",
+     "source": "melenchon/fiche.json fact_check.non_verifiables D-vss",
+     "nature": "coût",
+     "montant_candidat": 2.6,
+     "categorie": "enveloppe ou coût du candidat",
+     "traitement": "coût du candidat",
+     "retenu": -2.6,
+     "favorable": -2.6,
+     "defavorable": -2.6,
+     "milieu": -2.6,
+     "fragile": false
+    },
+    {
+     "id": "D-enfants",
+     "libelle": "Violences faites aux enfants",
+     "source": "melenchon/fiche.json fact_check.non_verifiables D-enfants",
+     "nature": "coût",
+     "montant_candidat": 2.0,
+     "categorie": "enveloppe ou coût du candidat",
+     "traitement": "coût du candidat",
+     "retenu": -2.0,
+     "favorable": -2.0,
+     "defavorable": -2.0,
+     "milieu": -2.0,
+     "fragile": false
+    },
+    {
+     "id": "D-indexation",
+     "libelle": "Indexation du budget 2027 (annulation des coupes depuis 2026)",
+     "source": "melenchon/fiche.json fact_check.non_verifiables D-indexation",
+     "nature": "coût",
+     "montant_candidat": 7.0,
+     "categorie": "enveloppe ou coût du candidat",
+     "traitement": "coût du candidat",
+     "retenu": -7.0,
+     "favorable": -7.0,
+     "defavorable": -7.0,
+     "milieu": -7.0,
+     "fragile": false
+    },
+    {
+     "id": "D-climat",
+     "libelle": "Adaptation au climat",
+     "source": "melenchon/fiche.json fact_check.non_verifiables D-climat",
+     "nature": "coût",
+     "montant_candidat": 10.0,
+     "categorie": "enveloppe ou coût du candidat",
+     "traitement": "coût du candidat",
+     "retenu": -10.0,
+     "favorable": -10.0,
+     "defavorable": -10.0,
+     "milieu": -10.0,
+     "fragile": false
+    },
+    {
+     "id": "T-SMIC à 1 700",
+     "libelle": "SMIC à 1 700 € net « immédiatement »",
+     "source": "melenchon/fiche.json notes.trous.sans_chiffrage",
+     "nature": "coût",
+     "montant_candidat": null,
+     "categorie": "chiffrage de l'auteur",
+     "traitement": "mesure précise de L'Avenir en commun absente du budget 2027 : 17.4 (le plus favorable) à 19.8",
+     "retenu": -17.4,
+     "favorable": -17.4,
+     "defavorable": -19.8,
+     "milieu": -17.4,
+     "fragile": false
+    },
+    {
+     "id": "T-Retraite à 6",
+     "libelle": "Retraite à 60 ans à taux plein pour 40 annuités, pensions d'une carrière complète au SMIC,",
+     "source": "melenchon/fiche.json notes.trous.sans_chiffrage",
+     "nature": "coût",
+     "montant_candidat": null,
+     "categorie": "chiffrage de l'auteur",
+     "traitement": "mesure précise de L'Avenir en commun absente du budget 2027 : 50.0 (le plus favorable) à 50.0",
+     "retenu": -50.0,
+     "favorable": -50.0,
+     "defavorable": -50.0,
+     "milieu": -50.0,
+     "fragile": false
+    },
+    {
+     "id": "T-« 100 % Sécu",
+     "libelle": "« 100 % Sécu » : soins prescrits remboursés à 100 %, complémentaires intégrées",
+     "source": "melenchon/fiche.json notes.trous.sans_chiffrage",
+     "nature": "coût",
+     "montant_candidat": null,
+     "categorie": "chiffrage de l'auteur",
+     "traitement": "mesure précise de L'Avenir en commun absente du budget 2027 : 18.8 (le plus favorable) à 22.4",
+     "retenu": -18.8,
+     "favorable": -18.8,
+     "defavorable": -22.4,
+     "milieu": -18.8,
+     "fragile": false
+    },
+    {
+     "id": "M-ajust",
+     "libelle": "« Ajustement » de 25 Md€ l'année suivante",
+     "source": "melenchon/fiche.json totaux.annee_suivante",
+     "nature": "économie",
+     "montant_candidat": 25,
+     "categorie": "non rattaché",
+     "traitement": "sans mesure : non crédité ; bout favorable",
+     "retenu": 0,
+     "favorable": 25,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    }
+   ],
+   "remarques": [
+    "Le chiffrage du candidat porte sur 2027 seulement : montants 2027 pris pour 2032 (aucune valeur 2032 publiée).",
+    "Non chiffrées (0) : garantie d'autonomie pour tous, minima sociaux, indexation des salaires publics, fin des jours de carence, première tranche gratuite d'énergie, crédit d'impôt par enfant, 700 000 rénovations, classes de 19, carburant à 1,70 € ; fin des exonérations au-dessus de 2 SMIC (économie non chiffrée)."
+   ],
+   "solde_2032": {
+    "sans_fragiles": -148.21,
+    "avec_fragiles": -133.21,
+    "fourchette_sans_fragiles": [
+     -194.31,
+     -75.81
+    ],
+    "fourchette_avec_fragiles": [
+     -189.56,
+     -60.81
+    ],
+    "part_du_chemin_sans_fragiles": -2.044,
+    "part_du_chemin_avec_fragiles": -1.837
+   },
+   "ca_tient": {
+    "lettre": "D",
+    "lettre_avec_fragiles": "D",
+    "lettres_aux_bouts_sans_fragiles": [
+     "D",
+     "D"
+    ],
+    "lettres_aux_bouts_avec_fragiles": [
+     "D",
+     "D"
+    ],
+    "choix_qui_changent_la_lettre": []
+   },
+   "variantes_ca_tient": [
+    {
+     "variante": "floues créditées au montant du candidat",
+     "solde": -100.81,
+     "lettre": "D",
+     "solde_avec_fragiles": -85.81,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "totaux non détaillés crédités",
+     "solde": -123.21,
+     "lettre": "D",
+     "solde_avec_fragiles": -108.21,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "floues et totaux non détaillés crédités",
+     "solde": -75.81,
+     "lettre": "D",
+     "solde_avec_fragiles": -60.81,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "écarts confrontés au milieu",
+     "solde": -152.26,
+     "lettre": "D",
+     "solde_avec_fragiles": -142.38,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "écarts confrontés au maximum",
+     "solde": -156.31,
+     "lettre": "D",
+     "solde_avec_fragiles": -151.56,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "chiffrages de l'auteur à l'autre bout",
+     "solde": -154.21,
+     "lettre": "D",
+     "solde_avec_fragiles": -139.21,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "Taxe Zucman non classée fragile (lecture de la fiche)",
+     "solde": -133.21,
+     "lettre": "D",
+     "solde_avec_fragiles": -133.21,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "Pensions en lecture littérale (-40)",
+     "solde": -180.21,
+     "lettre": "D",
+     "solde_avec_fragiles": -165.21,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    }
+   ],
+   "il_dit_vrai": {
+    "lignes_confrontees": 10,
+    "lignes": [
+     {
+      "id": "R-isf",
+      "montant": 10.0,
+      "ecart_min": 5.5,
+      "ecart_max": 6.5
+     },
+     {
+      "id": "R-flat",
+      "montant": 9.0,
+      "ecart_min": 0.0,
+      "ecart_max": 5.8
+     },
+     {
+      "id": "R-zucman",
+      "montant": 15.0,
+      "ecart_min": 0.0,
+      "ecart_max": 10.25
+     },
+     {
+      "id": "R-succ",
+      "montant": 20.0,
+      "ecart_min": 11.0,
+      "ecart_max": 11.0
+     },
+     {
+      "id": "R-ttf",
+      "montant": 5.0,
+      "ecart_min": 2.0,
+      "ecart_max": 2.0
+     },
+     {
+      "id": "D-indice",
+      "montant": 17.0,
+      "ecart_min": 3.0,
+      "ecart_max": 3.0
+     },
+     {
+      "id": "D-autonomie",
+      "montant": 9.5,
+      "ecart_min": 2.8,
+      "ecart_max": 2.8
+     },
+     {
+      "id": "D-retraites",
+      "montant": 9.0,
+      "ecart_min": 0.0,
+      "ecart_max": 1.3
+     },
+     {
+      "id": "D-ens",
+      "montant": 0.5,
+      "ecart_min": 0.006,
+      "ecart_max": 0.006
+     },
+     {
+      "id": "D-univ",
+      "montant": 3.5,
+      "ecart_min": 0.0,
+      "ecart_max": 0.0
+     }
+    ],
+    "montant_confronte": 98.5,
+    "ecarts_min": 24.306,
+    "ecarts_milieu": 33.481,
+    "ecarts_max": 42.656,
+    "taux": 0.24676,
+    "lettre": "B",
+    "taux_milieu": 0.33991,
+    "lettre_milieu": "C",
+    "taux_max": 0.43306,
+    "lettre_max": "C"
+   }
+  },
+  "glucksmann": {
+   "nom": "Raphaël Glucksmann",
+   "liste_a_part": false,
+   "composantes": [
+    {
+     "id": "G-invest",
+     "libelle": "200 Md€ d'investissements publics sur le quinquennat",
+     "source": "glucksmann/fiche.json fact_check.non_verifiables G-invest",
+     "nature": "coût",
+     "montant_candidat": 200,
+     "categorie": "enveloppe",
+     "traitement": "enveloppe pluriannuelle ramenée à l'année : 200 / 5 = 40 ; calendrier non publié",
+     "retenu": -40,
+     "favorable": -40,
+     "defavorable": -40,
+     "milieu": -40,
+     "fragile": false
+    },
+    {
+     "id": "G-cepic",
+     "libelle": "Contribution exceptionnelle de 5 % au-delà de 100 M€, une seule année",
+     "source": "glucksmann/fiche.json fact_check.confrontes G-cepic",
+     "nature": "recette",
+     "montant_candidat": 50.0,
+     "categorie": "ponctuelle",
+     "traitement": "recette d'une seule année : nulle en 2032 ; risque de contentieux (confiscatoire) : fragile",
+     "retenu": 0,
+     "favorable": 0,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": true
+    },
+    {
+     "id": "G-succ",
+     "libelle": "Successions du 1 % reversées en salaire net",
+     "source": "glucksmann/fiche.json fact_check.non_verifiables G-succ",
+     "nature": "neutre",
+     "montant_candidat": 15,
+     "categorie": "neutre",
+     "traitement": "recette reversée : neutre",
+     "retenu": 0,
+     "favorable": 0,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "G-secu",
+     "libelle": "Sécurité civile, 1 Md€ d'investissement dès juin 2027",
+     "source": "glucksmann/fiche.json fact_check.non_verifiables G-secu",
+     "nature": "coût",
+     "montant_candidat": 1,
+     "categorie": "ponctuelle",
+     "traitement": "investissement de départ (ou compris dans les 200) : 0 en 2032 ; -1 à l'autre bout",
+     "retenu": 0,
+     "favorable": 0,
+     "defavorable": -1,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "G-SMIC",
+     "libelle": "SMIC à 1 600 € net en deux ans",
+     "source": "glucksmann/fiche.json mesures_sans_chiffrage_reperes",
+     "nature": "coût",
+     "montant_candidat": null,
+     "categorie": "chiffrage de l'auteur",
+     "traitement": "8,6 à 10,9 (règle de proportion, Montaigne 2024)",
+     "retenu": -8.6,
+     "favorable": -8.6,
+     "defavorable": -10.9,
+     "milieu": -8.6,
+     "fragile": false
+    },
+    {
+     "id": "G-cheque",
+     "libelle": "Chèque énergie (500 € x 6 millions, 200 € x 10 millions)",
+     "source": "glucksmann/fiche.json mesures_sans_chiffrage_reperes",
+     "nature": "coût",
+     "montant_candidat": null,
+     "categorie": "chiffrage de l'auteur",
+     "traitement": "5,0 avec les paramètres du candidat, supposé annuel",
+     "retenu": -5.0,
+     "favorable": -5.0,
+     "defavorable": -5.0,
+     "milieu": -5.0,
+     "fragile": false
+    },
+    {
+     "id": "G-zucman",
+     "libelle": "Taxe Zucman de 2 % (sans montant du candidat)",
+     "source": "glucksmann/fiche.json mesures_sans_montant ; repères Q1 et Q2",
+     "nature": "recette",
+     "montant_candidat": null,
+     "categorie": "chiffrage de l'auteur",
+     "traitement": "mesure précise : 20 (G. Zucman, hypothèse sourcée la plus favorable) à 4,75 (CAE) ; fragile (même grille que Ruffin et Mélenchon) : exclue de la lettre",
+     "retenu": 20,
+     "favorable": 20,
+     "defavorable": 4.75,
+     "milieu": 20,
+     "fragile": true
+    }
+   ],
+   "remarques": [
+    "Programme partiel (« première partie » écologique) ; fiscalité, salaires, retraites connus par la presse.",
+    "Non chiffrées (0) : leasing, pompes à chaleur et pass mobilité à 1 € par jour (coûts), superprofits, kérosène, billets d'avion (recettes sans montant), baisse de CSG sur les bas salaires."
+   ],
+   "solde_2032": {
+    "sans_fragiles": -53.6,
+    "avec_fragiles": -33.6,
+    "fourchette_sans_fragiles": [
+     -56.9,
+     -53.6
+    ],
+    "fourchette_avec_fragiles": [
+     -52.15,
+     -33.6
+    ],
+    "part_du_chemin_sans_fragiles": -0.739,
+    "part_du_chemin_avec_fragiles": -0.463
+   },
+   "ca_tient": {
+    "lettre": "D",
+    "lettre_avec_fragiles": "D",
+    "lettres_aux_bouts_sans_fragiles": [
+     "D",
+     "D"
+    ],
+    "lettres_aux_bouts_avec_fragiles": [
+     "D",
+     "D"
+    ],
+    "choix_qui_changent_la_lettre": []
+   },
+   "variantes_ca_tient": [
+    {
+     "variante": "floues créditées au montant du candidat",
+     "solde": -53.6,
+     "lettre": "D",
+     "solde_avec_fragiles": -33.6,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "totaux non détaillés crédités",
+     "solde": -53.6,
+     "lettre": "D",
+     "solde_avec_fragiles": -33.6,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "floues et totaux non détaillés crédités",
+     "solde": -53.6,
+     "lettre": "D",
+     "solde_avec_fragiles": -33.6,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "écarts confrontés au milieu",
+     "solde": -53.6,
+     "lettre": "D",
+     "solde_avec_fragiles": -33.6,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "écarts confrontés au maximum",
+     "solde": -53.6,
+     "lettre": "D",
+     "solde_avec_fragiles": -33.6,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "chiffrages de l'auteur à l'autre bout",
+     "solde": -55.9,
+     "lettre": "D",
+     "solde_avec_fragiles": -51.15,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "Contribution de 50 étalée sur cinq ans (+10)",
+     "solde": -53.6,
+     "lettre": "D",
+     "solde_avec_fragiles": -23.6,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    }
+   ],
+   "il_dit_vrai": {
+    "lignes_confrontees": 1,
+    "lignes": [
+     {
+      "id": "G-cepic",
+      "montant": 50.0,
+      "ecart_min": 0.0,
+      "ecart_max": 37.0
+     }
+    ],
+    "lettre": "rien à vérifier",
+    "mention": "moins de 3 montants confrontés"
+   }
+  },
+  "attal": {
+   "nom": "Gabriel Attal",
+   "liste_a_part": false,
+   "composantes": [
+    {
+     "id": "A-postes",
+     "libelle": "100 000 postes en moins",
+     "source": "attal/fiche.json fact_check.confrontes A-postes",
+     "nature": "économie ou recette",
+     "montant_candidat": 7.0,
+     "categorie": "confrontée",
+     "traitement": "confrontée : 7.0 - écart min 1.94 (notre incertitude profite au candidat) ; autre bout 7.0 - 1.94",
+     "retenu": 5.06,
+     "favorable": 5.06,
+     "defavorable": 5.06,
+     "milieu": 5.06,
+     "fragile": false,
+     "ecart_max_applique": 5.06
+    },
+    {
+     "id": "A-chomage",
+     "libelle": "Réforme de l'assurance chômage",
+     "source": "attal/fiche.json fact_check.confrontes A-chomage",
+     "nature": "économie ou recette",
+     "montant_candidat": 5.0,
+     "categorie": "confrontée",
+     "traitement": "confrontée : 5.0 - écart min 0.0 (notre incertitude profite au candidat) ; autre bout 5.0 - 1.4",
+     "retenu": 5.0,
+     "favorable": 5.0,
+     "defavorable": 3.6,
+     "milieu": 4.3,
+     "fragile": false,
+     "ecart_max_applique": 3.6
+    },
+    {
+     "id": "A-chomage-cot",
+     "libelle": "Économies du chômage affectées à la baisse des cotisations",
+     "source": "attal/fiche.json incoherences",
+     "nature": "coût",
+     "montant_candidat": 5,
+     "categorie": "enveloppe",
+     "traitement": "affectation dite par le candidat : neutre avec la ligne précédente",
+     "retenu": -5,
+     "favorable": -5,
+     "defavorable": -5,
+     "milieu": -5,
+     "fragile": false
+    },
+    {
+     "id": "A-total",
+     "libelle": "150 Md€ d'économies, non rattachées hors postes et chômage",
+     "source": "attal/fiche.json fact_check.non_verifiables A-total ; notes.trous.non_rattache",
+     "nature": "économie",
+     "montant_candidat": 138,
+     "categorie": "non rattaché",
+     "traitement": "total annoncé non détaillé, horizon de cinq ou dix ans : non crédité ; 138 au bout favorable",
+     "retenu": 0,
+     "favorable": 138,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "A-frein",
+     "libelle": "« Frein d'urgence » de 20 Md€ dès 2027",
+     "source": "attal/fiche.json fact_check.non_verifiables A-frein",
+     "nature": "économie",
+     "montant_candidat": 20,
+     "categorie": "non vérifiable floue",
+     "traitement": "objectif sans mesure, compris dans les 150 : non crédité, pas d'ajout au bout favorable",
+     "retenu": 0,
+     "favorable": 0,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false
+    },
+    {
+     "id": "A-brut",
+     "libelle": "Droit au brut (suppression de la part salariale de la cotisation vieillesse)",
+     "source": "attal/fiche.json notes.trous.couts_hors_totaux",
+     "nature": "coût",
+     "montant_candidat": 40,
+     "categorie": "coût du candidat",
+     "traitement": "coût selon le parti (presse), hors des 150 ; dit financé par des économies non détaillées",
+     "retenu": -40,
+     "favorable": -40,
+     "defavorable": -40,
+     "milieu": -40,
+     "fragile": false
+    },
+    {
+     "id": "A-ia",
+     "libelle": "Part publique du plan IA (100 Md€ d'ici dix ans)",
+     "source": "attal/fiche.json notes.trous.couts_hors_totaux",
+     "nature": "coût",
+     "montant_candidat": 100,
+     "categorie": "coût du candidat",
+     "traitement": "ramené à l'année : 100 / 10",
+     "retenu": -10,
+     "favorable": -10,
+     "defavorable": -10,
+     "milieu": -10,
+     "fragile": false
+    }
+   ],
+   "remarques": [
+    "Non chiffrées (0) : année blanche sur les prestations (économie précise, sans donnée dans la fiche), retraites, arrêts maladie, échelon de collectivité, primes de départ, aide aux professionnels du véhicule."
+   ],
+   "solde_2032": {
+    "sans_fragiles": -44.94,
+    "avec_fragiles": -44.94,
+    "fourchette_sans_fragiles": [
+     -46.34,
+     93.06
+    ],
+    "fourchette_avec_fragiles": [
+     -46.34,
+     93.06
+    ],
+    "part_du_chemin_sans_fragiles": -0.62,
+    "part_du_chemin_avec_fragiles": -0.62
+   },
+   "ca_tient": {
+    "lettre": "D",
+    "lettre_avec_fragiles": "D",
+    "lettres_aux_bouts_sans_fragiles": [
+     "D",
+     "A"
+    ],
+    "lettres_aux_bouts_avec_fragiles": [
+     "D",
+     "A"
+    ],
+    "choix_qui_changent_la_lettre": [
+     "totaux non détaillés crédités : A (avec fragiles A)",
+     "floues et totaux non détaillés crédités : A (avec fragiles A)"
+    ]
+   },
+   "variantes_ca_tient": [
+    {
+     "variante": "floues créditées au montant du candidat",
+     "solde": -44.94,
+     "lettre": "D",
+     "solde_avec_fragiles": -44.94,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "totaux non détaillés crédités",
+     "solde": 93.06,
+     "lettre": "A",
+     "solde_avec_fragiles": 93.06,
+     "lettre_avec_fragiles": "A",
+     "change_la_lettre": true,
+     "change_la_lettre_avec_fragiles": true
+    },
+    {
+     "variante": "floues et totaux non détaillés crédités",
+     "solde": 93.06,
+     "lettre": "A",
+     "solde_avec_fragiles": 93.06,
+     "lettre_avec_fragiles": "A",
+     "change_la_lettre": true,
+     "change_la_lettre_avec_fragiles": true
+    },
+    {
+     "variante": "écarts confrontés au milieu",
+     "solde": -45.64,
+     "lettre": "D",
+     "solde_avec_fragiles": -45.64,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "écarts confrontés au maximum",
+     "solde": -46.34,
+     "lettre": "D",
+     "solde_avec_fragiles": -46.34,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "chiffrages de l'auteur à l'autre bout",
+     "solde": -44.94,
+     "lettre": "D",
+     "solde_avec_fragiles": -44.94,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "150 lus comme un cumul sur dix ans, crédités (13,8 par an)",
+     "solde": -31.14,
+     "lettre": "D",
+     "solde_avec_fragiles": -31.14,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    }
+   ],
+   "il_dit_vrai": {
+    "lignes_confrontees": 2,
+    "lignes": [
+     {
+      "id": "A-postes",
+      "montant": 7.0,
+      "ecart_min": 1.94,
+      "ecart_max": 1.94
+     },
+     {
+      "id": "A-chomage",
+      "montant": 5.0,
+      "ecart_min": 0.0,
+      "ecart_max": 1.4
+     }
+    ],
+    "lettre": "rien à vérifier",
+    "mention": "moins de 3 montants confrontés"
+   }
+  }
+ }
+}

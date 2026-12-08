@@ -1,0 +1,320 @@
+{
+ "candidat": "tondelier",
+ "nom": "Marine Tondelier",
+ "parti": "Les Écologistes",
+ "etape": "2",
+ "methode": "METHODE_V6.md",
+ "statut": "candidature soumise au vote des adhérents du 10 au 13 décembre 2026 (jeu de données v5.5, résumé neutre)",
+ "date_programme": "juillet 2026 (présenté le 13/07/2026)",
+ "consulte_le": "2026-11-15",
+ "montants_annonces": [
+  {
+   "id": "M1",
+   "mesure": "Plan national d'adaptation au changement climatique",
+   "montant": "7 Md€ par an d'ici 2032",
+   "page": 27,
+   "citation": "Doter de 7 milliards d'euros par an d'ici 2032",
+   "source": "T1"
+  },
+  {
+   "id": "M2",
+   "mesure": "Loi intégrale contre les violences sexistes et sexuelles",
+   "montant": "3 Md€ (périodicité et horizon non précisés)",
+   "page": 133,
+   "citation": "dotée de 3 milliards d'euros",
+   "source": "T1"
+  },
+  {
+   "id": "M3",
+   "mesure": "Taxe de 33 % sur le chiffre d'affaires additionnel 2026-2027 des groupes pétroliers, reversée en chèques de 450 € à 6 millions de ménages",
+   "montant": "2,8 Md€, neutre (reversé)",
+   "page": null,
+   "citation": "rendement attendu de 2,8 milliards",
+   "source": "T3 (Eva Sas, contre-budget du groupe parlementaire)"
+  },
+  {
+   "id": "M4",
+   "mesure": "Plan climat (contre-budget 2027)",
+   "montant": "environ 10 Md€",
+   "page": null,
+   "citation": "de l'ordre de dix milliards d'euros",
+   "source": "T3 (Eva Sas)"
+  },
+  {
+   "id": "T-congeclim",
+   "mesure": "Congé climatique de cinq jours par an",
+   "montant": "1,5 Md€ par an",
+   "page": 9,
+   "citation": "évalué à 1,5 milliard d'euros par an",
+   "source": "livret « Pour un État-providence climatique » (24/11/2026)"
+  },
+  {
+   "id": "T-cotisclim",
+   "mesure": "Cotisation des employeurs de 0,1 %",
+   "montant": "environ 1 Md€ par an",
+   "page": 7,
+   "citation": "environ 1 milliard d'euros par an",
+   "source": "livret « Pour un État-providence climatique » (24/11/2026)"
+  },
+  {
+   "id": "T-reconv",
+   "mesure": "Projet de transition professionnelle doublé",
+   "montant": "500 M€ par an",
+   "page": 23,
+   "citation": "coûte à peu près 500M€/an",
+   "source": "livret « Pour un État-providence climatique » (24/11/2026)"
+  },
+  {
+   "id": "T-continu",
+   "mesure": "Droit à la continuité des revenus",
+   "montant": "750 M€",
+   "page": 23,
+   "citation": "ajouter 750M€",
+   "source": "livret « Pour un État-providence climatique » (24/11/2026)"
+  },
+  {
+   "id": "T-ordo",
+   "mesure": "Ordonnances vertes généralisées",
+   "montant": "700 M€ par an ; 400 € par naissance",
+   "page": 20,
+   "citation": "coût estimé à 700 millions d'euros par an",
+   "source": "livret « Pour un État-providence climatique » (24/11/2026)"
+  },
+  {
+   "id": "T-SSA",
+   "mesure": "Fonds de sécurité sociale alimentaire porté à 100 M€",
+   "montant": "6 à 9 M€ par an",
+   "page": 18,
+   "citation": "environ 6 / 9 millions d'euros par an",
+   "source": "livret « Pour un État-providence climatique » (24/11/2026)"
+  },
+  {
+   "id": "T-leasing",
+   "mesure": "Parc social d'un million de voitures électriques",
+   "montant": "350 M€ (par an selon la proposition de loi n° 3375)",
+   "page": 23,
+   "citation": "si l'Etat met 350M€",
+   "source": "livret « Pour un État-providence climatique » (24/11/2026)"
+  }
+ ],
+ "parametres_chiffres": [
+  "SMIC à 2 000 € brut dès 2027 (p.55)",
+  "point d'indice indexé sur l'inflation ; catégories C et B +10 % (p.55)",
+  "enseignants +15 % en 5 ans (p.55, p.90) ; recherche +10 % dès la 1re année (p.96)",
+  "garantie d'autonomie à 50 % du SMIC net dès 18 ans, à la place du RSA (p.119)",
+  "APL +10 % (p.119)",
+  "AAH +250 € par mois (p.143)",
+  "allocations familiales dès le 1er enfant (p.124) ; congé d'accueil de 16 semaines à 100 % pour chaque parent (p.124)",
+  "abrogation des 64 ans et retour immédiat à 62 ans (p.116) ; Mico et ASPA au seuil de pauvreté (p.117)",
+  "suppression des franchises médicales (p.111)",
+  "APD à 0,7 % du RNB (p.205)",
+  "effectifs : 7 500 infirmiers scolaires, 9 000 magistrats sur 10 ans, 10 000 greffiers, 7 000 attachés de justice, 144 000 AESH titularisés, 200 inspecteurs du travail, 2 000 centres de santé, 500 Maisons France Services, 150 000 logements étudiants",
+  "recettes : taxe Zucman 2 %, ISF climatique, successions (tranches au-delà de 4 et 13 M€), CSG +1 point et progressive, CSG sur le capital +3 points, PFU +3 points, suppression de l'abattement de 10 % des retraités, cotisation retraite +1 point déplafonnée et +0,2 point par an, TTF à 0,7 %, TSN à 5 %, impôt minimal des grandes entreprises (p.66 à 68, 117)"
+ ],
+ "fact_check": [
+  {
+   "id": "M1",
+   "verdict": "enveloppe (non confrontée)",
+   "repere": "Montant choisi par le parti ; aucun repère de coût à confronter. Le programme ne dit pas quelle part s'ajoute aux crédits actuels.",
+   "origine_comparaison": "aucun chiffre de comparaison",
+   "annee_comparaison": null
+  },
+  {
+   "id": "M2",
+   "verdict": "enveloppe (non confrontée)",
+   "repere": "Montant choisi ; horizon et périodicité inconnus.",
+   "origine_comparaison": "aucun chiffre de comparaison",
+   "annee_comparaison": null
+  },
+  {
+   "id": "M3",
+   "verdict": "non vérifiable",
+   "repere": "Aucune donnée publique trouvée sur le chiffre d'affaires additionnel en France des groupes pétroliers en 2026 et 2027 ; mesure neutre pour le solde (reversée).",
+   "origine_comparaison": "aucun chiffre de comparaison",
+   "annee_comparaison": null
+  },
+  {
+   "id": "M4",
+   "verdict": "enveloppe (non confrontée)",
+   "repere": "Ordre de grandeur oral, sans ventilation.",
+   "origine_comparaison": "aucun chiffre de comparaison",
+   "annee_comparaison": null
+  },
+  {
+   "id": "T-cotisclim",
+   "ligne": "Cotisation des employeurs de 0,1 % des revenus d'activité, finançant le congé climatique",
+   "montant": 1.0,
+   "verdict": "surestimé possible (montant dans la fourchette des repères)",
+   "repere": "Livret « Pour un État-providence climatique » (24/11/2026), p. 7, et proposition de loi n° 3128 (article 3) : « environ 1 milliard d'euros par an », sur les revenus d'activité des salariés et des agents publics. Repère du rendement brut : 0,1 % x 739,9 Md€ de masse salariale privée de 2025 (Urssaf) = 0,74, à 0,1 % x (739,9 + 370,0 Md€ de rémunération des agents publics de 2025, cotisations employeur comprises, Insee) = 1,11, majorant ; le montant de la candidate est dans la fourchette. Le solde ne compte que la part privée (0,74) : la part des employeurs publics est interne aux administrations.",
+   "origine_comparaison": "calcul de l'auteur à partir de données officielles (Urssaf ; Insee, comptes nationaux)",
+   "annee_comparaison": "2025",
+   "modification": "06/12/2026, R85 : livret du 24/11/2026"
+  },
+  {
+   "id": "T-reconv",
+   "ligne": "Reconversion : projet de transition professionnelle doublé",
+   "montant": 0.5,
+   "verdict": "cohérent",
+   "repere": "Livret « Pour un État-providence climatique » (24/11/2026), annexe, p. 23 : « Le projet de transition professionnelle coûte à peu près 500M€/an pour 20 000 salarié•es. Je propose de le doubler ». Repère : 490 M€ engagés en 2024 pour 16 315 projets (France compétences, rapport sur l'usage des fonds, édition 2025) ; écart de 2 %, sous le seuil de 3 % (méthode, § 3).",
+   "origine_comparaison": "donnée officielle (France compétences)",
+   "annee_comparaison": "2024",
+   "modification": "06/12/2026, R85 : livret du 24/11/2026"
+  },
+  {
+   "id": "T-congeclim",
+   "verdict": "non vérifiable",
+   "repere": "Livret « Pour un État-providence climatique » (24/11/2026), p. 9 : « évalué à 1,5 milliard d'euros par an par les Écologistes ». La proposition de loi n° 3128 qui crée le congé ne le chiffre pas ; aucun chiffrage de tiers trouvé ; l'usage du congé (zones et jours concernés) ne permet pas de calcul de l'auteur.",
+   "origine_comparaison": "aucun chiffre de comparaison",
+   "annee_comparaison": null,
+   "modification": "06/12/2026, R85 : livret du 24/11/2026"
+  },
+  {
+   "id": "T-continu",
+   "verdict": "enveloppe (non confrontée)",
+   "repere": "Livret « Pour un État-providence climatique » (24/11/2026), annexe, p. 23 : « + ajouter 750M€ pour le droit à la continuité des revenus » ; montant choisi, secteurs non définis.",
+   "origine_comparaison": "aucun chiffre de comparaison",
+   "annee_comparaison": null,
+   "modification": "06/12/2026, R85 : livret du 24/11/2026"
+  },
+  {
+   "id": "T-SSA",
+   "verdict": "enveloppe (non confrontée)",
+   "repere": "Livret « Pour un État-providence climatique » (24/11/2026), p. 18 : fonds porté à 100 M€, « environ 6 / 9 millions d'euros par an » selon la part de l'État ; montant choisi.",
+   "origine_comparaison": "aucun chiffre de comparaison",
+   "annee_comparaison": null,
+   "modification": "06/12/2026, R85 : livret du 24/11/2026"
+  },
+  {
+   "id": "T-ordo",
+   "ligne": "Ordonnances vertes généralisées (panier bio pour toutes les femmes enceintes)",
+   "montant": 0.258,
+   "verdict": "sous-estimé",
+   "repere": "Livret « Pour un État-providence climatique » (24/11/2026) : deux chiffres, « coût estimé à 700 millions d'euros par an » (p. 20, d'après la proposition de loi n° 258) et « 400€ par naissance * nombre de naissance » (annexe, p. 22), soit 0,258 avec les 643 905 naissances de 2025 (Insee) ; le plus éloigné du repère est confronté (méthode, § 2, règle 7, a). Repère : 500 000 € pour 800 femmes à Strasbourg (exposé de la proposition de loi), soit 625 € x 643 905 = 0,402 Md€, à 700 M€ pour 723 000 naissances rapportés aux naissances de 2025 = 0,623 Md€ (calcul de l'auteur) ; écart 0,145 (0,366). Le solde compte 0,7, le moins favorable de ses deux chiffres.",
+   "origine_comparaison": "calcul de l'auteur à partir d'un coût constaté relayé par le promoteur (proposition de loi n° 258) et de l'Insee",
+   "annee_comparaison": "2025",
+   "modification": "06/12/2026, R88 : décision de Nicolas (bases de calcul, parc social)"
+  },
+  {
+   "id": "T-renov",
+   "ligne": "500 000 rénovations performantes par an via MaPrimeRénov'",
+   "montant": 11.39,
+   "verdict": "sous-estimé",
+   "repere": "Livret « Pour un État-providence climatique » (24/11/2026), annexe, p. 22 : « participation de l'Etat de 30k€ / rénovation », chiffre de la candidate : 379 694 rénovations d'ampleur au-delà des 120 306 aidées en 2025 x 30 000 € = 11,39 Md€. Repère : même nombre x aide moyenne de l'Anah par rénovation d'ampleur, 36 271 € en 2024 = 13,77 Md€, 40 429 € en 2025 = 15,35 Md€ ; écart 2,38 (3,96). Autre lecture, les 500 000 rénovations à 30 000 € : écart 3,14.",
+   "origine_comparaison": "calcul de l'auteur à partir de données officielles (Anah)",
+   "annee_comparaison": "2024",
+   "modification": "06/12/2026, R88 : décision de Nicolas (bases de calcul, parc social)"
+  },
+  {
+   "id": "T-leasing",
+   "ligne": "Parc social d'un million de voitures électriques à loyer modéré",
+   "montant": 0.35,
+   "verdict": "cohérent",
+   "repere": "Livret « Pour un État-providence climatique » (24/11/2026), annexe, p. 23 : un modèle de Transport et Environnement « qui fonctionne si l'Etat met 350M€ ». Proposition de loi n° 3375 (20/10/2026), article 2, IV : subvention annuelle d'équilibre de l'État, montant de référence 350 M€ ; véhicules acquis et détenus par la Caisse des dépôts. Le montant de la candidate est celui du promoteur. Étude de T&E du 30/06/2026 (avec le rapport de Bernard Jullien) : 350 M€ par an est la subvention de son scénario 5 (régies coopératives locales, 85 000 voitures par an, location de 11 ans), jusqu'en 2039, puis 170 M€.",
+   "origine_comparaison": "chiffrage d'un promoteur (proposition de loi n° 3375, d'après Transport et Environnement et B. Jullien)",
+   "annee_comparaison": "2026",
+   "modification": "06/12/2026, R88 : décision de Nicolas (bases de calcul, parc social) ; 06/12/2026, R90 : étude de T&E ajoutée"
+  },
+  {
+   "id": "T-MFS",
+   "verdict": "non vérifiable",
+   "repere": "Livret « Pour un État-providence climatique » (24/11/2026), annexe, p. 22 : participation de l'État portée de 22 000 à 30 000 € par structure et 500 structures nouvelles : 2 865 structures (gouvernement, 19/11/2025) x 8 000 € + 500 x 30 000 € = 0,038 Md€. La participation réelle de l'État en 2026 n'est pas trouvée ; soutien prévu de 50 000 € par structure en 2026, dont 25 000 € du FNADT (réponse publiée au JO du 23/04/2024).",
+   "origine_comparaison": "aucun chiffre de comparaison",
+   "annee_comparaison": null,
+   "modification": "06/12/2026, R88 : décision de Nicolas (bases de calcul, parc social)"
+  }
+ ],
+ "totaux": {
+  "total": "aucun",
+  "horizon": "7 Md€ par an d'ici 2032 pour l'adaptation ; rien pour le reste",
+  "croissance": "non trouvée",
+  "cible_deficit": "aucune dans le programme ; 3,7 % en 2030 dans le plan de septembre 2025, non repris",
+  "sources_methode": "aucune"
+ },
+ "notes": {
+  "exactitude": {
+   "lignes_confrontees": 0,
+   "valeur_par_defaut": true,
+   "taux_retenu": 0.2702,
+   "note": 21.1,
+   "mention": "Pas assez de montants vérifiables pour juger. Valeur par défaut : on suppose que ce programme se trompe autant que la moyenne des programmes vérifiés (27,0 %). Ce n'est pas une mesure.",
+   "provisoire": "moyenne de Retailleau (18,1 %), Mélenchon (30,3 %), Ruffin (24,8 %) et des chiffres Knafo (34,9 %), à recalculer à l'étape 9 ; sans Knafo : 24,4 %, note 26,2"
+  },
+  "transparence": {
+   "criteres": [
+    {
+     "valeur": 0,
+     "critere": "Plan chiffré publié en ligne",
+     "justification": "Programme de 208 pages sans chiffrage d'ensemble : deux enveloppes (7 et 3 Md€), moins de la moitié des montants retenus ici (10 sur 22,8 Md€ avec le contre-budget 2027)"
+    },
+    {
+     "valeur": 0,
+     "critere": "Total en euros",
+     "justification": "Aucun total dans le programme ; aucun total trouvé pour le contre-budget 2027. Le plan de sortie de crise de septembre 2025 en donnait un, pour 2026, non repris depuis"
+    },
+    {
+     "valeur": 0,
+     "critere": "Total détaillé à plus de moitié",
+     "justification": "Pas de total"
+    },
+    {
+     "valeur": 1,
+     "critere": "Horizon précisé",
+     "justification": "Le principal montant est annuel, avec un horizon : 7 Md€ par an d'ici 2032 (p.27)"
+    },
+    {
+     "valeur": 0,
+     "critere": "Hypothèse de croissance publiée",
+     "justification": "Non trouvée ; le PIB doit « seulement » servir à piloter la stratégie budgétaire (p.8)"
+    },
+    {
+     "valeur": 0,
+     "critere": "Sources ou méthode indiquées",
+     "justification": "Programme : aucune source ni calcul rattachés aux montants. Le livret du 24/11/2026 donne une base de calcul ou une source pour quelques lignes (reconversion, ordonnances vertes, voitures, cotisation) ; ses deux enveloppes principales (7 et 3 Md€) restent sans source ni calcul : même seuil que pour Zemmour et Villepin, non."
+    },
+    {
+     "valeur": 0,
+     "critere": "Cible chiffrée de solde ou de déficit",
+     "justification": "Aucune dans le programme (« renégocier la trajectoire de diminution des déficits », p.66 ; « stabiliser le niveau de la dette », p.68). Le plan de septembre 2025 visait 3,7 % en 2030 : antérieur, non repris"
+    }
+   ],
+   "note": 14.3
+  },
+  "trous": {
+   "note": null,
+   "mention": "noté sur deux critères : ni total ni cible de déficit (règle verrouillée)"
+  },
+  "globale": 17.9,
+  "bande": "D",
+  "sensibilite": {
+   "sans_knafo_dans_la_moyenne": 20.7,
+   "plan_2025_retenu_pour_total_et_cible": "24,6 hors trous (transparence 2/7) ; les trous deviendraient calculables"
+  }
+ },
+ "information_non_notee": {
+  "avertissement": "À titre d'information, non noté : le critère « trous » n'est pas calculé faute de total et de cible (règle verrouillée). Repères déjà utilisés ailleurs dans l'analyse, pour les deux côtés du solde.",
+  "couts": [
+   "Retour à 62 ans (abrogation de la réforme de 2023) : 8,2 Md€ en 2027 (Institut Montaigne, 2024)",
+   "SMIC à 2 000 € brut : 7,2 à 9,4 Md€ (19 Md€ pour +14,4 %, Institut Montaigne, ramenés à +5,4 à +7,1 % ; calcul de l'auteur, proportionnel)",
+   "APL +10 % : 1,5 Md€ (Institut Montaigne, 2024)",
+   "Garantie d'autonomie, AAH +250 €, Mico et ASPA, congés parentaux, effectifs, APD à 0,7 % : non chiffrés ici (paramètres d'effectifs ou de calendrier manquants)"
+  ],
+  "recettes": [
+   "Taxe Zucman : 5 à 20 Md€ (contradicteurs, CAE, G. Zucman)",
+   "Suppression de l'abattement de 10 % des retraités : 5,3 Md€ (dépense fiscale 2025 : 5 322 M€)",
+   "CSG +1 point, CSG sur le capital et PFU +3 points, successions, cotisations retraite : non chiffrés ici (paramètres partiels)"
+  ],
+  "conclusion": "Le solde du programme ne peut pas être reconstitué : ni le parti ni un tiers n'en a publié le chiffrage."
+ },
+ "corrections_pour_autres_etapes": [
+  "Jeu de données (étape 9) : « Aucune plateforme économique chiffrée trouvée » à remplacer par le programme de juillet 2026 (208 p.) ; paramètres ménages désormais publiés : SMIC à 2 000 € brut (cas-type C1), APL +10 %, suppression de l'abattement de 10 % des retraités (C4), successions au-delà de 4 M€ (C6 non concerné à 2 M€).",
+  "Rapport (étape 10a) : Tondelier passe de « non classée, aucun montant publié » à « classée sur deux critères, valeur par défaut d'exactitude »."
+ ],
+ "solde_2032_verifie": {
+  "liste_a_part": true,
+  "raison": "liste à part : solde non reconstituable, même en fourchette",
+  "source": "synthese/grille_finale.json (choix de Nicolas du 15/11/2026, 3 h 45)"
+ },
+ "modifications_r11": [
+  "15/11/2026, v6.8 (R11, corrections de symétrie, décision de Nicolas) : A_REPRENDRE n° 121 : niche Copé à 7,1 Md€ (Cour des comptes, moyenne 2019-2024, rapportée par Les Échos), autre bout 5 ; RLS de la LF 2026 confirmée (0,9 Md€) ; paramètres du congé de naissance confirmés (LFSS 2026) ; CVAE (valeur commune, environ 4 Md€ restants en 2026) et exonérations au-delà de 1,6 SMIC (repère postérieur à la réforme de 2026 non trouvé, limite 11) inchangées."
+ ]
+}

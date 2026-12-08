@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Copies des sources lues : jamais dans ce dépôt (CLAUDE.md, règle 8).
+# Elles vont dans le dépôt privé NlegendOne/presidentielle-2027-sources, au même chemin.
+# Restent ici : INDEX.md, empreintes.csv et les scripts .py des dossiers d'archives.
+travail/sources/archives/*/*.pdf
+travail/sources/archives/*/*.html
+travail/sources/archives/*/*.htm
+travail/sources/archives/*/*.txt
+travail/sources/archives/*/*.xlsx
+travail/sources/archives/*/*.xls
+travail/sources/archives/*/*.csv
+travail/sources/archives/*/*.docx
+travail/sources/archives/*/*.json
+travail/sources/archives/*/villepin_chapitres/
+travail/sources/archives/*/ifrap/*.html
+travail/sources/archives/*/ifrap/*.txt
+travail/sources/pdf_texte/
+travail/sources/tondelier/compact.txt
+
+# Sorties intermédiaires de la chaîne (régénérées à chaque passage)
+sorties/pages_base/
+sorties/pages_gabarit/
+sorties/captures/
+sorties/controles/*.txt

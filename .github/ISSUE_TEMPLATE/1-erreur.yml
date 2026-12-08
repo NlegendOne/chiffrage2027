@@ -1,0 +1,98 @@
+name: Erreur de chiffre ou de fait
+description: Un montant, une date, une citation ou un verdict qui ne correspond pas à sa source.
+title: "[Erreur] "
+labels: ["signalement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de signaler un seul point par issue, avec sa source. Un signalement sans source ne peut pas être traité.
+        Cette issue est publique. Pour un signalement que vous ne voulez pas rendre public, écrivez à contact@chiffrage2027.fr.
+  - type: dropdown
+    id: candidat
+    attributes:
+      label: Candidat concerné
+      options:
+        - Gabriel Attal
+        - Bernard Cazeneuve
+        - Raphaël Glucksmann
+        - Marine Le Pen
+        - David Lisnard
+        - Jean-Luc Mélenchon
+        - Édouard Philippe
+        - Natacha Polony
+        - Bruno Retailleau
+        - Teddy Riner
+        - Fabien Roussel
+        - François Ruffin
+        - Marine Tondelier
+        - Dominique de Villepin
+        - Éric Zemmour
+        - Plusieurs candidats
+        - Aucun (page générale, méthode, simulateur)
+    validations:
+      required: true
+  - type: input
+    id: ou
+    attributes:
+      label: Où se trouve le point
+      description: Adresse de la page (et, si possible, le titre de la section ou la ligne du tableau).
+      placeholder: https://chiffrage2027.fr/...
+    validations:
+      required: true
+  - type: textarea
+    id: ecrit
+    attributes:
+      label: Ce qui est écrit
+      description: Recopiez le chiffre ou la phrase en cause.
+    validations:
+      required: true
+  - type: textarea
+    id: juste
+    attributes:
+      label: Ce qui serait juste
+      description: Le chiffre ou le fait correct selon vous.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: Adresse, titre, auteur ou organisme, date de publication, et page ou passage précis. Une source primaire (programme officiel, texte de loi, publication d'un organisme public) passe avant la presse.
+    validations:
+      required: true
+  - type: dropdown
+    id: type_source
+    attributes:
+      label: Nature de la source
+      options:
+        - Programme ou document officiel du candidat
+        - Texte officiel ou donnée publique (loi, budget, Insee, Cour des comptes...)
+        - Étude d'un organisme identifié
+        - Article de presse
+        - Autre
+    validations:
+      required: true
+  - type: dropdown
+    id: lien
+    attributes:
+      label: Faites-vous partie de l'équipe d'un candidat ou d'un parti ?
+      description: La réponse ne change rien au traitement. Elle est indiquée sur la page Corrections si votre signalement donne lieu à une correction.
+      options:
+        - Non
+        - Oui (précisez lequel dans le champ suivant)
+    validations:
+      required: true
+  - type: input
+    id: equipe
+    attributes:
+      label: Équipe ou parti (si oui)
+  - type: checkboxes
+    id: verifs
+    attributes:
+      label: Avant d'envoyer
+      options:
+        - label: Ce signalement porte sur un seul point.
+          required: true
+        - label: J'ai vérifié que ce point ne figure pas déjà sur la page Corrections (https://chiffrage2027.fr/corrections/).
+          required: true

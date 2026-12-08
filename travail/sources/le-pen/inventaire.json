@@ -1,0 +1,118 @@
+{
+ "candidat": "Marine Le Pen (Rassemblement national)",
+ "consulte_le": "2026-11-15",
+ "sources": [
+  {
+   "id": "P1",
+   "titre": "« Marine Le Pen présente la trajectoire financière de son quinquennat » (vidéo, RN)",
+   "url": "https://rassemblementnational.fr/videos/marine-le-pen-presente-la-trajectoire-financiere-de-son-quinquennat",
+   "publie": "2026-10-06",
+   "lecture": "outil de lecture automatique (page) ; vidéo non regardée",
+   "role": "seule source primaire ; la page ne contient ni texte, ni chiffre, ni présentation téléchargeable (S89)"
+  },
+  {
+   "id": "P2",
+   "titre": "rassemblementnational.fr, documents en ligne",
+   "url": "https://rassemblementnational.fr/",
+   "lecture": "outil de lecture automatique",
+   "role": "contre-budget 2026 (octobre 2025), programmes de 2024, livret « La France entreprend » ; aucun programme 2027 ni annexe de la trajectoire"
+  },
+  {
+   "id": "P3",
+   "titre": "Public Sénat, « 140 milliards d'euros d'économies d'ici 2032 » (S184)",
+   "url": "https://www.publicsenat.fr/actualites/politique/140-milliards-deuros-deconomies-dici-2032-leffort-radical-propose-par-marine-le-pen-pour-redresser-les-f",
+   "publie": "2026-10-06",
+   "lecture": "outil de lecture automatique (relu le 15/11)",
+   "role": "détail par poste : immigration, retraites, UE, État, collectivités, agences ; dette"
+  },
+  {
+   "id": "P4",
+   "titre": "AFP via Sud Radio (S31), La Libre (S32), Echos Plus (S33)",
+   "url": "https://www.sudradio.fr/societe/presidentielle-en-quete-de-credibilite-budgetaire-le-pen-promet-un-effort-radical-de-140-milliards-net",
+   "publie": "2026-10-06",
+   "lecture": "outil de lecture automatique (étape v5)",
+   "role": "140 Md€ nets ; 30 Md€ de baisses d'impôts dont 20 d'impôts de production ; 15 Md€ de droits nouveaux ; déficit sous 3 % en 2030"
+  },
+  {
+   "id": "P5",
+   "titre": "LCP, mesures pour les jeunes (S183)",
+   "url": "https://lcp.fr/actualites/permis-de-conduire-gratuit-exoneration-d-impot-jusqu-a-30-ans-co",
+   "publie": "2026-10-06",
+   "lecture": "outil de lecture automatique (étape v5)",
+   "role": "IR jusqu'à 30 ans 2 Md€, part fiscale 3,5, permis 0,7, prime d'activité étudiante 0,6"
+  },
+  {
+   "id": "P6",
+   "titre": "AFP via Connaissance des énergies (S34) : TVA à 5,5 % sur les carburants",
+   "url": "https://www.connaissancedesenergies.org/afp/la-campagne-dattal-et-de-philippe-percutee-par-la-crise-des-carburants-260922",
+   "publie": "2026-09-22",
+   "lecture": "extrait de recherche",
+   "role": "mesure sans coût dans la trajectoire"
+  },
+  {
+   "id": "P7",
+   "titre": "L'Essentiel de l'éco (S176) : retour à 62 ans, 60 ans pour les carrières commencées avant 20 ans (débat du Medef, 27/08/2026)",
+   "url": "https://lessentieldeleco.fr/8209-bardella-le-pen-la-rupture-est-consommee/",
+   "publie": "2026",
+   "lecture": "outil de lecture automatique (étape v5)",
+   "role": "paramètres de la réforme des retraites"
+  },
+  {
+   "id": "P8",
+   "titre": "Acteurs publics, la réforme de l'État et des collectivités au cœur des économies du RN",
+   "url": "https://acteurspublics.fr/articles/la-reforme-de-letat-et-des-collectivites-au-coeur-des-economies-programmees-par-le-rn/",
+   "publie": "2026-10",
+   "lecture": "non lue (erreur du serveur le 15/11/2026)",
+   "role": "non retenu"
+  }
+ ],
+ "limites": [
+  "Aucun document écrit : tous les montants viennent de comptes rendus de presse d'une conférence vidéo. La vidéo n'a pas été regardée.",
+  "Les pages de presse ont été lues par un outil qui résume : un montant a pu échapper.",
+  "Les annexes du contre-budget citées par Public Sénat ne sont pas en ligne.",
+  "Horizons mêlés : total à 2032, plusieurs lignes en 2027, d'autres en année pleine."
+ ],
+ "reperes": [
+  {
+   "id": "M1",
+   "titre": "Institut Montaigne, législatives 2024, programme du RN : retour à 62 ans et 60 ans avec 40 annuités pour les carrières commencées avant 20 ans, 34,7 Md€ par an à horizon 2027 (31,5 si seuls ceux-là en bénéficient ; 44,7 en estimation haute)",
+   "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/abroger-la-refo",
+   "annee": "2024",
+   "source_v5": "S174, S110"
+  },
+  {
+   "id": "M2",
+   "titre": "Institut Montaigne : part fiscale complète dès le deuxième enfant, 3,4 Md€ par an",
+   "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/instituer-une-p",
+   "annee": "2024",
+   "source_v5": "S185"
+  },
+  {
+   "id": "M3",
+   "titre": "Institut Montaigne : exonération d'IR des moins de 30 ans sans plafond, 3,7 Md€ (2024) ; 3,6 Md€ (2022)",
+   "url": "https://www.institutmontaigne.org/presidentielle-2022/marine-le-pen/exonerer-tous-les-jeun",
+   "annee": "2024 et 2022",
+   "source_v5": "S110, S186"
+  },
+  {
+   "id": "M4",
+   "titre": "Coût moyen du permis B : 1 800 € (CAF, 30/10/2025, cité par Sud Radio)",
+   "url": "https://www.sudradio.fr/on-parle-auto/prix-permis-de-conduire-2026-aides",
+   "annee": "2025",
+   "source_v5": "S188"
+  },
+  {
+   "id": "M5",
+   "titre": "TVA à 5,5 % sur les carburants : environ 10 Md€ pour les carburants seuls, 17 Md€ pour toutes les énergies (gouvernement) ; 10,3 Md€ (Institut Montaigne) ; relayés par l'iFRAP",
+   "url": "https://www.ifrap.org/emploi-et-politiques-sociales/carburants-et-pouvoir-dachat-rendre-45-milliards-de-fiscalite-aux-francais",
+   "annee": "2026"
+  },
+  {
+   "id": "M6",
+   "titre": "Contribution française à l'UE d'environ 31 Md€ en 2027, fixée par la décision sur les ressources propres, révisable à l'unanimité",
+   "url": "https://www.banquedesterritoires.fr/budget-2027-la-facture-europeenne-continue-de-gonfler",
+   "annee": "2026",
+   "source_v5": "S130"
+  }
+ ]
+}

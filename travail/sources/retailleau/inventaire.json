@@ -1,0 +1,196 @@
+{
+ "candidat": "Bruno Retailleau (Les Républicains)",
+ "consulte_le": "2026-11-15",
+ "sources": [
+  {
+   "id": "R0",
+   "titre": "Le projet (18 thèmes dont 12 publiés, 133 mesures)",
+   "url": "https://www.avecretailleau.fr/projet?niveau=plan",
+   "lecture": "navigateur, liste complète des 133 mesures dépliée"
+  },
+  {
+   "id": "R1",
+   "titre": "Thème : institutions (12 mesures)",
+   "url": "https://www.avecretailleau.fr/projet/theme/institutions",
+   "lecture": "outil de lecture automatique"
+  },
+  {
+   "id": "R2",
+   "titre": "Thème : education (11 mesures)",
+   "url": "https://www.avecretailleau.fr/projet/theme/education",
+   "lecture": "outil de lecture automatique"
+  },
+  {
+   "id": "R3",
+   "titre": "Thème : travail (6 mesures)",
+   "url": "https://www.avecretailleau.fr/projet/theme/travail",
+   "lecture": "outil de lecture automatique"
+  },
+  {
+   "id": "R4",
+   "titre": "Thème : industrie-entreprises (17 mesures)",
+   "url": "https://www.avecretailleau.fr/projet/theme/industrie-entreprises",
+   "lecture": "outil de lecture automatique"
+  },
+  {
+   "id": "R5",
+   "titre": "Thème : agriculture (12 mesures)",
+   "url": "https://www.avecretailleau.fr/projet/theme/agriculture",
+   "lecture": "outil de lecture automatique"
+  },
+  {
+   "id": "R6",
+   "titre": "Thème : logement (16 mesures)",
+   "url": "https://www.avecretailleau.fr/projet/theme/logement",
+   "lecture": "outil de lecture automatique"
+  },
+  {
+   "id": "R7",
+   "titre": "Thème : famille (8 mesures)",
+   "url": "https://www.avecretailleau.fr/projet/theme/famille",
+   "lecture": "outil de lecture automatique"
+  },
+  {
+   "id": "R8",
+   "titre": "Thème : electricite (10 mesures)",
+   "url": "https://www.avecretailleau.fr/projet/theme/electricite",
+   "lecture": "outil de lecture automatique"
+  },
+  {
+   "id": "R9",
+   "titre": "Thème : comptes-publics (6 mesures)",
+   "url": "https://www.avecretailleau.fr/projet/theme/comptes-publics",
+   "lecture": "outil de lecture automatique"
+  },
+  {
+   "id": "R10",
+   "titre": "Thème : l-ia (15 mesures)",
+   "url": "https://www.avecretailleau.fr/projet/theme/l-ia",
+   "lecture": "outil de lecture automatique"
+  },
+  {
+   "id": "R11",
+   "titre": "Thème : immigration (13 mesures)",
+   "url": "https://www.avecretailleau.fr/projet/theme/immigration",
+   "lecture": "outil de lecture automatique"
+  },
+  {
+   "id": "R12",
+   "titre": "Thème : retraites (7 mesures)",
+   "url": "https://www.avecretailleau.fr/projet/theme/retraites",
+   "lecture": "outil de lecture automatique"
+  },
+  {
+   "id": "R13",
+   "titre": "FAQ, 60 questions (12 générales + 8 thèmes x 6)",
+   "url": "https://www.avecretailleau.fr/projet/faq",
+   "lecture": "navigateur, réponses dépliées une à une"
+  },
+  {
+   "id": "R14",
+   "titre": "133 pages de mesures (liste dans mesures_urls.txt)",
+   "url": "https://www.avecretailleau.fr/projet/mesure/<slug>",
+   "lecture": "outil de lecture automatique, bloc « Le financement » relevé pour chacune ; mises à jour du 11/09 au 12/11/2026"
+  },
+  {
+   "id": "R15",
+   "titre": "Livret « Rétablir l'ordre dans les comptes publics », fiches presse, 17 p.",
+   "url": "https://www.avecretailleau.fr/api/media/file/20261011_Fiches_presse_comptes_publics_mise_en_page%20(1).pdf",
+   "publie": "2026-10-12",
+   "lecture": "outil de lecture automatique, fiche par fiche (1 à 14)",
+   "role": "source faisant foi selon la FAQ (Q2)"
+  },
+  {
+   "id": "R16",
+   "titre": "Livret « Travail gagnant », 40 p.",
+   "url": "https://www.avecretailleau.fr/api/media/file/Livret_Travail.pdf",
+   "publie": "2025-12",
+   "lecture": "outil de lecture automatique, chiffrage p. 15 à 38"
+  },
+  {
+   "id": "R17",
+   "titre": "Livret Famille, ~23 p.",
+   "url": "https://www.avecretailleau.fr/api/media/file/LR_Famille.pdf",
+   "publie": "2026-04",
+   "lecture": "outil de lecture automatique, chiffrage du Revenu familial"
+  }
+ ],
+ "reperes": [
+  {
+   "id": "X1",
+   "titre": "Cour des comptes : un départ sur deux non remplacé = 18,2 Md€ en 2032 (Acteurs publics, S123)",
+   "url": "https://acteurspublics.fr/articles/si-1-agent-sur-2-netait-pas-remplace-cela-fera-economise-182-milliards"
+  },
+  {
+   "id": "X2",
+   "titre": "Commission d'enquête Lavarde : 540 M€ d'économies possibles sur le fonctionnement des agences ; gouvernement : 2 à 3 Md€ (Public Sénat)",
+   "url": "https://www.publicsenat.fr/actualites/parlementaire/tous-ceux-qui-annoncent-des-milliards-deuros-deconomies-en-parlant-des-agences-mentent-un-peu-aux-francais-pointe-la-senatrice-christine-lavarde"
+  },
+  {
+   "id": "X3",
+   "titre": "Arrêts maladie : objectif du gouvernement 2 Md€ (LCP, S127)",
+   "url": "https://www.lcp.fr/actualites/arrets-maladie-comment-le-gouvernement-veut-faire-2-milliards-d-euros-d-economies-442755"
+  },
+  {
+   "id": "X4",
+   "titre": "Urssaf : 1,6 Md€ redressés en 2024 au titre du travail dissimulé, taux de recouvrement de 10 % (Moneyvox, AFP)",
+   "url": "https://www.moneyvox.fr/votre-argent/actualites/102450/travail-dissimule-il-faut-saisir-les-actifs-des-fraudeurs-pour-le-directeur-de-urssaf"
+  },
+  {
+   "id": "X5",
+   "titre": "Unédic : règles de 2024 = 4 à 5,4 Md€ par an en rythme de croisière (Économie Matin, 12/06/2024)",
+   "url": "https://www.economiematin.fr/?p=153578"
+  },
+  {
+   "id": "X6",
+   "titre": "Unédic : surcoût des frontaliers ~800 M€ (2023), 860 M€ (2024) ; nouvelle formule des partenaires sociaux : ~250 M€/an d'économies (Europe 1, Assemblée nationale)",
+   "url": "https://www.europe1.fr/node/46974"
+  },
+  {
+   "id": "X7",
+   "titre": "ERAFP : 2,06 Md€ de cotisations RAFP encaissées en 2022 (rapport annuel)",
+   "url": "https://rafp-internet.prod.softeam.agency/sites/default/files/2023-06/RAFP-Rapport-annuel-2022.pdf"
+  },
+  {
+   "id": "X8",
+   "titre": "C3S : rendement d'environ 5 Md€ par an (Legifiscal)",
+   "url": "https://www.legifiscal.fr/actualites-fiscales/4315-plfss-2026-suppression-c3s.html"
+  },
+  {
+   "id": "X9",
+   "titre": "CVAE : suppression complète au 1er janvier 2030 en droit actuel (loi 2025-127, art. 62 ; LF 2026 sans changement)",
+   "url": "https://hayot-expertise.fr/blog/suppression-cvae-contribution-valeur-ajoutee-2026"
+  },
+  {
+   "id": "X10",
+   "titre": "Unédic : 9,4 Md€ d'allocations liées aux ruptures conventionnelles en 2024 (Sénat, rapport l25-620)",
+   "url": "https://www.senat.fr/rap/l25-620/l25-6201.pdf"
+  },
+  {
+   "id": "X11",
+   "titre": "CNAF : allocations familiales 13,4 Md€ en 2024 ; DREES : complément familial 2,5 Md€ ; IGF via Institut Montaigne : quotient familial ~11,5 Md€ (1 à 3 enfants, 2019)",
+   "url": "https://caf.fr/sites/default/files/medias/cnaf/Nous_connaitre/Recherche_et_statistiques/Analyses_statistiques/CNAF_n%C2%B07_Analyses_statistiques.pdf"
+  },
+  {
+   "id": "X12",
+   "titre": "Public Sénat, 12/10/2026 (S54) : plan de 197 Md€, agences 7,5 Md€ « nettement plus » que la commission Lavarde, collectivités 10 Md€ sur 335",
+   "url": "https://www.publicsenat.fr/actualites/economie/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu"
+  },
+  {
+   "id": "X13",
+   "titre": "Institut Montaigne 2022 : 5 ans de résidence pour les prestations non contributives (allocations familiales, aides au logement, PAJE) = 2,1 Md€/an (1,6 à 2,7) (repris de la fiche Lisnard, Y1, v6.7)",
+   "url": "https://www.institutmontaigne.org/presidentielle-2022/valerie-pecresse/instaurer-un-minimum-de-5-ans-sur-le-territoire-pour-toucher-les-prestations-sociales-financees-en-dehors-des-cotisations-salariales"
+  }
+ ],
+ "mesures_lues": 133,
+ "faq": 60,
+ "themes_publies": 12,
+ "themes_a_venir": [
+  "Justice",
+  "Sécurité",
+  "Culture",
+  "Santé",
+  "Tourisme",
+  "Écologie"
+ ]
+}

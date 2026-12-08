@@ -1,0 +1,112 @@
+{
+ "candidat": "Jean-Luc Mélenchon (La France insoumise)",
+ "consulte_le": "2026-11-15",
+ "sources": [
+  {
+   "id": "M1",
+   "titre": "« Comment nous allons remettre de l'ordre dans les comptes publics » (LFI, PDF de 24 p., S83)",
+   "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+   "publie": "2026-10 (présenté le 14/10/2026)",
+   "lecture": "outil de lecture automatique, extraction ligne à ligne ; le navigateur n'affiche le PDF qu'en image. Contrôle : les lignes refont exactement les totaux (81,7 et 106,4)",
+   "role": "seul chiffrage ; année 2027 seulement ; « pas un chiffrage complet » de L'Avenir en commun"
+  },
+  {
+   "id": "M2",
+   "titre": "L'Avenir en commun, 5e édition, table des matières en ligne",
+   "url": "https://melenchon2027.fr/programme/livre/",
+   "publie": "2026-11-06",
+   "lecture": "outil de lecture automatique",
+   "role": "6 parties, 23 chapitres"
+  },
+  {
+   "id": "M3",
+   "titre": "L'Avenir en commun, partie 2, chapitre 2 « Partager les richesses »",
+   "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+   "lecture": "navigateur, texte intégral",
+   "role": "fiscalité, SMIC, point d'indice, APL ; aucun montant en milliards"
+  },
+  {
+   "id": "M4",
+   "titre": "L'Avenir en commun, partie 3, chapitre 1 « À chacun selon ses besoins »",
+   "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+   "lecture": "navigateur, texte intégral",
+   "role": "garantie d'autonomie, retraites, 100 % Sécu, assurance chômage ; aucun montant en milliards"
+  },
+  {
+   "id": "M5",
+   "titre": "Presse du 14/10/2026 sur le budget 2027 (Public Sénat S36, LCP S37, Moneyvox S38) et du 06/11/2026 sur L'Avenir en commun (L'Essentiel de l'éco S40)",
+   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-tab",
+   "publie": "2026-10 et 2026-11",
+   "lecture": "outil de lecture automatique (étape v5)",
+   "role": "recoupement ; retraite à 60 ans en deux étapes ; chiffrage complet annoncé « au début de 2027 »"
+  }
+ ],
+ "limites": [
+  "Le PDF du chiffrage a été lu par un outil qui extrait le texte, pas au navigateur (affichage en image) ; les totaux recalculés concordent.",
+  "Seuls deux chapitres de L'Avenir en commun ont été lus en texte intégral (ceux qui portent sur les impôts, les salaires et la protection sociale) ; les autres non : un montant a pu échapper.",
+  "Le chiffrage porte sur 2027 seulement ; le chiffrage complet du programme est annoncé pour le début de 2027."
+ ],
+ "reperes": [
+  {
+   "id": "R1",
+   "titre": "Institut Montaigne, présidentielle 2022 : ISF rétabli avec volet climatique (programme Mélenchon, 10 Md€ annoncés), 3,5 Md€ estimés ; législatives 2022 (NUPES, version plus large) : 17 Md€",
+   "url": "https://www.institutmontaigne.org/presidentielle-2022/jean-luc-melenchon/retablir-et-renfo",
+   "annee": "2022",
+   "source_v5": "S177, S178"
+  },
+  {
+   "id": "R2",
+   "titre": "Institut Avant-garde, « L'ajustement sans les larmes », chapitre 5 : ISF rétabli 4,5 Md€ ; fin de la flat tax « jusqu'à 9 Md€ »",
+   "url": "https://www.institutavantgarde.fr/",
+   "annee": "2026",
+   "source_v5": "S119"
+  },
+  {
+   "id": "R3",
+   "titre": "Institut Montaigne, législatives 2024, programme du NFP : flat tax 3,2 Md€ (avec exit tax) ; successions (plafond de 12 M€) 9 Md€ ; TTF 3 Md€ ; point d'indice +10 % 20 Md€ ; garantie des jeunes au seuil de pauvreté 12,3 Md€ ; abrogation de 2023 8,2 Md€ ; retraite à 60 ans 27 Md€ ; minimum contributif au SMIC 13,9 ; trimestres RSA 8,4 ; minimum vieillesse 0,7 ; SMIC 19 Md€ pour +14,4 %",
+   "url": "https://www.institutmontaigne.org/legislatives-2024/nouveau-front-populaire/synthese",
+   "annee": "2024",
+   "source_v5": "S111"
+  },
+  {
+   "id": "R4",
+   "titre": "Taxe Zucman : 4,75 Md€ effectifs (CAE, Focus 124, octobre 2025) ; 20 Md€ (G. Zucman, promoteur) ; 15 Md€ (PS)",
+   "url": "https://www.cae-eco.fr/",
+   "annee": "2025",
+   "source_v5": "S117, S118"
+  },
+  {
+   "id": "R5",
+   "titre": "iFRAP (2024) : la réforme de 2023 devait rapporter 10,3 Md€ en 2027 (objectif du gouvernement)",
+   "url": "https://www.ifrap.org/retraite/mise-en-garde-ceux-qui-veulent-revenir-sur-la-reforme-des-r",
+   "annee": "2024",
+   "source_v5": "S121"
+  },
+  {
+   "id": "R6",
+   "titre": "Cour des comptes, rapport sur la masse salariale (via Acteurs publics, 28/09/2026) : ~50 600 € par poste",
+   "url": "https://acteurspublics.fr/articles/si-1-agent-sur-2-netait-pas-remplace-cela-fera-economise-182-milliards",
+   "annee": "2026",
+   "source_v5": "S123"
+  },
+  {
+   "id": "R7",
+   "titre": "Insee, dépenses d'éducation : 13 300 € par étudiant du supérieur en 2024 (compte de l'éducation, DEPP)",
+   "url": "https://www.insee.fr/fr/statistiques/8612572",
+   "annee": "2024"
+  },
+  {
+   "id": "R8",
+   "titre": "HCAAM, « Quatre scénarios polaires d'évolution de l'articulation entre Sécurité sociale et Assurance maladie complémentaire », janvier 2022, scénario 3 : 18,8 Md€ pour l'assurance maladie obligatoire (p. 75), 22,5 Md€ pour les finances publiques (p. 79 et 80) ; lu sur le document le 29/11/2026 (jusqu'au 28/11/2026 : chiffres connus par Le Quotidien du médecin)",
+   "url": "https://www.securite-sociale.fr/files/live/sites/SSFR/files/HCAAM/2022/Rapport%20HCAAM-%20Quatre%20scenarios%20articulation%20AMO-AMC%20-%20janvier%202022.pdf",
+   "annee": "2022"
+  },
+  {
+   "id": "R9",
+   "titre": "Droits de mutation à titre gratuit : 20,8 Md€ en 2024 (réponse ministérielle, 10/03/2026)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE11677",
+   "annee": "2024",
+   "source_v5": "S114"
+  }
+ ]
+}

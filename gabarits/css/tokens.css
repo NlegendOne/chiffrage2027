@@ -1,0 +1,62 @@
+/* ==========================================================================================
+   PRÉSIDENTIELLE 2027 · JEU DE VARIABLES COMMUN
+   Identique, à l'octet près, dans « Le budget » et « Et pour moi ? » (contrôlé à la construction).
+
+   Identité « Registre » : encre noire sur blanc, filets, titres étroits et très gras.
+   Une seule couleur hors verdicts, le signal turquoise, réservée aux marques de données : ronds, barres,
+   jauges, lettres « Ça tient ? ». Toujours en aplat cerné d'encre, jamais en couleur de texte ni de lien.
+   Les couleurs de verdict ne servent qu'aux verdicts. Aucune couleur n'est associée à un candidat.
+
+   Conteneur racine : toutes les règles sont limitées à .p27 ; rien ne dépend du cadre claude.ai.
+   Thème : clair par défaut ; sombre selon le réglage du système, ou forcé par data-theme="dark"
+   (ou "light") posé sur le conteneur.
+
+   Polices (Google Fonts, licence OFL, auto-hébergeables) :
+     Archivo, axe de largeur à 75 %, graisses 700 et 800 : titres, lettres A à D, grands chiffres.
+     Libre Franklin, graisses 400, 600 et 700 : texte, tableaux, boutons.
+   Chiffres : alignés et tabulaires partout où ils se comparent (font-variant-numeric).
+
+   Variables
+     --police-titre, --police-texte   piles de polices avec repli
+     --etroit                         largeur des titres (axe wdth d'Archivo)
+     --fond                           fond de page
+     --encre, --encre-2               texte principal ; texte secondaire (AA sur --fond et --aplat)
+     --filet                          filet fin décoratif (jamais seul porteur d'information)
+     --aplat                          aplat neutre : pistes des graphiques, encadrés, étiquettes
+     --signal, --sur-signal           aplat turquoise et encre posée dessus
+     --signal-trait                   trait turquoise (contraste 3:1 au moins sur --fond)
+     --v-ok … --v-nv, --v-sur         verdicts : aplat du carré, et symbole posé dessus
+                                      trois teintes et un gris : vert (cohérent ; favorable au solde, au contour), ocre (surestimé et
+                                      sous-estimé, distingués par le triangle), rouge orangé (à risque), gris (non vérifiable)
+     --bandeau, --sur-bandeau         bandeau de signature et texte posé dessus
+     --actif, --sur-actif, --actif-trait   état sélectionné d'un bouton : aplat, texte, trait bas
+     --fort, --fin                    épaisseur du filet de section ; du filet courant
+     --marge, --largeur               marge latérale ; largeur maximale du contenu
+   ========================================================================================== */
+&{
+  --police-titre:"Archivo","Arial Narrow","Roboto Condensed","Helvetica Neue",Arial,sans-serif;
+  --police-texte:"Libre Franklin","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --etroit:75%;
+  --fond:#ffffff; --encre:#0b0b0c; --encre-2:#45474b; --filet:#c8cacd; --aplat:#f0f0ee;
+  --signal:#17c3b2; --sur-signal:#06211e; --signal-trait:#0c8f84;
+  --v-ok:#247c50; --v-fav:#247c50; --v-over:#9b5e00; --v-under:#9b5e00; --v-risk:#c2410c; --v-nv:#616e7d; --v-sur:#ffffff;
+  --bandeau:#0b0b0c; --sur-bandeau:#ffffff; --actif:#0b0b0c; --sur-actif:#ffffff; --actif-trait:#0b0b0c;
+  --fort:4px; --fin:1px; --marge:20px; --largeur:1080px;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  &:not([data-theme="light"]){
+    --fond:#0c0c0d; --encre:#f4f4f2; --encre-2:#b9bbbf; --filet:#3a3c40; --aplat:#1a1b1d;
+    --signal:#2dd4c4; --sur-signal:#06211e; --signal-trait:#2dd4c4;
+    --v-ok:#3aa46c; --v-fav:#3aa46c; --v-over:#bf821a; --v-under:#bf821a; --v-risk:#f0763a; --v-nv:#7f8b98; --v-sur:#0c0c0d;
+    --bandeau:#1a1b1d; --sur-bandeau:#f4f4f2; --actif:#f4f4f2; --sur-actif:#0c0c0d; --actif-trait:#f4f4f2; --fort:3px;
+    color-scheme:dark;
+  }
+}
+&[data-theme="dark"]{
+  --fond:#0c0c0d; --encre:#f4f4f2; --encre-2:#b9bbbf; --filet:#3a3c40; --aplat:#1a1b1d;
+  --signal:#2dd4c4; --sur-signal:#06211e; --signal-trait:#2dd4c4;
+  --v-ok:#3aa46c; --v-fav:#3aa46c; --v-over:#bf821a; --v-under:#bf821a; --v-risk:#f0763a; --v-nv:#7f8b98; --v-sur:#0c0c0d;
+    --bandeau:#1a1b1d; --sur-bandeau:#f4f4f2; --actif:#f4f4f2; --sur-actif:#0c0c0d; --actif-trait:#f4f4f2; --fort:3px;
+  color-scheme:dark;
+}

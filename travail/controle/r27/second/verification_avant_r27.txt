@@ -1,0 +1,34 @@
+Contrôle du point de départ : soldes recalculés ligne à ligne sur la grille R26 (controle/r27/entree/grille_r26.json)
+
+tondelier   conforme | solde   -38.329 (grille -38.33) | fragiles   -18.329 (-18.33) | strict   -38.329 (-38.33) | lettres D/D (D/D) | idv 0.0/0.0 rien à vérifier (None/None rien à vérifier) | annoncé None n=2 (None)
+philippe    conforme | solde   -28.467 (grille -28.47) | fragiles   -28.467 (-28.47) | strict   -28.467 (-28.47) | lettres D/D (D/D) | idv 0.0/0.0 rien à vérifier (None/None rien à vérifier) | annoncé 144.25 n=7 (144.25)
+retailleau  conforme | solde    50.936 (grille 50.94) | fragiles    54.536 (54.54) | strict   -16.364 (-16.36) | lettres B/B (B/B) | idv 11.514/64.2 B (11.514/64.2 B) | annoncé 141.44 n=40 (141.44)
+lisnard     conforme | solde  -215.994 (grille -215.99) | fragiles  -213.294 (-213.29) | strict  -215.994 (-215.99) | lettres D/D (D/D) | idv 5.3/20.2 C (5.3/20.2 C) | annoncé 40.0 n=5 (40.0)
+villepin    conforme | solde    -7.900 (grille -7.9) | fragiles    -7.900 (-7.9) | strict    -7.900 (-7.9) | lettres D/D (D/D) | idv 0.0/0.0 rien à vérifier (None/None rien à vérifier) | annoncé 9.33 n=8 (9.33)
+roussel     conforme | solde  -274.340 (grille -274.34) | fragiles  -279.940 (-279.94) | strict  -274.340 (-274.34) | lettres D/D (D/D) | idv 2.35/29.0 rien à vérifier (None/None rien à vérifier) | annoncé -68.0 n=3 (-68.0)
+zemmour     conforme | solde   -18.147 (grille -18.15) | fragiles     2.353 (2.35) | strict   -57.747 (-57.75) | lettres D/C (D/C) | idv 20.333/77.7 C (20.333/77.7 C) | annoncé 139.996 n=28 (140.0)
+le-pen      conforme | solde   -76.506 (grille -76.51) | fragiles   -57.686 (-57.69) | strict  -107.556 (-107.56) | lettres D/D (D/D) | idv 10.145/72.43 B (10.145/72.43 B) | annoncé 105.27 n=123 (105.27)
+melenchon   conforme | solde  -171.761 (grille -171.76) | fragiles  -156.761 (-156.76) | strict  -171.761 (-171.76) | lettres D/D (D/D) | idv 44.977/117.0 C (44.977/117.0 C) | annoncé 49.7 n=29 (49.7)
+glucksmann  conforme | solde   -75.300 (grille -75.3) | fragiles   -55.300 (-55.3) | strict   -75.300 (-75.3) | lettres D/D (D/D) | idv 0.0/65.0 rien à vérifier (None/None rien à vérifier) | annoncé -46.0 n=4 (-46.0)
+attal       conforme | solde   -84.505 (grille -84.5) | fragiles   -84.505 (-84.5) | strict   -84.505 (-84.5) | lettres D/D (D/D) | idv 42.13/62.0 D (42.13/62.0 D) | annoncé 89.34 n=8 (89.34)
+
+Lignes R26 dépendantes du coût par poste (58 700 €) ou de la journée (129,33 €), recalculées :
+  tondelier   T-postes       retenu       recalcul   -20.5450 grille -20.545 écart 0.0
+  tondelier   T-postes       favorable    recalcul   -14.6750 grille -14.675 écart 0.0
+  tondelier   T-classes      defavorable  recalcul    -1.6216 grille -1.622 écart 0.0004
+  philippe    P-postes       retenu       recalcul    14.6750 grille 14.675 écart 0.0
+  philippe    P-total        favorable    recalcul    84.1250 grille 84.125 écart 0.0
+  lisnard     L-procureurs   retenu       recalcul    -0.1306 grille -0.131 écart 0.0004
+  melenchon   D-ens          retenu       recalcul    -0.5870 grille -0.587 écart 0.0
+  melenchon   D-classes      retenu       recalcul    -0.8647 grille -0.865 écart 0.0003
+  melenchon   D-classes      defavorable  recalcul    -1.0346 grille -1.035 écart 0.0004
+  attal       A-postes       retenu       recalcul     5.8700 grille 5.87 écart 0.0
+  attal       A-magistrats   retenu       recalcul    -0.1761 grille -0.176 écart -0.0001
+  attal       A-classes      retenu       recalcul    -0.6391 grille -0.639 écart -0.0001
+  attal       A-classes      defavorable  recalcul    -0.8006 grille -0.801 écart 0.0004
+  retailleau  F3-1           retenu       recalcul    23.4800 grille 23.48 écart 0.0
+  zemmour     L1             retenu       recalcul    46.9600 grille 46.96 écart 0.0
+  roussel     R1             retenu       recalcul  -302.3500 grille -302.35 écart 0.0
+  le-pen      RN25-20        retenu       recalcul    -1.4162 grille -1.416 écart -0.0002
+  lisnard     L-prisons      retenu       recalcul    -0.9441 grille -0.944 écart -0.0001
+  zemmour     Z-prisons      retenu       recalcul    -4.7205 grille -4.721 écart 0.0005

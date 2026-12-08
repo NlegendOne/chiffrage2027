@@ -1,0 +1,330 @@
+{
+ "candidat": "glucksmann",
+ "nom": "Raphaël Glucksmann",
+ "parti": "Place publique, Parti socialiste",
+ "etape": "8b",
+ "methode": "METHODE_V6.md",
+ "statut": "candidat PS-Place publique (candidature annoncée le 23/08/2026)",
+ "date_programme": "livret « Révolution écologique », première partie (09/11/2026) ; propositions d'août 2026",
+ "consulte_le": "2026-11-15",
+ "montants_annonces": [
+  {
+   "mesure": "Investissements publics (État, collectivités, Sécurité sociale) sur le quinquennat",
+   "montant": 200,
+   "source": "G2 p. 8, G3"
+  },
+  {
+   "mesure": "Contribution exceptionnelle sur les patrimoines (5 % au-delà de 100 M€, une année)",
+   "montant": 50,
+   "source": "G2 p. 9 (montant), G3 (taux et seuil)"
+  },
+  {
+   "mesure": "Sécurité civile, dès juin 2027",
+   "montant": 1,
+   "source": "G2 p. 18"
+  },
+  {
+   "mesure": "Successions du 1 % le plus riche reversées en salaire net",
+   "montant": 15,
+   "source": "G4"
+  },
+  {
+   "mesure": "Chèque énergie",
+   "montant": "500 € pour 6 millions de familles, 200 € pour 10 millions",
+   "source": "G2 p. 12"
+  },
+  {
+   "mesure": "Leasing social",
+   "montant": "1 million de véhicules sur cinq ans, 100 € par mois",
+   "source": "G2 p. 13"
+  }
+ ],
+ "totaux": {
+  "total": "aucun",
+  "croissance": "aucune",
+  "cible": "dette stabilisée à l'horizon 2032, sans niveau",
+  "horizon": "quinquennat (investissements) ; une année (contribution)"
+ },
+ "fact_check": {
+  "confrontes": [
+   {
+    "id": "G-cepic",
+    "ligne": "Contribution exceptionnelle de 5 % sur les patrimoines de plus de 100 M€, une seule année",
+    "montant": 50.0,
+    "ecart_min": 0.0,
+    "ecart_max": 0.0,
+    "verdict": "cohérent",
+    "repere": "Montant mécanique cohérent avec l'assiette du promoteur de la taxe Zucman (20 Md€ pour 2 %, soit environ 1 000 Md€ ; 5 % = 50 Md€, calcul de l'auteur). Après réactions, selon le CAE (Focus n° 118, juillet 2025, S117, et Focus n° 124, octobre 2025, p. 15, S343) : perte de 74 % du rendement mécanique d'une taxe de 2 % sur la même assiette, non comptée (règle 10) ; ce ratio mesure une réponse de long terme à un impôt permanent. Risque de contentieux sur le caractère confiscatoire. Écart : 0 (jusqu'au 05/12/2026 : 0 à 37, l'auteur appliquant le ratio du CAE).",
+    "origine_comparaison": "calcul de l'auteur à partir d'un chiffrage du promoteur (G. Zucman)",
+    "annee_comparaison": "2025"
+   },
+   {
+    "id": "G-succ",
+    "ligne": "Successions du 1 % le plus riche (15 Md€) reversées en salaire net",
+    "montant": 15.0,
+    "ecart_min": 0.0,
+    "ecart_max": 6.0,
+    "verdict": "cohérent (fourchette de 9 à 19 Md€) ; non créditées au solde depuis le 28/11/2026 : le candidat affecte désormais ces recettes, sans taux, à la baisse de CSG et à la hausse du SMIC (lignes floues)",
+    "repere": "Même fourchette que pour Mélenchon : scénarios de réforme de l'assiette et du barème des transmissions, 9 à 19 Md€ (CAE, 2021, rapportés par l'Institut Avant-garde, S119). 15 Md€ y entrent ; ils feraient 71 % de l'ensemble des droits de mutation à titre gratuit de 2025 (21,2 Md€, « Voies et moyens » du PLF 2027, tome I).",
+    "origine_comparaison": "chiffrage d'un tiers (CAE)",
+    "annee_comparaison": "2021"
+   }
+  ],
+  "a_risque": [],
+  "non_verifiables": [
+   {
+    "id": "G-invest",
+    "montant": 200.0,
+    "raison": "Enveloppe de 200 Md€ sur le quinquennat (40 par an), fixée par le candidat, sans ventilation. Financement : une recette ponctuelle (50) et des recettes sans montant (superprofits, aérien, emprunt européen). La v5 la classait « à risque » (financement durable absent) ; ce n'est pas un obstacle juridique, donc pas « à risque » au sens de la méthode.",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   },
+   {
+    "id": "G-secu",
+    "montant": 1.0,
+    "raison": "Sécurité civile : enveloppe.",
+    "origine_comparaison": "aucun chiffre de comparaison",
+    "annee_comparaison": null
+   }
+  ],
+  "changements_par_rapport_a_la_v5": [
+   "Investissements : « à risque » devient « non vérifiable » (enveloppe ; le défaut de financement durable n'est pas un obstacle juridique)",
+   "Contribution exceptionnelle : borne basse au rapport du CAE (13,0) au lieu du ratio des contradicteurs (12,5), comme le n° 5",
+   "Livret écrit trouvé : critère « plan publié » oui"
+  ]
+ },
+ "incoherences": [
+  "200 Md€ de dépenses sur cinq ans (40 par an) pour 50 Md€ de recette ponctuelle et des recettes sans montant : financement durable non publié.",
+  "Le livret ne donne ni le taux ni le seuil de la contribution (presse : 5 % au-delà de 100 M€)."
+ ],
+ "mesures_sans_montant": [
+  "SMIC à 1 600 € net en deux ans",
+  "Chèque énergie (500 € x 6 millions, 200 € x 10 millions)",
+  "Leasing social d'un million de véhicules sur cinq ans, pompes à chaleur à 1 € par jour, pass mobilité",
+  "Baisse de CSG sur les bas salaires",
+  "taxe Zucman de 2 % (recette)",
+  "taxe européenne sur les superprofits, fiscalité aérienne, kérosène (recettes)",
+  "grand emprunt européen",
+  "moratoire sur les taxes sur l'électricité",
+  "retraites indexées sur l'espérance de vie en bonne santé"
+ ],
+ "mesures_sans_chiffrage_reperes": [
+  {
+   "mesure": "SMIC à 1 600 € net en deux ans",
+   "cout": "8,6 à 10,9 Md€ (règle de proportion de Ruffin, Institut Montaigne 2024, calcul de l'auteur)",
+   "origine_comparaison": "calcul de l'auteur à partir d'un chiffrage d'un tiers (Institut Montaigne)",
+   "annee_comparaison": "2024"
+  },
+  {
+   "mesure": "Chèque énergie (500 € x 6 millions, 200 € x 10 millions)",
+   "cout": "5,0 Md€ (paramètres du candidat, calcul de l'auteur)",
+   "origine_comparaison": "calcul de l'auteur à partir des paramètres du candidat",
+   "annee_comparaison": "2026"
+  },
+  {
+   "mesure": "Leasing social d'un million de véhicules sur cinq ans, pompes à chaleur à 1 € par jour, pass mobilité",
+   "cout": "non trouvé (aucun coût par unité publié)",
+   "origine_comparaison": null,
+   "annee_comparaison": null
+  },
+  {
+   "mesure": "Baisse de CSG sur les bas salaires",
+   "cout": "non trouvé (paramètres non publiés)",
+   "origine_comparaison": null,
+   "annee_comparaison": null
+  }
+ ],
+ "parametres_menages": [
+  "SMIC à 1 600 € net en deux ans",
+  "chèque énergie de 500 € (6 millions de familles) ou 200 € (10 millions)",
+  "leasing à 100 € par mois (actifs sous 2 000 € net, plus de 30 km par jour)",
+  "livret à 2,5 %"
+ ],
+ "notes": {
+  "exactitude": {
+   "lignes_confrontees": 1,
+   "montant_confronte": 50.0,
+   "base_couverture": "266 Md€ (200 + 50 + 15 + 1)",
+   "couverture": 0.188,
+   "taux_calcule_sur_les_lignes": 0.37,
+   "seuil_atteint": false,
+   "valeur_par_defaut": true,
+   "taux_retenu": 0.2789,
+   "mention": "valeur par défaut provisoire (27,89 %), à recalculer à l'étape 9",
+   "note": 19.6
+  },
+  "transparence": {
+   "criteres": [
+    {
+     "valeur": 1,
+     "critere": "Plan chiffré publié en ligne",
+     "justification": "Livret de 24 p. sur glucks2027.fr (09/11/2026) : 251 des 272 Md€ de montants retenus ici (200 + 50 + 1) ; les 15 Md€ des successions et les 6 Md€ des enseignants viennent de la presse. La v5 comptait non (document non trouvé)"
+    },
+    {
+     "valeur": 0,
+     "critere": "Total en euros",
+     "justification": "Aucun total du programme : une enveloppe d'investissement (200) et une recette (50). Même lecture que Tondelier (deux enveloppes)"
+    },
+    {
+     "valeur": 0,
+     "critere": "Total détaillé à plus de moitié",
+     "justification": "Pas de total ; les 200 Md€ ne sont pas ventilés"
+    },
+    {
+     "valeur": 1,
+     "critere": "Horizon précisé",
+     "justification": "200 Md€ « sur le quinquennat » ; contribution « pour une seule année »"
+    },
+    {
+     "valeur": 0,
+     "critere": "Hypothèse de croissance publiée",
+     "justification": "Aucune"
+    },
+    {
+     "valeur": 0,
+     "critere": "Sources ou méthode indiquées",
+     "justification": "« Études de référence » non nommées ; propositions « travaillées par plusieurs dizaines d'experts »"
+    },
+    {
+     "valeur": 0,
+     "critere": "Cible chiffrée de solde ou de déficit",
+     "justification": "Dette « stabilisée à l'horizon 2032 », sans niveau ; aucun déficit. Même traitement que Tondelier"
+    }
+   ],
+   "note": 28.6
+  },
+  "trous": {
+   "note": null,
+   "raison": "sans total ni cible chiffrée, critère non calculé (règle de l'étape 2, comme Tondelier et Cazeneuve) ; note sur deux critères, poids 40 et 35 renormalisés"
+  },
+  "globale": 23.8,
+  "bande": "D",
+  "sensibilite": {
+   "enveloppe_200_comptee_comme_total": {
+    "note": "les 200 Md€ lus comme total : critère « total » oui, trous calculés avec 200 Md€ non ventilés, donc note de trous nulle",
+    "T": 42.9,
+    "C": 0.0,
+    "G": 22.8
+   },
+   "ratio_des_contradicteurs_v5": {
+    "note": "borne basse de la contribution à 12,5 Md€ (v5) au lieu de 13,0 : sans effet sur la note (une seule ligne, valeur par défaut)"
+   }
+  }
+ },
+ "corrections_pour_autres_etapes": [
+  "Jeu de données (étape 9) : livret écrit (09/11/2026) ; investissements non vérifiables ; borne basse de la contribution à 13,0.",
+  "Cas-types (étape 9) : SMIC à 1 600 € net (C1), chèque énergie (critères d'attribution non publiés), leasing.",
+  "Étape 9 : lire la suite du programme si d'autres livrets paraissent."
+ ],
+ "solde_2032_verifie": {
+  "liste_a_part": false,
+  "solde_2032": -48.6,
+  "solde_2032_points": -1.61,
+  "solde_avec_fragiles": -28.6,
+  "solde_avec_fragiles_points": -0.95,
+  "composantes": [
+   {
+    "id": "G-invest",
+    "libelle": "200 Md€ d'investissements publics sur le quinquennat",
+    "source": "glucksmann/fiche.json fact_check.non_verifiables G-invest",
+    "nature": "coût",
+    "montant_candidat": 200,
+    "categorie": "enveloppe",
+    "traitement": "enveloppe pluriannuelle ramenée à l'année : 200 / 5 = 40 ; calendrier non publié",
+    "retenu": -40,
+    "favorable": -40,
+    "defavorable": -40,
+    "milieu": -40,
+    "fragile": false
+   },
+   {
+    "id": "G-cepic",
+    "libelle": "Contribution exceptionnelle de 5 % au-delà de 100 M€, une seule année",
+    "source": "glucksmann/fiche.json fact_check.confrontes G-cepic",
+    "nature": "recette",
+    "montant_candidat": 50.0,
+    "categorie": "ponctuelle",
+    "traitement": "recette d'une seule année : nulle en 2032 ; risque de contentieux (confiscatoire) : fragile",
+    "retenu": 0,
+    "favorable": 0,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": true
+   },
+   {
+    "id": "G-succ",
+    "libelle": "Successions du 1 % reversées en salaire net",
+    "source": "glucksmann/fiche.json fact_check.non_verifiables G-succ",
+    "nature": "neutre",
+    "montant_candidat": 15,
+    "categorie": "neutre",
+    "traitement": "recette reversée : neutre",
+    "retenu": 0,
+    "favorable": 0,
+    "defavorable": 0,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "G-secu",
+    "libelle": "Sécurité civile, 1 Md€ d'investissement dès juin 2027",
+    "source": "glucksmann/fiche.json fact_check.non_verifiables G-secu",
+    "nature": "coût",
+    "montant_candidat": 1,
+    "categorie": "ponctuelle",
+    "traitement": "investissement de départ (ou compris dans les 200) : 0 en 2032 ; -1 à l'autre bout",
+    "retenu": 0,
+    "favorable": 0,
+    "defavorable": -1,
+    "milieu": 0,
+    "fragile": false
+   },
+   {
+    "id": "G-SMIC",
+    "libelle": "SMIC à 1 600 € net en deux ans",
+    "source": "glucksmann/fiche.json mesures_sans_chiffrage_reperes",
+    "nature": "coût",
+    "montant_candidat": null,
+    "categorie": "chiffrage de l'auteur",
+    "traitement": "8,6 à 10,9 (règle de proportion, Montaigne 2024)",
+    "retenu": -8.6,
+    "favorable": -8.6,
+    "defavorable": -10.9,
+    "milieu": -8.6,
+    "fragile": false
+   },
+   {
+    "id": "G-cheque",
+    "libelle": "Chèque énergie (500 € x 6 millions, 200 € x 10 millions)",
+    "source": "glucksmann/fiche.json mesures_sans_chiffrage_reperes",
+    "nature": "coût",
+    "montant_candidat": null,
+    "categorie": "chiffrage de l'auteur",
+    "traitement": "chèque « exceptionnel » (Public Sénat, 09/11/2026) : versement unique, 0 en 2032 ; -5,0 en autre bout s'il devenait annuel (paramètres du candidat, calcul de l'auteur)",
+    "retenu": 0,
+    "favorable": 0,
+    "defavorable": -5.0,
+    "milieu": -5.0,
+    "fragile": false
+   },
+   {
+    "id": "G-zucman",
+    "libelle": "Taxe Zucman de 2 % (sans montant du candidat)",
+    "source": "glucksmann/fiche.json mesures_sans_montant ; repères Q1 et Q2",
+    "nature": "recette",
+    "montant_candidat": null,
+    "categorie": "chiffrage de l'auteur",
+    "traitement": "mesure précise : 20 (G. Zucman, hypothèse sourcée la plus favorable) à 5 (S118) ; fragile (même grille que Ruffin et Mélenchon) : exclue de la lettre",
+    "retenu": 20,
+    "favorable": 20,
+    "defavorable": 4.75,
+    "milieu": 20,
+    "fragile": true
+   }
+  ],
+  "source": "synthese/grille_finale.json (choix de Nicolas du 15/11/2026, 3 h 45)"
+ },
+ "modifications_relecture_r5": [
+  "contribution : 23 Md€ avec le ratio du CAE (point 35) ; Zucman, autre bout 5 (point 34) ; successions cohérentes, leasing 0 retenu (2,6 à l'autre bout), sécurité civile 0 (point 32)"
+ ]
+}

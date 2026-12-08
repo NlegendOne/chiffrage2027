@@ -1,0 +1,143 @@
+/* ---------- socle commun aux deux pages ---------- */
+&{background:var(--fond);color:var(--encre);font:400 16px/1.5 var(--police-texte);font-variant-numeric:lining-nums;min-height:100vh;-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none !important}
+a{color:var(--encre);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px;text-decoration-color:var(--signal-trait)}
+:focus-visible{outline:3px solid var(--encre);outline-offset:2px}
+.wrap{max-width:var(--largeur);margin:0 auto;padding-left:var(--marge);padding-right:var(--marge)}
+h1,h2,h3{font-family:var(--police-titre);font-stretch:var(--etroit);font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.4rem,10.4vw,4.4rem);line-height:.98;letter-spacing:-.01em}
+h2{font-size:clamp(1.85rem,7.4vw,2.4rem)}
+h3{font-size:1.3rem}
+h4{font:700 .95rem/1.3 var(--police-texte);margin:0}
+p{margin:0}
+strong,b{font-weight:700}
+.lede{color:var(--encre-2);max-width:65ch}
+.small{font-size:.875rem}
+.muted{color:var(--encre-2)}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:absolute;left:8px;top:-90px;z-index:30;background:var(--fond);color:var(--encre);border:3px solid var(--encre);padding:10px 14px;font-weight:700}
+.skip:focus{top:8px}
+
+/* ---------- bandeau de signature ---------- */
+.sig{background:var(--bandeau);color:var(--sur-bandeau);border-bottom:var(--fin) solid var(--filet);font-size:.8rem;line-height:1.3}
+.sig .wrap{display:grid;grid-template-columns:auto auto;justify-content:space-between;align-items:center;gap:0 16px;padding-top:8px}
+.sig-nom{font-weight:700}
+.sig .meta-line{display:contents}
+.sig .meta-line > span{text-align:right}
+.sig .meta-line a{color:var(--sur-bandeau);display:inline-flex;align-items:center;min-height:44px}
+.sig .meta-line a:last-child{justify-self:end}
+.sig .meta-line a:hover{text-decoration-color:var(--signal)}
+.sig :focus-visible{outline-color:var(--sur-bandeau);outline-offset:-3px}
+
+/* ---------- en-tête ---------- */
+header.top{padding-top:26px;padding-bottom:24px;display:grid;gap:10px}
+header.top h1{margin-bottom:8px}
+.kicker{font-family:var(--police-titre);font-stretch:var(--etroit);font-weight:700;font-size:1.05rem;line-height:1.2}
+
+/* ---------- sections numérotées ---------- */
+main{counter-reset:sec}
+section.panel{counter-increment:sec;border-top:var(--fort) solid var(--encre);padding:10px 0 38px;display:grid;grid-template-columns:minmax(0,1fr);gap:14px;scroll-margin-top:64px}
+section.panel > h2::before{content:counter(sec,decimal-leading-zero);content:counter(sec,decimal-leading-zero) / "";display:inline-block;font-size:.58em;color:var(--encre-2);margin-right:.7em}
+
+/* ---------- pied de bloc : source et signature, pour une capture autonome ---------- */
+.bloc-pied{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 20px;border-top:var(--fin) solid var(--encre);padding-top:7px;font-size:.75rem;line-height:1.45;color:var(--encre-2)}
+.bloc-src{max-width:70ch}
+.bloc-sig{color:var(--encre);font-weight:700;white-space:nowrap}
+
+/* ---------- boutons, sources, étiquettes ---------- */
+.btn{font:600 .9rem/1.2 var(--police-texte);color:var(--encre);background:var(--fond);border:1.5px solid var(--encre);border-radius:0;padding:8px 16px;cursor:pointer;min-height:44px}
+.btn:hover{background:var(--signal);color:var(--sur-signal)}
+.src{font:700 .78rem/1.2 var(--police-texte);font-variant-numeric:tabular-nums;color:var(--encre);background:var(--aplat);border:0;border-bottom:2px solid var(--signal-trait);border-radius:0;padding:3px 7px;cursor:pointer;min-height:26px;min-width:24px;vertical-align:baseline}
+.src:hover{background:var(--signal);color:var(--sur-signal)}
+.card{background:none;border:0;border-radius:0;padding:0}
+.note{background:var(--aplat);padding:8px 10px}
+.explain{display:grid;gap:8px;max-width:72ch;font-size:.93rem}
+.explain ul{margin:0;padding-left:20px;display:grid;gap:4px}
+select,input[type=number],input[type=text]{font:inherit;font-size:1rem;min-height:44px;padding:6px 8px;border:1.5px solid var(--encre);border-radius:0;background:var(--fond);color:var(--encre);max-width:100%}
+select{width:100%}
+
+/* ---------- volets : signe plus ou moins, jamais de triangle ---------- */
+details > summary{cursor:pointer;list-style:none}
+details > summary::-webkit-details-marker{display:none}
+
+/* ---------- feuille de source ---------- */
+.sheet-back{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:20;display:flex;align-items:flex-end;justify-content:center}
+.sheet{background:var(--fond);color:var(--encre);width:100%;max-width:580px;max-height:80vh;overflow:auto;border:1.5px solid var(--encre);border-top-width:var(--fort);padding:14px var(--marge) 22px;display:grid;gap:10px}
+.sheet h2,.sheet h3{font-size:1.35rem}
+.sheet .s-item{display:grid;gap:2px;font-size:.88rem;border-top:var(--fin) solid var(--filet);padding-top:8px;overflow-wrap:anywhere}
+.sheet .s-item a{display:inline-flex;align-items:center;min-height:36px}
+.sheet .s-calc{font-size:.9rem;background:var(--aplat);padding:8px 10px}
+.sheet .btn{justify-self:start}
+
+/* ---------- pied de page ---------- */
+footer.foot{border-top:var(--fort) solid var(--encre);padding-top:14px;padding-bottom:56px;display:grid;gap:24px;font-size:.9rem}
+footer.foot h2{font-size:1.4rem}
+footer.foot ol,footer.foot ul{margin:8px 0 0;padding-left:20px;display:grid;gap:5px;max-width:72ch}
+footer.foot section + section,footer.foot > div + div{border-top:var(--fin) solid var(--filet);padding-top:16px}
+footer.foot .mention{font-weight:700;border-top:var(--fin) solid var(--encre);padding-top:10px}
+footer.foot .auteur{max-width:70ch;font-size:.9rem;line-height:1.45;color:var(--encre-2)}
+footer.foot .ia{color:var(--encre-2);font-size:.8125rem;max-width:72ch;margin-top:-16px}
+.srclist{display:grid;gap:7px;margin-top:6px;font-size:.84rem;max-width:80ch;overflow-wrap:anywhere}
+.srclist a{display:inline-block;padding:3px 0;min-height:24px}
+
+@media (min-width:760px){
+  &{--marge:28px}
+  .sig .wrap{grid-template-columns:1fr auto auto auto;gap:0 22px;padding-top:0}
+  .sheet-back{align-items:center}
+}
+@media (prefers-reduced-motion:no-preference){
+  .btn,.src,.num,.vbtn,.chip,.choix,.seg button{transition:background-color .12s ease,color .12s ease}
+}
+
+/* état sélectionné : aplat et trait bas (le trait porte le signal en mode sombre) */
+[aria-pressed="true"]{box-shadow:inset 0 -3px 0 var(--actif-trait)}
+
+/* ---------- arbitrages du 16/11/2026 (15 h) : signal réservé aux données, liens de source en trait gris ---------- */
+a:hover{text-decoration-color:var(--encre)}
+.sig .meta-line a:hover{text-decoration-color:var(--sur-bandeau)}
+.btn:hover{background:var(--encre);color:var(--fond)}
+.src{border-bottom:1.5px solid var(--encre-2)}
+.src:hover{background:var(--encre);color:var(--fond)}
+
+/* ---------- gabarit d'export pour les réseaux (classe posée par design/export_visuels.py) ---------- */
+&.export{min-height:0;padding:24px}
+&.export .cible{border-top:var(--fort) solid var(--encre);padding-bottom:0}
+&.export .export-surtitre{font-family:var(--police-titre);font-stretch:var(--etroit);font-weight:700;font-size:1rem;margin:0 0 10px}
+&.export .fold,&.export .btn,&.export .tip,&.export .cr-more,&.export .chips,&.export .entries,&.export .legend,&.export .calc,&.export .takeaway,&.export .lede,&.export .ghint,&.export h3,&.export .nc-list,&.export .apart-txt,&.export .who .ver,&.export .note,&.export .axis-cap{display:none !important}
+&.export section.panel > h2::before{display:none}
+&.export .syn-tit > summary::before{display:none}
+/* export compact (16/11/2026, soir) : une ligne par candidat, pour tenir en une image */
+&.export #annonce .row,&.export #annonce .axis-row{display:grid;grid-template-columns:112px minmax(0,1fr) 112px;column-gap:10px;align-items:center}
+&.export #annonce .row{padding:4px 0 5px;gap:0 10px}
+&.export #annonce .row > .who{grid-row:auto;grid-column:1}
+&.export #annonce .row > .track{grid-column:2;height:22px}
+&.export #annonce .row > .track .dot{top:3px}
+&.export #annonce .row > .track .ring{top:0}
+&.export #annonce .row > .vals{grid-column:3;font-size:.74rem;grid-template-columns:1fr;gap:0}
+&.export #annonce .axis-row > .axis{grid-column:2}
+&.export #annonce .who strong{font-size:.92rem}
+&.export #annonce .vals div{padding:0;gap:0 4px}
+&.export #annonce .vals dt{display:none}
+&.export #annonce .vals .lt{font-size:.7rem;padding:0 3px}
+&.export #situation .tiles{grid-template-columns:1fr 1fr;gap:0 22px}
+&.export #situation .tile{padding:10px 0 12px;gap:4px}
+&.export #situation .tile .big{font-size:2.5rem}
+&.export #situation .tile .exp{display:none}
+&.export #profils .cr-grid{display:grid;grid-template-columns:118px minmax(0,1fr) 112px;column-gap:10px;row-gap:2px;align-items:center}
+&.export #profils .crow{padding:4px 0 5px}
+&.export #profils .cr-nm{grid-column:1;grid-row:1 / span 2;font-size:.9rem}
+&.export #profils .cr-nm .lvl{display:block;width:max-content;margin:2px 0 0;font-size:.62rem}
+&.export #profils .cr-track{grid-column:2;grid-row:1;height:13px}
+&.export #profils .cr-ftrack{grid-column:2;grid-row:2;height:9px}
+&.export #profils .cr-val{grid-column:3;grid-row:1;font-size:1.05rem}
+&.export #profils .cr-fac{grid-column:3;grid-row:2;font-size:.7rem;text-align:right}
+&.export #profils .cr-fac b{font-size:.8rem;display:block}
+&.export #profils .cr-note{grid-column:1 / -1;font-size:.66rem}
+&.export #profils .axisrow{display:grid;grid-template-columns:118px minmax(0,1fr) 112px;column-gap:10px}
+&.export #profils .axisrow > .cr-axis{grid-column:2}
+&.export .export-cle{font-size:.74rem;color:var(--encre-2);margin:0 0 6px}
+
+/* fenêtre de présentation du 07/12/2026, choix P17 : un pictogramme de document devant chaque bouton de source */
+.src::before{content:"";display:inline-block;width:.55em;height:.7em;border:1.5px solid currentColor;border-top-right-radius:3px;margin-right:5px;vertical-align:-1px}

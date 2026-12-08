@@ -1,0 +1,143 @@
+mesure_type_id,libelle,theme,nature,parametre
+adaptation_climat_enveloppe,"Enveloppe publique pour l'adaptation au changement climatique (fonds d'adaptation, Fonds vert, fonds Barnier)",écologie et transports,dépense,Md€ par an
+plan_violences_sexistes_sexuelles,Plan contre les violences sexistes et sexuelles,justice et sécurité,dépense,Md€ par an
+taxe_superprofits,Taxe sur les superprofits ou sur un chiffre d'affaires exceptionnel,fiscalité des entreprises,recette,taux et seuil de déclenchement
+retraites_abrogation_reforme_2023,"Abrogation de la réforme des retraites de 2023, retour de l'âge légal à 62 ans",retraites,dépense,âge légal (ans)
+retraites_60_ans_40_annuites,Retraite à 60 ans à taux plein pour 40 annuités,retraites,dépense,âge légal (ans) et durée de cotisation (annuités)
+retraites_depart_selon_age_premier_emploi,Départ à la retraite entre 60 et 62 ans selon l'âge du premier emploi,retraites,dépense,âge de départ (ans) et durée de cotisation (annuités)
+retraites_age_legal_recul,Recul de l'âge légal de départ à la retraite,retraites,économie,âge légal visé (ans)
+retraites_capitalisation_comptes_individuels,Prélèvements ou argent public versés sur des comptes individuels de capitalisation retraite,retraites,dépense,Md€ par an ou points de cotisation
+per_dotation_etat,Versement de l'État sur un plan d'épargne retraite individuel,retraites,dépense,€ par bénéficiaire
+smic_hausse,Hausse du SMIC,assurance chômage et travail,dépense,SMIC visé en € par mois (% de hausse)
+point_indice,Hausse ou indexation du point d'indice de la fonction publique,emploi public et rémunérations publiques,dépense,% de hausse du point
+remuneration_categories_b_c_hausse,Hausse de la rémunération des agents publics des catégories B et C,emploi public et rémunérations publiques,dépense,% de hausse
+enseignants_revalorisation,Revalorisation de la rémunération des enseignants,emploi public et rémunérations publiques,dépense,% de hausse ou € nets par mois
+chercheurs_revalorisation,Revalorisation des salaires de la recherche publique,emploi public et rémunérations publiques,dépense,% de hausse
+aesh_titularisation,Titularisation des accompagnants d'élèves en situation de handicap (AESH),emploi public et rémunérations publiques,dépense,nombre d'AESH
+postes_publics_creation,Créations de postes publics,emploi public et rémunérations publiques,dépense,nombre de postes
+postes_publics_suppression,Suppressions de postes publics ou départs non remplacés,emploi public et rémunérations publiques,économie,nombre de postes
+garantie_autonomie,"Garantie d'autonomie (revenu garanti, d'abord pour les jeunes)",prestations sociales et famille,dépense,€ par mois et public couvert
+apl_hausse,Hausse des APL,logement et énergie,dépense,% de hausse
+prestations_pensions_revalorisation,"Revalorisation générale des pensions, des allocations familiales et des APL",prestations sociales et famille,dépense,% de hausse
+aah_hausse,Hausse de l'allocation aux adultes handicapés (AAH),prestations sociales et famille,dépense,€ par mois
+conge_second_parent_allongement,Allongement du congé du second parent (congé d'accueil de l'enfant),prestations sociales et famille,dépense,semaines par parent
+conge_naissance_supplementaire,Congé supplémentaire de naissance allongé et mieux indemnisé,prestations sociales et famille,dépense,mois par parent et taux d'indemnisation
+aspa_seuil_pauvrete,Minimum vieillesse (ASPA) porté au seuil de pauvreté,retraites,dépense,€ par mois
+franchises_medicales_suppression,Suppression des franchises médicales et des participations forfaitaires,santé,dépense,
+remboursement_100_pct_assurance_maladie,Remboursement à 100 % de soins par l'assurance maladie,santé,dépense,périmètre des soins
+parc_public_location_voitures_electriques,Parc public de voitures électriques louées à loyer modéré,écologie et transports,dépense,nombre de véhicules
+leasing_social_voitures_electriques,Leasing social de voitures électriques (aide par véhicule),écologie et transports,dépense,nombre de véhicules
+renovation_energetique_logements,Rénovations énergétiques d'ampleur aidées par l'État,logement et énergie,dépense,nombre de rénovations par an
+chauffage_remplacement_aides,Changements de chauffage aidés par l'État,logement et énergie,dépense,nombre de remplacements par an
+assurance_chomage_abrogation_reformes,Abrogation des réformes de l'assurance chômage de 2019 à 2023,assurance chômage et travail,dépense,
+assurance_chomage_reforme_2024,Reprise de la réforme de l'assurance chômage de 2024,assurance chômage et travail,économie,
+assurance_chomage_duree_maximale,Durée maximale d'indemnisation du chômage réduite,assurance chômage et travail,économie,mois d'indemnisation
+assurance_chomage_ruptures_conventionnelles,Indemnisation du chômage restreinte après une rupture conventionnelle,assurance chômage et travail,économie,
+assurance_chomage_frontaliers,Indemnisation chômage des travailleurs frontaliers,assurance chômage et travail,économie,
+classes_effectifs_reduits,Baisse du nombre d'élèves par classe,"éducation, recherche et jeunesse",dépense,élèves par classe
+aide_publique_developpement_hausse,"Aide publique au développement portée à 0,7 % du revenu national",Union européenne et international,dépense,% du RNB
+aide_publique_developpement_baisse,Baisse ou suppression de l'aide publique au développement,Union européenne et international,économie,part supprimée
+csg_hausse_taux,Hausse du taux de la CSG,cotisations et CSG,recette,points de taux
+csg_capital_taux,CSG sur les revenus du capital : variation du taux,cotisations et CSG,recette,points de taux (hausse ou baisse)
+pfu_taux_hausse,Hausse de la part d'impôt sur le revenu du prélèvement forfaitaire unique,fiscalité des ménages,recette,points de taux
+pfu_suppression,Suppression du prélèvement forfaitaire unique (flat tax),fiscalité des ménages,recette,
+csg_salaires_baisse,Baisse ou suppression de la CSG sur les revenus d'activité,cotisations et CSG,baisse de prélèvement,plage de salaire concernée
+bascule_cotisations_csg,Transfert de cotisations sociales vers la CSG,cotisations et CSG,baisse de prélèvement,Md€ transférés
+abattement_10_pct_retraites_suppression,Suppression de l'abattement fiscal de 10 % des retraités,fiscalité des ménages,recette,
+cotisation_vieillesse_hausse,Hausse de la cotisation vieillesse,cotisations et CSG,recette,points de taux
+cotisation_deplafonnee_hausse,Hausse de la cotisation vieillesse déplafonnée au-delà du plafond de la Sécurité sociale,cotisations et CSG,recette,points de taux
+cotisation_employeur_conge_climatique,Cotisation des employeurs finançant un congé climatique,cotisations et CSG,recette,% des revenus d'activité
+isf_retabli,Rétablissement de l'ISF,fiscalité du patrimoine,recette,
+isf_renforce,ISF rétabli avec un barème renforcé,fiscalité du patrimoine,recette,barème
+impot_fortune_financiere,Impôt sur la fortune financière à la place de l'IFI,fiscalité du patrimoine,recette,
+ifi_suppression,Suppression de l'IFI,fiscalité du patrimoine,baisse de prélèvement,
+taxe_zucman,Impôt plancher de 2 % sur les patrimoines de plus de 100 M€ (taxe Zucman),fiscalité du patrimoine,recette,taux et seuil
+contribution_exceptionnelle_patrimoine,"Contribution exceptionnelle sur les très grands patrimoines, une seule année",fiscalité du patrimoine,recette,taux et seuil
+taxe_transactions_financieres_hausse,Hausse de la taxe sur les transactions financières,fiscalité des entreprises,recette,taux
+taxe_services_numeriques_hausse,Hausse de la taxe sur les services numériques,fiscalité des entreprises,recette,taux
+heures_supplementaires_exonerations_suppression,Suppression des exonérations de cotisations sur les heures supplémentaires,cotisations et CSG,recette,
+heures_supplementaires_exoneration_extension,Exonération élargie des heures supplémentaires,cotisations et CSG,baisse de prélèvement,seuil horaire
+cvae_retablie,Rétablissement de la CVAE,fiscalité des entreprises,recette,niveau rétabli
+cvae_suppression,Suppression de la CVAE,fiscalité des entreprises,baisse de prélèvement,
+c3s_suppression,Suppression de la C3S,fiscalité des entreprises,baisse de prélèvement,
+impots_production_baisse,Baisse ou suppression d'impôts de production (hors lignes isolant la C3S ou la CVAE),fiscalité des entreprises,baisse de prélèvement,Md€ et impôts visés
+cotisations_sociales_baisse,Baisse de cotisations sociales,cotisations et CSG,baisse de prélèvement,Md€
+gazole_poids_lourds_tarif_normal,Fin du tarif réduit du gazole des poids lourds,écologie et transports,recette,
+niche_cope_suppression,Suppression de la niche Copé,fiscalité des entreprises,recette,
+enseignement_prive_financement_baisse,Baisse du financement public de l'enseignement privé sous contrat,"éducation, recherche et jeunesse",économie,part de financement public
+rls_suppression,Suppression de la réduction de loyer de solidarité,logement et énergie,dépense,
+allocations_familiales_majoration_14_ans,Majoration des allocations familiales rétablie dès 14 ans,prestations sociales et famille,dépense,
+cir_recentrage,Crédit d'impôt recherche recentré sur les PME et ETI,fiscalité des entreprises,économie,
+niches_fiscales_sociales_reduction,"Réduction ou extinction des niches fiscales et sociales, sans liste",autre,recette,Md€
+exonerations_cotisations_plafond_smic,Fin des exonérations de cotisations au-delà d'un seuil de salaire,cotisations et CSG,recette,seuil en SMIC
+maisons_france_services,Création de Maisons France Services,"État, agences et collectivités",dépense,nombre de structures
+cvec_suppression,Suppression de la contribution de vie étudiante et de campus (CVEC),"éducation, recherche et jeunesse",baisse de prélèvement,
+projet_transition_professionnelle_doublement,Doublement du projet de transition professionnelle,assurance chômage et travail,dépense,
+ordonnances_vertes,Ordonnances vertes (paniers bio pour les femmes enceintes),santé,dépense,€ par naissance
+successions_reforme_hausse,Réforme des droits de succession augmentant les recettes sur les gros héritages,fiscalité du patrimoine,recette,barème et seuils
+droits_succession_baisse,Baisse ou suppression de droits de succession,fiscalité du patrimoine,baisse de prélèvement,périmètre exonéré
+donations_abattements_extension,Abattements élargis sur les donations,fiscalité du patrimoine,baisse de prélèvement,€ par donataire et fréquence
+transmission_entreprise_exoneration,Transmission d'entreprise : exonération élargie (pacte Dutreil),fiscalité du patrimoine,baisse de prélèvement,
+is_taux_baisse,Baisse du taux de l'impôt sur les sociétés,fiscalité des entreprises,baisse de prélèvement,points de taux
+is_bareme_progressif,Barème progressif de l'impôt sur les sociétés,fiscalité des entreprises,recette,tranches et taux
+is_multinationales_chiffre_affaires,Imposition des multinationales d'après leur activité réelle en France,fiscalité des entreprises,recette,
+retour_is_mecanique,Retour d'impôt sur les sociétés attendu d'une baisse de charges des entreprises,fiscalité des entreprises,recette,% de la baisse
+taxe_rachats_actions,Taxe sur les rachats d'actions,fiscalité des entreprises,recette,taux
+carence_fonction_publique_trois_jours,Trois jours de carence dans la fonction publique,emploi public et rémunérations publiques,économie,jours de carence
+carence_suppression_indemnisation_100,Fin des jours de carence et arrêt maladie indemnisé à 100 % dans la fonction publique,emploi public et rémunérations publiques,dépense,
+arrets_maladie_economies,Économies sur les arrêts maladie,santé,économie,
+reservistes_hausse,Hausse du nombre de réservistes,justice et sécurité,dépense,nombre de réservistes
+service_national_civique_obligatoire,Service national ou civique obligatoire,"éducation, recherche et jeunesse",dépense,durée et nombre de jeunes par an
+places_prison,Création de places de prison (fonctionnement),justice et sécurité,dépense,nombre de places
+peines_planchers,Rétablissement des peines planchers,justice et sécurité,dépense,
+agences_operateurs_suppression,"Suppressions, fusions ou réinternalisations d'agences et d'opérateurs","État, agences et collectivités",économie,structures visées
+ademe_suppression,Suppression de l'Ademe,"État, agences et collectivités",économie,
+anah_suppression,Suppression de l'Anah,logement et énergie,économie,
+ars_suppression,Suppression des agences régionales de santé,"État, agences et collectivités",économie,
+cese_ceser_suppression,Suppression du CESE et des Ceser,"État, agences et collectivités",économie,
+travail_dissimule_recouvrement,Lutte contre le travail dissimulé (recouvrement des redressements),cotisations et CSG,recette,taux de recouvrement
+fraude_fiscale_lutte,Lutte contre la fraude fiscale,autre,recette,
+fraude_prestations_aides_lutte,Lutte contre la fraude aux prestations sociales et aux aides publiques,prestations sociales et famille,économie,
+rafp_cotisation_doublement,Doublement de la cotisation à la retraite additionnelle de la fonction publique (RAFP),retraites,recette,taux
+subventions_associations_baisse,Baisse des subventions publiques aux associations,"État, agences et collectivités",économie,
+doublons_etat_collectivites,Suppression des doublons de compétences entre l'État et les collectivités,"État, agences et collectivités",économie,
+securite_sociale_couts_gestion,Baisse des coûts de gestion de la Sécurité sociale,"État, agences et collectivités",économie,
+prestations_condition_residence_5_ans,Prestations non contributives soumises à cinq ans de résidence,immigration,économie,années de résidence
+prestations_condition_5_ans_travail,Prestations de solidarité soumises à cinq ans de travail,immigration,économie,années de travail
+prestations_preference_nationale,Prestations réservées selon la nationalité,immigration,économie,prestations visées
+ame_remplacement_aide_urgence,AME remplacée par une aide médicale d'urgence,immigration,économie,
+ame_suppression,Fin de l'AME sans remplacement,immigration,économie,
+asile_reforme,Réforme de la politique de l'asile,immigration,économie,
+etudiants_etrangers_droits_inscription,Hausse des droits d'inscription des étudiants étrangers,immigration,économie,droits en € par an
+visas_hausse_droits,Hausse du coût des visas,immigration,recette,€ par visa
+certificats_economies_energie_reforme,Fin ou rebudgétisation des certificats d'économies d'énergie,logement et énergie,recette,
+revenu_familial_fusion_prestations,Revenu familial unique remplaçant les prestations familiales et le quotient familial,prestations sociales et famille,dépense,
+quotient_familial_part_deuxieme_enfant,Part fiscale pleine dès le deuxième enfant,fiscalité des ménages,baisse de prélèvement,
+plan_ia_public,Plan public d'investissement dans l'intelligence artificielle,investissement et industrie,dépense,Md€
+prime_communes_logement_neuf,Prime versée aux communes par logement neuf,logement et énergie,dépense,€ par logement
+dmto_suppression,Suppression des droits de mutation à titre onéreux,fiscalité du patrimoine,baisse de prélèvement,
+recherche_budget_hausse,Hausse du budget public de la recherche et de l'enseignement supérieur,"éducation, recherche et jeunesse",dépense,Md€ par an
+prevention_sante_hausse,Hausse des dépenses de prévention en santé,santé,dépense,% de hausse
+hebergement_places_creation,Création de places d'hébergement,logement et énergie,dépense,nombre de places
+epide_places,Création de places en EPIDE,"éducation, recherche et jeunesse",dépense,nombre de places
+politique_ville_baisse,Fin ou réduction de la politique de la ville,"État, agences et collectivités",économie,
+audiovisuel_public_privatisation,Privatisation de l'audiovisuel public,"État, agences et collectivités",économie,périmètre conservé
+aides_presse_baisse,Baisse ou suppression des aides à la presse,"État, agences et collectivités",économie,
+subventions_syndicats_suppression,Suppression des subventions aux syndicats,"État, agences et collectivités",économie,
+renouvelables_soutien_public_fin,Fin du soutien public aux énergies renouvelables intermittentes,logement et énergie,économie,
+contribution_ue_baisse,Baisse de la contribution française au budget de l'Union européenne,Union européenne et international,économie,Md€
+accise_carburants_baisse,Baisse de l'accise sur les carburants,écologie et transports,baisse de prélèvement,centimes par litre
+tva_energie_baisse,Baisse de la TVA sur les énergies,logement et énergie,baisse de prélèvement,taux de TVA
+tva_prelevement_source,TVA prélevée à la source (paiement scindé),autre,recette,
+ir_exoneration_jeunes_actifs,Exonération d'impôt sur le revenu des jeunes actifs,fiscalité des ménages,baisse de prélèvement,âge et plafond de revenu
+pret_jeunes_menages_subvention,Prêt aux jeunes ménages transformé en subvention au troisième enfant,prestations sociales et famille,dépense,montant du prêt
+permis_conduire_gratuit_jeunes,Permis de conduire gratuit pour les jeunes,"éducation, recherche et jeunesse",dépense,nombre de jeunes
+apprentissage_aides_recentrage,Aides à l'apprentissage recentrées,assurance chômage et travail,économie,
+universite_places_creation,Création de places à l'université,"éducation, recherche et jeunesse",dépense,nombre de places
+gratuite_education_cantine,"Gratuité de l'éducation publique (cantine, transport, périscolaire, fournitures)","éducation, recherche et jeunesse",dépense,périmètre de la gratuité
+creches_places_creation,Création de places d'accueil des jeunes enfants,prestations sociales et famille,dépense,nombre de places
+creches_privees_aides_suppression,Fin des aides publiques aux crèches privées lucratives,prestations sociales et famille,économie,
+culture_depense_1_pct_pib,Dépense publique de culture portée à 1 % du PIB,autre,dépense,% du PIB
+cheque_energie_exceptionnel,Chèque énergie exceptionnel,logement et énergie,dépense,€ par ménage et nombre de ménages
+annee_blanche_gel,Année blanche (gel en valeur de dépenses pendant un an),autre,économie,périmètre gelé
+pensions_alimentaires_defiscalisation,Pensions alimentaires reçues pour les enfants sorties du revenu imposable,fiscalité des ménages,baisse de prélèvement,

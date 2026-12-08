@@ -1,0 +1,40 @@
+{
+ "candidat": "Fabien Roussel (PCF), programme 2022 non confirmé pour 2027",
+ "consulte_le": "2026-11-15",
+ "sources": [
+  {
+   "id": "P1",
+   "titre": "Votons : programme de Fabien Roussel (196 mesures, 8 thèmes), page économie (48 mesures)",
+   "url": "https://votons-2027.fr/candidats/roussel/programme",
+   "lecture": "outil de lecture automatique ; toutes les mesures renvoient au livre de 2022"
+  },
+  {
+   "id": "P2",
+   "titre": "« La France des Jours heureux », livre-programme 2022 (67 p., 180 propositions)",
+   "url": "https://d3n8a8pro7vhmx.cloudfront.net/ (exe_la_france_des_jours_heureux_LIVRE_stc.pdf)",
+   "fichier": "58804acb-exe_la_france_des_jours_heureux_LIVRE_stc.pdf",
+   "publie": "2022-01",
+   "lecture": "texte intégral, page par page"
+  },
+  {
+   "id": "P3",
+   "titre": "Réponse de l'équipe Roussel au questionnaire I4CE (climat)",
+   "url": "https://www.i4ce.org/wp-content/uploads/Reponse-F.Roussel-1.pdf",
+   "publie": "2022-03",
+   "lecture": "outil de lecture automatique"
+  },
+  {
+   "id": "P4",
+   "titre": "LCP, 06/09/2026 : candidature validée par 72 % des adhérents",
+   "url": "https://lcp.fr/actualites/fabien-roussel-officiellement-candidat-du-pcf-a-l-election-presidentielle-de-2027-441389",
+   "lecture": "recherche"
+  }
+ ],
+ "reperes": [
+  {
+   "id": "K1",
+   "titre": "Cour des comptes via Acteurs publics : 360 000 postes non remplacés = 18,2 Md€ en 2032, soit ~50 600 € par poste (repère X1 de l'étape 4)",
+   "url": "https://acteurspublics.fr/articles/si-1-agent-sur-2-netait-pas-remplace-cela-fera-economise-182-milliards"
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+/* ---------- « Et pour moi ? » : règles propres à la page ---------- */
+h1{font-size:clamp(1.9rem,8.2vw,3.9rem)}
+header.top .lede{font-size:1.125rem;line-height:1.38;color:var(--encre);max-width:46ch}
+@media (min-width:760px){ header.top .lede{font-size:1.3rem} }
+header.top .def-fac{max-width:62ch;margin:.75rem 0 0;font-size:.95rem;line-height:1.45;color:var(--encre-2)}
+.mentions{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:2px 0;font-size:.82rem;color:var(--encre-2)}
+.mentions li:not(:last-child)::after{content:"\00B7";content:"\00B7" / "";margin:0 8px;color:var(--encre)}
+.notice{background:var(--aplat);padding:0 12px;font-size:.9rem;max-width:72ch}
+.notice > p{padding:0 0 12px}
+details > summary{min-height:44px;display:flex;align-items:center;gap:8px}
+details > summary::before{content:"+";content:"+" / "";flex:none;width:.75em;font:800 1.2rem/1 var(--police-titre)}
+details[open] > summary::before{content:"\2212";content:"\2212" / ""}
+
+/* choix d'entrée : deux cases, la case active en aplat d'encre */
+.entree{display:grid;gap:8px;padding:0 0 26px}
+.entree-lab{font:700 1.05rem/1.2 var(--police-titre);font-stretch:var(--etroit)}
+.entree-btns{display:grid;grid-template-columns:1fr 1fr}
+.choix{font:inherit;text-align:left;display:grid;gap:3px;align-content:start;min-height:68px;padding:10px 12px;border:1.5px solid var(--encre);border-radius:0;background:var(--fond);color:var(--encre);cursor:pointer}
+.choix + .choix{border-left:0}
+.choix strong{font:800 1.3rem/1.05 var(--police-titre);font-stretch:var(--etroit)}
+.choix span{font-size:.82rem;color:var(--encre-2)}
+.choix:hover{background:var(--aplat)}
+.choix[aria-pressed="true"]{background:var(--actif);color:var(--sur-actif)}
+.choix[aria-pressed="true"] span{color:var(--sur-actif)}
+
+/* éléments communs à la page */
+.src.in{min-height:0;padding:0 5px;line-height:1.4;vertical-align:baseline}
+.syn-tit > summary{font-size:.95rem;line-height:1.35;padding:4px 0}
+.syn-tit > summary .muted{font-weight:400;white-space:nowrap}
+.lab{font-weight:700;font-size:.92rem}
+.chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.chip{font:600 .8rem/1.2 var(--police-texte);color:var(--encre);background:var(--fond);border:1.5px solid var(--encre);border-radius:0;padding:4px 8px;cursor:pointer;min-height:44px}
+.chip:hover{background:var(--aplat)}
+.chip[aria-pressed="true"]{background:var(--actif);color:var(--sur-actif)}
+.hint{font-size:.8rem;color:var(--encre-2)}
+
+/* niveaux de confiance : contour plein, tireté ou pointillé (codage repris par les barres) */
+.lvl{display:inline-block;font:600 .75rem/1.35 var(--police-texte);font-stretch:normal;color:var(--encre);border:1.5px solid var(--encre);padding:0 6px;white-space:nowrap;letter-spacing:0}
+.lvl.L{border-style:dashed}
+.lvl.I{border-style:dotted;border-width:2px}
+
+/* lignes de résultats : barre en signal cernée d'encre, hachures pour une lecture du texte */
+.chart{display:grid;margin:6px 0}
+.crow{border-top:var(--fin) solid var(--encre);padding:6px 0 8px}
+.cr-grid{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:5px 12px;width:100%}
+.cr-grid > .cr-track,.cr-grid > .cr-fac,.cr-grid > .cr-more,.cr-grid > .cr-axis{flex:0 0 100%}
+.cr-nm{min-width:0}
+button.cr-grid{font:inherit;text-align:left;background:none;border:0;border-radius:0;color:var(--encre);cursor:pointer;padding:6px 0}
+button.cr-grid:hover .cr-more{text-decoration-thickness:3px}
+.cr-nm{font:800 1.2rem/1.15 var(--police-titre);font-stretch:var(--etroit)}
+.cr-nm .lvl{margin-left:.45em;vertical-align:3px}
+.cr-note{grid-column:1/-1;font-size:.78rem;line-height:1.35;color:var(--encre-2)}
+.cr-val{font:800 1.5rem/1.1 var(--police-titre);font-stretch:var(--etroit);font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap;margin-left:auto}
+.cr-track{grid-column:1/-1;position:relative;height:18px;background:var(--aplat);border-bottom:var(--fin) solid var(--filet);display:block}
+.cr-bar{position:absolute;top:0;bottom:0;display:block;background:var(--signal);border:1.5px solid var(--encre)}
+.cr-bar.lt{background:repeating-linear-gradient(135deg,var(--signal-trait) 0 1.5px,transparent 1.5px 6px);border:1px solid var(--signal-trait)}
+.cr-zero{position:absolute;top:-4px;bottom:-4px;width:3px;margin-left:-1px;background:var(--encre);display:block}
+.cr-fac{grid-column:1/-1;font-size:.8rem;color:var(--encre-2)}
+.cr-ftrack{height:12px;margin-top:2px;background:none;border-bottom:0}
+/* fenêtre de présentation du 07/12/2026 : la facture a sa propre échelle, détachée de l'axe du gain */
+.cr-ftrack{width:60%;border-left:2px solid var(--encre)}
+.cr-bar.fac{background:var(--encre);border:1.5px solid var(--encre)}
+.cr-bar.fac.lt{background:repeating-linear-gradient(135deg,var(--encre) 0 1.5px,transparent 1.5px 6px);border:1px solid var(--encre)}
+.cr-more{grid-column:1/-1;font-size:.8rem;font-weight:600;text-decoration:underline;text-decoration-color:var(--signal-trait);text-decoration-thickness:2px;text-underline-offset:3px}
+.cr-detail{display:grid;gap:8px;padding:8px 0 6px}
+.cr-axis{grid-column:1/-1;display:flex;justify-content:space-between;font-size:.72rem;color:var(--encre-2);font-variant-numeric:tabular-nums}
+.axisrow{padding-bottom:4px}
+#synBox{display:grid;gap:6px}
+#synBox details > p{padding:0 0 8px}
+
+/* comment lire */
+.lire{display:grid;gap:8px;font-size:.9rem;margin:0 0 38px;background:var(--aplat);padding:16px}
+.lire-body{display:grid;gap:8px;max-width:76ch}
+.lire h3{font-size:1.4rem}
+.lire h4{margin:4px 0 0;font-size:.92rem}
+.k-plein,.k-hach{display:inline-block;width:24px;height:13px;vertical-align:-2px;margin-right:5px;background:var(--signal);border:1.5px solid var(--encre)}
+.k-hach{background:repeating-linear-gradient(135deg,var(--signal-trait) 0 1.5px,transparent 1.5px 6px);border:1px solid var(--signal-trait)}
+.k-zero{display:inline-block;width:3px;height:16px;background:var(--encre);vertical-align:-3px;margin:0 6px 0 2px}
+.niveaux{margin:0;display:grid;gap:6px}
+.niveaux div{display:grid;gap:2px}
+.niveaux dd{margin:0;color:var(--encre-2)}
+
+/* formulaire : posé sur un aplat, champs sur fond */
+.presets{border-bottom:var(--fin) solid var(--filet)}
+.presets > summary{font-weight:700;font-size:.92rem}
+.presets .chips{padding:0 0 12px}
+.form{display:grid;gap:16px;background:var(--aplat);padding:16px}
+.field{display:grid;gap:6px}
+.field > label{font-weight:700;font-size:.92rem}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{font:600 .88rem/1.2 var(--police-texte);border:1.5px solid var(--encre);background:var(--fond);color:var(--encre);border-radius:0;padding:6px 14px;cursor:pointer;min-height:44px}
+.seg button:hover{background:var(--signal);color:var(--sur-signal)}
+.seg button[aria-pressed="true"]{background:var(--actif);color:var(--sur-actif)}
+.rangebox{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center}
+input[type=range]{width:100%;accent-color:var(--encre);min-height:44px;margin:0}
+input[type=number]{width:8.5em;font-family:var(--police-titre);font-stretch:normal;font-variant-numeric:tabular-nums}
+.chk{display:flex;gap:10px;align-items:center;font-size:.92rem;min-height:44px;cursor:pointer}
+.chk input{width:24px;height:24px;flex:none;margin:0;accent-color:var(--encre)}
+details.en{border:1.5px solid var(--encre);background:var(--fond);padding:0 12px}
+details.en > summary{display:grid;grid-template-columns:auto 1fr;gap:0 8px;align-items:start;padding:8px 0}
+details.en > summary::before{grid-row:1}
+details.en > summary .lab{grid-column:2}
+details.en > summary .hint{grid-column:2}
+details.en[open] > .en-body{display:grid;gap:14px;padding:4px 0 12px}
+.mob-only{justify-self:start}
+
+/* résultats du simulateur */
+#resTop{display:grid;gap:12px;align-content:start}
+#resTop:focus{outline:none}
+.res{display:grid;gap:10px}
+.basecard{font-size:.88rem;border-top:var(--fin) solid var(--encre);padding-top:8px}
+.tri{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+.tri .small{color:var(--encre-2)}
+.mes{display:grid;margin:0;padding:0;list-style:none}
+.mes li{border-top:var(--fin) solid var(--filet);padding:2px 0}
+.mbtn{font:inherit;text-align:left;width:100%;background:none;border:0;border-radius:0;color:var(--encre);cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:8px;padding:4px 0;min-height:44px;align-items:center}
+.mbtn:hover{background:var(--aplat)}
+.mbtn .v{font-family:var(--police-titre);font-stretch:normal;font-variant-numeric:tabular-nums;font-weight:700}
+.cascade{display:grid;gap:4px;font-size:.88rem;background:var(--aplat);padding:8px 10px;margin-top:6px;font-variant-numeric:tabular-nums}
+.cascade div{display:grid;grid-template-columns:1fr auto;gap:8px}
+.cascade div>:last-child{font-family:var(--police-titre);font-stretch:normal;text-align:right}
+.cascade div.tot{border-top:var(--fin) solid var(--encre);padding-top:4px;font-weight:700}
+.pastilles{display:flex;flex-wrap:wrap;gap:6px}
+.pastille{font-size:.78rem;background:var(--aplat);padding:3px 9px;color:var(--encre)}
+.facture{font-size:.86rem;background:var(--aplat);padding:10px 12px}
+.facture > strong{display:block;margin-bottom:2px}
+.facture a{display:inline-block;padding:4px 0}
+.outside ul{margin:0;padding-left:20px;display:grid;gap:5px;max-width:76ch}
+.none{display:grid;border-bottom:var(--fin) solid var(--encre)}
+.none > p{padding:8px 0;border-top:var(--fin) solid var(--encre)}
+.none details{border-top:var(--fin) solid var(--filet)}
+.none summary{font-weight:700;font-size:.92rem}
+.none details > p,.none details > .pastilles{margin:0 0 8px}
+
+/* transmission */
+.cand{display:grid;gap:6px;border-top:var(--fin) solid var(--encre);padding:10px 0 14px}
+.cand .who strong{font:800 1.3rem/1.15 var(--police-titre);font-stretch:var(--etroit)}
+.cand .src{justify-self:start}
+.cand .gain{font:800 1.5rem/1.15 var(--police-titre);font-stretch:var(--etroit);font-variant-numeric:tabular-nums;margin:0}
+#resT{display:grid;align-content:start}
+
+/* partage et pied */
+.sharebox{display:grid;gap:10px;max-width:72ch}
+.sharebox input{font-size:.82rem;width:100%}
+footer.foot li a{display:block;padding:8px 0}
+.twocol{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+footer.foot > details > summary{font-weight:700}
+
+@media (min-width:600px){
+  .chips{display:flex;flex-wrap:wrap}
+  .chip{padding:6px 14px}
+}
+@media (min-width:760px){
+  .entree-btns{grid-template-columns:repeat(2,minmax(0,320px))}
+  .twocol{display:grid;grid-template-columns:minmax(300px,380px) 1fr;gap:28px;align-items:start}
+  .mob-only{display:none}
+  footer.foot{grid-template-columns:1fr 1fr;column-gap:32px}
+  footer.foot > .mention,footer.foot > .ia,footer.foot > details{grid-column:1/-1}
+}
+@media (min-width:1024px){
+  /* trois colonnes seulement là où la rangée a toute la largeur (profils types) */
+  #synBox .cr-grid{display:grid;grid-template-columns:200px minmax(0,1fr) 250px;align-items:center}
+  #synBox .cr-track{grid-column:auto;grid-row:1}
+  #synBox .cr-ftrack{grid-column:2;grid-row:2}
+  #synBox .cr-nm{grid-column:1;grid-row:1}
+  #synBox .cr-val{grid-column:3;grid-row:1;text-align:left;padding-left:4px;margin-left:0}
+  #synBox .cr-fac,#synBox .cr-more{grid-column:2/4}
+  #synBox .cr-axis{grid-column:2}
+}
+
+/* ---------- arbitrages du 16/11/2026 (15 h) ---------- */
+.cr-fac{font-size:.85rem;font-weight:600;color:var(--encre)}
+.cr-more{text-decoration-color:var(--encre-2);text-decoration-thickness:1px}
+.seg button:hover{background:var(--aplat);color:var(--encre)}
+
+/* ---------- arbitrages du 16/11/2026 (16 h 48) : facture au même corps que le gain ; illustration en hachures seules */
+.cr-fac{font-size:.85rem;font-weight:400;color:var(--encre-2)}
+.cr-fac b{font:800 1.5rem/1.1 var(--police-titre);font-stretch:var(--etroit);font-variant-numeric:tabular-nums;color:var(--encre);white-space:nowrap}
+.crow:has(.lvl.I) .cr-bar{background:repeating-linear-gradient(135deg,var(--signal-trait) 0 1.5px,transparent 1.5px 6px);border:1px solid var(--signal-trait)}
