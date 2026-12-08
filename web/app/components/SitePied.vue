@@ -58,7 +58,7 @@ const colonnes: { label: string, children: { label: string, to: string, externe?
 
     <template #left>
       <p class="text-sm text-muted">
-        Présidentielle 2027, par {{ AUTEUR }}. {{ T_SITE.mention }}
+        Présidentielle 2027, par {{ AUTEUR }}. {{ T_SITE.mention }} {{ T_SITE.statut }}
       </p>
     </template>
 

@@ -96,7 +96,7 @@ const garanties = [
             <p class="mt-3 text-pretty leading-relaxed text-muted">{{ T_BUDGET.axeTient.charAt(0).toUpperCase() + T_BUDGET.axeTient.slice(1) }} {{ T_BUDGET.axeFiables }}</p>
             <ul class="mt-6 space-y-2.5 text-default">
               <li class="flex gap-2.5"><UIcon name="i-lucide-check" class="mt-1 size-4 shrink-0 text-primary" />La grille en deux axes, sans note unique ni rang</li>
-              <li class="flex gap-2.5"><UIcon name="i-lucide-check" class="mt-1 size-4 shrink-0 text-primary" />Chaque chiffre confronté à un repère, avec sa source</li>
+              <li class="flex gap-2.5"><UIcon name="i-lucide-check" class="mt-1 size-4 shrink-0 text-primary" />Les chiffres confrontés à un repère, avec leur source</li>
               <li class="flex gap-2.5"><UIcon name="i-lucide-check" class="mt-1 size-4 shrink-0 text-primary" />La comparaison de deux candidats, ligne à ligne</li>
             </ul>
             <p class="mt-auto inline-flex items-center gap-1.5 pt-8 font-semibold text-primary">Ouvrir le budget<UIcon name="i-lucide-arrow-right" class="size-4" /></p>

@@ -3885,6 +3885,12 @@ Les soldes de David Lisnard (-210,0 puis -210,1) et de Jean-Luc Mélenchon (-169
 
 **Textes alignés sur le nouveau nom de l'axe, glossaire et historique complétés (8 décembre 2026).** Trois textes sont mis à jour, sans donnée nouvelle. La section « Corrections » ne parle plus des « lettres qui ont bougé » : son tableau d'ouverture s'intitule « Résultats qui ont changé », et ses lignes gardent le texte de leur date, lettres comprises. Au glossaire, la définition de la liste à part reçoit une phrase de la méthode, en vigueur depuis le 6 décembre 2026 : un candidat qui n'a publié aucun programme pour l'élection en cours est sur la liste à part, quel que soit le nombre de mesures chiffrées d'un programme antérieur. L'annexe F reçoit une ligne pour chacun des 6, 7 et 8 décembre 2026, qui manquait. Aucun solde ni aucun verdict ne change.
 
+<!--c:C-2026-12-08-10-->
+
+*En bref : Le site change de présentation ; aucun chiffre, aucun texte de fond ne change.*
+
+**Nouvelle présentation du site (8 décembre 2026).** Le site change de présentation : nouvel habillage, mode sombre, accueil ouvert sur le graphique des soldes, pages séparées pour les candidats, les lignes vérifiées et la comparaison de deux candidats. Les chiffres, les textes de fond, les sources et la méthode ne changent pas : un contrôle vérifie que chaque nombre affiché et chaque texte repris sont ceux des pages d'origine, qui restent consultables à l'adresse datée du jour. Choix de l'auteur du 8 décembre 2026 : à droite du graphique des soldes, le solde vérifié s'écrit en Md€ ; sur la page « Le budget », le solde avec les mesures juridiquement fragiles se lit dans l'infobulle de chaque ligne et dans le tableau. Le choix du mode clair ou sombre est gardé dans votre navigateur (mentions légales).
+
 #### 7 décembre 2026
 
 <!--c:C-2026-12-07-01-->
