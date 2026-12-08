@@ -72,6 +72,7 @@ const garanties = [
     <SectionPage id="soldes" :titre="T_BUDGET.titre">
       <template #intro>
         Pour chaque programme, le solde de ses mesures en 2032. {{ T_BUDGET.losange }} Le point montre ce qui reste après <span class="whitespace-nowrap">vérification<InfoBulle colle titre="Après vérification" :texte="T_BUDGET.apresVerification" libelle="Que veut dire « après vérification » ?" />.</span>
+        <span class="mt-3 block">{{ T_SITE.ecart }}</span>
       </template>
       <GraphiqueSoldes :g="g" />
       <div class="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3">

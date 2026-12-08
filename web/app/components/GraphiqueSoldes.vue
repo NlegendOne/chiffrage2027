@@ -50,7 +50,7 @@ const point: Nombre = { n: props.g.PT, d: 1, u: 'Md€', k: 'r:meta.grille.ca_ti
         <span class="absolute bottom-1 -translate-x-full whitespace-nowrap pr-2.5" :style="{ left: sc.x(0) + '%' }">← creuse le déficit</span>
         <span class="absolute bottom-1 whitespace-nowrap pl-2.5" :style="{ left: sc.x(0) + '%' }">le réduit →</span>
       </div>
-      <div class="text-right text-xs text-muted max-sm:hidden">Vérifié</div>
+      <div class="text-right text-xs text-muted max-sm:hidden">Solde vérifié, en Md€</div>
     </div>
 
     <ol class="divide-y divide-default border-y border-default" :class="pret ? 'ordre-pret' : 'attente-ordre'">
@@ -58,7 +58,7 @@ const point: Nombre = { n: props.g.PT, d: 1, u: 'Md€', k: 'r:meta.grille.ca_ti
         <p><NuxtLink :to="chemin(l.c.id)" class="font-semibold text-highlighted underline-offset-4 hover:underline">{{ court(l.c) }}</NuxtLink></p>
         <InfoBulle bloc :libelle="l.c.nom + ' : ' + (l.annonce ? 'annoncé ' + dit(l.annonce.pts) + ', ' : '') + 'après vérification ' + dit(l.verifie.pts) + ' : ' + l.ax.libelle">
           <!-- Sur téléphone, le résultat de la ligne et le signe qu'elle s'ouvre au toucher, à droite du nom. -->
-          <span class="absolute right-0 top-3 flex items-center gap-2 text-sm sm:hidden"><span class="aligne font-semibold text-highlighted">{{ fmt(l.a, 1, true) }}</span><UIcon name="i-lucide-info" class="size-3.5 text-dimmed" /></span>
+          <span class="absolute right-0 top-3 flex items-center gap-2 text-sm sm:hidden"><span class="aligne font-semibold text-highlighted">{{ dit(l.verifie.md) }}</span><UIcon name="i-lucide-info" class="size-3.5 text-dimmed" /></span>
           <span class="piste-soldes">
             <template v-for="v in graduations" :key="v">
               <i v-if="v % pas === 0" :class="v === 0 ? 'zero' : 'graduation'" :style="{ left: sc.x(v) + '%' }" />
@@ -79,7 +79,7 @@ const point: Nombre = { n: props.g.PT, d: 1, u: 'Md€', k: 'r:meta.grille.ca_ti
           </template>
         </InfoBulle>
         <p class="flex items-center justify-end gap-2.5 max-sm:hidden">
-          <span class="font-semibold text-highlighted"><N :v="l.verifie.court" /></span>
+          <span class="font-semibold text-highlighted"><N :v="l.verifie.md" /></span>
         </p>
         <p v-if="complet" class="ecart text-xs leading-relaxed text-muted"><span class="font-semibold text-default">D'où vient l'écart</span> : <Segments :parts="g.ecart(l.c)" />.</p>
       </li>
@@ -131,7 +131,7 @@ const point: Nombre = { n: props.g.PT, d: 1, u: 'Md€', k: 'r:meta.grille.ca_ti
 
 <style scoped>
 .grille-soldes { display: grid; grid-template-columns: 1fr; align-items: center; gap: .5rem; }
-@media (min-width: 40rem) { .grille-soldes { grid-template-columns: 9.5rem 1fr 5.5rem; gap: 1.25rem; } }
+@media (min-width: 40rem) { .grille-soldes { grid-template-columns: 9.5rem 1fr 8.5rem; gap: 1.25rem; } }
 .piste-soldes { position: relative; display: block; height: 2.75rem; margin-inline: .625rem; }
 @media (min-width: 40rem) { .piste-soldes { height: 3.25rem; } }
 .piste-soldes > i { position: absolute; display: block; }

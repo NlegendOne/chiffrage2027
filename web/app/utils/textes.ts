@@ -111,5 +111,7 @@ export const T_SITE = poser({
   mention: 'Outil d\'information, pas une consigne de vote.',
   // Quand aucun montant n'est confronté à un repère (choix P1 du générateur, accueil et tête des fiches).
   calculAuteur: ', selon le calcul de l\'auteur',
+  // Phrase de « Comment lire les cartes » de l'accueil du générateur, redite là où l'écart se voit pour la première fois.
+  ecart: 'L\'écart entre les deux ne dit pas qu\'un candidat se trompe sur tout : il vient d\'économies ou de recettes non détaillées, de mesures juridiquement fragiles, de chiffres corrigés par un repère et de mesures que le candidat ne chiffre pas.',
   ia: 'Réalisé avec l\'assistance d\'une IA (lecture des documents, calculs, rédaction) ; l\'auteur a fixé la méthode, tranche ce qui engage son nom et répond des chiffres et des verdicts.'
 })
