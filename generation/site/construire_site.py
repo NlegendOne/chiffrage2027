@@ -701,7 +701,11 @@ def construire(sortie):
            # fichiers texte : l'encodage est déclaré, sinon un navigateur affiche les lettres accentuées en caractères parasites (08/12/2026)
            "/*.txt\n  Content-Type: text/plain; charset=utf-8\n\n"
            "/*.md\n  Content-Type: text/markdown; charset=utf-8\n\n"
-           "/*.csv\n  Content-Type: text/csv; charset=utf-8\n")
+           "/*.csv\n  Content-Type: text/csv; charset=utf-8\n\n"
+           # adresses techniques de Cloudflare (aperçus de branche, adresse workers.dev du site) : jamais proposées aux moteurs de recherche ;
+           # seul chiffrage2027.fr fait foi (08/12/2026)
+           "https://:hote.workers.dev/*\n  X-Robots-Tag: noindex\n\n"
+           "https://:hote.:compte.workers.dev/*\n  X-Robots-Tag: noindex\n")
 
     # ---- contrôles
     # llms.txt est lu par des outils qui le citent : mêmes exigences de forme que les pages (contrôle 7, aucun tiret cadratin)

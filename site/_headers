@@ -14,3 +14,9 @@
 
 /*.csv
   Content-Type: text/csv; charset=utf-8
+
+https://:hote.workers.dev/*
+  X-Robots-Tag: noindex
+
+https://:hote.:compte.workers.dev/*
+  X-Robots-Tag: noindex
