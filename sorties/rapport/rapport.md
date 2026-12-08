@@ -3851,6 +3851,12 @@ Les soldes de David Lisnard (-210,0 puis -210,1) et de Jean-Luc Mélenchon (-169
 
 **Données ouvertes et mode d'emploi pour les outils d'IA (choix de l'auteur du 7 décembre 2026, appliqué le 8 décembre 2026).** Les tables de données, leur schéma, la grille calculée et le jeu de données des pages sont téléchargeables à l'adresse [chiffrage2027.fr/donnees/](https://chiffrage2027.fr/donnees/index.json), sous licence CC BY 4.0, avec un index qui donne la taille et l'empreinte de chaque fichier. Le fichier [llms.txt](https://chiffrage2027.fr/llms.txt), que lisent les assistants d'IA, explique comment lire les verdicts : il recopie les définitions du glossaire et de la méthode, distingue le solde annoncé du solde vérifié, dit ce que datent « État au » et les adresses datées, et demande de citer un verdict mot pour mot, avec sa date et le lien vers la fiche, sans fabriquer de classement. Il ne porte aucun résultat. Aucun solde ni aucune lettre ne change.
 
+<!--c:C-2026-12-08-05-->
+
+*En bref : Les données et le code sont publics dans un dépôt GitHub, où une erreur peut se signaler en public ; les licences sont dites (CC BY 4.0 et MIT).*
+
+**Dépôt public, signalements et licences (choix de l'auteur du 8 décembre 2026).** Les données, le code des calculs et leurs contrôles sont publics depuis le 8 décembre 2026, dans un [dépôt GitHub](https://github.com/NlegendOne/chiffrage2027). Une erreur peut désormais se signaler en public, par trois formulaires du dépôt (erreur de chiffre ou de fait, nouvelle annonce, remarque sur la méthode), ou par courriel sans rendre le signalement public. Les mentions légales et la page Méthode disent les licences : CC BY 4.0 pour les données, la méthode et les textes, MIT pour le code. Aucun solde ni aucune lettre ne change.
+
 #### 7 décembre 2026
 
 <!--c:C-2026-12-07-01-->

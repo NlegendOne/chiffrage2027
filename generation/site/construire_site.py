@@ -23,6 +23,9 @@ sys.path.insert(0, os.path.join(RACINE, "controle"))
 from build_pages_v3 import prefixe, bloc, POLICES  # noqa: E402
 from controle_textes_travail import chercher_html, chercher  # noqa: E402  (contrôle 7, renforcé le 27/11/2026)
 from moteur import tables as TB  # noqa: E402
+sys.path.insert(0, os.path.join(RACINE, "generation"))
+from donnees_ouvertes import construire as _donnees_ouvertes  # noqa: E402
+DONNEES_OUVERTES = set(_donnees_ouvertes()[0])   # fichiers servis à /donnees/ (pour le contrôle des liens)
 
 DOMAINE = "https://chiffrage2027.fr"
 NOM = "Nicolas Langlois d'Estaintot"
@@ -485,7 +488,10 @@ def construire(sortie):
     ecrire("/methode/", page("/methode/", "Méthode : comment les programmes de la présidentielle 2027 sont chiffrés et vérifiés",
                              "La méthode du chiffrage, fixée avant de voir les résultats, et les choix faits en connaissant leur effet, datés.",
                              tete("Méthode", "Annexes B et C du <a href=\"/rapport/\">rapport</a>, reprises telles quelles.")
-                             + '<div class="wrap prose">' + relier(vers_html(decaler(b + "\n\n" + c, 2, 2)), "/methode/") + "</div>", "/methode/"))
+                             + '<div class="wrap prose"><p>Les données, le code des calculs et les contrôles sont publics : '
+                               '<a rel="noopener" href="https://github.com/NlegendOne/chiffrage2027">dépôt GitHub</a>, <a href="https://chiffrage2027.fr/donnees/index.json">données ouvertes</a>. '
+                               'Réutilisation libre sous licence CC BY 4.0, en citant la source.</p>'
+                             + relier(vers_html(decaler(b + "\n\n" + c, 2, 2)), "/methode/") + "</div>", "/methode/"))
     ecrire("/corrections/", page("/corrections/", "Corrections : chiffrage des programmes de la présidentielle 2027",
                                  "Chaque erreur corrigée, avec sa date et son effet.",
                                  tete("Corrections", "Section « Corrections » du <a href=\"/rapport/\">rapport</a>, reprise telle quelle.")
@@ -718,6 +724,10 @@ def construire(sortie):
         for h in re.findall(r'href="(/[^"#]*)(?:#([^"]*))?"', contenu):
             cible = h[0] if h[0].endswith("/") or "." in h[0].rsplit("/", 1)[-1] else h[0] + "/"
             assert cible in ecrits, "lien interne mort : %s -> %s" % (p, h[0])
+        # Les données ouvertes sont écrites après le site (étape 8 de la chaîne) et n'ont pas de copie à l'adresse datée : les pages y
+        # renvoient par leur adresse complète, vérifiée contre la liste du script qui les sert.
+        for d in re.findall(r'href="' + re.escape(DOMAINE) + r'/donnees/([^"#]*)"', contenu):
+            assert d in DONNEES_OUVERTES, "lien mort vers les données ouvertes : %s -> %s" % (p, d)
             if h[1] and cible.endswith("/") and cible not in ("/le-budget/", "/et-pour-moi/"):
                 assert ('id="%s"' % h[1]) in ecrits[cible], "ancre morte : %s -> %s#%s" % (p, h[0], h[1])
     print("site : %d fichiers, %d pages" % (len(ecrits), len(pages_html)))
