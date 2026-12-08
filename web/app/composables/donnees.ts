@@ -20,7 +20,7 @@ export const chargerMenages = (): Promise<any> => import('~~/.donnees/menages.js
 export const chargerSimulateur = (): Promise<any> => import('~~/.donnees/simulateur.json').then(m => m.default)
 export const chargerMoteur = (): Promise<any> => import('~~/.donnees/moteur.mjs').then(m => m.default)
 
-export interface FicheCandidat { id: string, slug: string, chemin: string, groupe: 'grille' | 'a_part' | 'retire', nom: string, parti: string }
+export interface FicheCandidat { id: string, slug: string, chemin: string, groupe: 'grille' | 'a_part' | 'retire', nom: string, parti: string, carte?: { annonce: string, deficit: string } }
 
 const nomDeFamille = (nom: string) => (nom.startsWith('Dominique') ? 'Villepin' : nom.split(' ').slice(1).join(' ')).normalize('NFD').replace(/[̀-ͯ]/g, '')
 

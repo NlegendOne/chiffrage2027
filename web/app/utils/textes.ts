@@ -108,5 +108,7 @@ export const T_MENAGES = poser({
 
 export const T_SITE = poser({
   mention: 'Outil d\'information, pas une consigne de vote.',
+  // Quand aucun montant n'est confronté à un repère (choix P1 du générateur, accueil et tête des fiches).
+  calculAuteur: ', selon le calcul de l\'auteur',
   ia: 'Réalisé avec l\'assistance d\'une IA (lecture des documents, calculs, rédaction) ; l\'auteur a fixé la méthode, tranche ce qui engage son nom et répond des chiffres et des verdicts.'
 })

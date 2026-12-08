@@ -37,7 +37,7 @@ Deux générations des mêmes entrées donnent un site identique à l'octet prè
 
 Les copies datées (`site/versions/`) ne sont pas contrôlées ici : ce sont les pages publiées à leur date, dans leur présentation d'alors.
 
-Résultat le 08/12/2026, sur l'état de `main` du 08/12/2026 (données du 07/12/2026, axe « Et le déficit ? ») : 37 693 vérifications, 0 écart (dont les 19 001 nombres du rapport, 388 nombres affichés relus par leur clé, 123 formules comparées à l'origine, 42 formules d'origine retrouvées et 124 vérifications des éléments non affichés des fiches). La grille statique passe `controle_statique.py` (0 erreur), `llms.txt` passe `controle_llms.py` (0 écart), et deux passages des étapes 7 et 8 donnent les mêmes 173 fichiers hors `versions/`. L'étape 4 (captures) n'a pas été rejouée sur ce poste, faute du module Python `playwright`.
+Résultat le 08/12/2026, sur l'état de `main` du 08/12/2026 (252ec1d, axe « Et le déficit ? ») : 37 761 vérifications, 0 écart (dont les 19 034 nombres du rapport, 388 nombres affichés relus par leur clé, 123 formules comparées à l'origine, 42 formules d'origine retrouvées, 124 vérifications des éléments non affichés des fiches et 30 des cartes des candidats). La grille statique passe `controle_statique.py` (0 erreur), `llms.txt` passe `controle_llms.py` (0 écart), et deux passages des étapes 7 et 8 donnent les mêmes 173 fichiers hors `versions/`. L'étape 4 (captures) n'a pas été rejouée sur ce poste, faute du module Python `playwright`.
 
 ## Report sur les changements du 05 au 07/12/2026
 
@@ -61,7 +61,8 @@ Reprise du diff de la refonte sur `main` du 08/12/2026, qui remplace la lettre �
 - plus aucune lettre à l'écran : graphique (légende « Moitié du chemin vers 3 % » et « Chemin entier », libellé de l'axe dans l'infobulle et le nom accessible de chaque ligne), grille, fiches, comparaison, cartes des candidats, accueil ; la pastille ne sert plus qu'à « trop peu de chiffres vérifiables » ;
 - grille de la page du budget rangée par niveau (sous 3 %, réduit, creuse ; « inchangé » seulement s'il compte un programme), chaque nom suivi de son `libelle_court`, au même corps que le nom ;
 - « En bref » d'une fiche : la forme courte de la page d'origine (`phrase` dans `grille.ts`) ; la forme complète reste dans le rapport ;
-- tuile « Ce que nous avons pu vérifier » : le solde, puis le libellé de l'axe et ses réserves ; ligne « Choix de calcul qui changent le résultat » ;
+- tuile « Ce que nous avons pu vérifier » : le solde, puis le libellé de l'axe et ses réserves, avec « selon le calcul de l'auteur » quand aucun montant n'est confronté à un repère, comme la tête de fiche du générateur ; ligne « Choix de calcul qui changent le résultat » ;
+- page des candidats : chaque carte de la grille reprend telles quelles les lignes « Ce que le programme annonce » et « Et le déficit ? » de la carte de l'accueil du générateur (`scripts/preparer.mjs`), puis « Chiffres fiables ? » ; le contrôle les cherche mot pour mot (« cartes des candidats ») ;
 - compteurs de l'accueil : programmes qui ramènent le déficit sous 3 %, qui le creusent, et ceux qui le réduisent ou le laissent inchangé quand il y en a ;
 - fiche courte d'un candidat de la grille : le tableau de résultats est masqué (`.sans-resultat`), sa phrase n'étant plus dans la fiche du site ;
 - étape 8 de la chaîne gardée : `publier.mjs` ne touche plus `site/donnees/`.

@@ -257,6 +257,18 @@ if (!existsSync(sortie)) {
     }
   })(join(web, '.v1'))
 
+  // Les cartes de l'accueil d'origine : « Ce que le programme annonce » et « Et le déficit ? » sont sur /candidats/, mot pour mot ;
+  // la mention du calcul de l'auteur est dans la tuile « Ce que nous avons pu vérifier » de la fiche si, et seulement si, la carte la porte.
+  for (const m of lit('.v1/index.html').matchAll(/<li><a href="(\/[^"]+\/)"><span class="nom">([\s\S]*?)<\/a><\/li>/g)) {
+    const donnees = [...m[2].matchAll(/<span class="donnee"><b>(.*?)<\/b>\s*([^<]*)<\/span>/g)].filter(d => serre(d[1]) !== serre('Chiffres fiables ?'))
+    for (const d of donnees) contient('cartes des candidats', html['/candidats/'] || '', d[2], m[1] + ' ' + d[1])
+    const deficit = donnees.find(d => serre(d[1]) === serre('Et le déficit ?'))
+    if (deficit) {
+      const tuile = (plat((html[m[1]] || '').replace(/<script[\s\S]*?<\/script>/g, '')).split('Ce que nous avons pu vérifier')[1] || '').split('Chiffres fiables ?')[0]
+      verifier('cartes des candidats', !!tuile && serre(deficit[2]).includes(serre(T_SITE.calculAuteur)) === serre(tuile).includes(serre(T_SITE.calculAuteur)), m[1] + ' : mention du calcul de l\'auteur')
+    }
+  }
+
   // Chaque nombre affiché porte la clé de sa donnée : il doit valoir la donnée, arrondie comme dans la page d'origine.
   const parId = Object.fromEntries(D.candidats.map(c => [c.id, c]))
   const cnt = { 'total': g.comptes.total, 'grille': g.comptes.grille, 'apart': g.comptes.apart, 'conf': g.comptes.conf, 'frag': g.comptes.frag, 'annonce_a': g.comptes.annoncentA }

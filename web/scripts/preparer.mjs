@@ -181,6 +181,21 @@ for (const [id, chemin] of Object.entries(adresses)) {
   }
   candidats.push({ id, slug, chemin, groupe })
 }
+// Cartes de l'accueil du générateur : « Ce que le programme annonce » et « Et le déficit ? » (mention du calcul de l'auteur et
+// réserves comprises) sont repris tels quels sur /candidats/.
+{
+  const accueil = page('')
+  for (const c of candidats.filter(x => x.groupe === 'grille')) {
+    const li = entre(accueil, '<li><a href="' + c.chemin + '"><span class="nom">', '</a></li>', 'carte de ' + c.slug + ' sur l\'accueil')
+    const donnees = [...li.matchAll(/<span class="donnee"><b>(.*?)<\/b>\s*([^<]*)<\/span>/g)]
+    const donnee = libelle => {
+      const d = donnees.find(x => serre(x[1]) === serre(libelle))
+      if (!d) arret('« ' + libelle + ' » absent de la carte de ' + c.slug + ' sur l\'accueil')
+      return typo(decoder(d[2]))
+    }
+    c.carte = { annonce: donnee('Ce que le programme annonce'), deficit: donnee('Et le déficit ?') }
+  }
+}
 
 // ---- jeux réduits : chaque page ne charge que ce qu'elle affiche
 function sourcesDe(objet) {

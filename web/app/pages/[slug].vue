@@ -74,7 +74,7 @@ const sections = [
             <p class="flex min-h-7 items-center gap-1.5 text-sm font-semibold text-muted">Ce que nous avons pu vérifier<InfoBulle titre="Après vérification" :texte="T_BUDGET.apresVerification" libelle="Que veut dire « après vérification » ?" /></p>
             <p class="chiffre mt-3 text-4xl text-highlighted md:max-lg:text-3xl"><N :v="cle.tient.valeur!" /></p>
             <p class="mt-3 text-base font-semibold leading-snug text-highlighted">
-              <span class="sr-only">Et le déficit ? </span><Segments :parts="[cle.tient.pastille!]" /><Terme t="Et le déficit ?" />
+              <span class="sr-only">Et le déficit ? </span><Segments :parts="[cle.tient.pastille!]" /><template v-if="!gr.il_dit_vrai?.lignes_confrontees">{{ T_SITE.calculAuteur }}</template><Terme t="Et le déficit ?" />
             </p>
             <p class="mt-2 text-sm leading-relaxed text-muted"><Segments :parts="cle.tient.suite" /></p>
           </li>
