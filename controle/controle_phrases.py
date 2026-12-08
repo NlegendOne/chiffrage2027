@@ -23,7 +23,7 @@ Ce contrôle ne remplace pas la relecture.
 
 Usage : python3 -I controle_phrases.py <rapport.md> <jeu.json> [grille_finale.json] [grille_v612.json] [admis.json]
 """
-import json, os, re, sys
+import math, json, os, re, sys
 from decimal import Decimal, ROUND_HALF_UP
 
 ici = os.path.dirname(os.path.abspath(__file__))
@@ -190,6 +190,13 @@ for c in jeu["candidats"]:
     for g in (gr.get(cid), g612.get(cid) if not gr.get(cid, {}).get("composantes") else None):
         if g:
             centieme(g, ref_p)
+    # Axe « Et le déficit ? » (08/12/2026) : la part du chemin vers 3 % d'un solde publié de la grille (solde retenu, solde avec les mesures
+    # fragiles, solde de chaque choix de calcul) est recalculée ici, avec la règle d'arrondi du registre (sans décimale, 99 au plus).
+    _ref = json.load(open(gr_p, encoding="utf-8"))["meta"]["reference_md"]
+    _g = gr.get(cid) or {}
+    for _s in [_g.get("solde_2032"), _g.get("solde_avec_fragiles")] + [x for v in _g.get("variantes", []) for x in (v.get("solde"), v.get("solde_avec_fragiles"))]:
+        if _s is not None and 0 < _s < _ref and math.floor(100 * _s / _ref + 0.5) >= 1:
+            ref_p |= set(formes(float(min(math.floor(100 * _s / _ref + 0.5), 99))))
     for genre, motif, unite in (("pourcentages", PCT, "%"), ("euros", EUR, "€")):
         ok_pe = admis.get(genre, {}).get(cid, {})
         for k, l in phrases:

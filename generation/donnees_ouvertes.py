@@ -21,7 +21,10 @@ AUTEUR = "Nicolas Langlois d'Estaintot"
 DOSSIER = "donnees"   # adresse stable : /donnees/
 SORTIES = [
     ("grille.json", "sorties/grille.json",
-     "La grille calculée : pour chaque candidat, les deux soldes, les lettres, les variantes de calcul et le détail ligne par ligne."),
+     "La grille calculée : pour chaque candidat, les deux soldes, les lettres (noms de calcul), les variantes de calcul et le détail ligne par ligne."),
+    ("axe_deficit.json", "sorties/axe_deficit.json",
+     "L'axe « Et le déficit ? » tel qu'il s'affiche : pour chaque candidat de la grille, le libellé (mot, montant, part du chemin vers 3 %), "
+     "ses phrases de réserve, et le libellé des autres soldes publiés (avec les mesures fragiles, choix de calcul)."),
     ("presidentielle2027_simulateur.json", "sorties/presidentielle2027_simulateur.json",
      "Le jeu publié, celui que les pages « Le budget » et « Et pour moi ? » embarquent : candidats, mesures, budget, ménages, textes de méthode."),
 ]

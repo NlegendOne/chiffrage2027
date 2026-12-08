@@ -14,6 +14,21 @@ from moteur import tables as TB, grille as GR, jeu as JE
 GAB = os.path.join(RACINE, "gabarits", "rapport")
 MOTS = {"A": "fiables", "B": "plutôt fiables", "C": "enjolivés", "D": "très enjolivés"}
 RIEN = "trop peu de chiffres vérifiables"
+# Axe « Et le déficit ? » (choix de l'auteur du 08/12/2026) : les libellés sont lus tels quels dans sorties/axe_deficit.json ; les lettres
+# de l'axe ne sont plus écrites dans le rapport, sauf dans la correspondance de l'annexe B et dans les lignes datées.
+AXE_DEFICIT = json.load(open(os.path.join(RACINE, "sorties", "axe_deficit.json"), encoding="utf-8"))
+AX = AXE_DEFICIT["candidats"]
+# Seuil de la méthode (§ 1) qu'une autre lecture ferait atteindre, dit en mots (registre, 08/12/2026, second lot, point 12).
+SERAIT = {"A": "ramènerait le déficit sous 3 %", "B": "ferait plus de la moitié du chemin vers 3 %",
+          "C": "ferait moins de la moitié du chemin vers 3 %", "D": "creuserait le déficit"}
+
+
+def choix_axe(cid):
+    return {x["variante"]: x for x in AX[cid]["choix"]}
+
+
+def reserves_axe(cid):
+    return "".join(" " + r["texte"] for r in AX[cid]["reserves"])
 LIB_VAR = {"totaux non détaillés crédités": "totaux non détaillés crédités", "floues et totaux non détaillés crédités": "lignes floues et totaux non détaillés crédités",
            "floues créditées au montant du candidat": "lignes floues créditées au montant du candidat"}
 COURT = {"économies et recettes non détaillées ou non créditées": "non détaillé ou non crédité", "mesures juridiquement fragiles": "juridiquement fragile",
@@ -90,16 +105,17 @@ def sans_strict(V):
     return [v for v in V if not v["variante"].lower().startswith("solde strict")]
 
 
-def variantes(ct):
+def variantes(ct, cid):
     out = []
+    ch = choix_axe(cid)
     for v in sans_strict(ct["variantes_qui_changent_la_lettre"]):
         l = v["variante"]
+        x = ch[l]
         l = LIB_VAR.get(l, l if l[1:2].isupper() else l[:1].lower() + l[1:])   # sigle : « CSG » garde sa majuscule
-        val = fmt(v["solde_md"], 2 if abs(v["solde_md"]) < 0.05 else 1, True)
         if v["lettre"] != ct["lettre"]:
-            out.append(f"{l} : {val} ({v['lettre']})")
+            out.append(f"{l} : {x['libelle_en_phrase']}")
         else:
-            out.append(f"{l} : {val} ({fmt(v['solde_avec_fragiles_md'], 1, True)} avec les fragiles, {v['lettre_avec_fragiles']})")
+            out.append(f"{l} : {x['libelle_en_phrase']} (avec les mesures fragiles : {x['avec_fragiles']['libelle_en_phrase']})")
     return " ; ".join(out) or "aucun"
 
 
@@ -110,8 +126,9 @@ def autres_lectures(c):
     vs = [v for v in ct["variantes_qui_changent_la_lettre"] if v["lettre"] != ct["lettre"] and not v["variante"].lower().startswith("solde strict")]   # le solde strict est publié sans lettre
     ls = sorted({v["lettre"] for v in vs})
     if ls:
-        out.append(("selon d'autres lectures publiées, « Ça tient ? » serait " if len(vs) > 1 else "selon une autre lecture publiée, « Ça tient ? » serait ")
-                   + (", ".join(ls[:-1]) + " ou " + ls[-1] if len(ls) > 1 else ls[0]))
+        mots = [SERAIT[x] for x in ls]
+        out.append(("selon d'autres lectures publiées, le programme " if len(vs) > 1 else "selon une autre lecture publiée, le programme ")
+                   + (", ".join(mots[:-1]) + " ou " + mots[-1] if len(mots) > 1 else mots[0]))
     # autre lecture de « Chiffres fiables ? » : hors de la phrase de tête tant qu'elle n'est structurée que pour un candidat (registre, 07/12/2026)
     return out
 
@@ -120,9 +137,7 @@ def phrase(c, gr):
     """Phrase-réponse d'une fiche. gr : le candidat dans la grille (sorties/grille.json), pour le pourcentage à l'autre bout."""
     g = c["grille"]; ct, vr = g["ca_tient"], g["il_dit_vrai"]; v = ct["solde_2032_md"]
     debut = "Après vérification" if vr["lignes_confrontees"] else "Selon le calcul de l'auteur"
-    s = debut + ", ses mesures " + (f"réduiraient le déficit de {fmt(v, 1)} Md€" if v > 0 else f"creuseraient le déficit de {fmt(v, 1).lstrip('-')} Md€") + " en 2032"
-    if ct["part_du_chemin"] is not None:
-        s += f", soit {fmt(ct['part_du_chemin'] * 100, 0)} % du chemin vers 3 %"
+    s = debut + ", le programme " + AX[c["id"]]["libelle_en_phrase"]
     if vr["rien_a_verifier"]:
         s += " ; trop peu de montants confrontés à un repère pour juger de leur fiabilité"
     else:
@@ -132,7 +147,7 @@ def phrase(c, gr):
             s += f" ({fmt(tm * 100, 1)} % à l'autre bout de nos fourchettes)"
     for a in autres_lectures(c):
         s += " ; " + a
-    return s + "."
+    return s + "." + reserves_axe(c["id"])
 
 
 def bloc_synthese(jeu):
@@ -140,8 +155,8 @@ def bloc_synthese(jeu):
     for c in tri_nom(grille_candidats(jeu)):
         g = c["grille"]
         ct, vr, tr = g["ca_tient"], g["il_dit_vrai"], g["transparence"]
-        fr = "aucune mesure fragile" if not ct["mesures_fragiles"] else f"{ct['lettre_avec_fragiles']} ({fmt(ct['solde_avec_fragiles_md'], 1, True)})"
-        out.append(f"| {c['nom']} | {fmt(ct['solde_2032_md'], 1, True)} Md€ ({fmt(ct['solde_2032_points'], 2, True)} pt) | {ct['lettre']} | {fr} | {vrai_synth(vr)} | {tr['oui']}/{tr['sur']} | {variantes(ct)} |")
+        fr = "aucune mesure fragile" if not ct["mesures_fragiles"] else AX[c["id"]]["avec_fragiles"]["libelle"]
+        out.append(f"| {c['nom']} | {fmt(ct['solde_2032_md'], 1, True)} Md€ ({fmt(ct['solde_2032_points'], 2, True)} pt) | {AX[c['id']]['mot']} | {fr} | {vrai_synth(vr)} | {tr['oui']}/{tr['sur']} | {variantes(ct, c['id'])} |")
     return out
 
 
@@ -166,12 +181,12 @@ def bloc_fiche(c, quoi, gr):
         an = ct["annonce"]
         ann = (f"| Ce que le programme annonce | {fmt(an['solde_md'], 1, True)} Md€ en 2032 (total des {an['annonces_chiffrees']} annonces chiffrées du candidat, calcul de l'auteur) |"
                if an.get("solde_md") is not None else "| Ce que le programme annonce | Trop peu d'annonces chiffrées pour un total |")
-        return [ann, f"| Ça tient ? | **{ct['lettre']}** : {fmt(ct['solde_2032_md'], 1, True)} Md€ en 2032 ({pts} point{'s' if abs(ct['solde_2032_points']) >= 2 else ''} de PIB){pc} |"]
+        return [ann, f"| Et le déficit ? | **{AX[c['id']]['libelle']}** : {fmt(ct['solde_2032_md'], 1, True)} Md€ en 2032 ({pts} point{'s' if abs(ct['solde_2032_points']) >= 2 else ''} de PIB).{reserves_axe(c['id'])} |"]
     if quoi == "fragiles":
-        strict = (f"| Solde strict | {fmt(ct['solde_strict_md'], 1, True)} Md€ : sans les {fmt(ct['credite_au_seul_chiffre_md'], 1)} Md€ d'économies et de recettes créditées au seul chiffre du candidat (sans lettre) |"
+        strict = (f"| Solde strict | {fmt(ct['solde_strict_md'], 1, True)} Md€ : sans les {fmt(ct['credite_au_seul_chiffre_md'], 1)} Md€ d'économies et de recettes créditées au seul chiffre du candidat |"
                   if ct.get("credite_au_seul_chiffre_md") else "| Solde strict | Identique : aucune économie ni recette créditée au seul chiffre du candidat |")
         return ["| Avec les mesures juridiquement fragiles | Aucune mesure fragile |" if not ct["mesures_fragiles"] else
-                f"| Avec les mesures juridiquement fragiles | **{ct['lettre_avec_fragiles']}** : {fmt(ct['solde_avec_fragiles_md'], 1, True)} Md€ |", strict]
+                f"| Avec les mesures juridiquement fragiles | **{AX[c['id']]['avec_fragiles']['libelle']}** : {fmt(ct['solde_avec_fragiles_md'], 1, True)} Md€ |", strict]
     if quoi == "fiables":
         if vr["rien_a_verifier"]:
             n = vr["lignes_confrontees"]
@@ -186,12 +201,12 @@ def bloc_fiche(c, quoi, gr):
 def bloc_deux_soldes_essentiel(jeu):
     G = tri_deux_soldes(grille_candidats(jeu))
     chemin = jeu["meta"]["grille"]["ca_tient"]["chemin_md"]
-    rows = ["| Candidat | Ce que le programme annonce (Md€, 2032) | Ce que nous avons pu vérifier (Md€, 2032, lettre) | Écart | Premier poste de l'écart |", "| --- | --- | --- | --- | --- |"]
+    rows = ["| Candidat | Ce que le programme annonce (Md€, 2032) | Ce que nous avons pu vérifier (Md€, 2032) | Écart | Premier poste de l'écart |", "| --- | --- | --- | --- | --- |"]
     for c in G:
         ct = c["grille"]["ca_tient"]
         an = ct["annonce"]
         gros = max(an["postes"] or [{"poste": "", "montant_md": 0}], key=lambda x: abs(x["montant_md"]))
-        rows.append(f"| {c['nom']} | {f1(an['solde_md']) if an['solde_md'] is not None else 'trop peu d' + chr(39) + 'annonces chiffrées'} | {f1(ct['solde_2032_md'])} ({ct['lettre']}) | "
+        rows.append(f"| {c['nom']} | {f1(an['solde_md']) if an['solde_md'] is not None else 'trop peu d' + chr(39) + 'annonces chiffrées'} | {f1(ct['solde_2032_md'])} | "
                     f"{f1(an['ecart_md']) if an['ecart_md'] is not None else 'sans objet'} | {COURT.get(gros['poste'], '') + (' ' + f1(gros['montant_md']) if gros['poste'] else '')} |")
     na = sum(1 for c in G if (c["grille"]["ca_tient"]["annonce"]["solde_md"] or -1e9) >= chemin)
     rows += ["", f"Sur leurs propres chiffres, {na} programme{'s' if na > 1 else ''} ramèneraient le déficit sous 3 % en 2032 (calcul de l'auteur : total des annonces chiffrées "
@@ -298,14 +313,15 @@ def blocs_annexe_a(c, g):
             s6.append(f"| {lib(k['libelle'])} | {md(k['montant_candidat'], False)} Md€ | {regle_appliquee(k)} | {cell(txt(k))} |")
     V = sans_strict(ct["variantes_qui_changent_la_lettre"])
     if V:
-        s6 += ["", "Choix de calcul qui changeraient la lettre :", ""]
+        s6 += ["", "Choix de calcul qui déplaceraient le résultat :", ""]
+        ch = choix_axe(c["id"])
         for v in V:
             t = v["variante"]
             t = t[:1].upper() + t[1:]
             if v["lettre"] != ct["lettre"]:
-                s6.append(f"- {t} : {fmt(v['solde_md'], 1, True)} Md€ ({v['lettre']}).")
+                s6.append(f"- {t} : {ch[v['variante']]['libelle_en_phrase']}.")
             else:
-                s6.append(f"- {t} : {fmt(v['solde_md'], 1, True)} Md€ ({fmt(v['solde_avec_fragiles_md'], 1, True)} avec les fragiles, {v['lettre_avec_fragiles']}).")
+                s6.append(f"- {t} : {ch[v['variante']]['libelle_en_phrase']} ; avec les mesures fragiles, {ch[v['variante']]['avec_fragiles']['libelle_en_phrase']}.")
     rem = c["grille"].get("remarques") or []
     if rem:
         s6 += ["", "Remarques de calcul :", ""] + [f"- {cell(r)}" for r in rem]
@@ -331,7 +347,7 @@ def bloc_grand_public(jeu, G):
         g = c["grille"]
         ct, vr = g["ca_tient"], g["il_dit_vrai"]
         an = ct["annonce"]
-        out.append(f"| {c['nom']} | {(f1(an['solde_md']) + ' Md€') if an['solde_md'] is not None else 'trop peu d' + chr(39) + 'annonces chiffrées'} | {ct['lettre']} | "
+        out.append(f"| {c['nom']} | {(f1(an['solde_md']) + ' Md€') if an['solde_md'] is not None else 'trop peu d' + chr(39) + 'annonces chiffrées'} | {AX[c['id']]['libelle']} | "
                    f"{RIEN if vr['rien_a_verifier'] else MOTS[vr['lettre']]} | {phrase(c, G.get(c['id']) or {})} |")
     return out
 
@@ -365,14 +381,14 @@ def ramene(n):
 
 def bloc_essentiel(jeu):
     G, L, na, nd, _ = comptes(jeu)
-    nb, nc, ndf = len(L["B"]), len(L["C"]), len(L["D"])
-    moitie = ("un seul fait" if nb == 1 else ("aucun ne fait" if nb == 0 else f"{lettres(nb)} font")) + " plus de la moitié du chemin"
-    moins = f", {lettres(nc)} en fai{'t' if nc == 1 else 'sont'} moins de la moitié" if nc else ""
-    creuse = ("un seul creuse" if ndf == 1 else f"{lettres(ndf)} creusent") + " le déficit"
+    n = {k: sum(1 for c in G if AX[c["id"]]["niveau"] == k) for k in ("sous 3 %", "réduit", "inchangé", "creuse")}
+    reduit = "un seul le réduit" if n["réduit"] == 1 else ("aucun ne le réduit" if n["réduit"] == 0 else f"{lettres(n['réduit'])} le réduisent")
+    inch = "" if not n["inchangé"] else (", un le laisse inchangé" if n["inchangé"] == 1 else f", {lettres(n['inchangé'])} le laissent inchangé")
+    creuse = "un seul le creuse" if n["creuse"] == 1 else ("aucun ne le creuse" if n["creuse"] == 0 else f"{lettres(n['creuse'])} le creusent")
     return [f"Sur leurs propres chiffres, {lettres(na)} programme{'s' if na > 1 else ''} ramènerai{'en' if na > 1 else ''}t le déficit sous 3 % du PIB en 2032. "
-            f"Après vérification mesure par mesure, {ramene(len(L['A']))} : {moitie}{moins} et {creuse} (calcul de l'auteur). "
+            f"Après vérification mesure par mesure, {ramene(n['sous 3 %'])} : {reduit}{inch} et {creuse} (calcul de l'auteur). "
             f"Chez {lettres(nd)} des {lettres(len(G))} programmes comparables, la plus grosse part de l'écart vient d'économies et de recettes annoncées sans le détail "
-            "qui permettrait de les vérifier. La lettre « Ça tient ? » décrit ce qui est documenté à ce jour, pas l'effet certain d'un programme : un candidat qui publie "
+            "qui permettrait de les vérifier. Le résultat « Et le déficit ? » décrit ce qui est documenté à ce jour, pas l'effet certain d'un programme : un candidat qui publie "
             "le détail de ses économies voit son solde vérifié évoluer."]
 
 
@@ -578,7 +594,7 @@ def bloc_incoherences(jeu, tables):
            "Ne sont pas retenus : un écart de 3 % ou moins, une annonce explicitement remplacée par une plus récente, une variante de "
            "formulation, une omission dans une synthèse, un chiffre donné comme approximation du détail qui l'accompagne, un point sans portée budgétaire.", "",
            "À lire avec prudence : un candidat qui publie beaucoup de documents chiffrés se contredit plus souvent qu'un candidat qui en "
-           "publie peu. Le nombre de cas ne mesure pas la qualité d'un programme. Ces cas ne changent ni les soldes ni les lettres : ils "
+           "publie peu. Le nombre de cas ne mesure pas la qualité d'un programme. Ces cas ne changent ni les soldes ni les résultats de la grille : ils "
            "décrivent les documents.", ""]
     for c in tri_nom(grille_candidats(jeu)):
         out += ["### " + c["nom"], ""]

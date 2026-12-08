@@ -27,33 +27,32 @@ Ce que coûtent les programmes des candidats, ce qui en est vérifiable, et ce q
 
 État au 7 décembre 2026. Pages interactives : [Le budget](https://chiffrage2027.fr/le-budget/) · [Et pour moi ?](https://chiffrage2027.fr/et-pour-moi/).
 
-Sur leurs propres chiffres, quatre programmes ramèneraient le déficit sous 3 % du PIB en 2032. Après vérification mesure par mesure, aucun ne le ramène : un seul fait plus de la moitié du chemin et neuf creusent le déficit (calcul de l'auteur). Chez six des dix programmes comparables, la plus grosse part de l'écart vient d'économies et de recettes annoncées sans le détail qui permettrait de les vérifier. La lettre « Ça tient ? » décrit ce qui est documenté à ce jour, pas l'effet certain d'un programme : un candidat qui publie le détail de ses économies voit son solde vérifié évoluer.
+Sur leurs propres chiffres, quatre programmes ramèneraient le déficit sous 3 % du PIB en 2032. Après vérification mesure par mesure, aucun ne le ramène : un seul le réduit et neuf le creusent (calcul de l'auteur). Chez six des dix programmes comparables, la plus grosse part de l'écart vient d'économies et de recettes annoncées sans le détail qui permettrait de les vérifier. Le résultat « Et le déficit ? » décrit ce qui est documenté à ce jour, pas l'effet certain d'un programme : un candidat qui publie le détail de ses économies voit son solde vérifié évoluer.
 
 ### La grille
 
-| Ça tient ? (lignes) / Chiffres fiables ? (colonnes) | Fiables | Plutôt fiables | Enjolivés | Très enjolivés | Trop peu de chiffres vérifiables |
+| Et le déficit ? (lignes) / Chiffres fiables ? (colonnes) | Fiables | Plutôt fiables | Enjolivés | Très enjolivés | Trop peu de chiffres vérifiables |
 | --- | --- | --- | --- | --- | --- |
-| **A** |  |  |  |  |  |
-| **B** |  |  | Retailleau |  |  |
-| **C** |  |  |  |  |  |
-| **D** |  | Le Pen, Tondelier | Attal, Lisnard, Mélenchon, Zemmour |  | Glucksmann, Philippe, Villepin |
+| **Ramène le déficit sous 3 %** |  |  |  |  |  |
+| **Réduit le déficit** |  |  | Retailleau |  |  |
+| **Creuse le déficit** |  | Le Pen, Tondelier | Attal, Lisnard, Mélenchon, Zemmour |  | Glucksmann, Philippe, Villepin |
 
-Dans chaque case, les noms sont rangés par ordre alphabétique. Ligne A vide : aucun programme ne fait tout le chemin vers 3 %. Ligne C vide ; avec les mesures juridiquement fragiles, Éric Zemmour y passerait (+3,6 Md€).
+Dans chaque case, les noms sont rangés par ordre alphabétique. Première ligne vide : aucun programme ne ramène le déficit sous 3 %. Avec les mesures juridiquement fragiles, le programme d'Éric Zemmour réduirait le déficit (+3,6 Md€).
 
 ### Ce que les programmes annoncent, ce que nous avons pu vérifier
 
-| Candidat | Ce que le programme annonce (Md€, 2032) | Ce que nous avons pu vérifier (Md€, 2032, lettre) | Écart | Premier poste de l'écart |
+| Candidat | Ce que le programme annonce (Md€, 2032) | Ce que nous avons pu vérifier (Md€, 2032) | Écart | Premier poste de l'écart |
 | --- | --- | --- | --- | --- |
-| Gabriel Attal | +23,3 | -60,9 (D) | +84,3 | non détaillé ou non crédité +53,8 |
-| Raphaël Glucksmann | -46,0 | -89,8 (D) | +43,8 | non chiffré par le candidat +43,8 |
-| Marine Le Pen | +105,3 | -83,8 (D) | +189,1 | non détaillé ou non crédité +148,7 |
-| David Lisnard | +9,8 | -245,6 (D) | +255,4 | non détaillé ou non crédité +192,0 |
-| Jean-Luc Mélenchon | +19,9 | -195,9 (D) | +215,7 | non chiffré par le candidat +119,9 |
-| Édouard Philippe | +148,0 | -25,9 (D) | +173,9 | non détaillé ou non crédité +170,0 |
-| Bruno Retailleau | +141,5 | +41,3 (B) | +100,2 | non détaillé ou non crédité +65,1 |
-| Marine Tondelier | -24,2 | -38,9 (D) | +14,7 | non chiffré par le candidat +12,1 |
-| Dominique de Villepin | +9,3 | -12,6 (D) | +21,9 | non chiffré par le candidat +21,9 |
-| Éric Zemmour | +140,0 | -17,0 (D) | +157,0 | non détaillé ou non crédité +122,8 |
+| Gabriel Attal | +23,3 | -60,9 | +84,3 | non détaillé ou non crédité +53,8 |
+| Raphaël Glucksmann | -46,0 | -89,8 | +43,8 | non chiffré par le candidat +43,8 |
+| Marine Le Pen | +105,3 | -83,8 | +189,1 | non détaillé ou non crédité +148,7 |
+| David Lisnard | +9,8 | -245,6 | +255,4 | non détaillé ou non crédité +192,0 |
+| Jean-Luc Mélenchon | +19,9 | -195,9 | +215,7 | non chiffré par le candidat +119,9 |
+| Édouard Philippe | +148,0 | -25,9 | +173,9 | non détaillé ou non crédité +170,0 |
+| Bruno Retailleau | +141,5 | +41,3 | +100,2 | non détaillé ou non crédité +65,1 |
+| Marine Tondelier | -24,2 | -38,9 | +14,7 | non chiffré par le candidat +12,1 |
+| Dominique de Villepin | +9,3 | -12,6 | +21,9 | non chiffré par le candidat +21,9 |
+| Éric Zemmour | +140,0 | -17,0 | +157,0 | non détaillé ou non crédité +122,8 |
 
 Sur leurs propres chiffres, 4 programmes ramèneraient le déficit sous 3 % en 2032 (calcul de l'auteur : total des annonces chiffrées de chaque candidat, au niveau de 2032, sans correction par un repère). Le détail de l'écart, poste par poste, est en annexe A.
 
@@ -63,8 +62,8 @@ Hors de la grille, sur la liste à part (signe du solde non établi) : Cazeneuve
 
 1. **Un seul programme réduit le déficit de plus de la moitié du chemin vers 3 %, grâce à des économies comptées à son seul chiffre.** Bruno Retailleau fait 57 % du chemin vers 3 % (+41,3 Md€ en 2032). C'est aussi le seul plan qui remplit les sept critères de transparence. Mais 67,3 Md€ de ses économies sont précises sans être vérifiables : ni repère, ni chiffrage d'un tiers, ni calcul possible de notre côté. Sans elles, son solde tombe à -26,0 Md€ (message 3).
 2. **Neuf programmes creusent le déficit**, de -12,6 Md€ (Villepin) à -245,6 Md€ (Lisnard). Deux raisons dominent. Des coûts annoncés sans financement sont comptés en entier. Des économies annoncées sans les mesures qui les portent ne sont pas créditées. Exemples : 168 des 200 Md€ de David Lisnard ; douze des dix-sept lignes d'économies de Gabriel Attal ; les 50 Md€ d'aides aux entreprises d'Édouard Philippe ; 108,1 des 280 Md€ annoncés par Éric Zemmour à Toulon.
-3. **À côté du solde, un « solde strict » dit ce qui repose sur la parole du candidat.** Le solde crédite une économie précise au chiffre du candidat, même quand personne ne peut la vérifier. Le solde strict la retire. Il s'écarte du solde chez cinq candidats : Gabriel Attal (de -60,9 à -70,9 Md€), Jean-Luc Mélenchon (de -195,9 à -222,9 Md€), Marine Le Pen (de -83,8 à -111,1 Md€), Bruno Retailleau (de +41,3 à -26,0 Md€) et Éric Zemmour (de -17,0 à -56,5 Md€). Il ne porte pas de lettre : il dépend en partie des calculs que nous avons pu faire, et il reviendra dans la grille quand les programmes seront plus précis (annexe C).
-4. **La grille mesure ce qui est écrit, pas ce qui est promis.** En créditant les totaux non détaillés et les lignes floues, Édouard Philippe, Bruno Retailleau et Éric Zemmour passeraient en A, Marine Le Pen en B, Gabriel Attal resterait en D, ou passerait en B si les trois étages de son tableau étaient lus comme des niveaux annuels. Ces lettres supposent que des économies sans contenu publié seront trouvées. Dominique de Villepin passerait de D à C si son budget de décarbonation se lisait comme un niveau annuel et non comme une hausse répétée chaque année. La taxe Zucman, juridiquement fragile, ne change plus aucune lettre.
+3. **À côté du solde, un « solde strict » dit ce qui repose sur la parole du candidat.** Le solde crédite une économie précise au chiffre du candidat, même quand personne ne peut la vérifier. Le solde strict la retire. Il s'écarte du solde chez cinq candidats : Gabriel Attal (de -60,9 à -70,9 Md€), Jean-Luc Mélenchon (de -195,9 à -222,9 Md€), Marine Le Pen (de -83,8 à -111,1 Md€), Bruno Retailleau (de +41,3 à -26,0 Md€) et Éric Zemmour (de -17,0 à -56,5 Md€). Il n'entre pas dans la grille : il dépend en partie des calculs que nous avons pu faire, et il y reviendra quand les programmes seront plus précis (annexe C).
+4. **La grille mesure ce qui est écrit, pas ce qui est promis.** En créditant les totaux non détaillés et les lignes floues, les programmes d'Édouard Philippe, de Bruno Retailleau et d'Éric Zemmour ramèneraient le déficit sous 3 %, et celui de Marine Le Pen ferait plus de la moitié du chemin. Celui de Gabriel Attal creuserait encore le déficit ; il ferait plus de la moitié du chemin si les trois étages de son tableau étaient lus comme des niveaux annuels. Ces résultats supposent que des économies sans contenu publié seront trouvées. Le programme de Dominique de Villepin cesserait de creuser le déficit si son budget de décarbonation se lisait comme un niveau annuel et non comme une hausse répétée chaque année. La taxe Zucman, juridiquement fragile, ne fait plus franchir aucun seuil.
 5. **« Chiffres fiables ? » tient parfois à une ligne, et à la façon de la lire.** Gabriel Attal chiffre la suppression de la CSG sur les salaires à « environ 40 Mds€ ». Si elle vaut pour tous les salariés jusqu'à 3 000 € bruts, lecture retenue, elle coûte 65,8 Md€ (calcul de l'auteur sur les recettes de 2024) et ses chiffres sont « enjolivés » (49,7 % des montants confrontés, juste sous le seuil de « très enjolivés ») ; si elle ne vaut que pour les salaires inférieurs à 3 000 € bruts, autre lecture de son texte, elle coûte 30,7 Md€ et ses chiffres seraient « fiables ». Ailleurs, « Chiffres fiables ? » reste sensible aux fourchettes : les chiffres de Marine Le Pen sont « plutôt fiables » au bas des nôtres (19,9 %) et « très enjolivés » à l'autre bout (55,5 %) ; ceux de Jean-Luc Mélenchon, « enjolivés » au bas (49,9 %), juste sous le seuil, deviennent « très enjolivés » au milieu (65 %) et avec chacun des deux choix de calcul publiés dans sa fiche ; ceux de Marine Tondelier, « plutôt fiables » au bas (18,7 %), sont « enjolivés » au milieu (26 %) et à l'autre bout (34 %) ; ceux de Bruno Retailleau restent « enjolivés » d'un bout à l'autre (33,5 à 47,8 %) ; ceux d'Éric Zemmour (25,1 %) et de David Lisnard (26,2 %) sont juste au-dessus du seuil d'« enjolivés ». Trois programmes comptent moins de trois montants confrontés : « trop peu de chiffres vérifiables » signale un programme peu chiffré, pas un programme exact.
 6. **Pour les ménages, un gain affiché n'arrive jamais entier.** Au SMIC, un salaire porté à 1 700 € net (Mélenchon) rapporte +1 134 € par an et non +2 377 € (calcul de l'auteur, sur le SMIC du 1er décembre 2026). La prime d'activité baisse et l'impôt apparaît. Et un programme qui creuse le déficit se paiera plus tard, par l'impôt, des économies ou la dette.
 
@@ -72,8 +71,8 @@ Par sujet (retraites, impôts, effectifs publics, Europe) : [ce que les programm
 
 ### Comment lire
 
-- **Ça tient ?** Le solde 2032 vérifié, sans les mesures juridiquement fragiles, est comparé au chemin vers 3 % de déficit (72,5 Md€). A : tout le chemin ; B : plus de la moitié ; C : moins de la moitié ; D : le déficit se creuse.
-- **Solde strict.** Le même solde, sans les économies et les recettes créditées au seul chiffre du candidat. Publié à côté, sans lettre.
+- **Et le déficit ?** Le solde 2032 vérifié, sans les mesures juridiquement fragiles, dit si le programme creuse le déficit ou le réduit, et de combien. Quand il le réduit, on dit quelle part il fait du chemin vers 3 % de déficit (72,5 Md€). On additionne ce que les mesures du programme coûtent et rapportent en 2032. Ce n'est pas une prévision du déficit de 2032.
+- **Solde strict.** Le même solde, sans les économies et les recettes créditées au seul chiffre du candidat. Publié à côté, hors de la grille.
 - **Chiffres fiables ?** C'est la part des montants confrontés à un repère public qui enjolive le programme, au bas de nos fourchettes. Fiables : moins de 10 % ; plutôt fiables : de 10 à 25 % ; enjolivés : de 25 à 50 % ; très enjolivés : plus de 50 %. Moins de trois montants confrontés : « trop peu de chiffres vérifiables ».
 - **D'où vient chaque chiffre.** « Le candidat » : ce qu'il annonce. « Repère » : donnée officielle, chiffrage d'un tiers ou d'un promoteur, toujours avec son année. « Calcul de l'auteur » : chiffre calculé par nous.
 - **Trois limites qui changent la lecture.** Aucune évaluation indépendante d'ensemble n'existe : l'Institut Montaigne annonce la sienne pour le premier trimestre 2027. Notre vérification donne des ordres de grandeur, pas un solde exact. Les programmes sont inachevés : la plupart des chiffres changeront d'ici mars 2027.
@@ -86,7 +85,7 @@ La grille juge le chiffrage, pas les mesures ni les candidats. Aucune recommanda
 
 **Les intérêts.** Ce site est un travail personnel et citoyen. Il n'a ni financement ni commanditaire, tout y est gratuit et l'auteur n'a rien à y vendre. L'auteur n'a aucun engagement politique : ni adhésion, ni mandat, ni don, ni travail pour un parti ou un candidat. Son activité professionnelle n'a aucun lien avec un candidat, un parti ou un acteur intéressé au résultat.
 
-**L'assistance.** Le travail a été fait avec un assistant d'intelligence artificielle, Claude (Anthropic) : lecture des programmes et des sources, calculs, écriture des scripts qui construisent les pages et contrôlent leurs chiffres. L'auteur a fixé la méthode avant le calcul des résultats (annexe B) ; ses changements sont datés et décidés par lui. Depuis le 5 décembre 2026, l'assistant tranche lui-même les cas courants (choix d'un repère ou d'une source, bout d'une fourchette, correction d'une erreur) par une règle écrite ou un précédent. Un cas sans précédent qui peut changer une lettre est tranché avec l'avis d'une seconde session sans contexte, et renvoyé à l'auteur en cas de désaccord. La méthode, le choix des candidats et tout ce qui engage l'auteur restent ses décisions. Chaque décision est écrite, datée, avant le calcul de son effet.
+**L'assistance.** Le travail a été fait avec un assistant d'intelligence artificielle, Claude (Anthropic) : lecture des programmes et des sources, calculs, écriture des scripts qui construisent les pages et contrôlent leurs chiffres. L'auteur a fixé la méthode avant le calcul des résultats (annexe B) ; ses changements sont datés et décidés par lui. Depuis le 5 décembre 2026, l'assistant tranche lui-même les cas courants (choix d'un repère ou d'une source, bout d'une fourchette, correction d'une erreur) par une règle écrite ou un précédent. Un cas sans précédent qui peut déplacer un résultat de la grille est tranché avec l'avis d'une seconde session sans contexte, et renvoyé à l'auteur en cas de désaccord. La méthode, le choix des candidats et tout ce qui engage l'auteur restent ses décisions. Chaque décision est écrite, datée, avant le calcul de son effet.
 
 **Les contrôles.** Chaque solde a été recalculé une seconde fois, sans voir le premier calcul, par une autre session de l'assistant, et les écarts rapprochés un par un. Les verdicts et les chiffrages de l'auteur ont été relus de la même façon. Chaque nombre des pages est comparé automatiquement au jeu de données, et les résultats du rapport sont recalculés à partir de lui.
 
@@ -98,20 +97,20 @@ Les termes propres à ce rapport. Les pages interactives emploient les mêmes mo
 
 | Terme | Définition |
 | --- | --- |
-| Ça tient ? | Le solde des mesures du programme en 2032, après vérification, comparé au chemin à faire pour revenir à 3 % de déficit. A : tout le chemin ; B : plus de la moitié ; C : moins de la moitié ; D : le déficit se creuse. Les mesures juridiquement fragiles sont exclues de la lettre ; la lettre obtenue avec elles est donnée à côté. Parti pris assumé : l'engagement européen de revenir sous 3 %, mesuré en fin de mandat pour tous. |
+| Et le déficit ? | Le solde des mesures du programme en 2032, après vérification : le programme creuse le déficit, le réduit, ou le ramène sous 3 %. Quand il le réduit sans le ramener sous 3 %, on dit quelle part il fait du chemin à parcourir pour y revenir. On additionne ce que les mesures du programme coûtent et rapportent en 2032. Ce n'est pas une prévision du déficit de 2032. Les mesures juridiquement fragiles sont exclues du solde ; le résultat obtenu avec elles est donné à côté. Parti pris assumé : l'engagement européen de revenir sous 3 %, mesuré en fin de mandat pour tous. Dans la méthode et le jeu de données, cet axe s'appelle « Ça tient » et se note de A à D (correspondance en annexe B). |
 | Chiffres fiables ? | La part des montants vérifiés qui enjolive le programme (coût sous-estimé, économie ou recette surestimée). Les écarts sont pris au bas de nos fourchettes et rapportés aux montants confrontés à un repère public. Fiables : moins de 10 % ; plutôt fiables : de 10 à 25 % ; enjolivés : de 25 à 50 % ; très enjolivés : plus de 50 %. Moins de trois montants confrontés : « trop peu de chiffres vérifiables ». |
 | confronté | Se dit d'un montant annoncé qu'on a pu comparer à un repère public. |
 | repère | Le chiffre de comparaison, avec son origine et son année. Origines possibles : donnée officielle, chiffrage d'un tiers, chiffrage d'un promoteur, calcul de l'auteur. |
 | promoteur | Origine d'un repère : chiffre publié par le concepteur ou un défenseur de la mesure (par exemple G. Zucman pour sa taxe, ou un gouvernement pour sa propre réforme). Il peut rendre nul l'écart qu'il défend ; c'est pourquoi l'origine de chaque repère est affichée. |
 | non vérifiable | Verdict d'une ligne pour laquelle aucun repère public n'existe : le montant ne compte pas parmi les montants confrontés. Dans le solde, la ligne est créditée si elle est précise, non créditée si elle est floue ou si son mécanisme est douteux (annexe C, limite 6). |
 | enveloppe | Verdict d'une ligne dont le montant est choisi par le candidat, sans ventilation ni repère portant sur la même mesure. Elle ne compte pas parmi les montants confrontés. Pour le niveau de 2032, une enveloppe pluriannuelle est divisée par sa durée. |
-| fragile | Mesure juridiquement fragile : obstacle constitutionnel, conventionnel ou européen documenté. La mesure sort du calcul de la lettre « Ça tient ? » ; la lettre obtenue avec elle est donnée à côté. La taxe Zucman et la condition de cinq ans de résidence avant les prestations sont fragiles chez tous les candidats qui les proposent. Le montant d'une mesure fragile reste vérifié pour « Chiffres fiables ? » quand il existe un repère de la même mesure. « Juridiquement fragile » n'est le verdict d'une ligne que faute d'un tel repère : son montant n'est alors pas confronté (annexe C, limite 13). |
+| fragile | Mesure juridiquement fragile : obstacle constitutionnel, conventionnel ou européen documenté. La mesure sort du calcul du solde ; le résultat obtenu avec elle est donné à côté. La taxe Zucman et la condition de cinq ans de résidence avant les prestations sont fragiles chez tous les candidats qui les proposent. Le montant d'une mesure fragile reste vérifié pour « Chiffres fiables ? » quand il existe un repère de la même mesure. « Juridiquement fragile » n'est le verdict d'une ligne que faute d'un tel repère : son montant n'est alors pas confronté (annexe C, limite 13). |
 | autre bout | Quand nos repères forment une fourchette, nous retenons la valeur la plus favorable au candidat. L'autre bout est la valeur la moins favorable, toujours publiée. Notre incertitude profite au candidat ; son imprécision ne le protège pas. De deux chiffres du candidat pour une même mesure, le moins favorable est retenu. |
 | calcul de l'auteur | Chiffre calculé par nous, et non repris d'un candidat ou d'un tiers. Les mesures aux paramètres précis que le candidat ne chiffre pas sont chiffrées ainsi, avec la formule et les sources dans la fiche. |
 | trop peu de chiffres vérifiables | Moins de trois montants confrontés. Signale un programme peu chiffré, pas un programme exact. |
 | liste à part | Moins de trois mesures chiffrées ou chiffrables : le signe du solde n'est pas établi et le programme n'entre pas dans la grille. Une mesure compte si son effet est chiffré par le candidat, par un tiers ou par l'auteur sur des paramètres publiés. Une recette reversée et un total sans les mesures qui le composent ne comptent pas. |
-| solde strict | Le solde 2032, sans les économies et les recettes créditées au seul chiffre du candidat : celles qu'aucun repère, aucun chiffrage d'un tiers et aucun calcul de l'auteur sur une donnée officielle ne permet de vérifier. Publié à côté du solde, sans lettre. L'écart entre les deux dit ce qui repose sur la parole du candidat. |
-| ligne floue | Ligne sans levier, liste ni paramètre identifiés, à l'inverse d'une ligne précise. Elle n'est pas créditée ; la lettre obtenue en la créditant au montant du candidat est donnée. Même traitement pour un total annoncé sans les mesures qui le composent (total non détaillé). |
+| solde strict | Le solde 2032, sans les économies et les recettes créditées au seul chiffre du candidat : celles qu'aucun repère, aucun chiffrage d'un tiers et aucun calcul de l'auteur sur une donnée officielle ne permet de vérifier. Publié à côté du solde, hors de la grille. L'écart entre les deux dit ce qui repose sur la parole du candidat. |
+| ligne floue | Ligne sans levier, liste ni paramètre identifiés, à l'inverse d'une ligne précise. Elle n'est pas créditée ; le résultat obtenu en la créditant au montant du candidat est donné. Même traitement pour un total annoncé sans les mesures qui le composent (total non détaillé). |
 | chemin vers 3 % | L'écart entre le déficit de 2026 (5,4 % du PIB) et 3 % en 2032 : 2,4 points de PIB, soit 72,5 Md€. Un point de PIB 2026 vaut 30,2 Md€ ; la moitié du chemin vaut 36,2 Md€. |
 
 ## Fiches candidats
@@ -122,14 +121,14 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 *Candidat de Renaissance, déclaré le 22 mai 2026. Programme analysé : la brochure « Un temps d'avance » du 2 décembre 2026 (S355), lue le 05/12/2026, et les 173 pages de mesures du site (avril à octobre 2026, S215), inchangées depuis leur lecture du 28/11/2026.*
 
-**En une phrase.** Après vérification, ses mesures creuseraient le déficit de 60,9 Md€ en 2032 ; les montants vérifiés sont enjolivés de 49,7 % (57,7 % à l'autre bout de nos fourchettes) ; selon une autre lecture publiée, « Ça tient ? » serait B.
+**En une phrase.** Après vérification, le programme creuse le déficit de 60,9 Md€ ; les montants vérifiés sont enjolivés de 49,7 % (57,7 % à l'autre bout de nos fourchettes) ; selon une autre lecture publiée, le programme ferait plus de la moitié du chemin vers 3 %.
 
 | Repère | Résultat (calcul de l'auteur) |
 | --- | --- |
 | Ce que le programme annonce | +23,3 Md€ en 2032 (total des 9 annonces chiffrées du candidat, calcul de l'auteur) |
-| Ça tient ? | **D** : -60,9 Md€ en 2032 (-2,0 points de PIB) |
+| Et le déficit ? | **Creuse le déficit de 60,9 Md€** : -60,9 Md€ en 2032 (-2,0 points de PIB). |
 | Avec les mesures juridiquement fragiles | Aucune mesure fragile |
-| Solde strict | -70,9 Md€ : sans les 10,0 Md€ d'économies et de recettes créditées au seul chiffre du candidat (sans lettre) |
+| Solde strict | -70,9 Md€ : sans les 10,0 Md€ d'économies et de recettes créditées au seul chiffre du candidat |
 | Chiffres fiables ? | **Enjolivés** : 49,7 % (26,73 Md€ d'écarts sur 53,8 Md€ confrontés, 4 montants) |
 | Transparence | 5 critères sur 7 |
 
@@ -142,7 +141,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 - Assurance chômage : 5 Md€ dans le texte de la brochure ; dans son tableau, 1 Md€ au budget 2028 puis 12 Md€ cumulés sur 2029-2032, soit 4 Md€ par an. Le plus bas de ses deux chiffres est compté au solde (4), le plus éloigné du repère est confronté (5) : 4 à 5,4 Md€ par an, chiffrage d'un tiers (Unédic, 2024) ; 3,6 Md€, chiffrage d'un promoteur (son gouvernement, 2024). Écart de 0 à 1,4 Md€.
 - Année blanche sur les prestations sociales : 8 Md€ dans son tableau (« 5 à 10 Mds€ » dans le texte, fourchette qui contient ce chiffre) ; 7,1 Md€ pour toute l'année blanche 2026 selon le gouvernement (2025), périmètre plus large. Surestimé de 0,9 Md€ ; 7,1 Md€ sont comptés.
 
-**Ce que nous en tirons (calcul de l'auteur).** Le tableau est ramené à l'année 2032 : les deux premiers étages sont comptés en entier ; le troisième, cumulé sur quatre ans, est divisé par quatre (méthode, § 2, règle 1). Douze de ses dix-sept lignes n'ont ni levier, ni liste, ni paramètre (53,75 Md€ par an ainsi ramenés) : elles ne sont pas comptées. Comptés : suppression de la CSG -65,8 Md€, part publique du plan IA -10, revalorisation des professeurs -2,5 (chiffre de son entourage rapporté par Public Sénat et l'AFP), 1 000 € versés à chaque naissance sur un plan d'épargne retraite -0,66, magistrats et greffiers -0,18, mois d'engagement civique obligatoire -3,5 (même repère que le service civique de Raphaël Glucksmann, Cour des comptes, 2024) ; année blanche pour l'État et ses opérateurs +10 (son chiffre, sans repère), année blanche sur les prestations +7,1, assurance chômage +4, postes +0,75. Quand il donne deux chiffres contradictoires pour une mesure, le moins favorable est compté au solde et le plus éloigné du repère est confronté (méthode, § 2, règle 7, précisions du 5 décembre 2026). Moins de vingt élèves par classe en primaire compte zéro : avec les effectifs projetés pour 2032 par la DEPP, les classes actuelles suffisent (même calcul pour tous les candidats). Le plan eau et la géoénergie redéploient des crédits existants : effet nul. Un choix changerait la lettre « Ça tient ? » : en lisant les trois étages du tableau comme des niveaux annuels, crédités en entier, le solde serait de +67,2 Md€ (lettre B). Un choix changerait « Chiffres fiables ? » : dans l'autre lecture de la CSG, aucun écart ne serait compté sur cette ligne, ses chiffres seraient « fiables » (1,7 %) et le solde serait de -25,8 Md€ (lettre D).
+**Ce que nous en tirons (calcul de l'auteur).** Le tableau est ramené à l'année 2032 : les deux premiers étages sont comptés en entier ; le troisième, cumulé sur quatre ans, est divisé par quatre (méthode, § 2, règle 1). Douze de ses dix-sept lignes n'ont ni levier, ni liste, ni paramètre (53,75 Md€ par an ainsi ramenés) : elles ne sont pas comptées. Comptés : suppression de la CSG -65,8 Md€, part publique du plan IA -10, revalorisation des professeurs -2,5 (chiffre de son entourage rapporté par Public Sénat et l'AFP), 1 000 € versés à chaque naissance sur un plan d'épargne retraite -0,66, magistrats et greffiers -0,18, mois d'engagement civique obligatoire -3,5 (même repère que le service civique de Raphaël Glucksmann, Cour des comptes, 2024) ; année blanche pour l'État et ses opérateurs +10 (son chiffre, sans repère), année blanche sur les prestations +7,1, assurance chômage +4, postes +0,75. Quand il donne deux chiffres contradictoires pour une mesure, le moins favorable est compté au solde et le plus éloigné du repère est confronté (méthode, § 2, règle 7, précisions du 5 décembre 2026). Moins de vingt élèves par classe en primaire compte zéro : avec les effectifs projetés pour 2032 par la DEPP, les classes actuelles suffisent (même calcul pour tous les candidats). Le plan eau et la géoénergie redéploient des crédits existants : effet nul. Un choix déplacerait le résultat « Et le déficit ? » : en lisant les trois étages du tableau comme des niveaux annuels, crédités en entier, le solde serait de +67,2 Md€ (plus de la moitié du chemin vers 3 %). Un choix changerait « Chiffres fiables ? » : dans l'autre lecture de la CSG, aucun écart ne serait compté sur cette ligne, ses chiffres seraient « fiables » (1,7 %) et le solde serait de -25,8 Md€ (le déficit se creuserait encore).
 
 **À savoir.** Aucune mesure juridiquement fragile. Le niveau « enjolivés » tient à une seule ligne, la CSG, et à la lecture retenue de son texte : comme pour tous les candidats, l'imprécision d'une annonce ne protège pas son auteur, et une précision de sa part changerait l'analyse. La part des montants enjolivés (49,7 %) est à 0,3 point du seuil de « très enjolivés » : avec ce calcul de contrôle (66,4 Md€ pour la CSG), elle serait de 50,7 %. Entre nos deux calculs, le plus favorable au candidat est retenu (méthode, § 2, règle 6). Le calendrier des 100 000 départs n'est pas publié. La brochure a été lue le 05/12/2026 ; le coût de la revalorisation des professeurs (2,5 Md€) vient de son entourage, cité par la presse.
 
@@ -152,13 +151,13 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 *Candidat de Place publique, vainqueur de la primaire du PS en octobre 2026. Programme analysé : livret « Révolution écologique », première partie (24 p., 9 novembre 2026, S211), lu le 15/11/2026, et simulateur de salaire du site (S342), lu le 28/11/2026. Programme intégral chiffré : non trouvé.*
 
-**En une phrase.** Après vérification, ses mesures creuseraient le déficit de 89,8 Md€ en 2032 ; trop peu de montants confrontés à un repère pour juger de leur fiabilité.
+**En une phrase.** Après vérification, le programme creuse le déficit de 89,8 Md€ ; trop peu de montants confrontés à un repère pour juger de leur fiabilité.
 
 | Repère | Résultat (calcul de l'auteur) |
 | --- | --- |
 | Ce que le programme annonce | -46,0 Md€ en 2032 (total des 5 annonces chiffrées du candidat, calcul de l'auteur) |
-| Ça tient ? | **D** : -89,8 Md€ en 2032 (-3,0 points de PIB) |
-| Avec les mesures juridiquement fragiles | **D** : -69,8 Md€ |
+| Et le déficit ? | **Creuse le déficit de 89,8 Md€** : -89,8 Md€ en 2032 (-3,0 points de PIB). |
+| Avec les mesures juridiquement fragiles | **Creuse le déficit de 69,8 Md€** : -69,8 Md€ |
 | Solde strict | Identique : aucune économie ni recette créditée au seul chiffre du candidat |
 | Chiffres fiables ? | Trop peu de chiffres vérifiables (2 montants confrontés) |
 | Transparence | 2 critères sur 7 |
@@ -170,7 +169,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 - Contribution exceptionnelle de 5 % au-delà de 100 M€ : 50 Md€ annoncés ; 50 Md€ mécaniques (calcul de l'auteur sur l'assiette du promoteur de la taxe Zucman). Écart nul. Après réactions, selon le CAE (2025, S117 et S343) : perte de 74 % du rendement d'une taxe de 2 % sur la même assiette, non comptée (règle 10).
 - Successions du 1 % le plus riche, reversées en salaire : 15 Md€ annoncés (août 2026) ; 9 à 19 Md€ pour une réforme des transmissions, chiffrage d'un tiers (CAE, 2021, S119). Cohérent. Depuis, son simulateur affecte ces recettes, sans taux, à la baisse de CSG et à la hausse du SMIC : non créditées (lignes floues).
 
-**Ce que nous en tirons (calcul de l'auteur).** Les 200 Md€ comptent pour 40 Md€ par an (calendrier non publié). La hausse du SMIC à 2 040,65 € brut coûterait 10,1 Md€ par an (12,4 à l'autre bout), même règle que pour Jean-Luc Mélenchon ; la baisse de la CSG jusqu'à 4 000 € net, 22,0 Md€ (23,8 en prolongeant son barème au-delà, sur la base la plus large de la CSG), calcul de l'auteur sur la distribution des salaires (Insee) ; successions, pacte Dutreil et plus-values latentes transmises par héritage, sans taux, ne sont pas crédités (le seul chiffrage trouvé pour ces dernières, Terra Nova en 2022, est trop imprécis). Le retour à 62 ans : 8,2 Md€ (Institut Montaigne, 2024 ; 14,1 à l'autre bout), le même repère que pour Marine Tondelier. Les enseignants : 6 Md€, son chiffre, rapporté par deux sources de presse indépendantes. Le service civique : 3,5 Md€, repère d'un service bien plus court (Cour des comptes, 2024), donc un plancher. Contribution, chèque énergie et sécurité civile, ponctuels, comptent 0 en 2032, comme le leasing social, financé hors budget. Aucun choix de calcul ne change la lettre.
+**Ce que nous en tirons (calcul de l'auteur).** Les 200 Md€ comptent pour 40 Md€ par an (calendrier non publié). La hausse du SMIC à 2 040,65 € brut coûterait 10,1 Md€ par an (12,4 à l'autre bout), même règle que pour Jean-Luc Mélenchon ; la baisse de la CSG jusqu'à 4 000 € net, 22,0 Md€ (23,8 en prolongeant son barème au-delà, sur la base la plus large de la CSG), calcul de l'auteur sur la distribution des salaires (Insee) ; successions, pacte Dutreil et plus-values latentes transmises par héritage, sans taux, ne sont pas crédités (le seul chiffrage trouvé pour ces dernières, Terra Nova en 2022, est trop imprécis). Le retour à 62 ans : 8,2 Md€ (Institut Montaigne, 2024 ; 14,1 à l'autre bout), le même repère que pour Marine Tondelier. Les enseignants : 6 Md€, son chiffre, rapporté par deux sources de presse indépendantes. Le service civique : 3,5 Md€, repère d'un service bien plus court (Cour des comptes, 2024), donc un plancher. Contribution, chèque énergie et sécurité civile, ponctuels, comptent 0 en 2032, comme le leasing social, financé hors budget. Aucun choix de calcul ne fait franchir un seuil.
 
 **À savoir.** Juridiquement fragiles : la contribution exceptionnelle et la taxe Zucman (20 Md€ par an, 18,26 à l'autre bout). Taux et seuil de la contribution, fiscalité, retraites, école et service civique ne sont connus que par la presse ; le SMIC et la baisse de CSG viennent de son simulateur de salaire. L'aide au développement à 0,7 %, écrite par son parti en 2025, n'a pas été reprise en 2026 : non comptée. Son meeting de lancement était annoncé pour le 6 décembre ; d'éventuelles annonces faites ce jour-là ne sont pas encore prises en compte.
 
@@ -180,14 +179,14 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 *Candidate du Rassemblement national, déclarée le 7 juillet 2026. Programme analysé : dossier chiffré du RN daté du 6 octobre 2026 (125 lignes de mesures, année par année de 2027 à 2031), en ligne chez un tiers et non sur les sites du parti, lu le 23/11/2026 ; projet de réforme des retraites présenté le 17 novembre 2026, connu par la presse.*
 
-**En une phrase.** Après vérification, ses mesures creuseraient le déficit de 83,8 Md€ en 2032 ; les montants vérifiés sont enjolivés de 19,9 % (55,5 % à l'autre bout de nos fourchettes) ; selon d'autres lectures publiées, « Ça tient ? » serait B ou C.
+**En une phrase.** Après vérification, le programme creuse le déficit de 83,8 Md€ ; les montants vérifiés sont enjolivés de 19,9 % (55,5 % à l'autre bout de nos fourchettes) ; selon d'autres lectures publiées, le programme ferait plus de la moitié du chemin vers 3 % ou ferait moins de la moitié du chemin vers 3 %.
 
 | Repère | Résultat (calcul de l'auteur) |
 | --- | --- |
 | Ce que le programme annonce | +105,3 Md€ en 2032 (total des 123 annonces chiffrées du candidat, calcul de l'auteur) |
-| Ça tient ? | **D** : -83,8 Md€ en 2032 (-2,8 points de PIB) |
-| Avec les mesures juridiquement fragiles | **D** : -70,7 Md€ |
-| Solde strict | -111,1 Md€ : sans les 27,3 Md€ d'économies et de recettes créditées au seul chiffre du candidat (sans lettre) |
+| Et le déficit ? | **Creuse le déficit de 83,8 Md€** : -83,8 Md€ en 2032 (-2,8 points de PIB). |
+| Avec les mesures juridiquement fragiles | **Creuse le déficit de 70,7 Md€** : -70,7 Md€ |
+| Solde strict | -111,1 Md€ : sans les 27,3 Md€ d'économies et de recettes créditées au seul chiffre du candidat |
 | Chiffres fiables ? | **Plutôt fiables** : 19,9 % (19,38 Md€ d'écarts sur 97,5 Md€ confrontés, 22 montants) |
 | Transparence | 5 critères sur 7 |
 
@@ -199,7 +198,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 - Prestations de solidarité réservées aux étrangers ayant cinq ans d'emploi : 12,2 Md€ annoncés ; 2,6 Md€ pour la même mesure, entre 0,6 et 3,0 (Institut Montaigne, 2024). Surestimé de 9,2 à 11,6 Md€ ; juridiquement fragile.
 - TVA à 5,5 % sur les énergies : coût de 12,2 Md€ annoncé ; 12 à 17 Md€ (Terra Nova, 2026 ; gouvernement). Sous-estimé de 0 à 4,8 Md€ ; juridiquement fragile.
 
-**Ce que nous en tirons (calcul de l'auteur).** Comptés : 38,6 Md€ d'économies et de recettes, contre 122,4 Md€ de coûts, dont les retraites (-18,6, son chiffre), l'enveloppe de mesures sectorielles (-15), le fonds de capitalisation (-12) et la baisse de l'impôt sur les sociétés des TPE et des PME annoncée le 25 novembre (-6,2, son chiffre ; la compensation « à enveloppe constante » par les plus grandes entreprises n'a ni taux ni seuil publiés, elle n'est pas créditée). La suppression des intercommunalités et des métropoles, abandonnée le 24 novembre, ne compte plus. Ce fonds prend des cotisations qui financent aujourd'hui des administrations publiques pour les verser sur des comptes individuels : la dépense de logement et de formation reste, la recette part (autre lecture, un fonds collectif garanti par l'État : 0). Non crédités : les lignes floues (prix de l'électricité, dépenses indues, coûts hospitaliers, réinternalisations) et la TVA à la source. Solde strict, sans les économies créditées à son seul chiffre : -111,1 Md€. Deux choix changeraient la lettre : en créditant les lignes floues, le solde serait de +35,2 Md€ (lettre C) ; en créditant aussi les totaux non détaillés, de +38,8 Md€ (B).
+**Ce que nous en tirons (calcul de l'auteur).** Comptés : 38,6 Md€ d'économies et de recettes, contre 122,4 Md€ de coûts, dont les retraites (-18,6, son chiffre), l'enveloppe de mesures sectorielles (-15), le fonds de capitalisation (-12) et la baisse de l'impôt sur les sociétés des TPE et des PME annoncée le 25 novembre (-6,2, son chiffre ; la compensation « à enveloppe constante » par les plus grandes entreprises n'a ni taux ni seuil publiés, elle n'est pas créditée). La suppression des intercommunalités et des métropoles, abandonnée le 24 novembre, ne compte plus. Ce fonds prend des cotisations qui financent aujourd'hui des administrations publiques pour les verser sur des comptes individuels : la dépense de logement et de formation reste, la recette part (autre lecture, un fonds collectif garanti par l'État : 0). Non crédités : les lignes floues (prix de l'électricité, dépenses indues, coûts hospitaliers, réinternalisations) et la TVA à la source. Solde strict, sans les économies créditées à son seul chiffre : -111,1 Md€. Deux choix déplaceraient le résultat : en créditant les lignes floues, le solde serait de +35,2 Md€ (moins de la moitié du chemin vers 3 %) ; en créditant aussi les totaux non détaillés, de +38,8 Md€ (plus de la moitié du chemin vers 3 %).
 
 **À savoir.** Juridiquement fragiles : prestations de solidarité et prestations familiales réservées (3,0 et 3,9 Md€ retenus après confrontation), taxe sur les transferts d'argent (1,9), baisse de la contribution à l'UE et mesures voisines (16,5), TVA sur les énergies (coût de 12,2). À l'autre bout de nos fourchettes, 55,5 % des montants confrontés enjolivent le programme (« très enjolivés ») : le prêt aux jeunes ménages, dont le dossier ne publie ni le montant ni la durée, y compte pour 4,4 Md€ (haut de la fourchette de sa version de 2022, Institut Montaigne, hors effet sur les taux d'intérêt). Le dossier est hébergé par un tiers : nous le traitons comme le document de la candidate, avec cette réserve. Le projet de retraites n'a pas de document publié. Les 200 000 postes en moins cités par la presse d'octobre ne figurent pas tels quels dans le dossier : non ajoutés.
 
@@ -209,13 +208,13 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 *Candidat de Nouvelle Énergie, déclaré le 31 mars 2026 après avoir quitté LR ; demande une primaire ouverte. Programme analysé : programme de Nouvelle Énergie (3 axes, dont deux en partie anciens, 5 pages thématiques, 4 PDF, S224) et FAQ de 105 questions (16/10/2026, S84), lus le 15/11/2026.*
 
-**En une phrase.** Après vérification, ses mesures creuseraient le déficit de 245,6 Md€ en 2032 ; les montants vérifiés sont enjolivés de 26,2 % (31,7 % à l'autre bout de nos fourchettes).
+**En une phrase.** Après vérification, le programme creuse le déficit de 245,6 Md€ ; les montants vérifiés sont enjolivés de 26,2 % (31,7 % à l'autre bout de nos fourchettes).
 
 | Repère | Résultat (calcul de l'auteur) |
 | --- | --- |
 | Ce que le programme annonce | +9,8 Md€ en 2032 (total des 6 annonces chiffrées du candidat, calcul de l'auteur) |
-| Ça tient ? | **D** : -245,6 Md€ en 2032 (-8,1 points de PIB) |
-| Avec les mesures juridiquement fragiles | **D** : -242,9 Md€ |
+| Et le déficit ? | **Creuse le déficit de 245,6 Md€** : -245,6 Md€ en 2032 (-8,1 points de PIB). |
+| Avec les mesures juridiquement fragiles | **Creuse le déficit de 242,9 Md€** : -242,9 Md€ |
 | Solde strict | Identique : aucune économie ni recette créditée au seul chiffre du candidat |
 | Chiffres fiables ? | **Enjolivés** : 26,2 % (5,30 Md€ d'écarts sur 20,2 Md€ confrontés, 3 montants) |
 | Transparence | 3 critères sur 7 |
@@ -228,7 +227,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 - Cinq ans de résidence avant les prestations non contributives : 8 Md€ annoncés ; 2,1 Md€ (1,6 à 2,7), chiffrage d'un tiers, 2022 (Institut Montaigne). Surestimé de 5,3 à 6,4 Md€.
 - AME remplacée par une aide d'urgence : 0,7 Md€ annoncé ; 0,7 Md€, chiffrage d'un tiers, 2024 (S110). Cohérent ; effet nul sur le solde (montant réaffecté).
 
-**Ce que nous en tirons (calcul de l'auteur).** 168,1 des 200 Md€ d'économies ne sont pas comptés, faute de mesures publiées ; 23,9 le sont, chiffrés par l'auteur sur les 400 000 agents publics en moins qu'il annonce. En les créditant, le solde serait de -77,5 Md€. Les baisses de cotisations et d'impôts de production restent des coûts annoncés, comptés en entier : le candidat les dit financées par des économies qu'il ne détaille pas, donc non créditées. Les 40 Md€ pour la dette ou la modernisation sont comptés en dépense, la moins favorable des deux affectations. S'ils vont à la dette, le solde serait de -212,3 Md€, enseignants compris. La suppression des droits de succession en ligne directe, publiée sur son site, est comptée -8,5 Md€, comme chez Éric Zemmour. La même page supprime l'IFI (-2,3 Md€) et les droits de mutation à titre onéreux (-15,7 Md€, recettes des départements et des communes) : comptés, leur remplacement par une fiscalité foncière, sans taux ni assiette, n'étant pas crédité. Les peines planchers coûtent 0,2 Md€. La capitalisation des retraites, qu'il chiffre à « un point de PIB par an », est comptée 30,2 Md€ depuis le 6 décembre 2026. Aucun choix de calcul ne change la lettre.
+**Ce que nous en tirons (calcul de l'auteur).** 168,1 des 200 Md€ d'économies ne sont pas comptés, faute de mesures publiées ; 23,9 le sont, chiffrés par l'auteur sur les 400 000 agents publics en moins qu'il annonce. En les créditant, le solde serait de -77,5 Md€. Les baisses de cotisations et d'impôts de production restent des coûts annoncés, comptés en entier : le candidat les dit financées par des économies qu'il ne détaille pas, donc non créditées. Les 40 Md€ pour la dette ou la modernisation sont comptés en dépense, la moins favorable des deux affectations. S'ils vont à la dette, le solde serait de -212,3 Md€, enseignants compris. La suppression des droits de succession en ligne directe, publiée sur son site, est comptée -8,5 Md€, comme chez Éric Zemmour. La même page supprime l'IFI (-2,3 Md€) et les droits de mutation à titre onéreux (-15,7 Md€, recettes des départements et des communes) : comptés, leur remplacement par une fiscalité foncière, sans taux ni assiette, n'étant pas crédité. Les peines planchers coûtent 0,2 Md€. La capitalisation des retraites, qu'il chiffre à « un point de PIB par an », est comptée 30,2 Md€ depuis le 6 décembre 2026. Aucun choix de calcul ne fait franchir un seuil.
 
 **À savoir.** Juridiquement fragile : la condition de cinq ans de résidence (2,7 Md€ après vérification), comme chez Retailleau. Le parti reconnaît des chiffres variables selon les interventions : 100, 200 ou 300 Md€ d'économies. Retraites : le 22 novembre 2026, il a évoqué trois points de cotisation pour la capitalisation ; non compté tant que la réforme, annoncée pour décembre ou janvier, n'est pas publiée.
 
@@ -238,14 +237,14 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 *Candidat déclaré de La France insoumise. Programme analysé : budget « rectificatif » 2027 présenté le 14 octobre 2026 (« Comment nous allons remettre de l'ordre dans les comptes publics », 24 p., S83), lu le 14/11/2026, et L'Avenir en commun, 5e édition (6 novembre 2026, 1 069 mesures, S210). Chiffrage complet annoncé pour début 2027.*
 
-**En une phrase.** Après vérification, ses mesures creuseraient le déficit de 195,9 Md€ en 2032 ; les montants vérifiés sont enjolivés de 49,9 % (79,7 % à l'autre bout de nos fourchettes).
+**En une phrase.** Après vérification, le programme creuse le déficit de 195,9 Md€ ; les montants vérifiés sont enjolivés de 49,9 % (79,7 % à l'autre bout de nos fourchettes).
 
 | Repère | Résultat (calcul de l'auteur) |
 | --- | --- |
 | Ce que le programme annonce | +19,9 Md€ en 2032 (total des 33 annonces chiffrées du candidat, calcul de l'auteur) |
-| Ça tient ? | **D** : -195,9 Md€ en 2032 (-6,5 points de PIB) |
-| Avec les mesures juridiquement fragiles | **D** : -180,9 Md€ |
-| Solde strict | -222,9 Md€ : sans les 27,0 Md€ d'économies et de recettes créditées au seul chiffre du candidat (sans lettre) |
+| Et le déficit ? | **Creuse le déficit de 195,9 Md€** : -195,9 Md€ en 2032 (-6,5 points de PIB). |
+| Avec les mesures juridiquement fragiles | **Creuse le déficit de 180,9 Md€** : -180,9 Md€ |
+| Solde strict | -222,9 Md€ : sans les 27,0 Md€ d'économies et de recettes créditées au seul chiffre du candidat |
 | Chiffres fiables ? | **Enjolivés** : 49,9 % (59,36 Md€ d'écarts sur 119,0 Md€ confrontés, 16 montants) |
 | Transparence | 4 critères sur 7 |
 
@@ -257,7 +256,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 - Point d'indice +10 % : 17 Md€ annoncés ; 20 Md€, chiffrage d'un tiers, 2024 (S111) ; 24 Md€, donnée officielle, 2026 (S291). Sous-estimé de 3 à 7 Md€.
 - Taxe Zucman : 15 Md€ annoncés ; 18,26 Md€ de rendement mécanique, chiffrage d'un tiers, 2025 (CAE, Focus n° 124, S343) ; 20 Md€, chiffrage d'un promoteur, 2025 (G. Zucman). Montant annoncé sous les repères, l'ISF payé s'imputant sur la taxe : écart nul ; mesure juridiquement fragile. Après réactions, selon le CAE : 4,75 Md€, non compté (règle 10).
 
-**Ce que nous en tirons (calcul de l'auteur).** Le budget 2027 est supposé reconduit en 2032. Les pensions et prestations relevées de 10 % sont comptées 40 Md€ (lecture littérale), non 8. S'y ajoutent des mesures qu'il ne chiffre pas : retraite à 60 ans (40,8 Md€), 100 % Sécu (18,8), SMIC (15,0), et, dans ses plans thématiques lus le 6 décembre 2026, AAH portée au SMIC (11,0), congé d'accueil de 20 semaines par parent (5,9) et AESH fonctionnaires (4,0) ; dans son livre-programme, une dépense publique de culture portée à 1 % du PIB (3,1 Md€, 10,7 à l'autre bout). Ses 700 000 rénovations par an, qu'il chiffre à 5,7 Md€ pour l'État dans son plan logement, sont comptées 21,0 Md€, l'aide publique moyenne d'une rénovation d'ampleur ; ses plans d'investissement (logement et bâtiment, automobile, textile) remplacent l'enveloppe de planification écologique de son document budgétaire. De même, sa sortie des chaudières (1 Md€ pour l'État dans le plan logement) est confrontée au repère de la même mesure chez Marine Tondelier et comptée 2,04 Md€ ; sa location abordable (0,3 Md€ dans le plan automobile) est dans la fourchette des chiffrages de Transport et Environnement rapportés à son parc (0 à 0,49 Md€) : comptée à son chiffre. La taxe numérique portée à 15 %, annoncée à l'oral, entre pour 3,5 Md€ (3,9 annoncés). Les niches fiscales et sociales (22 Md€) sont créditées depuis le 7 décembre 2026 : leur liste a été dite en conférence de presse le 14 octobre, sans taux de rabot, ce qui les laisse non vérifiables ; les exonérations au-dessus de 2 SMIC font partie de cette liste et ne sont plus comptées à part. Faute de paramètres publiés, 21,5 Md€ d'autres recettes ne sont pas comptés. En les créditant, le solde serait de -174,4 Md€ (lettre D). L'« ajustement » de 25 Md€ qu'il annonce est le résultat de ses recettes et de ses dépenses, pas une mesure : il n'est pas compté une seconde fois. La cantine gratuite (3,6 Md€ annoncés) est confrontée au chiffrage de l'Institut Montaigne (3,86 Md€, 2022) ; le reste de la gratuité de l'école que vise son programme (transport, périscolaire, manuels, fournitures) est compté à part, 7,94 Md€ : chiffrage de l'Institut Montaigne de 2024 pour la mesure entière (11,8 Md€), cantine déduite. Comptés aussi : 500 000 places d'accueil des jeunes enfants (-6,5 Md€ : investissement au bas du chiffrage de l'Institut Montaigne de 2022 et fonctionnement une fois les places ouvertes ; 13,2 à l'autre bout, pour des places gratuites) et les classes de 19 élèves « partout » (-4,1 Md€, au collège et au lycée : avec les effectifs projetés pour 2032, le primaire n'a pas de classe à créer). Aucun choix de calcul ne change la lettre « Ça tient ? ». Deux choix feraient passer ses chiffres à « très enjolivés » : une valeur unique pour la location abordable, le chiffrage de Transport et Environnement pour ses régies coopératives rapporté à son parc (50,0 %) ; confronter la seule isolation, sans la rénovation des logements sociaux qui finance 150 000 des 700 000 rénovations (50,4 %). Les autres lectures les laissent « enjolivés » : ne pas confronter la sortie des chaudières (49,4 %) ; limiter le repère des rénovations aux 550 000 logements privés (45,8 %).
+**Ce que nous en tirons (calcul de l'auteur).** Le budget 2027 est supposé reconduit en 2032. Les pensions et prestations relevées de 10 % sont comptées 40 Md€ (lecture littérale), non 8. S'y ajoutent des mesures qu'il ne chiffre pas : retraite à 60 ans (40,8 Md€), 100 % Sécu (18,8), SMIC (15,0), et, dans ses plans thématiques lus le 6 décembre 2026, AAH portée au SMIC (11,0), congé d'accueil de 20 semaines par parent (5,9) et AESH fonctionnaires (4,0) ; dans son livre-programme, une dépense publique de culture portée à 1 % du PIB (3,1 Md€, 10,7 à l'autre bout). Ses 700 000 rénovations par an, qu'il chiffre à 5,7 Md€ pour l'État dans son plan logement, sont comptées 21,0 Md€, l'aide publique moyenne d'une rénovation d'ampleur ; ses plans d'investissement (logement et bâtiment, automobile, textile) remplacent l'enveloppe de planification écologique de son document budgétaire. De même, sa sortie des chaudières (1 Md€ pour l'État dans le plan logement) est confrontée au repère de la même mesure chez Marine Tondelier et comptée 2,04 Md€ ; sa location abordable (0,3 Md€ dans le plan automobile) est dans la fourchette des chiffrages de Transport et Environnement rapportés à son parc (0 à 0,49 Md€) : comptée à son chiffre. La taxe numérique portée à 15 %, annoncée à l'oral, entre pour 3,5 Md€ (3,9 annoncés). Les niches fiscales et sociales (22 Md€) sont créditées depuis le 7 décembre 2026 : leur liste a été dite en conférence de presse le 14 octobre, sans taux de rabot, ce qui les laisse non vérifiables ; les exonérations au-dessus de 2 SMIC font partie de cette liste et ne sont plus comptées à part. Faute de paramètres publiés, 21,5 Md€ d'autres recettes ne sont pas comptés. En les créditant, le solde serait de -174,4 Md€ (le déficit se creuserait encore). L'« ajustement » de 25 Md€ qu'il annonce est le résultat de ses recettes et de ses dépenses, pas une mesure : il n'est pas compté une seconde fois. La cantine gratuite (3,6 Md€ annoncés) est confrontée au chiffrage de l'Institut Montaigne (3,86 Md€, 2022) ; le reste de la gratuité de l'école que vise son programme (transport, périscolaire, manuels, fournitures) est compté à part, 7,94 Md€ : chiffrage de l'Institut Montaigne de 2024 pour la mesure entière (11,8 Md€), cantine déduite. Comptés aussi : 500 000 places d'accueil des jeunes enfants (-6,5 Md€ : investissement au bas du chiffrage de l'Institut Montaigne de 2022 et fonctionnement une fois les places ouvertes ; 13,2 à l'autre bout, pour des places gratuites) et les classes de 19 élèves « partout » (-4,1 Md€, au collège et au lycée : avec les effectifs projetés pour 2032, le primaire n'a pas de classe à créer). Aucun choix de calcul ne déplace le résultat « Et le déficit ? ». Deux choix feraient passer ses chiffres à « très enjolivés » : une valeur unique pour la location abordable, le chiffrage de Transport et Environnement pour ses régies coopératives rapporté à son parc (50,0 %) ; confronter la seule isolation, sans la rénovation des logements sociaux qui finance 150 000 des 700 000 rénovations (50,4 %). Les autres lectures les laissent « enjolivés » : ne pas confronter la sortie des chaudières (49,4 %) ; limiter le repère des rénovations aux 550 000 logements privés (45,8 %).
 
 **À savoir.** Juridiquement fragile : la taxe Zucman, au regard du caractère confiscatoire (décision 2012-662 DC). Le document de LFI précise qu'il ne constitue pas un chiffrage complet du programme.
 
@@ -268,12 +267,12 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 *Candidat d'Horizons, déclaré depuis septembre 2024 ; refuse une primaire de la droite et du centre. Programme analysé : programme du site de campagne (15 pages thématiques et 205 questions-réponses, S87), lu le 15/11/2026 dans sa version du 12/11/2026 et relu le 23/11/2026 dans celle du 18/11/2026 (S332) ; déclarations sur les retraites (29/09/2026, S45) et sur l'allocation familiale (octobre 2026, S97).*
 
-**En une phrase.** Selon le calcul de l'auteur, ses mesures creuseraient le déficit de 25,9 Md€ en 2032 ; trop peu de montants confrontés à un repère pour juger de leur fiabilité ; selon d'autres lectures publiées, « Ça tient ? » serait A.
+**En une phrase.** Selon le calcul de l'auteur, le programme creuse le déficit de 25,9 Md€ ; trop peu de montants confrontés à un repère pour juger de leur fiabilité ; selon d'autres lectures publiées, le programme ramènerait le déficit sous 3 %.
 
 | Repère | Résultat (calcul de l'auteur) |
 | --- | --- |
 | Ce que le programme annonce | +148,0 Md€ en 2032 (total des 5 annonces chiffrées du candidat, calcul de l'auteur) |
-| Ça tient ? | **D** : -25,9 Md€ en 2032 (-0,9 point de PIB) |
+| Et le déficit ? | **Creuse le déficit de 25,9 Md€** : -25,9 Md€ en 2032 (-0,9 point de PIB). |
 | Avec les mesures juridiquement fragiles | Aucune mesure fragile |
 | Solde strict | Identique : aucune économie ni recette créditée au seul chiffre du candidat |
 | Chiffres fiables ? | Trop peu de chiffres vérifiables (0 montant confronté) |
@@ -283,7 +282,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 **Ce que disent les repères.** Aucun tiers n'a chiffré le programme. Aucun montant confronté : le programme donne des enveloppes ou des objectifs plutôt que des mesures chiffrées. Retraites : le report de 62 à 65 ans vaut 20,7 Md€ en 2032, chiffrage d'un tiers, 2022 (Institut Montaigne). Environ 7 Md€ en sont déjà acquis à 64 ans. L'effet des 45 annuités n'est pas trouvé.
 
-**Ce que nous en tirons (calcul de l'auteur).** Les 50 Md€ d'impôts de production en moins sont comptés (46,0 Md€, CVAE retirée), comme coût annoncé : le candidat les dit financés par des économies qu'il ne détaille pas, donc non créditées. Les 50 Md€ d'aides aux entreprises en moins et le reste des 150 Md€ ne sont pas comptés : ce sont des totaux sans les mesures qui les composent. Comptés aussi : 250 000 postes en moins (+14,9), assurance chômage limitée à douze mois avant 50 ans (+5,7, d'après un scénario de l'Unédic), enseignants payés 20 % de plus (-6,7, calcul de l'auteur), fonds d'adaptation (-0,7), service national obligatoire (-3,5, repère de la Cour des comptes), 30 000 places de prison (-1,4, fonctionnement), suppression de la réduction de loyer de solidarité (-0,9, même repère que chez Marine Tondelier), réservistes (-0,8), 500 € sur un plan d'épargne retraite au premier emploi (-0,4), jours de carence (+0,3), peines planchers (-0,2). Un choix de calcul change la lettre, avec ou sans les lignes floues : en créditant les totaux non détaillés, le solde serait de +102,3 Md€ (lettre A). Les retraites sont comptées 13,7 Md€, effet propre du passage de 64 à 65 ans.
+**Ce que nous en tirons (calcul de l'auteur).** Les 50 Md€ d'impôts de production en moins sont comptés (46,0 Md€, CVAE retirée), comme coût annoncé : le candidat les dit financés par des économies qu'il ne détaille pas, donc non créditées. Les 50 Md€ d'aides aux entreprises en moins et le reste des 150 Md€ ne sont pas comptés : ce sont des totaux sans les mesures qui les composent. Comptés aussi : 250 000 postes en moins (+14,9), assurance chômage limitée à douze mois avant 50 ans (+5,7, d'après un scénario de l'Unédic), enseignants payés 20 % de plus (-6,7, calcul de l'auteur), fonds d'adaptation (-0,7), service national obligatoire (-3,5, repère de la Cour des comptes), 30 000 places de prison (-1,4, fonctionnement), suppression de la réduction de loyer de solidarité (-0,9, même repère que chez Marine Tondelier), réservistes (-0,8), 500 € sur un plan d'épargne retraite au premier emploi (-0,4), jours de carence (+0,3), peines planchers (-0,2). Un choix de calcul déplace le résultat, avec ou sans les lignes floues : en créditant les totaux non détaillés, le solde serait de +102,3 Md€ (le déficit reviendrait sous 3 %). Les retraites sont comptées 13,7 Md€, effet propre du passage de 64 à 65 ans.
 
 **À savoir.** Aucune mesure juridiquement fragile. Plusieurs mesures non chiffrées sont comptées 0, dont l'impôt sur le revenu nul après une naissance. L'allocation familiale de 350 € par mois n'est pas chiffrée : le candidat n'a publié ni son coût ni son barème. Le quart de l'effort attribué à la croissance n'est pas crédité, faute de taux publié.
 
@@ -293,14 +292,14 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 *Candidat des Républicains, désigné par les adhérents le 19 avril 2026. Programme analysé : livret « Rétablir l'ordre dans les comptes publics » (17 p., 12 octobre 2026, S217) et projet du site de campagne (S221), lus le 15/11/2026.*
 
-**En une phrase.** Après vérification, ses mesures réduiraient le déficit de 41,3 Md€ en 2032, soit 57 % du chemin vers 3 % ; les montants vérifiés sont enjolivés de 33,5 % (47,8 % à l'autre bout de nos fourchettes) ; selon d'autres lectures publiées, « Ça tient ? » serait A ou C.
+**En une phrase.** Après vérification, le programme réduit le déficit de 41,3 Md€, soit 57 % du chemin vers 3 % ; les montants vérifiés sont enjolivés de 33,5 % (47,8 % à l'autre bout de nos fourchettes) ; selon d'autres lectures publiées, le programme ramènerait le déficit sous 3 % ou ferait moins de la moitié du chemin vers 3 %.
 
 | Repère | Résultat (calcul de l'auteur) |
 | --- | --- |
 | Ce que le programme annonce | +141,5 Md€ en 2032 (total des 41 annonces chiffrées du candidat, calcul de l'auteur) |
-| Ça tient ? | **B** : +41,3 Md€ en 2032 (+1,4 point de PIB), soit 57 % du chemin vers 3 % |
-| Avec les mesures juridiquement fragiles | **B** : +44,9 Md€ |
-| Solde strict | -26,0 Md€ : sans les 67,3 Md€ d'économies et de recettes créditées au seul chiffre du candidat (sans lettre) |
+| Et le déficit ? | **Réduit le déficit de 41,3 Md€, soit 57 % du chemin vers 3 %** : +41,3 Md€ en 2032 (+1,4 point de PIB). |
+| Avec les mesures juridiquement fragiles | **Réduit le déficit de 44,9 Md€, soit 62 % du chemin vers 3 %** : +44,9 Md€ |
+| Solde strict | -26,0 Md€ : sans les 67,3 Md€ d'économies et de recettes créditées au seul chiffre du candidat |
 | Chiffres fiables ? | **Enjolivés** : 33,5 % (22,54 Md€ d'écarts sur 67,2 Md€ confrontés, 14 montants) |
 | Transparence | 7 critères sur 7 |
 
@@ -312,7 +311,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 - Suppression de la C3S : coût de 5,3 Md€ annoncé ; 5,36 à 5,47 Md€ de rendement prévu pour 2026 et 2027, donnée officielle (PLFSS 2027, annexe 3). Sous-estimé possible, de 0 à 0,17 Md€ : au bas de la fourchette, l'écart (1,2 % du montant) est sous le seuil de 3 %.
 - Assurance chômage, règles de juin 2024 : 4 à 5 Md€ annoncés ; 4 à 5,4 Md€ par an, chiffrage d'un tiers (Unédic, 2024). Cohérent.
 
-**Ce que nous en tirons (calcul de l'auteur).** Ne sont pas comptées : onze lignes sans levier publié ou au mécanisme non décrit (56,8 Md€). En les créditant, le solde serait de +98,1 Md€ (lettre A). À l'inverse, dix économies précises sont créditées à son seul chiffre, sans repère ni calcul possible de notre côté (67,3 Md€) : périmètre de l'État, retraites, compte social unique, ruptures conventionnelles. Sans elles, le solde strict est de -26,0 Md€. L'écart entre +41,3 et -26,0 mesure ce qui, dans ce plan, repose sur sa parole. La cotisation de 1 % versée sur des comptes de capitalisation est neutre : ni recette ni dépense publique. Le revenu familial de 240 € par enfant, présenté à budget constant, coûte en net 10,5 Md€ (15,3 à l'autre bout) : les aides qu'il supprime pèsent 28,0 à 32,8 Md€ selon les sources officielles, et non 41, et la bonification du troisième enfant coûte 3,6 Md€, et non 1,5. C'est cet écart qui fait passer ses chiffres à « enjolivés ».
+**Ce que nous en tirons (calcul de l'auteur).** Ne sont pas comptées : onze lignes sans levier publié ou au mécanisme non décrit (56,8 Md€). En les créditant, le solde serait de +98,1 Md€ (le déficit reviendrait sous 3 %). À l'inverse, dix économies précises sont créditées à son seul chiffre, sans repère ni calcul possible de notre côté (67,3 Md€) : périmètre de l'État, retraites, compte social unique, ruptures conventionnelles. Sans elles, le solde strict est de -26,0 Md€. L'écart entre +41,3 et -26,0 mesure ce qui, dans ce plan, repose sur sa parole. La cotisation de 1 % versée sur des comptes de capitalisation est neutre : ni recette ni dépense publique. Le revenu familial de 240 € par enfant, présenté à budget constant, coûte en net 10,5 Md€ (15,3 à l'autre bout) : les aides qu'il supprime pèsent 28,0 à 32,8 Md€ selon les sources officielles, et non 41, et la bonification du troisième enfant coûte 3,6 Md€, et non 1,5. C'est cet écart qui fait passer ses chiffres à « enjolivés ».
 
 **À savoir.** Juridiquement fragile : l'immigration conditionnée à un référendum (cinq ans de séjour, 3,6 Md€ annoncés, 2,7 après vérification ; asile, 0,9). L'absentéisme, annoncé à 3 Md€, vaut 0,29 Md€ d'économies budgétaires selon la revue de dépenses de l'IGF et de l'IGAS (2024), et 0,07 Md€ de gains d'efficience que la revue ne compte pas comme une économie.
 
@@ -323,13 +322,13 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 *Candidate des Écologistes jusqu'au vote des adhérents du 10 au 13 décembre 2026, qui choisiront entre sa candidature et le ralliement à un autre candidat de gauche (S62). Programme analysé : « Pour une prospérité écologique » (208 p., 13 juillet 2026), lu en entier le 15/11/2026 ; le fichier lu est identique, page par page, au PDF public du site des Écologistes (S341, vérifié le 28/11/2026).*
 
-**En une phrase.** Après vérification, ses mesures creuseraient le déficit de 38,9 Md€ en 2032 ; les montants vérifiés sont enjolivés de 18,7 % (34,0 % à l'autre bout de nos fourchettes).
+**En une phrase.** Après vérification, le programme creuse le déficit de 38,9 Md€ ; les montants vérifiés sont enjolivés de 18,7 % (34,0 % à l'autre bout de nos fourchettes).
 
 | Repère | Résultat (calcul de l'auteur) |
 | --- | --- |
 | Ce que le programme annonce | -24,2 Md€ en 2032 (total des 11 annonces chiffrées du candidat, calcul de l'auteur) |
-| Ça tient ? | **D** : -38,9 Md€ en 2032 (-1,3 point de PIB) |
-| Avec les mesures juridiquement fragiles | **D** : -18,9 Md€ |
+| Et le déficit ? | **Creuse le déficit de 38,9 Md€** : -38,9 Md€ en 2032 (-1,3 point de PIB). |
+| Avec les mesures juridiquement fragiles | **Creuse le déficit de 18,9 Md€** : -18,9 Md€ |
 | Solde strict | Identique : aucune économie ni recette créditée au seul chiffre du candidat |
 | Chiffres fiables ? | **Plutôt fiables** : 18,7 % (2,53 Md€ d'écarts sur 13,5 Md€ confrontés, 5 montants) |
 | Transparence | 1 critère sur 7 |
@@ -338,9 +337,9 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 **Ce que disent les repères.** Aucun tiers n'a chiffré le programme. Cinq montants du livret sont confrontés à un repère. Sa base de calcul des rénovations, 30 000 € d'aide de l'État par rénovation, donne 11,39 Md€ pour les 379 694 rénovations au-delà de celles de 2025, quand l'aide moyenne constatée par l'Anah (36 271 € en 2024) donne 13,77 : 2,38 Md€ de moins. Pour les ordonnances vertes, sa base de 400 € par naissance donne 0,258 Md€ ; le coût constaté à Strasbourg, rapporté aux naissances de 2025, 0,402. Le rendement de la cotisation (environ 1 Md€) est dans la fourchette de nos repères (0,74 à 1,11 Md€ selon la part des agents publics), le doublement du projet de transition professionnelle (0,5 Md€) dans celle de France compétences (490 M€ engagés en 2024), et le parc social de voitures (0,35 Md€) au chiffre du promoteur dont il vient. Le coût du congé climatique et la participation de l'État aux Maisons France Services n'ont aucun chiffre de comparaison.
 
-**Ce que nous en tirons (calcul de l'auteur).** Hors ses deux enveloppes et les sept mesures de son livret, la candidate ne chiffre pas ses mesures : l'auteur les chiffre une à une. Plus gros postes : prélèvements sociaux +43,7 Md€ ; retraites, minima, famille, logement, santé et chômage -37,5 ; créations de postes -20,9 (350 000 postes, le bout le moins favorable de sa fourchette ; 14,9 avec 250 000) ; titularisation des AESH -4,0. Les classes de 19 élèves sont comptées zéro : leurs postes sont compris dans les créations de postes, et avec les effectifs projetés pour 2032 par la DEPP, les classes actuelles du primaire suffisent. Son livret ajoute six coûts et une recette : congé climatique -1,5 Md€, continuité des revenus -0,75, ordonnances vertes -0,7, reconversion -0,5, parc social de voitures -0,35, sécurité sociale alimentaire -0,009, et la cotisation qui finance le congé, +0,74 (la part payée par les employeurs publics, interne aux comptes publics, n'est pas comptée). Non comptés : le plan climat d'environ 10 Md€ du contre-budget des députés, qui n'est pas le programme, et les mesures sans paramètre. Aucun choix de calcul ne changerait la lettre « Ça tient ? » : en ne comptant que les 30 200 postes du programme de juillet, le solde serait de -19,8 Md€ (lettre D) ; avec les mesures juridiquement fragiles, dont la taxe Zucman, il serait de +0,2 Md€ (lettre C).
+**Ce que nous en tirons (calcul de l'auteur).** Hors ses deux enveloppes et les sept mesures de son livret, la candidate ne chiffre pas ses mesures : l'auteur les chiffre une à une. Plus gros postes : prélèvements sociaux +43,7 Md€ ; retraites, minima, famille, logement, santé et chômage -37,5 ; créations de postes -20,9 (350 000 postes, le bout le moins favorable de sa fourchette ; 14,9 avec 250 000) ; titularisation des AESH -4,0. Les classes de 19 élèves sont comptées zéro : leurs postes sont compris dans les créations de postes, et avec les effectifs projetés pour 2032 par la DEPP, les classes actuelles du primaire suffisent. Son livret ajoute six coûts et une recette : congé climatique -1,5 Md€, continuité des revenus -0,75, ordonnances vertes -0,7, reconversion -0,5, parc social de voitures -0,35, sécurité sociale alimentaire -0,009, et la cotisation qui finance le congé, +0,74 (la part payée par les employeurs publics, interne aux comptes publics, n'est pas comptée). Non comptés : le plan climat d'environ 10 Md€ du contre-budget des députés, qui n'est pas le programme, et les mesures sans paramètre. Aucun choix de calcul ne déplacerait le résultat « Et le déficit ? » : en ne comptant que les 30 200 postes du programme de juillet, le solde serait de -19,8 Md€ (le déficit se creuserait encore) ; avec les mesures juridiquement fragiles, dont la taxe Zucman, il serait de +0,2 Md€ (moins de la moitié du chemin vers 3 %).
 
-**À savoir.** Juridiquement fragile : la taxe Zucman (20 Md€ ; 18,26 à l'autre bout), exclue de la lettre (classement : choix daté, voir l'annexe C). Le solde repose sur les chiffrages de l'auteur. Le 15/11/2026, deux calculs indépendants trouvaient -2,9 et -21,3 Md€ ; rapprochés ligne par ligne, ils ont donné -14,1 Md€, solde publié le 16/11/2026. L'écart avec le solde actuel vient des créations de postes annoncées le 12/11/2026, de quatre mesures chiffrées depuis et de son livret du 24/11/2026 (détail en annexe A).
+**À savoir.** Juridiquement fragile : la taxe Zucman (20 Md€ ; 18,26 à l'autre bout), exclue du solde (classement : choix daté, voir l'annexe C). Le solde repose sur les chiffrages de l'auteur. Le 15/11/2026, deux calculs indépendants trouvaient -2,9 et -21,3 Md€ ; rapprochés ligne par ligne, ils ont donné -14,1 Md€, solde publié le 16/11/2026. L'écart avec le solde actuel vient des créations de postes annoncées le 12/11/2026, de quatre mesures chiffrées depuis et de son livret du 24/11/2026 (détail en annexe A).
 
 **Pour vérifier.** Les 11 montants annoncés, les chiffrages de l'auteur, le détail du solde et les 7 critères : [annexe A, Marine Tondelier](#annexe-a--marine-tondelier).
 
@@ -348,12 +347,12 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 *Candidat de La France humaniste, déclaré le 20 novembre 2026. Programme analysé : « Réussir à nouveau » (25 chapitres, publié le 20 novembre 2026, S329), lu le 23/11/2026 par un outil qui restitue un relevé du texte, deux fois, les lignes à montant étant relues sur la page. Il remplace les 20 propositions et la chronique d'août, qui sortent du calcul.*
 
-**En une phrase.** Selon le calcul de l'auteur, ses mesures creuseraient le déficit de 12,6 Md€ en 2032 ; trop peu de montants confrontés à un repère pour juger de leur fiabilité ; selon une autre lecture publiée, « Ça tient ? » serait C.
+**En une phrase.** Selon le calcul de l'auteur, le programme creuse le déficit de 12,6 Md€ ; trop peu de montants confrontés à un repère pour juger de leur fiabilité ; selon une autre lecture publiée, le programme ferait moins de la moitié du chemin vers 3 %.
 
 | Repère | Résultat (calcul de l'auteur) |
 | --- | --- |
 | Ce que le programme annonce | +9,3 Md€ en 2032 (total des 8 annonces chiffrées du candidat, calcul de l'auteur) |
-| Ça tient ? | **D** : -12,6 Md€ en 2032 (-0,4 point de PIB) |
+| Et le déficit ? | **Creuse le déficit de 12,6 Md€** : -12,6 Md€ en 2032 (-0,4 point de PIB). |
 | Avec les mesures juridiquement fragiles | Aucune mesure fragile |
 | Solde strict | Identique : aucune économie ni recette créditée au seul chiffre du candidat |
 | Chiffres fiables ? | Trop peu de chiffres vérifiables (0 montant confronté) |
@@ -363,7 +362,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 **Ce que disent les repères.** Aucun tiers n'a chiffré le programme, et il ne donne presque aucun montant de recette : aucun montant confronté. Deux repères servent au calcul. Niches : le total des niches fiscales (88,3 Md€ en 2026 selon l'annexe « Évaluation des voies et moyens » du PLF 2026 ; 91,83 Md€ en 2025 selon la Cour des comptes) et sociales (88,5 Md€ attendus en 2025, [annexe 4 du PLFSS 2026](https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1088679/file/PLFSS2026-Annexe4-20251014-183718-59-11_avec%20couverture-2.pdf)) confirme l'ordre de grandeur des 175 Md€. Impôt sur la fortune : 4,5 Md€ (Institut Avant-garde, 2026), le même repère que pour Marine Tondelier.
 
-**Ce que nous en tirons (calcul de l'auteur).** Recettes : un tiers des niches, +58,3 Md€, et l'impôt sur la fortune, +4,5. Coûts : budget climatique -22,5 (4,5 Md€ de plus chaque année), capitalisation -15, impôts de production -13,7, aide au développement -5,7, recherche -5, enseignants -3,3, prévention en santé -3,2, violences faites aux femmes -3. La bascule vers la CSG et le Fonds France sont comptés zéro, faute de savoir s'ils pèsent sur le solde. Un choix changerait la lettre : si le budget climatique se lit comme un niveau annuel de 4,5 Md€, le solde serait de +5,5 Md€ (lettre C).
+**Ce que nous en tirons (calcul de l'auteur).** Recettes : un tiers des niches, +58,3 Md€, et l'impôt sur la fortune, +4,5. Coûts : budget climatique -22,5 (4,5 Md€ de plus chaque année), capitalisation -15, impôts de production -13,7, aide au développement -5,7, recherche -5, enseignants -3,3, prévention en santé -3,2, violences faites aux femmes -3. La bascule vers la CSG et le Fonds France sont comptés zéro, faute de savoir s'ils pèsent sur le solde. Un choix déplacerait le résultat : si le budget climatique se lit comme un niveau annuel de 4,5 Md€, le solde serait de +5,5 Md€ (moins de la moitié du chemin vers 3 %).
 
 **À savoir.** Aucune mesure juridiquement fragile. Tout le solde tient à la ligne des niches : nous la créditons parce que « l'ensemble des niches » vaut liste, mais aucun tiers ne l'a chiffrée et le programme ne dit pas lesquelles survivraient. Avec un seul palier de 35 Md€, elle vaudrait 11,7 Md€ et le solde serait de -59,2 Md€. Les versements à la capitalisation sont de l'argent public placé sur des comptes individuels : ils comptent en dépense.
 
@@ -374,14 +373,14 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 *Candidat de Reconquête, candidature officialisée le 10 novembre 2026. Programme analysé : plan relayé par Reconquête (budget2027.fr, 24 mesures, sans date, S88), repris à son compte par le candidat dans son discours de Toulon du 21 novembre 2026, et site de campagne, sans montant (S198).*
 
-**En une phrase.** Après vérification, ses mesures creuseraient le déficit de 17,0 Md€ en 2032 ; les montants vérifiés sont enjolivés de 25,1 % (34,1 % à l'autre bout de nos fourchettes) ; selon d'autres lectures publiées, « Ça tient ? » serait A ou C.
+**En une phrase.** Après vérification, le programme creuse le déficit de 17,0 Md€ ; les montants vérifiés sont enjolivés de 25,1 % (34,1 % à l'autre bout de nos fourchettes) ; selon d'autres lectures publiées, le programme ramènerait le déficit sous 3 % ou ferait moins de la moitié du chemin vers 3 %. Avec les mesures juridiquement fragiles : réduit de 3,6 Md€.
 
 | Repère | Résultat (calcul de l'auteur) |
 | --- | --- |
 | Ce que le programme annonce | +140,0 Md€ en 2032 (total des 28 annonces chiffrées du candidat, calcul de l'auteur) |
-| Ça tient ? | **D** : -17,0 Md€ en 2032 (-0,6 point de PIB) |
-| Avec les mesures juridiquement fragiles | **C** : +3,6 Md€ |
-| Solde strict | -56,5 Md€ : sans les 39,5 Md€ d'économies et de recettes créditées au seul chiffre du candidat (sans lettre) |
+| Et le déficit ? | **Creuse le déficit de 17,0 Md€** : -17,0 Md€ en 2032 (-0,6 point de PIB). Avec les mesures juridiquement fragiles : réduit de 3,6 Md€. |
+| Avec les mesures juridiquement fragiles | **Réduit le déficit de 3,6 Md€, soit 5 % du chemin vers 3 %** : +3,6 Md€ |
+| Solde strict | -56,5 Md€ : sans les 39,5 Md€ d'économies et de recettes créditées au seul chiffre du candidat |
 | Chiffres fiables ? | **Enjolivés** : 25,1 % (19,48 Md€ d'écarts sur 77,7 Md€ confrontés, 8 montants) |
 | Transparence | 4 critères sur 7 |
 
@@ -393,7 +392,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 - Fin de l'aide publique au développement : 14 Md€ annoncés ; 3,17 Md€ de crédits en 2027, donnée officielle, 2026 (Sénat, PLF 2027). Surestimé de 10,83 Md€.
 - Fin de la politique de la ville : 8 Md€ annoncés ; 0,751 à 1,707 Md€ de dépenses propres de la politique de la ville, des crédits de l'État au PLF 2027 aux dépenses de 2032 renouvellement urbain compris, données officielles (Sénat, 2026) et calcul de l'auteur. Surestimé de 6,293 Md€ (7,249 à l'autre bout).
 
-**Ce que nous en tirons (calcul de l'auteur).** Les baisses de prélèvements, sans montant, sont chiffrées et comptées : CSG des actifs -107,1 Md€, successions en ligne directe -8,5, IFI -2,3 ; peines planchers -0,2. La réforme de l'assurance chômage annoncée le 26 novembre (douze mois d'indemnisation au plus, rien après une rupture conventionnelle) est créditée à son chiffre, 30 Md€, non vérifiable : sur les données de l'Unédic, deux de ses quatre paramètres se chiffrent (fin de l'indemnisation après une rupture conventionnelle, 9,4 Md€ d'allocations en 2024 ; durée de douze mois, près de 6 Md€), et ils se recoupent ; les deux autres ne se chiffrent pas avec les données publiées. Sur les 280 Md€, 108,1, rattachés à aucune mesure, ne sont pas comptés. Six lignes sans paramètre (14,7 Md€ annoncés) non plus, dont la fin de la gratuité des études pour les étudiants étrangers : le montant des droits n'est pas publié. Solde strict, sans les économies créditées à son seul chiffre : -56,5 Md€. Deux choix changeraient la lettre : en créditant le total de 280 Md€, le solde serait de +91,1 Md€ (lettre A) ; avec la CSG au chiffre du livre (87,5 Md€), de +2,6 Md€ (lettre C). Avec les mesures juridiquement fragiles, le solde est de +3,6 Md€ (lettre C) ; plusieurs choix de calcul le ramènent sous zéro (lettre D).
+**Ce que nous en tirons (calcul de l'auteur).** Les baisses de prélèvements, sans montant, sont chiffrées et comptées : CSG des actifs -107,1 Md€, successions en ligne directe -8,5, IFI -2,3 ; peines planchers -0,2. La réforme de l'assurance chômage annoncée le 26 novembre (douze mois d'indemnisation au plus, rien après une rupture conventionnelle) est créditée à son chiffre, 30 Md€, non vérifiable : sur les données de l'Unédic, deux de ses quatre paramètres se chiffrent (fin de l'indemnisation après une rupture conventionnelle, 9,4 Md€ d'allocations en 2024 ; durée de douze mois, près de 6 Md€), et ils se recoupent ; les deux autres ne se chiffrent pas avec les données publiées. Sur les 280 Md€, 108,1, rattachés à aucune mesure, ne sont pas comptés. Six lignes sans paramètre (14,7 Md€ annoncés) non plus, dont la fin de la gratuité des études pour les étudiants étrangers : le montant des droits n'est pas publié. Solde strict, sans les économies créditées à son seul chiffre : -56,5 Md€. Deux choix déplaceraient le résultat : en créditant le total de 280 Md€, le solde serait de +91,1 Md€ (le déficit reviendrait sous 3 %) ; avec la CSG au chiffre du livre (87,5 Md€), de +2,6 Md€ (moins de la moitié du chemin vers 3 %). Avec les mesures juridiquement fragiles, le solde est de +3,6 Md€ (moins de la moitié du chemin vers 3 %) ; plusieurs choix de calcul le ramènent sous zéro (le déficit se creuserait encore).
 
 **À savoir.** Juridiquement fragiles : prestations réservées aux Français (17,5 Md€), renouvelables (8), budget européen (14), carburants (-19,0). Le RSA limité à trois ans (4,8) est compté : aucun obstacle juridique documenté. Le niveau « enjolivés » tient à 59 M€ d'écart : trois choix de calcul sur la politique de la ville le feraient passer à « plutôt fiables » (paiements du renouvellement urbain lus à 1 Md€ en 2032, 24,97 % ; abattement de taxe foncière supposé prolongé après 2031, 24,89 % ; exonération des zones franches comptée à son niveau de 2027, 24,97 %). Le discours de Toulon est lu sur sa transcription ; aucun document nouveau n'a été publié depuis.
 
@@ -407,7 +406,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 | Repère | Résultat (calcul de l'auteur) |
 | --- | --- |
-| Ça tient ? | Sans objet : liste à part (signe du solde non établi) |
+| Et le déficit ? | Sans objet : liste à part (signe du solde non établi) |
 | Avec les mesures juridiquement fragiles | Sans objet : liste à part (signe du solde non établi) |
 | Chiffres fiables ? | Sans objet : liste à part (signe du solde non établi) |
 | Transparence | 0 critère sur 7 |
@@ -416,7 +415,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 **Ce que disent les repères.** Aucun montant confronté : les deux seuls montants sont par bénéficiaire, sans nombre de bénéficiaires ni périodicité. Seul contrôle possible : la dette citée par la lettre, 117,5 % du PIB au premier trimestre 2026, est exacte (Insee).
 
-**Ce que nous en tirons (calcul de l'auteur).** L'aide aux étudiants boursiers coûterait au plus 1,3 Md€ par an (656 000 boursiers en 2025-2026, SIES, x 2 000 €). L'avance jeunesse reste trop floue pour être chiffrée. Avec une seule mesure chiffrable, le programme est sous le seuil de trois mesures chiffrées ou chiffrables (choix daté, voir l'annexe C). Solde non calculé ; choix de calcul qui changerait la lettre : sans objet.
+**Ce que nous en tirons (calcul de l'auteur).** L'aide aux étudiants boursiers coûterait au plus 1,3 Md€ par an (656 000 boursiers en 2025-2026, SIES, x 2 000 €). L'avance jeunesse reste trop floue pour être chiffrée. Avec une seule mesure chiffrable, le programme est sous le seuil de trois mesures chiffrées ou chiffrables (choix daté, voir l'annexe C). Solde non calculé ; choix de calcul qui déplacerait le résultat : sans objet.
 
 **À savoir.** Aucune mesure juridiquement fragile signalée. La règle d'or sociale rétroactive est un transfert de l'État vers la Sécurité sociale. Elle est neutre pour le déficit de l'ensemble des administrations publiques, mais lourde pour l'État ; montant non chiffré. Les autres constats chiffrés de la lettre n'ont pas été vérifiés.
 
@@ -430,7 +429,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 | Repère | Résultat (calcul de l'auteur) |
 | --- | --- |
-| Ça tient ? | Sans objet : liste à part (signe du solde non établi) |
+| Et le déficit ? | Sans objet : liste à part (signe du solde non établi) |
 | Avec les mesures juridiquement fragiles | Sans objet : liste à part (signe du solde non établi) |
 | Chiffres fiables ? | Sans objet : liste à part (signe du solde non établi) |
 | Transparence | 0 critère sur 7 |
@@ -439,7 +438,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 **Ce que disent les repères.** Aucun montant confronté : aucun programme chiffré publié.
 
-**Ce que nous en tirons (calcul de l'auteur).** La hausse des salaires de 20 à 30 % est trop floue pour être chiffrée : part des cotisations, champ et calendrier non précisés. Solde non calculé : la candidate figure sur la liste à part, faute de programme chiffré. Choix de calcul qui changerait la lettre : sans objet.
+**Ce que nous en tirons (calcul de l'auteur).** La hausse des salaires de 20 à 30 % est trop floue pour être chiffrée : part des cotisations, champ et calendrier non précisés. Solde non calculé : la candidate figure sur la liste à part, faute de programme chiffré. Choix de calcul qui déplacerait le résultat : sans objet.
 
 **À savoir.** Obstacle juridique signalé, sans montant. La priorité à la production française dans la commande publique se heurte à l'égalité de traitement entre entreprises de l'UE (directive 2014/24/UE, article 18). Une origine de production n'est pas une nationalité d'entreprise : la mesure ne doit pas être lue comme une « préférence nationale ».
 
@@ -453,7 +452,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 | Repère | Résultat (calcul de l'auteur) |
 | --- | --- |
-| Ça tient ? | Sans objet : liste à part (signe du solde non établi) |
+| Et le déficit ? | Sans objet : liste à part (signe du solde non établi) |
 | Avec les mesures juridiquement fragiles | Sans objet : liste à part (signe du solde non établi) |
 | Chiffres fiables ? | Sans objet : liste à part (signe du solde non établi) |
 | Transparence | 0 critère sur 7 |
@@ -462,7 +461,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 **Ce que disent les repères.** Aucun montant confronté : aucun programme ni chiffrage publié.
 
-**Ce que nous en tirons (calcul de l'auteur).** Ces intentions n'ont aucun paramètre : aucune ne se chiffre. Solde non calculé : le candidat figure sur la liste à part, faute de programme. Choix de calcul qui changerait la lettre : sans objet.
+**Ce que nous en tirons (calcul de l'auteur).** Ces intentions n'ont aucun paramètre : aucune ne se chiffre. Solde non calculé : le candidat figure sur la liste à part, faute de programme. Choix de calcul qui déplacerait le résultat : sans objet.
 
 **À savoir.** Mesures juridiquement fragiles : sans objet, aucune mesure chiffrée. Transparence : aucun des 7 critères, faute de document.
 
@@ -476,7 +475,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 | Repère | Résultat (calcul de l'auteur) |
 | --- | --- |
-| Ça tient ? | Sans objet : liste à part (signe du solde non établi) |
+| Et le déficit ? | Sans objet : liste à part (signe du solde non établi) |
 | Avec les mesures juridiquement fragiles | Sans objet : liste à part (signe du solde non établi) |
 | Chiffres fiables ? | Sans objet : liste à part (signe du solde non établi) |
 | Transparence | 0 critère sur 7 |
@@ -485,7 +484,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 **Ce que disent les repères.** Aucun montant confronté : aucun programme 2027 publié.
 
-**Ce que nous en tirons (calcul de l'auteur).** Solde non calculé : le candidat figure sur la liste à part, faute de programme 2027 (choix de l'auteur du 28/11/2026). Le Plan Jeunesse ne porte que sur l'école et la jeunesse : il ne permet pas d'établir le signe du solde d'un programme. Choix de calcul qui changerait la lettre : sans objet.
+**Ce que nous en tirons (calcul de l'auteur).** Solde non calculé : le candidat figure sur la liste à part, faute de programme 2027 (choix de l'auteur du 28/11/2026). Le Plan Jeunesse ne porte que sur l'école et la jeunesse : il ne permet pas d'établir le signe du solde d'un programme. Choix de calcul qui déplacerait le résultat : sans objet.
 
 **À savoir.** Le livre-programme de 2022 a été lu en entier et chiffré avec la même grille que les autres programmes jusqu'au 28/11/2026 (résultats indicatifs, section « Corrections »). Ses annonces orales de 2026 (franceinfo, 12/11/2026) n'ont qu'une source de presse.
 
@@ -493,7 +492,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 ### Candidats retirés
 
-François Ruffin a retiré sa candidature le 21 novembre 2026. Sa fiche est gardée telle qu'elle était au 16 novembre 2026, hors de la grille et des pages ; une erreur de calcul y a été corrigée le 5 décembre 2026 (section « Corrections »).
+François Ruffin a retiré sa candidature le 21 novembre 2026. Sa fiche est gardée telle qu'elle était au 16 novembre 2026, hors de la grille et des pages ; une erreur de calcul y a été corrigée le 5 décembre 2026 (section « Corrections »). Elle garde l'ancien nom de l'axe « Et le déficit ? », « Ça tient ? », et ses lettres de A à D (correspondance en annexe B).
 
 #### François Ruffin (Debout !)
 
@@ -608,7 +607,7 @@ Les six cas-types, le détail par candidat et le tableau de la facture des progr
 
 Nous avons relu les documents de chaque candidat de la grille pour repérer les endroits où ils se contredisent : deux montants différents pour une même mesure, deux périmètres, deux calendriers, ou un total qui ne retombe pas sur la somme de ses lignes. La grille a été fixée le 7 décembre 2026, avant toute lecture, et appliquée de la même façon à tous ; chaque candidat a été relu deux fois, de façon indépendante. Seuls comptent les documents publiés par le candidat, sa campagne ou son parti en son nom. Ne sont pas retenus : un écart de 3 % ou moins, une annonce explicitement remplacée par une plus récente, une variante de formulation, une omission dans une synthèse, un chiffre donné comme approximation du détail qui l'accompagne, un point sans portée budgétaire.
 
-À lire avec prudence : un candidat qui publie beaucoup de documents chiffrés se contredit plus souvent qu'un candidat qui en publie peu. Le nombre de cas ne mesure pas la qualité d'un programme. Ces cas ne changent ni les soldes ni les lettres : ils décrivent les documents.
+À lire avec prudence : un candidat qui publie beaucoup de documents chiffrés se contredit plus souvent qu'un candidat qui en publie peu. Le nombre de cas ne mesure pas la qualité d'un programme. Ces cas ne changent ni les soldes ni les résultats de la grille : ils décrivent les documents.
 
 ### Gabriel Attal
 
@@ -691,31 +690,31 @@ Aucune incohérence retenue dans les documents lus.
 
 Chaque entrée suit les huit mêmes points, toujours dans le même ordre : 1. programme analysé et documents lus ; 2. ce que dit le programme ; 3. analyse de l'auteur ; 4. lignes vérifiées ; 5. mesures que le candidat ne chiffre pas ; 6. solde 2032 après vérification ; 7. transparence ; 8. sources.
 
-Deux conventions valent pour toutes les entrées. Un point de PIB vaut 30,2 Md€ : c'est une convention, fixée le 15 novembre 2026 et gardée depuis pour ne pas déplacer les seuils des lettres en cours de campagne (le budget 2027 retient pour 2026 un PIB de 3 051,4 Md€). Le déficit de départ est de 5,4 % du PIB en 2026 ; le repère est 3 % en 2032.
+Deux conventions valent pour toutes les entrées. Un point de PIB vaut 30,2 Md€ : c'est une convention, fixée le 15 novembre 2026 et gardée depuis pour ne pas déplacer les seuils de la grille en cours de campagne (le budget 2027 retient pour 2026 un PIB de 3 051,4 Md€). Le déficit de départ est de 5,4 % du PIB en 2026 ; le repère est 3 % en 2032.
 
 Quand nos repères forment une fourchette, l'écart retenu est le plus favorable au candidat ; l'autre bout est indiqué.
 
 ### Candidat par candidat
 
-Solde 2032 vérifié sans les mesures fragiles, en Md€ et en points de PIB (calcul de l'auteur). Transparence : nombre de critères remplis sur sept (plan chiffré publié, total en euros, total détaillé à plus de moitié, horizon, hypothèse de croissance, sources ou méthode, cible de déficit) ; elle ne change pas les lettres. Dernière colonne : les choix de calcul qui changeraient la lettre « Ça tient ? ».
+Solde 2032 vérifié sans les mesures fragiles, en Md€ et en points de PIB (calcul de l'auteur). Transparence : nombre de critères remplis sur sept (plan chiffré publié, total en euros, total détaillé à plus de moitié, horizon, hypothèse de croissance, sources ou méthode, cible de déficit) ; elle ne change pas les résultats de la grille. Dernière colonne : les choix de calcul qui feraient franchir un seuil de la méthode (zéro, la moitié du chemin, le chemin entier).
 
-| Candidat | Solde 2032 vérifié | Ça tient ? | Avec les mesures fragiles | Chiffres fiables ? | Transparence | Choix qui changeraient la lettre |
+| Candidat | Solde 2032 vérifié | Et le déficit ? | Avec les mesures fragiles | Chiffres fiables ? | Transparence | Choix qui déplaceraient le résultat |
 | --- | --- | --- | --- | --- | --- | --- |
-| Gabriel Attal | -60,9 Md€ (-2,02 pt) | D | aucune mesure fragile | enjolivés (49,7 % : 26,73 Md€ sur 53,8, 4 montants) | 5/7 | les trois étages du tableau lus comme des niveaux annuels et crédités en entier (150 Md€) : +67,2 (B) |
-| Raphaël Glucksmann | -89,8 Md€ (-2,97 pt) | D | D (-69,8) | trop peu de chiffres vérifiables (2 montants confrontés) | 2/7 | aucun |
-| David Lisnard | -245,6 Md€ (-8,13 pt) | D | D (-242,9) | enjolivés (26,2 % : 5,30 Md€ sur 20,2, 3 montants) | 3/7 | aucun |
-| Jean-Luc Mélenchon | -195,9 Md€ (-6,49 pt) | D | D (-180,9) | enjolivés (49,9 % : 59,36 Md€ sur 119,0, 16 montants) | 4/7 | aucun |
-| Marine Le Pen | -83,8 Md€ (-2,77 pt) | D | D (-70,7) | plutôt fiables (19,9 % : 19,38 Md€ sur 97,5, 22 montants) | 5/7 | lignes floues créditées au montant du candidat : +35,2 (C) ; lignes floues et totaux non détaillés crédités : +38,8 (B) |
-| Édouard Philippe | -25,9 Md€ (-0,86 pt) | D | aucune mesure fragile | trop peu de chiffres vérifiables (0 montant confronté) | 4/7 | totaux non détaillés crédités : +102,3 (A) ; lignes floues et totaux non détaillés crédités : +102,3 (A) |
-| Bruno Retailleau | +41,3 Md€ (+1,37 pt) | B | B (+44,9) | enjolivés (33,5 % : 22,54 Md€ sur 67,2, 14 montants) | 7/7 | lignes floues créditées au montant du candidat : +98,1 (A) ; lignes floues et totaux non détaillés crédités : +98,1 (A) ; écarts confrontés au milieu : +35,0 (C) ; écarts confrontés au maximum : +28,6 (C) |
-| Marine Tondelier | -38,9 Md€ (-1,29 pt) | D | D (-18,9) | plutôt fiables (18,7 % : 2,53 Md€ sur 13,5, 5 montants) | 1/7 | postes au programme de juillet seulement (30 200, 1,80) : -19,8 (+0,2 avec les fragiles, C) |
-| Dominique de Villepin | -12,6 Md€ (-0,42 pt) | D | aucune mesure fragile | trop peu de chiffres vérifiables (0 montant confronté) | 4/7 | budget de décarbonation lu comme un niveau annuel (4,5) : +5,5 (C) |
-| Éric Zemmour | -17,0 Md€ (-0,56 pt) | D | C (+3,6) | enjolivés (25,1 % : 19,48 Md€ sur 77,7, 8 montants) | 4/7 | totaux non détaillés crédités : +91,1 (A) ; lignes floues et totaux non détaillés crédités : +105,5 (A) ; écarts confrontés au milieu : -24,4 (-3,8 avec les fragiles, D) ; écarts confrontés au maximum : -31,7 (-11,1 avec les fragiles, D) ; chiffrages de l'auteur à l'autre bout : -23,1 (-2,5 avec les fragiles, D) ; CSG au chiffre du livre (87,5) : +2,6 (C) ; total de 280 Md€ crédité en entier : +91,1 (A) |
+| Gabriel Attal | -60,9 Md€ (-2,02 pt) | Creuse le déficit | aucune mesure fragile | enjolivés (49,7 % : 26,73 Md€ sur 53,8, 4 montants) | 5/7 | les trois étages du tableau lus comme des niveaux annuels et crédités en entier (150 Md€) : réduit le déficit de 67,2 Md€, soit 93 % du chemin vers 3 % |
+| Raphaël Glucksmann | -89,8 Md€ (-2,97 pt) | Creuse le déficit | Creuse le déficit de 69,8 Md€ | trop peu de chiffres vérifiables (2 montants confrontés) | 2/7 | aucun |
+| David Lisnard | -245,6 Md€ (-8,13 pt) | Creuse le déficit | Creuse le déficit de 242,9 Md€ | enjolivés (26,2 % : 5,30 Md€ sur 20,2, 3 montants) | 3/7 | aucun |
+| Jean-Luc Mélenchon | -195,9 Md€ (-6,49 pt) | Creuse le déficit | Creuse le déficit de 180,9 Md€ | enjolivés (49,9 % : 59,36 Md€ sur 119,0, 16 montants) | 4/7 | aucun |
+| Marine Le Pen | -83,8 Md€ (-2,77 pt) | Creuse le déficit | Creuse le déficit de 70,7 Md€ | plutôt fiables (19,9 % : 19,38 Md€ sur 97,5, 22 montants) | 5/7 | lignes floues créditées au montant du candidat : réduit le déficit de 35,2 Md€, soit 48 % du chemin vers 3 % ; lignes floues et totaux non détaillés crédités : réduit le déficit de 38,8 Md€, soit 53 % du chemin vers 3 % |
+| Édouard Philippe | -25,9 Md€ (-0,86 pt) | Creuse le déficit | aucune mesure fragile | trop peu de chiffres vérifiables (0 montant confronté) | 4/7 | totaux non détaillés crédités : ramène le déficit sous 3 % : le réduit de 102,3 Md€ ; lignes floues et totaux non détaillés crédités : ramène le déficit sous 3 % : le réduit de 102,3 Md€ |
+| Bruno Retailleau | +41,3 Md€ (+1,37 pt) | Réduit le déficit | Réduit le déficit de 44,9 Md€, soit 62 % du chemin vers 3 % | enjolivés (33,5 % : 22,54 Md€ sur 67,2, 14 montants) | 7/7 | lignes floues créditées au montant du candidat : ramène le déficit sous 3 % : le réduit de 98,1 Md€ ; lignes floues et totaux non détaillés crédités : ramène le déficit sous 3 % : le réduit de 98,1 Md€ ; écarts confrontés au milieu : réduit le déficit de 35,0 Md€, soit 48 % du chemin vers 3 % ; écarts confrontés au maximum : réduit le déficit de 28,6 Md€, soit 39 % du chemin vers 3 % |
+| Marine Tondelier | -38,9 Md€ (-1,29 pt) | Creuse le déficit | Creuse le déficit de 18,9 Md€ | plutôt fiables (18,7 % : 2,53 Md€ sur 13,5, 5 montants) | 1/7 | postes au programme de juillet seulement (30 200, 1,80) : creuse le déficit de 19,8 Md€ (avec les mesures fragiles : réduit le déficit de 0,2 Md€, soit moins de 1 % du chemin vers 3 %) |
+| Dominique de Villepin | -12,6 Md€ (-0,42 pt) | Creuse le déficit | aucune mesure fragile | trop peu de chiffres vérifiables (0 montant confronté) | 4/7 | budget de décarbonation lu comme un niveau annuel (4,5) : réduit le déficit de 5,5 Md€, soit 8 % du chemin vers 3 % |
+| Éric Zemmour | -17,0 Md€ (-0,56 pt) | Creuse le déficit | Réduit le déficit de 3,6 Md€, soit 5 % du chemin vers 3 % | enjolivés (25,1 % : 19,48 Md€ sur 77,7, 8 montants) | 4/7 | totaux non détaillés crédités : ramène le déficit sous 3 % : le réduit de 91,1 Md€ ; lignes floues et totaux non détaillés crédités : ramène le déficit sous 3 % : le réduit de 105,5 Md€ ; écarts confrontés au milieu : creuse le déficit de 24,4 Md€ (avec les mesures fragiles : creuse le déficit de 3,8 Md€) ; écarts confrontés au maximum : creuse le déficit de 31,7 Md€ (avec les mesures fragiles : creuse le déficit de 11,1 Md€) ; chiffrages de l'auteur à l'autre bout : creuse le déficit de 23,1 Md€ (avec les mesures fragiles : creuse le déficit de 2,5 Md€) ; CSG au chiffre du livre (87,5) : réduit le déficit de 2,6 Md€, soit 4 % du chemin vers 3 % ; total de 280 Md€ crédité en entier : ramène le déficit sous 3 % : le réduit de 91,1 Md€ |
 
 
 ### Deux soldes : ce que le programme annonce, ce que nous avons pu vérifier
 
-« Annoncé » : le total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur, règle du 23/11/2026) ; les économies non détaillées et les mesures juridiquement fragiles y entrent, les mesures qu'il ne chiffre pas n'y entrent pas. L'écart entre l'annoncé et le vérifié se lit en cinq postes, en Md€ (un poste positif : l'annonce est plus favorable au solde que notre vérification). « Solde strict » : le solde vérifié sans les économies et recettes créditées au seul chiffre du candidat (annexe B, règle 2), publié sans lettre.
+« Annoncé » : le total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur, règle du 23/11/2026) ; les économies non détaillées et les mesures juridiquement fragiles y entrent, les mesures qu'il ne chiffre pas n'y entrent pas. L'écart entre l'annoncé et le vérifié se lit en cinq postes, en Md€ (un poste positif : l'annonce est plus favorable au solde que notre vérification). « Solde strict » : le solde vérifié sans les économies et recettes créditées au seul chiffre du candidat (annexe B, règle 2), publié hors de la grille.
 
 | Candidat | Annoncé | Annonces chiffrées | Non détaillé ou non crédité | Juridiquement fragile | Corrigé par un repère | Non chiffré par le candidat | Autres lectures | Vérifié | Solde strict |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -850,9 +849,9 @@ Lignes annoncées avec un montant et non comptées dans le solde :
 | Plan eau : 600 M€ de crédits existants redéployés (400 du Plan eau, 200 du Fonds vert) | 0,6 Md€ | Sans effet sur le solde de 2032 (méthode, § 2) | Redéploiement de crédits nommés (400 M€ du Plan eau, 200 M€ du Fonds vert) : levier précis, effet nul sur le solde (décision du 28/11/2026, 10 h 32) ; les investissements sur les réseaux passent par des prêts de la Banque des Territoires, remboursés sur la durée des ouvrages, hors solde |
 | Subventions à la géoénergie doublées, portées à 160 M€ par an dès 2027 | 0,08 Md€ | Sans effet sur le solde de 2032 (méthode, § 2) | Redéploiement de budgets « sous-consommés dans d'autres secteurs, notamment la biomasse » : effet nul, comme le plan eau ; décision du 28/11/2026, 23 h 47 |
 
-Choix de calcul qui changeraient la lettre :
+Choix de calcul qui déplaceraient le résultat :
 
-- Les trois étages du tableau lus comme des niveaux annuels et crédités en entier (150 Md€) : +67,2 Md€ (B).
+- Les trois étages du tableau lus comme des niveaux annuels et crédités en entier (150 Md€) : réduit le déficit de 67,2 Md€, soit 93 % du chemin vers 3 %.
 
 Remarques de calcul :
 
@@ -970,7 +969,7 @@ Non chiffrées, paramètres manquants : un million de pompes à chaleur à 1 €
 | Baisse de la CSG sur les salaires jusqu'à 4 000 € net par mois (barème du simulateur) | -22,0 | Chiffrée par l'auteur, bout favorable au candidat retenu (méthode, § 2) | Mesure précise sur la plage publiée (décision du 28/11/2026) : pour un net avant mesure d'au plus 4 000 € par mois, la part de 6,8 % de la CSG est remplacée par un barème par tranches d'assiette (2,6 % jusqu'à 1,4 SMIC, 8,1 % de 1,4 à 1,6, 9,1 % de 1,6 à 2,2, 9,3 % au-delà) ; la part de 2,4 % et la CRDS ne changent pas ; gain de 84,21 € par mois au SMIC, 104,26 € à 2 000 € net, 54,71 € à 4 000 € net (barème du simulateur, calcul de l'auteur) ; coût = CSG sur les salaires, même base que pour Gabriel Attal et Éric Zemmour (107,1 Md€ de CSG d'activité en 2024, DREES, dont deux tiers sur les salaires du privé et 18,3 % sur ceux du public), multipliée par la part de cette CSG que la mesure rend, calculée sur la distribution des salaires nets en équivalent temps plein (privé, 2025 ; public, 2024 ; Insee) : 16,82 pour le privé et 5,17 pour le public, 21,99 (calcul de l'auteur) ; au-delà de 4 000 € net, barème non publié : la baisse s'arrête (lecture la plus favorable au candidat, § 2, règle 6) ; autre bout : décroissance du barème prolongée jusqu'à extinction (assiette d'environ 7 150 € par mois), sur la base de l'autre bout de la ligne d'Attal (95 Md€, toute la CSG d'activité sauf celle des indépendants), 23,76 ; la mesure vaut pour tous les salariés, du privé comme du public (lecture de l'auteur) ; temps partiels comptés en équivalent temps plein, ce qui minore le coût ; salaires de 2024 et 2025 non revalorisés (calcul statique) ; formule : synthese/calcul_r30_csg_glucksmann.py |
 | **Solde sans les mesures juridiquement fragiles** | **-89,8** |  |  |
 | Contribution exceptionnelle de 5 % au-delà de 100 M€, une seule année | 0,0 | Sans effet sur le solde de 2032 (méthode, § 2) ; juridiquement fragile, hors du solde principal | Recette d'une seule année : nulle en 2032 ; risque de contentieux (confiscatoire) : fragile ; repère statique : 5 % de l'assiette du promoteur, environ 1 000 Md€, soit 50 Md€ ; après réactions, selon le CAE (Focus n° 118 et 124, 2025) : perte de 74 % du rendement mécanique d'une taxe de 2 % sur la même assiette, non comptée (règle 10) |
-| Taxe Zucman de 2 % (sans montant du candidat) | +20,0 | Chiffrée par l'auteur, bout favorable au candidat retenu (méthode, § 2) ; juridiquement fragile, hors du solde principal | Mesure précise : 20 (G. Zucman, promoteur de la mesure, hypothèse sourcée la plus favorable) à 18,26 (CAE, Focus n° 124, octobre 2025, p. 15, recettes mécaniques) ; fragile (même grille que pour Ruffin et Mélenchon) : exclue de la lettre ; autre bout : 18,26, rendement mécanique du CAE (4,75 jusqu'au 05/12/2026). Après réactions, selon le CAE (Focus n° 124, 2025) : 4,75 Md€, non compté (règle 10) |
+| Taxe Zucman de 2 % (sans montant du candidat) | +20,0 | Chiffrée par l'auteur, bout favorable au candidat retenu (méthode, § 2) ; juridiquement fragile, hors du solde principal | Mesure précise : 20 (G. Zucman, promoteur de la mesure, hypothèse sourcée la plus favorable) à 18,26 (CAE, Focus n° 124, octobre 2025, p. 15, recettes mécaniques) ; fragile (même grille que pour Ruffin et Mélenchon) : exclue du solde ; autre bout : 18,26, rendement mécanique du CAE (4,75 jusqu'au 05/12/2026). Après réactions, selon le CAE (Focus n° 124, 2025) : 4,75 Md€, non compté (règle 10) |
 | Solde avec elles | -69,8 |  |  |
 
 Lignes annoncées avec un montant et non comptées dans le solde :
@@ -1322,10 +1321,10 @@ Lignes annoncées avec un montant et non comptées dans le solde :
 | Harmoniser au niveau européen la fiscalité sur les tabacs et l'alcool afin d'éteindre la fraude | 3,0 Md€ | Non comptée : levier, liste ou mécanisme non décrit par le candidat (méthode, § 2) | Harmonisation européenne à l'unanimité, sans paramètre |
 | (sans thème) : Mesures du Gouvernement PLF 2027 acceptées par le RN | 3,6 Md€ | Non comptée : levier, liste ou mécanisme non décrit par le candidat (méthode, § 2) | Mesures du gouvernement non listées : total sans détail, non crédité (méthode, § 2, règle 4) |
 
-Choix de calcul qui changeraient la lettre :
+Choix de calcul qui déplaceraient le résultat :
 
-- Floues créditées au montant du candidat : +35,2 Md€ (C).
-- Floues et totaux non détaillés crédités : +38,8 Md€ (B).
+- Floues créditées au montant du candidat : réduit le déficit de 35,2 Md€, soit 48 % du chemin vers 3 %.
+- Floues et totaux non détaillés crédités : réduit le déficit de 38,8 Md€, soit 53 % du chemin vers 3 %.
 
 Remarques de calcul :
 
@@ -1460,7 +1459,7 @@ Lignes annoncées avec un montant et non comptées dans le solde :
 Remarques de calcul :
 
 - Non chiffrées (0) : barème des successions, défense, magistrats, médecins, versement automatique des prestations, énergies renouvelables ramenées « dans le droit commun » (sommes réinvesties dans le nucléaire, sans montant), objectif de 40 % des retraites capitalisées (116 Md€, sans calendrier) ; alignement de la CSG des actifs sur 6,6 % dit compris dans les 120.
-- Condition de cinq ans de résidence (8 Md€ annoncés, 2,7 après vérification) : classée juridiquement fragile, comme pour le programme de Retailleau, donc exclue de la lettre ; son montant reste confronté pour « Chiffres fiables ? ».
+- Condition de cinq ans de résidence (8 Md€ annoncés, 2,7 après vérification) : classée juridiquement fragile, comme pour le programme de Retailleau, donc exclue du solde ; son montant reste confronté pour « Chiffres fiables ? ».
 - Doubler les effectifs dans les juridictions correctionnelles (page Sécurité) : effectifs de ces juridictions non trouvés ; seuls les procureurs sont chiffrés par l'auteur (2 225 magistrats du parquet au 2 janvier 2025) ; juges et greffiers restent non chiffrés.
 - Entretien au Figaro Magazine du 26/11/2026 (sécurité, justice, immigration) : aucun montant budgétaire nouveau. Mesures nouvelles sans montant, non chiffrées : réseau d'établissements disciplinaires pour jeunes délinquants, revalorisation financière des enquêteurs, fin de la carte scolaire « au moins en milieu urbain », titres de séjour légaux « en dessous de 100 000 par an ». Économie annoncée sans montant, non créditée : détenus dangereux accueillis dans les prisons de pays partenaires contre « un accord financier inférieur à 130 euros par place ». Les « 30 000 places de prison » qui « manquent » sont un constat : l'engagement compté reste celui de son site, vingt mille places.
 - Capitalisation des retraites : comptée depuis le 06/12/2026, un point de PIB par an (30,2 Md€), le plus élevé de ses deux chiffres du 22/11/2026 ; trois points de cotisation, environ 22,2 Md€, à l'autre bout. Les pistes de financement de la transition (désindexation des pensions au-dessus d'au moins 2 000 € et abattement de 10 % « certaines années ») n'ont pas de durée : non créditées.
@@ -1673,7 +1672,7 @@ Remarques de calcul :
 - Interdiction des aides publiques aux crèches privées lucratives, « réorientées » vers les places publiques (programme, partie 3, chapitre 3) : 0,52 Md€ d'économie comptés depuis le 06/12/2026, prestation de service unique et financements associés versés à ces crèches en 2023 (Cnaf, rapport n° 2660 de l'Assemblée nationale, mai 2024), au périmètre le plus étroit du texte ; autre bout non trouvé.
 - Plans thématiques et d'investissement du site (douze documents, septembre à décembre 2026) lus le 06/12/2026 : AAH portée au SMIC, congé d'accueil de 20 semaines par parent, majoration des allocations familiales dès 14 ans, AESH fonctionnaires, CVEC et postes de la PJJ, comptés depuis cette date ; juges des enfants et psychologues comptés 0, car ils peuvent relever d'enveloppes déjà comptées (violences faites aux enfants, hôpital). Non chiffrées faute de paramètre ou de donnée : pensions d'invalidité au SMIC, 100 000 soignants à l'hôpital et 300 000 dans le médico-social (horizon non publié), 360 lits de pédopsychiatrie, 8 000 contrats doctoraux par an, revalorisation de la PreParE, suppression du quotient conjugal (avec le crédit d'impôt par enfant, sans montant), gratuité de l'enseignement supérieur hors CVEC, repas à 1 € au Crous, 30 000 logements étudiants par an, contrats d'engagement de service public, contrats d'études paramédicaux, protections périodiques, contraception et traitement de la ménopause remboursés, redevances des agences de l'eau. Les plans d'investissement (logement et bâtiment, automobile, textile) et le plan mer remplacent depuis le 06/12/2026 l'enveloppe de planification écologique du document budgétaire ; les rénovations, que le plan logement chiffre, sont confrontées au repère, et depuis le même jour, comme chez Marine Tondelier, la sortie des chaudières (plan logement) et la location abordable (plan automobile).
 - Nouveaux réacteurs nucléaires (EPR2) : arrêter le programme de nouveau nucléaire (L'Avenir en commun, page lue le 7 décembre 2026). Hors du solde, pour tous les programmes : le financement prévu est un prêt de l'État à EDF, qui pèse sur la dette et non sur le déficit que mesure la grille ; le coût pour l'État de la bonification de ce prêt, qui toucherait le déficit, n'est chiffré par aucune source lue (non trouvé) ; le contrat de prix garanti ne joue qu'après la mise en service, visée en 2038 pour le premier réacteur (EDF, 18 décembre 2025). La Commission européenne examine ces aides depuis le 31 mars 2026. Non vérifié : le traitement, en comptabilité nationale, d'un prêt public dont le remboursement serait jugé incertain.
-- Rémunérations publiques indexées sur l'inflation : comptées à coût nul, tous les montants étant en euros constants de 2026 (convention appliquée à tous, méthode, limite 12). Face à un point d'indice gelé jusqu'en 2032, la mesure coûterait 27,2 Md€ : cet autre bout est publié en variante, hors de la lettre.
+- Rémunérations publiques indexées sur l'inflation : comptées à coût nul, tous les montants étant en euros constants de 2026 (convention appliquée à tous, méthode, limite 12). Face à un point d'indice gelé jusqu'en 2032, la mesure coûterait 27,2 Md€ : cet autre bout est publié en variante, hors du solde.
 
 #### 7. Transparence : les 7 critères
 
@@ -1766,7 +1765,7 @@ Notre chiffrage, à la valeur la plus favorable au candidat (autre bout entre pa
 - Réservistes portés de 45 000 à 250 000 : coût de 0,77 Md€ (1,21) ; calcul de l'auteur, plancher.
 - Trois jours de carence dans la fonction publique : économie de 0,29 Md€ (0,11 pour l'État seul) ; même repère que pour Bruno Retailleau et Jean-Luc Mélenchon (revue de dépenses IGF-IGAS, juillet 2024).
 - Suppression intégrale de la réduction de loyer de solidarité (page « Logement », mise à jour le 20/11/2026) : coût de 0,9 Md€ (1,3) ; la RLS réduit d'autant les APL à la charge de l'État ; même repère que pour Marine Tondelier (cible de la loi de finances pour 2026 ; projet initial à l'autre bout). La contrepartie, des objectifs de production à négocier avec les bailleurs, n'est pas chiffrée.
-- « Près de 150 milliards d'économies » : total sans les mesures qui le composent, non crédité ; la lettre obtenue en le créditant est donnée au point 6.
+- « Près de 150 milliards d'économies » : total sans les mesures qui le composent, non crédité ; le résultat obtenu en le créditant est donné au point 6.
 
 Non chiffrées, paramètres manquants, comptées 0 : impôt sur le revenu nul pendant trois ans après une naissance pour les classes moyennes et 3 000 € de réduction par an pour les familles plus aisées, plafonds de donation doublés pendant trois ans, durée du RSA limitée, fusion ou privatisation d'agences, défense (hors service national et réservistes, comptés à part), 8 EPR, convergence du SMIC et des pensions à Mayotte ; pages relues le 06/12/2026 (« Logement » et « Handicap » mises à jour le 20/11, « Santé » le 30/11) : premier achat des moins de 35 ans sans droits de mutation, prélèvement forfaitaire unique sur les loyers de location longue durée, IFI supprimé sur les logements loués en longue durée (ajouté le 7 décembre 2026 : aucun chiffrage de cette seule exclusion trouvé ; les recettes de toute l'IFI, autre mesure, ne disent pas son coût), donations défiscalisées pour un premier achat, prêt à taux zéro à chaque naissance, temps partiel parental payé en entier pendant deux mois, plan pour la garde d'enfants, répit de 15 jours par an pour les aidants les plus mobilisés, cumul de l'AAH et d'un salaire pendant un an, 100 000 places d'habitat inclusif d'ici 2035, 14 000 médecins formés par an, 20 000 assistants médicaux et 10 000 infirmiers en pratique avancée, classes allégées en maternelle et en primaire, soutien scolaire universel, 100 000 ingénieurs par an. La TVA des logements neufs reversée aux maires est un transfert entre administrations, sans effet sur le solde.
 
@@ -1798,10 +1797,10 @@ Lignes annoncées avec un montant et non comptées dans le solde :
 | 50 Md€ d'aides aux entreprises en moins | 50,0 Md€ | Non comptée : levier, liste ou mécanisme non décrit par le candidat (méthode, § 2) | « aucun instrument ni montant par dispositif » : économie floue, non créditée ; créditée au bout favorable |
 | Économies annoncées au-delà des mesures détaillées (« près de 150 milliards d'économies ») | 150,0 Md€ | Non comptée : levier, liste ou mécanisme non décrit par le candidat (méthode, § 2) | « Ramener le déficit sous 2,5 % de la richesse nationale à la fin du quinquennat, soit près de 150 milliards d'économies » ; moitié dépenses sociales, un quart État et collectivités, un quart croissance ; aucun montant par mesure : non crédité (total sans les mesures qui le composent, même règle pour tous les candidats) ; le candidat ne dit pas si ce total est un cumul ou un niveau annuel ; règle de lecture du 23/11/2026 (18 h 31) : économie sur une année, à la fin du quinquennat, ce que dit aussi la phrase du site, qui relie le total à la cible de déficit ; 150, moins le quart attendu de la croissance (37,5), moins les retraites (13,7) et les postes (14,93) comptés à part, moins l'assurance chômage (5,66) = 78,21 à l'autre bout ; lecture en cumul : 150 / 5 = 30 par an, rien ne reste (variante) |
 
-Choix de calcul qui changeraient la lettre :
+Choix de calcul qui déplaceraient le résultat :
 
-- Totaux non détaillés crédités : +102,3 Md€ (A).
-- Floues et totaux non détaillés crédités : +102,3 Md€ (A).
+- Totaux non détaillés crédités : ramène le déficit sous 3 % : le réduit de 102,3 Md€.
+- Floues et totaux non détaillés crédités : ramène le déficit sous 3 % : le réduit de 102,3 Md€.
 
 Remarques de calcul :
 
@@ -1988,19 +1987,19 @@ Lignes annoncées avec un montant et non comptées dans le solde :
 | Cotisation dédiée de 1 % | 6,0 Md€ | Sans effet sur le solde de 2032 (méthode, § 2) | Cotisation nouvelle de 1 % des salaires versée sur des comptes individuels de capitalisation : ni recette ni dépense publique (méthode, § 2, règle 12, b) ; neutre pour le solde, et non plus ligne non créditée pour doute de mécanisme |
 | Fin des CEE (dite autofinancée) | 4,0 Md€ | Sans effet sur le solde de 2032 (méthode, § 2) | « coût budgétaire nul » : les CEE ne passent pas par le budget |
 
-Choix de calcul qui changeraient la lettre :
+Choix de calcul qui déplaceraient le résultat :
 
-- Floues créditées au montant du candidat : +98,1 Md€ (A).
-- Floues et totaux non détaillés crédités : +98,1 Md€ (A).
-- Écarts confrontés au milieu : +35,0 Md€ (C).
-- Écarts confrontés au maximum : +28,6 Md€ (C).
+- Floues créditées au montant du candidat : ramène le déficit sous 3 % : le réduit de 98,1 Md€.
+- Floues et totaux non détaillés crédités : ramène le déficit sous 3 % : le réduit de 98,1 Md€.
+- Écarts confrontés au milieu : réduit le déficit de 35,0 Md€, soit 48 % du chemin vers 3 %.
+- Écarts confrontés au maximum : réduit le déficit de 28,6 Md€, soit 39 % du chemin vers 3 %.
 
 Remarques de calcul :
 
 - Mesures précises non chiffrées faute de donnée (0) : épargne retraite, intérêts d'emprunt déductibles, dons de 150 000 €, statut du bailleur, indemnisation des expulsions, seniors, stocks d'uranium ; thèmes Justice, Sécurité, Santé « à venir ».
 - Réserves, alignement sur l'Agirc-Arrco et cotisation de 1 % : doutes de mécanisme (revenus déjà placés, régime des partenaires sociaux, comptes individuels), sans obstacle juridique documenté : lignes non créditées.
 - Hausse mécanique de l'impôt sur les sociétés annoncée (4 Md€, 3,75 après vérification) : non créditée, comme tout effet mécanique sur une autre assiette (méthode, § 2, règle 11) ; son montant reste vérifié pour « Chiffres fiables ? » ; variante qui la crédite publiée.
-- Condition de cinq ans de séjour (3,6 Md€ annoncés, conditionnés au référendum) : confrontée au même repère que pour le programme de Lisnard (2,7 après vérification), toujours fragile donc exclue de la lettre.
+- Condition de cinq ans de séjour (3,6 Md€ annoncés, conditionnés au référendum) : confrontée au même repère que pour le programme de Lisnard (2,7 après vérification), toujours fragile donc exclue du solde.
 - Peines planchers pour les violences envers les dépositaires de l'autorité publique : peines minimales ciblées, et non générales, non chiffrées (choix de l'auteur du 27/11/2026).
 - Site relu le 06/12/2026 (19 thèmes, 144 mesures). Thème « L'enseignement supérieur », publié les 1er et 2 décembre 2026 : droits d'inscription portés à environ 1 000 € en licence et 2 500 € en master pour les résidents, avec des exonérations sans paramètre, recette affectée aux universités et absente du livret des comptes publics, non créditée (méthode, § 2, règle 3) ; bourses relevées « aux trois niveaux » sans montant pour deux d'entre eux, annoncées sans dépense nouvelle, non chiffrées ; INSPE supprimés, mais les deux années de master rémunérées existent déjà depuis la réforme de 2026 (effet nul) ; année de réflexion, universités des métiers et Agence nationale de la recherche renforcée, sans paramètre, non chiffrées ; étudiants étrangers, déjà comptés dans la ligne d'immigration, au chiffre du livret des comptes publics, que le livret [« Reprendre le contrôle de l'immigration »](https://www.avecretailleau.fr/api/media/file/LR_Reprendre%20le%20contro%CC%82le%20de%20l'immigration%20v111126-3.pdf) du 11/11/2026 reprend ; le livret [« Rendre à l'université sa grandeur »](https://www.avecretailleau.fr/api/media/file/LR_Rendre%20a%CC%80%20luniversite%CC%81%20sa%20grandeur%20v261126%20(1).pdf) du 26/11/2026 en publie les paramètres (200 000 étudiants étrangers au lieu de 445 000, droits de 11 000 à 13 000 € pour les étudiants hors Union européenne, exonérations réservées) ; bourses des plus modestes portées au niveau du RSA, financées par redéploiement, sans nombre de bénéficiaires : non chiffrées. Mesures d'immigration mises à jour le 30 novembre et d'IA le 23 novembre : ajouts sans montant, montants comptés inchangés.
 - Nouveaux réacteurs nucléaires (EPR2) : six EPR2, et huit de plus si l'avancement des six premiers est satisfaisant (site du candidat, mesure mise à jour le 22 septembre 2026). Hors du solde, pour tous les programmes : le financement prévu est un prêt de l'État à EDF, qui pèse sur la dette et non sur le déficit que mesure la grille ; le coût pour l'État de la bonification de ce prêt, qui toucherait le déficit, n'est chiffré par aucune source lue (non trouvé) ; le contrat de prix garanti ne joue qu'après la mise en service, visée en 2038 pour le premier réacteur (EDF, 18 décembre 2025). La Commission européenne examine ces aides depuis le 31 mars 2026. Non vérifié : le traitement, en comptabilité nationale, d'un prêt public dont le remboursement serait jugé incertain.
@@ -2196,7 +2195,7 @@ Notre chiffrage, à la valeur la plus favorable à la candidate (autre bout entr
 - Prélèvements sociaux : CSG +1 point, recette de 18,0 Md€ (15,06 hors revenus du capital) ; CSG sur les revenus du capital +3 points, 6,0 (5,79) ; cotisation vieillesse +0,2 point par an, 7,40 (5,92) ; +1 point de cotisation au-delà du plafond, 0,9 ; fin des exonérations de cotisations au-delà de 1,6 SMIC, 8,0 (6,0) ; fin des exonérations sur les heures supplémentaires, 3,39 (2,4). Calcul de l'auteur : un point de CSG vaut 16,9 à 18,0 Md€ (CSG 2024, DREES ; même repère que chez Villepin et Zemmour) ; +1,4 point sur le capital, 2,7 à 2,8 Md€ (amendements au PLFSS 2026) ; 739,9 Md€ de masse salariale privée soumise à cotisations en 2025 (Urssaf, somme des quatre trimestres reconstituée à partir du quatrième ; même assiette que sa cotisation du congé climatique) ; point déplafonné 7,1 Md€ moins point plafonné 6,2 (rapport de la Sécurité sociale, 2024) ; aucun chiffrage à 1,6 SMIC : 8 Md€ au-delà de 2 SMIC (A.-L. Delatte, citée au Sénat, 2025), borne basse de la mesure, 6 selon G. Cette, repères antérieurs à la réforme des allègements de 2026 ; heures supplémentaires : 2,485 Md€ (PLACSS 2025) plus 0,9 de déduction patronale (2,4 au total selon le Sénat, 2025). Cotisations sociales étendues à l'épargne salariale, à l'intéressement, à la participation et aux actions gratuites (p. 117) : recette de 3,7 Md€, chiffrage d'un tiers (direction de la Sécurité sociale, PLFSS 2026, annexe 4 : cotisations équivalentes en 2026, nettes du forfait social, qui cesse de s'appliquer) ; 4,9 bruts non comptés ; si seules les cotisations vieillesse étaient visées, le gain serait plus faible (non trouvé).
 - Impôts : suppression de l'abattement de 10 % des retraités, recette de 5,3 Md€ (4,5), donnée officielle, 2025 (dépense fiscale ; 4,5 selon la Cour des comptes) ; ISF rétabli, 4,5 (1,9), chiffrage d'un tiers, 2026 (Institut Avant-garde), la composante climatique, sans paramètre, n'étant pas créditée ; l'autre bout est un calcul de l'auteur : ISF de 2017 après plafonnement, 4,2 Md€ (Sénat, rapport d'information n° 42, 2019), moins l'IFI de 2025, 2,3 Md€ (DGFiP, 2026) ; niche Copé supprimée, 7,1 (5,7), donnée officielle (Cour des comptes, observations définitives de juin 2026 : 7,1 Md€ par an en moyenne de 2019 à 2024 ; autre bout : 5,7 Md€, coût de 2025 inscrit au projet de loi de finances pour 2026, même rapport) ; CVAE rétablie, 4,02, au niveau actuel faute de niveau annoncé : recettes de 2025 (« Évaluation des voies et moyens », tome I, annexe au PLF 2027 ; 4,3 jusqu'au 6 décembre 2026, chiffre du livret de Bruno Retailleau) ; 15 au niveau de 2020, non retenu ; taxe sur les transactions financières à 0,7 %, 1,88 (1,43) ; taxe sur les services numériques à 5 %, 0,59 (0,52) ; PFU +3 points, 0,8 (0) ; gazole des poids lourds au tarif normal, 1,35 (1,27). Pour les quatre dernières : calcul de l'auteur sur les rendements cités dans les amendements aux PLF 2025 et 2026.
 - Économies : financement public de l'enseignement privé sous contrat ramené à 50 %, 3,49 Md€ (2,83), calcul de l'auteur sur les 10,4 Md€ de fonds publics de 2022 (DEPP, citée par la mission Vannier-Weissberg, 2024) ; crédit d'impôt recherche recentré sur les PME et ETI, 2,5 (0,4), chiffrage d'un tiers (CAE, 2024 et 2025), comme chez Ruffin.
-- Taxe Zucman de 2 % au-delà de 100 M€ : recette de 20 Md€ (18,26) ; chiffrage d'un promoteur, 2025 (G. Zucman), et d'un tiers, 2025 (CAE, Focus n° 124, S343, rendement mécanique) ; après réactions : 4,75 Md€ selon le CAE, environ 5 Md€ selon une tribune d'économistes (S118), non comptés (règle 10) ; mesure juridiquement fragile, comme chez les autres candidats qui la proposent : exclue de la lettre.
+- Taxe Zucman de 2 % au-delà de 100 M€ : recette de 20 Md€ (18,26) ; chiffrage d'un promoteur, 2025 (G. Zucman), et d'un tiers, 2025 (CAE, Focus n° 124, S343, rendement mécanique) ; après réactions : 4,75 Md€ selon le CAE, environ 5 Md€ selon une tribune d'économistes (S118), non comptés (règle 10) ; mesure juridiquement fragile, comme chez les autres candidats qui la proposent : exclue du solde.
 
 Chiffrés par l'auteur le 23/11/2026 : salaires de la recherche +10 % (1,01 Md€ ; 1,53 à l'autre bout), suppression de la contribution de vie étudiante (0,17), 500 Maisons France Services (0,024 ; depuis le 06/12/2026, 0,038 à la base de calcul de la candidate) ; classes de 19 élèves et de 12 en éducation prioritaire : comptées 0, comprises dans les créations de postes.
 
@@ -2258,7 +2257,7 @@ Non chiffrées, paramètres manquants : allocations familiales dès le premier e
 | Pensions alimentaires défiscalisées pour ceux qui les reçoivent | -0,12 | Chiffrée par un tiers, bout favorable au candidat retenu (méthode, § 2) | « Défiscaliser les pensions alimentaires pour les personnes qui les reçoivent » (programme de juillet 2026, p. 68, proposition 12, S341), sans montant ; mesure plus large que celle de Gabriel Attal (pensions reçues pour les enfants) ; chiffrage d'un tiers d'une partie de la mesure seulement : 121 M€ par an pour les enfants mineurs (direction de la législation fiscale, revenus de 2022, citée par le rapport n° 2121 de la commission des affaires sociales de l'Assemblée nationale, novembre 2025), même repère que chez Gabriel Attal, compté en entier (règle 5) ; part non couverte (enfants majeurs, autres pensions alimentaires) : non trouvé, jamais évaluée faute de données à l'administration fiscale (amendement n° 34 au texte n° 2121, S456), non estimée (méthode, § 2, règle 17 (b)) ; la déduction du parent qui verse n'est pas supprimée dans l'annonce ; ligne ajoutée le 7 décembre 2026 (choix de l'auteur du 7 décembre 2026) |
 | Cotisations sociales étendues à l'épargne salariale, à l'intéressement, à la participation et aux actions gratuites | +3,7 | Chiffrée par un tiers, bout favorable au candidat retenu (méthode, § 2) | « Etendre les cotisations à l'épargne salariale, l'intéressement, la participation et l'attribution gratuite d'actions », pour « une augmentation des ressources de la branche vieillesse » (programme de juillet 2026, p. 117, S341), sans montant ni taux ; chiffrage d'un tiers : 3,7 Md€, cotisations de sécurité sociale équivalentes, nettes du forfait social, sur ces sommes en 2026 (direction de la Sécurité sociale, PLFSS 2026, annexe 4, tableau 9, prévision, S373 : participation 1,3 ; intéressement 1,8 ; plan d'épargne entreprise 0,6 ; stock-options et actions gratuites 0,0) ; le forfait social n'est dû que sur des sommes exclues de l'assiette des cotisations : il cesse de s'appliquer, d'où le montant net ; 4,9 Md€ bruts, qui le compteraient deux fois, ne sont pas comptés ; si « les cotisations » ne visaient que la branche vieillesse, le gain serait plus faible : montant non trouvé ; calcul statique, sans réaction des entreprises (méthode, § 2, règle 10) ; annexe 4 du PLFSS 2027 non trouvée ; ligne ajoutée le 7 décembre 2026 (choix de l'auteur du 7 décembre 2026) |
 | **Solde sans les mesures juridiquement fragiles** | **-38,9** |  |  |
-| Taxe Zucman de 2 % au-delà de 100 M€ | +20,0 | Chiffrée par l'auteur, bout favorable au candidat retenu (méthode, § 2) ; juridiquement fragile, hors du solde principal | Même traitement que Glucksmann : 20 (G. Zucman) à 18,26 (CAE, Focus n° 124, octobre 2025, p. 15, recettes mécaniques) ; fragile pour tous les candidats : exclue de la lettre ; autre bout : 18,26, rendement mécanique du CAE (4,75 jusqu'au 05/12/2026). Après réactions, selon le CAE (Focus n° 124, 2025) : 4,75 Md€, non compté (règle 10) |
+| Taxe Zucman de 2 % au-delà de 100 M€ | +20,0 | Chiffrée par l'auteur, bout favorable au candidat retenu (méthode, § 2) ; juridiquement fragile, hors du solde principal | Même traitement que Glucksmann : 20 (G. Zucman) à 18,26 (CAE, Focus n° 124, octobre 2025, p. 15, recettes mécaniques) ; fragile pour tous les candidats : exclue du solde ; autre bout : 18,26, rendement mécanique du CAE (4,75 jusqu'au 05/12/2026). Après réactions, selon le CAE (Focus n° 124, 2025) : 4,75 Md€, non compté (règle 10) |
 | Solde avec elles | -18,9 |  |  |
 
 Lignes annoncées avec un montant et non comptées dans le solde :
@@ -2267,9 +2266,9 @@ Lignes annoncées avec un montant et non comptées dans le solde :
 | --- | --- | --- | --- |
 | Plan climat du contre-budget 2027 des députés (environ 10 Md€) | 10,0 Md€ | Sans effet sur le solde de 2032 (méthode, § 2) | Document des députés pour 2027, pas le programme ; sans ventilation, il recouvre en partie les mesures chiffrées ci-dessous (rénovations, leasing) : 0, -10 à l'autre bout |
 
-Choix de calcul qui changeraient la lettre :
+Choix de calcul qui déplaceraient le résultat :
 
-- Postes au programme de juillet seulement (30 200, 1,80) : -19,8 Md€ (+0,2 avec les fragiles, C).
+- Postes au programme de juillet seulement (30 200, 1,80) : creuse le déficit de 19,8 Md€ ; avec les mesures fragiles, réduit le déficit de 0,2 Md€, soit moins de 1 % du chemin vers 3 %.
 
 Remarques de calcul :
 
@@ -2282,7 +2281,7 @@ Remarques de calcul :
 - AESH, salaires de la recherche, Maisons France Services et CVEC chiffrés par l'auteur (audit ; Maisons France Services à la base de calcul de la candidate depuis le 06/12/2026) ; classes de 19 et de 12 comptées 0, comprises dans les créations de postes déjà comptées.
 - Livret « Pour un État-providence climatique » (24/11/2026), lu le 06/12/2026 : congé climatique et sa cotisation, reconversion, continuité des revenus, ordonnances vertes, sécurité sociale alimentaire et parc social de voitures électriques ajoutés ou repris à ses chiffres. Depuis le 06/12/2026, ses bases de calcul sont des chiffres de la candidate : 30 000 € d'aide de l'État par rénovation et 400 € par naissance pour les ordonnances vertes sont confrontés à nos repères, la participation de l'État aux Maisons France Services est comptée à sa base (non vérifiable) ; le parc social de voitures est confronté au chiffrage du promoteur.
 - Nouveaux réacteurs nucléaires (EPR2) : mettre fin aux programmes EPR-2 (programme de juillet 2026). Hors du solde, pour tous les programmes : le financement prévu est un prêt de l'État à EDF, qui pèse sur la dette et non sur le déficit que mesure la grille ; le coût pour l'État de la bonification de ce prêt, qui toucherait le déficit, n'est chiffré par aucune source lue (non trouvé) ; le contrat de prix garanti ne joue qu'après la mise en service, visée en 2038 pour le premier réacteur (EDF, 18 décembre 2025). La Commission européenne examine ces aides depuis le 31 mars 2026. Non vérifié : le traitement, en comptabilité nationale, d'un prêt public dont le remboursement serait jugé incertain.
-- Rémunérations publiques indexées sur l'inflation : comptées à coût nul, tous les montants étant en euros constants de 2026 (convention appliquée à tous, méthode, limite 12). Face à un point d'indice gelé jusqu'en 2032, la mesure coûterait 24,8 Md€ : cet autre bout est publié en variante, hors de la lettre.
+- Rémunérations publiques indexées sur l'inflation : comptées à coût nul, tous les montants étant en euros constants de 2026 (convention appliquée à tous, méthode, limite 12). Face à un point d'indice gelé jusqu'en 2032, la mesure coûterait 24,8 Md€ : cet autre bout est publié en variante, hors du solde.
 
 #### 7. Transparence : les 7 critères
 
@@ -2415,9 +2414,9 @@ Lignes annoncées avec un montant et non comptées dans le solde :
 | Fonds France : regroupement des actifs de l'État, 100 Md€ supplémentaires pour l'investissement | 100,0 Md€ | Sans effet sur le solde de 2032 (méthode, § 2) | Opération financière sur des actifs publics existants, origine des 100 Md€ non dite : pas d'effet établi sur le solde de 2032, compté zéro, signalé ; autre bout : 20 par an si c'est une dépense budgétaire étalée sur cinq ans |
 | Consortium européen d'intelligence artificielle : dotation initiale d'1 Md€ par membre | 1,0 Md€ | Sans effet sur le solde de 2032 (méthode, § 2) | Dotation initiale, donc ponctuelle : 0 en 2032 (méthode, § 2, règle 1) ; 1 à l'autre bout ; les 400 Md€ visés sont une capacité d'emprunt européenne |
 
-Choix de calcul qui changeraient la lettre :
+Choix de calcul qui déplaceraient le résultat :
 
-- Budget de décarbonation lu comme un niveau annuel (4,5) : +5,5 Md€ (C).
+- Budget de décarbonation lu comme un niveau annuel (4,5) : réduit le déficit de 5,5 Md€, soit 8 % du chemin vers 3 %.
 
 Remarques de calcul :
 
@@ -2426,7 +2425,7 @@ Remarques de calcul :
 - Abolition des impôts de production : comptée (aucun texte ne la dit neutre ou couverte). Bascule des cotisations vers la CSG : comptée zéro, le candidat ne disant pas si elle est neutre pour les finances publiques ; 10 Md€ de coût à l'autre bout.
 - Mesures aux paramètres précis sans repère trouvé au 23/11/2026, non comptées : Défense à 3,5 % du PIB (prop. 50) : visée par la loi de programmation 2031-2036, niveau de 2032 non dit ; un objectif de 3,5 % du PIB à l'horizon 2035 a été voté à l'article 1er de l'actualisation de la loi de programmation (loi n° 2026-791 du 16/08/2026, art. 1er : au moins 2,5 % du PIB en 2030 et objectif de 3,5 % à l'horizon 2035 ; texte lu le 29/11/2026) : écart à la trajectoire en vigueur non mesurable ; 100 000 places d'EHPAD et de logements intermédiaires sur dix ans (prop. 151) : partage entre les deux types de places non dit ; coût public par place non publié (CNSA, situation budgétaire des EHPAD en 2023, novembre 2025 : 10,75 Md€ de la branche autonomie et 4,05 Md€ des départements pour les EHPAD publics et privés non lucratifs, sans nombre de places) ; non chiffré ; 500 000 logements par an dont 100 000 sociaux, « en réorientant les aides à la pierre » (prop. 107) : financement dit par redéploiement, aucun montant ; Bourses de 400 € par mois pour les 18-25 ans, remboursables à taux zéro (prop. 147) : c'est une avance, le nombre de bénéficiaires et le taux de remboursement ne sont pas dits ; non chiffré ; 15 000 places pour primo-délinquants (prop. 72) : nature des places non dite ; Part du budget de l'État consacrée aux associations portée à 2,5 % (prop. 167) ; 150 000 emplois associatifs au SMIC et chèque de 30 € (prop. 168 et 170), dits financés par le redéploiement des niches ; Revenu garanti de 1 000 € par mois pour les artistes (prop. 246) ; 5 000 artistes résidents (prop. 199) ; Dépense par élève +20 % à dix ans (prop. 188) ; 2 500 contrats CIFRE (prop. 211) ; service militaire volontaire à 5 000 places (prop. 52) ; Contrats pour différence couvrant 95 % de la facture d'électricité (prop. 116 et 236) ; carte mobilité de 100 € (prop. 112) ; Prix du carburant maintenu entre 1,75 et 2,50 € par litre par modulation de l'accise (prop. 4) ; 1 000 fonctionnaires pour 75 brigades spécialisées (prop. 66) : lus comme un redéploiement, les effectifs étant « strictement stabilisés » (prop. 63) ; 0,05 s'ils s'ajoutent
 - Nouveaux réacteurs nucléaires (EPR2) : poursuivre le programme des six EPR2 (« Réussir à nouveau », chapitre 1). Hors du solde, pour tous les programmes : le financement prévu est un prêt de l'État à EDF, qui pèse sur la dette et non sur le déficit que mesure la grille ; le coût pour l'État de la bonification de ce prêt, qui toucherait le déficit, n'est chiffré par aucune source lue (non trouvé) ; le contrat de prix garanti ne joue qu'après la mise en service, visée en 2038 pour le premier réacteur (EDF, 18 décembre 2025). La Commission européenne examine ces aides depuis le 31 mars 2026. Non vérifié : le traitement, en comptabilité nationale, d'un prêt public dont le remboursement serait jugé incertain.
-- Rémunérations publiques indexées sur l'inflation : comptées à coût nul, tous les montants étant en euros constants de 2026 (convention appliquée à tous, méthode, limite 12). Face à un point d'indice gelé jusqu'en 2032, la mesure coûterait 24,8 Md€ : cet autre bout est publié en variante, hors de la lettre.
+- Rémunérations publiques indexées sur l'inflation : comptées à coût nul, tous les montants étant en euros constants de 2026 (convention appliquée à tous, méthode, limite 12). Face à un point d'indice gelé jusqu'en 2032, la mesure coûterait 24,8 Md€ : cet autre bout est publié en variante, hors du solde.
 
 #### 7. Transparence : les 7 critères
 
@@ -2589,15 +2588,15 @@ Lignes annoncées avec un montant et non comptées dans le solde :
 | Subventions aux associations « politisées » | 1,5 Md€ | Non comptée : levier, liste ou mécanisme non décrit par le candidat (méthode, § 2) | Non crédité : critère « politisées » non défini ; à l'autre bout, le montant annoncé est crédité |
 | Économies annoncées au-delà des mesures détaillées (total de 280 Md€ par an) | 108,1 Md€ | Non comptée : levier, liste ou mécanisme non décrit par le candidat (méthode, § 2) | « un grand plan d'économie de 280 milliards d'euros, 140 milliards pour financer les baisses d'impôts [...], 140 milliards pour combler le déficit public » ; les mesures détaillées font 171,87 Md€ (plan relayé par Reconquête, 141,87, et réforme de l'assurance chômage annoncée le 26/11/2026, 30) ; le reste (108,13) n'est rattaché à aucune mesure : non crédité, variante seulement |
 
-Choix de calcul qui changeraient la lettre :
+Choix de calcul qui déplaceraient le résultat :
 
-- Totaux non détaillés crédités : +91,1 Md€ (A).
-- Floues et totaux non détaillés crédités : +105,5 Md€ (A).
-- Écarts confrontés au milieu : -24,4 Md€ (-3,8 avec les fragiles, D).
-- Écarts confrontés au maximum : -31,7 Md€ (-11,1 avec les fragiles, D).
-- Chiffrages de l'auteur à l'autre bout : -23,1 Md€ (-2,5 avec les fragiles, D).
-- CSG au chiffre du livre (87,5) : +2,6 Md€ (C).
-- Total de 280 Md€ crédité en entier : +91,1 Md€ (A).
+- Totaux non détaillés crédités : ramène le déficit sous 3 % : le réduit de 91,1 Md€.
+- Floues et totaux non détaillés crédités : ramène le déficit sous 3 % : le réduit de 105,5 Md€.
+- Écarts confrontés au milieu : creuse le déficit de 24,4 Md€ ; avec les mesures fragiles, creuse le déficit de 3,8 Md€.
+- Écarts confrontés au maximum : creuse le déficit de 31,7 Md€ ; avec les mesures fragiles, creuse le déficit de 11,1 Md€.
+- Chiffrages de l'auteur à l'autre bout : creuse le déficit de 23,1 Md€ ; avec les mesures fragiles, creuse le déficit de 2,5 Md€.
+- CSG au chiffre du livre (87,5) : réduit le déficit de 2,6 Md€, soit 4 % du chemin vers 3 %.
+- Total de 280 Md€ crédité en entier : ramène le déficit sous 3 % : le réduit de 91,1 Md€.
 
 Remarques de calcul :
 
@@ -2605,7 +2604,7 @@ Remarques de calcul :
 - Sur les 280 Md€ annoncés à Toulon, 171,87 sont rattachés à des mesures détaillées (plan relayé par Reconquête, 141,87 ; réforme de l'assurance chômage, 30) ; le reste, 108,13, n'est rattaché à aucune mesure : non crédité, variante publiée.
 - Non chiffrées (0) : remigration, logement social réservé, déserts médicaux, école, suppression des « principaux impôts de production » (sans liste ni montant), retraites (64 ans puis 65 ans, capitalisation : une seule source de presse).
 - L'effet de la suppression de la CSG déductible sur l'impôt sur le revenu n'est pas compté, comme tout effet mécanique sur une autre assiette (méthode, § 2, règle 11) ; le compter réduirait le coût de la mesure (montant non trouvé).
-- Limitation du RSA à trois ans (4,8 Md€) : non classée fragile, faute d'obstacle juridique documenté (même traitement que chez Philippe) ; comptée dans la lettre, non vérifiable faute de repère de tiers.
+- Limitation du RSA à trois ans (4,8 Md€) : non classée fragile, faute d'obstacle juridique documenté (même traitement que chez Philippe) ; comptée dans le solde, non vérifiable faute de repère de tiers.
 
 #### 7. Transparence : les 7 critères
 
@@ -2669,7 +2668,7 @@ L'aide d'au moins 2 000 € par étudiant boursier de première et deuxième ann
 
 **Solde après vérification en 2032 : non calculé ; le candidat figure sur la liste à part, comme Natacha Polony et Teddy Riner : sa lettre ne contient qu'une mesure chiffrable, sous le seuil de trois mesures chiffrées ou chiffrables (choix daté, voir l'annexe C).**
 
-Sans objet : aucun tableau de solde, le signe du solde n'est pas établi. Choix de calcul qui changeraient la lettre : sans objet (liste à part, aucune lettre).
+Sans objet : aucun tableau de solde, le signe du solde n'est pas établi. Choix de calcul qui déplaceraient le résultat : sans objet (liste à part).
 
 #### 7. Transparence : les 7 critères
 
@@ -2723,7 +2722,7 @@ La hausse des salaires de 20 à 30 % est trop floue pour être chiffrée (part d
 
 **Solde après vérification en 2032 : non calculé ; la candidate figure sur la liste à part, faute de programme chiffré.**
 
-Sans objet : aucun montant publié. Choix de calcul qui changeraient la lettre : sans objet (liste à part, aucune lettre).
+Sans objet : aucun montant publié. Choix de calcul qui déplaceraient le résultat : sans objet (liste à part).
 
 #### 7. Transparence : les 7 critères
 
@@ -2773,7 +2772,7 @@ Sans objet : aucun montant publié. Les intentions de la section 2 n'ont aucun p
 
 **Solde après vérification en 2032 : non calculé ; le candidat figure sur la liste à part, faute de programme.**
 
-Sans objet : aucun montant publié. Choix de calcul qui changeraient la lettre : sans objet (liste à part, aucune lettre).
+Sans objet : aucun montant publié. Choix de calcul qui déplaceraient le résultat : sans objet (liste à part).
 
 #### 7. Transparence : les 7 critères
 
@@ -2817,7 +2816,7 @@ Sans programme 2027, aucune mesure n'est chiffrée par l'auteur. Le Plan Jeuness
 
 **Solde après vérification en 2032 : non calculé ; le candidat figure sur la liste à part, faute de programme 2027.**
 
-Choix de calcul qui changeraient la lettre : sans objet (liste à part, aucune lettre).
+Choix de calcul qui déplaceraient le résultat : sans objet (liste à part).
 
 #### 7. Transparence : les 7 critères
 
@@ -2845,13 +2844,13 @@ Méthode gelée le 15/11/2026, la même pour tous les candidats. Les choix faits
 
 La grille juge la qualité du chiffrage des programmes, pas la valeur des mesures ni les candidats. Elle place chacun sur deux axes, sans note unique ni rang ; dans chaque case, les noms sont rangés par ordre alphabétique (les pages interactives les tirent au hasard). Fabien Roussel, sans programme 2027 publié, est sur la liste à part depuis le 28/11/2026.
 
-- **Ça tient ?** Le solde des mesures du programme en 2032, après vérification, est comparé au chemin entre le déficit de 2026 (5,4 % du PIB) et 3 % en 2032 : 2,4 points de PIB, soit 72,5 Md€ (un point de PIB 2026 vaut 30,2 Md€). A : tout le chemin ; B : plus de la moitié (36,2 Md€) ; C : moins de la moitié ; D : le déficit se creuse. Les mesures juridiquement fragiles (obstacle constitutionnel, conventionnel ou européen documenté) sont exclues de la lettre, et la lettre avec elles est donnée à côté. Parti pris assumé : l'engagement européen de revenir sous 3 %, mesuré en fin de mandat pour tous.
+- **Et le déficit ?** Le solde des mesures du programme en 2032, après vérification, est comparé au chemin entre le déficit de 2026 (5,4 % du PIB) et 3 % en 2032 : 2,4 points de PIB, soit 72,5 Md€ (un point de PIB 2026 vaut 30,2 Md€). Le résultat s'écrit en un mot et un montant : le programme creuse le déficit, le réduit en faisant une part du chemin, ou le ramène sous 3 %. On additionne ce que les mesures du programme coûtent et rapportent en 2032. Ce n'est pas une prévision du déficit de 2032. Les mesures juridiquement fragiles (obstacle constitutionnel, conventionnel ou européen documenté) sont exclues du solde, et le résultat avec elles est donné à côté. Parti pris assumé : l'engagement européen de revenir sous 3 %, mesuré en fin de mandat pour tous. Dans la méthode et le jeu de données, cet axe s'appelle « Ça tient » et ses niveaux A, B, C et D : A, tout le chemin ; B, plus de la moitié (36,2 Md€) ; C, moins de la moitié ; D, le déficit se creuse. Ces lettres restent des noms de calcul : elles ne sont plus affichées, sauf dans les lignes datées des corrections, de l'historique et de l'annexe C.
 - **Chiffres fiables ?** Les écarts qui enjolivent le programme (coût sous-estimé, économie ou recette surestimée) sont rapportés aux montants confrontés à un repère public, au bas de nos fourchettes : fiables sous 10 %, plutôt fiables de 10 à 25 %, enjolivés de 25 à 50 %, très enjolivés au-delà. Moins de trois montants confrontés : « trop peu de chiffres vérifiables », ce qui signale un programme trop peu chiffré pour être vérifié, pas un programme exact. Dans la méthode et le jeu de données, cet axe s'appelle « Il dit vrai », ses niveaux A, B, C et D, et le dernier cas « rien à vérifier ».
 
 ### Règles de calcul, les mêmes pour tous
 
 1. Niveau de 2032 : un montant annuel sans année est supposé en vigueur en 2032 ; une recette ponctuelle compte zéro ; une enveloppe pluriannuelle est divisée par sa durée.
-2. Lignes précises (levier, liste ou paramètre identifiés) créditées et confrontées à un repère quand il en existe un ; lignes floues non créditées ; total annoncé sans les mesures qui le composent non crédité, la lettre obtenue en le créditant étant donnée. Depuis le 24/11/2026, un « solde strict » est publié à côté, sans lettre : il retire les économies et les recettes créditées au seul chiffre du candidat, sans repère, sans chiffrage d'un tiers et sans calcul de l'auteur sur une donnée officielle.
+2. Lignes précises (levier, liste ou paramètre identifiés) créditées et confrontées à un repère quand il en existe un ; lignes floues non créditées ; total annoncé sans les mesures qui le composent non crédité, le résultat obtenu en le créditant étant donné. Depuis le 24/11/2026, un « solde strict » est publié à côté, hors de la grille : il retire les économies et les recettes créditées au seul chiffre du candidat, sans repère, sans chiffrage d'un tiers et sans calcul de l'auteur sur une donnée officielle.
 3. Coûts annoncés sans financement comptés en entier ; mesures aux paramètres précis que le candidat ne chiffre pas chiffrées par l'auteur (« calcul de l'auteur », formule et sources dans la fiche).
 4. Notre incertitude profite au candidat (valeur sourcée la plus favorable, autre bout publié) ; son imprécision ne le protège pas : de deux chiffres du candidat pour une même mesure, le moins favorable est retenu.
 5. Aucun gain de croissance au-delà du consensus ; calcul statique, sans effet sur les comportements ni sur les taux, y compris dans les chiffrages de tiers repris (depuis le 5 décembre 2026) : quand un tiers publie un montant statique et un montant après réactions, le statique sert de repère et l'autre est cité dans la ligne, non compté.
@@ -2864,7 +2863,7 @@ La grille juge la qualité du chiffrage des programmes, pas la valeur des mesure
 
 **Il n'existe aucune évaluation indépendante d'ensemble des programmes 2027** : l'Institut Montaigne annonce la sienne pour le premier trimestre 2027. Chaque chiffre de candidat a donc été confronté (1) à une donnée officielle quand elle existe (Cour des comptes, DREES, DGAFP, CRE, documents budgétaires du Parlement), (2) sinon au chiffrage, par un tiers, d'une mesure comparable, notamment ceux de l'Institut Montaigne pour les législatives de 2024 (S110, S111), qui portaient sur des mesures proches de celles du RN et de LFI. Ces chiffrages datent de 2024, à horizon 2027, et leur périmètre peut différer de la mesure 2027. Dix des 67 montants confrontés reposent sur le seul repère de l'Institut Montaigne : six sur ses chiffrages de 2024 (réserver les prestations de solidarité aux étrangers ayant au moins 5 ans ETP travaillés en France (Marine Le Pen) ; remplacement de l'AME par l'AMU (Marine Le Pen) ; part fiscale pleine dès le deuxième enfant (Marine Le Pen) ; réformer la fiscalité des donations (Marine Le Pen) ; garantie d'autonomie des jeunes (Jean-Luc Mélenchon) ; AME remplacée par une aide d'urgence (David Lisnard)) et quatre sur ses chiffrages de 2022 (prêt « jeunes ménages français » transformé en subvention à la naissance du 3e enfant (Marine Le Pen) ; cantine gratuite (Jean-Luc Mélenchon) ; cinq ans de séjour pour les prestations (Bruno Retailleau) ; cinq ans de résidence pour les allocations non contributives (David Lisnard)) (décompte de l'auteur sur le jeu de données, 05/12/2026). Le point d'indice a un second repère (Bercy, 2026, S291), comme l'audiovisuel public et l'AME du plan de Sarah Knafo relayé par Reconquête (projet de loi de finances pour 2027). Le ratio de l'Institut Montaigne sur la fraude n'est pas retenu comme repère.
 
-Quatre verdicts, attribués par des règles : **cohérent** (écart faible ou nul) ; **surestimé ou sous-estimé** (écart chiffré, intégré au solde après vérification) ; **juridiquement fragile** (obstacle juridique documenté : constitutionnel, européen ou contractuel ; mesure hors de la lettre « Ça tient ? » ; c'est le verdict de la ligne quand aucun repère de la même mesure n'existe, sinon le montant est confronté comme les autres ; « à risque » dans la méthode et le jeu de données) ; **non vérifiable** (aucun repère public : montant non confronté). Deux libellés s'y ajoutent dans les tableaux : « favorable au solde » (coût annoncé supérieur au repère, ou recette annoncée inférieure) et « enveloppe » (montant choisi par le candidat, sans ventilation). Le solde 2032 après vérification suit les règles de calcul ci-dessus : une ligne non vérifiable y est créditée si elle est précise, non créditée si elle est floue (règle 2). C'est une analyse de l'auteur, pas une évaluation indépendante : calcul statique, sans effets de comportement ni bouclage macroéconomique, avec des repères souvent de 2022 ou 2024 (année toujours affichée), non réactualisés. Les dépenses sont comptées brutes, sans déduire l'impôt ni les cotisations qu'elles rapportent ensuite aux administrations, et une recette ou une baisse d'impôt sans son effet mécanique sur une autre assiette, sauf quand le chiffrage d'un tiers inclut ces effets (règle 6). Les lignes vérifiées de chaque programme figurent au point 4 de son entrée en annexe A.
+Quatre verdicts, attribués par des règles : **cohérent** (écart faible ou nul) ; **surestimé ou sous-estimé** (écart chiffré, intégré au solde après vérification) ; **juridiquement fragile** (obstacle juridique documenté : constitutionnel, européen ou contractuel ; mesure hors du solde ; c'est le verdict de la ligne quand aucun repère de la même mesure n'existe, sinon le montant est confronté comme les autres ; « à risque » dans la méthode et le jeu de données) ; **non vérifiable** (aucun repère public : montant non confronté). Deux libellés s'y ajoutent dans les tableaux : « favorable au solde » (coût annoncé supérieur au repère, ou recette annoncée inférieure) et « enveloppe » (montant choisi par le candidat, sans ventilation). Le solde 2032 après vérification suit les règles de calcul ci-dessus : une ligne non vérifiable y est créditée si elle est précise, non créditée si elle est floue (règle 2). C'est une analyse de l'auteur, pas une évaluation indépendante : calcul statique, sans effets de comportement ni bouclage macroéconomique, avec des repères souvent de 2022 ou 2024 (année toujours affichée), non réactualisés. Les dépenses sont comptées brutes, sans déduire l'impôt ni les cotisations qu'elles rapportent ensuite aux administrations, et une recette ou une baisse d'impôt sans son effet mécanique sur une autre assiette, sauf quand le chiffrage d'un tiers inclut ces effets (règle 6). Les lignes vérifiées de chaque programme figurent au point 4 de son entrée en annexe A.
 
 | Repère | Valeur | Source |
 | --- | --- | --- |
@@ -2897,7 +2896,7 @@ Quatre verdicts, attribués par des règles : **cohérent** (écart faible ou nu
 
 ### Les sept critères de transparence
 
-Transparence : nombre de critères remplis sur sept (plan chiffré publié, total en euros, total détaillé à plus de moitié, horizon, hypothèse de croissance, sources ou méthode, cible de déficit) ; elle ne change pas les lettres. Chaque critère est noté oui ou non, avec sa justification, au point 7 de chaque entrée de l'annexe A.
+Transparence : nombre de critères remplis sur sept (plan chiffré publié, total en euros, total détaillé à plus de moitié, horizon, hypothèse de croissance, sources ou méthode, cible de déficit) ; elle ne change pas les résultats de la grille. Chaque critère est noté oui ou non, avec sa justification, au point 7 de chaque entrée de l'annexe A.
 
 Plan chiffré publié en ligne : oui si le document porte plus de la moitié des montants retenus et s'il est publié en ligne par le candidat ou son parti, ou sur un site vers lequel l'un des deux renvoie (règle confirmée le 15/11/2026, condition de publication précisée le 28/11/2026).
 
@@ -2914,7 +2913,7 @@ Règles du 28 novembre 2026, décidées avant le calcul de leur effet, les même
 Deux conventions de ce dossier ne sont pas celles de tous les sites qui chiffrent les programmes. Elles s'appliquent à tous les candidats.
 
 - **Le programme du candidat d'abord.** Une mesure n'est retenue que si le candidat la porte lui-même : son programme, son site, une déclaration rapportée par deux sources indépendantes. Un document de son parti antérieur à sa candidature sert de contexte ; il ne fonde une ligne que si le candidat le reprend (choix de l'auteur du 28 novembre 2026). Un site qui attribue au candidat tout le programme de son parti trouvera donc des mesures que cette grille ne compte pas.
-- **Les salaires publics indexés sur l'inflation comptent zéro.** Tous les montants de la grille sont en euros constants de 2026 : maintenir le pouvoir d'achat des agents publics ne coûte rien dans cette unité (choix de l'auteur du 15 novembre 2026, limite 12 ci-dessous). Comparée à un point d'indice gelé jusqu'en 2032, la même mesure a un coût : il est publié en variante dans chaque fiche concernée, sans entrer dans la lettre.
+- **Les salaires publics indexés sur l'inflation comptent zéro.** Tous les montants de la grille sont en euros constants de 2026 : maintenir le pouvoir d'achat des agents publics ne coûte rien dans cette unité (choix de l'auteur du 15 novembre 2026, limite 12 ci-dessous). Comparée à un point d'indice gelé jusqu'en 2032, la même mesure a un coût : il est publié en variante dans chaque fiche concernée, sans entrer dans le solde.
 
 Application. Les 28 et 29 novembre 2026, les sources citées sans avoir été ouvertes ont été lues, ou retirées, dans toutes les fiches et dans la bibliographie ; les agrégateurs et le comparateur de programmes en sont sortis (les sondages relevés par France-Vote et PrésiTracker restent cités, comme contexte). Quelques documents restent cités sans avoir été lus (livres, émissions, vidéos, un fichier introuvable) : chacun porte ce qui a été tenté et la source par laquelle son contenu est connu, et aucun ne fonde seul une ligne. Depuis le 29 novembre 2026, un contrôle automatique refuse la publication si une source affichée renvoie à un agrégateur, ou se dit non lue sans ces mentions.
 
@@ -2934,7 +2933,7 @@ Application. Les 28 et 29 novembre 2026, les sources citées sans avoir été ou
 
 **Limites de la méthode (gelée le 15/11/2026).** Points relevés par la relecture des verdicts du 15/11/2026 ou par les calculs de contrôle (refaits sans voir le premier, par une autre session de l'assistant), non tranchés et publiés comme tels ; chacun peut déplacer un solde.
 
-1. Exclure de la lettre une dépense juridiquement fragile (une baisse de taxe sur les carburants, par exemple) améliore « Ça tient ? » : la règle s'applique aux coûts comme aux recettes.
+1. Exclure du solde une dépense juridiquement fragile (une baisse de taxe sur les carburants, par exemple) améliore le résultat « Et le déficit ? » : la règle s'applique aux coûts comme aux recettes.
 2. Horizon des coûts de retraite : certains repères de tiers portent sur un horizon antérieur à 2032 et sont comptés en 2032 ; la suspension de la réforme de 2023 votée en LFSS 2026 n'est pas intégrée aux repères antérieurs.
 3. Quand le chiffre d'un promoteur de la mesure sert de repère, il peut rendre nul l'écart qu'il défend ; l'origine de chaque repère est affichée.
 4. Les mesures déjà inscrites au PLF 2027 (gel de prestations) sont comptées dans le solde du programme qui les reprend, la référence étant le déficit de 2026.
@@ -2954,7 +2953,7 @@ Application. Les 28 et 29 novembre 2026, les sources citées sans avoir été ou
 
 ### Choix faits en connaissant leur effet
 
-Ces choix de méthode ont été arrêtés en connaissant, au moins en partie, leur effet sur des soldes ou des lettres ; le seuil d'entrée dans la grille a été fixé avant le calcul des soldes concernés. Chacun s'applique à tous les candidats et garde sa date. Quand l'autre choix donne une autre lettre, elle est indiquée. Les montants sont ceux de l'état au 15 novembre 2026 ; le détail par candidat est en annexe A.
+Ces choix de méthode ont été arrêtés en connaissant, au moins en partie, leur effet sur des soldes ou des lettres ; le seuil d'entrée dans la grille a été fixé avant le calcul des soldes concernés. Chacun s'applique à tous les candidats et garde sa date. Quand l'autre choix donne une autre lettre, elle est indiquée. Les montants sont ceux de l'état au 15 novembre 2026 ; le détail par candidat est en annexe A. Les lettres citées dans ce tableau sont celles de l'axe « Et le déficit ? », qui s'appelait « Ça tient ? » et se notait de A à D quand ces choix ont été faits (correspondance en annexe B).
 
 | Date | Choix | Effet connu au moment du choix |
 | --- | --- | --- |
@@ -3314,7 +3313,7 @@ Quand un candidat change un objectif, une mesure ou un chiffre, sa version la pl
 
 Cette section date chaque correction apportée au rapport après sa première publication. Dernière mise à jour : 8 décembre 2026 (données au 7 décembre 2026).
 
-Les corrections sont rangées en trois rubriques, la plus récente d'abord dans chacune : erreurs corrigées et données mises à jour ; annonces et programmes des candidats ; méthode, choix de calcul et présentation. Le tableau qui ouvre la section reprend les lettres qui ont bougé.
+Les corrections sont rangées en trois rubriques, la plus récente d'abord dans chacune : erreurs corrigées et données mises à jour ; annonces et programmes des candidats ; méthode, choix de calcul et présentation. Le tableau qui ouvre la section reprend les lettres qui ont bougé. L'axe « Et le déficit ? » s'appelait « Ça tient ? » et se notait de A à D : les lignes datées gardent le texte de leur date.
 
 ### Lettres qui ont bougé
 

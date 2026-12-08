@@ -19,9 +19,9 @@ Sur cette page : [Les 10 choses à retenir](#les-10-choses-à-retenir) · [La gr
 
 ## La grille en un tableau
 
-« Ce que le programme annonce » : le total des annonces chiffrées du candidat, en 2032 (calcul de l'auteur, sans correction). « Ça tient ? » : ce que nous avons pu vérifier. Le programme réduit-il le déficit de 2032 ? A, il revient sous 3 % ; B, plus de la moitié du chemin ; C, moins ; D, le déficit se creuse. « Chiffres fiables ? » : les chiffres du candidat résistent-ils à la vérification ? Du meilleur au moins bon : fiables, plutôt fiables, enjolivés, très enjolivés. « Trop peu de chiffres vérifiables » : le programme n'en donne pas assez pour juger. Les noms sont rangés par ordre alphabétique. La même grille, fiche par fiche : page [« Le budget »](https://chiffrage2027.fr/le-budget/).
+« Ce que le programme annonce » : le total des annonces chiffrées du candidat, en 2032 (calcul de l'auteur, sans correction). « Et le déficit ? » : ce que nous avons pu vérifier. Le programme creuse-t-il le déficit de 2032, ou le réduit-il, et de combien ? « Chiffres fiables ? » : les chiffres du candidat résistent-ils à la vérification ? Du meilleur au moins bon : fiables, plutôt fiables, enjolivés, très enjolivés. « Trop peu de chiffres vérifiables » : le programme n'en donne pas assez pour juger. Les noms sont rangés par ordre alphabétique. La même grille, fiche par fiche : page [« Le budget »](https://chiffrage2027.fr/le-budget/).
 
-| Candidat | Ce que le programme annonce | Ça tient ? | Chiffres fiables ? | En une phrase |
+| Candidat | Ce que le programme annonce | Et le déficit ? | Chiffres fiables ? | En une phrase |
 | --- | --- | --- | --- | --- |
 [[grand-public]]
 
@@ -30,8 +30,8 @@ Hors de la grille : Bernard Cazeneuve (une seule mesure chiffrable), Natacha Pol
 ## Ce que la grille ne dit pas
 
 - Elle juge la qualité des chiffres, pas les idées : un programme bien chiffré peut proposer des mesures que vous rejetez, et l'inverse.
-- Si l'on croyait les candidats sur parole pour les économies qu'ils ne détaillent pas, Édouard Philippe, Bruno Retailleau et Éric Zemmour passeraient en A, Marine Le Pen en B ; Gabriel Attal passerait en B si les 150 Md€ de son tableau étaient comptés en entier chaque année.
-- Certaines mesures risquent d'être bloquées par le droit (taxe Zucman, conditions de résidence pour les prestations, baisse des taxes sur les carburants sous le minimum européen). Nous les mettons de côté ; les remettre ne change qu'une lettre : Éric Zemmour passerait de D à C.
+- Si l'on croyait les candidats sur parole pour les économies qu'ils ne détaillent pas, les programmes d'Édouard Philippe, de Bruno Retailleau et d'Éric Zemmour ramèneraient le déficit sous 3 %, celui de Marine Le Pen ferait plus de la moitié du chemin ; celui de Gabriel Attal ferait plus de la moitié du chemin si les 150 Md€ de son tableau étaient comptés en entier chaque année.
+- Certaines mesures risquent d'être bloquées par le droit (taxe Zucman, conditions de résidence pour les prestations, baisse des taxes sur les carburants sous le minimum européen). Nous les mettons de côté ; les remettre ne change qu'un résultat : le programme d'Éric Zemmour réduirait le déficit au lieu de le creuser.
 - À l'inverse, certaines économies sont précises mais reposent sur le seul chiffre du candidat. Sans elles, le solde de Bruno Retailleau passerait de +41,3 à -26,0 Md€.
 
 ## Ce qu'on ne sait pas encore

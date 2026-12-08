@@ -54,5 +54,6 @@ L'index complet (taille, empreinte SHA-256, nombre de lignes) est dans [index.js
 | [tables/organismes.csv](tables/organismes.csv) | Organismes non publics cités comme repère ou comme source (groupes de réflexion, ONG, fédérations, syndicats, organismes paritaires) : qui ils sont, d'après leurs propres documents (décision de Nicolas du 07/12/2026, 20 h 15 : la même description factuelle pour chacun, sans jugement). orientation : seulement celle que l'organisme affiche lui-même ; sinon vide. |
 | [tables/schema.json](tables/schema.json) | Schéma des tables : colonnes, types, clés, références, description de chaque table. |
 | [tables/LISEZ-MOI.md](tables/LISEZ-MOI.md) | Mode d'emploi des tables et règles de calcul. |
-| [grille.json](grille.json) | La grille calculée : pour chaque candidat, les deux soldes, les lettres, les variantes de calcul et le détail ligne par ligne. |
+| [grille.json](grille.json) | La grille calculée : pour chaque candidat, les deux soldes, les lettres (noms de calcul), les variantes de calcul et le détail ligne par ligne. |
+| [axe_deficit.json](axe_deficit.json) | L'axe « Et le déficit ? » tel qu'il s'affiche : pour chaque candidat de la grille, le libellé (mot, montant, part du chemin vers 3 %), ses phrases de réserve, et le libellé des autres soldes publiés (avec les mesures fragiles, choix de calcul). |
 | [presidentielle2027_simulateur.json](presidentielle2027_simulateur.json) | Le jeu publié, celui que les pages « Le budget » et « Et pour moi ? » embarquent : candidats, mesures, budget, ménages, textes de méthode. |

@@ -72,8 +72,8 @@
    "description": "Une ligne par mesure d'un candidat (ligne de la grille). regle : règle de la méthode appliquée ; sens : effet sur le solde public.",
    "lignes": 408,
    "depot": "donnees/mesures.csv",
-   "octets": 410499,
-   "sha256": "38ce8d657a0b117e6522afc707686a885bdba7ea03d9e911be5535d7720b6047",
+   "octets": 410446,
+   "sha256": "9d0d476a968f8578e987e1dcb058814a8c0aa5a5ca57ba9f61211ee9200c0ea7",
    "adresse": "https://chiffrage2027.fr/donnees/tables/mesures.csv"
   },
   {
@@ -92,8 +92,8 @@
    "description": "Lectures propres à une ligne : valeur publiée que les règles générales du moteur ne redonnent pas, avec son motif. nature : lecture documentée (règle ou décision écrite), ou asymétrie (à corriger par une correction datée).",
    "lignes": 134,
    "depot": "donnees/lectures.csv",
-   "octets": 73126,
-   "sha256": "6eb8f43369de1ef4ca315d153f81ee4e9f5fb7bd5e452df4ae40fed89ffa3311",
+   "octets": 73110,
+   "sha256": "a9b76e43317ea2e81a8e3f87c4f04c4b95de19dfd800afea932233150adbbf44",
    "adresse": "https://chiffrage2027.fr/donnees/tables/lectures.csv"
   },
   {
@@ -152,8 +152,8 @@
    "description": "Remarques de calcul affichées dans la fiche de chaque candidat (textes rédigés, contrôlés contre les sorties).",
    "lignes": 62,
    "depot": "donnees/remarques.csv",
-   "octets": 31215,
-   "sha256": "2e90bc2975d8be91e633243d5b8487f1ea0e7ed14c969eb44512129115e50cd4",
+   "octets": 31194,
+   "sha256": "74c10037e2d4c39cd212f71f08f9f97c460687d904b357b51ae37a0b750ec596",
    "adresse": "https://chiffrage2027.fr/donnees/tables/remarques.csv"
   },
   {
@@ -347,19 +347,28 @@
   {
    "fichier": "grille.json",
    "format": "JSON",
-   "description": "La grille calculée : pour chaque candidat, les deux soldes, les lettres, les variantes de calcul et le détail ligne par ligne.",
+   "description": "La grille calculée : pour chaque candidat, les deux soldes, les lettres (noms de calcul), les variantes de calcul et le détail ligne par ligne.",
    "depot": "sorties/grille.json",
-   "octets": 442113,
-   "sha256": "475abe9875d3c053725ccdb7eafe111b998bc7d846fb9d2944143ec7afd509f3",
+   "octets": 442047,
+   "sha256": "0d055934194dbc83f843c0a070d45f22187c5c9918c53ea56b2a60229672d0b6",
    "adresse": "https://chiffrage2027.fr/donnees/grille.json"
+  },
+  {
+   "fichier": "axe_deficit.json",
+   "format": "JSON",
+   "description": "L'axe « Et le déficit ? » tel qu'il s'affiche : pour chaque candidat de la grille, le libellé (mot, montant, part du chemin vers 3 %), ses phrases de réserve, et le libellé des autres soldes publiés (avec les mesures fragiles, choix de calcul).",
+   "depot": "sorties/axe_deficit.json",
+   "octets": 17054,
+   "sha256": "fd9e95a5997fb7c44a3bc0ccb5472439aeb361c396dafd55ef8475b0a425f46b",
+   "adresse": "https://chiffrage2027.fr/donnees/axe_deficit.json"
   },
   {
    "fichier": "presidentielle2027_simulateur.json",
    "format": "JSON",
    "description": "Le jeu publié, celui que les pages « Le budget » et « Et pour moi ? » embarquent : candidats, mesures, budget, ménages, textes de méthode.",
    "depot": "sorties/presidentielle2027_simulateur.json",
-   "octets": 655221,
-   "sha256": "96517f57b7cfabe081d886a9db6cd1f2219249ddbeeda26fd1aae3369e9cbe7b",
+   "octets": 655200,
+   "sha256": "5659b60d06ad193b78f6c3583ccc51ef0e2cb776460a7cc1fcc0498cbd9921b0",
    "adresse": "https://chiffrage2027.fr/donnees/presidentielle2027_simulateur.json"
   }
  ]

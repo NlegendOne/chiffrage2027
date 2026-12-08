@@ -652,7 +652,7 @@ def construire(sortie):
               "Même méthode pour tous ; chaque chiffre est daté et sourcé. Auteur : " + NOM + ". "
               "État au " + ETAT_AU + " ; dernière publication le " + DATE_SITE + ". Contenu sous licence CC BY 4.0.", "",
               "## Pages principales", "",
-              "- [Le budget](" + DOMAINE + "/le-budget/) : la grille (solde annoncé, solde vérifié, lettre « Ça tient ? », niveau « Chiffres fiables ? »), en tableau dans le HTML",
+              "- [Le budget](" + DOMAINE + "/le-budget/) : la grille (solde annoncé, solde vérifié, résultat « Et le déficit ? », niveau « Chiffres fiables ? »), en tableau dans le HTML",
               "- [Et pour moi ?](" + DOMAINE + "/et-pour-moi/) : effet de chaque programme sur un foyer, en euros par an",
               "- [Le rapport](" + DOMAINE + "/rapport/) : fiches, détail des calculs, sources",
               "- [Méthode](" + DOMAINE + "/methode/) : règles de calcul, limites, choix datés",
@@ -664,7 +664,7 @@ def construire(sortie):
     # jamais récrites ici : les libellés et les seuils de llms.txt sont ceux que le site affiche, et suivent le rapport quand il change.
     md_rapport = open(RAPPORT_MD, encoding="utf-8").read()
     glossaire = dict(re.findall(r"^\| ([^|\n]+?) \| (.+) \|$", md_rapport.split("\n## Glossaire\n", 1)[1].split("\n## ", 1)[0], re.M))
-    termes = ["Ça tient ?", "Chiffres fiables ?", "calcul de l'auteur", "repère", "confronté", "non vérifiable", "enveloppe", "fragile",
+    termes = ["Et le déficit ?", "Chiffres fiables ?", "calcul de l'auteur", "repère", "confronté", "non vérifiable", "enveloppe", "fragile",
               "autre bout", "solde strict", "trop peu de chiffres vérifiables", "liste à part", "chemin vers 3 %"]
     absents = [t for t in termes if t not in glossaire]
     assert not absents, "llms.txt : terme(s) absent(s) du glossaire du rapport : %s" % absents
@@ -679,7 +679,7 @@ def construire(sortie):
                "Chaque programme a deux soldes en 2032, affichés à égalité : « ce que le programme annonce » et « ce que nous avons pu vérifier ». "
                "Ne jamais donner l'un pour l'autre, ni l'un sans dire lequel.", "",
                "- " + m_annonce.group(1),
-               "- « Vérifié » : le solde après confrontation de chaque montant à un repère, selon les règles de la méthode. La lettre « Ça tient ? » porte sur ce solde. "
+               "- « Vérifié » : le solde après confrontation de chaque montant à un repère, selon les règles de la méthode. Le résultat « Et le déficit ? » porte sur ce solde. "
                "Elle décrit ce qui est documenté à ce jour, pas l'effet certain du programme : un candidat qui publie le détail de ses économies voit son solde vérifié évoluer.",
                "- La mention « calcul de l'auteur » doit rester attachée au chiffre qu'elle accompagne.",
                "", "## Dates et versions", "",

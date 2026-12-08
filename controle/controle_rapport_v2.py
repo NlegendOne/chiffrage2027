@@ -29,6 +29,19 @@ err, ok = [], 0
 AXE = "Chiffres fiables ?"
 MOTS = {"A": "fiables", "B": "plutôt fiables", "C": "enjolivés", "D": "très enjolivés"}
 RIEN = "trop peu de chiffres vérifiables"
+# Axe « Et le déficit ? » (08/12/2026) : les libellés écrits dans le rapport sont relus contre sorties/axe_deficit.json ; le niveau de chaque
+# programme est recalculé ici depuis le solde du jeu, sans lire ce fichier.
+AXD = json.load(open(os.path.join(os.path.dirname(os.path.abspath(args[1])), "axe_deficit.json"), encoding="utf-8"))["candidats"]
+SERAIT = {"A": "ramènerait le déficit sous 3 %", "B": "ferait plus de la moitié du chemin vers 3 %",
+          "C": "ferait moins de la moitié du chemin vers 3 %", "D": "creuserait le déficit"}
+MOTS_AXE = {"sous 3 %": "Ramène le déficit sous 3 %", "réduit": "Réduit le déficit", "inchangé": "Laisse le déficit inchangé", "creuse": "Creuse le déficit"}
+
+
+def niveau_axe(c):
+    v = c["grille"]["ca_tient"]["solde_2032_md"]
+    if math.floor(abs(v) * 10 + 0.5) / 10 == 0:
+        return "inchangé"
+    return "creuse" if v < 0 else ("sous 3 %" if v >= D["meta"]["grille"]["ca_tient"]["chemin_md"] else "réduit")
 
 
 def fmt(v, dec, sign=False):
@@ -59,7 +72,8 @@ def autres_lectures(c):
     vs = [v for v in ct["variantes_qui_changent_la_lettre"] if v["lettre"] != ct["lettre"] and not v["variante"].lower().startswith("solde strict")]
     ls = sorted({v["lettre"] for v in vs})
     if ls:
-        out.append(("selon d'autres lectures publiées, « Ça tient ? » serait " if len(vs) > 1 else "selon une autre lecture publiée, « Ça tient ? » serait ")
+        ls = [SERAIT[x] for x in ls]
+        out.append(("selon d'autres lectures publiées, le programme " if len(vs) > 1 else "selon une autre lecture publiée, le programme ")
                    + (", ".join(ls[:-1]) + " ou " + ls[-1] if len(ls) > 1 else ls[0]))
     # autre lecture de « Chiffres fiables ? » : hors de la phrase de tête tant qu'elle n'est structurée que pour un candidat (registre, 07/12/2026)
     return out
@@ -69,9 +83,7 @@ def phrase(c, gr):
     """Phrase-réponse d'une fiche. gr : le candidat dans la grille (sorties/grille.json), pour le pourcentage à l'autre bout."""
     g = c["grille"]; ct, vr = g["ca_tient"], g["il_dit_vrai"]; v = ct["solde_2032_md"]
     debut = "Après vérification" if vr["lignes_confrontees"] else "Selon le calcul de l'auteur"
-    s = debut + ", ses mesures " + (f"réduiraient le déficit de {fmt(v, 1)} Md€" if v > 0 else f"creuseraient le déficit de {fmt(v, 1).lstrip('-')} Md€") + " en 2032"
-    if ct["part_du_chemin"] is not None:
-        s += f", soit {fmt(ct['part_du_chemin'] * 100, 0)} % du chemin vers 3 %"
+    s = debut + ", le programme " + AXD[c["id"]]["libelle_en_phrase"]
     if vr["rien_a_verifier"]:
         s += " ; trop peu de montants confrontés à un repère pour juger de leur fiabilité"
     else:
@@ -81,11 +93,11 @@ def phrase(c, gr):
             s += f" ({fmt(tm * 100, 1)} % à l'autre bout de nos fourchettes)"
     for a in autres_lectures(c):
         s += " ; " + a
-    return s + "."
+    return s + "." + "".join(" " + r["texte"] for r in AXD[c["id"]]["reserves"])
 
 
 # ---------------------------------------------------------------- 1. résultats
-i0 = next(i for i, l in enumerate(L) if l.startswith("| Candidat | Solde 2032 vérifié | Ça tient ? |"))
+i0 = next(i for i, l in enumerate(L) if l.startswith("| Candidat | Solde 2032 vérifié | Et le déficit ? |"))
 synth = {}
 for l in L[i0 + 2:]:
     if not l.startswith("|"): break
@@ -96,8 +108,8 @@ attendu(set(synth) == {c["id"] for c in GRID}, f"synthèse : candidats {sorted(s
 for c in GRID:
     cid, g = c["id"], c["grille"]; ct, vr, tr = g["ca_tient"], g["il_dit_vrai"], g["transparence"]; s = synth[cid]
     attendu(s[1] == f"{fmt(ct['solde_2032_md'], 1, True)} Md€ ({fmt(ct['solde_2032_points'], 2, True)} pt)", f"synthèse {cid} solde : {s[1]}")
-    attendu(s[2] == ct["lettre"], f"synthèse {cid} lettre : {s[2]}")
-    fr = "aucune mesure fragile" if not ct["mesures_fragiles"] else f"{ct['lettre_avec_fragiles']} ({fmt(ct['solde_avec_fragiles_md'], 1, True)})"
+    attendu(s[2] == MOTS_AXE[niveau_axe(c)] and AXD[cid]["niveau"] == niveau_axe(c), f"synthèse {cid} niveau : {s[2]}")
+    fr = "aucune mesure fragile" if not ct["mesures_fragiles"] else AXD[cid]["avec_fragiles"]["libelle"]
     attendu(s[3] == fr, f"synthèse {cid} avec fragiles : {s[3]} / {fr}")
     if vr["rien_a_verifier"]:
         n = vr["lignes_confrontees"]; a = f"{RIEN} ({n} montant{'s' if n > 1 else ''} confronté{'s' if n > 1 else ''})"
@@ -108,17 +120,19 @@ for c in GRID:
     V = [v for v in ct["variantes_qui_changent_la_lettre"] if not v["variante"].lower().startswith("solde strict")]   # solde strict publié à part, sans lettre (registre, 07/12/2026)
     parts = [] if s[6] == "aucun" else s[6].split(" ; ")
     attendu(len(parts) == len(V), f"synthèse {cid} : {len(parts)} choix dans le rapport, {len(V)} dans le jeu")
+    chx = {x["variante"]: x for x in AXD[cid]["choix"]}
     for v in V:
-        val = fmt(v["solde_md"], 2 if abs(v["solde_md"]) < 0.05 else 1, True)
-        attendu(any(re.search(r": " + re.escape(val) + r"(?: \(|$)", p) and (f"({v['lettre']})" in p or f", {v['lettre_avec_fragiles']})" in p) for p in parts), f"synthèse {cid} variante « {v['variante']} » {val} absente : {s[6][:200]}")
+        x = chx[v["variante"]]
+        fin = x["libelle_en_phrase"] if v["lettre"] != ct["lettre"] else f"{x['libelle_en_phrase']} (avec les mesures fragiles : {x['avec_fragiles']['libelle_en_phrase']})"
+        attendu(any(p.endswith(" : " + fin) for p in parts), f"synthèse {cid} variante « {v['variante']} » absente : {s[6][:200]}")
     # fiche courte
     nom = NOMS[cid]
     j = next(i for i, l in enumerate(L) if l.startswith("### " + nom) and "Annexe" not in l)
     bloc = "\n".join(L[j:j + 30])
     attendu("**En une phrase.** " + phrase(c, GR.get(c['id']) or {}) in bloc, f"fiche {cid} : en une phrase")
-    pc = f", soit {fmt(ct['part_du_chemin'] * 100, 0)} % du chemin vers 3 %" if ct["part_du_chemin"] is not None else ""
     p1 = fmt(ct["solde_2032_points"], 1, True)
-    attendu(f"| Ça tient ? | **{ct['lettre']}** : {fmt(ct['solde_2032_md'], 1, True)} Md€ en 2032 ({p1} point" in bloc and (pc in bloc), f"fiche {cid} : ligne Ça tient ?")
+    attendu(f"| Et le déficit ? | **{AXD[cid]['libelle']}** : {fmt(ct['solde_2032_md'], 1, True)} Md€ en 2032 ({p1} point" in bloc
+            and all(r["texte"] in bloc for r in AXD[cid]["reserves"]), f"fiche {cid} : ligne Et le déficit ?")
     attendu(f"| Transparence | {tr['oui']} critère{'s' if tr['oui'] > 1 else ''} sur {tr['sur']} |" in bloc, f"fiche {cid} : transparence")
     an = ct["annonce"]
     attendu((f"| Ce que le programme annonce | {fmt(an['solde_md'], 1, True)} Md€ en 2032 (total des {an['annonces_chiffrees']} annonces chiffrées" if an.get("solde_md") is not None
@@ -126,7 +140,7 @@ for c in GRID:
     attendu((f"| Solde strict | {fmt(ct['solde_strict_md'], 1, True)} Md€ : sans les {fmt(ct['credite_au_seul_chiffre_md'], 1)} Md€" if ct.get("credite_au_seul_chiffre_md")
              else "| Solde strict | Identique") in bloc, f"fiche {cid} : solde strict")
     if ct["mesures_fragiles"]:
-        attendu(f"| Avec les mesures juridiquement fragiles | **{ct['lettre_avec_fragiles']}** : {fmt(ct['solde_avec_fragiles_md'], 1, True)} Md€" in bloc, f"fiche {cid} : avec fragiles")
+        attendu(f"| Avec les mesures juridiquement fragiles | **{AXD[cid]['avec_fragiles']['libelle']}** : {fmt(ct['solde_avec_fragiles_md'], 1, True)} Md€" in bloc, f"fiche {cid} : avec fragiles")
     else:
         attendu("| Avec les mesures juridiquement fragiles | Aucune mesure fragile |" in bloc, f"fiche {cid} : aucune mesure fragile")
     if vr["rien_a_verifier"]:
@@ -152,14 +166,20 @@ for l in L[i1 + 2:]:
     attendu(cells[1] == fmt(ct["solde_2032_md"], 1, True) + " Md€" and cells[2] == eur(ct["solde_2032_md"]), f"facture {cid} : {cells[1]} {cells[2]} / {eur(ct['solde_2032_md'])}")
     attendu(cells[3] == ("identique" if not ct["mesures_fragiles"] else eur(ct["solde_avec_fragiles_md"])), f"facture {cid} avec fragiles : {cells[3]}")
 # grille de l'essentiel
-i2 = next(i for i, l in enumerate(L) if l.startswith(f"| Ça tient ? (lignes) / {AXE} (colonnes) | Fiables | Plutôt fiables | Enjolivés | Très enjolivés | {RIEN.capitalize()} |"))
+i2 = next(i for i, l in enumerate(L) if l.startswith(f"| Et le déficit ? (lignes) / {AXE} (colonnes) | Fiables | Plutôt fiables | Enjolivés | Très enjolivés | {RIEN.capitalize()} |"))
 cols = ["A", "B", "C", "D", "rien"]
-for l in L[i2 + 2:i2 + 6]:
+lignes_grille = []
+for l in L[i2 + 2:]:
+    if not l.startswith("|"): break
     cells = [x.strip() for x in l.strip().strip("|").split("|")]; r = cells[0].strip("*")
+    lignes_grille.append(r)
+    niv = next((k for k, m in MOTS_AXE.items() if m == r), None)
     for k, col in enumerate(cols):
         noms = sorted(x.strip().replace("\\*", "") for x in cells[k + 1].split(",") if x.strip())
-        att = sorted(re.sub(r"^\S+\s", "", c["nom"]).replace("de Villepin", "Villepin") for c in GRID if c["grille"]["ca_tient"]["lettre"] == r and (("rien" if c["grille"]["il_dit_vrai"]["rien_a_verifier"] else c["grille"]["il_dit_vrai"]["lettre"]) == col))
+        att = sorted(re.sub(r"^\S+\s", "", c["nom"]).replace("de Villepin", "Villepin") for c in GRID if niveau_axe(c) == niv and (("rien" if c["grille"]["il_dit_vrai"]["rien_a_verifier"] else c["grille"]["il_dit_vrai"]["lettre"]) == col))
         attendu(noms == att, f"grille de l'essentiel, case {r}/{col} : {noms} / {att}")
+voulues = [MOTS_AXE[k] for k in ("sous 3 %", "réduit", "inchangé", "creuse") if k != "inchangé" or any(niveau_axe(c) == "inchangé" for c in GRID)]
+attendu(lignes_grille == voulues, f"grille de l'essentiel : lignes {lignes_grille}, attendues {voulues}")
 if gp:
     gpn = norm(gp)
     for c in GRID:
@@ -167,16 +187,33 @@ if gp:
         l = next((x for x in gpn.split("\n") if x.startswith("| " + nom)), "")
         cells = [x.strip() for x in l.strip().strip("|").split("|")]
         an = g["ca_tient"]["annonce"]["solde_md"]
-        attendu(len(cells) == 5 and cells[1] == (fmt(an, 1, True) + " Md€" if an is not None else "trop peu d'annonces chiffrées") and cells[2] == g["ca_tient"]["lettre"]
+        attendu(len(cells) == 5 and cells[1] == (fmt(an, 1, True) + " Md€" if an is not None else "trop peu d'annonces chiffrées") and cells[2] == AXD[c["id"]]["libelle"]
                 and cells[3] == (RIEN if g["il_dit_vrai"]["rien_a_verifier"] else MOTS[g["il_dit_vrai"]["lettre"]]) and cells[4] == phrase(c, GR.get(c['id']) or {}), f"grand public {c['id']} : {l[:200]}")
     attendu("—" not in gp and "–" not in gp, "grand public : tiret long")
     attendu(not re.search(r"Il dit vrai|[Rr]ien à vérifier|embelli", gp), "grand public : ancien vocabulaire")
-    attendu(f"| Candidat | Ce que le programme annonce | Ça tient ? | {AXE} | En une phrase |" in gpn, "grand public : en-tête du tableau")
+    attendu(f"| Candidat | Ce que le programme annonce | Et le déficit ? | {AXE} | En une phrase |" in gpn, "grand public : en-tête du tableau")
 # ancien vocabulaire : seulement dans la phrase de correspondance de l'annexe B et dans la ligne de l'annexe F
 iB = next(i for i, l in enumerate(L) if l.startswith("## Annexe B")); iC = next(i for i, l in enumerate(L) if l.startswith("## Annexe C")); iF = next(i for i, l in enumerate(L) if l.startswith("## Annexe F"))
 anciens = [i for i, l in enumerate(L) if re.search(r"Il dit vrai|[Rr]ien à vérifier", l)]
 attendu(len(anciens) == 2 and iB < anciens[0] < iC and anciens[1] > iF, f"ancien vocabulaire hors correspondance : lignes {[i + 1 for i in anciens]}")
 attendu(all(len(re.findall(r"Il dit vrai", L[i])) == 1 and len(re.findall(r"rien à vérifier", L[i])) == 1 for i in anciens), "correspondance : une mention de chaque ancien nom par ligne")
+# axe « Et le déficit ? » (08/12/2026) : plus aucune lettre de l'axe hors de la correspondance (glossaire, annexe B) et des lignes datées
+# (annexe C, annexe F, corrections, annonces modifiées)
+iCorr = next((i for i, l in enumerate(L) if l.startswith("## Corrections")), len(L)); iAnn = next((i for i, l in enumerate(L) if l.startswith("## Annonces modifiées")), len(L))
+iG = next((i for i, l in enumerate(L) if l.startswith("## Annexe G")), len(L))
+def _zone(debut, fin):
+    a = next((i for i, l in enumerate(L) if l.startswith(debut)), None)
+    return range(0) if a is None else range(a - 3, next(j for j, l in enumerate(L) if j > a and l.startswith(fin)))
+_RETIRES = set(_zone("#### François Ruffin", "## ")) | set(_zone("### Annexe A · François Ruffin", "### Annexe A ·"))   # fiche gardée telle qu'au 16/11/2026
+def _datee(i):
+    return i in _RETIRES or iC <= i < next(j for j, l in enumerate(L) if j > iC and l.startswith("## ")) or (iF <= i < iG and i >= min(iF, iCorr, iAnn)) or i >= min(iF, iCorr, iAnn) and i < iG
+LETTRE_AXE = re.compile(r"\(lettre [A-D]\)|lettre « ?Ça tient|changerai(?:en)?t (?:la|une) lettre|ne change la lettre|passerai(?:en)?t en [A-D]\b|resterait en [A-D]\b|\| \*\*[A-D]\*\* ")
+restes = [i + 1 for i, l in enumerate(L) if not _datee(i) and LETTRE_AXE.search(l)]
+attendu(not restes, f"axe « Et le déficit ? » : une lettre de l'axe hors des lignes datées, lignes {restes[:12]}")
+tient = [i + 1 for i, l in enumerate(L) if "Ça tient" in l and not _datee(i)]
+attendu(len(tient) == 2 and all("s'appelle « Ça tient »" in L[i - 1] for i in tient), f"axe « Et le déficit ? » : ancien nom hors correspondance, lignes {tient[:12]}")
+if gp:
+    attendu(not re.search(r"Ça tient|passerai(?:en)?t en [A-D]\b|de [A-D] à [A-D]\b", gp), "grand public : ancien nom ou lettre de l'axe")
 # nombres écrits dans les phrases de synthèse, en lettres comme en chiffres (registre, A-2026-12-07-54)
 LETTRES = {"aucun": 0, "aucune": 0, "un": 1, "une": 1, "un seul": 1, "une seule": 1, "deux": 2, "trois": 3, "quatre": 4, "cinq": 5, "six": 6, "sept": 7, "huit": 8,
            "neuf": 9, "dix": 10, "onze": 11, "douze": 12, "treize": 13, "quatorze": 14, "quinze": 15, "seize": 16, "dix-sept": 17, "dix-huit": 18,
@@ -187,6 +224,7 @@ def entier(m):
 CHEMIN = D["meta"]["grille"]["ca_tient"]["chemin_md"]
 nb_annonce = sum(1 for c in GRID if c["grille"]["ca_tient"]["annonce"]["solde_md"] is not None and c["grille"]["ca_tient"]["annonce"]["solde_md"] >= CHEMIN)
 nb_lettre = Counter(c["grille"]["ca_tient"]["lettre"] for c in GRID)
+nb_niveau = Counter(niveau_axe(c) for c in GRID)
 nb_rien = sum(1 for c in GRID if c["grille"]["il_dit_vrai"]["rien_a_verifier"])
 def premier_poste(c):
     p = c["grille"]["ca_tient"]["annonce"]["postes"] or []
@@ -194,7 +232,9 @@ def premier_poste(c):
 nb_non_det = sum(1 for c in GRID if premier_poste(c) == "économies et recettes non détaillées ou non créditées")
 NB = r"(\d+|aucun|aucune|un seul|une seule|un|une|deux|trois|quatre|cinq|six|sept|huit|neuf|dix|onze|douze|treize|quatorze|quinze|seize|dix-sept|dix-huit|dix-neuf|vingt)"
 REGLES = [(NB + r" programmes? ramèneraient le déficit sous 3 %", lambda g: [nb_annonce], "programmes sous 3 % sur leurs propres chiffres"),
-          (r"vérification[^.]*?, " + NB + r" ne le ramènen?t", lambda g: [nb_lettre["A"]], "programmes sous 3 % après vérification"),
+          (r"vérification[^.]*?, " + NB + r" ne le ramènen?t", lambda g: [nb_niveau["sous 3 %"]], "programmes sous 3 % après vérification"),
+          (r": " + NB + r" (?:ne )?le rédui(?:t|sent)", lambda g: [nb_niveau["réduit"]], "programmes qui réduisent le déficit"),
+          (r"et " + NB + r" (?:ne )?le creusen?t \(calcul", lambda g: [nb_niveau["creuse"]], "programmes qui creusent le déficit"),
           (NB + r" (?:fait|font) plus de la moitié du chemin", lambda g: [nb_lettre["B"]], "programmes qui font plus de la moitié du chemin"),
           (r"et " + NB + r" creusent le déficit", lambda g: [nb_lettre["D"]], "programmes qui creusent le déficit"),
           (r"Chez " + NB + r" des " + NB + r" programmes comparables", lambda g: [nb_non_det, len(GRID)], "premier poste de l'écart"),
