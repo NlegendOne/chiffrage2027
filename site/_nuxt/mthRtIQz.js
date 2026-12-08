@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{Kn as e,lr as t,u as n}from"#entry";import{t as r}from"./BLYjxNLe.js";var i={};function a(n,i){return t(),e(r,{nom:`en-bref`,repere:`L'essentiel`})}var o=n(i,[[`render`,a]]);export{o as default};

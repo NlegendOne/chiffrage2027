@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Er as e,Qn as t,Wt as n,Zt as r,ir as i,mr as a,qn as o,ur as s,zr as c}from"#entry";var l=t({__name:`Label`,props:{for:{type:String,required:!1},asChild:{type:Boolean,required:!1},as:{type:null,required:!1,default:`label`}},setup(t){let l=t;return r(),(t,r)=>(s(),o(c(n),i(l,{onMousedown:r[0]||=e=>{!e.defaultPrevented&&e.detail>1&&e.preventDefault()}}),{default:e(()=>[a(t.$slots,`default`)]),_:3},16))}});export{l as t};

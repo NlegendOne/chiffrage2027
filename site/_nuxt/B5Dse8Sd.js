@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{Lr as e,Wn as t,rn as n,vn as r}from"#entry";function i(e,t=-1/0,n=1/0){return Math.min(n,Math.max(t,e))}function a(r){return t(()=>!e(r)||!!n(r)?.closest(`form`))}var[o,s]=r(`FieldRoot`);export{a as n,i as r,o as t};
