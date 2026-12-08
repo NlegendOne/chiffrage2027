@@ -12,10 +12,18 @@ jeu = json.load(open(sys.argv[1], encoding="utf-8"))
 attendu, apart = sb.lignes(jeu)
 d = sb.date_longue(jeu["meta"]["date_recherche"])
 err = []
+# Axe « Et le déficit ? » : la quatrième colonne est le libellé du fichier des libellés, relu ici sans passer par le générateur.
+_axe = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "sorties", "axe_deficit.json"), encoding="utf-8"))["candidats"]
+_noms = {c["nom"]: c["id"] for c in jeu["candidats"]}
+for l in attendu:
+    if l[3] != _axe[_noms[l[0]]]["libelle"]:
+        err.append(f"{l[0]} : libellé de l'axe différent du fichier des libellés")
 for chemin in sys.argv[2:]:
     t = re.sub(r"<script\b.*?</script>", "", open(chemin, encoding="utf-8").read(), flags=re.S)
     lu = [[html.unescape(re.sub(r"<[^>]+>", "", c)) for c in re.findall(r"<td>(.*?)</td>", l, flags=re.S)]
           for l in re.findall(r'<tr data-statique="grille">(.*?)</tr>', t, flags=re.S)]
+    if re.search(r"Ça tient|<td>[A-D]</td>", t[t.find(sb.DEBUT):t.find(sb.FIN)]):
+        err.append(f"{chemin} : une lettre ou l'ancien nom de l'axe dans le tableau statique")
     if lu != attendu:
         err.append(f"{chemin} : tableau statique différent du jeu ({len(lu)} ligne(s) lues, {len(attendu)} attendues)")
         for a, b in zip(lu, attendu):

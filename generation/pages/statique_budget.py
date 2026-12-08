@@ -5,7 +5,10 @@ Ajoute, dans un bloc <noscript>, la grille en tableau (une ligne par candidat de
 règle d'affichage 1) et la liste à part, et écrit la date « État au » dans le HTML servi. Aucune valeur n'est saisie :
 tout vient du jeu publié. Le contrôle controle/pages/controle_statique.py relit le résultat contre le jeu.
 """
-import html, json, sys
+import html, json, os, sys
+
+# Axe « Et le déficit ? » (08/12/2026) : le libellé est lu tel quel dans sorties/axe_deficit.json, plus aucune lettre affichée.
+AXE = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "sorties", "axe_deficit.json"), encoding="utf-8"))["candidats"]
 
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
 MOTS = {"A": "fiables", "B": "plutôt fiables", "C": "enjolivés", "D": "très enjolivés"}
@@ -37,7 +40,7 @@ def lignes(jeu):
         an = ct.get("annonce") or {}
         annonce = md(an.get("solde_md")) or (an.get("mention") or "non trouvé")
         fiab = "trop peu de chiffres vérifiables" if iv.get("rien_a_verifier") else MOTS[iv["lettre"]]
-        out.append([c["nom"], annonce, md(ct["solde_2032_md"]), ct["lettre"], fiab])
+        out.append([c["nom"], annonce, md(ct["solde_2032_md"]), AXE[c["id"]]["libelle"], fiab])
     apart = sorted([c for c in jeu["candidats"] if c.get("grille") and c["grille"].get("liste_a_part") is True], key=cle_nom)
     return out, [c["nom"] for c in apart]
 
@@ -51,7 +54,7 @@ def bloc(jeu):
          "<p>Cette page est interactive. Sans JavaScript, voici ses résultats principaux, dans l'ordre alphabétique. "
          "Soldes des mesures en 2032, en milliards d'euros : un solde positif réduit le déficit. État au " + e(d) + ".</p>",
          "<table><thead><tr><th>Candidat</th><th>Ce que le programme annonce</th><th>Ce que nous avons pu vérifier</th>"
-         "<th>Ça tient ?</th><th>Chiffres fiables ?</th></tr></thead><tbody>"]
+         "<th>Et le déficit ?</th><th>Chiffres fiables ?</th></tr></thead><tbody>"]
     for nom, an, ve, le, fi in L:
         t.append('<tr data-statique="grille"><td>' + e(nom) + "</td><td>" + e(an) + "</td><td>" + e(ve) + "</td><td>" + e(le) + "</td><td>" + e(fi) + "</td></tr>")
     t.append("</tbody></table>")

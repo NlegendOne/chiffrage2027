@@ -25,6 +25,7 @@ python3 generation/pages/build_budget.py $J gabarits/pages_config.json $S/pages_
 python3 generation/pages/build_pour_moi.py $J gabarits/pages_config.json $S/pages_base/et-pour-moi.html > /dev/null
 python3 generation/pages/build_pages_v2.py $S/pages_base/le-budget.html $S/pages_base/et-pour-moi.html $S/pages_gabarit > /dev/null
 python3 generation/pages/build_pages_v3.py $S/pages_gabarit $S/pages > /dev/null
+python3 generation/pages/axe_pages.py $S/axe_deficit.json $S/pages/le-budget.html > /dev/null
 python3 generation/pages/statique_budget.py $J $S/pages/le-budget.html
 python3 controle/pages/controle_statique.py $J $S/pages/le-budget.html
 python3 controle/pages/verif_budget_v3.py $J $S/pages/le-budget.html $S/captures > $S/controles/page_budget.txt || { head -45 $S/controles/page_budget.txt; exit 1; }; tail -2 $S/controles/page_budget.txt

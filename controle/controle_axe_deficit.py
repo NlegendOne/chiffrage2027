@@ -63,6 +63,31 @@ def controler(axe, grille):
                 e.append(f"{cid} : le mot du libellé ne correspond pas au signe du solde")
             if ("du chemin vers 3 %" in t) != (0 < s < grille["meta"]["reference_md"]):
                 e.append(f"{cid} : part du chemin présente ou absente à tort")
+        # autres soldes publiés : même règle, relue ici sur le texte (montant, mot, niveau) ; liste des choix identique à la grille
+        autres = [("avec les mesures fragiles", a.get("avec_fragiles"), c.get("solde_avec_fragiles"))]
+        vg = [v for v in c.get("variantes", []) if v.get("change_la_lettre") or v.get("change_la_lettre_avec_fragiles")]
+        if [x["variante"] for x in a.get("choix", [])] != [v["variante"] for v in vg]:
+            e.append(f"{cid} : liste des choix de calcul différente de celle de la grille")
+        else:
+            autres += [("choix « " + v["variante"] + " »", x, v["solde"]) for x, v in zip(a["choix"], vg)]
+            autres += [("choix « " + v["variante"] + " », avec les mesures fragiles", x.get("avec_fragiles"), v["solde_avec_fragiles"]) for x, v in zip(a["choix"], vg)]
+        for nom, x, y in autres:
+            if y is None or x is None:
+                if (x is None) != (y is None):
+                    e.append(f"{cid}, {nom} : libellé présent ou absent à tort")
+                continue
+            n += 1
+            tx = x["libelle"]
+            if x["libelle_en_phrase"] != tx[0].lower() + tx[1:] or abs(x["solde_md"] - y) > 1e-9:
+                e.append(f"{cid}, {nom} : forme en phrase ou solde recopié différents")
+            if signe(y) == 0:
+                if tx != "Laisse le déficit inchangé":
+                    e.append(f"{cid}, {nom} : solde nul à l'arrondi, libellé « {tx} »")
+            elif lu(tx) is None or abs(lu(tx) - abs(y)) > 0.0500001 or tx.startswith("Creuse") != (y < 0) or \
+                    (x["niveau"] == "sous 3 %") != (y >= grille["meta"]["reference_md"]):
+                e.append(f"{cid}, {nom} : libellé différent du solde de la grille")
+        if a.get("libelle_en_phrase") != t[0].lower() + t[1:]:
+            e.append(f"{cid} : forme en phrase différente du libellé")
         contraires = [v["solde"] for v in c.get("variantes", []) if v["variante"] in DEFAVORABLES and signe(v["solde"]) * signe(s) < 0]
         sf = c.get("solde_avec_fragiles")
         voulu = ([("résultat serré", min(contraires))] if contraires else []) + \

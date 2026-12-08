@@ -366,3 +366,15 @@ details.fiche > summary:hover h3{text-decoration-color:var(--encre)}
 
 /* fenêtre de présentation du 07/12/2026, choix P17 : un chiffre qui ouvre sa source est souligné en pointillé */
 .num{text-decoration-style:dotted;text-decoration-thickness:1.5px}
+
+/* axe « Et le déficit ? » en mots (08/12/2026) : plus de carré de lettre ; le niveau en tête de ligne, le montant à côté du nom */
+.grow{padding-left:0;min-height:0}
+.ghead .gniv{font:800 1.15rem/1.2 var(--police-titre);font-stretch:var(--etroit);color:var(--encre)}
+.gtab tbody th b{display:block;width:auto;height:auto;margin:0;padding:0;background:none;color:var(--encre);border:0;font:800 1.1rem/1.2 var(--police-titre);font-stretch:var(--etroit)}
+.gm{font-weight:600;white-space:nowrap}
+.gtab td .gc{display:block;padding:3px 0}
+.gtab td .gc a{display:inline;min-height:0;padding:0}
+.gtab td .gm{display:block;font-size:.9rem}
+.gsens{font-size:.88rem;color:var(--encre-2);margin:0 0 6px}
+.f-lts{grid-template-columns:minmax(0,1fr)}
+.f-lts .f-ax{font-weight:600;color:var(--encre)}

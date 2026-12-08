@@ -108,9 +108,9 @@ def feuille_site():
 GRILLE = json.load(open(os.path.join(SORTIES, "grille.json"), encoding="utf-8"))["candidats"]
 GRAND_PUBLIC_MD = os.path.join(SORTIES, "rapport", "grand_public.md")
 NIVEAUX = {"A": "Fiables", "B": "Plutôt fiables", "C": "Enjolivés", "D": "Très enjolivés"}     # correspondance du 16/11/2026 (annexe B)
-# Sens des lettres de « Ça tient ? » : mêmes mots que le résumé grand public (méthode, § 1 ; seuils dans parametres_methode).
-REGLETTE = [("A", "le déficit revient sous 3 %"), ("B", "plus de la moitié du chemin vers 3 %"),
-            ("C", "le déficit baisse, moins de la moitié du chemin"), ("D", "le déficit se creuse")]
+# Axe « Et le déficit ? » (choix de l'auteur du 08/12/2026) : les libellés sont lus tels quels dans sorties/axe_deficit.json,
+# jamais recomposés ici ; les lettres de l'axe ne sont plus affichées (elles restent des noms de calcul dans les données).
+AXE = json.load(open(os.path.join(SORTIES, "axe_deficit.json"), encoding="utf-8"))
 ETAT_AU_LONG = "%s %s %s" % (("1er" if int(ETAT_AU[8:]) == 1 else str(int(ETAT_AU[8:]))), _MOIS[int(ETAT_AU[5:7]) - 1], ETAT_AU[:4])
 
 
@@ -127,11 +127,16 @@ def _effet(s):
 
 
 def effet_verifie(cid):
-    """Effet vérifié du programme sur le déficit de 2032, en mots, sans « par an » : le solde est celui de la seule année 2032.
+    """Effet vérifié du programme sur le déficit, en mots : le libellé de l'axe « Et le déficit ? », lu tel quel.
     Quand aucun montant n'est confronté à un repère, la phrase dit « selon le calcul de l'auteur » (choix P1)."""
     g = GRILLE[cid]
     suite = "" if (g.get("il_dit_vrai") or {}).get("lignes_confrontees") else ", selon le calcul de l'auteur"
-    return "En 2032 : déficit " + _effet(g["solde_2032"]) + suite
+    return AXE["candidats"][cid]["libelle"] + suite
+
+
+def reserves_axe(cid):
+    """Les phrases de réserve de l'axe (résultat serré, mesures juridiquement fragiles), lues telles quelles."""
+    return "".join(" " + e(r["texte"]) for r in AXE["candidats"][cid]["reserves"])
 
 
 def effet_annonce(cid, complet):
@@ -159,15 +164,13 @@ def phrase_fiable(cid):
 
 
 def tete_verdicts(cid):
-    """Tête de fiche : lettre en carré, réglette A à D avec la lettre du programme cernée, niveau en mots et phrase complète."""
-    g = GRILLE[cid]
-    regl = "".join('<li%s><b>%s</b> %s</li>' % (' class="on" aria-current="true"' if L == g["ca_tient"] else "", L, e(t)) for L, t in REGLETTE)
+    """Tête de fiche : ce que le programme annonce, puis les deux axes en mots, chacun avec sa phrase complète."""
     return ('<div class="verdicts" id="verdicts">'
             '<p><b>Ce que le programme annonce.</b> ' + e(effet_annonce(cid, True)) + '.</p>'
-            '<div class="vd"><span class="car" aria-hidden="true">' + g["ca_tient"] + '</span><p><b>Ce que nous avons pu vérifier.</b> ' + e(effet_verifie(cid)) + '. <b>Ça tient ? ' + g["ca_tient"] + '.</b></p></div>'
-            '<ol class="reglette" aria-label="Les quatre lettres de « Ça tient ? »">' + regl + '</ol>'
+            '<p><b>Et le déficit ? ' + e(AXE["candidats"][cid]["libelle"]) + '.</b> C\'est ce que nous avons pu vérifier pour 2032'
+            + ("" if (GRILLE[cid].get("il_dit_vrai") or {}).get("lignes_confrontees") else ", selon le calcul de l'auteur") + '.' + reserves_axe(cid) + '</p>'
             '<p><b>Chiffres fiables ? ' + e(niveau_fiable(cid)) + '.</b> ' + phrase_fiable(cid) + '</p>'
-            '<p class="fil">État au ' + ETAT_AU_LONG + '. Les lettres et les mots sont définis sur <a href="/le-budget/">Le budget</a> et dans la <a href="/methode/">méthode</a>.</p></div>')
+            '<p class="fil">État au ' + ETAT_AU_LONG + '. Les mots de la grille sont définis sur <a href="/le-budget/">Le budget</a> et dans la <a href="/methode/">méthode</a>.</p></div>')
 
 
 LIENS_NAV = [("/", "Les candidats"), ("/le-budget/", "Le budget"), ("/et-pour-moi/", "Et pour moi ?"),
@@ -548,7 +551,7 @@ def construire(sortie):
         # Version sans lettre (choix de l'auteur du 07/12/2026) : effet vérifié sur le budget en mots, niveau de fiabilité en mots.
         if g == "grille" and GRILLE.get(cid, {}).get("ca_tient"):
             return ('<span class="donnee"><b>Ce que le programme annonce</b> ' + e(effet_annonce(cid, False)) + '</span>'
-                    '<span class="donnee"><b>Ce que nous avons pu vérifier</b> ' + e(effet_verifie(cid)) + '</span>'
+                    '<span class="donnee"><b>Et le déficit ?</b> ' + e(effet_verifie(cid)) + '</span>'
                     '<span class="donnee"><b>Chiffres fiables ?</b> ' + e(niveau_fiable(cid)) + '</span>')
         return '<span class="donnee hors">' + ("Programme non chiffrable à ce jour" if g == "a_part" else "Candidature retirée : fiche gardée, hors grille") + '</span>'
 
@@ -564,7 +567,7 @@ def construire(sortie):
              '<ul class="acces"><li><a href="/en-bref/">L\'essentiel en une page</a></li><li><a href="/le-budget/">Le budget : la grille</a></li><li><a href="/et-pour-moi/">Et pour moi ? Le simulateur</a></li>'
              '<li><a href="/rapport/">Le rapport complet</a></li></ul></header>'
              '<div class="wrap"><div class="encart contexte"><p><b>Comment lire les cartes.</b> « Ce que le programme annonce » est le total des annonces chiffrées de chaque candidat, calcul de l\'auteur. '
-             '« Ce que nous avons pu vérifier » est ce qui reste après la vérification, mesure par mesure. L\'écart entre les deux ne dit pas qu\'un candidat se trompe sur tout : '
+             '« Et le déficit ? » est ce que nous avons pu vérifier, mesure par mesure. ' + e(AXE["meta"]["phrase_de_sens"]) + ' L\'écart entre les deux ne dit pas qu\'un candidat se trompe sur tout : '
              'il vient d\'économies ou de recettes non détaillées, de mesures juridiquement fragiles, de chiffres corrigés par un repère et de mesures que le candidat ne chiffre pas. '
              'Le détail de l\'écart est sur chaque fiche et sur <a href="/le-budget/">Le budget</a>.</p></div>' + cartes + '</div>'
              '<div class="wrap prose"><h2 id="qui-est-candidat">Qui est candidat</h2>' + relier(vers_html(decaler(qui, 4, 3)), "/") + "</div>")

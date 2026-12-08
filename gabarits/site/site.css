@@ -48,13 +48,6 @@
 .cartes .donnee.hors{color:var(--encre-2)}
 .verdicts{margin:14px 0 4px;display:grid;gap:10px;max-width:760px}
 .verdicts p{margin:0}
-.verdicts .vd{display:flex;gap:12px;align-items:center}
-.verdicts .car{flex:none;width:44px;height:44px;display:grid;place-items:center;background:var(--signal);color:var(--sur-signal);border:1.5px solid var(--encre);font-family:var(--police-titre);font-stretch:var(--etroit);font-weight:800;font-size:1.7rem;line-height:1}
-.reglette{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
-.reglette li{margin:0;border:var(--fin) solid var(--filet);padding:6px 8px;font-size:.8rem;line-height:1.25;color:var(--encre-2)}
-.reglette li b{display:block;font-family:var(--police-titre);font-stretch:var(--etroit);font-weight:800;font-size:1.1rem;line-height:1;color:var(--encre)}
-.reglette li.on{border:2.5px solid var(--encre);background:var(--aplat);color:var(--encre)}
-@media (max-width:560px){.reglette{grid-template-columns:1fr 1fr}}
 
 .encart{background:var(--aplat);padding:14px 16px;margin:0 0 18px}
 .encart p:last-child{margin-bottom:0}

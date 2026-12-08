@@ -19,6 +19,18 @@ page_path, shots = os.path.abspath(sys.argv[2]), sys.argv[3]
 os.makedirs(shots, exist_ok=True)
 C = {c["id"]: c for c in data["candidats"]}
 GMC = data["meta"]["grille"]["ca_tient"]
+# Axe « Et le déficit ? » (08/12/2026) : les textes affichés [data-ax] sont relus contre le fichier des libellés ; le niveau de chaque
+# programme est recalculé ici depuis le solde du jeu, sans lire ce fichier.
+AXE = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "sorties", "axe_deficit.json"), encoding="utf-8"))
+NIVEAUX = ["sous 3 %", "réduit", "inchangé", "creuse"]
+MOTS_AXE = {"sous 3 %": "Ramène le déficit sous 3 %", "réduit": "Réduit le déficit", "inchangé": "Laisse le déficit inchangé", "creuse": "Creuse le déficit"}
+
+
+def niveau(c):
+    v = c["grille"]["ca_tient"]["solde_2032_md"]
+    if math.floor(abs(v) * 10 + 0.5) / 10 == 0:
+        return "inchangé"
+    return "creuse" if v < 0 else ("sous 3 %" if v >= GMC["chemin_md"] else "réduit")
 GRID = [c for c in C.values() if c["grille"].get("liste_a_part") is False]
 APART = [c for c in C.values() if c["grille"].get("liste_a_part") is True]
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
@@ -59,8 +71,8 @@ def expected(k):
         return get(data, p[1])
     if k == "need:full":
         return GMC["chemin_md"] / GMC["point_de_pib_md"]
-    if p[0] == "cnt" and p[1] == "ca_tient":
-        return sum(1 for c in GRID if c["grille"]["ca_tient"]["lettre"] == p[2])
+    if p[0] == "cnt" and p[1] == "axe":
+        return sum(1 for c in GRID if niveau(c) == p[2])
     if k == "cnt:annonce_a":
         return sum(1 for c in GRID if (c["grille"]["ca_tient"]["annonce"]["solde_md"] or -1e9) >= GMC["chemin_md"])
     if p[0] == "cnt":
@@ -112,17 +124,17 @@ def dlong(iso):
 
 
 def reponse():
-    n = {l: sum(1 for c in GRID if c["grille"]["ca_tient"]["lettre"] == l) for l in "ABCD"}
+    n = {l: sum(1 for c in GRID if niveau(c) == l) for l in NIVEAUX}
     parts = []
-    if n["B"]:
-        parts.append(f"{n['B']} {'font' if n['B'] > 1 else 'fait'} plus de la moitié du chemin")
-    if n["C"]:
-        parts.append(f"{n['C']} {'font' if n['C'] > 1 else 'fait'} moins de la moitié du chemin")
-    if n["D"]:
-        parts.append(f"{n['D']} {'creusent' if n['D'] > 1 else 'creuse'} le déficit")
+    if n["réduit"]:
+        parts.append(f"{n['réduit']} {'le réduisent' if n['réduit'] > 1 else 'le réduit'}")
+    if n["inchangé"]:
+        parts.append(f"{n['inchangé']} {'le laissent inchangé' if n['inchangé'] > 1 else 'le laisse inchangé'}")
+    if n["creuse"]:
+        parts.append(f"{n['creuse']} {'le creusent' if n['creuse'] > 1 else 'le creuse'}")
     na = sum(1 for c in GRID if (c["grille"]["ca_tient"]["annonce"]["solde_md"] or -1e9) >= GMC["chemin_md"])
     ann = (f"{na} {'programmes ramèneraient' if na > 1 else 'programme ramènerait'}" if na else "aucun programme ne ramènerait")
-    tete = (f"{n['A']} {'programmes le ramènent' if n['A'] > 1 else 'programme le ramène'}" if n["A"] else "aucun ne le ramène")
+    tete = (f"{n['sous 3 %']} {'programmes le ramènent' if n['sous 3 %'] > 1 else 'programme le ramène'}" if n["sous 3 %"] else "aucun ne le ramène")
     return "Sur leurs propres chiffres, " + ann + " le déficit sous 3 % en 2032. Après vérification, " + tete + "." + (" " + ", ".join(parts) + "." if parts else "")
 
 
@@ -132,10 +144,8 @@ def phrase(c):
         return "Liste à part : " + (g.get("motif") or "") + "."
     ct, vr = g["ca_tient"], g["il_dit_vrai"]
     v = ct["solde_2032_md"]
-    s = "Après vérification, ses mesures " + (f"réduiraient le déficit de {fmt(v, 1)} Md€" if v > 0 else f"creuseraient le déficit de {fmt(v, 1).lstrip('-')} Md€" if v < 0 else "ne changeraient pas le déficit") + " en 2032"
-    if ct["part_du_chemin"] is not None:
-        s += f", soit {fmt(ct['part_du_chemin'] * 100, 0)} % du chemin vers 3 %"
-    return s + (" ; trop peu de chiffres pour être vérifiés." if vr["rien_a_verifier"] else f" ; {fmt(vr['taux'] * 100, 1)} % des montants vérifiés enjolivent le programme.")
+    s = "Après vérification, le programme " + AXE["candidats"][c["id"]]["libelle_en_phrase"]
+    return s + (" ; trop peu de chiffres pour être vérifiés." if vr["rien_a_verifier"] else f" ; {fmt(vr['taux'] * 100, 1)} % des montants vérifiés enjolivent le programme.") + "".join(" " + r["texte"] for r in AXE["candidats"][c["id"]]["reserves"])
 
 
 def trois_reperes(c):
@@ -293,18 +303,48 @@ with sync_playwright() as pw:
         # la grille, sous ses deux formes
         for c in GRID:
             g = c["grille"]; col = "trop peu de chiffres vérifiables" if g["il_dit_vrai"]["rien_a_verifier"] else {"A": "fiables", "B": "plutôt fiables", "C": "enjolivés", "D": "très enjolivés"}[g["il_dit_vrai"]["lettre"]]  # seconde échelle en mots depuis le 16/11/2026
-            ok = pg.evaluate("""([id, r, col]) => { const a = document.querySelector('#gMatrix a[href="#g-' + id + '"]'); if (!a) return false;
+            ok = pg.evaluate("""([id, r, titre, col]) => { const a = document.querySelector('#gMatrix a[href="#g-' + id + '"]'); if (!a) return false;
               const td = a.closest('td'), tr = td.parentElement; const i = Array.from(tr.children).indexOf(td);
               const head = document.querySelectorAll('#gMatrix thead th')[i].textContent.toLowerCase();
               const b = document.querySelector('#gRows a[href="#g-' + id + '"]'); if (!b) return false;
               const li = b.closest('li'), gv = b.closest('.ggroup').querySelector('.gv').textContent.toLowerCase();
-              return tr.querySelector('th b').textContent === r && head.replace(/^chiffres/, '').startsWith(col.toLowerCase()) && li.querySelector('.lt').textContent.endsWith(r) && gv.trim() === col.toLowerCase(); }""", [c["id"], g["ca_tient"]["lettre"], col])
+              const net = x => x.replace(/[\u00a0\u202f]/g, ' ').trim();
+              return tr.dataset.niv === r && net(tr.querySelector('th b').textContent) === titre && head.replace(/^chiffres/, '').startsWith(col.toLowerCase())
+                && li.dataset.niv === r && net(li.querySelector('.gniv').textContent) === titre && gv.trim() === col.toLowerCase(); }""", [c["id"], niveau(c), MOTS_AXE[niveau(c)], col])
             if not ok:
                 errors.append(f"grille : {c['id']} mal placé")
             n_regles += 1
         if pg.eval_on_selector_all("#gMatrix td a", "e => e.length") != len(GRID) or pg.eval_on_selector_all("#gRows a", "e => e.length") != len(GRID):
             errors.append("grille : nombre de noms")
+        # axe « Et le déficit ? » : chaque texte [data-ax] est celui du fichier des libellés ; le niveau du fichier est celui recalculé ici ;
+        # le montant de chaque programme figure dans les deux formes de la grille ; plus aucune lettre de l'axe à l'écran
+        def lire_axe(cle):
+            cid, champ = cle.split(":", 1)
+            return get(AXE["candidats"][cid], champ)
+        n_ax = 0
+        for cle, txt in pg.eval_on_selector_all("[data-ax]", "els => els.map(e => [e.dataset.ax, e.textContent])"):
+            n_ax += 1
+            if txt.replace("\u00a0", " ").replace("\u202f", " ") != lire_axe(cle):
+                errors.append(f"axe : texte affiché différent du fichier des libellés ({cle}) : {txt!r}")
+        for c in GRID:
+            a = AXE["candidats"][c["id"]]
+            if a["niveau"] != niveau(c):
+                errors.append(f"axe : niveau du fichier des libellés différent du solde du jeu ({c['id']})")
+            for sel, nb in ((f'#gMatrix [data-ax="{c["id"]}:montant_texte"]', 1), (f'#gRows [data-ax="{c["id"]}:montant_texte"]', 1), (f'#g-{c["id"]} summary [data-ax="{c["id"]}:libelle"]', 1)):
+                if pg.eval_on_selector_all(sel, "e => e.length") != (nb if (a["montant_texte"] or "libelle" in sel) else 0):
+                    errors.append(f"axe : {sel} absent ou en double")
+        lignes_grille = pg.eval_on_selector_all("#gMatrix tbody tr", "els => els.map(e => e.dataset.niv)")
+        voulues = [x for x in NIVEAUX if x != "inchangé" or any(niveau(c) == "inchangé" for c in GRID)]
+        if lignes_grille != voulues or pg.eval_on_selector_all("#gRows > li", "els => els.map(e => e.dataset.niv)") != voulues:
+            errors.append(f"axe : lignes de la grille {lignes_grille}, attendues {voulues}")
+        if pg.inner_text("#gSens").replace("\u00a0", " ").replace("\u202f", " ").strip() != AXE["meta"]["phrase_de_sens"]:
+            errors.append("axe : phrase de sens absente ou modifiée sous la grille")
+        if pg.eval_on_selector_all(".lt", "els => els.filter(e => /^[A-D]$/.test(e.textContent.trim())).length"):
+            errors.append("axe : une lettre A à D est encore affichée")
+        n_regles += n_ax
         body = pg.evaluate("() => document.body.innerText")
+        if "Ça tient" in body.replace("\u00a0", " "):
+            errors.append("axe : l'ancien nom « Ça tient ? » est encore affiché")
         for bad in ("—", "–", "sondage", "Sondage", "évaluation indépendante", "undefined", "NaN", "classement", "note sur 100", "__URL"):
             if bad in body:
                 errors.append(f"mention interdite trouvée : {bad!r}")
@@ -320,7 +360,7 @@ with sync_playwright() as pw:
             errors.append(f"décimale à point à l'écran : {body[max(0, mm.start() - 60):mm.end() + 40]!r}")
         # nombres du texte fixe (hors éléments tracés) : présents dans le jeu, sinon listés
         fixe = pg.evaluate("""() => { const b = document.body.cloneNode(true);
-          b.querySelectorAll('[data-k],[data-t],[data-dt],.axis,template,script,style,#srcList,select').forEach(e => e.remove());
+          b.querySelectorAll('[data-k],[data-t],[data-dt],[data-ax],.axis,template,script,style,#srcList,select').forEach(e => e.remove());
           return b.textContent; }""")
         for j in sorted(jetons(fixe), key=lambda x: (len(x), x)):
             if j not in CONNUS:

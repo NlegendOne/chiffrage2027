@@ -12,7 +12,11 @@ Règles (les frontières sont celles des lettres, gardées dans les données com
  - solde au moins égal au chemin : « Ramène le déficit sous 3 % : le réduit de X Md€ » ;
  - « Résultat serré » : si le solde de l'une des deux variantes défavorables publiées est de sens contraire au solde retenu,
    la phrase donne le plus défavorable des deux ;
- - mesures juridiquement fragiles : si le solde avec elles est de sens contraire, une phrase le dit.
+ - mesures juridiquement fragiles : si le solde avec elles est de sens contraire, une phrase le dit ;
+ - la même règle de libellé s'applique, sans exception, au solde avec les mesures fragiles (« avec_fragiles ») et au solde de
+   chaque choix de calcul qui fait franchir un seuil de la méthode, avec ou sans les mesures fragiles (« choix », liste de la
+   grille, sans tri ni filtre nouveau ; chacun porte aussi son libellé avec les mesures fragiles) ;
+ - « libelle_en_phrase » est le même texte, première lettre en minuscule, pour le milieu d'une phrase.
 Les textes sont écrits avec des espaces simples ; les espaces insécables de la typographie française sont posées à l'affichage.
 Usage : python3 generation/axe_deficit.py [<sortie.json>]"""
 import json, math, os, sys
@@ -67,6 +71,19 @@ def libelle(solde, chemin):
                 libelle=f"Réduit le déficit de {m}, soit {part}")
 
 
+def en_phrase(texte):
+    """Le même libellé, pour le milieu d'une phrase : première lettre en minuscule, rien d'autre ne change."""
+    return texte[0].lower() + texte[1:]
+
+
+def court(solde, chemin):
+    """Le libellé d'un autre solde déjà publié (avec les mesures fragiles, ou selon un choix de calcul) : même règle, sans exception."""
+    if solde is None:
+        return None
+    e = libelle(solde, chemin)
+    return dict(niveau=e["niveau"], libelle=e["libelle"], libelle_en_phrase=en_phrase(e["libelle"]), solde_md=solde)
+
+
 def reserves(c):
     """Phrases de réserve, seulement quand le sens s'inverse : résultat serré, puis mesures juridiquement fragiles."""
     s0 = sens(c["solde_2032"])
@@ -94,7 +111,10 @@ def generer(grille):
             if c.get("variantes") and nom not in {v["variante"] for v in c["variantes"]}:
                 raise ValueError(f"{cid} : variante « {nom} » absente de la grille")
         e = libelle(c["solde_2032"], chemin)
-        e.update(solde_md=c["solde_2032"], lettre_de_calcul=c["ca_tient"], reserves=reserves(c))
+        e.update(libelle_en_phrase=en_phrase(e["libelle"]), solde_md=c["solde_2032"], lettre_de_calcul=c["ca_tient"], reserves=reserves(c),
+                 avec_fragiles=court(c["solde_avec_fragiles"], chemin),
+                 choix=[dict(variante=v["variante"], avec_fragiles=court(v["solde_avec_fragiles"], chemin), **court(v["solde"], chemin))
+                        for v in c.get("variantes", []) if v.get("change_la_lettre") or v.get("change_la_lettre_avec_fragiles")])
         candidats[cid] = e
     return dict(meta=dict(axe=NOM_AXE, date=grille["meta"]["date"], chemin_vers_3_pct_md=chemin, phrase_de_sens=PHRASE_DE_SENS,
                           note="Libellés générés depuis la grille calculée ; aucun solde ne change. Les lettres restent des noms de calcul."),
