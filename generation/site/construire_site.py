@@ -534,7 +534,8 @@ def construire(sortie):
                  + ('<li><a href="/et-pour-moi/">Et pour moi ?</a></li>' if groupe != "retire" else "")
                  + '<li><a href="#detail">Le détail des calculs</a></li></ul></header>'
                  '<div class="wrap prose"><h2 id="fiche">La fiche</h2>'
-                 + relier(vers_html(decaler(fiche, niv + 1, 3)), ici)
+                 # la tête de page dit déjà les deux axes : la phrase longue du rapport n'est pas répétée sur la page d'un candidat (08/12/2026)
+                 + relier(vers_html(decaler("\n".join(l for l in fiche.split("\n") if not (en_grille and l.startswith("**En une phrase.**"))), niv + 1, 3)), ici)
                  + '<h2 id="detail">Le détail des calculs</h2><p class="fil">Annexe A du <a href="/rapport/">rapport</a>, reprise telle quelle. '
                  'Le nombre de lignes dépend de ce que le candidat publie : il varie beaucoup d\'une fiche à l\'autre.</p>'
                  + relier(vers_html(decaler(annexe, 4, 3)), ici) + "</div>")

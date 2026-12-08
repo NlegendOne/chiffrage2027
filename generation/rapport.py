@@ -133,7 +133,7 @@ def autres_lectures(c):
     return out
 
 
-def phrase(c, gr):
+def phrase(c, gr, courte=False):
     """Phrase-réponse d'une fiche. gr : le candidat dans la grille (sorties/grille.json), pour le pourcentage à l'autre bout."""
     g = c["grille"]; ct, vr = g["ca_tient"], g["il_dit_vrai"]; v = ct["solde_2032_md"]
     debut = "Après vérification" if vr["lignes_confrontees"] else "Selon le calcul de l'auteur"
@@ -143,9 +143,9 @@ def phrase(c, gr):
     else:
         tm = (gr.get("il_dit_vrai") or {}).get("taux_max")
         s += f" ; les montants vérifiés sont enjolivés de {fmt(vr['taux'] * 100, 1)} %"
-        if tm is not None and fmt(tm * 100, 1) != fmt(vr["taux"] * 100, 1):
+        if not courte and tm is not None and fmt(tm * 100, 1) != fmt(vr["taux"] * 100, 1):
             s += f" ({fmt(tm * 100, 1)} % à l'autre bout de nos fourchettes)"
-    for a in autres_lectures(c):
+    for a in ([] if courte else autres_lectures(c)):
         s += " ; " + a
     return s + "." + reserves_axe(c["id"])
 
@@ -348,7 +348,7 @@ def bloc_grand_public(jeu, G):
         ct, vr = g["ca_tient"], g["il_dit_vrai"]
         an = ct["annonce"]
         out.append(f"| {c['nom']} | {(f1(an['solde_md']) + ' Md€') if an['solde_md'] is not None else 'trop peu d' + chr(39) + 'annonces chiffrées'} | {AX[c['id']]['libelle']} | "
-                   f"{RIEN if vr['rien_a_verifier'] else MOTS[vr['lettre']]} | {phrase(c, G.get(c['id']) or {})} |")
+                   f"{RIEN if vr['rien_a_verifier'] else MOTS[vr['lettre']]} | {phrase(c, G.get(c['id']) or {}, courte=True)} |")
     return out
 
 

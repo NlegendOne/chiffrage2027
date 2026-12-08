@@ -79,7 +79,7 @@ def autres_lectures(c):
     return out
 
 
-def phrase(c, gr):
+def phrase(c, gr, courte=False):
     """Phrase-réponse d'une fiche. gr : le candidat dans la grille (sorties/grille.json), pour le pourcentage à l'autre bout."""
     g = c["grille"]; ct, vr = g["ca_tient"], g["il_dit_vrai"]; v = ct["solde_2032_md"]
     debut = "Après vérification" if vr["lignes_confrontees"] else "Selon le calcul de l'auteur"
@@ -89,9 +89,9 @@ def phrase(c, gr):
     else:
         tm = (gr.get("il_dit_vrai") or {}).get("taux_max")
         s += f" ; les montants vérifiés sont enjolivés de {fmt(vr['taux'] * 100, 1)} %"
-        if tm is not None and fmt(tm * 100, 1) != fmt(vr["taux"] * 100, 1):
+        if not courte and tm is not None and fmt(tm * 100, 1) != fmt(vr["taux"] * 100, 1):
             s += f" ({fmt(tm * 100, 1)} % à l'autre bout de nos fourchettes)"
-    for a in autres_lectures(c):
+    for a in ([] if courte else autres_lectures(c)):
         s += " ; " + a
     return s + "." + "".join(" " + r["texte"] for r in AXD[c["id"]]["reserves"])
 
@@ -188,7 +188,7 @@ if gp:
         cells = [x.strip() for x in l.strip().strip("|").split("|")]
         an = g["ca_tient"]["annonce"]["solde_md"]
         attendu(len(cells) == 5 and cells[1] == (fmt(an, 1, True) + " Md€" if an is not None else "trop peu d'annonces chiffrées") and cells[2] == AXD[c["id"]]["libelle"]
-                and cells[3] == (RIEN if g["il_dit_vrai"]["rien_a_verifier"] else MOTS[g["il_dit_vrai"]["lettre"]]) and cells[4] == phrase(c, GR.get(c['id']) or {}), f"grand public {c['id']} : {l[:200]}")
+                and cells[3] == (RIEN if g["il_dit_vrai"]["rien_a_verifier"] else MOTS[g["il_dit_vrai"]["lettre"]]) and cells[4] == phrase(c, GR.get(c['id']) or {}, courte=True), f"grand public {c['id']} : {l[:200]}")
     attendu("—" not in gp and "–" not in gp, "grand public : tiret long")
     attendu(not re.search(r"Il dit vrai|[Rr]ien à vérifier|embelli", gp), "grand public : ancien vocabulaire")
     attendu(f"| Candidat | Ce que le programme annonce | Et le déficit ? | {AXE} | En une phrase |" in gpn, "grand public : en-tête du tableau")

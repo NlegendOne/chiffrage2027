@@ -30,11 +30,13 @@ REPONSE = r"""(function(){
 GRILLE = r"""(function(){
   const cols = ["A", "B", "C", "D", "rien à vérifier"], rows = NIV.filter(x => x[0] !== "inchangé" || GRID.some(c => AX(c.id).niveau === "inchangé"));
   const inCase = (r, col) => GRID.filter(c => AX(c.id).niveau === r && vraiTxt(c.grille) === col);
-  const nom = c => '<a href="#g-' + c.id + '">' + esc(SHORT(c)) + '</a>' + (AX(c.id).montant_texte ? ' <span class="gm">' + ax(c, "montant_texte") + '</span>' : '') + (c.grille.indicatif ? ' <span class="ind">(indicatif)</span>' : '');
+  // part du chemin vers 3 % : jauge avec un repère à la moitié, et le texte de la part (programmes qui réduisent le déficit sans le ramener sous 3 %)
+  const jauge = c => AX(c.id).niveau !== "réduit" ? '' : ' <span class="gj"><span class="gj-t" aria-hidden="true"><i style="width:' + (AX(c.id).part_du_chemin_pct || 1) + '%"></i></span>' + ax(c, "part_du_chemin_texte") + '</span>';
+  const nom = c => '<a href="#g-' + c.id + '">' + esc(SHORT(c)) + '</a>' + (AX(c.id).montant_texte ? ' <span class="gm">' + ax(c, "montant_texte") + '</span>' : '') + jauge(c) + (AX(c.id).reserves.length ? ' <span class="gr">' + axRes(c).trim() + '</span>' : '') + (c.grille.indicatif ? ' <span class="ind">(indicatif)</span>' : '');
   $("gRows").innerHTML = rows.map(r => {
     const groups = cols.map(col => {
       const inC = inCase(r[0], col);
-      return inC.length ? '<div class="ggroup"><span class="gv">' + (col === "rien à vérifier" ? "Trop peu de chiffres vérifiables" : mot(col)) + '</span><span class="gnames">' + inC.map(nom).join(", ") + '</span></div>' : '';
+      return inC.length ? '<div class="ggroup"><span class="gv">' + (col === "rien à vérifier" ? "Trop peu de chiffres vérifiables" : mot(col)) + '</span><span class="gnames">' + inC.map(c => '<span class="gi">' + nom(c) + '</span>').join("") + '</span></div>' : '';
     }).join("");
     return '<li class="grow" data-niv="' + r[0] + '"><p class="ghead"><span class="gniv">' + r[1] + '</span>' + (groups ? '' : '<span class="gnone">aucun programme</span>') + '</p>' + groups + '</li>';
   }).join("");
