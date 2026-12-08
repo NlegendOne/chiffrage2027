@@ -1,0 +1,138 @@
+{
+ "meta": {
+  "axe": "Et le déficit ?",
+  "date": "2026-12-08",
+  "chemin_vers_3_pct_md": 72.48,
+  "phrase_de_sens": "On additionne ce que les mesures du programme coûtent et rapportent en 2032. Ce n'est pas une prévision du déficit de 2032.",
+  "note": "Libellés générés depuis la grille calculée ; aucun solde ne change. Les lettres restent des noms de calcul."
+ },
+ "candidats": {
+  "le-pen": {
+   "niveau": "creuse",
+   "mot": "Creuse le déficit",
+   "montant_md": 83.8,
+   "montant_texte": "83,8 Md€",
+   "part_du_chemin_pct": null,
+   "part_du_chemin_texte": null,
+   "libelle": "Creuse le déficit de 83,8 Md€",
+   "solde_md": -83.79,
+   "lettre_de_calcul": "D",
+   "reserves": []
+  },
+  "melenchon": {
+   "niveau": "creuse",
+   "mot": "Creuse le déficit",
+   "montant_md": 195.9,
+   "montant_texte": "195,9 Md€",
+   "part_du_chemin_pct": null,
+   "part_du_chemin_texte": null,
+   "libelle": "Creuse le déficit de 195,9 Md€",
+   "solde_md": -195.86,
+   "lettre_de_calcul": "D",
+   "reserves": []
+  },
+  "glucksmann": {
+   "niveau": "creuse",
+   "mot": "Creuse le déficit",
+   "montant_md": 89.8,
+   "montant_texte": "89,8 Md€",
+   "part_du_chemin_pct": null,
+   "part_du_chemin_texte": null,
+   "libelle": "Creuse le déficit de 89,8 Md€",
+   "solde_md": -89.77,
+   "lettre_de_calcul": "D",
+   "reserves": []
+  },
+  "philippe": {
+   "niveau": "creuse",
+   "mot": "Creuse le déficit",
+   "montant_md": 25.9,
+   "montant_texte": "25,9 Md€",
+   "part_du_chemin_pct": null,
+   "part_du_chemin_texte": null,
+   "libelle": "Creuse le déficit de 25,9 Md€",
+   "solde_md": -25.91,
+   "lettre_de_calcul": "D",
+   "reserves": []
+  },
+  "attal": {
+   "niveau": "creuse",
+   "mot": "Creuse le déficit",
+   "montant_md": 60.9,
+   "montant_texte": "60,9 Md€",
+   "part_du_chemin_pct": null,
+   "part_du_chemin_texte": null,
+   "libelle": "Creuse le déficit de 60,9 Md€",
+   "solde_md": -60.94,
+   "lettre_de_calcul": "D",
+   "reserves": []
+  },
+  "retailleau": {
+   "niveau": "réduit",
+   "mot": "Réduit le déficit",
+   "montant_md": 41.3,
+   "montant_texte": "41,3 Md€",
+   "part_du_chemin_pct": 57,
+   "part_du_chemin_texte": "57 % du chemin vers 3 %",
+   "libelle": "Réduit le déficit de 41,3 Md€, soit 57 % du chemin vers 3 %",
+   "solde_md": 41.34,
+   "lettre_de_calcul": "B",
+   "reserves": []
+  },
+  "lisnard": {
+   "niveau": "creuse",
+   "mot": "Creuse le déficit",
+   "montant_md": 245.6,
+   "montant_texte": "245,6 Md€",
+   "part_du_chemin_pct": null,
+   "part_du_chemin_texte": null,
+   "libelle": "Creuse le déficit de 245,6 Md€",
+   "solde_md": -245.62,
+   "lettre_de_calcul": "D",
+   "reserves": []
+  },
+  "zemmour": {
+   "niveau": "creuse",
+   "mot": "Creuse le déficit",
+   "montant_md": 17.0,
+   "montant_texte": "17,0 Md€",
+   "part_du_chemin_pct": null,
+   "part_du_chemin_texte": null,
+   "libelle": "Creuse le déficit de 17,0 Md€",
+   "solde_md": -17.0,
+   "lettre_de_calcul": "D",
+   "reserves": [
+    {
+     "type": "mesures juridiquement fragiles",
+     "solde_md": 3.6,
+     "variante": null,
+     "texte": "Avec les mesures juridiquement fragiles : réduit de 3,6 Md€."
+    }
+   ]
+  },
+  "tondelier": {
+   "niveau": "creuse",
+   "mot": "Creuse le déficit",
+   "montant_md": 38.9,
+   "montant_texte": "38,9 Md€",
+   "part_du_chemin_pct": null,
+   "part_du_chemin_texte": null,
+   "libelle": "Creuse le déficit de 38,9 Md€",
+   "solde_md": -38.93,
+   "lettre_de_calcul": "D",
+   "reserves": []
+  },
+  "villepin": {
+   "niveau": "creuse",
+   "mot": "Creuse le déficit",
+   "montant_md": 12.6,
+   "montant_texte": "12,6 Md€",
+   "part_du_chemin_pct": null,
+   "part_du_chemin_texte": null,
+   "libelle": "Creuse le déficit de 12,6 Md€",
+   "solde_md": -12.55,
+   "lettre_de_calcul": "D",
+   "reserves": []
+  }
+ }
+}

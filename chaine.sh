@@ -15,6 +15,8 @@ echo "== 2. Calcul (moteur) puis second calcul, écrit sans voir le premier"
 python3 moteur/calculer.py > $S/controles/calcul.txt
 python3 controle/second_calcul.py $S/second_calcul.json > $S/controles/second_calcul.txt 2>&1
 python3 controle/rapprocher_calculs.py
+python3 generation/axe_deficit.py
+python3 controle/controle_axe_deficit.py $S/axe_deficit.json $S/grille.json
 echo "== 3. Ménages : cas-types, puis trois calculateurs à 1 euro près sur la grille de situations"
 python3 simulateur/valid_castypes.py $J
 python3 simulateur/valid/grille.py > $S/controles/menages_grille.txt || { head -45 $S/controles/menages_grille.txt; exit 1; }; tail -3 $S/controles/menages_grille.txt
