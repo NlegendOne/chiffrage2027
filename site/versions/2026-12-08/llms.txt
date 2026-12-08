@@ -53,7 +53,7 @@ Définitions recopiées mot pour mot du glossaire et de la méthode du rapport.
 Chaque programme a deux soldes en 2032, affichés à égalité : « ce que le programme annonce » et « ce que nous avons pu vérifier ». Ne jamais donner l'un pour l'autre, ni l'un sans dire lequel.
 
 - « Annoncé » : le total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur, règle du 23/11/2026) ; les économies non détaillées et les mesures juridiquement fragiles y entrent, les mesures qu'il ne chiffre pas n'y entrent pas.
-- « Vérifié » : le solde après confrontation de chaque montant à un repère, selon les règles de la méthode. Le résultat « Et le déficit ? » porte sur ce solde. Elle décrit ce qui est documenté à ce jour, pas l'effet certain du programme : un candidat qui publie le détail de ses économies voit son solde vérifié évoluer.
+- « Vérifié » : le solde après confrontation de chaque montant à un repère, selon les règles de la méthode. Le résultat « Et le déficit ? » porte sur ce solde. Il décrit ce qui est documenté à ce jour, pas l'effet certain du programme : un candidat qui publie le détail de ses économies voit son solde vérifié évoluer.
 - La mention « calcul de l'auteur » doit rester attachée au chiffre qu'elle accompagne.
 
 ## Dates et versions

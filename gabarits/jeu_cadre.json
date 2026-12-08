@@ -63,7 +63,7 @@
      "C": "de 0 à la moitié du chemin",
      "D": "moins de 0 (le déficit se creuse)"
     },
-    "fragiles": "Mesures juridiquement fragiles exclues de la lettre ; la lettre obtenue avec elles est donnée à côté."
+    "fragiles": "Mesures juridiquement fragiles exclues du solde ; le solde obtenu avec elles est donné à côté."
    },
    "il_dit_vrai": {
     "definition": "Écarts qui enjolivent le programme (bas de nos fourchettes) rapportés aux montants confrontés à un repère.",
@@ -78,7 +78,7 @@
    "regles": [
     "Notre incertitude profite au candidat ; son imprécision ne le protège pas.",
     "Lignes floues (sans levier, liste ni paramètre) non créditées ; lignes précises créditées.",
-    "Totaux annoncés sans les mesures qui les composent non crédités ; la lettre en les créditant est donnée.",
+    "Totaux annoncés sans les mesures qui les composent non crédités ; le solde en les créditant est donné.",
     "Coûts annoncés sans financement comptés en entier ; aucun gain de croissance crédité.",
     "Deux chiffres du candidat pour une même mesure : le moins favorable au solde.",
     "Taxe Zucman : mesure juridiquement fragile pour tous.",
@@ -88,7 +88,7 @@
     "Chaque verdict porte l'origine et l'année de son chiffre de comparaison."
    ],
    "liste_a_part": "Programmes dont on ne peut établir le signe du solde : moins de trois mesures chiffrées ou chiffrables (règle du 15/11/2026, après-midi), ou aucun programme chiffré : Cazeneuve, Polony, Riner ; aucun programme 2027 publié : Roussel (décision du 28/11/2026).",
-   "transparence": "Sept critères en oui ou non, chacun justifié, donnés à côté de la grille ; ils ne changent pas les lettres. Plan chiffré publié : oui si le document porte plus de la moitié des montants retenus et s'il est publié en ligne par le candidat ou son parti, ou sur un site vers lequel l'un des deux renvoie (règle confirmée le 15/11/2026, condition de publication précisée le 28/11/2026).",
+   "transparence": "Sept critères en oui ou non, chacun justifié, donnés à côté de la grille ; ils ne changent pas les résultats de la grille. Plan chiffré publié : oui si le document porte plus de la moitié des montants retenus et s'il est publié en ligne par le candidat ou son parti, ou sur un site vers lequel l'un des deux renvoie (règle confirmée le 15/11/2026, condition de publication précisée le 28/11/2026).",
    "decisions": "Choix du 15/11/2026, arbitrés après la présentation des résultats et publiés avec leur date ; décisions prises après la relecture indépendante des verdicts du 15/11/2026, datées dans le rapport (annexe C)."
   },
   "sources_relecture_r5": [

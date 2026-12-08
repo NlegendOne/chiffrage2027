@@ -53,7 +53,7 @@
           "C": "de 0 à la moitié du chemin",
           "D": "moins de 0 (le déficit se creuse)"
         },
-        "fragiles": "Mesures juridiquement fragiles exclues de la lettre ; la lettre obtenue avec elles est donnée à côté."
+        "fragiles": "Mesures juridiquement fragiles exclues du solde ; le solde obtenu avec elles est donné à côté."
       },
       "il_dit_vrai": {
         "definition": "Écarts qui enjolivent le programme (bas de nos fourchettes) rapportés aux montants confrontés à un repère.",
@@ -68,7 +68,7 @@
       "regles": [
         "Notre incertitude profite au candidat ; son imprécision ne le protège pas.",
         "Lignes floues (sans levier, liste ni paramètre) non créditées ; lignes précises créditées.",
-        "Totaux annoncés sans les mesures qui les composent non crédités ; la lettre en les créditant est donnée.",
+        "Totaux annoncés sans les mesures qui les composent non crédités ; le solde en les créditant est donné.",
         "Coûts annoncés sans financement comptés en entier ; aucun gain de croissance crédité.",
         "Deux chiffres du candidat pour une même mesure : le moins favorable au solde.",
         "Taxe Zucman : mesure juridiquement fragile pour tous.",
@@ -78,7 +78,7 @@
         "Chaque verdict porte l'origine et l'année de son chiffre de comparaison."
       ],
       "liste_a_part": "Programmes dont on ne peut établir le signe du solde : moins de trois mesures chiffrées ou chiffrables (règle du 15/11/2026, après-midi), ou aucun programme chiffré : Cazeneuve, Polony, Riner ; aucun programme 2027 publié : Roussel (décision du 28/11/2026).",
-      "transparence": "Sept critères en oui ou non, chacun justifié, donnés à côté de la grille ; ils ne changent pas les lettres. Plan chiffré publié : oui si le document porte plus de la moitié des montants retenus et s'il est publié en ligne par le candidat ou son parti, ou sur un site vers lequel l'un des deux renvoie (règle confirmée le 15/11/2026, condition de publication précisée le 28/11/2026).",
+      "transparence": "Sept critères en oui ou non, chacun justifié, donnés à côté de la grille ; ils ne changent pas les résultats de la grille. Plan chiffré publié : oui si le document porte plus de la moitié des montants retenus et s'il est publié en ligne par le candidat ou son parti, ou sur un site vers lequel l'un des deux renvoie (règle confirmée le 15/11/2026, condition de publication précisée le 28/11/2026).",
       "decisions": "Choix du 15/11/2026, arbitrés après la présentation des résultats et publiés avec leur date ; décisions prises après la relecture indépendante des verdicts du 15/11/2026, datées dans le rapport (annexe C)."
     },
     "sources_relecture_r5": [
@@ -1127,7 +1127,7 @@
           "chiffre_candidat_md": 12.2,
           "categorie": "surestimé",
           "verdict": "surestimé",
-          "repere": "Même mesure chiffrée par l'Institut Montaigne (législatives 2024, S358) : 2,6 Md€ par an, entre 0,6 et 3,0. Le dossier compte 12,2 Md€. Jusqu'au 4 décembre 2026, le repère était celui de mesures voisines (cinq ans de séjour, 1,6 à 2,7 Md€ ; retrait de toutes les aides aux étrangers extra-européens, 6,7 Md€). Mesure juridiquement fragile, hors lettre.",
+          "repere": "Même mesure chiffrée par l'Institut Montaigne (législatives 2024, S358) : 2,6 Md€ par an, entre 0,6 et 3,0. Le dossier compte 12,2 Md€. Jusqu'au 4 décembre 2026, le repère était celui de mesures voisines (cinq ans de séjour, 1,6 à 2,7 Md€ ; retrait de toutes les aides aux étrangers extra-européens, 6,7 Md€). Mesure juridiquement fragile, hors solde.",
           "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne)",
           "annee_comparaison": "2024",
           "traitement_solde_2032": "condition de cinq ans (ici d'emploi) avant les prestations de solidarité : fragile pour tous (méthode, § 1) et confrontée ; même mesure chiffrée par l'Institut Montaigne (législatives 2024) : 2,6 (0,6 à 3,0) ; 3,0 retenu, valeur sourcée la plus favorable, 0,6 à l'autre bout ; jusqu'au 04/12/2026, repère de mesures voisines (1,6 à 6,7) ; correction du 05/12/2026",
@@ -1181,7 +1181,7 @@
           "chiffre_candidat_md": 12.2,
           "categorie": "sous-estimé",
           "verdict": "sous-estimé possible",
-          "repere": "TVA à 5,5 % sur toutes les énergies : 12 à 17 Md€ (Terra Nova, note de novembre 2026) ; 16,8 Md€ (Bercy, 14/06/2024, d'après Public Sénat). Le dossier compte 12,2 Md€, au bas du repère. Le taux réduit sur les carburants et le fioul est contraire à la directive 2006/112/CE : mesure juridiquement fragile, hors lettre.",
+          "repere": "TVA à 5,5 % sur toutes les énergies : 12 à 17 Md€ (Terra Nova, note de novembre 2026) ; 16,8 Md€ (Bercy, 14/06/2024, d'après Public Sénat). Le dossier compte 12,2 Md€, au bas du repère. Le taux réduit sur les carburants et le fioul est contraire à la directive 2006/112/CE : mesure juridiquement fragile, hors solde.",
           "origine_comparaison": "chiffrage d'un tiers (Terra Nova) ; chiffre du gouvernement",
           "annee_comparaison": "2026",
           "traitement_solde_2032": "Coût annoncé : 12,2 Md€. Le taux réduit sur les carburants et le fioul est contraire à la directive européenne 2006/112/CE : obstacle documenté, retenu pour tous les candidats qui proposent la mesure. Repère du coût : 12 à 17 Md€ (Terra Nova, novembre 2026 ; gouvernement) ; 17 Md€ à l'autre bout.",
@@ -1343,7 +1343,7 @@
           "chiffre_candidat_md": 5.9,
           "categorie": "surestimé",
           "verdict": "surestimé de 2,0 à 3,3 Md€",
-          "repere": "Même mesure chiffrée par l'Institut Montaigne (législatives 2024, S359) : 3,8 Md€ par an, entre 2,6 et 3,9 ; le haut reprend l'hypothèse du RN de 2022. Le dossier compte 5,9 Md€. Jusqu'au 6 décembre 2026, ce chiffrage était cité sans que la ligne soit confrontée. Mesure juridiquement fragile, hors lettre.",
+          "repere": "Même mesure chiffrée par l'Institut Montaigne (législatives 2024, S359) : 3,8 Md€ par an, entre 2,6 et 3,9 ; le haut reprend l'hypothèse du RN de 2022. Le dossier compte 5,9 Md€. Jusqu'au 6 décembre 2026, ce chiffrage était cité sans que la ligne soit confrontée. Mesure juridiquement fragile, hors solde.",
           "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne)",
           "annee_comparaison": "2024",
           "traitement_solde_2032": "prestations réservées selon la nationalité : obstacle constitutionnel documenté, comme chez Zemmour ; fragile et confrontée (méthode, § 1) ; même mesure chiffrée par l'Institut Montaigne (législatives 2024, S359) : 3,8 (2,6 à 3,9) ; 3,9 retenu, valeur sourcée la plus favorable, 2,6 à l'autre bout ; ligne confrontée depuis le 07/12/2026 (jusque-là, chiffrage cité pour mémoire)",
@@ -1361,7 +1361,7 @@
           "chiffre_candidat_md": 2.2,
           "categorie": "surestimé",
           "verdict": "surestimé possible (montant dans la fourchette des repères)",
-          "repere": "Droits de douane collectés par la France et versés au budget de l'Union, nets des frais de perception qu'elle garde déjà : 2,132 Md€ en 2025 (annexe au projet de loi de finances pour 2027), 2,237 Md€ prévus pour 2027 (projet de budget de l'Union, Commission européenne, juillet 2026). Le dossier compte 2,2 Md€. Mesure juridiquement fragile, hors lettre.",
+          "repere": "Droits de douane collectés par la France et versés au budget de l'Union, nets des frais de perception qu'elle garde déjà : 2,132 Md€ en 2025 (annexe au projet de loi de finances pour 2027), 2,237 Md€ prévus pour 2027 (projet de budget de l'Union, Commission européenne, juillet 2026). Le dossier compte 2,2 Md€. Mesure juridiquement fragile, hors solde.",
           "origine_comparaison": "donnée officielle (annexe au PLF 2027 ; projet de budget de l'Union pour 2027)",
           "annee_comparaison": "2025 et 2027",
           "traitement_solde_2032": "part des droits de douane fixée par la décision ressources propres : juridiquement fragile, et confrontée (méthode, § 1) ; droits versés par la France au budget de l'Union, nets des frais de perception : 2,132 Md€ en 2025 (annexe au PLF 2027), 2,237 Md€ prévus pour 2027 (projet de budget de l'Union) ; le montant annoncé est dans cette fourchette : compté tel quel avec les mesures fragiles ; ligne confrontée depuis le 07/12/2026",

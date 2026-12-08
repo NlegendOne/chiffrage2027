@@ -407,7 +407,7 @@ footer .mention{font-weight:600}
     <p class="lede">Le losange montre ce que le programme annonce, sur les chiffres du candidat. Le point plein montre le solde des mesures en 2032 après vérification <span id="tipAnnonce"></span>, sans les mesures juridiquement fragiles ; le rond vide, le même solde avec elles. Un solde positif réduit le déficit. Les montants sont convertis en points de PIB 2026.</p>
     <p class="takeaway">Comment lire : à gauche du zéro, le programme creuse le déficit (lettre D). Le trait en tirets marque la moitié du chemin vers 3 % (lettre B), le trait plein le chemin entier (lettre A), soit <span id="needTxt"></span>.</p>
     <p class="calc" id="convGen"></p>
-    <div class="legend" aria-hidden="true"><span><span class="k-ann"></span>Ce que le programme annonce</span><span><span class="k-dot"></span>Sans les mesures fragiles</span><span><span class="k-ring"></span>Avec les mesures fragiles</span><span><span class="k-zero"></span>Zéro (repère « 0 »)</span><span><span class="k-dash"></span>Moitié du chemin vers 3 % (repère « B »)</span><span><span class="k-line"></span>Chemin entier vers 3 % (repère « A »)</span></div>
+    <div class="legend" aria-hidden="true"><span><span class="k-ann"></span>Ce que le programme annonce</span><span><span class="k-dot"></span>Sans les mesures fragiles</span><span><span class="k-ring"></span>Avec les mesures fragiles</span><span><span class="k-zero"></span>Zéro (repère « 0 »)</span><span><span class="k-dash"></span>Moitié du chemin vers 3 % (repère « ½ »)</span><span><span class="k-line"></span>Chemin entier vers 3 % (repère « 3 % »)</span></div>
     <div class="chart" id="chartAnnonce"></div>
     <h3>Signe du solde non établi (liste à part)</h3>
     <div class="nc-list" id="ncAnnonce"></div>
@@ -783,7 +783,7 @@ function lineDl(c, m, i){
   GRID.forEach(c => { vals.push(c.grille.ca_tient.solde_2032_points, c.grille.ca_tient.solde_avec_fragiles_points); if (c.grille.ca_tient.annonce.solde_points !== null) vals.push(c.grille.ca_tient.annonce.solde_points); });
   const sc = scale(vals);
   let h = axisRow(sc, "Points de PIB 2026, solde des mesures en 2032");
-  h += '<div class="axis-row"><div class="axis marks" aria-hidden="true"><span style="left:' + sc.x(0) + '%">0</span><span style="left:' + sc.x(half) + '%">B</span><span style="left:' + sc.x(full) + '%">A</span></div></div>';
+  h += '<div class="axis-row"><div class="axis marks" aria-hidden="true"><span style="left:' + sc.x(0) + '%">0</span><span style="left:' + sc.x(half) + '%">½</span><span style="left:' + sc.x(full) + '%">3 %</span></div></div>';
   GRID.forEach(c => {
     const ct = c.grille.ca_tient, a = ct.solde_2032_points, b = ct.solde_avec_fragiles_points, K = "g:" + c.id + ":";
     const tr = '<div class="track">' + ticks(sc) +
