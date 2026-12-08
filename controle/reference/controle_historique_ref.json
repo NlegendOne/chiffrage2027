@@ -385,6 +385,16 @@
 },
 {
 "section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Les fichiers texte du site (llms.txt, données ouvertes) s'affichent d",
+"nombres": []
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Fichiers texte du site : lettres accentuées illisibles dans un navigateur (en ",
+"nombres": []
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
 "debut": "**Contrôle de complétude : une ligne oubliée chez David Lisnard, une mesure frag",
 "nombres": [
 "4,9",

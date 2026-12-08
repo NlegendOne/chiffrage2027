@@ -3,6 +3,8 @@
 {
   "name": "chiffrage2027",
   "compatibility_date": "2026-11-27",
+  // Aperçus de branche (Workers Builds) : la commande d'aperçu exige ce bloc, même vide.
+  "previews": {},
   "assets": {
     "directory": "./site",
     "not_found_handling": "404-page",

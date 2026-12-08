@@ -3341,6 +3341,12 @@ Les changements de lettre que les corrections ci-dessous écrivent en toutes let
 
 **Annexe G, tableau des organismes cités : cinq liens de source tronqués (publié le 7 décembre 2026, corrigé le 8 décembre 2026).** Dans le tableau « Qui sont les organismes cités », la cellule « Source » de cinq organismes (Institut Montaigne, Fondation iFRAP, Terra Nova, Focus 2030, Unédic) s'affichait coupée, sans lien : le titre de leur page contient une barre verticale, que le tableau lisait comme une séparation de colonne. Les liens sont rétablis. Un contrôle vérifie désormais que chaque ligne de chaque tableau du rapport a autant de colonnes que son en-tête. Aucun chiffre, aucun solde ni aucune lettre ne change.
 
+<!--c:C-2026-12-08-04-->
+
+*En bref : Les fichiers texte du site (llms.txt, données ouvertes) s'affichent désormais avec leurs accents dans un navigateur ; leur contenu ne change pas.*
+
+**Fichiers texte du site : lettres accentuées illisibles dans un navigateur (en ligne depuis le 7 décembre 2026, corrigé le 8 décembre 2026).** Le fichier llms.txt, puis le mode d'emploi et les tables des données ouvertes, étaient servis sans indication d'encodage : ouverts dans un navigateur, leurs lettres accentuées s'affichaient en caractères parasites. Le site déclare désormais l'encodage UTF-8 de ces fichiers. Leur contenu ne change pas. Aucun chiffre, aucun solde ni aucune lettre ne change.
+
 #### 7 décembre 2026
 
 <!--c:C-2026-12-07-07-->

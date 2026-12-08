@@ -691,7 +691,11 @@ def construire(sortie):
     ecrire("/llms.txt", "\n".join(lignes))
     ecrire("/robots.txt", "User-agent: *\nAllow: /\n\nSitemap: " + DOMAINE + "/sitemap.xml\n")
     ecrire("/_headers", "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n\n"
-           "/polices/*\n  Cache-Control: public, max-age=31536000, immutable\n")
+           "/polices/*\n  Cache-Control: public, max-age=31536000, immutable\n\n"
+           # fichiers texte : l'encodage est déclaré, sinon un navigateur affiche les lettres accentuées en caractères parasites (08/12/2026)
+           "/*.txt\n  Content-Type: text/plain; charset=utf-8\n\n"
+           "/*.md\n  Content-Type: text/markdown; charset=utf-8\n\n"
+           "/*.csv\n  Content-Type: text/csv; charset=utf-8\n")
 
     # ---- contrôles
     # llms.txt est lu par des outils qui le citent : mêmes exigences de forme que les pages (contrôle 7, aucun tiret cadratin)
