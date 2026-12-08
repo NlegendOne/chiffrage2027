@@ -491,7 +491,8 @@ def construire(sortie):
     ecrire("/methode/", page("/methode/", "Méthode : comment les programmes de la présidentielle 2027 sont chiffrés et vérifiés",
                              "La méthode du chiffrage, fixée avant de voir les résultats, et les choix faits en connaissant leur effet, datés.",
                              tete("Méthode", "Annexes B et C du <a href=\"/rapport/\">rapport</a>, reprises telles quelles.")
-                             + '<div class="wrap prose"><p>Les données, le code des calculs et les contrôles sont publics : '
+                             + '<div class="wrap prose"><p>La méthode a été fixée le 15 novembre 2026, avant le calcul des résultats ; les règles ajoutées depuis sont datées et décidées avant leur effet, sauf mention contraire. Les limites de lecture sont dites fiche par fiche.</p>'
+                               '<p>Les données, le code des calculs et les contrôles sont publics : '
                                '<a rel="noopener" href="https://github.com/NlegendOne/chiffrage2027">dépôt GitHub</a>, <a href="https://chiffrage2027.fr/donnees/index.json">données ouvertes</a>. '
                                'Réutilisation libre sous licence CC BY 4.0, en citant la source.</p>'
                              + relier(vers_html(decaler(b + "\n\n" + c, 2, 2)), "/methode/") + "</div>", "/methode/"))
@@ -563,7 +564,7 @@ def construire(sortie):
             '<li><a href="%s"><span class="nom">%s</span><span class="parti">%s</span>%s</a></li>' % (adresse[x[0]], e(x[2]), e(par_id[x[0]]["parti"]), carte_donnees(x[0], g)) for x in items) + "</ul>"
     corps = ('<header class="site-tete wrap"><h1>Présidentielle 2027 : les candidats et leurs programmes, chiffrés</h1>'
              '<p class="chapo">Ce que chaque programme annonce, ce que nous avons pu vérifier mesure par mesure, et ce qu\'il change pour un ménage. '
-             'Mêmes règles pour tous. La méthode a été fixée le 15 novembre 2026, avant le calcul des résultats ; les règles ajoutées depuis sont datées et décidées avant leur effet, sauf mention contraire. Les limites de lecture sont dites fiche par fiche.</p>'
+             'Mêmes règles pour tous les candidats.</p>'
              '<p class="fil">État au ' + ETAT_AU_LONG + '. Ordre alphabétique : aucun classement.</p>'
              '<ul class="acces"><li><a href="/en-bref/">L\'essentiel en une page</a></li><li><a href="/le-budget/">Le budget : la grille</a></li><li><a href="/et-pour-moi/">Et pour moi ? Le simulateur</a></li>'
              '<li><a href="/rapport/">Le rapport complet</a></li></ul></header>'

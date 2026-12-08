@@ -3862,6 +3862,14 @@ Les soldes de David Lisnard (-210,0 puis -210,1) et de Jean-Luc Mélenchon (-169
 
 ### Méthode, choix de calcul et présentation
 
+#### 9 décembre 2026
+
+<!--c:C-2026-12-09-02-->
+
+*En bref : La première phrase de l'accueil est raccourcie ; les précisions de méthode ouvrent la page Méthode.*
+
+**Première phrase de l'accueil raccourcie (9 décembre 2026).** L'accueil dit désormais ce que le site contient et que les règles sont les mêmes pour tous les candidats. Les phrases sur la date de la méthode, sur les règles ajoutées depuis et sur les limites de lecture ouvrent maintenant la page Méthode, mot pour mot. Aucun chiffre ne change.
+
 #### 8 décembre 2026
 
 <!--c:C-2026-12-08-02-->
