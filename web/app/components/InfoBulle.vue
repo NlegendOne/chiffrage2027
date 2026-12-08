@@ -7,7 +7,7 @@ const ouvert = ref(false)
 </script>
 
 <template>
-  <UTooltip v-model:open="ouvert" disable-closing-trigger arrow :content="{ side: 'top', sideOffset: 6 }">
+  <UTooltip v-model:open="ouvert" disable-closing-trigger arrow :content="{ side: 'top', sideOffset: 6, collisionPadding: 8 }">
     <button
       type="button"
       data-infobulle
@@ -20,7 +20,8 @@ const ouvert = ref(false)
       <slot><UIcon name="i-lucide-info" class="size-4" /></slot><UIcon v-if="pastille" name="i-lucide-info" class="size-3.5" />
     </button>
     <template #content>
-      <div class="space-y-1.5 text-left font-normal text-default">
+      <!-- Une infobulle longue ne sort pas de l'écran : sa hauteur suit la place disponible, et elle défile. -->
+      <div class="bulle space-y-1.5 overflow-y-auto text-left font-normal text-default">
         <p v-if="titre" class="font-semibold text-highlighted">{{ titre }}</p>
         <slot name="contenu">
           <p v-for="(t, i) in (Array.isArray(texte) ? texte : [texte || ''])" :key="i"><Signes :t="t" /></p>
@@ -29,3 +30,7 @@ const ouvert = ref(false)
     </template>
   </UTooltip>
 </template>
+
+<style scoped>
+.bulle { max-height: calc(var(--reka-tooltip-content-available-height, 100vh) - 1.5rem); }
+</style>
