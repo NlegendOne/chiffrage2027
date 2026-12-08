@@ -313,7 +313,7 @@ def blocs_annexe_a(c, g):
             s6.append(f"| {lib(k['libelle'])} | {md(k['montant_candidat'], False)} Md€ | {regle_appliquee(k)} | {cell(txt(k))} |")
     V = sans_strict(ct["variantes_qui_changent_la_lettre"])
     if V:
-        s6 += ["", "Choix de calcul qui déplaceraient le résultat :", ""]
+        s6 += ["", "Choix de calcul qui changeraient le résultat :", ""]
         ch = choix_axe(c["id"])
         for v in V:
             t = v["variante"]

@@ -77,9 +77,9 @@ RETOUCHES = [
     ("' % des montants vérifiés enjolivent le programme.');", "' % des montants vérifiés enjolivent le programme.') + axRes(c);", 1),
     ("[\"Ça tient ? ce que nous avons pu vérifier\", rCaTient]", "[\"Et le déficit ? Ce que nous avons pu vérifier\", rCaTient]", 2),
     ("'<p><strong>Mesures juridiquement fragiles</strong>, sorties du calcul de la lettre « Ça tient ? » : '", "'<p><strong>Mesures juridiquement fragiles</strong>, sorties du calcul du solde : '", 1),
-    ("'<p><strong>Choix qui changent la lettre</strong> :<br>'", "'<p><strong>Choix de calcul qui déplacent le résultat</strong> :<br>'", 1),
+    ("'<p><strong>Choix qui changent la lettre</strong> :<br>'", "'<p><strong>Choix de calcul qui changent le résultat</strong> :<br>'", 1),
     ("'<p>Aucun choix de calcul ne change la lettre.</p>'", "'<p>Aucun choix de calcul ne fait franchir un seuil.</p>'", 1),
-    ("[\"Choix qui changent la lettre\", rChoix]", "[\"Choix de calcul qui déplacent le résultat\", rChoix]", 1),
+    ("[\"Choix qui changent la lettre\", rChoix]", "[\"Choix de calcul qui changent le résultat\", rChoix]", 1),
     # graphique des soldes : plus de lettre à côté des montants
     (" + ', lettre ' + lettre(ct.lettre) + '</dd></div>'", " + '</dd></div>'", 1),
     (" + ', lettre ' + lettre(ct.lettre_avec_fragiles) + '</dd></div></dl>'", " + '</dd></div></dl>'", 1),

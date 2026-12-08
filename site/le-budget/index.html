@@ -1031,7 +1031,7 @@ function lineDl(c, m, i){
     h += '<div class="case"><h4>Ce que disent les repères <span class="tag">repère</span></h4>' + reperes(c) + '</div>';
     h += '<div class="case"><h4>Ce que nous en tirons <span class="tag">calcul de l\'auteur</span></h4>' + (apart ? '<p>' + SANS + '.</p>' :
       (g.ca_tient.mesures_fragiles.length ? '<p><strong>Mesures juridiquement fragiles</strong>, sorties du calcul du solde : ' + rFragList(c) + '.</p>' : '<p>Aucune mesure juridiquement fragile.</p>') +
-      (g.ca_tient.variantes_qui_changent_la_lettre.length ? '<p><strong>Choix de calcul qui déplacent le résultat</strong> :<br>' + rChoix(c).split(" ; ").join(" ;<br>") + '.</p>' : '<p>Aucun choix de calcul ne fait franchir un seuil.</p>')) +
+      (g.ca_tient.variantes_qui_changent_la_lettre.length ? '<p><strong>Choix de calcul qui changent le résultat</strong> :<br>' + rChoix(c).split(" ; ").join(" ;<br>") + '.</p>' : '<p>Aucun choix de calcul ne fait franchir un seuil.</p>')) +
       (g.remarques && g.remarques.length ? '<details class="fold"><summary>Détail du calcul</summary><ul>' + g.remarques.map((r, i) => '<li>' + tS(r, K + "remarques." + i) + '</li>').join("") + '</ul></details>' : '') + '</div>';
     h += '<div class="case">' + (tr ? '<details class="fold"><summary>Transparence : ' + tr.oui + ' critère' + (tr.oui > 1 ? 's' : '') + ' sur ' + tr.sur + '</summary><ul class="chk">' + tr.criteres.map((x, i) => '<li><span class="yn' + (x.oui ? '' : ' no') + '">' + (x.oui ? 'Oui' : 'Non') + '</span> <strong>' + t(x.critere, K + "transparence.criteres." + i + ".critere") + '</strong> : ' + tS(x.justification || "", K + "transparence.criteres." + i + ".justification") + '</li>').join("") + '</ul></details>' : '<p><strong>Transparence</strong> : <span class="nul">non trouvé</span></p>') + '</div>';
     h += '<ul class="f-links">' + (nl ? '<li><a href="#vrai" data-fc="' + esc(c.id) + '">Toutes les lignes vérifiées de ce candidat (' + nl + ')</a></li>' : '<li><span>Aucune ligne vérifiée pour ce candidat</span></li>') +
@@ -1047,7 +1047,7 @@ function lineDl(c, m, i){
   CANDS.forEach(c => BYID[c.id] = c);
   const opts = '<option value="">Choisir un candidat</option>' + CANDS.map(c => '<option value="' + esc(c.id) + '">' + esc(c.nom) + '</option>').join("");
   s1.innerHTML = opts; s2.innerHTML = opts;
-  const ROWS = [["Programme analysé", (c, n) => esc(STATUT[c.statut] || c.statut) + ', ' + prog(c, "k" + n)], ["Ce que le programme annonce", rAnn], ["Et le déficit ? Ce que nous avons pu vérifier", rCaTient], ["D'où vient l'écart", rEcart], ["Solde strict", rStrict], ["Avec les mesures juridiquement fragiles", rFrag], ["Chiffres fiables ?", rVrai], ["Transparence", rTransp], ["Mesures juridiquement fragiles", rFragList], ["Choix de calcul qui déplacent le résultat", rChoix]];
+  const ROWS = [["Programme analysé", (c, n) => esc(STATUT[c.statut] || c.statut) + ', ' + prog(c, "k" + n)], ["Ce que le programme annonce", rAnn], ["Et le déficit ? Ce que nous avons pu vérifier", rCaTient], ["D'où vient l'écart", rEcart], ["Solde strict", rStrict], ["Avec les mesures juridiquement fragiles", rFrag], ["Chiffres fiables ?", rVrai], ["Transparence", rTransp], ["Mesures juridiquement fragiles", rFragList], ["Choix de calcul qui changent le résultat", rChoix]];
   function render(){
     const a = BYID[s1.value], b = BYID[s2.value];
     if (!a || !b){ put($("cmpOut"), '<p class="cmp-empty">' + (a || b ? 'Choisissez l\'autre candidat.' : 'Aucun candidat choisi.') + '</p>'); return; }
