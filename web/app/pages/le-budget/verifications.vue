@@ -49,7 +49,7 @@ onMounted(() => {
           <div class="flex flex-wrap gap-2">
             <UButton size="md" :color="verdict === 'tous' ? 'primary' : 'neutral'" :variant="verdict === 'tous' ? 'solid' : 'outline'" :aria-pressed="verdict === 'tous'" data-v="tous" @click="verdict = 'tous'">Tous les verdicts</UButton>
             <UButton v-for="b in boutons" :key="b.valeur" size="md" :color="verdict === b.valeur ? 'primary' : 'neutral'" :variant="verdict === b.valeur ? 'solid' : 'outline'" :aria-pressed="verdict === b.valeur" :data-v="b.valeur" @click="verdict = b.valeur">
-              <span aria-hidden="true" class="font-bold" :style="verdict === b.valeur ? undefined : { color: 'var(--v-' + b.famille + ')' }">{{ b.symbole }}</span>{{ b.libelle }} <span class="aligne opacity-70">({{ b.nombre }})</span>
+              <span aria-hidden="true" class="font-bold" :style="verdict === b.valeur ? undefined : { color: 'var(--v-' + b.famille + ')' }">{{ b.symbole }}</span>{{ b.libelle }} <span class="aligne">({{ b.nombre }})</span>
             </UButton>
           </div>
         </div>
