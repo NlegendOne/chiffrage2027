@@ -874,3 +874,7 @@ Accords de Nicolas du 08/12/2026 (23 h 43 et 23 h 50), après sa relecture du si
 3. **Glossaire, « Et le déficit ? ».** Définition raccourcie, texte validé par Nicolas (23 h 50) : elle ne dit plus la part du chemin, le « parti pris assumé » ni la notation de A à D, qui restent à l'annexe B et dans la méthode. La nouvelle présentation du site la reprend en infobulle ; `llms.txt` la recopie.
 4. **Organismes cités.** Sur le site, le tableau à six colonnes s'affiche en fiches, une par organisme, sans changer un mot ; le rapport garde son tableau.
 5. Une entrée à la page Corrections (rubrique des erreurs), une ligne à l'annexe F pour le 09/12/2026, `date_mise_a_jour` au 09/12/2026 ; « État au » ne bouge pas (aucune source lue).
+
+### Première phrase de l'accueil raccourcie : écrit le 09/12/2026, 00 h 10 (horloge du système), avant la modification
+
+Décision de Nicolas (09/12/2026, 00 h 10), sur deux rédactions proposées. Texte de présentation, aucun chiffre. Le chapeau de l'accueil devient : « Ce que chaque programme annonce, ce que nous avons pu vérifier mesure par mesure, et ce qu'il change pour un ménage. Mêmes règles pour tous les candidats. » Les phrases retirées (méthode fixée le 15 novembre 2026 avant le calcul des résultats, règles ajoutées depuis datées et décidées avant leur effet sauf mention contraire, limites de lecture dites fiche par fiche) ne sont pas perdues : elles passent, mot pour mot, en tête de la page Méthode. Une entrée à la page Corrections.
