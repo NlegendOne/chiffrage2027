@@ -681,7 +681,7 @@ def construire(sortie):
                "Ne jamais donner l'un pour l'autre, ni l'un sans dire lequel.", "",
                "- " + m_annonce.group(1),
                "- « Vérifié » : le solde après confrontation de chaque montant à un repère, selon les règles de la méthode. Le résultat « Et le déficit ? » porte sur ce solde. "
-               "Elle décrit ce qui est documenté à ce jour, pas l'effet certain du programme : un candidat qui publie le détail de ses économies voit son solde vérifié évoluer.",
+               "Il décrit ce qui est documenté à ce jour, pas l'effet certain du programme : un candidat qui publie le détail de ses économies voit son solde vérifié évoluer.",
                "- La mention « calcul de l'auteur » doit rester attachée au chiffre qu'elle accompagne.",
                "", "## Dates et versions", "",
                "- « État au » (" + ETAT_AU + ") : jour de la dernière source lue dont les données tiennent compte.",
@@ -732,12 +732,12 @@ def construire(sortie):
         for h in re.findall(r'href="(/[^"#]*)(?:#([^"]*))?"', contenu):
             cible = h[0] if h[0].endswith("/") or "." in h[0].rsplit("/", 1)[-1] else h[0] + "/"
             assert cible in ecrits, "lien interne mort : %s -> %s" % (p, h[0])
+            if h[1] and cible.endswith("/") and cible not in ("/le-budget/", "/et-pour-moi/"):
+                assert ('id="%s"' % h[1]) in ecrits[cible], "ancre morte : %s -> %s#%s" % (p, h[0], h[1])
         # Les données ouvertes sont écrites après le site (étape 8 de la chaîne) et n'ont pas de copie à l'adresse datée : les pages y
         # renvoient par leur adresse complète, vérifiée contre la liste du script qui les sert.
         for d in re.findall(r'href="' + re.escape(DOMAINE) + r'/donnees/([^"#]*)"', contenu):
             assert d in DONNEES_OUVERTES, "lien mort vers les données ouvertes : %s -> %s" % (p, d)
-            if h[1] and cible.endswith("/") and cible not in ("/le-budget/", "/et-pour-moi/"):
-                assert ('id="%s"' % h[1]) in ecrits[cible], "ancre morte : %s -> %s#%s" % (p, h[0], h[1])
     print("site : %d fichiers, %d pages" % (len(ecrits), len(pages_html)))
     for p in pages_html:
         print("  " + p)

@@ -81,7 +81,7 @@ RETOUCHES = {
         ("  return '<dl class=\"ldl\">' +\n", "  return barres(m) + '<dl class=\"ldl\">' +\n"),
         ("function lineDl(c, m, i){", BARRES_JS + "function lineDl(c, m, i){"),
         # arbitrages du 16/11/2026 (15 h) : chiffres clés au premier écran, sens écrit sur le graphique, deux volets ouverts
-        ('%">A</span></div></div>\';', '%">A</span></div></div>\';\n  h += \'<div class="axis-row"><div class="axis sens" aria-hidden="true"><span style="left:\' + sc.x(0) + \'%">creuse le déficit</span><span style="left:\' + sc.x(0) + \'%">le réduit</span></div></div>\';'),
+        ('%">3 %</span></div></div>\';', '%">3 %</span></div></div>\';\n  h += \'<div class="axis-row"><div class="axis sens" aria-hidden="true"><span style="left:\' + sc.x(0) + \'%">creuse le déficit</span><span style="left:\' + sc.x(0) + \'%">le réduit</span></div></div>\';'),
         ('<details class="fold"><summary>Les lettres A à D', '<details class="fold" open><summary>Les lettres A à D'),
         ('<details class="fold"><summary>Les mots utilisés', '<details class="fold" open><summary>Les mots utilisés'),
     ],

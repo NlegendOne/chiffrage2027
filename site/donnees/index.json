@@ -112,8 +112,8 @@
    "description": "Textes rédigés des lignes affichées dans les fiches (verdict, chiffre de comparaison, traitement). Les nombres de ces textes sont contrôlés contre les sorties.",
    "lignes": 202,
    "depot": "donnees/fiches_lignes.csv",
-   "octets": 135995,
-   "sha256": "4b7abb3ef0f6dc857579798c01993f087be3b7ef7782043ec426b45b4455c982",
+   "octets": 135991,
+   "sha256": "be7fe9afc05654a0b9948199aff97b45c94f16ed82cdb199291674781c622128",
    "adresse": "https://chiffrage2027.fr/donnees/tables/fiches_lignes.csv"
   },
   {
@@ -290,10 +290,10 @@
    "fichier": "tables/corrections.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Section « Corrections » du rapport et page /corrections/ (depuis le 07/12/2026 ; avant, dans la table historique). Une ligne par paragraphe, ligne de tableau ou point de liste d'une correction, dans l'ordre (ligne). date : jour de la correction ; rubrique : erreur (erreur, oubli ou texte inexact corrigé, données de contexte mises à jour), annonce (document ou annonce d'un candidat lu, candidatures), methode (règle, repère, choix de calcul, présentation). resume : une phrase « ce qui change pour le lecteur », sur la première ligne de la correction, obligatoire après le 07/12/2026. Table d'ajout : une ligne datée n'est jamais réécrite.",
-   "lignes": 261,
+   "lignes": 262,
    "depot": "donnees/corrections.csv",
-   "octets": 145477,
-   "sha256": "2741dec218466cf221e17ff15ab758e15440731655eaa2834d133acdeb55a756",
+   "octets": 146234,
+   "sha256": "0dd763c8f6a608f2f0e5f66c9aaa7e6ceb2ed054e17af35ba9af9a762df12012",
    "adresse": "https://chiffrage2027.fr/donnees/tables/corrections.csv"
   },
   {
@@ -367,8 +367,8 @@
    "format": "JSON",
    "description": "Le jeu publié, celui que les pages « Le budget » et « Et pour moi ? » embarquent : candidats, mesures, budget, ménages, textes de méthode.",
    "depot": "sorties/presidentielle2027_simulateur.json",
-   "octets": 655694,
-   "sha256": "83f8a1ea5417f4c9d2beb6a82edd4c6fad20da87f09d433ef8d19f77c066029d",
+   "octets": 655697,
+   "sha256": "0a3f4e11d8a7c9419d38fa2b8527254bbb2f549475b81ce9ea12d70d546b2353",
    "adresse": "https://chiffrage2027.fr/donnees/presidentielle2027_simulateur.json"
   }
  ]
