@@ -551,7 +551,7 @@ def construire(sortie):
         # Version sans lettre (choix de l'auteur du 07/12/2026) : effet vérifié sur le budget en mots, niveau de fiabilité en mots.
         if g == "grille" and GRILLE.get(cid, {}).get("ca_tient"):
             return ('<span class="donnee"><b>Ce que le programme annonce</b> ' + e(effet_annonce(cid, False)) + '</span>'
-                    '<span class="donnee"><b>Et le déficit ?</b> ' + e(effet_verifie(cid)) + '</span>'
+                    '<span class="donnee"><b>Et le déficit ?</b> ' + e(effet_verifie(cid)) + ('.' + reserves_axe(cid) if AXE["candidats"][cid]["reserves"] else '') + '</span>'
                     '<span class="donnee"><b>Chiffres fiables ?</b> ' + e(niveau_fiable(cid)) + '</span>')
         return '<span class="donnee hors">' + ("Programme non chiffrable à ce jour" if g == "a_part" else "Candidature retirée : fiche gardée, hors grille") + '</span>'
 
