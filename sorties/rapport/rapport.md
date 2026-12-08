@@ -25,7 +25,7 @@
 
 Ce que coûtent les programmes des candidats, ce qui en est vérifiable, et ce que cela change pour un ménage, avec les mêmes règles pour tous.
 
-État au 7 décembre 2026. Pages interactives : [Le budget](https://chiffrage2027.fr/le-budget/) · [Et pour moi ?](https://chiffrage2027.fr/et-pour-moi/).
+État au 8 décembre 2026. Pages interactives : [Le budget](https://chiffrage2027.fr/le-budget/) · [Et pour moi ?](https://chiffrage2027.fr/et-pour-moi/).
 
 Sur leurs propres chiffres, quatre programmes ramèneraient le déficit sous 3 % du PIB en 2032. Après vérification mesure par mesure, aucun ne le ramène : un seul le réduit et neuf le creusent (calcul de l'auteur). Chez six des dix programmes comparables, la plus grosse part de l'écart vient d'économies et de recettes annoncées sans le détail qui permettrait de les vérifier. Le résultat « Et le déficit ? » décrit ce qui est documenté à ce jour, pas l'effet certain d'un programme : un candidat qui publie le détail de ses économies voit son solde vérifié évoluer.
 
@@ -171,7 +171,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 **Ce que nous en tirons (calcul de l'auteur).** Les 200 Md€ comptent pour 40 Md€ par an (calendrier non publié). La hausse du SMIC à 2 040,65 € brut coûterait 10,1 Md€ par an (12,4 à l'autre bout), même règle que pour Jean-Luc Mélenchon ; la baisse de la CSG jusqu'à 4 000 € net, 22,0 Md€ (23,8 en prolongeant son barème au-delà, sur la base la plus large de la CSG), calcul de l'auteur sur la distribution des salaires (Insee) ; successions, pacte Dutreil et plus-values latentes transmises par héritage, sans taux, ne sont pas crédités (le seul chiffrage trouvé pour ces dernières, Terra Nova en 2022, est trop imprécis). Le retour à 62 ans : 8,2 Md€ (Institut Montaigne, 2024 ; 14,1 à l'autre bout), le même repère que pour Marine Tondelier. Les enseignants : 6 Md€, son chiffre, rapporté par deux sources de presse indépendantes. Le service civique : 3,5 Md€, repère d'un service bien plus court (Cour des comptes, 2024), donc un plancher. Contribution, chèque énergie et sécurité civile, ponctuels, comptent 0 en 2032, comme le leasing social, financé hors budget. Aucun choix de calcul ne fait franchir un seuil.
 
-**À savoir.** Juridiquement fragiles : la contribution exceptionnelle et la taxe Zucman (20 Md€ par an, 18,26 à l'autre bout). Taux et seuil de la contribution, fiscalité, retraites, école et service civique ne sont connus que par la presse ; le SMIC et la baisse de CSG viennent de son simulateur de salaire. L'aide au développement à 0,7 %, écrite par son parti en 2025, n'a pas été reprise en 2026 : non comptée. Son meeting de lancement était annoncé pour le 6 décembre ; d'éventuelles annonces faites ce jour-là ne sont pas encore prises en compte.
+**À savoir.** Juridiquement fragiles : la contribution exceptionnelle et la taxe Zucman (20 Md€ par an, 18,26 à l'autre bout). Taux et seuil de la contribution, fiscalité, retraites, école et service civique ne sont connus que par la presse ; le SMIC et la baisse de CSG viennent de son simulateur de salaire. L'aide au développement à 0,7 %, écrite par son parti en 2025, n'a pas été reprise en 2026 : non comptée. À son meeting de lancement du 6 décembre 2026 (vidéo de sa chaîne, transcription automatique, S462), il n'a annoncé aucune mesure chiffrée nouvelle et a dit qu'il détaillerait « bientôt » son programme complet. Il y a dit que les travailleurs « qui touchent moins de 4000 € » verraient leur salaire net augmenter « de 85 à 150 € par mois », sans préciser si ce seuil est brut ou net ; son simulateur, relu le 8 décembre 2026, affiche une baisse de CSG de 84,21 € par mois au SMIC, 104,26 € à 2 000 € net et 54,71 € à 4 000 € net.
 
 **Pour vérifier.** Les 2 lignes confrontées, le détail du solde et les 7 critères : [annexe A, Raphaël Glucksmann](#annexe-a--raphaël-glucksmann).
 
@@ -544,7 +544,7 @@ Dominique de Villepin s'est déclaré le 20 novembre 2026 et a publié le même 
 - La Cour de cassation « pourrait » se prononcer sur le pourvoi de Marine Le Pen « au plus tard début avril 2027 », selon son communiqué du 8 juillet 2026, qui précise que ce calendrier peut évoluer ([Public Sénat](https://www.publicsenat.fr/actualites/politique/condamnation-de-marine-le-pen-la-cour-de-cassation-pourrait-se-prononcer-au-plus-tard-debut-avril-2027)). Jordan Bardella, président du RN, fait campagne à ses côtés et serait son Premier ministre ([Public Sénat, 07/07/2026](https://www.publicsenat.fr/actualites/politique/presidentielle-marine-le-pen-est-candidate-et-se-pourvoit-en-cassation)).
 - Une primaire de la droite et du centre reste en débat, sans date : au dîner du 30 novembre 2026 autour de Gérard Larcher, Gabriel Attal, David Lisnard et Bruno Retailleau s'y sont dits favorables, Édouard Philippe opposé ([LCP, 01/12/2026](https://lcp.fr/actualites/presidentielle-pourquoi-rien-n-a-avance-sur-le-mode-de-selection-d-un-candidat-de-la)).
 - Éric Zemmour a repris à son compte, à Toulon le 21 novembre 2026, le plan chiffré de son parti ; aucun document nouveau n'a suivi. Sources : [annexe A, Éric Zemmour](#annexe-a--éric-zemmour).
-- Raphaël Glucksmann avait annoncé son meeting de lancement pour le 6 décembre 2026 ; David Lisnard annonce sa réforme des retraites pour décembre ou janvier ; le RN n'a publié aucun document sur son projet de retraites du 17 novembre.
+- Raphaël Glucksmann a tenu son meeting de lancement le 6 décembre 2026, sans mesure chiffrée nouvelle, et dit qu'il détaillera « bientôt » son programme complet (S462) ; David Lisnard annonce sa réforme des retraites pour décembre ou janvier ; le RN n'a publié aucun document sur son projet de retraites du 17 novembre.
 - Teddy Riner annonce un programme « prochainement » (S316, 10/11/2026) ; Natacha Polony n'a publié aucun programme chiffré.
 
 Candidatures, sondages et échéances en détail : « Annexe E. Contexte : calendrier, candidatures, point de départ ».
@@ -3237,7 +3237,7 @@ Ces candidatures ont été relevées au 14/11/2026 ; Xavier Bertrand, Nicolas Du
 | Date | Événement | Pourquoi c'est important |
 | --- | --- | --- |
 | Novembre-décembre 2026 | Examen du budget 2027 au Sénat ; recours possible au 49.3 ou à une loi spéciale | Fixe le point de départ réel de 2027 |
-| 6 décembre 2026 | Meeting de lancement de Raphaël Glucksmann | Programme au-delà du livret écologique : retraites, école, service civique ne sont connus que par la presse |
+| Sans date (« bientôt », selon le candidat le 6 décembre 2026) | Programme complet de Raphaël Glucksmann | Programme au-delà du livret écologique : retraites, école, service civique ne sont connus que par la presse |
 | Décembre 2026 ou janvier 2027 | Réforme des retraites de David Lisnard | Trois points de cotisation vers la capitalisation, « besoin de 30 milliards » évoqué le 22 novembre : non compté à ce jour |
 | 10 au 13 décembre 2026 | Vote des adhérents Écologistes | Maintien ou retrait de Marine Tondelier |
 | Sans date | Éventuelle primaire de la droite et du centre (pas d'accord au 30 novembre 2026) | Nombre de candidats du bloc central et de la droite |
@@ -3314,7 +3314,7 @@ Quand un candidat change un objectif, une mesure ou un chiffre, sa version la pl
 
 ## Corrections
 
-Cette section date chaque correction apportée au rapport après sa première publication. Dernière mise à jour : 8 décembre 2026 (données au 7 décembre 2026).
+Cette section date chaque correction apportée au rapport après sa première publication. Dernière mise à jour : 8 décembre 2026 (données au 8 décembre 2026).
 
 Les corrections sont rangées en trois rubriques, la plus récente d'abord dans chacune : erreurs corrigées et données mises à jour ; annonces et programmes des candidats ; méthode, choix de calcul et présentation. Le tableau qui ouvre la section reprend les résultats de la grille qui ont changé. L'axe « Et le déficit ? » s'appelait « Ça tient ? » et se notait de A à D : les lignes datées gardent le texte de leur date.
 
@@ -3714,6 +3714,14 @@ Les soldes de David Lisnard (-210,0 puis -210,1) et de Jean-Luc Mélenchon (-169
 **Correction de fait.** Le chiffre de 6,5 % de déficit « à politique inchangée » est attribué au Gouvernement, et non au Haut Conseil des finances publiques.
 
 ### Annonces et programmes des candidats
+
+#### 8 décembre 2026
+
+<!--c:C-2026-12-08-08-->
+
+*En bref : Le meeting de lancement de Raphaël Glucksmann a été lu : aucune mesure chiffrée nouvelle, rien ne change dans sa grille.*
+
+**Raphaël Glucksmann : meeting de lancement lu (8 décembre 2026).** Son meeting du 6 décembre a été lu sur la vidéo de sa chaîne (transcription automatique). Il n'y annonce aucune mesure chiffrée nouvelle : il reprend la baisse de la CSG au 1er septembre 2027, financée par les très grandes successions, et des mesures de son livret (leasing social, pompes à chaleur, trajet à 1 € par jour pour les moins de 25 ans, rénovation de 4 000 écoles par an). Il cite des chantiers sans montant ni paramètre (finances locales, éducation et culture, dignité des travailleurs, prix, accès aux soins, retraites, handicap, mères seules, logement social, industrie) et dit qu'il détaillera « bientôt » son programme complet, chaque mesure devant être financée. Il a dit que les travailleurs « qui touchent moins de 4000 € » verraient leur salaire net augmenter « de 85 à 150 € par mois », sans préciser si ce seuil est brut ou net ; son simulateur, relu le 8 décembre et inchangé, affiche une baisse de CSG de 54,71 € par mois à 4 000 € net. La ligne reste calculée sur le barème du simulateur. Aucun montant, aucun résultat de la grille ne change.
 
 #### 7 décembre 2026
 
