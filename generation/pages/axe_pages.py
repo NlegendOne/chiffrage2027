@@ -30,9 +30,7 @@ REPONSE = r"""(function(){
 GRILLE = r"""(function(){
   const cols = ["A", "B", "C", "D", "rien à vérifier"], rows = NIV.filter(x => x[0] !== "inchangé" || GRID.some(c => AX(c.id).niveau === "inchangé"));
   const inCase = (r, col) => GRID.filter(c => AX(c.id).niveau === r && vraiTxt(c.grille) === col);
-  // part du chemin vers 3 % : jauge avec un repère à la moitié, et le texte de la part (programmes qui réduisent le déficit sans le ramener sous 3 %)
-  const jauge = c => AX(c.id).niveau !== "réduit" ? '' : ' <span class="gj"><span class="gj-t" aria-hidden="true"><i style="width:' + (AX(c.id).part_du_chemin_pct || 1) + '%"></i></span>' + ax(c, "part_du_chemin_texte") + '</span>';
-  const nom = c => '<a href="#g-' + c.id + '">' + esc(SHORT(c)) + '</a>' + (AX(c.id).montant_texte ? ' <span class="gm">' + ax(c, "montant_texte") + '</span>' : '') + jauge(c) + (AX(c.id).reserves.length ? ' <span class="gr">' + axRes(c).trim() + '</span>' : '') + (c.grille.indicatif ? ' <span class="ind">(indicatif)</span>' : '');
+  const nom = c => '<a href="#g-' + c.id + '">' + esc(SHORT(c)) + '</a>' + ' <span class="gm">' + ax(c, "libelle_court") + '</span>' + (c.grille.indicatif ? ' <span class="ind">(indicatif)</span>' : '');
   $("gRows").innerHTML = rows.map(r => {
     const groups = cols.map(col => {
       const inC = inCase(r[0], col);

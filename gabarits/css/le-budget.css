@@ -378,9 +378,6 @@ details.fiche > summary:hover h3{text-decoration-color:var(--encre)}
 .gsens{font-size:.88rem;color:var(--encre-2);margin:0 0 6px}
 .f-lts{grid-template-columns:minmax(0,1fr)}
 .f-lts .f-ax{font-weight:600;color:var(--encre)}
-.gj{display:block;font-size:.8rem;color:var(--encre-2);line-height:1.3}
-.gj-t{position:relative;display:block;height:8px;margin:3px 0 2px;max-width:11rem;background:var(--aplat);border:1px solid var(--encre)}
-.gj-t i{display:block;height:100%;background:var(--signal)}
-.gj-t::after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;border-left:1.5px solid var(--encre)}
-.gr{display:block;font-size:.8rem;color:var(--encre-2);line-height:1.3;white-space:normal}
 .gnames .gi{display:block}
+.gnames .gm{display:block}
+.gnames .gi{padding-bottom:4px}

@@ -16,6 +16,8 @@ Règles (les frontières sont celles des lettres, gardées dans les données com
  - la même règle de libellé s'applique, sans exception, au solde avec les mesures fragiles (« avec_fragiles ») et au solde de
    chaque choix de calcul qui fait franchir un seuil de la méthode, avec ou sans les mesures fragiles (« choix », liste de la
    grille, sans tri ni filtre nouveau ; chacun porte aussi son libellé avec les mesures fragiles) ;
+ - « libelle_court » dit le sens et le montant en trois mots (« creuse de X Md€ », « réduit de X Md€ », « inchangé »), pour une
+   case de tableau où le niveau est déjà écrit en tête de ligne ;
  - « libelle_en_phrase » est le même texte, première lettre en minuscule, pour le milieu d'une phrase.
 Les textes sont écrits avec des espaces simples ; les espaces insécables de la typographie française sont posées à l'affichage.
 Usage : python3 generation/axe_deficit.py [<sortie.json>]"""
@@ -56,19 +58,19 @@ def libelle(solde, chemin):
     x = une_decimale(solde)
     if x == 0:
         return dict(niveau="inchangé", mot="Laisse le déficit inchangé", montant_md=0.0, montant_texte=None,
-                    part_du_chemin_pct=None, part_du_chemin_texte=None, libelle="Laisse le déficit inchangé")
+                    part_du_chemin_pct=None, part_du_chemin_texte=None, libelle="Laisse le déficit inchangé", libelle_court="inchangé")
     m = texte_montant(x)
     if solde < 0:
         return dict(niveau="creuse", mot="Creuse le déficit", montant_md=x, montant_texte=m,
-                    part_du_chemin_pct=None, part_du_chemin_texte=None, libelle=f"Creuse le déficit de {m}")
+                    part_du_chemin_pct=None, part_du_chemin_texte=None, libelle=f"Creuse le déficit de {m}", libelle_court=f"creuse de {m}")
     if solde >= chemin:
         return dict(niveau="sous 3 %", mot="Ramène le déficit sous 3 %", montant_md=x, montant_texte=m,
-                    part_du_chemin_pct=None, part_du_chemin_texte=None, libelle=f"Ramène le déficit sous 3 % : le réduit de {m}")
+                    part_du_chemin_pct=None, part_du_chemin_texte=None, libelle=f"Ramène le déficit sous 3 % : le réduit de {m}", libelle_court=f"réduit de {m}")
     n = math.floor(100 * solde / chemin + 0.5)
     part = "moins de 1 % du chemin vers 3 %" if n == 0 else f"{min(n, 99)} % du chemin vers 3 %"
     return dict(niveau="réduit", mot="Réduit le déficit", montant_md=x, montant_texte=m,
                 part_du_chemin_pct=(None if n == 0 else min(n, 99)), part_du_chemin_texte=part,
-                libelle=f"Réduit le déficit de {m}, soit {part}")
+                libelle=f"Réduit le déficit de {m}, soit {part}", libelle_court=f"réduit de {m}")
 
 
 def en_phrase(texte):

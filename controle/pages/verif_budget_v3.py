@@ -330,8 +330,8 @@ with sync_playwright() as pw:
             a = AXE["candidats"][c["id"]]
             if a["niveau"] != niveau(c):
                 errors.append(f"axe : niveau du fichier des libellés différent du solde du jeu ({c['id']})")
-            for sel, nb in ((f'#gMatrix [data-ax="{c["id"]}:montant_texte"]', 1), (f'#gRows [data-ax="{c["id"]}:montant_texte"]', 1), (f'#g-{c["id"]} summary [data-ax="{c["id"]}:libelle"]', 1)):
-                if pg.eval_on_selector_all(sel, "e => e.length") != (nb if (a["montant_texte"] or "libelle" in sel) else 0):
+            for sel, nb in ((f'#gMatrix [data-ax="{c["id"]}:libelle_court"]', 1), (f'#gRows [data-ax="{c["id"]}:libelle_court"]', 1), (f'#g-{c["id"]} summary [data-ax="{c["id"]}:libelle"]', 1)):
+                if pg.eval_on_selector_all(sel, "e => e.length") != nb:
                     errors.append(f"axe : {sel} absent ou en double")
         lignes_grille = pg.eval_on_selector_all("#gMatrix tbody tr", "els => els.map(e => e.dataset.niv)")
         voulues = [x for x in NIVEAUX if x != "inchangé" or any(niveau(c) == "inchangé" for c in GRID)]

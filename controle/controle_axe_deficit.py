@@ -86,6 +86,9 @@ def controler(axe, grille):
             elif lu(tx) is None or abs(lu(tx) - abs(y)) > 0.0500001 or tx.startswith("Creuse") != (y < 0) or \
                     (x["niveau"] == "sous 3 %") != (y >= grille["meta"]["reference_md"]):
                 e.append(f"{cid}, {nom} : libellé différent du solde de la grille")
+        court = "inchangé" if signe(s) == 0 else ("creuse de " if s < 0 else "réduit de ") + MONTANT.search(t).group(1) + " Md€"
+        if a.get("libelle_court") != court:
+            e.append(f"{cid} : forme courte « {a.get('libelle_court')} », attendue « {court} »")
         if a.get("libelle_en_phrase") != t[0].lower() + t[1:]:
             e.append(f"{cid} : forme en phrase différente du libellé")
         contraires = [v["solde"] for v in c.get("variantes", []) if v["variante"] in DEFAVORABLES and signe(v["solde"]) * signe(s) < 0]

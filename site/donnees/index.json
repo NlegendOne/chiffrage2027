@@ -358,8 +358,8 @@
    "format": "JSON",
    "description": "L'axe « Et le déficit ? » tel qu'il s'affiche : pour chaque candidat de la grille, le libellé (mot, montant, part du chemin vers 3 %), ses phrases de réserve, et le libellé des autres soldes publiés (avec les mesures fragiles, choix de calcul).",
    "depot": "sorties/axe_deficit.json",
-   "octets": 17054,
-   "sha256": "fd9e95a5997fb7c44a3bc0ccb5472439aeb361c396dafd55ef8475b0a425f46b",
+   "octets": 17497,
+   "sha256": "83816c4e74a2a7c0d327c9a14ff8366e08bff180d2eb9bf6bdcae648962d8ca2",
    "adresse": "https://chiffrage2027.fr/donnees/axe_deficit.json"
   },
   {
