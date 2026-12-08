@@ -16,6 +16,7 @@ export const T_BUDGET = poser({
     'Ce n\'est ni un chiffrage officiel ni une prévision : un calcul statique, sans gain de croissance.',
     'Les mesures juridiquement fragiles sont comptées à part.'
   ],
+  losange: 'Le losange montre ce que le programme annonce : la somme, faite par l\'auteur, des annonces chiffrées du candidat, qui peut différer du total qu\'il affiche.',
   soldePositif: 'Un solde positif réduit le déficit. Les montants sont convertis en points de PIB 2026.',
   cheminDe: '(de 5,4 % du PIB en 2026 à 3 % en 2032)',
   axe: 'Points de PIB 2026, solde des mesures en 2032',

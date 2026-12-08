@@ -85,6 +85,7 @@ const sections = [
               <p class="mt-3 flex flex-wrap items-center gap-2 text-sm text-muted">
                 <InfoBulle titre="Chiffres fiables ?" :texte="[g.GM.il_dit_vrai.definition, 'Seuil : ' + g.GM.il_dit_vrai.seuils[gr.il_dit_vrai.lettre] + '.']" pastille><Mot :l="gr.il_dit_vrai.lettre" /></InfoBulle>
               </p>
+              <p v-if="p.autreBoutFiables" class="mt-2 text-sm text-muted"><Libelle :t="p.autreBoutFiables"><Terme t="autre bout" /></Libelle></p>
             </template>
             <p v-else class="mt-3 flex flex-wrap items-center gap-1.5 text-lg font-semibold leading-snug text-highlighted">{{ TROP_PEU.charAt(0).toUpperCase() + TROP_PEU.slice(1) }}<Terme t="trop peu de chiffres vérifiables" /></p>
             <p class="mt-2 text-sm leading-relaxed text-muted"><Segments :parts="cle.fiables.suite" /></p>

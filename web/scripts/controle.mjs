@@ -269,6 +269,12 @@ if (!existsSync(sortie)) {
     }
   }
 
+  // Le taux de « Chiffres fiables ? » à l'autre bout des fourchettes, écrit en tête de fiche par le générateur, est sur la fiche.
+  for (const chemin of Object.keys(html).filter(c => existsSync(join(web, '.v1', c, 'index.html')))) {
+    const bout = plat(lit(join('.v1', chemin, 'index.html')).replace(/<script[\s\S]*?<\/script>/g, '')).match(/\(([^()]*à l'autre bout de nos fourchettes)\)/)
+    if (bout) contient('fiches, autre bout', html[chemin].replace(/<script[\s\S]*?<\/script>/g, ''), bout[1], chemin)
+  }
+
   // Chaque nombre affiché porte la clé de sa donnée : il doit valoir la donnée, arrondie comme dans la page d'origine.
   const parId = Object.fromEntries(D.candidats.map(c => [c.id, c]))
   const cnt = { 'total': g.comptes.total, 'grille': g.comptes.grille, 'apart': g.comptes.apart, 'conf': g.comptes.conf, 'frag': g.comptes.frag, 'annonce_a': g.comptes.annoncentA }

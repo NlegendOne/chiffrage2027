@@ -73,7 +73,7 @@ const seuilMot = (col: string) => col === RIEN ? V.rien_a_verifier : 'enjolive '
 
     <SectionPage id="annonce" titre="Qui réduit le déficit, qui le creuse" fond>
       <template #intro>
-        Le losange montre ce que le programme annonce, sur les chiffres du candidat. Le point plein montre le solde des mesures en 2032 après <span class="whitespace-nowrap">vérification<InfoBulle colle titre="Après vérification" :texte="T_BUDGET.apresVerification" libelle="Que veut dire « après vérification » ?" />,</span> sans les mesures juridiquement fragiles ; le même solde avec elles est donné en touchant la ligne et dans le tableau des chiffres. Le trait relie l'annonce à ce que nous avons pu vérifier ; sous chaque ligne, l'écart est décomposé en postes.
+        {{ T_BUDGET.losange }} Le point plein montre le solde des mesures en 2032 après <span class="whitespace-nowrap">vérification<InfoBulle colle titre="Après vérification" :texte="T_BUDGET.apresVerification" libelle="Que veut dire « après vérification » ?" />,</span> sans les mesures juridiquement fragiles ; le même solde avec elles est donné en touchant la ligne et dans le tableau des chiffres. Le trait relie l'annonce à ce que nous avons pu vérifier ; sous chaque ligne, l'écart est décomposé en postes.
       </template>
       <div class="rounded-xl border border-default bg-default p-6 sm:p-10">
         <GraphiqueSoldes :g="g" complet />

@@ -168,12 +168,17 @@ for (const [id, chemin] of Object.entries(adresses)) {
   fragments[slug + '.detail'] = p.slice(mDetail.index + mDetail[0].length)
   const g = c.grille || {}
   const groupe = g.retire ? 'retire' : g.liste_a_part === true ? 'a_part' : g.liste_a_part === false ? 'grille' : null
+  // Taux de « Chiffres fiables ? » à l'autre bout des fourchettes : absent du jeu publié, repris tel quel de la tête de fiche du générateur.
+  const verdicts = (html.match(/<div class="verdicts" id="verdicts">([\s\S]*?)<\/div>/) || [])[1] || ''
+  const fiables = verdicts.split('<p>').find(x => serre(sansBalises(x)).startsWith(serre('Chiffres fiables ?'))) || ''
+  const autreBout = decoder(sansBalises(fiables)).match(/\(([^()]*à l'autre bout de nos fourchettes)\)/)
   if (!groupe) arret('groupe indéterminé : ' + id)
   pages[slug] = {
     chemin, ...meta(html), candidat: id, filDetail: mDetail[1], filTete: tete(html, slug).fil,
     h1: decoder(entre(html, '</p><h1>', '</h1>', 'titre de ' + slug)),
     statutPage: decoder(sansBalises(entre(html, '<span class="statut">', '</span>', 'statut de ' + slug))),
     sommaireDetail: sommaire(fragments[slug + '.detail'], [3]),
+    autreBoutFiables: autreBout ? typo(autreBout[1]) : null,
     // Annexe de quelques paragraphes (candidat sans programme chiffré) : la page l'affiche en entier, sans repli.
     detailCourt: sansBalises(fragments[slug + '.detail']).length < 6000,
     // Liste à part : la phrase « En une phrase » de la fiche est parfois, mot pour mot, le motif déjà écrit dans « En bref ».
