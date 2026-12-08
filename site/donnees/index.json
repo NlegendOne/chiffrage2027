@@ -280,20 +280,20 @@
    "fichier": "tables/historique.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Sections datées du rapport (annexe F, annonces modifiées par les candidats ; les corrections sont dans la table corrections depuis le 07/12/2026) : une ligne garde la valeur de sa date, elle n'est jamais recalculée depuis le jeu du jour. Table d'ajout : on ajoute des lignes, on ne réécrit pas les anciennes.",
-   "lignes": 58,
+   "lignes": 61,
    "depot": "donnees/historique.csv",
-   "octets": 18933,
-   "sha256": "188a325de7a0d299778e1890ce67f5e9021ede8ddfbc10dcebdb93a0d1d54f75",
+   "octets": 21324,
+   "sha256": "2402399df08b748783e3366e45eba08ded15c50a9261111dfc6e4d6d63dfd369",
    "adresse": "https://chiffrage2027.fr/donnees/tables/historique.csv"
   },
   {
    "fichier": "tables/corrections.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Section « Corrections » du rapport et page /corrections/ (depuis le 07/12/2026 ; avant, dans la table historique). Une ligne par paragraphe, ligne de tableau ou point de liste d'une correction, dans l'ordre (ligne). date : jour de la correction ; rubrique : erreur (erreur, oubli ou texte inexact corrigé, données de contexte mises à jour), annonce (document ou annonce d'un candidat lu, candidatures), methode (règle, repère, choix de calcul, présentation). resume : une phrase « ce qui change pour le lecteur », sur la première ligne de la correction, obligatoire après le 07/12/2026. Table d'ajout : une ligne datée n'est jamais réécrite.",
-   "lignes": 259,
+   "lignes": 260,
    "depot": "donnees/corrections.csv",
-   "octets": 143106,
-   "sha256": "f42eee41121515583327c09d538d0010fc9eff7c35972daa6fbb002cb0a4354b",
+   "octets": 144128,
+   "sha256": "ff3033d3fceb88a4cc5561127806b656d1f6182e8532b041bdd6e067949efbdb",
    "adresse": "https://chiffrage2027.fr/donnees/tables/corrections.csv"
   },
   {

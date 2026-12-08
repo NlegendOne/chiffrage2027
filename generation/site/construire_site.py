@@ -307,7 +307,7 @@ PARTIES = {"Glossaire": "Les mots du rapport, définis une fois.",
            "Annexe E.": "Calendrier, candidatures, situation budgétaire de départ, accès aux documents des candidats.",
            "Annexe F.": "Les versions successives du rapport.",
            "Annonces modifiées": "Ce que chaque candidat disait, ce qu'il dit, avec les dates.",
-           "Corrections": "Chaque correction, datée, rangée par rubrique, avec les lettres qui ont bougé.",
+           "Corrections": "Chaque correction, datée, rangée par rubrique, avec les résultats de la grille qui ont changé.",
            "Quand un programme se contredit": "Les endroits où les documents d'un candidat se contredisent, relevés avec la même grille pour tous.",
            "Annexe G.": "Toutes les sources, avec leur date de consultation."}
 DEPLIEES = ("Sommaire", "L'essentiel")

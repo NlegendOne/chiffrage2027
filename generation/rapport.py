@@ -537,7 +537,7 @@ def _bloc_texte(lignes):
 
 
 def bloc_corrections(tables):
-    """Section « Corrections » (table corrections, depuis le 07/12/2026) : tableau des lettres qui ont bougé, puis trois rubriques,
+    """Section « Corrections » (table corrections, depuis le 07/12/2026) : tableau des résultats qui ont changé, puis trois rubriques,
     la plus récente d'abord, un titre par jour ; dans un jour, l'ordre des identifiants. Les textes sont recopiés tels quels."""
     ent = {}
     for r in sorted(tables["corrections"], key=lambda r: (r["correction_id"], r["ligne"])):
@@ -554,10 +554,11 @@ def bloc_corrections(tables):
             raise ValueError(f"correction {r['correction_id']} : résumé ailleurs que sur la première ligne")
         e["lignes"].append(r["texte"])
     noms = {c["candidat_id"]: c["nom"] for c in tables["candidats"]}
-    out = ["", "### Lettres qui ont bougé", "",
-           "Les changements de lettre que les corrections ci-dessous écrivent en toutes lettres, du plus récent au plus ancien. "
+    out = ["", "### Résultats qui ont changé", "",
+           "Les changements de résultat de la grille que les corrections ci-dessous décrivent, du plus récent au plus ancien. "
+           "Chaque ligne garde le texte de sa date, y compris les lettres qui notaient alors les niveaux. "
            "Les variantes de calcul et le solde avec les mesures juridiquement fragiles n'y figurent pas.", "",
-           "| Date | Candidat | Lettre | Avant | Après | Correction |", "| --- | --- | --- | --- | --- | --- |"]
+           "| Date | Candidat | Axe | Avant | Après | Correction |", "| --- | --- | --- | --- | --- | --- |"]
     for l in sorted(tables["corrections_lettres"], key=lambda l: l["correction_id"], reverse=True):   # tri stable : ordre de la table dans une correction
         e = ent.get(l["correction_id"])
         if not e:

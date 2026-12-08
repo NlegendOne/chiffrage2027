@@ -6,6 +6,21 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 08/12/2026 | **Publications du 8 décembre.** Les données et le code des calcul",
+"nombres": []
+},
+{
+"section": "## Annexe F. Historique des versions",
+"debut": "| 07/12/2026 | **Mise à jour du 7 décembre.** Méthode : une mesure juridiquement",
+"nombres": []
+},
+{
+"section": "## Annexe F. Historique des versions",
+"debut": "| 06/12/2026 | **Mise à jour du 6 décembre.** Sites de campagne relus par leur p",
+"nombres": []
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 05/12/2026 | **Corrections du 5 décembre.** Six cas laissés ouverts le 29 nove",
 "nombres": [
 "-86,3",
@@ -324,52 +339,52 @@
 "nombres": []
 },
 {
-"section": "### Lettres qui ont bougé",
-"debut": "Les changements de lettre que les corrections ci-dessous écrivent en toutes lett",
+"section": "### Résultats qui ont changé",
+"debut": "Les changements de résultat de la grille que les corrections ci-dessous décriven",
 "nombres": []
 },
 {
-"section": "### Lettres qui ont bougé",
-"debut": "| Date | Candidat | Lettre | Avant | Après | Correction |",
+"section": "### Résultats qui ont changé",
+"debut": "| Date | Candidat | Axe | Avant | Après | Correction |",
 "nombres": []
 },
 {
-"section": "### Lettres qui ont bougé",
+"section": "### Résultats qui ont changé",
 "debut": "| 6 décembre 2026 | Jean-Luc Mélenchon | « Chiffres fiables ? » | D, très enjoli",
 "nombres": []
 },
 {
-"section": "### Lettres qui ont bougé",
+"section": "### Résultats qui ont changé",
 "debut": "| 6 décembre 2026 | Jean-Luc Mélenchon | « Chiffres fiables ? » | C, enjolivés |",
 "nombres": []
 },
 {
-"section": "### Lettres qui ont bougé",
+"section": "### Résultats qui ont changé",
 "debut": "| 6 décembre 2026 | Marine Tondelier | « Chiffres fiables ? » | trop peu de chif",
 "nombres": []
 },
 {
-"section": "### Lettres qui ont bougé",
+"section": "### Résultats qui ont changé",
 "debut": "| 5 décembre 2026 | Gabriel Attal | « Chiffres fiables ? » | D, très enjolivés |",
 "nombres": []
 },
 {
-"section": "### Lettres qui ont bougé",
+"section": "### Résultats qui ont changé",
 "debut": "| 28 novembre 2026 | Fabien Roussel | « Ça tient ? » | D (résultat indicatif) | ",
 "nombres": []
 },
 {
-"section": "### Lettres qui ont bougé",
+"section": "### Résultats qui ont changé",
 "debut": "| 28 novembre 2026 | Fabien Roussel | « Chiffres fiables ? » | trop peu de chiff",
 "nombres": []
 },
 {
-"section": "### Lettres qui ont bougé",
+"section": "### Résultats qui ont changé",
 "debut": "| 24 novembre 2026 | Gabriel Attal | « Chiffres fiables ? » | trop peu de chiffr",
 "nombres": []
 },
 {
-"section": "### Lettres qui ont bougé",
+"section": "### Résultats qui ont changé",
 "debut": "| 24 novembre 2026 | Marine Le Pen | « Chiffres fiables ? » | trop peu de chiffr",
 "nombres": []
 },
@@ -2161,6 +2176,16 @@
 "3",
 "3"
 ]
+},
+{
+"section": "### Méthode, choix de calcul et présentation",
+"debut": "*En bref : La section « Corrections » ne parle plus de lettres, le glossaire dit",
+"nombres": []
+},
+{
+"section": "### Méthode, choix de calcul et présentation",
+"debut": "**Textes alignés sur le nouveau nom de l'axe, glossaire et historique complétés ",
+"nombres": []
 },
 {
 "section": "### Méthode, choix de calcul et présentation",
