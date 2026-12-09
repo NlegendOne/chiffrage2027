@@ -3618,8 +3618,8 @@
     "facon": "fragile",
     "verdict": "Cohérent",
     "detail": [
-     "Le candidat annonce 50 Md€, une seule année. Ce montant mécanique est cohérent avec l'assiette du promoteur de la taxe Zucman : 20 Md€ pour 2 %, soit environ 1 000 Md€ d'assiette, dont 5 % font 50 Md€ (calcul de l'auteur). Écart : 0. Après réactions, selon le CAE (Focus n° 118, juillet 2025, S117, et Focus n° 124, octobre 2025, p. 15, S343), une taxe de 2 % sur la même assiette perdrait 74 % de son rendement mécanique : cette perte n'est pas comptée (méthode, § 2), et ce ratio mesure une réponse de long terme à un impôt permanent. Risque de contentieux sur le caractère confiscatoire. Historique : jusqu'au 05/12/2026, l'écart était de 0 à 37 Md€, l'auteur appliquant le ratio du CAE. Origine : calcul de l'auteur à partir d'un chiffrage du promoteur (G. Zucman), 2025.",
-     "Dans le solde de 2032 : La recette ne vaut qu'une année : elle est nulle en 2032. La mesure est aussi juridiquement fragile, pour un risque de contentieux sur son caractère confiscatoire. Repère sans les réactions des contribuables : 5 % de l'assiette du promoteur, environ 1 000 Md€, soit 50 Md€. Après réactions, selon le CAE (Focus n° 118 et 124, 2025), une taxe de 2 % sur la même assiette perdrait 74 % de son rendement mécanique : cette perte n'est pas comptée (méthode, § 2)."
+     "Le candidat annonce 50 Md€, une seule année. Ce montant mécanique est cohérent avec l'assiette du promoteur de la taxe Zucman : 20 Md€ pour 2 %, soit environ 1 000 Md€ d'assiette, dont 5 % font 50 Md€ (calcul de l'auteur). Écart : 0. Après réactions, selon le CAE (Focus n° 118, juillet 2025, S117, et Focus n° 124, octobre 2025, p. 15, S343), une taxe de 2 % sur la même assiette perdrait 74 % de son rendement mécanique : cette perte n'est pas comptée (méthode, § 2), et ce ratio mesure une réponse de long terme à un impôt permanent. Historique : jusqu'au 05/12/2026, l'écart était de 0 à 37 Md€, l'auteur appliquant le ratio du CAE. Origine : calcul de l'auteur à partir d'un chiffrage du promoteur (G. Zucman), 2025.",
+     "Dans le solde de 2032 : La recette ne vaut qu'une année : elle est nulle en 2032. La mesure est aussi juridiquement fragile, pour un risque de contentieux sur son caractère confiscatoire. Rien n'est compté."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3754,7 +3754,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Annonce orale, rapportée par deux sources indépendantes : « On ne pourra pas faire 60 ans, ce sera 62 ans » (débat du 04/10/2026, rapporté par LCP) ; « comme base » 62 ans « avec un système de décote » (AFP). Le candidat ne la chiffre pas. Même repère que pour le programme de Tondelier : 8,2 Md€ (Institut Montaigne, 2024, niveau 2027). Autre hypothèse : 14,1 Md€ en 2030 (Institut Montaigne, d'après l'étude d'impact du gouvernement, Moneyvox/AFP, 12/07/2024, S181). Les départs plus tardifs évoqués pour certains cadres et la décote n'ont pas de paramètre publié : ils ne sont pas chiffrables et ne sont pas comptés."
+     "Annonce orale, rapportée par deux sources indépendantes : « On ne pourra pas faire 60 ans, ce sera 62 ans » (débat du 04/10/2026, rapporté par LCP) ; « comme base » 62 ans « avec un système de décote » (AFP). Le candidat ne la chiffre pas. Nous comptons 8,2 Md€, même repère que pour le programme de Tondelier (Institut Montaigne, 2024, niveau 2027). Autre hypothèse : 14,1 Md€ en 2030 (Institut Montaigne, d'après l'étude d'impact du gouvernement, Moneyvox/AFP, 12/07/2024, S181). Les départs plus tardifs évoqués pour certains cadres et la décote n'ont pas de paramètre publié : ils ne sont pas chiffrables et ne sont pas comptés."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3792,7 +3792,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat annonce dix mois pour tous les jeunes, avec un volet militaire volontaire ; il ne publie ni indemnité, ni nombre de jeunes, ni coût. Même repère que pour le service national obligatoire de Philippe : le coût de fonctionnement annuel du SNU généralisé à une classe d'âge, 3,5 à 5 Md€ (Cour des comptes, septembre 2024). C'est le repère d'une mesure voisine, bien plus courte que dix mois : un plancher, notre incertitude profitant au candidat. Hypothèse de lecture."
+     "Le candidat annonce dix mois pour tous les jeunes, avec un volet militaire volontaire ; il ne publie ni indemnité, ni nombre de jeunes, ni coût. Même repère que pour le service national obligatoire de Philippe : le coût de fonctionnement annuel du SNU généralisé à une classe d'âge, 3,5 à 5 Md€ (Cour des comptes, septembre 2024). Nous comptons 3,5 Md€, bas de la fourchette. C'est le repère d'une mesure voisine, bien plus courte que dix mois : un plancher, notre incertitude profitant au candidat. Hypothèse de lecture."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3927,7 +3927,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Mesure précise (+20 % de la rémunération moyenne des enseignants sur le quinquennat), que le candidat ne chiffre pas. Chiffrage d'un tiers (Institut Montaigne, 2022, salaires de 2019) : 6,67 Md€ pour +20 % à tous les enseignants en activité du primaire et du secondaire, public et privé ; c'est le montant compté. Autre hypothèse : 7,3 Md€, supérieur compris. Même taux par point que pour les autres programmes qui relèvent ces rémunérations (3,3 Md€ pour +10 %). Avec les retraités : 11,1 Md€, non retenu. Historique : jusqu'au 6 décembre 2026, 5,1 Md€ étaient comptés ; c'est l'estimation basse faite pour une hausse concentrée sur les débuts et milieux de carrière (5,8 au centre), que le candidat n'annonce pas. Correction de fait du 28/11/2026 : la fourchette de 2,5 à 3 Md€ affichée jusque-là comme celle de l'entourage du candidat est celle de l'entourage de Gabriel Attal pour sa propre mesure (L'Essentiel de l'Éco, 27/08/2026), qui écrit que le candidat « n'a produit aucun chiffrage »."
+     "Mesure précise (+20 % de la rémunération moyenne des enseignants sur le quinquennat), que le candidat ne chiffre pas. Chiffrage d'un tiers (Institut Montaigne, 2022, salaires de 2019) : 6,67 Md€ pour +20 % à tous les enseignants en activité du primaire et du secondaire, public et privé ; c'est le montant compté. Autre hypothèse : 7,3 Md€, supérieur compris. Même taux par point que pour les autres programmes qui relèvent ces rémunérations (3,3 Md€ pour +10 %). Avec les retraités : 11,1 Md€, non retenu. Historique : jusqu'au 28/11/2026, une fourchette de 2,5 à 3 Md€ était affichée comme celle de l'entourage du candidat ; c'est celle de l'entourage de Gabriel Attal pour sa propre mesure (L'Essentiel de l'Éco, 27/08/2026), qui écrit que le candidat « n'a produit aucun chiffrage ». Jusqu'au 06/12/2026, 5,1 Md€ étaient comptés : c'est l'estimation basse faite pour une hausse concentrée sur les débuts et milieux de carrière (5,8 au centre), que le candidat n'annonce pas."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3984,7 +3984,7 @@
     "facon": "non",
     "verdict": null,
     "detail": [
-     "Le candidat annonce : « Ramener le déficit sous 2,5 % de la richesse nationale à la fin du quinquennat, soit près de 150 milliards d'économies », pour moitié sur les dépenses sociales, un quart sur l'État et les collectivités, un quart par la croissance. Il ne donne aucun montant par mesure : le total n'est pas compté (total sans les mesures qui le composent, même règle pour tous les candidats). Il ne dit pas si ce total est un cumul ou un niveau annuel : nous le lisons comme une économie sur une année, à la fin du quinquennat (règle de lecture du 23/11/2026), ce que dit aussi la phrase du site, qui relie le total à la cible de déficit. Autre hypothèse : 150 Md€, moins le quart attendu de la croissance (37,5), moins les retraites (13,7) et les postes (14,93), qui ont leur propre ligne, moins l'assurance chômage (5,66), soit 78,21 Md€. Lecture en cumul, publiée comme variante : 150 / 5 = 30 Md€ par an, et rien ne reste."
+     "Le candidat annonce : « Ramener le déficit sous 2,5 % de la richesse nationale à la fin du quinquennat, soit près de 150 milliards d'économies », pour moitié sur les dépenses sociales, un quart sur l'État et les collectivités, un quart par la croissance. Il ne donne aucun montant par mesure : le total n'est pas compté (total sans les mesures qui le composent, même règle pour tous les candidats). Il ne dit pas si ce total est un cumul ou un niveau annuel : nous le lisons comme une économie sur une année, à la fin du quinquennat (règle de lecture du 23/11/2026), ce que dit aussi la phrase du site, qui relie le total à la cible de déficit. Autre hypothèse : les 150 Md€, moins le quart attendu de la croissance (37,5) et moins les trois économies qui ont leur propre ligne, retraites (13,7), postes (14,93) et assurance chômage (5,66) : 150 - 37,5 - 13,7 - 14,93 - 5,66 = 78,21 Md€. Lecture en cumul, publiée comme variante : 150 / 5 = 30 Md€ par an, et rien ne reste."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -4022,7 +4022,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat annonce « trois jours de carence pour tous, dans le privé comme dans le public » (site du 18/11/2026) ; le privé les a déjà. Il ne chiffre pas la mesure. Deuxième et troisième jours de carence dans la fonction publique : 0,289 Md€ pour les trois versants, 0,112 Md€ pour l'État seul (IGF-IGAS, revue de dépenses de juillet 2024, annexe IV, tableau 12 : passage à trois jours, Direction du budget, données 2022, hors CAS « Pensions » ; montants vérifiés le 24/11/2026). Même repère que pour le programme de Retailleau et Mélenchon (choix de l'auteur du 23/11/2026)."
+     "Le candidat annonce « trois jours de carence pour tous, dans le privé comme dans le public » (site du 18/11/2026) ; le privé les a déjà. Il ne chiffre pas la mesure. Nous comptons l'économie des deuxième et troisième jours de carence dans la fonction publique : 0,289 Md€ pour les trois versants, dont 0,112 Md€ pour l'État seul (IGF-IGAS, revue de dépenses de juillet 2024, annexe IV, tableau 12 : passage à trois jours, Direction du budget, données 2022, hors CAS « Pensions » ; montants vérifiés le 24/11/2026). Même repère que pour le programme de Retailleau et Mélenchon (choix de l'auteur du 23/11/2026)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -4060,7 +4060,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat annonce un service national obligatoire et universel, sans en publier la durée ni l'indemnité. Nous le chiffrons avec le repère d'une mesure voisine (choix de l'auteur du 23/11/2026) : le coût de fonctionnement annuel du SNU généralisé à une classe d'âge, 3,5 à 5 Md€ (Cour des comptes, septembre 2024) ; le chiffre de 2 Md€ du ministère ne couvre que la première phase. Hypothèse de lecture : un format comparable au SNU. Le repère est pris tel quel, sans règle de proportion (le site parle de 600 000 jeunes, la Cour de 800 000 à 850 000). Historique : la mesure remplace le service militaire volontaire de 50 000 jeunes lu le 15/11/2026, alors chiffré à 1,214 Md€."
+     "Le candidat annonce un service national obligatoire et universel, sans en publier la durée ni l'indemnité. Nous le chiffrons avec le repère d'une mesure voisine (choix de l'auteur du 23/11/2026) : le coût de fonctionnement annuel du SNU généralisé à une classe d'âge, 3,5 à 5 Md€ (Cour des comptes, septembre 2024). Nous comptons 3,5 Md€, bas de la fourchette. Le chiffre de 2 Md€ du ministère ne couvre que la première phase. Hypothèse de lecture : un format comparable au SNU. Le repère est pris tel quel, sans règle de proportion (le site parle de 600 000 jeunes, la Cour de 800 000 à 850 000). Historique : la mesure remplace le service militaire volontaire de 50 000 jeunes lu le 15/11/2026, alors chiffré à 1,214 Md€."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -4136,7 +4136,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "« Édouard Philippe va-t-il supprimer la réduction de loyer de solidarité (RLS) ? Oui, intégralement » (programme, page « Logement », mise à jour le 20/11/2026, S455), sans montant. La RLS réduit d'autant les APL à la charge de l'État : 0,9 Md€, cible de la LF 2026 (arrêté du 22/05/2026 ; Seban Avocats, 24/06/2026). Autre hypothèse : 1,3 Md€ (PLF 2026 initial). Même repère que chez Marine Tondelier (calcul de l'auteur). L'extinction de la RLS vers 2030 figure dans une proposition de loi dont l'adoption n'est pas vérifiée : elle n'est pas retenue. La contrepartie annoncée, des « objectifs élevés de production à négocier avec les bailleurs », n'a ni montant ni paramètre : elle n'est pas comptée (méthode, § 2). Ligne ajoutée le 7 décembre 2026 (choix de l'auteur du 7 décembre 2026)."
+     "« Édouard Philippe va-t-il supprimer la réduction de loyer de solidarité (RLS) ? Oui, intégralement » (programme, page « Logement », mise à jour le 20/11/2026, S455), sans montant. La RLS réduit d'autant les APL à la charge de l'État : la supprimer est un coût. Nous comptons 0,9 Md€, cible de la LF 2026 (arrêté du 22/05/2026 ; Seban Avocats, 24/06/2026). Autre hypothèse : 1,3 Md€ (PLF 2026 initial). Même repère que chez Marine Tondelier (calcul de l'auteur). L'extinction de la RLS vers 2030 figure dans une proposition de loi dont l'adoption n'est pas vérifiée : elle n'est pas retenue. La contrepartie annoncée, des « objectifs élevés de production à négocier avec les bailleurs », n'a ni montant ni paramètre : elle n'est pas comptée (méthode, § 2). Ligne ajoutée le 7 décembre 2026 (choix de l'auteur du 7 décembre 2026)."
     ],
     "phare": false,
     "hors_annonce": false,

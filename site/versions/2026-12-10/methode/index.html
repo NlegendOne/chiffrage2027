@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Méthode : comment les programmes de la présidentielle 2027 sont chiffrés et vérifiés</title>
+<meta name="description" content="La méthode du chiffrage, fixée avant de voir les résultats, et les choix faits en connaissant leur effet, datés.">
+<link rel="canonical" href="https://chiffrage2027.fr/methode/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Méthode : comment les programmes de la présidentielle 2027 sont chiffrés et vérifiés">
+<meta property="og:description" content="La méthode du chiffrage, fixée avant de voir les résultats, et les choix faits en connaissant leur effet, datés.">
+<meta property="og:url" content="https://chiffrage2027.fr/methode/">
+<link rel="icon" href="/versions/2026-12-10/favicon.svg" type="image/svg+xml">
+<meta name="date" content="2026-12-10">
+<meta property="article:modified_time" content="2026-12-10">
+<meta name="etat-au" content="2026-12-08">
+<link rel="preload" href="/versions/2026-12-10/polices/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/versions/2026-12-10/polices/libre-franklin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/versions/2026-12-10/site.css">
+</head>
+<body>
+<p style="margin:0;padding:.6rem 1rem;font:1rem/1.4 system-ui,sans-serif;background:#fff3cd;color:#3d2f00;text-align:center">Version du 10 décembre 2026, conservée à cette adresse. <a href="/" style="color:inherit">Voir la version à jour</a></p>
+<div class="p27" id="p27">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<nav class="site-nav" aria-label="Navigation du site"><div class="wrap"><a class="site-marque" href="/versions/2026-12-10/">chiffrage2027.fr</a><ul><li><a href="/versions/2026-12-10/le-budget/">Le budget</a></li><li><a href="/versions/2026-12-10/et-pour-moi/">Et pour moi ?</a></li><li><a href="/versions/2026-12-10/rapport/">Le rapport</a></li><li><a href="/versions/2026-12-10/methode/" aria-current="page">Méthode</a></li></ul></div></nav>
+<main id="contenu">
+<header class="site-tete wrap"><h1>Méthode</h1><p class="chapo">Annexes B et C du <a href="/versions/2026-12-10/rapport/">rapport</a>, reprises telles quelles.</p></header><div class="wrap prose"><p>La méthode a été fixée le 15 novembre 2026, avant le calcul des résultats ; les règles ajoutées depuis sont datées et décidées avant leur effet, sauf mention contraire. Les limites de lecture sont dites fiche par fiche.</p><p>Les données, le code des calculs et les contrôles sont publics : <a rel="noopener" href="https://github.com/NlegendOne/chiffrage2027">dépôt GitHub</a>, <a href="https://chiffrage2027.fr/donnees/index.json">données ouvertes</a>. Réutilisation libre sous licence CC BY 4.0, en citant la source.</p><h2 id="annexe-b-méthode">Annexe B. Méthode</h2>
+<p>Méthode gelée le 15/11/2026, la même pour tous les candidats. Les choix faits en connaissant leur effet sont datés dans « <a class="ref" href="/versions/2026-12-10/rapport/#annexe-c-limites-et-choix-faits-en-connaissant-leur-effet">Annexe C</a>. Limites et choix faits en connaissant leur effet ».</p>
+<h3 id="ce-que-juge-la-grille--deux-axes">Ce que juge la grille : deux axes</h3>
+<p>La grille juge la qualité du chiffrage des programmes, pas la valeur des mesures ni les candidats. Elle place chacun sur deux axes, sans note unique ni rang ; dans chaque case, les noms sont rangés par ordre alphabétique (les pages interactives les tirent au hasard). Fabien Roussel, sans programme 2027 publié, est sur la liste à part depuis le 28/11/2026.</p>
+<ul>
+<li><strong>Et le déficit ?</strong> Le solde des mesures du programme en 2032, après vérification, est comparé au chemin entre le déficit de 2026 (5,4 % du PIB) et 3 % en 2032 : 2,4 points de PIB, soit 72,5 Md€ (un point de PIB 2026 vaut 30,2 Md€). Le résultat s'écrit en un mot et un montant : le programme creuse le déficit, le réduit en faisant une part du chemin, ou le ramène sous 3 %. On additionne ce que les mesures du programme coûtent et rapportent en 2032. Ce n'est pas une prévision du déficit de 2032. Les mesures juridiquement fragiles (obstacle constitutionnel, conventionnel ou européen documenté) sont exclues du solde, et le résultat avec elles est donné à côté. Parti pris assumé : l'engagement européen de revenir sous 3 %, mesuré en fin de mandat pour tous. Dans la méthode et le jeu de données, cet axe s'appelle « Ça tient » et ses niveaux A, B, C et D : A, tout le chemin ; B, plus de la moitié (36,2 Md€) ; C, moins de la moitié ; D, le déficit se creuse. Ces lettres restent des noms de calcul : elles ne sont plus affichées, sauf dans les lignes datées des corrections, de l'historique et de l'<a class="ref" href="/versions/2026-12-10/rapport/#annexe-c-limites-et-choix-faits-en-connaissant-leur-effet">annexe C</a>.</li>
+<li><strong>Chiffres fiables ?</strong> Les écarts qui enjolivent le programme (coût sous-estimé, économie ou recette surestimée) sont rapportés aux montants confrontés à un repère public, au bas de nos fourchettes : fiables sous 10 %, plutôt fiables de 10 à 25 %, enjolivés de 25 à 50 %, très enjolivés au-delà. Moins de trois montants confrontés : « trop peu de chiffres vérifiables », ce qui signale un programme trop peu chiffré pour être vérifié, pas un programme exact. Dans la méthode et le jeu de données, cet axe s'appelle « Il dit vrai », ses niveaux A, B, C et D, et le dernier cas « rien à vérifier ».</li>
+</ul>
+<h3 id="règles-de-calcul-les-mêmes-pour-tous">Règles de calcul, les mêmes pour tous</h3>
+<ol>
+<li>Niveau de 2032 : un montant annuel sans année est supposé en vigueur en 2032 ; une recette ponctuelle compte zéro ; une enveloppe pluriannuelle est divisée par sa durée.</li>
+<li>Lignes précises (levier, liste ou paramètre identifiés) créditées et confrontées à un repère quand il en existe un ; lignes floues non créditées ; total annoncé sans les mesures qui le composent non crédité, le résultat obtenu en le créditant étant donné. Depuis le 24/11/2026, un « solde strict » est publié à côté, hors de la grille : il retire les économies et les recettes créditées au seul chiffre du candidat, sans repère, sans chiffrage d'un tiers et sans calcul de l'auteur sur une donnée officielle.</li>
+<li>Coûts annoncés sans financement comptés en entier ; mesures aux paramètres précis que le candidat ne chiffre pas chiffrées par l'auteur (« calcul de l'auteur », formule et sources dans la fiche).</li>
+<li>Notre incertitude profite au candidat (valeur sourcée la plus favorable, autre bout publié) ; son imprécision ne le protège pas : de deux chiffres du candidat pour une même mesure, le moins favorable est retenu.</li>
+<li>Aucun gain de croissance au-delà du consensus ; calcul statique, sans effet sur les comportements ni sur les taux, y compris dans les chiffrages de tiers repris (depuis le 5 décembre 2026) : quand un tiers publie un montant statique et un montant après réactions, le statique sert de repère et l'autre est cité dans la ligne, non compté.</li>
+<li>Mêmes repères pour tous : 59 700 € par poste public (calcul de l'auteur sur les comptes nationaux de l'Insee, 2025 : rémunération des salariés des administrations publiques, cotisations employeur comprises, divisée par leur emploi en équivalent temps plein ; règle du 27/11/2026, qui remplace 50 600 €) ; 129,33 € par journée de détention (ministère de la Justice, 2024 ; règle du 27/11/2026, qui remplace 105 €) ; entre deux valeurs officielles d'un même indicateur, à niveau de source égal, la plus récente ; 2 Md€ par point d'indice (Institut Montaigne, 2024 ; 2,4 brut, Bercy, 2026, à l'autre bout) ; contribution de 2 % sur les dividendes à 6,01 Md€ (rapporteur général de la commission des affaires sociales de l'Assemblée nationale, 2025, <a class="ref" href="/versions/2026-12-10/rapport/#src-s242">S242</a>) ; dépenses comptées brutes, sans retour d'impôt ; recettes sans effet mécanique sur une autre assiette.</li>
+<li>Taxe Zucman et condition de cinq ans de résidence avant les prestations : juridiquement fragiles chez tous les candidats qui les proposent ; leur montant reste vérifié pour « Chiffres fiables ? ». La limitation de la durée du RSA, faute d'obstacle juridique documenté, n'est fragile chez personne.</li>
+<li>Retraite par capitalisation (règle du 24/11/2026). Les cotisations versées sur des comptes individuels de capitalisation, sans garantie de l'État, ne sont ni des recettes ni des dépenses publiques (Eurostat, décision du 2 mars 2004 ; Manuel sur le déficit et la dette publics, SEC 2010, partie I.3.2). De l'argent public versé sur ces comptes, ou des prélèvements aujourd'hui affectés à une administration publique et réaffectés vers eux, dégradent le solde de leur montant ; une cotisation nouvelle versée directement sur ces comptes est neutre ; un fonds collectif qui reste dans les administrations publiques est neutre.</li>
+<li>Réforme qu'un candidat déclare à budget constant (règle du 06/12/2026, décidée avant le calcul de son effet) : les deux côtés sont vérifiés sur des repères (coût de la mesure, valeur des dispositifs supprimés) ; le solde compte le net vérifié ; « Chiffres fiables ? » ne confronte que le net, les deux montants bruts, par leur taille, diluant sinon les écarts des autres lignes. Une recette reversée ou une économie réaffectée à l'euro près reste neutre par construction.</li>
+</ol>
+<h3 id="le-fact-check--verdicts-et-repères">Le fact-check : verdicts et repères</h3>
+<p><strong>Il n'existe aucune évaluation indépendante d'ensemble des programmes 2027</strong> : l'Institut Montaigne annonce la sienne pour le premier trimestre 2027. Chaque chiffre de candidat a donc été confronté (1) à une donnée officielle quand elle existe (Cour des comptes, DREES, DGAFP, CRE, documents budgétaires du Parlement), (2) sinon au chiffrage, par un tiers, d'une mesure comparable, notamment ceux de l'Institut Montaigne pour les législatives de 2024 (<a class="ref" href="/versions/2026-12-10/rapport/#src-s110">S110</a>, <a class="ref" href="/versions/2026-12-10/rapport/#src-s111">S111</a>), qui portaient sur des mesures proches de celles du RN et de LFI. Ces chiffrages datent de 2024, à horizon 2027, et leur périmètre peut différer de la mesure 2027. Dix des 67 montants confrontés reposent sur le seul repère de l'Institut Montaigne : six sur ses chiffrages de 2024 (réserver les prestations de solidarité aux étrangers ayant au moins 5 ans ETP travaillés en France (Marine Le Pen) ; remplacement de l'AME par l'AMU (Marine Le Pen) ; part fiscale pleine dès le deuxième enfant (Marine Le Pen) ; réformer la fiscalité des donations (Marine Le Pen) ; garantie d'autonomie des jeunes (Jean-Luc Mélenchon) ; AME remplacée par une aide d'urgence (David Lisnard)) et quatre sur ses chiffrages de 2022 (prêt « jeunes ménages français » transformé en subvention à la naissance du 3e enfant (Marine Le Pen) ; cantine gratuite (Jean-Luc Mélenchon) ; cinq ans de séjour pour les prestations (Bruno Retailleau) ; cinq ans de résidence pour les allocations non contributives (David Lisnard)) (décompte de l'auteur sur le jeu de données, 05/12/2026). Le point d'indice a un second repère (Bercy, 2026, <a class="ref" href="/versions/2026-12-10/rapport/#src-s291">S291</a>), comme l'audiovisuel public et l'AME du plan de Sarah Knafo relayé par Reconquête (projet de loi de finances pour 2027). Le ratio de l'Institut Montaigne sur la fraude n'est pas retenu comme repère.</p>
+<p>Quatre verdicts, attribués par des règles : <strong>cohérent</strong> (écart faible ou nul) ; <strong>surestimé ou sous-estimé</strong> (écart chiffré, intégré au solde après vérification) ; <strong>juridiquement fragile</strong> (obstacle juridique documenté : constitutionnel, européen ou contractuel ; mesure hors du solde ; c'est le verdict de la ligne quand aucun repère de la même mesure n'existe, sinon le montant est confronté comme les autres ; « à risque » dans la méthode et le jeu de données) ; <strong>non vérifiable</strong> (aucun repère public : montant non confronté). Deux libellés s'y ajoutent dans les tableaux : « favorable au solde » (coût annoncé supérieur au repère, ou recette annoncée inférieure) et « enveloppe » (montant choisi par le candidat, sans ventilation). Le solde 2032 après vérification suit les règles de calcul ci-dessus : une ligne non vérifiable y est créditée si elle est précise, non créditée si elle est floue (règle 2). C'est une analyse de l'auteur, pas une évaluation indépendante : calcul statique, sans effets de comportement ni bouclage macroéconomique, avec des repères souvent de 2022 ou 2024 (année toujours affichée), non réactualisés. Les dépenses sont comptées brutes, sans déduire l'impôt ni les cotisations qu'elles rapportent ensuite aux administrations, et une recette ou une baisse d'impôt sans son effet mécanique sur une autre assiette, sauf quand le chiffrage d'un tiers inclut ces effets (règle 6). Les lignes vérifiées de chaque programme figurent au point 4 de son entrée en <a class="ref" href="/versions/2026-12-10/rapport/#annexe-a-détail-des-calculs-par-candidat">annexe A</a>.</p>
+<div class="tableau"><table class="en-cartes">
+<thead>
+<tr>
+<th>Repère</th>
+<th>Valeur</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Repère">CSG sur les revenus d'activité</td>
+<td data-label="Valeur">70,3 % des 152,4 Md€ de CSG, soit environ 107 Md€ (2024) ; un point de CSG vaut de 16,9 à 18,0 Md€ (calcul de l'auteur)</td>
+<td data-label="Source">DREES (<a class="ref" href="/versions/2026-12-10/rapport/#src-s113">S113</a>) ; total : <a class="ref" href="/versions/2026-12-10/rapport/#src-s109">S109</a></td>
+</tr>
+<tr>
+<td data-label="Repère">Droits de succession et de donation</td>
+<td data-label="Valeur">21,2 Md€ en 2025, dont 16,1 Md€ de successions et 5,1 Md€ de donations</td>
+<td data-label="Source">Gouvernement, « Voies et moyens » du PLF 2027, tome I, p. 42 (<a class="ref" href="/versions/2026-12-10/rapport/#src-s356">S356</a>)</td>
+</tr>
+<tr>
+<td data-label="Repère">Pacte Dutreil</td>
+<td data-label="Valeur">5,5 Md€ (2024)</td>
+<td data-label="Source">Cour des comptes (<a class="ref" href="/versions/2026-12-10/rapport/#src-s115">S115</a>)</td>
+</tr>
+<tr>
+<td data-label="Repère">Crédit d'impôt recherche</td>
+<td data-label="Valeur">7,8 Md€ (2024)</td>
+<td data-label="Source">Sénat (<a class="ref" href="/versions/2026-12-10/rapport/#src-s116">S116</a>)</td>
+</tr>
+<tr>
+<td data-label="Repère">ISF rétabli</td>
+<td data-label="Valeur">3,5 Md€ (version climatique) à 4,5 Md€</td>
+<td data-label="Source">Institut Montaigne, 2024 (<a class="ref" href="/versions/2026-12-10/rapport/#src-s111">S111</a>) ; Institut Avant-garde (<a class="ref" href="/versions/2026-12-10/rapport/#src-s119">S119</a>)</td>
+</tr>
+<tr>
+<td data-label="Repère">Suppression de la flat tax</td>
+<td data-label="Valeur">3,2 Md€ (avec exit tax) à 9 Md€ au plus</td>
+<td data-label="Source"><a class="ref" href="/versions/2026-12-10/rapport/#src-s111">S111</a> ; <a class="ref" href="/versions/2026-12-10/rapport/#src-s119">S119</a></td>
+</tr>
+<tr>
+<td data-label="Repère">Taxe Zucman (2 % au-delà de 100 M€)</td>
+<td data-label="Valeur">18,26 Md€ de rendement mécanique et 4,75 Md€ après réactions des contribuables selon le CAE (2025) ; environ 5 Md€ selon une tribune d'économistes ; 15 à 25 Md€ selon G. Zucman, 15 Md€ selon le PS</td>
+<td data-label="Source"><a class="ref" href="/versions/2026-12-10/rapport/#src-s343">S343</a> ; <a class="ref" href="/versions/2026-12-10/rapport/#src-s118">S118</a> ; <a class="ref" href="/versions/2026-12-10/rapport/#src-s117">S117</a></td>
+</tr>
+<tr>
+<td data-label="Repère">Taxe sur les services numériques</td>
+<td data-label="Valeur">0,88 Md€ prévus en 2026</td>
+<td data-label="Source">Assemblée nationale (<a class="ref" href="/versions/2026-12-10/rapport/#src-s120">S120</a>)</td>
+</tr>
+<tr>
+<td data-label="Repère">Point d'indice des fonctionnaires</td>
+<td data-label="Valeur">environ 2 Md€ par point de hausse (2024)</td>
+<td data-label="Source">Institut Montaigne (<a class="ref" href="/versions/2026-12-10/rapport/#src-s111">S111</a>)</td>
+</tr>
+<tr>
+<td data-label="Repère">Réforme des retraites de 2023</td>
+<td data-label="Valeur">10,3 Md€ en 2027 et 17,7 Md€ en 2030, en brut</td>
+<td data-label="Source">gouvernement, cité par l'iFRAP (<a class="ref" href="/versions/2026-12-10/rapport/#src-s121">S121</a>)</td>
+</tr>
+<tr>
+<td data-label="Repère">Départs à la retraite dans la fonction publique</td>
+<td data-label="Valeur">144 000 en 2025 (trois versants), soit environ 720 000 sur un quinquennat</td>
+<td data-label="Source">DGAFP (<a class="ref" href="/versions/2026-12-10/rapport/#src-s122">S122</a>), calcul de l'auteur</td>
+</tr>
+<tr>
+<td data-label="Repère">Coût d'un poste public</td>
+<td data-label="Valeur">59 700 € par emploi en équivalent temps plein en 2025 : 370,0 Md€ de rémunérations, cotisations employeur comprises, pour 6 201 100 emplois (calcul de l'auteur) ; il remplace depuis le 27/11/2026 un quotient de l'auteur tiré d'une économie chiffrée par la Cour des comptes (18,2 Md€ en 2032 pour un départ sur deux non remplacé)</td>
+<td data-label="Source">Insee, comptes nationaux annuels 2025, tableaux 7.301 et 1.109, publiés le 28/08/2026</td>
+</tr>
+<tr>
+<td data-label="Repère">Fraude sociale</td>
+<td data-label="Valeur">14 Md€ estimés ; plus de 2 Md€ détectés et près de 0,68 Md€ recouvrés en 2024</td>
+<td data-label="Source">HCFiPS, d'après Previssima (<a class="ref" href="/versions/2026-12-10/rapport/#src-s125">S125</a>)</td>
+</tr>
+<tr>
+<td data-label="Repère">Indemnités journalières maladie</td>
+<td data-label="Valeur">12,1 Md€ (2024)</td>
+<td data-label="Source">DREES (<a class="ref" href="/versions/2026-12-10/rapport/#src-s126">S126</a>)</td>
+</tr>
+<tr>
+<td data-label="Repère">Minima sociaux</td>
+<td data-label="Valeur">33,3 Md€ (2024)</td>
+<td data-label="Source">DREES (<a class="ref" href="/versions/2026-12-10/rapport/#src-s248">S248</a>)</td>
+</tr>
+<tr>
+<td data-label="Repère">Assurance chômage</td>
+<td data-label="Valeur">45,2 Md€ de dépenses (2025)</td>
+<td data-label="Source">Unédic (<a class="ref" href="/versions/2026-12-10/rapport/#src-s129">S129</a>)</td>
+</tr>
+<tr>
+<td data-label="Repère">Contribution au budget de l'UE</td>
+<td data-label="Valeur">environ 31 Md€ en 2027 ; 20,1 Md€ par an en moyenne sur 2014-2020</td>
+<td data-label="Source"><a class="ref" href="/versions/2026-12-10/rapport/#src-s130">S130</a> ; <a class="ref" href="/versions/2026-12-10/rapport/#src-s131">S131</a></td>
+</tr>
+<tr>
+<td data-label="Repère">Mission Aide publique au développement</td>
+<td data-label="Valeur">3,17 Md€ de crédits de paiement en 2027, environ un quart de l'aide publique au développement totale</td>
+<td data-label="Source">Sénat (<a class="ref" href="/versions/2026-12-10/rapport/#src-s132">S132</a>) ; Assemblée nationale (<a class="ref" href="/versions/2026-12-10/rapport/#src-s133">S133</a>)</td>
+</tr>
+<tr>
+<td data-label="Repère">Politique de la ville (dépenses propres)</td>
+<td data-label="Valeur">0,751 à 1,707 Md€ (2027 et 2032)</td>
+<td data-label="Source">Sénat (<a class="ref" href="/versions/2026-12-10/rapport/#src-s404">S404</a>, <a class="ref" href="/versions/2026-12-10/rapport/#src-s405">S405</a>) ; calcul de l'auteur</td>
+</tr>
+<tr>
+<td data-label="Repère">Anah</td>
+<td data-label="Valeur">4,01 Md€ d'aides en 2026 après un gel de crédits (4,38 Md€ votés) ; dotation de l'État de 1,4 Md€ en 2026 et de 1,2 Md€ en 2027</td>
+<td data-label="Source">LCP (15/10/2026) ; AFP (<a class="ref" href="/versions/2026-12-10/rapport/#src-s135">S135</a>)</td>
+</tr>
+<tr>
+<td data-label="Repère">Soutien aux énergies renouvelables</td>
+<td data-label="Valeur">10,67 Md€ à la charge de l'État en 2027</td>
+<td data-label="Source">CRE, via l'AFP (<a class="ref" href="/versions/2026-12-10/rapport/#src-s136">S136</a>)</td>
+</tr>
+<tr>
+<td data-label="Repère">Accise sur les produits pétroliers</td>
+<td data-label="Valeur">31,6 Md€ bruts (2024)</td>
+<td data-label="Source">ministère de la Transition écologique, via l'AFP (<a class="ref" href="/versions/2026-12-10/rapport/#src-s137">S137</a>)</td>
+</tr>
+<tr>
+<td data-label="Repère">Coût des étudiants étrangers</td>
+<td data-label="Valeur">3,7 Md€ par an</td>
+<td data-label="Source">Campus France, 2022 (<a class="ref" href="/versions/2026-12-10/rapport/#src-s138">S138</a>)</td>
+</tr>
+<tr>
+<td data-label="Repère">Dépenses de retraite</td>
+<td data-label="Valeur">environ 400 Md€ (2024)</td>
+<td data-label="Source">iFRAP d'après le COR (<a class="ref" href="/versions/2026-12-10/rapport/#src-s139">S139</a>)</td>
+</tr>
+<tr>
+<td data-label="Repère">Cotisations des régimes de base</td>
+<td data-label="Valeur">316 Md€ (2025)</td>
+<td data-label="Source">Sénat (<a class="ref" href="/versions/2026-12-10/rapport/#src-s140">S140</a>)</td>
+</tr>
+<tr>
+<td data-label="Repère">Aides aux entreprises</td>
+<td data-label="Valeur">59,8 Md€ (périmètre socle) à 166,1 Md€ (périmètre élargi) en 2024, État et opérateurs, hors collectivités et Union européenne ; estimations antérieures : 82 à 187 Md€ sur les données de 2023, collectivités comprises (Haut-commissariat à la stratégie et au plan, juillet 2026), 211 Md€ en 2023 au sens large et 108 Md€ au sens strict sur des données de 2019 (commission d'enquête du Sénat, 2025)</td>
+<td data-label="Source"><a rel="noopener" href="https://www.tresor.economie.gouv.fr/Articles/2026/10/14/aides-publiques-aux-entreprises-un-nouveau-jaune-budgetaire-pour-mieux-les-recenser">rapport sur les aides publiques aux entreprises annexé au PLF 2027</a> (octobre 2026) ; <a rel="noopener" href="https://www.strategie-plan.gouv.fr/files/files/Publications/2026/2026-07-16%20-%20Rapport%20Aides%20aux%20entreprises/HCSP-2026-RAPPORT-AIDES-ENTREPRISES.pdf">HCSP</a> ; commission d'enquête du Sénat, rapport du 1er juillet 2025 (<a class="ref" href="/versions/2026-12-10/rapport/#src-s143">S143</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="les-sept-critères-de-transparence">Les sept critères de transparence</h3>
+<p>Transparence : nombre de critères remplis sur sept (plan chiffré publié, total en euros, total détaillé à plus de moitié, horizon, hypothèse de croissance, sources ou méthode, cible de déficit) ; elle ne change pas les résultats de la grille. Chaque critère est noté oui ou non, avec sa justification, au point 7 de chaque entrée de l'<a class="ref" href="/versions/2026-12-10/rapport/#annexe-a-détail-des-calculs-par-candidat">annexe A</a>.</p>
+<p>Plan chiffré publié en ligne : oui si le document porte plus de la moitié des montants retenus et s'il est publié en ligne par le candidat ou son parti, ou sur un site vers lequel l'un des deux renvoie (règle confirmée le 15/11/2026, condition de publication précisée le 28/11/2026).</p>
+<h3 id="le-candidat-les-repères-le-calcul-de-lauteur">Le candidat, les repères, le calcul de l'auteur</h3>
+<p>Ce rapport distingue toujours ce que dit le candidat, ce que disent les repères (chiffrage d'un tiers, chiffrage d'un promoteur ou donnée officielle, avec leur source et leur année) et le calcul de l'auteur, signalé comme tel. Une donnée introuvable est notée « non trouvé ». Un comparateur ou un agrégateur de programmes n'est jamais la source d'une mesure : on lit la source primaire du candidat (règle du 27/11/2026). La grille juge la qualité des chiffrages, pas les mesures ni les candidats. Aucune recommandation de vote.</p>
+<h3 id="sources-affichées">Sources affichées</h3>
+<p>Règles du 28 novembre 2026, décidées avant le calcul de leur effet, les mêmes pour tous. Chaque source affichée est soit lue (adresse, date de lecture, mode de lecture : en entier, extraction des montants, ou partielle avec les pages lues), soit cherchée sans avoir pu être lue (ce qui a été tenté, la date, et par quoi le chiffre est connu ; elle ne fonde alors aucune ligne sans une seconde source). Un document public accessible qui n'a pas été lu n'est pas cité. Un comparateur ou un agrégateur de programmes sert à trouver une source primaire, jamais à la citer. Un document de parti antérieur à la déclaration de candidature est du contexte : il ne fonde une ligne que si le candidat le reprend en 2026. Un livre se cite « livre non lu directement », avec la source par laquelle ses chiffres sont connus ; une émission se cite par sa transcription, ou à défaut par au moins deux comptes rendus de presse, avec la mention « vidéo non regardée ».</p>
+<h3 id="deux-choix-à-connaître-avant-de-comparer-avec-un-autre-site">Deux choix à connaître avant de comparer avec un autre site</h3>
+<p>Deux conventions de ce dossier ne sont pas celles de tous les sites qui chiffrent les programmes. Elles s'appliquent à tous les candidats.</p>
+<ul>
+<li><strong>Le programme du candidat d'abord.</strong> Une mesure n'est retenue que si le candidat la porte lui-même : son programme, son site, une déclaration rapportée par deux sources indépendantes. Un document de son parti antérieur à sa candidature sert de contexte ; il ne fonde une ligne que si le candidat le reprend (choix de l'auteur du 28 novembre 2026). Un site qui attribue au candidat tout le programme de son parti trouvera donc des mesures que cette grille ne compte pas.</li>
+<li><strong>Les salaires publics indexés sur l'inflation comptent zéro.</strong> Tous les montants de la grille sont en euros constants de 2026 : maintenir le pouvoir d'achat des agents publics ne coûte rien dans cette unité (choix de l'auteur du 15 novembre 2026, limite 12 ci-dessous). Comparée à un point d'indice gelé jusqu'en 2032, la même mesure a un coût : il est publié en variante dans chaque fiche concernée, sans entrer dans le solde.</li>
+</ul>
+<p>Application. Les 28 et 29 novembre 2026, les sources citées sans avoir été ouvertes ont été lues, ou retirées, dans toutes les fiches et dans la bibliographie ; les agrégateurs et le comparateur de programmes en sont sortis (les sondages relevés par France-Vote et PrésiTracker restent cités, comme contexte). Quelques documents restent cités sans avoir été lus (livres, émissions, vidéos, un fichier introuvable) : chacun porte ce qui a été tenté et la source par laquelle son contenu est connu, et aucun ne fonde seul une ligne. Depuis le 29 novembre 2026, un contrôle automatique refuse la publication si une source affichée renvoie à un agrégateur, ou se dit non lue sans ces mentions.</p>
+<h2 id="annexe-c-limites-et-choix-faits-en-connaissant-leur-effet">Annexe C. Limites et choix faits en connaissant leur effet</h2>
+<h3 id="limites">Limites</h3>
+<p><strong>Cette analyse photographie des programmes inachevés : la plupart des chiffres changeront d'ici mars 2027.</strong></p>
+<ul>
+<li><strong>Programmes partiels.</strong> Quatre programmes de la grille seulement détaillent plus de la moitié de leur total (Attal, par sa brochure du 2 décembre 2026 ; Le Pen, par le dossier du RN du 6 octobre 2026 ; Mélenchon ; Retailleau) ; le plan relayé par Reconquête détaille 49 à 52 % des 280 Md€ annoncés par Éric Zemmour ; les autres avancent des enveloppes ou des mesures isolées. Les sites de campagne ont été consultés du 14 au 15/11/2026, puis à chaque mise à jour ; Natacha Polony et Teddy Riner n'avaient publié aucun programme chiffré au 28/11/2026.</li>
+<li><strong>Sources secondaires.</strong> Quelques chiffres viennent de médias secondaires (Économie Matin, Echos Plus, AZERTAC) ; ils sont signalés comme tels. Les agrégateurs et comparateurs de programmes ne sont plus cités comme sources depuis le 29 novembre 2026 (règle du 27/11/2026).</li>
+<li><strong>Aucune évaluation indépendante d'ensemble.</strong> Aucun chiffrage complet (Institut Montaigne, iFRAP, OFCE, IPP, Fipeco) ni microsimulation par décile n'existe au 15/11/2026. Le fact-check est celui de l'auteur : il compare chaque chiffre à une donnée officielle ou au chiffrage d'une mesure comparable par un tiers, souvent de 2022 ou 2024 (année toujours affichée), sans effets de comportement ni bouclage macroéconomique. Il repère les écarts importants ; il n'établit pas un solde exact.</li>
+<li><strong>Horizons hétérogènes.</strong> Les candidats chiffrent pour 2027 (Mélenchon), en fin de mandat, « sur le quinquennat » ou sans horizon. La grille ramène tout au niveau de 2032 (montant annuel sans année supposé en vigueur, enveloppe pluriannuelle divisée par sa durée, recette ponctuelle comptée zéro) : c'est une convention, la même pour tous (règle de calcul 1 de l'<a class="ref" href="/versions/2026-12-10/rapport/#annexe-b-méthode">annexe B</a>).</li>
+<li><strong>Sondages.</strong> La moyenne des sondages présentée en contexte est un calcul simple sur quatre instituts dont les hypothèses diffèrent ; elle ne vaut pas prévision et n'entre dans aucun calcul de la grille.</li>
+<li><strong>Point de départ mouvant.</strong> Le budget 2027 n'est pas voté ; une loi spéciale pour toute l'année porterait le déficit vers 6 % selon l'OFCE ; le choc énergétique et la hausse des taux peuvent encore dégrader la trajectoire.</li>
+<li><strong>Cas-types statiques.</strong> Les calculs intègrent la prime d'activité et l'impôt, mais ignorent les réactions des comportements, l'emploi et les prix ; plusieurs gains reposent sur une lecture de l'auteur, étiquetée « hypothèse de lecture ».</li>
+</ul>
+<p><strong>Limites de la méthode (gelée le 15/11/2026).</strong> Points relevés par la relecture des verdicts du 15/11/2026 ou par les calculs de contrôle (refaits sans voir le premier, par une autre session de l'assistant), non tranchés et publiés comme tels ; chacun peut déplacer un solde.</p>
+<ol>
+<li>Exclure du solde une dépense juridiquement fragile (une baisse de taxe sur les carburants, par exemple) améliore le résultat « Et le déficit ? » : la règle s'applique aux coûts comme aux recettes.</li>
+<li>Horizon des coûts de retraite : certains repères de tiers portent sur un horizon antérieur à 2032 et sont comptés en 2032 ; la suspension de la réforme de 2023 votée en LFSS 2026 n'est pas intégrée aux repères antérieurs.</li>
+<li>Quand le chiffre d'un promoteur de la mesure sert de repère, il peut rendre nul l'écart qu'il défend ; l'origine de chaque repère est affichée.</li>
+<li>Les mesures déjà inscrites au PLF 2027 (gel de prestations) sont comptées dans le solde du programme qui les reprend, la référence étant le déficit de 2026.</li>
+<li>Les autres candidatures relevées (Nathalie Arthaud, Olivier Becht, Xavier Bertrand, Nicolas Dupont-Aignan et d'autres), sans programme analysé, restent hors de la grille.</li>
+<li>Les lignes au mécanisme douteux, sans obstacle juridique documenté, sont non créditées, faute de catégorie propre.</li>
+<li>Un même repère pour une même mesure a été imposé là où un calcul de contrôle ou la relecture des verdicts a relevé l'écart, sans revue systématique de toutes les mesures communes (salaires des enseignants, ISF, successions, chiffrages de l'Unédic).</li>
+<li>La règle de l'estimation basse des tiers est générale, sans revue ligne par ligne de son application.</li>
+<li>La même assiette entre une mesure et son repère (exonération plafonnée ou non, aide individuelle ou logement collectif) est jugée au cas par cas.</li>
+<li>Places de prison et postes publics sont comptés au coût moyen, faute de coût marginal publié.</li>
+<li>Un repère antérieur à une réforme qui en réduit l'assiette est gardé comme valeur sourcée la plus favorable.</li>
+<li>L'indexation des rémunérations publiques sur l'inflation est comptée à coût nul en euros constants, alors que le budget de référence gèle le point d'indice ; l'écart est publié en variante quand la mesure est chiffrée.</li>
+<li>Lignes juridiquement fragiles et « Chiffres fiables ? ». Jusqu'au 6 décembre 2026, une ligne dont le verdict était « juridiquement fragile » n'était pas confrontée à un repère, alors qu'une mesure classée fragile par décision (taxe Zucman, cinq ans de résidence) l'était. Depuis le 7 décembre 2026 (choix de l'auteur du 6 décembre), toute ligne fragile qui a un repère de la même mesure est confrontée : c'est le cas des prestations familiales réservées et de la restitution des droits de douane chez Marine Le Pen. Reste une limite : une ligne fragile sans repère de la même mesure n'est toujours pas confrontée (prestations non contributives réservées aux Français et retour au budget européen d'avant le Covid dans le plan relayé par Éric Zemmour, baisse de la contribution à l'Union européenne chez Marine Le Pen, asile chez Bruno Retailleau) ; ce qui a été trouvé est cité dans la ligne comme ordre de grandeur.</li>
+<li>Le programme de 2022 de Fabien Roussel n'est plus compté depuis le 28/11/2026 (liste à part, aucun programme 2027 publié) ; jusque-là, il était chiffré avec des repères de 2022 (Fondation iFRAP), en euros de 2022, non revalorisés.</li>
+<li>Le calcul statique avantage les mesures dont l'assiette est mobile, au premier rang les impôts sur les hauts patrimoines et les hauts revenus : leurs tiers chiffrent souvent la réaction des contribuables, que la grille cite sans la compter (taxe Zucman : 18,26 Md€ de rendement mécanique, 4,75 Md€ après réactions selon le CAE). La règle est la même pour les gains de comportement annoncés par des candidats, qui ne sont pas crédités.</li>
+</ol>
+<p><strong>Accès aux sources officielles.</strong> L'outil de lecture web de l'auteur ne peut pas ouvrir les sites des Républicains, du RN, de Place publique, de Nouvelle Énergie, d'Horizons et de Reconquête. Ils ont été consultés avec un navigateur les 14 et 15/11/2026, puis à chaque mise à jour ; <a rel="noopener" href="https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf">« L'acte I »</a> de Place publique (juin 2025), document de parti antérieur à la candidature, qui ne sert que de contexte, introuvable les 28 et 29/11/2026, a été lu le 06/12/2026 par extraction des montants ; la page économique de La France humaniste a été lue directement. Le dossier chiffré du RN du 6 octobre 2026 n'est pas sur les sites du parti, qui ne publient que la vidéo de la conférence ; il a été lu le 23/11/2026 sur une copie hébergée par un tiers, avec une réserve écrite partout où il sert ; le plan de 197 Md€ de Bruno Retailleau a été publié le 12/10/2026 (livret de 15 fiches, 17 pages).</p>
+<h3 id="choix-faits-en-connaissant-leur-effet">Choix faits en connaissant leur effet</h3>
+<p>Ces choix de méthode ont été arrêtés en connaissant, au moins en partie, leur effet sur des soldes ou des lettres ; le seuil d'entrée dans la grille a été fixé avant le calcul des soldes concernés. Chacun s'applique à tous les candidats et garde sa date. Quand l'autre choix donne une autre lettre, elle est indiquée. Les montants sont ceux de l'état au 15 novembre 2026 ; le détail par candidat est en <a class="ref" href="/versions/2026-12-10/rapport/#annexe-a-détail-des-calculs-par-candidat">annexe A</a>. Les lettres citées dans ce tableau sont celles de l'axe « Et le déficit ? », qui s'appelait « Ça tient ? » et se notait de A à D quand ces choix ont été faits (correspondance en <a class="ref" href="/versions/2026-12-10/rapport/#annexe-b-méthode">annexe B</a>).</p>
+<div class="tableau"><table class="en-cartes">
+<thead>
+<tr>
+<th>Date</th>
+<th>Choix</th>
+<th>Effet connu au moment du choix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Date">05/12/2026, 23 h 58</td>
+<td data-label="Choix">Calcul statique aussi pour les chiffrages de tiers : le montant statique sert de repère, le montant après réactions est cité, non compté (décision déléguée par l'éditeur, après un contre-avis concordant, donné sans contexte par une autre session de l'assistant).</td>
+<td data-label="Effet connu au moment du choix">Connu en décidant : l'autre bout de la taxe Zucman, chez quatre candidats, passerait du rendement après réactions au rendement mécanique, à l'avantage des candidats qui la proposent ; l'effet sur les autres lignes, dont les crèches de Jean-Luc Mélenchon, n'était pas connu. Aucun effet n'avait été calculé.</td>
+</tr>
+<tr>
+<td data-label="Date">15/11/2026</td>
+<td data-label="Choix">Taxe Zucman classée juridiquement fragile chez tous les candidats qui la proposent ; son montant reste vérifié pour « Chiffres fiables ? ».</td>
+<td data-label="Effet connu au moment du choix">Elle décide de deux lettres. Comptée, elle ferait passer François Ruffin de D à C (+4,8 Md€). Même effet chez Marine Tondelier (+5,9 Md€), dont le solde a été calculé ensuite.</td>
+</tr>
+<tr>
+<td data-label="Date">15/11/2026, après-midi</td>
+<td data-label="Choix">Baisses de taxes sur les carburants classées juridiquement fragiles (taux et minima européens) : TVA à 5,5 % chez Marine Le Pen, baisse de 40 centimes dans le plan relayé par Éric Zemmour ; elles sortent du solde principal.</td>
+<td data-label="Effet connu au moment du choix">Ce classement améliore « Ça tient ? », la règle s'appliquant aux coûts comme aux recettes (limite 1). Le Pen : -66,4 Md€ sans les fragiles, -38,4 avec ; Zemmour : -57,5 Md€ sans, -37,0 avec (D dans tous les cas). Aucune lettre ne change.</td>
+</tr>
+<tr>
+<td data-label="Date">15/11/2026</td>
+<td data-label="Choix">Lignes floues et totaux annoncés sans les mesures qui les composent non crédités ; la lettre obtenue en les créditant est publiée.</td>
+<td data-label="Effet connu au moment du choix">En les créditant : Gabriel Attal +105,2 Md€ avec son total de 150 Md€ (A au lieu de D ; +75,2 avec 120 Md€, valeur retenue depuis le 16/11/2026) ; Bruno Retailleau +113,1 (A au lieu de B) ; Marine Le Pen +25,3, Édouard Philippe +24,6 et Dominique de Villepin +11,3 (C au lieu de D).</td>
+</tr>
+<tr>
+<td data-label="Date">15/11/2026</td>
+<td data-label="Choix">Liste à part : un programme dont le signe du solde n'est pas établi est placé hors de la grille, sans lettre.</td>
+<td data-label="Effet connu au moment du choix">Les candidats concernés n'ont pas de lettre : aujourd'hui Bernard Cazeneuve, Natacha Polony et Teddy Riner.</td>
+</tr>
+<tr>
+<td data-label="Date">15/11/2026, fin d'après-midi</td>
+<td data-label="Choix">Seuil d'entrée dans la grille : au moins trois mesures dont l'effet sur le solde 2032 est chiffré ou chiffrable (montant du candidat, chiffrage d'un tiers ou calcul de l'auteur sur des paramètres publiés). C'est le seuil déjà utilisé pour « trop peu de chiffres vérifiables ».</td>
+<td data-label="Effet connu au moment du choix">Règle choisie avant le calcul des soldes concernés. Marine Tondelier entre dans la grille (D ; C avec la taxe Zucman) ; Bernard Cazeneuve reste sur la liste à part (une seule mesure chiffrable).</td>
+</tr>
+<tr>
+<td data-label="Date">15/11/2026, fin d'après-midi</td>
+<td data-label="Choix">Dépenses comptées brutes, sans déduire l'impôt, la CSG ni les cotisations qu'elles rapportent ensuite aux administrations, sauf quand le chiffrage d'un tiers les inclut. Repère commun du point d'indice : 2 Md€ par point (Institut Montaigne, 2024), 2,4 Md€ brut à l'autre bout (Bercy, 2026).</td>
+<td data-label="Effet connu au moment du choix">Le chiffre net de Bercy (1,5 Md€ par point) aurait amélioré le solde des deux candidats qui augmentent les rémunérations publiques ; le choix est fait par cohérence. Point d'indice +10 % de Jean-Luc Mélenchon (17 Md€ annoncés) : sous-estimé de 3 à 7 Md€. Aucune lettre ne change.</td>
+</tr>
+<tr>
+<td data-label="Date">15/11/2026, fin d'après-midi</td>
+<td data-label="Choix">Recettes et baisses d'impôt comptées sans effet mécanique sur une autre assiette (impôt sur les sociétés, impôt sur le revenu), sauf quand le chiffrage d'un tiers l'inclut.</td>
+<td data-label="Effet connu au moment du choix">Bruno Retailleau : hausse mécanique de l'impôt sur les sociétés (4 Md€ annoncés, 3,75 après vérification) non créditée ; +50,3 Md€, +54,1 en la créditant (B dans les deux cas) ; son montant reste vérifié pour « Chiffres fiables ? ». Éric Zemmour : l'effet de la CSG déductible sur l'impôt sur le revenu n'est pas compté, ce qui augmente le coût compté.</td>
+</tr>
+<tr>
+<td data-label="Date">15/11/2026, soir</td>
+<td data-label="Choix">Condition de cinq ans de résidence avant les prestations non contributives : juridiquement fragile chez David Lisnard comme chez Bruno Retailleau (qui la soumet lui-même à un référendum), et confrontée chez les deux au même repère (Institut Montaigne, 2022, 1,6 à 2,7 Md€).</td>
+<td data-label="Effet connu au moment du choix">Lisnard : -210,0 Md€ sans les fragiles, -207,3 avec (D dans les deux cas). Retailleau : ligne de 3,6 Md€ surestimée de 0,9 à 2,0 ; +53,9 Md€ avec les fragiles (B). Aucune lettre ne change.</td>
+</tr>
+<tr>
+<td data-label="Date">15/11/2026, soir</td>
+<td data-label="Choix">Limitation de la durée du RSA : aucun obstacle juridique documenté (ni décision du Conseil constitutionnel ni avis du Conseil d'État sur une durée maximale) ; elle n'est fragile chez personne.</td>
+<td data-label="Effet connu au moment du choix">La ligne du plan relayé par Éric Zemmour (4,8 Md€) entre dans la lettre, comme la mesure voisine d'Édouard Philippe : -57,5 Md€ sans les fragiles (D). Aucune lettre ne change.</td>
+</tr>
+<tr>
+<td data-label="Date">15/11/2026, soir</td>
+<td data-label="Choix">Contribution de 2 % sur les dividendes : même mesure, même repère chez Fabien Roussel et François Ruffin (6,01 Md€, rapporteur général de la commission des affaires sociales de l'Assemblée nationale, 06/11/2025, <a class="ref" href="/versions/2026-12-10/rapport/#src-s242">S242</a>).</td>
+<td data-label="Effet connu au moment du choix">Roussel annonçait 2 Md€ : montant favorable au solde, repère retenu, 2 à l'autre bout. Aucune lettre ne change.</td>
+</tr>
+<tr>
+<td data-label="Date">15/11/2026, soir</td>
+<td data-label="Choix">Programme de 2022 de Fabien Roussel lu avec la même grille que les autres.</td>
+<td data-label="Effet connu au moment du choix">ISF triplé (+13 Md€, Fondation iFRAP, 2022) et fin du prélèvement forfaitaire unique (+9 Md€) chiffrés ; TVA à 5,5 % sur l'électricité et le gaz comptée (-5,6 Md€, fragile au regard du droit européen) ; mesures sans paramètre non chiffrées. Solde : -272 Md€ sans les fragiles, -278 avec (D, indicatif).</td>
+</tr>
+</tbody>
+</table></div>
+<p>Choix de la mise à jour de novembre 2026 (montants de l'état au 24 novembre 2026) :</p>
+<div class="tableau"><table class="en-cartes">
+<thead>
+<tr>
+<th>Date</th>
+<th>Choix</th>
+<th>Effet connu au moment du choix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Date">23/11/2026</td>
+<td data-label="Choix">Un total d'économies annoncé se lit comme une économie sur une année, à la fin du quinquennat, sauf si le candidat écrit autre chose ; la lecture en cumul est publiée à l'autre bout. Un total sans ses mesures reste non crédité.</td>
+<td data-label="Effet connu au moment du choix">Règle pour Gabriel Attal, Édouard Philippe et Éric Zemmour. Aucune lettre ne change ; les lettres obtenues en créditant ces totaux sont publiées.</td>
+</tr>
+<tr>
+<td data-label="Date">23/11/2026</td>
+<td data-label="Choix">Budget climatique de Dominique de Villepin (« une augmentation chaque année de l'ordre de 4,5 milliards ») lu comme une hausse répétée : 22,5 Md€ en cinquième année.</td>
+<td data-label="Effet connu au moment du choix">Lu comme un niveau annuel de 4,5 Md€, son solde serait de +10,1 Md€ (C au lieu de D).</td>
+</tr>
+<tr>
+<td data-label="Date">23/11/2026</td>
+<td data-label="Choix">Niches de Dominique de Villepin : « l'ensemble des niches » vaut liste, la ligne est précise et créditée (58,3 Md€, un tiers de 175).</td>
+<td data-label="Effet connu au moment du choix">Sans cette ligne, ou avec un seul palier (11,7 Md€), le solde resterait négatif (D dans tous les cas), mais bien plus bas : -54,6 Md€ avec un seul palier.</td>
+</tr>
+<tr>
+<td data-label="Date">23/11/2026</td>
+<td data-label="Choix">Prélèvement de la TVA à la source (Marine Le Pen, 18 Md€) : non crédité, faute de mécanisme décrit ; taxe sur les transferts d'argent : juridiquement fragile.</td>
+<td data-label="Effet connu au moment du choix">Créditée, la TVA à la source relèverait son solde de 15 Md€ (D dans les deux cas).</td>
+</tr>
+<tr>
+<td data-label="Date">23/11/2026</td>
+<td data-label="Choix">Titularisation des AESH (Marine Tondelier) comptée contributions de pension comprises, comme le coût par poste de la grille : 4,0 Md€.</td>
+<td data-label="Effet connu au moment du choix">Hors pensions : 1,5 Md€, publié. Aucune lettre ne change.</td>
+</tr>
+<tr>
+<td data-label="Date">23/11/2026</td>
+<td data-label="Choix">François Ruffin, retiré le 21 novembre, sort de la grille et des pages.</td>
+<td data-label="Effet connu au moment du choix">Il était en D.</td>
+</tr>
+<tr>
+<td data-label="Date">24/11/2026</td>
+<td data-label="Choix">Solde strict publié à côté du solde, sans lettre. La règle inverse (sortir de la lettre les économies créditées au seul chiffre du candidat) avait été décidée avant le calcul de son effet, puis retirée après l'avoir vu.</td>
+<td data-label="Effet connu au moment du choix">Appliquée à la lettre, elle faisait passer Bruno Retailleau de B à D et mettait les onze programmes en D. Elle est écartée pour trois raisons : la lettre aurait dépendu des calculs que l'auteur a pu faire ou non ; un programme précis n'aurait plus été distingué d'un programme flou ; la méthode ne devait pas changer pendant une mise à jour de données. Elle sera réexaminée quand les programmes seront plus précis.</td>
+</tr>
+<tr>
+<td data-label="Date">24/11/2026</td>
+<td data-label="Choix">Suppression de la CSG sur les salaires (Gabriel Attal) lue sans plafond : il écrit « en moyenne 270 euros nets en plus par mois […] pour tous les salariés ». Repère : 91,0 Md€.</td>
+<td data-label="Effet connu au moment du choix">Une première lecture, avec un gain plafonné à 270 € par mois, donnait 68,2 Md€ et le niveau « enjolivés ». Sans plafond : « très enjolivés », solde de -84,7 Md€ au lieu de -61,9 (D dans les deux cas).</td>
+</tr>
+<tr>
+<td data-label="Date">05/12/2026</td>
+<td data-label="Choix">Suppression de la CSG sur les salaires (Gabriel Attal), depuis sa brochure du 2 décembre : « jusqu'à 270 € […] pour tous les salariés » et « sur les salaires inférieurs à 3 000 € bruts ». Lecture retenue : pour tous, sur la part du salaire jusqu'à 3 000 € bruts, la moins favorable des deux (règle 7). Repère : 65,8 Md€.</td>
+<td data-label="Effet connu au moment du choix">Dans l'autre lecture (seulement sous 3 000 € bruts) : 30,7 Md€, chiffres « fiables » au lieu de « enjolivés », solde de -25,8 Md€ au lieu de -60,9 (D dans les deux cas).</td>
+</tr>
+<tr>
+<td data-label="Date">05/12/2026</td>
+<td data-label="Choix">Seuil de 3 % : un écart inférieur à 3 % du montant confronté est tenu pour nul, dans les deux sens (coût sous-estimé, économie ou recette surestimée) et à chaque bout de nos fourchettes ; le chiffre du candidat est alors compté. Nos repères ne sont pas précis à ce point : la prévision officielle du rendement de la C3S pour 2026 a été révisée de 1,6 % d'un projet de loi au suivant.</td>
+<td data-label="Effet connu au moment du choix">Deux lignes passent sous le seuil au bas de notre fourchette (C3S de Bruno Retailleau et de Marine Le Pen, écart de 1,2 %) ; sans le seuil, leurs soldes baisseraient de moins de 0,1 Md€. Aucune lettre n'en dépend.</td>
+</tr>
+<tr>
+<td data-label="Date">06/12/2026</td>
+<td data-label="Choix">Réforme déclarée à budget constant : les deux côtés vérifiés sur des repères, le net vérifié compté au solde, seul le net confronté pour « Chiffres fiables ? ». Deux autres options écartées : ne rien vérifier ; confronter les deux montants bruts, qui diluent les écarts des autres lignes.</td>
+<td data-label="Effet connu au moment du choix">Choisie avant la recherche des repères : effet inconnu au moment du choix. Une ligne concernée à ce jour, le revenu familial de Bruno Retailleau.</td>
+</tr>
+<tr>
+<td data-label="Date">06/12/2026</td>
+<td data-label="Choix">Libellé des verdicts : un montant situé dans la fourchette de nos repères est compté tel quel, et son verdict s'écrit « surestimé possible » ou « sous-estimé possible », pour tous. Autre option écartée : « cohérent » pour tous, qui aurait caché que l'autre bout de la fourchette donne un écart.</td>
+<td data-label="Effet connu au moment du choix">Connu en décidant : cinq lignes affichées « cohérent » changent de libellé, douze l'avaient déjà ; aucun écart, aucun solde, aucune lettre.</td>
+</tr>
+<tr>
+<td data-label="Date">06/12/2026</td>
+<td data-label="Choix">Fenêtre de méthode : règles déjà pratiquées écrites pour tous (candidat sans programme pour l'élection en cours sur la liste à part ; transferts entre administrations publiques neutres ; cinq précédents du 5 décembre) ; lettre « Ça tient ? » gardée sur le solde vérifié, point de PIB gardé comme convention, coût par poste gardé avec les cotisations employeur.</td>
+<td data-label="Effet connu au moment du choix">Aucun calcul ne change.</td>
+</tr>
+<tr>
+<td data-label="Date">24/11/2026</td>
+<td data-label="Choix">Fonds de capitalisation de Marine Le Pen (12 Md€ par an) lu comme des comptes individuels, d'après la presse : les prélèvements réaffectés quittent les administrations publiques, la dépense qu'ils finançaient reste.</td>
+<td data-label="Effet connu au moment du choix">Lu comme un fonds collectif garanti par l'État : 0 au lieu de -12 Md€ (D dans les deux cas). Aucun document du RN n'est publié.</td>
+</tr>
+<tr>
+<td data-label="Date">24/11/2026</td>
+<td data-label="Choix">Raphaël Glucksmann : retour à 62 ans, enseignants et service civique de dix mois, reconfirmés en 2026 par la presse, entrent dans le calcul ; l'aide au développement à 0,7 %, écrite par son parti en 2025, n'entre pas.</td>
+<td data-label="Effet connu au moment du choix">Solde de -75,3 Md€ au lieu de -57,6 (D dans les deux cas).</td>
+</tr>
+</tbody>
+</table></div></div>
+</main>
+<footer class="site-pied wrap"><p>Présidentielle 2027, par Nicolas Langlois d&#x27;Estaintot. Outil d'information, pas une consigne de vote. Projet personnel et citoyen, sans financement ni commanditaire. Réalisé avec l'assistance d'une IA (lecture des documents, calculs, rédaction) ; l'auteur a fixé la méthode, tranche ce qui engage son nom et répond des chiffres et des verdicts.</p><ul><li><a href="/versions/2026-12-10/en-bref/">L'essentiel en une page</a></li><li><a href="/versions/2026-12-10/incoherences/">Incohérences</a></li><li><a href="/versions/2026-12-10/corrections/">Corrections</a></li><li><a href="/versions/2026-12-10/annonces-modifiees/">Annonces modifiées</a></li><li><a href="/versions/2026-12-10/methode/">Méthode</a></li><li><a href="/versions/2026-12-10/mentions-legales/">Mentions légales</a></li><li><a href="/versions/2026-12-10/signaler/">Signaler une erreur</a></li><li><a href="mailto:contact@chiffrage2027.fr">contact@chiffrage2027.fr</a></li></ul></footer>
+</div>
+</body>
+</html>

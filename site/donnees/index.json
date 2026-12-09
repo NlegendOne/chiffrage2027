@@ -8,7 +8,7 @@
  },
  "citer": "chiffrage2027.fr, Nicolas Langlois d'Estaintot, données au 2026-12-08, CC BY 4.0",
  "etat_au": "2026-12-08",
- "derniere_publication": "2026-12-09",
+ "derniere_publication": "2026-12-10",
  "a_lire_avant": [
   "https://chiffrage2027.fr/llms.txt",
   "https://chiffrage2027.fr/methode/",
@@ -72,8 +72,8 @@
    "description": "Une ligne par mesure d'un candidat (ligne de la grille). regle : règle de la méthode appliquée ; sens : effet sur le solde public.",
    "lignes": 408,
    "depot": "donnees/mesures.csv",
-   "octets": 432106,
-   "sha256": "9e31a8e95bd9db75f269ba5ce01aa1bfd982647eb045b6ef6610e4d37cbad4ed",
+   "octets": 432022,
+   "sha256": "0d5f92cc330e2f36c44bfcf85071a3894b9a6a59c6a852e7f8589e70adb785dd",
    "adresse": "https://chiffrage2027.fr/donnees/tables/mesures.csv"
   },
   {
@@ -112,8 +112,8 @@
    "description": "Textes rédigés des lignes affichées dans les fiches (verdict, chiffre de comparaison, traitement). Les nombres de ces textes sont contrôlés contre les sorties.",
    "lignes": 202,
    "depot": "donnees/fiches_lignes.csv",
-   "octets": 144832,
-   "sha256": "d9264d5f36c351578af98a525d9c53d0ff49e353d1c10b1a07f36ea623cf57ea",
+   "octets": 144503,
+   "sha256": "d1f297db8c823ebcfc718874dd9949c94d39d7f55134d1070c2154c66f699f39",
    "adresse": "https://chiffrage2027.fr/donnees/tables/fiches_lignes.csv"
   },
   {
@@ -280,20 +280,20 @@
    "fichier": "tables/historique.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Sections datées du rapport (annexe F, annonces modifiées par les candidats ; les corrections sont dans la table corrections depuis le 07/12/2026) : une ligne garde la valeur de sa date, elle n'est jamais recalculée depuis le jeu du jour. Table d'ajout : on ajoute des lignes, on ne réécrit pas les anciennes.",
-   "lignes": 62,
+   "lignes": 63,
    "depot": "donnees/historique.csv",
-   "octets": 21628,
-   "sha256": "c866f1e1c31d8ad726b7dabb4e920836715911ef7146812d591857fa73ad7215",
+   "octets": 21954,
+   "sha256": "76368ce8b6fa6cbb5e9fedbee542bd0173a283a9be6d95e78956afbd132772b2",
    "adresse": "https://chiffrage2027.fr/donnees/tables/historique.csv"
   },
   {
    "fichier": "tables/corrections.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Section « Corrections » du rapport et page /corrections/ (depuis le 07/12/2026 ; avant, dans la table historique). Une ligne par paragraphe, ligne de tableau ou point de liste d'une correction, dans l'ordre (ligne). date : jour de la correction ; rubrique : erreur (erreur, oubli ou texte inexact corrigé, données de contexte mises à jour), annonce (document ou annonce d'un candidat lu, candidatures), methode (règle, repère, choix de calcul, présentation). resume : une phrase « ce qui change pour le lecteur », sur la première ligne de la correction, obligatoire après le 07/12/2026. Table d'ajout : une ligne datée n'est jamais réécrite.",
-   "lignes": 279,
+   "lignes": 280,
    "depot": "donnees/corrections.csv",
-   "octets": 162059,
-   "sha256": "a3d653a70303c5e4eab6f9aa0840a08a79729240807e9f430be33bd1ae423a2b",
+   "octets": 162975,
+   "sha256": "16632535cbec9ac72990a854517ed2b6ac046fac7dc94a1225f60318419f1fbd",
    "adresse": "https://chiffrage2027.fr/donnees/tables/corrections.csv"
   },
   {
@@ -370,7 +370,7 @@
    "description": "La grille calculée : pour chaque candidat, les deux soldes, les lettres (noms de calcul), les variantes de calcul et le détail ligne par ligne.",
    "depot": "sorties/grille.json",
    "octets": 442153,
-   "sha256": "1691defdb0be848a4a3e9a7578043b3732d22b91b9c64b6eba2f2f9f64863bce",
+   "sha256": "2a802299078cb67a1f4774da5c4e91986cb5f77d88029cff96e94e3c53aa6781",
    "adresse": "https://chiffrage2027.fr/donnees/grille.json"
   },
   {
@@ -379,7 +379,7 @@
    "description": "L'axe « Et le déficit ? » tel qu'il s'affiche : pour chaque candidat de la grille, le libellé (mot, montant, part du chemin vers 3 %), ses phrases de réserve, et le libellé des autres soldes publiés (avec les mesures fragiles, choix de calcul).",
    "depot": "sorties/axe_deficit.json",
    "octets": 17497,
-   "sha256": "97402576551fe0602ad01bf2f2a9d75d6949444f52de19c9b19d765098f21786",
+   "sha256": "5e09c2c247631e11659222fe0c2358a578a9d4531029d29cd60d658e89d80d12",
    "adresse": "https://chiffrage2027.fr/donnees/axe_deficit.json"
   },
   {
@@ -387,8 +387,8 @@
    "format": "JSON",
    "description": "Le jeu publié, celui que les pages « Le budget » et « Et pour moi ? » embarquent : candidats, mesures, budget, ménages, textes de méthode.",
    "depot": "sorties/presidentielle2027_simulateur.json",
-   "octets": 664518,
-   "sha256": "9b006f453391e5c9cbf51f1191830d177b30706f597c4ef8ea243f34fb012196",
+   "octets": 664189,
+   "sha256": "256efef011cd4e01e5c7cc07aa8722f1a2e60cc57a2a3e43b6bba5bef365d614",
    "adresse": "https://chiffrage2027.fr/donnees/presidentielle2027_simulateur.json"
   }
  ]

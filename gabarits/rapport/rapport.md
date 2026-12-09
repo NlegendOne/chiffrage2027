@@ -2043,7 +2043,7 @@ Ces candidatures ont été relevées au 14/11/2026 ; Xavier Bertrand, Nicolas Du
 [[historique:annonces_modifiees]]
 ## Corrections
 
-Cette section date chaque correction apportée au rapport après sa première publication. Dernière mise à jour : 9 décembre 2026 (données au 8 décembre 2026).
+Cette section date chaque correction apportée au rapport après sa première publication. Dernière mise à jour : 10 décembre 2026 (données au 8 décembre 2026).
 
 Les corrections sont rangées en trois rubriques, la plus récente d'abord dans chacune : erreurs corrigées et données mises à jour ; annonces et programmes des candidats ; méthode, choix de calcul et présentation. Le tableau qui ouvre la section reprend les résultats de la grille qui ont changé. L'axe « Et le déficit ? » s'appelait « Ça tient ? » et se notait de A à D : les lignes datées gardent le texte de leur date.
 [[corrections]]
