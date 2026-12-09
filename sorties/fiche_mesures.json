@@ -232,9 +232,8 @@
     "compte": "-5,3",
     "fragile": false,
     "facon": "confrontee",
-    "verdict": "Sous-estimé",
+    "verdict": "Sous-estimé possible",
     "detail": [
-     "Verdict : sous-estimé possible.",
      "Rendement de la C3S prévu : 5 364 M€ pour 2026 et 5 466 M€ pour 2027 (PLFSS 2027, annexe 3, tableau des impositions affectées). Le coût annoncé (5,3 Md€) est inférieur de 0,064 Md€ au bas de cette fourchette, soit 1,2 % du montant : sous le seuil de 3 %, l'écart est tenu pour nul et le coût annoncé est compté. À l'autre bout, l'écart est de 0,166 Md€. Même repère que pour la fiche Retailleau. Origine : donnée officielle (PLFSS 2027, annexe 3), 2026 et 2027.",
      "Dans le solde de 2032 : Même repère que pour le programme de Retailleau : 5,364 à 5,466 (rendement prévu pour 2026 et pour 2027, PLFSS 2027, annexe 3) ; coût annoncé inférieur de 0,064 à 0,166 : compté au montant annoncé ; correction du 05/12/2026 ; écart au bas de la fourchette inférieur à 3 % du montant : tenu pour nul, chiffre du candidat compté (méthode, § 3, seuil du 05/12/2026)"
     ],
@@ -398,7 +397,7 @@
     "compte": "+3,0",
     "fragile": true,
     "facon": "fragile",
-    "verdict": null,
+    "verdict": "Surestimé",
     "detail": [
      "Même mesure chiffrée par l'Institut Montaigne (législatives 2024, S358) : 2,6 Md€ par an, entre 0,6 et 3,0. Le dossier compte 12,2 Md€. Jusqu'au 4 décembre 2026, le repère était celui de mesures voisines (cinq ans de séjour, 1,6 à 2,7 Md€ ; retrait de toutes les aides aux étrangers extra-européens, 6,7 Md€). Mesure juridiquement fragile, hors solde. Origine : chiffrage d'un tiers (Institut Montaigne), 2024.",
      "Dans le solde de 2032 : Condition de cinq ans (ici d'emploi) avant les prestations de solidarité : fragile pour tous (méthode, § 1) et confrontée ; même mesure chiffrée par l'Institut Montaigne (législatives 2024) : 2,6 (0,6 à 3,0) ; 3,0 retenu, valeur sourcée la plus favorable, 0,6 à l'autre bout ; jusqu'au 04/12/2026, repère de mesures voisines (1,6 à 6,7) ; correction du 05/12/2026"
@@ -472,7 +471,7 @@
     "compte": "+3,9",
     "fragile": true,
     "facon": "fragile",
-    "verdict": null,
+    "verdict": "Surestimé de 2,0 à 3,3 Md€",
     "detail": [
      "Même mesure chiffrée par l'Institut Montaigne (législatives 2024, S359) : 3,8 Md€ par an, entre 2,6 et 3,9 ; le haut reprend l'hypothèse du RN de 2022. Le dossier compte 5,9 Md€. Jusqu'au 6 décembre 2026, ce chiffrage était cité sans que la ligne soit confrontée. Mesure juridiquement fragile, hors solde. Origine : chiffrage d'un tiers (Institut Montaigne), 2024.",
      "Dans le solde de 2032 : Prestations réservées selon la nationalité : obstacle constitutionnel documenté, comme pour le programme de Zemmour ; fragile et confrontée (méthode, § 1) ; même mesure chiffrée par l'Institut Montaigne (législatives 2024, S359) : 3,8 (2,6 à 3,9) ; 3,9 retenu, valeur sourcée la plus favorable, 2,6 à l'autre bout ; ligne confrontée depuis le 07/12/2026 (jusque-là, chiffrage cité pour mémoire)"
@@ -907,7 +906,7 @@
     "compte": "-12,2",
     "fragile": true,
     "facon": "fragile",
-    "verdict": null,
+    "verdict": "Sous-estimé possible",
     "detail": [
      "TVA à 5,5 % sur toutes les énergies : 12 à 17 Md€ (Terra Nova, note de novembre 2026) ; 16,8 Md€ (Bercy, 14/06/2024, d'après Public Sénat). Le dossier compte 12,2 Md€, au bas du repère. Le taux réduit sur les carburants et le fioul est contraire à la directive 2006/112/CE : mesure juridiquement fragile, hors solde. Origine : chiffrage d'un tiers (Terra Nova) ; chiffre du gouvernement, 2026.",
      "Dans le solde de 2032 : Coût annoncé : 12,2 Md€. Le taux réduit sur les carburants et le fioul est contraire à la directive européenne 2006/112/CE : obstacle documenté, retenu pour tous les candidats qui proposent la mesure. Repère du coût : 12 à 17 Md€ (Terra Nova, novembre 2026 ; gouvernement) ; 17 Md€ à l'autre bout."
@@ -1036,9 +1035,8 @@
     "compte": "-3,9",
     "fragile": false,
     "facon": "confrontee",
-    "verdict": "Sous-estimé",
+    "verdict": "Sous-estimé possible",
     "detail": [
-     "Verdict : sous-estimé possible.",
      "Le dossier ne publie ni le montant ni la durée du prêt. Sa version de 2022 (prêt de l'État jusqu'à 100 000 € à taux zéro, plus remboursé après le troisième enfant) est chiffrée 12,6 Md€ par an par l'Institut Montaigne, entre 3,5 et 30,8 (S362) ; l'Institut a repris 12,6 Md€ en 2024 pour le même intitulé (S363). Ces montants comprennent une hausse des taux d'intérêt sur toute la dette publique (7,5 Md€ au centre, 22,5 en haut), que notre calcul statique ne compte pas (méthode, § 2, règle 10). Hors cet effet : 5,1 Md€, entre 3,5 et 8,3 (calcul de l'auteur sur les composantes publiées). Le coût du dossier (3,9 Md€ en 2031) entre dans cette fourchette. Origine : chiffrage d'un tiers (Institut Montaigne), 2022.",
      "Dans le solde de 2032 : Coût du candidat compté en entier (méthode, § 2, règle 5) ; mesure chiffrée par l'Institut Montaigne dans sa version de 2022 (prêt jusqu'à 100 000 €, seule version aux paramètres publiés), reprise en 2024 sous le même intitulé : 12,6 (3,5 à 30,8), dont une hausse des taux sur toute la dette publique (7,5 au centre, 22,5 en haut) que le calcul statique ne compte pas (méthode, § 2, règle 10) ; hors cet effet : 5,1 (3,5 à 8,3), calcul de l'auteur ; le coût annoncé est dans la fourchette : écart nul, 3,9 compté ; 8,3 à l'autre bout ; jusqu'au 04/12/2026, ligne non confrontée ; correction du 05/12/2026"
     ],
@@ -1255,9 +1253,8 @@
     "compte": "-0,93",
     "fragile": false,
     "facon": "confrontee",
-    "verdict": "Sous-estimé",
+    "verdict": "Sous-estimé de 0,23 à 0,56 Md€",
     "detail": [
-     "Verdict : sous-estimé de 0,23 à 0,56 Md€.",
      "Coût du permis B : 1 335 € en boîte manuelle (Codes Rousseau, février 2026, cité par Sud Radio) ; 1 800 € (coût moyen retenu par la CAF, 2025). 700 000 x 1 335 € = 0,93 Md€, x 1 800 € = 1,26 Md€ (calcul de l'auteur). Le dossier compte 0,7 Md€. Origine : calcul de l'auteur à partir de prix publiés, 2025 et 2026.",
      "Dans le solde de 2032 : Coût annoncé : 0,7 Md€. Compté dans le solde : 0,93 Md€ (700 000 jeunes x 1 335 € par permis, Codes Rousseau, février 2026). À l'autre bout : 1,26 Md€ (1 800 € par permis, coût moyen retenu par la CAF)."
     ],
@@ -1419,9 +1416,8 @@
     "compte": "+3,5",
     "fragile": false,
     "facon": "confrontee",
-    "verdict": "Surestimé",
+    "verdict": "Surestimé possible",
     "detail": [
-     "Verdict : surestimé possible.",
      "Concours publics à l'audiovisuel public : 3,82 Md€ au PLF 2027 ; privatisation hors France Médias Monde : 2 Md€ (Institut Montaigne, programme du RN, 2024). Même repère que pour la fiche Zemmour. Le dossier compte 3,5 Md€, sur un périmètre plus étroit (franceinfo et Arte exclus). Origine : chiffrage d'un tiers (Institut Montaigne) ; donnée officielle (PLF 2027), 2024 et 2026.",
      "Dans le solde de 2032 : Montant annoncé : 3,5 Md€. Compté en entier : il est dans la fourchette du repère (2 Md€ pour une privatisation, Institut Montaigne, 2024 ; 3,82 Md€ de concours publics au PLF 2027), sur un périmètre plus étroit, franceinfo et Arte étant exclus. À l'autre bout : 2 Md€."
     ],
@@ -1476,9 +1472,8 @@
     "compte": "+1,6",
     "fragile": false,
     "facon": "confrontee",
-    "verdict": "Surestimé",
+    "verdict": "Surestimé possible",
     "detail": [
-     "Verdict : surestimé possible.",
      "Réforme des aides à l'apprentissage : 0,6 Md€ selon le CAE (Focus n° 124, octobre 2025, S343), qui juge « partiellement surévalué » le chiffre de 6,2 Md€ de l'OFCE (2024). Même repère que pour la fiche Ruffin. Le dossier compte 1,6 Md€ : écart de 0 à 1,0 Md€. Origine : chiffrage d'un tiers (CAE ; OFCE), 2024 et 2025.",
      "Dans le solde de 2032 : Montant annoncé : 1,6 Md€. Compté en entier. Repère : 0,6 Md€ pour la réforme des aides à l'apprentissage selon le CAE (2025), 6,2 Md€ selon l'OFCE (2024) ; même repère que pour les autres programmes qui réduisent ces aides. À l'autre bout : 0,6 Md€."
     ],
@@ -2271,8 +2266,9 @@
     "compte": "+2,2",
     "fragile": true,
     "facon": "fragile",
-    "verdict": null,
+    "verdict": "Surestimé possible",
     "detail": [
+     "Verdict : surestimé possible (montant dans la fourchette des repères).",
      "Droits de douane collectés par la France et versés au budget de l'Union, nets des frais de perception qu'elle garde déjà : 2,132 Md€ en 2025 (annexe au projet de loi de finances pour 2027), 2,237 Md€ prévus pour 2027 (projet de budget de l'Union, Commission européenne, juillet 2026). Le dossier compte 2,2 Md€. Mesure juridiquement fragile, hors solde. Origine : donnée officielle (annexe au PLF 2027 ; projet de budget de l'Union pour 2027), 2025 et 2027.",
      "Dans le solde de 2032 : Part des droits de douane fixée par la décision ressources propres : juridiquement fragile, et confrontée (méthode, § 1) ; droits versés par la France au budget de l'Union, nets des frais de perception : 2,132 Md€ en 2025 (annexe au PLF 2027), 2,237 Md€ prévus pour 2027 (projet de budget de l'Union) ; le montant annoncé est dans cette fourchette : compté tel quel avec les mesures fragiles ; ligne confrontée depuis le 07/12/2026"
     ],
@@ -2400,7 +2396,7 @@
     "compte": "+10,0",
     "fragile": false,
     "facon": "confrontee",
-    "verdict": "Surestimé",
+    "verdict": "Surestimé possible",
     "detail": [
      "Verdict : surestimé possible (montant dans la fourchette des repères, de 3,5 à 17 Md€).",
      "Barème 2027 non publié : deux versions chiffrées du même ISF forment la fourchette, 3,5 Md€ (version LFI de 2022, Institut Montaigne, S177) et 17 Md€ (version NUPES, Institut Montaigne, S178) ; 4,5 Md€ pour un ISF rétabli (Institut Avant-garde, 2026). 10 Md€ y entrent : écart nul, 6,5 à l'autre bout (même règle que pour Villepin). Origine : chiffrage d'un tiers (Institut Montaigne ; Institut Avant-garde), 2022 et 2026.",
@@ -2420,9 +2416,8 @@
     "compte": "+9,0",
     "fragile": false,
     "facon": "confrontee",
-    "verdict": "Surestimé",
+    "verdict": "Surestimé possible",
     "detail": [
-     "Verdict : surestimé possible.",
      "3,2 Md€ avec exit tax (Institut Montaigne, 2024) ; « jusqu'à 9 Md€ » (Institut Avant-garde, 2026). Écart : 0 à 9 - 3,2. Origine : chiffrage d'un tiers (Institut Montaigne ; Institut Avant-garde), 2024 et 2026.",
      "Dans le solde de 2032 : Montant annoncé : 9 Md€. Compté dans le solde : 9 Md€, avec le plus petit écart de nos fourchettes (0) : notre incertitude profite au candidat. À l'autre bout : 3,2 Md€ (écart de 5,8)."
     ],
@@ -2440,8 +2435,9 @@
     "compte": "+15,0",
     "fragile": true,
     "facon": "fragile",
-    "verdict": null,
+    "verdict": "Favorable au solde",
     "detail": [
+     "Verdict : favorable au solde (montant annoncé inférieur au repère).",
      "18,26 Md€ de rendement mécanique selon le CAE (Focus n° 124, octobre 2025, p. 15, S343) ; 20 Md€ (G. Zucman, promoteur de la mesure) ; 15 Md€ (PS, promoteur). Le montant du candidat est en dessous des chiffrages statiques ; l'ISF payé s'impute sur la taxe (impôt plancher) : il est gardé (méthode, § 2, règle 7, précision (b)). Après réactions, selon le CAE (Focus n° 124, 2025) : 4,75 Md€, non compté (règle 10). Environ 5 Md€ selon des économistes contradicteurs (tribune, Le Monde, 2025, S118), chiffre après réactions, non compté. Écart : 0. Origine : chiffrage d'un tiers (CAE, rendement mécanique) ; chiffrage d'un promoteur (G. Zucman), 2025.",
      "Dans le solde de 2032 : Montant annoncé : 15 Md€. Montant retenu : 15 Md€ (écart nul avec les repères). Même mesure que pour le programme de Ruffin, dont le plan signale le risque constitutionnel : classée fragile pour tous. Repères statiques : 18,26 Md€ (CAE, rendement mécanique) à 20 Md€ (G. Zucman) ; après réactions, 4,75 Md€ selon le CAE, non compté (règle 10). Mesure juridiquement fragile : hors du solde principal, comptée seulement avec les mesures fragiles."
     ],
@@ -2459,9 +2455,8 @@
     "compte": "+19,0",
     "fragile": false,
     "facon": "confrontee",
-    "verdict": "Surestimé",
+    "verdict": "Surestimé de 1 à 11 Md€",
     "detail": [
-     "Verdict : surestimé de 1 à 11 Md€.",
      "Scénarios de réforme de l'assiette et du barème des transmissions : 9 à 19 Md€ (CAE, 2021, rapportés par l'Institut Avant-garde, S119) ; réforme voisine du NFP au même plafond de 12 M€ : 9 Md€ (Institut Montaigne, 2024). L'ensemble des droits de mutation à titre gratuit rapportait 21,2 Md€ en 2025 (« Voies et moyens » du PLF 2027, tome I). Origine : chiffrage d'un tiers (CAE ; Institut Montaigne), 2021 et 2024.",
      "Dans le solde de 2032 : Montant annoncé : 20 Md€. Compté dans le solde : 19 Md€, avec le plus petit écart de nos fourchettes (1) : notre incertitude profite au candidat. À l'autre bout : 9 Md€ (écart de 11). Second repère : scénarios du CAE, de 9 à 19 Md€ (S119)."
     ],
@@ -2497,9 +2492,8 @@
     "compte": "-20,0",
     "fragile": false,
     "facon": "confrontee",
-    "verdict": "Sous-estimé",
+    "verdict": "Sous-estimé de 3 à 7 Md€",
     "detail": [
-     "Verdict : sous-estimé de 3 à 7 Md€.",
      "Point d'indice +10 % : 20 Md€, environ 2 Md€ par point (Institut Montaigne, 2024) ; 24 Md€, 2,4 Md€ brut par point (Bercy, chiffre transmis aux syndicats, Acteurs publics, 09/11/2026, S291). Repère commun de la méthode (§ 2, règle 11) : coût brut ; le chiffre net de l'impôt sur le revenu (1,5 Md€ par point) n'est pas retenu. Le programme compense aussi la hausse aux collectivités. Origine : chiffrage d'un tiers (Institut Montaigne) et donnée officielle (Bercy), 2024 et 2026.",
      "Dans le solde de 2032 : Coût annoncé : 17 Md€. Compté dans le solde : 20 Md€, avec le plus petit écart de nos fourchettes (3) : notre incertitude profite au candidat. À l'autre bout : 24 Md€ (écart de 7). Repères : 20 Md€ (2 Md€ par point, Institut Montaigne, 2024) et 24 Md€ (2,4 Md€ brut par point, Bercy, 2026, S291) ; repère commun du point d'indice (méthode § 2, règle 11)."
     ],
@@ -2536,9 +2530,8 @@
     "compte": "-9,0",
     "fragile": false,
     "facon": "confrontee",
-    "verdict": "Sous-estimé",
+    "verdict": "Sous-estimé possible",
     "detail": [
-     "Verdict : sous-estimé possible.",
      "8,2 Md€ à horizon 2027 (Institut Montaigne, 2024) ; 14,1 Md€ en 2030 d'après l'étude d'impact du gouvernement (Institut Montaigne, précision donnée à l'AFP, 12/07/2024). Même repère que pour les autres programmes qui abrogent la réforme. Écart : 0 à 14,1 - 9. Origine : chiffrage d'un tiers (Institut Montaigne), 2024.",
      "Dans le solde de 2032 : Coût annoncé : 9 Md€. Compté dans le solde : 9 Md€, avec le plus petit écart de nos fourchettes (0) : notre incertitude profite au candidat. À l'autre bout : 14,1 Md€ (écart de 5,1), niveau de 2030 d'après l'étude d'impact du gouvernement (Institut Montaigne) : même repère que pour les autres programmes qui abrogent la réforme."
     ],
@@ -2758,9 +2751,8 @@
     "compte": "-40,0",
     "fragile": false,
     "facon": "confrontee",
-    "verdict": "Sous-estimé",
+    "verdict": "Sous-estimé d'au moins 32 Md€",
     "detail": [
-     "Verdict : sous-estimé d'au moins 32 Md€.",
      "Le document LFI (octobre 2026) annonce pensions, allocations familiales et APL « rehaussées de 10 % » pour 8 Md€. Deux chiffres du candidat pour une même mesure : le moins favorable au solde (méthode § 2.7). 10 % des quelque 400 Md€ de dépenses de retraite de 2024 (iFRAP, S139) font 40 Md€, allocations familiales et APL en plus (calcul de l'auteur) ; l'imprécision du candidat ne le protège pas. Origine : calcul de l'auteur à partir d'une donnée de l'iFRAP (S139), 2024.",
      "Dans le solde de 2032 : Coût annoncé : 8 Md€. Compté dans le solde : 40 Md€, lecture littérale de pensions et prestations « rehaussées de 10 % » (10 % des 400 Md€ de pensions, S139), le moins favorable des deux chiffrages du programme (méthode § 2.7). L'Avenir en commun ne cite que les APL à +10 %."
     ],
@@ -2778,9 +2770,8 @@
     "compte": "-3,9",
     "fragile": false,
     "facon": "confrontee",
-    "verdict": "Sous-estimé",
+    "verdict": "Sous-estimé de 0,26 à 1,05 Md€",
     "detail": [
-     "Verdict : sous-estimé de 0,26 à 1,05 Md€.",
      "L'Institut Montaigne chiffrait en 2022 la cantine gratuite à 3,86 Md€ par an pour l'enseignement public, 4,65 avec le privé sous contrat, dans son chiffrage de la gratuité réelle de l'éducation publique (7,17 Md€, 8,67 avec le privé). Le candidat compte 3,6 Md€ pour la cantine. Le reste de la gratuité que vise son programme (L'Avenir en commun, partie 4, chapitre 2 : transport, activités périscolaires, manuels, fournitures) est compté à part, comme une mesure qu'il ne chiffre pas, au chiffrage de 2024 du même institut pour la mesure entière (11,8 Md€ pour le public, 14,3 avec le privé sous contrat), cantine déduite : 7,94 Md€ (9,65). Origine : chiffrage d'un tiers (Institut Montaigne), 2022.",
      "Dans le solde de 2032 : Coût annoncé : 3,6 Md€. Compté dans le solde : 3,86 Md€, avec le plus petit écart de nos fourchettes (0,26) : notre incertitude profite au candidat. À l'autre bout : 4,65 Md€ (écart de 1,05)."
     ],
@@ -2798,9 +2789,8 @@
     "compte": "-6,5",
     "fragile": false,
     "facon": "confrontee",
-    "verdict": "Sous-estimé",
+    "verdict": "Sous-estimé de 3,46 à 3,76 Md€",
     "detail": [
-     "Verdict : sous-estimé de 3,46 à 3,76 Md€.",
      "Unédic : 2,26 Md€ par an d'économies pour la réforme 2019-2021 (évaluation ex ante, S252 et S303) et 4,2 à 4,5 Md€ par an en régime de croisière pour la modulation selon la conjoncture de 2023 (S251) ; leur abrogation coûte donc 6,46 à 6,76 Md€ (calcul de l'auteur). Même repère que pour la même mesure pour le programme de Tondelier. 3 Md€ annoncés : sous la fourchette. Origine : donnée officielle (Unédic), 2021 et 2023.",
      "Dans le solde de 2032 : Coût annoncé : 3 Md€. Compté dans le solde : 6,46 Md€, avec le plus petit écart de nos fourchettes (3,46) : notre incertitude profite au candidat. À l'autre bout : 6,76 Md€ (écart de 3,76). Même repère que pour le programme de Tondelier, Unédic : 2,26 Md€ par an pour la réforme 2019-2021 (S252, S303) et 4,2 à 4,5 pour la modulation selon la conjoncture de 2023 (S251), soit 6,46 à 6,76."
     ],
@@ -2998,9 +2988,8 @@
     "compte": "-21,0",
     "fragile": false,
     "facon": "confrontee",
-    "verdict": "Sous-estimé",
+    "verdict": "Sous-estimé d'au moins 15,3 Md€",
     "detail": [
-     "Verdict : sous-estimé d'au moins 15,3 Md€.",
      "Plan d'investissement « BTP et logement » (24/09/2026) : « plus de 700 000 isolations de qualité de logements par an », dont 150 000 logements publics, pour « rénover l'ensemble des passoires thermiques sur la durée du quinquennat » ; coût pour l'État : isolation des logements 5,3 Md€ par an et rénovation des logements sociaux 0,4, soit 5,7 (le reste à charge va à des prêts du pôle public bancaire). Repère : (700 000 - 120 306 rénovations d'ampleur aidées en 2025) x 36 271 €, aide moyenne de l'Anah en 2024 (S301) = 21,03 Md€ ; 23,44 avec l'aide de 2025, 40 429 € (S257) ; même calcul que chez Marine Tondelier (calcul de l'auteur). Origine : calcul de l'auteur à partir de données officielles (Anah, S301 et S257), 2024.",
      "Dans le solde de 2032 : « Pour rénover l'ensemble des passoires thermiques sur la durée du quinquennat, il faut atteindre plus de 700 000 isolations de qualité de logements par an. En particulier, 150 000 logements publics » (plan BTP, p. 9) ; coût du candidat pour l'État : isolation des logements 5,3 Md€ par an et rénovation des logements sociaux 0,4, soit 5,7 (le reste à charge va à des prêts du pôle public bancaire) ; même mesure que notre repère, même calcul que pour le programme de Tondelier : (700 000 - 120 306 rénovations d'ampleur aidées en 2025) x 36 271 € (aide moyenne 2024, Anah, S301) = 21,03 ; 40 429 € (2025, S257) = 23,44 ; ligne confrontée (méthode, § 2, règle 7, b), le repère compté ; le chauffage (1,0) et le confort d'été (0,5) du plan BTP ont leurs propres cibles et restent dans la ligne des plans ; jusqu'au 06/12/2026, chiffrage de l'auteur sans montant du candidat"
     ],
@@ -3018,9 +3007,8 @@
     "compte": "-2,0",
     "fragile": false,
     "facon": "confrontee",
-    "verdict": "Sous-estimé",
+    "verdict": "Sous-estimé d'au moins 1,0 Md€",
     "detail": [
-     "Verdict : sous-estimé d'au moins 1,0 Md€.",
      "Plan d'investissement « BTP et logement » (24/09/2026), p. 12-13 : remplacement de 400 000 chaudières au fioul et de 350 000 chaudières à gaz par an ; coût pour l'État : 1 Md€ par an. Repère : (750 000 - 187 425 gestes aidés en 2025) x 3 622 €, aide moyenne par geste de l'Anah (chiffres clés 2024) = 2,038 Md€ ; même calcul que chez Marine Tondelier (calcul de l'auteur). Origine : calcul de l'auteur à partir de données officielles (Anah), 2024.",
      "Dans le solde de 2032 : « Nous viserons le remplacement de 400 000 chaudières au fioul par an [...] et de 350 000 chaudières à gaz par an » (plan BTP, p. 12-13) ; coût du candidat pour l'État : 1 Md€ par an (« Sortie des chaudières fioul et diminution du nombre de chaudières à gaz ») ; même mesure que les changements de chauffage de Marine Tondelier, même repère (règle de fond 4) : (750 000 - 187 425 gestes aidés en 2025) x 3 622 € (aide moyenne par geste, Anah, chiffres clés 2024) = 2,038 ; ligne confrontée, écart 1,038, le repère compté (méthode, § 2, règle 7, b ; précédent des rénovations) ; jusqu'au 06/12/2026, dans la ligne des plans"
     ],
@@ -3038,7 +3026,7 @@
     "compte": "-0,3",
     "fragile": false,
     "facon": "confrontee",
-    "verdict": "Sous-estimé",
+    "verdict": "Sous-estimé possible",
     "detail": [
      "Verdict : sous-estimé possible (montant dans la fourchette des repères).",
      "Plan d'investissement « Automobile » (10/10/2026), p. 15 : parc public de 1,4 million de véhicules loués d'ici 2032 (« 1 million de véhicules commandés sur 3 ans », puis 200 000 par an), « opéré en lien avec des régies coopératives locales », « en s'appuyant sur les travaux » de Transport et Environnement ; coût pour l'État : 300 M€ par an. L'étude de T&E (briefing du 30/06/2026, rapport de Bernard Jullien) ne chiffre pas ce scénario ; sa mesure combine le scénario 4 (un million de voitures en trois ans : 9,5 Md€ de subvention de 2027 à 2030, aucune en 2032) et le scénario 5 (régies coopératives locales : 350 M€ par an, chiffre de la proposition de loi n° 3375). Repère en 2032 : 0 à 0,49 Md€ (0,35 rapporté à 1,4 million de véhicules ; calcul de l'auteur). Le montant du candidat est dans la fourchette. Autre lecture : le scénario 5 seul, 0,48 Md€ rapporté au parc maximal de T&E. Origine : chiffrages d'un promoteur (T&E, scénarios 4 et 5 ; proposition de loi n° 3375), rapportés au parc par l'auteur, 2026.",
@@ -3438,7 +3426,7 @@
     "compte": "0,0",
     "fragile": true,
     "facon": "fragile",
-    "verdict": null,
+    "verdict": "Cohérent",
     "detail": [
      "Montant mécanique cohérent avec l'assiette du promoteur de la taxe Zucman (20 Md€ pour 2 %, soit environ 1 000 Md€ ; 5 % = 50 Md€, calcul de l'auteur). Après réactions, selon le CAE (Focus n° 118, juillet 2025, S117, et Focus n° 124, octobre 2025, p. 15, S343) : perte de 74 % du rendement mécanique d'une taxe de 2 % sur la même assiette, non comptée (règle 10) ; ce ratio mesure une réponse de long terme à un impôt permanent. Risque de contentieux sur le caractère confiscatoire. Écart : 0 (jusqu'au 05/12/2026 : 0 à 37, l'auteur appliquant le ratio du CAE). Origine : calcul de l'auteur à partir d'un chiffrage du promoteur (G. Zucman), 2025.",
      "Dans le solde de 2032 : Recette d'une seule année : nulle en 2032 ; risque de contentieux (confiscatoire) : fragile ; repère statique : 5 % de l'assiette du promoteur, environ 1 000 Md€, soit 50 Md€ ; après réactions, selon le CAE (Focus n° 118 et 124, 2025) : perte de 74 % du rendement mécanique d'une taxe de 2 % sur la même assiette, non comptée (règle 10)"
@@ -3457,7 +3445,7 @@
     "compte": "0,0",
     "fragile": false,
     "facon": "non",
-    "verdict": "Surestimé",
+    "verdict": "Surestimé possible",
     "detail": [
      "Verdict : surestimé possible (montant dans la fourchette des repères, de 9 à 19 Md€) ; non créditées au solde depuis le 28/11/2026 : le candidat affecte désormais ces recettes, sans taux, à la baisse de CSG et à la hausse du SMIC (lignes floues).",
      "Même fourchette que pour Mélenchon : scénarios de réforme de l'assiette et du barème des transmissions, 9 à 19 Md€ (CAE, 2021, rapportés par l'Institut Avant-garde, S119). 15 Md€ y entrent ; ils feraient 71 % de l'ensemble des droits de mutation à titre gratuit de 2025 (21,2 Md€, « Voies et moyens » du PLF 2027, tome I). Origine : chiffrage d'un tiers (CAE), 2021.",
@@ -3968,9 +3956,8 @@
     "compte": "+4,0",
     "fragile": false,
     "facon": "confrontee",
-    "verdict": "Surestimé",
+    "verdict": "Surestimé possible",
     "detail": [
-     "Verdict : surestimé possible.",
      "Reprise de la réforme de 2024 : 3,6 Md€ par an selon le ministère du Travail de son gouvernement ; 4 à 5,4 Md€ par an en rythme de croisière selon l'Unédic. La brochure « Un temps d'avance » du 02/12/2026 donne deux chiffres : 5 Md€ (p. 17, comme le site depuis juillet 2026) et, dans son tableau (p. 21), 1 Md€ au budget 2028 puis 12 Md€ « cumulés sur la période 2029-2032 », soit 4 Md€ par an (1 + 12 / 4, calcul de l'auteur). Entre ses deux chiffres, le plus bas (4) est compté au solde et le plus éloigné du repère (5) est confronté (méthode, § 2, règle 7). Écart : 0 à 5 - 3,6. Paramètres 2027 non publiés. Origine : chiffrage d'un tiers (Unédic, relayé par FO) ; objectif chiffré du gouvernement pour sa propre réforme, soit un chiffrage de promoteur, 2024.",
      "Dans le solde de 2032 : Montant annoncé : 5 Md€ dans le texte, 4 Md€ par an d'après son tableau. Compté dans le solde : 4 Md€, le moins favorable de ses chiffres (3,6 à l'autre bout). Confronté au repère : 5 Md€ (écart de 0 à 1,4)."
     ],
@@ -4282,7 +4269,7 @@
     "compte": "+2,0",
     "fragile": false,
     "facon": "confrontee",
-    "verdict": "Surestimé",
+    "verdict": "Surestimé de 2 Md€",
     "detail": [
      "Verdict : surestimé de 2 Md€ (un seul repère, montant hors fourchette).",
      "Objectif du gouvernement pour 2027 pour un paquet voisin : 2 Md€ (1 Md€ de fiscalisation des indemnités journalières et 1 Md€ de baisse négociée ; LCP, 01/10/2026, S127). Origine : chiffrage d'un promoteur (objectif du gouvernement), 2026.",
@@ -4321,7 +4308,7 @@
     "compte": "+4,5",
     "fragile": false,
     "facon": "confrontee",
-    "verdict": "Surestimé",
+    "verdict": "Surestimé possible",
     "detail": [
      "Verdict : surestimé possible (montant dans la fourchette des repères).",
      "Unédic (juin 2024) : 4 à 5,4 Md€ par an en rythme de croisière ; 3,6 Md€ selon le ministère du Travail de 2024 ; annonce 4 à 5 (milieu 4,5). Origine : chiffrage d'un tiers (Unédic) ; chiffrage du ministère du Travail pour sa propre réforme, soit un chiffrage de promoteur, 2024.",
@@ -4341,7 +4328,7 @@
     "compte": "+0,6",
     "fragile": false,
     "facon": "confrontee",
-    "verdict": "Surestimé",
+    "verdict": "Surestimé possible",
     "detail": [
      "Verdict : surestimé possible (montant dans la fourchette des repères).",
      "Surcoût Unédic 0,80 Md€ en 2023 et 0,86 Md€ en 2024 (Unédic, octobre 2024 et décembre 2025) ; nouvelle formule de l'accord des partenaires sociaux du 14/11/2024 : environ 0,25 Md€ d'économie par an (Europe 1, novembre 2024, lu en extrait). Annonce 0,5 à 0,7, dans la fourchette. Origine : donnée officielle (surcoût Unédic) ; chiffrage de l'accord des partenaires sociaux, rapporté par la presse, 2023 et 2024.",
@@ -4399,9 +4386,8 @@
     "compte": "-5,3",
     "fragile": false,
     "facon": "confrontee",
-    "verdict": "Sous-estimé",
+    "verdict": "Sous-estimé possible",
     "detail": [
-     "Verdict : sous-estimé possible.",
      "Rendement de la C3S prévu : 5 364 M€ pour 2026 et 5 466 M€ pour 2027 (PLFSS 2027, annexe 3, tableau des impositions affectées). Le coût annoncé (5,3 Md€) est inférieur de 0,064 Md€ au bas de cette fourchette, soit 1,2 % du montant : sous le seuil de 3 %, l'écart est tenu pour nul et le coût annoncé est compté. À l'autre bout, l'écart est de 0,166 Md€. Origine : donnée officielle (PLFSS 2027, annexe 3), 2026 et 2027.",
      "Dans le solde de 2032 : Coût annoncé : 5,3 Md€. Compté dans le solde : 5,3 Md€, avec le plus petit écart de nos fourchettes (0) : notre incertitude profite au candidat. À l'autre bout : 5,466 Md€ (écart de 0,166)."
     ],
@@ -4619,9 +4605,8 @@
     "compte": "+2,1",
     "fragile": false,
     "facon": "confrontee",
-    "verdict": "Surestimé",
+    "verdict": "Surestimé de 0,928 Md€",
     "detail": [
-     "Verdict : surestimé de 0,928 Md€.",
      "Revue de dépenses de l'IGF et de l'IGÉSR (mai 2025), scénario 3 : 3 Md€, soit 1 Md€ sur les dépenses de l'État et de ses opérateurs, 1 Md€ sur les dépenses fiscales et 1 Md€ sur celles des collectivités. Le livret reprend ces trois montants. Le bloc de l'État comprend 0,189 Md€ de versements décalés, « économie ponctuelle, non pérenne » selon le rapport. Dans le bloc des collectivités, seuls 0,261 Md€ sont des financements « hors compétence », le nom que le livret donne à sa ligne ; la mission écrit que la libre administration « ne permet pas de leur prescrire un objectif de baisse ». Repère : 0,811 + 1,0 + 0,261 = 2,072 Md€ en 2032. Le rapport calcule sur l'exécution de 2023 et avertit que certaines économies peuvent avoir été faites depuis. Origine : chiffrage d'un tiers (IGF et IGÉSR, revue de dépenses), 2025.",
      "Dans le solde de 2032 : Montant annoncé : 3 Md€, les trois milliards du scénario 3 de la revue de dépenses de l'IGF et de l'IGÉSR (mai 2025), lue le 7 décembre 2026, annexes comprises. Compté dans le solde : 2,072 Md€. Deux retraits. D'abord 0,189 Md€ de versements décalés, que le rapport dit « économie ponctuelle, non pérenne » : comptés zéro en 2032 (méthode, § 2, règle 1). Ensuite 0,739 Md€ sur le milliard des collectivités : le livret nomme cette ligne « financements des collectivités hors compétence », ce qui ne fait que 0,261 Md€ dans le rapport ; le reste (baisse de 15 % sur les compétences partagées, réduction d'écarts entre collectivités) relève selon la mission du « conseil aux décideurs locaux », que l'État ne peut pas prescrire (règle 18)."
     ],
@@ -4909,7 +4894,7 @@
     "compte": "+2,7",
     "fragile": true,
     "facon": "fragile",
-    "verdict": null,
+    "verdict": "Surestimé de 0,9 à 2,0 Md€",
     "detail": [
      "Institut Montaigne (2022), même mesure (5 ans, prestations non contributives) : 2,1 Md€ par an, fourchette 1,6 à 2,7 ; euros 2022, non revalorisé (l'inflation ajouterait environ 0,3 au haut de fourchette). Même repère que pour la même mesure pour le programme de Lisnard. Le livret attribue 5,8 Md€ à l'OID : chiffre non trouvé chez l'OID (15/11/2026). Origine : chiffrage d'un tiers (Institut Montaigne), 2022.",
      "Dans le solde de 2032 : Montant annoncé : 3,6 Md€. Montant retenu : 2,7 Md€, avec le plus petit écart de nos fourchettes (0,9) : notre incertitude profite au candidat. À l'autre bout : 1,6 Md€ (écart de 2). Repère : Institut Montaigne (2022), même mesure, 2,1 Md€ par an, fourchette de 1,6 à 2,7 (euros de 2022). Même traitement de la condition de cinq ans de résidence pour tous les candidats (décision du 15/11/2026). Économie conditionnée à un référendum. Mesure juridiquement fragile : hors du solde principal, comptée seulement avec les mesures fragiles."
@@ -5075,7 +5060,7 @@
     "compte": "+2,7",
     "fragile": true,
     "facon": "fragile",
-    "verdict": null,
+    "verdict": "Surestimé",
     "detail": [
      "Institut Montaigne (2022), même mesure (5 ans, prestations non contributives) : 2,1 Md€ par an, fourchette 1,6 à 2,7. Même le retrait de toutes les aides non contributives aux étrangers extra-européens était chiffré à 6,7 Md€. Repère en euros 2022, non revalorisé (l'inflation ajouterait environ 0,3 au haut de fourchette). Second repère de 5,8 Md€ attribué à l'OID par le livret Retailleau : non trouvé dans le livret lu ni par recherche (15/11/2026). Origine : chiffrage d'un tiers (Institut Montaigne), 2022.",
      "Dans le solde de 2032 : Montant annoncé : 8 Md€. Montant retenu : 2,7 Md€, avec le plus petit écart de nos fourchettes (5,3) : notre incertitude profite au candidat. À l'autre bout : 1,6 Md€ (écart de 6,4). Même traitement de la condition de cinq ans de résidence pour tous les candidats (décision du 15/11/2026). Le montant reste confronté pour « Chiffres fiables ? ». Mesure juridiquement fragile : hors du solde principal, comptée seulement avec les mesures fragiles."
@@ -5498,9 +5483,8 @@
     "compte": "+3,4",
     "fragile": false,
     "facon": "confrontee",
-    "verdict": "Surestimé",
+    "verdict": "Surestimé possible",
     "detail": [
-     "Verdict : surestimé possible.",
      "Ademe : 2,094 Md€ d'autorisations d'engagement au PLF 2026 ; 3,4 Md€ de crédits gérés pour le compte de l'État selon l'agence (Reporterre, 2025). Écart : 0 à 3,4 - 2,094. Origine : donnée officielle (PLF 2026) ; chiffre de l'agence relayé par la presse, 2025 et 2026.",
      "Dans le solde de 2032 : Montant annoncé : 3,4 Md€. Compté dans le solde : 3,4 Md€, avec le plus petit écart de nos fourchettes (0) : notre incertitude profite au candidat. À l'autre bout : 2,09 Md€ (écart de 1,31)."
     ],
@@ -5555,7 +5539,7 @@
     "compte": "+1,3",
     "fragile": false,
     "facon": "confrontee",
-    "verdict": "Surestimé",
+    "verdict": "Surestimé possible",
     "detail": [
      "Verdict : surestimé possible (montant dans la fourchette des repères, de 1,21 à 1,57 Md€).",
      "Fin de l'AME sans remplacement : 1,21 Md€ de crédits et environ 1,57 Md€ de dépense réelle attendue en 2027 (Sénat, PLF 2027, mission Santé) ; 0,7 Md€ pour une AME remplacée par une aide d'urgence, autre mesure (Institut Montaigne, 2024). 1,3 Md€ entre dans la fourchette. Origine : donnée officielle (Sénat) ; chiffrage d'un tiers (Institut Montaigne), 2024 et 2026.",
@@ -7022,7 +7006,7 @@
     "compte": "+0,74",
     "fragile": false,
     "facon": "confrontee",
-    "verdict": "Surestimé",
+    "verdict": "Surestimé possible",
     "detail": [
      "Verdict : surestimé possible (montant dans la fourchette des repères).",
      "Livret « Pour un État-providence climatique » (24/11/2026), p. 7, et proposition de loi n° 3128 (article 3) : « environ 1 milliard d'euros par an », sur les revenus d'activité des salariés et des agents publics. Repère du rendement brut : 0,1 % x 739,9 Md€ de masse salariale privée de 2025 (Urssaf) = 0,74, à 0,1 % x (739,9 + 370,0 Md€ de rémunération des agents publics de 2025, cotisations employeur comprises, Insee) = 1,11, majorant ; le montant de la candidate est dans la fourchette. Le solde ne compte que la part privée (0,74) : la part des employeurs publics est interne aux administrations. Origine : calcul de l'auteur à partir de données officielles (Urssaf ; Insee, comptes nationaux), 2025.",
