@@ -22,6 +22,8 @@ def facon_de(k, facons):
     """Façon de compter d'une ligne : la ligne fragile d'abord, puis la règle, puis le signe du montant compté."""
     if k["fragile"]:
         return next(f for f in facons if f["condition"] == "fragile")
+    if k["annonce_exclue"]:
+        return next(f for f in facons if f["condition"] == "remplacée")
     r = k["retenu"] or 0
     for f in facons:
         if k["regle"] in (f["regles"] or []) and (f["condition"] == "toutes" or (f["condition"] == "creuse" and r < 0) or (f["condition"] == "réduit" and r > 0)):

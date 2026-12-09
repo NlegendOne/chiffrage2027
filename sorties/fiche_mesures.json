@@ -8,17 +8,17 @@
   {
    "id": "auteur",
    "libelle": "Chiffrée par l'auteur ou par un tiers",
-   "definition": "Le candidat ne donne pas de montant utilisable pour 2032 : la mesure est chiffrée par l'auteur ou par un tiers, et le calcul est montré."
+   "definition": "Le candidat ne donne pas de montant utilisable pour 2032 : la mesure est chiffrée par l'auteur ou par un tiers, et le calcul est montré. Elle peut valoir zéro, quand son coût est déjà dans une autre ligne ou ne tombe pas en 2032 : le détail le dit."
   },
   {
    "id": "cout",
-   "libelle": "Coût compté en entier",
-   "definition": "Une dépense ou une baisse d'impôt annoncée, sans repère de la même mesure : elle est comptée au montant du candidat, en entier."
+   "libelle": "Coût compté",
+   "definition": "Une dépense ou une baisse d'impôt annoncée, sans repère de la même mesure : elle est comptée au montant du programme, ramené à l'année 2032 quand il porte sur une autre période."
   },
   {
    "id": "creditee",
-   "libelle": "Créditée telle qu'annoncée",
-   "definition": "Une économie ou une recette dont le levier est décrit, sans repère de la même mesure : elle est comptée au montant du candidat."
+   "libelle": "Économie ou recette comptée",
+   "definition": "Une économie ou une recette dont le levier est décrit, sans repère de la même mesure : elle est comptée au montant du programme, ou pour la seule part que sa description établit."
   },
   {
    "id": "fragile",
@@ -29,6 +29,11 @@
    "id": "non",
    "libelle": "Non comptée",
    "definition": "Une économie ou une recette dont le levier n'est pas décrit, un retour attendu sur d'autres recettes, ou une donnée introuvable : rien n'est compté."
+  },
+  {
+   "id": "remplacee",
+   "libelle": "Remplacée par une annonce plus récente",
+   "definition": "Le candidat a remplacé cette annonce par une autre, plus récente : elle n'est plus comptée, ni dans son total ni dans le nôtre. La nouvelle annonce a sa propre ligne."
   },
   {
    "id": "nul",
@@ -1893,7 +1898,7 @@
     "compte_md": 0,
     "compte": "0,0",
     "fragile": false,
-    "facon": "nul",
+    "facon": "remplacee",
     "verdict": null,
     "detail": [
      "Remplacée par le projet du 17/11/2026"
@@ -2292,7 +2297,7 @@
     "compte_md": 0,
     "compte": "0,0",
     "fragile": false,
-    "facon": "nul",
+    "facon": "remplacee",
     "verdict": null,
     "detail": [
      "Remplacée par le projet du 17/11/2026"
@@ -3594,7 +3599,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Enveloppe pluriannuelle ramenée à l'année : 200 / 5 = 40 ; calendrier non publié"
+     "Le candidat annonce 200 Md€ d'investissements publics sur cinq ans, sans calendrier. Nous en comptons un cinquième par an : 200 / 5 = 40 Md€ en 2032."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -3613,8 +3618,8 @@
     "facon": "fragile",
     "verdict": "Cohérent",
     "detail": [
-     "Montant mécanique cohérent avec l'assiette du promoteur de la taxe Zucman (20 Md€ pour 2 %, soit environ 1 000 Md€ ; 5 % = 50 Md€, calcul de l'auteur). Après réactions, selon le CAE (Focus n° 118, juillet 2025, S117, et Focus n° 124, octobre 2025, p. 15, S343) : perte de 74 % du rendement mécanique d'une taxe de 2 % sur la même assiette, non comptée (règle 10) ; ce ratio mesure une réponse de long terme à un impôt permanent. Risque de contentieux sur le caractère confiscatoire. Écart : 0 (jusqu'au 05/12/2026 : 0 à 37, l'auteur appliquant le ratio du CAE). Origine : calcul de l'auteur à partir d'un chiffrage du promoteur (G. Zucman), 2025.",
-     "Dans le solde de 2032 : Recette d'une seule année : nulle en 2032 ; risque de contentieux (confiscatoire) : fragile ; repère statique : 5 % de l'assiette du promoteur, environ 1 000 Md€, soit 50 Md€ ; après réactions, selon le CAE (Focus n° 118 et 124, 2025) : perte de 74 % du rendement mécanique d'une taxe de 2 % sur la même assiette, non comptée (règle 10)"
+     "Le candidat annonce 50 Md€, une seule année. Ce montant mécanique est cohérent avec l'assiette du promoteur de la taxe Zucman : 20 Md€ pour 2 %, soit environ 1 000 Md€ d'assiette, dont 5 % font 50 Md€ (calcul de l'auteur). Écart : 0. Après réactions, selon le CAE (Focus n° 118, juillet 2025, S117, et Focus n° 124, octobre 2025, p. 15, S343), une taxe de 2 % sur la même assiette perdrait 74 % de son rendement mécanique : cette perte n'est pas comptée (méthode, § 2), et ce ratio mesure une réponse de long terme à un impôt permanent. Risque de contentieux sur le caractère confiscatoire. Historique : jusqu'au 05/12/2026, l'écart était de 0 à 37 Md€, l'auteur appliquant le ratio du CAE. Origine : calcul de l'auteur à partir d'un chiffrage du promoteur (G. Zucman), 2025.",
+     "Dans le solde de 2032 : La recette ne vaut qu'une année : elle est nulle en 2032. La mesure est aussi juridiquement fragile, pour un risque de contentieux sur son caractère confiscatoire. Repère sans les réactions des contribuables : 5 % de l'assiette du promoteur, environ 1 000 Md€, soit 50 Md€. Après réactions, selon le CAE (Focus n° 118 et 124, 2025), une taxe de 2 % sur la même assiette perdrait 74 % de son rendement mécanique : cette perte n'est pas comptée (méthode, § 2)."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -3634,8 +3639,8 @@
     "verdict": "Surestimé possible",
     "detail": [
      "Verdict : surestimé possible (montant dans la fourchette des repères, de 9 à 19 Md€) ; non créditées au solde depuis le 28/11/2026 : le candidat affecte désormais ces recettes, sans taux, à la baisse de CSG et à la hausse du SMIC (lignes floues).",
-     "Même fourchette que pour Mélenchon : scénarios de réforme de l'assiette et du barème des transmissions, 9 à 19 Md€ (CAE, 2021, rapportés par l'Institut Avant-garde, S119). 15 Md€ y entrent ; ils feraient 71 % de l'ensemble des droits de mutation à titre gratuit de 2025 (21,2 Md€, « Voies et moyens » du PLF 2027, tome I). Origine : chiffrage d'un tiers (CAE), 2021.",
-     "Dans le solde de 2032 : Ni taux ni paramètre : lignes floues, non créditées (§ 2, règle 3 ; décision du 28/11/2026), comme les successions de Marine Tondelier ; jusqu'au 28/11/2026, « successions du 1 % reversées en salaire net », 15 Md€ (Public Sénat, 24/08/2026), comptées neutres ; la dépense qu'elles financent est désormais chiffrée (lignes du SMIC et de la CSG) ; plus-values latentes au décès : levier identifié, taux non dit ; seul chiffrage trouvé, Terra Nova (2022), « autour de 2 milliards », évaluation dite « très grossière » par son auteur, promoteur de la mesure : jugé trop imprécis, il n'est retenu ni au solde ni à l'autre bout (décision du 28/11/2026, 23 h 47) ; à l'autre bout, le montant annoncé est crédité : 15 Md€, montant du candidat pour les successions (août 2026)"
+     "Le candidat annonce 15 Md€ de recettes sur les successions. Même fourchette que pour Mélenchon : les scénarios de réforme de l'assiette et du barème des transmissions donnent 9 à 19 Md€ (CAE, 2021, rapportés par l'Institut Avant-garde, S119). Les 15 Md€ y entrent ; ils feraient 71 % de l'ensemble des droits de mutation à titre gratuit de 2025 (21,2 Md€, « Voies et moyens » du PLF 2027, tome I). Origine : chiffrage d'un tiers (CAE), 2021.",
+     "Dans le solde de 2032 : Le candidat ne donne ni taux ni paramètre : la recette n'est pas comptée, comme les successions de Marine Tondelier (méthode, § 2). Autre hypothèse, la plus favorable au candidat : ses 15 Md€ sont comptés (montant du candidat pour les successions, août 2026). Plus-values latentes au décès : le levier est identifié, le taux n'est pas dit. Le seul chiffrage trouvé, celui de Terra Nova (2022, « autour de 2 milliards »), est une évaluation dite « très grossière » par son auteur, promoteur de la mesure : jugé trop imprécis, il n'est retenu dans aucune des deux hypothèses. Historique : jusqu'au 28/11/2026, les « successions du 1 % reversées en salaire net », 15 Md€ (Public Sénat, 24/08/2026), étaient comptées neutres ; la dépense qu'elles financent est désormais chiffrée (lignes du SMIC et de la CSG), choix de l'auteur du 28/11/2026."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -3654,7 +3659,7 @@
     "facon": "nul",
     "verdict": null,
     "detail": [
-     "Investissement de départ (ou compris dans les 200) : 0 en 2032 ; -1 à l'autre bout"
+     "Investissement de départ, annoncé pour juin 2027 (ou compris dans les 200 Md€ d'investissements) : rien n'est compté en 2032. Autre hypothèse : un coût de 1 Md€ en 2032."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -3673,7 +3678,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Hausse du SMIC brut publiée par le simulateur du candidat (2 040,65 € brut par mois au 1er septembre 2027), même règle que chez Mélenchon : Institut Montaigne (2024), 19,2 Md€ pour +14,39 % ; +7,55 % depuis 1 897,35 € brut (1er décembre 2026, décret n° 2026-1082 du 25/11/2026) : 19,2 x 7,55 / 14,39 = 10,08 ; autre bout : +9,30 % depuis 1 867,02 € brut (juin 2026), 12,41 ; le net de 1 700 € au SMIC vient pour partie de la baisse de CSG, comptée à part (ligne suivante) ; prime d'activité « recalibrée avec un objectif de coût global constant » selon le candidat : rien n'est compté en plus ni en moins (méthode, § 2, règle 11) ; avant le 28/11/2026, la ligne partait du net (1 700 € net, presse du 30/10/2026) : 17,60 ; décision du 28/11/2026"
+     "Le candidat ne chiffre pas la mesure. Son simulateur publie le SMIC brut visé : 2 040,65 € par mois au 1er septembre 2027, soit +7,55 % depuis 1 897,35 € brut (1er décembre 2026, décret n° 2026-1082 du 25/11/2026). Même règle que chez Mélenchon : l'Institut Montaigne (2024) chiffre 19,2 Md€ pour +14,39 %, d'où 19,2 x 7,55 / 14,39 = 10,08 Md€. Autre hypothèse : +9,30 % depuis 1 867,02 € brut (juin 2026), soit 12,41 Md€. Le net de 1 700 € au SMIC vient pour partie de la baisse de CSG, qui a sa propre ligne. La prime d'activité serait « recalibrée avec un objectif de coût global constant » selon le candidat : rien n'est compté en plus ni en moins (méthode, § 2). Historique : avant le 28/11/2026, la ligne partait du net (1 700 € net, presse du 30/10/2026), soit 17,60 Md€ ; choix de l'auteur du 28/11/2026."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3692,7 +3697,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Chèque « exceptionnel » (Public Sénat, 09/11/2026) : versement unique, 0 en 2032 ; -5,0 en autre bout s'il devenait annuel (paramètres du candidat, calcul de l'auteur)"
+     "Le candidat ne chiffre pas la mesure. Le chèque est dit « exceptionnel » (Public Sénat, 09/11/2026) : c'est un versement unique, rien n'est compté en 2032. Autre hypothèse, s'il devenait annuel : un coût de 5,0 Md€ (paramètres du candidat, calcul de l'auteur)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3711,7 +3716,7 @@
     "facon": "fragile",
     "verdict": null,
     "detail": [
-     "Mesure précise : 20 (G. Zucman, promoteur de la mesure, hypothèse sourcée la plus favorable) à 18,26 (CAE, Focus n° 124, octobre 2025, p. 15, recettes mécaniques) ; fragile (même grille que pour Ruffin et Mélenchon) : exclue du solde ; autre bout : 18,26, rendement mécanique du CAE (4,75 jusqu'au 05/12/2026). Après réactions, selon le CAE (Focus n° 124, 2025) : 4,75 Md€, non compté (règle 10)"
+     "Le candidat ne donne pas de montant. La mesure est précise : 20 Md€ selon G. Zucman, promoteur de la mesure (hypothèse sourcée la plus favorable), montant retenu. Autre hypothèse : 18,26 Md€, recettes mécaniques selon le CAE (Focus n° 124, octobre 2025, p. 15). La mesure est juridiquement fragile (même grille que pour Ruffin et Mélenchon) : elle est comptée à part, hors du solde principal. Après réactions des contribuables, le CAE (Focus n° 124, 2025) estime la recette à 4,75 Md€ : ce montant n'est pas compté (méthode, § 2). Historique : jusqu'au 05/12/2026, l'autre hypothèse était de 4,75 Md€."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3730,7 +3735,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Point 32 : 0 retenu (financement par les certificats d'économies d'énergie, hors budget en 2025) ; 1,9 Md€ par an à l'autre bout (200 000 véhicules x 9 500 €, aide maximale de 2026 : 29 % du coût d'achat dans la limite de 9 000 € pour un véhicule produit en Europe, plus 500 € si le moteur est européen ; fiche service-public « Location sociale de voitures électriques (Leasing social 2026) », vérifiée le 31/07/2026) ; jusqu'au 06/12/2026, 2,6 (13 000 €, aide maximale de 2024)"
+     "Le candidat ne chiffre pas la mesure. Rien n'est compté : en 2025, le leasing social était financé par les certificats d'économies d'énergie, hors du budget de l'État. Autre hypothèse, s'il était financé par le budget : 1,9 Md€ par an, soit 200 000 véhicules x 9 500 €, aide maximale de 2026 (29 % du coût d'achat dans la limite de 9 000 € pour un véhicule produit en Europe, plus 500 € si le moteur est européen ; fiche service-public « Location sociale de voitures électriques (Leasing social 2026) », vérifiée le 31/07/2026). Historique : jusqu'au 06/12/2026, l'autre hypothèse était de 2,6 Md€ (13 000 €, aide maximale de 2024)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3749,7 +3754,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "« On ne pourra pas faire 60 ans, ce sera 62 ans » (débat du 04/10/2026, rapporté par LCP) ; « comme base » 62 ans « avec un système de décote » (AFP) : annonce orale, deux sources indépendantes ; non chiffrée par le candidat ; même repère que pour le programme de Tondelier : 8,2 Md€ (Institut Montaigne, 2024, niveau 2027), autre bout 14,1 Md€ en 2030 (Institut Montaigne, d'après l'étude d'impact du gouvernement, Moneyvox/AFP, 12/07/2024, S181) ; les départs plus tardifs évoqués pour certains cadres et la décote, sans paramètre publié, ne sont pas chiffrables et ne sont pas crédités"
+     "Annonce orale, rapportée par deux sources indépendantes : « On ne pourra pas faire 60 ans, ce sera 62 ans » (débat du 04/10/2026, rapporté par LCP) ; « comme base » 62 ans « avec un système de décote » (AFP). Le candidat ne la chiffre pas. Même repère que pour le programme de Tondelier : 8,2 Md€ (Institut Montaigne, 2024, niveau 2027). Autre hypothèse : 14,1 Md€ en 2030 (Institut Montaigne, d'après l'étude d'impact du gouvernement, Moneyvox/AFP, 12/07/2024, S181). Les départs plus tardifs évoqués pour certains cadres et la décote n'ont pas de paramètre publié : ils ne sont pas chiffrables et ne sont pas comptés."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3768,7 +3773,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût de 6 Md€ avancé par la journaliste et confirmé par le candidat (émission Franc-jeu, France 2 et France Inter, 30/08/2026, non regardée ; rapportée par deux sources de presse indépendantes, Ouest-France le 30/08/2026 et Public Sénat le 31/08/2026 : annonce orale retenue, règle des deux sources remplie), compté en entier (méthode, § 2, règle 5) ; annonce orale ; non confronté : le repère commun (Institut Montaigne, 2022 : près de 3,3 Md€ pour +10 % à tous) ne couvre que le plancher de la mesure, et les paramètres de la part modulée ne sont pas publiés"
+     "Coût de 6 Md€ avancé par la journaliste et confirmé par le candidat (émission Franc-jeu, France 2 et France Inter, 30/08/2026, non regardée ; rapportée par deux sources de presse indépendantes, Ouest-France le 30/08/2026 et Public Sénat le 31/08/2026). C'est une annonce orale, retenue parce que deux sources la rapportent. Le coût est compté en entier (méthode, § 2). Il n'est pas confronté à un repère : le repère commun (Institut Montaigne, 2022 : près de 3,3 Md€ pour +10 % à tous) ne couvre que le plancher de la mesure, et les paramètres de la part modulée ne sont pas publiés."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -3787,7 +3792,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Dix mois, tous les jeunes, volet militaire volontaire ; ni indemnité, ni nombre de jeunes, ni coût publiés ; même repère que le service national obligatoire de Philippe (règle de fond n° 4) : coût de fonctionnement annuel du SNU généralisé à une classe d'âge, 3,5 à 5 Md€ (Cour des comptes, septembre 2024) ; repère d'une mesure voisine et bien plus courte que dix mois : c'est un plancher (notre incertitude profite au candidat) ; hypothèse de lecture"
+     "Le candidat annonce dix mois pour tous les jeunes, avec un volet militaire volontaire ; il ne publie ni indemnité, ni nombre de jeunes, ni coût. Même repère que pour le service national obligatoire de Philippe : le coût de fonctionnement annuel du SNU généralisé à une classe d'âge, 3,5 à 5 Md€ (Cour des comptes, septembre 2024). C'est le repère d'une mesure voisine, bien plus courte que dix mois : un plancher, notre incertitude profitant au candidat. Hypothèse de lecture."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3806,7 +3811,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Mesure précise sur la plage publiée (décision du 28/11/2026) : pour un net avant mesure d'au plus 4 000 € par mois, la part de 6,8 % de la CSG est remplacée par un barème par tranches d'assiette (2,6 % jusqu'à 1,4 SMIC, 8,1 % de 1,4 à 1,6, 9,1 % de 1,6 à 2,2, 9,3 % au-delà) ; la part de 2,4 % et la CRDS ne changent pas ; gain de 84,21 € par mois au SMIC, 104,26 € à 2 000 € net, 54,71 € à 4 000 € net (barème du simulateur, calcul de l'auteur) ; coût = CSG sur les salaires, même base que pour Gabriel Attal et Éric Zemmour (107,1 Md€ de CSG d'activité en 2024, DREES, dont deux tiers sur les salaires du privé et 18,3 % sur ceux du public), multipliée par la part de cette CSG que la mesure rend, calculée sur la distribution des salaires nets en équivalent temps plein (privé, 2025 ; public, 2024 ; Insee) : 16,82 pour le privé et 5,17 pour le public, 21,99 (calcul de l'auteur) ; au-delà de 4 000 € net, barème non publié : la baisse s'arrête (lecture la plus favorable au candidat, § 2, règle 6) ; autre bout : décroissance du barème prolongée jusqu'à extinction (assiette d'environ 7 150 € par mois), sur la base de l'autre bout de la ligne d'Attal (95 Md€, toute la CSG d'activité sauf celle des indépendants), 23,76 ; la mesure vaut pour tous les salariés, du privé comme du public (lecture de l'auteur) ; temps partiels comptés en équivalent temps plein, ce qui minore le coût ; salaires de 2024 et 2025 non revalorisés (calcul statique)"
+     "Le candidat ne chiffre pas la mesure ; son simulateur en publie le barème. Pour un salaire net d'au plus 4 000 € par mois avant la mesure, la part de 6,8 % de la CSG est remplacée par un barème par tranches d'assiette (2,6 % jusqu'à 1,4 SMIC, 8,1 % de 1,4 à 1,6, 9,1 % de 1,6 à 2,2, 9,3 % au-delà) ; la part de 2,4 % et la CRDS ne changent pas. Le gain est de 84,21 € par mois au SMIC, 104,26 € à 2 000 € net et 54,71 € à 4 000 € net (barème du simulateur, calcul de l'auteur). Coût : la CSG sur les salaires, même base que pour Gabriel Attal et Éric Zemmour (107,1 Md€ de CSG d'activité en 2024, DREES, dont deux tiers sur les salaires du privé et 18,3 % sur ceux du public), multipliée par la part de cette CSG que la mesure rend, calculée sur la distribution des salaires nets en équivalent temps plein (privé, 2025 ; public, 2024 ; Insee). Résultat : 16,82 Md€ pour le privé et 5,17 Md€ pour le public, soit 21,99 Md€ (calcul de l'auteur). Au-delà de 4 000 € net, le barème n'est pas publié : la baisse est supposée s'arrêter, lecture la plus favorable au candidat (méthode, § 2). Autre hypothèse : la décroissance du barème se prolonge jusqu'à extinction (assiette d'environ 7 150 € par mois), sur la base de l'autre hypothèse de la ligne d'Attal (95 Md€, toute la CSG d'activité sauf celle des indépendants), soit 23,76 Md€. La mesure est lue comme valant pour tous les salariés, du privé comme du public (lecture de l'auteur). Limites : les temps partiels sont comptés en équivalent temps plein, ce qui minore le coût ; les salaires de 2024 et 2025 ne sont pas revalorisés (calcul statique). Choix de l'auteur du 28/11/2026 : mesure précise sur la plage publiée."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3827,7 +3832,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Non vérifiable pour « Chiffres fiables ? » : les repères ne portent que sur l'âge, pas sur les 45 annuités. Compté dans le solde : 13,7 Md€, effet propre du passage de 64 à 65 ans en 2032 ; 10 Md€ à l'autre bout (Institut Montaigne, 2022 : 7 Md€ au lieu de 17 si l'âge s'arrête à 64 ans). Les 30 Md€ annoncés ne sont pas crédités en entier : la montée en charge « en moins de dix ans » n'est pas chiffrée par le candidat."
+     "La ligne n'entre pas dans « Chiffres fiables ? » : les repères ne portent que sur l'âge, pas sur les 45 annuités. Nous comptons 13,7 Md€, effet propre du passage de 64 à 65 ans en 2032. Autre hypothèse : 10 Md€ (Institut Montaigne, 2022 : 7 Md€ au lieu de 17 si l'âge s'arrête à 64 ans). Les 30 Md€ annoncés ne sont pas comptés en entier : la montée en charge « en moins de dix ans » n'est pas chiffrée par le candidat."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -3846,7 +3851,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Mesure précise : 250 000 x 59 700 € = 14,93 (même coût par poste que pour les autres candidats, § 2, règle 9) ; aucun autre bout : même coût par poste pour tous, comme pour les autres lignes de postes chiffrées par l'auteur"
+     "Le candidat annonce 250 000 postes en moins, sans montant. Nous comptons une économie de 250 000 x 59 700 € = 14,93 Md€ : même coût par poste que pour les autres candidats (méthode, § 2). Pas d'autre hypothèse : le coût par poste est le même pour tous, comme pour les autres lignes de postes chiffrées par l'auteur."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3865,7 +3870,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Baisse d'impôt décidée : coût certain ; financé selon le candidat par des économies non détaillées, non créditées (méthode, § 2, règle 5, confirmée le 24/11/2026) ; CVAE retirée : 4,02, recettes de CVAE de 2025 (« Évaluation des voies et moyens », tome I, annexe au PLF 2027) ; 4,3 jusqu'au 06/12/2026, chiffre du livret de Bruno Retailleau"
+     "Baisse d'impôt décidée : son coût est certain, et il est compté (méthode, § 2). Le candidat la dit financée par des économies non détaillées, qui ne sont pas comptées (confirmé le 24/11/2026). Des 50 Md€, nous retirons la CVAE, 4,02 Md€ (recettes de CVAE de 2025, « Évaluation des voies et moyens », tome I, annexe au PLF 2027) : elle est déjà nulle en 2032 en droit actuel (loi 2025-127, art. 62). Historique : jusqu'au 06/12/2026, la CVAE retirée était de 4,3 Md€, chiffre du livret de Bruno Retailleau."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -3884,7 +3889,7 @@
     "facon": "non",
     "verdict": null,
     "detail": [
-     "« aucun instrument ni montant par dispositif » : économie floue, non créditée ; créditée au bout favorable"
+     "Le candidat ne donne « aucun instrument ni montant par dispositif » : l'économie n'est pas comptée (total sans les mesures qui le composent). Autre hypothèse, la plus favorable au candidat : ses 50 Md€ sont comptés."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -3903,7 +3908,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Fonds d'adaptation de 2 Md€ par an « réunissant le fonds Barnier et le Fonds vert » (candidat) : coût net nouveau 2 moins les crédits de paiement actuels des deux fonds, 0,229 (fonds Barnier) et 1,086 (Fonds vert) au PLF 2026 (Assemblée nationale, rapport sur le PLF 2026, annexe 16, octobre 2025), soit 0,685 (calcul de l'auteur) ; -2 à l'autre bout si le fonds s'ajoutait aux crédits actuels ; niveaux de la loi de finances pour 2026 et du PLF 2027 non trouvés"
+     "Le candidat annonce un fonds d'adaptation de 2 Md€ par an « réunissant le fonds Barnier et le Fonds vert ». Nous comptons le coût net nouveau : 2 Md€ moins les crédits de paiement actuels des deux fonds, 0,229 Md€ (fonds Barnier) et 1,086 Md€ (Fonds vert) au PLF 2026 (Assemblée nationale, rapport sur le PLF 2026, annexe 16, octobre 2025), soit 0,685 Md€ (calcul de l'auteur). Autre hypothèse, si le fonds s'ajoutait aux crédits actuels : un coût de 2 Md€. Niveaux de la loi de finances pour 2026 et du PLF 2027 : non trouvés."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -3922,7 +3927,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Mesure précise (+20 % de la rémunération moyenne des enseignants sur le quinquennat), non chiffrée par le candidat ; chiffrage d'un tiers (Institut Montaigne, 2022, salaires de 2019) : 6,67 pour +20 % à tous les enseignants en activité du primaire et du secondaire, public et privé ; 7,3 à l'autre bout, supérieur compris ; même taux par point que pour les autres programmes qui relèvent ces rémunérations (3,3 pour +10 %) ; jusqu'au 6 décembre 2026, 5,1 étaient comptés : c'est l'estimation basse faite pour une hausse concentrée sur les débuts et milieux de carrière (5,8 au centre), que le candidat n'annonce pas ; 11,1 avec les retraités, non retenu ; correction de fait du 28/11/2026 : la fourchette de 2,5 à 3 Md€ affichée jusque-là comme celle de l'entourage du candidat est celle de l'entourage de Gabriel Attal pour sa propre mesure (L'Essentiel de l'Éco, 27/08/2026), qui écrit que le candidat « n'a produit aucun chiffrage »"
+     "Mesure précise (+20 % de la rémunération moyenne des enseignants sur le quinquennat), que le candidat ne chiffre pas. Chiffrage d'un tiers (Institut Montaigne, 2022, salaires de 2019) : 6,67 Md€ pour +20 % à tous les enseignants en activité du primaire et du secondaire, public et privé ; c'est le montant compté. Autre hypothèse : 7,3 Md€, supérieur compris. Même taux par point que pour les autres programmes qui relèvent ces rémunérations (3,3 Md€ pour +10 %). Avec les retraités : 11,1 Md€, non retenu. Historique : jusqu'au 6 décembre 2026, 5,1 Md€ étaient comptés ; c'est l'estimation basse faite pour une hausse concentrée sur les débuts et milieux de carrière (5,8 au centre), que le candidat n'annonce pas. Correction de fait du 28/11/2026 : la fourchette de 2,5 à 3 Md€ affichée jusque-là comme celle de l'entourage du candidat est celle de l'entourage de Gabriel Attal pour sa propre mesure (L'Essentiel de l'Éco, 27/08/2026), qui écrit que le candidat « n'a produit aucun chiffrage »."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3941,7 +3946,7 @@
     "facon": "nul",
     "verdict": null,
     "detail": [
-     "Aucun repère pour la mesure telle que décrite (fiche) : 0 ; autre bout 4,5 (TEPA, repère jugé trop haut par la fiche)"
+     "Le candidat ne chiffre pas la mesure, et aucun repère n'existe pour la mesure telle qu'il la décrit : rien n'est compté. Autre hypothèse : 4,5 Md€, repère de la loi TEPA, jugé trop haut pour cette mesure."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3960,7 +3965,7 @@
     "facon": "nul",
     "verdict": null,
     "detail": [
-     "Aucun taux publié ; aucun gain de croissance au-delà du consensus : 0"
+     "Le candidat ne publie aucun taux de croissance. Aucun gain de croissance au-delà du consensus n'est compté : 0."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3979,7 +3984,7 @@
     "facon": "non",
     "verdict": null,
     "detail": [
-     "« Ramener le déficit sous 2,5 % de la richesse nationale à la fin du quinquennat, soit près de 150 milliards d'économies » ; moitié dépenses sociales, un quart État et collectivités, un quart croissance ; aucun montant par mesure : non crédité (total sans les mesures qui le composent, même règle pour tous les candidats) ; le candidat ne dit pas si ce total est un cumul ou un niveau annuel ; règle de lecture du 23/11/2026 (18 h 31) : économie sur une année, à la fin du quinquennat, ce que dit aussi la phrase du site, qui relie le total à la cible de déficit ; 150, moins le quart attendu de la croissance (37,5), moins les retraites (13,7) et les postes (14,93) comptés à part, moins l'assurance chômage (5,66) = 78,21 à l'autre bout ; lecture en cumul : 150 / 5 = 30 par an, rien ne reste (variante)"
+     "Le candidat annonce : « Ramener le déficit sous 2,5 % de la richesse nationale à la fin du quinquennat, soit près de 150 milliards d'économies », pour moitié sur les dépenses sociales, un quart sur l'État et les collectivités, un quart par la croissance. Il ne donne aucun montant par mesure : le total n'est pas compté (total sans les mesures qui le composent, même règle pour tous les candidats). Il ne dit pas si ce total est un cumul ou un niveau annuel : nous le lisons comme une économie sur une année, à la fin du quinquennat (règle de lecture du 23/11/2026), ce que dit aussi la phrase du site, qui relie le total à la cible de déficit. Autre hypothèse : 150 Md€, moins le quart attendu de la croissance (37,5), moins les retraites (13,7) et les postes (14,93), qui ont leur propre ligne, moins l'assurance chômage (5,66), soit 78,21 Md€. Lecture en cumul, publiée comme variante : 150 / 5 = 30 Md€ par an, et rien ne reste."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -3998,7 +4003,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Coût de 0,375 (0,414 à l'autre bout), calcul de l'auteur ; mesure confirmée sur le site du 18/11/2026"
+     "Le candidat ne chiffre pas la mesure, confirmée sur son site le 18/11/2026. Coût : 0,375 Md€ (calcul de l'auteur). Autre hypothèse : 0,414 Md€."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -4017,7 +4022,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Deuxième et troisième jours de carence : 0,289 pour les trois versants, 0,112 pour l'État seul (IGF-IGAS, revue de dépenses de juillet 2024) ; « trois jours de carence pour tous, dans le privé comme dans le public » (site du 18/11/2026 ; le privé les a déjà) ; même repère que pour le programme de Retailleau et Mélenchon, choix de l'auteur du 23/11/2026 ; 0,289 (trois versants) et 0,112 (État) vérifiés le 24/11/2026 dans le même tableau 12 de l'annexe IV (passage à trois jours, Direction du budget, données 2022, hors CAS « Pensions »)"
+     "Le candidat annonce « trois jours de carence pour tous, dans le privé comme dans le public » (site du 18/11/2026) ; le privé les a déjà. Il ne chiffre pas la mesure. Deuxième et troisième jours de carence dans la fonction publique : 0,289 Md€ pour les trois versants, 0,112 Md€ pour l'État seul (IGF-IGAS, revue de dépenses de juillet 2024, annexe IV, tableau 12 : passage à trois jours, Direction du budget, données 2022, hors CAS « Pensions » ; montants vérifiés le 24/11/2026). Même repère que pour le programme de Retailleau et Mélenchon (choix de l'auteur du 23/11/2026)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -4036,7 +4041,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Coût de 0,771 (1,212 à l'autre bout), calcul de l'auteur, plancher ; mesure confirmée sur le site du 18/11/2026"
+     "Le candidat ne chiffre pas la mesure, confirmée sur son site le 18/11/2026. Coût : 0,771 Md€ (calcul de l'auteur), un plancher. Autre hypothèse : 1,212 Md€."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -4055,7 +4060,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Remplace le service militaire volontaire de 50 000 jeunes lu le 15/11 ; durée et indemnité non publiées ; choix de l'auteur du 23/11/2026 : chiffrer avec un repère de tiers ; repère d'une mesure voisine : coût de fonctionnement annuel du SNU généralisé à une classe d'âge, 3,5 à 5 Md€ (Cour des comptes, septembre 2024), le chiffre de 2 Md€ du ministère ne couvrant que la première phase ; hypothèse de lecture : format comparable au SNU ; repère pris tel quel, sans règle de proportion (le site parle de 600 000 jeunes, la Cour de 800 000 à 850 000) ; l'audit chiffrait 1,214 pour 50 000 volontaires, sans objet"
+     "Le candidat annonce un service national obligatoire et universel, sans en publier la durée ni l'indemnité. Nous le chiffrons avec le repère d'une mesure voisine (choix de l'auteur du 23/11/2026) : le coût de fonctionnement annuel du SNU généralisé à une classe d'âge, 3,5 à 5 Md€ (Cour des comptes, septembre 2024) ; le chiffre de 2 Md€ du ministère ne couvre que la première phase. Hypothèse de lecture : un format comparable au SNU. Le repère est pris tel quel, sans règle de proportion (le site parle de 600 000 jeunes, la Cour de 800 000 à 850 000). Historique : la mesure remplace le service militaire volontaire de 50 000 jeunes lu le 15/11/2026, alors chiffré à 1,214 Md€."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -4074,7 +4079,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Fonctionnement : 30 000 x 365 x 129,33 € (ministère de la Justice, coût moyen de 2024) = 1,42 ; autre bout : aucun ; construction sans montant ni calendrier : non chiffrée ; même traitement que chez Le Pen, Lisnard et Zemmour ; mesure de la page du 18/11/2026 manquée à la relecture du 23/11/2026 ; le candidat ne dit pas si ce nombre comprend les programmes déjà engagés (programme de 2018 porté à 18 000 places nettes par la loi de 2023, dont 5 531 créées fin octobre 2025, et plan de 3 000 places modulaires de 2025 : S459 à S461) : places lues comme s'y ajoutant, comptées en entier ; recouvrement non établi, non déduit, faute du nombre de places que ces programmes ouvriront d'ici 2032 (non trouvé ; choix de l'auteur du 7 décembre 2026)"
+     "Le candidat annonce 30 000 places, sans montant ni calendrier. Nous comptons leur fonctionnement : 30 000 x 365 x 129,33 € (ministère de la Justice, coût moyen de 2024) = 1,42 Md€. Pas d'autre hypothèse. La construction, sans montant ni calendrier, n'est pas chiffrée. Même traitement que chez Le Pen, Lisnard et Zemmour. Le candidat ne dit pas si ce nombre comprend les programmes déjà engagés (programme de 2018 porté à 18 000 places nettes par la loi de 2023, dont 5 531 créées fin octobre 2025, et plan de 3 000 places modulaires de 2025 : S459 à S461) : les places sont lues comme s'y ajoutant et comptées en entier ; le recouvrement n'est pas établi et n'est pas déduit, faute du nombre de places que ces programmes ouvriront d'ici 2032 (non trouvé ; choix de l'auteur du 7 décembre 2026). Historique : mesure de la page du 18/11/2026, ajoutée après la relecture du 23/11/2026."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -4093,7 +4098,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Peines minimales générales : 4 000 années de détention de plus par an (Infostat Justice n° 118, 2012) x 365 x 129,33 € = 0,189 ; même calcul que pour le programme de Lisnard et Zemmour"
+     "Le candidat ne chiffre pas la mesure. Des peines minimales générales ajoutent 4 000 années de détention par an (Infostat Justice n° 118, 2012) : 4 000 x 365 x 129,33 € = 0,189 Md€. Même calcul que pour le programme de Lisnard et Zemmour."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -4112,7 +4117,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Mesure précise non chiffrée par le candidat (méthode, § 2, règle 5) : chiffrage d'un tiers, Unédic, scénario de mai 2024 (durée ramenée de 18 à 12 mois pour les moins de 53 ans : « près de 6 milliards » de dépenses en moins, document interne connu par la presse), ramené aux moins de 50 ans par l'auteur : part des moins de 50 ans parmi les allocataires de moins de 53 ans sortant de droit en 2023, 84 sur 89 (Unédic, juin 2025, graphique 1) = 5,66 ; autre bout, part pondérée par les mois indemnisés (830 sur 890) = 5,60 ; effet sur l'emploi non compté (méthode, § 2, règle 10)"
+     "Mesure précise, que le candidat ne chiffre pas. Chiffrage d'un tiers : l'Unédic, scénario de mai 2024 (durée ramenée de 18 à 12 mois pour les moins de 53 ans : « près de 6 milliards » de dépenses en moins, document interne connu par la presse). L'auteur le ramène aux moins de 50 ans par leur part parmi les allocataires de moins de 53 ans sortant de droit en 2023, 84 sur 89 (Unédic, juin 2025, graphique 1) : 5,66 Md€. Autre hypothèse, avec la part pondérée par les mois indemnisés (830 sur 890) : 5,60 Md€. L'effet sur l'emploi n'est pas compté (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -4131,7 +4136,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "« Édouard Philippe va-t-il supprimer la réduction de loyer de solidarité (RLS) ? Oui, intégralement » (programme, page « Logement », mise à jour le 20/11/2026, S455), sans montant ; la RLS réduit d'autant les APL à la charge de l'État : 0,9 Md€, cible de la LF 2026 (arrêté du 22/05/2026 ; Seban Avocats, 24/06/2026) ; autre bout 1,3 Md€ (PLF 2026 initial) ; même repère que chez Marine Tondelier (calcul de l'auteur) ; l'extinction vers 2030 figure dans une proposition de loi dont l'adoption n'est pas vérifiée : non retenue ; la contrepartie annoncée, des « objectifs élevés de production à négocier avec les bailleurs », n'a ni montant ni paramètre : non créditée (méthode, § 2, règle 3) ; ligne ajoutée le 7 décembre 2026 (choix de l'auteur du 7 décembre 2026)"
+     "« Édouard Philippe va-t-il supprimer la réduction de loyer de solidarité (RLS) ? Oui, intégralement » (programme, page « Logement », mise à jour le 20/11/2026, S455), sans montant. La RLS réduit d'autant les APL à la charge de l'État : 0,9 Md€, cible de la LF 2026 (arrêté du 22/05/2026 ; Seban Avocats, 24/06/2026). Autre hypothèse : 1,3 Md€ (PLF 2026 initial). Même repère que chez Marine Tondelier (calcul de l'auteur). L'extinction de la RLS vers 2030 figure dans une proposition de loi dont l'adoption n'est pas vérifiée : elle n'est pas retenue. La contrepartie annoncée, des « objectifs élevés de production à négocier avec les bailleurs », n'a ni montant ni paramètre : elle n'est pas comptée (méthode, § 2). Ligne ajoutée le 7 décembre 2026 (choix de l'auteur du 7 décembre 2026)."
     ],
     "phare": false,
     "hors_annonce": false,
