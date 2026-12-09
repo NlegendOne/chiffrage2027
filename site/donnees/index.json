@@ -72,8 +72,8 @@
    "description": "Une ligne par mesure d'un candidat (ligne de la grille). regle : règle de la méthode appliquée ; sens : effet sur le solde public.",
    "lignes": 408,
    "depot": "donnees/mesures.csv",
-   "octets": 410397,
-   "sha256": "f42a035f4872dcf9bf489c08e0c169a1a33d7678d4f70cfca669a7a69142d4f3",
+   "octets": 410609,
+   "sha256": "d91b163b85bfefc5f01b81aba6c8428c6a2943c8ad61e23cfab4691f8b5442a7",
    "adresse": "https://chiffrage2027.fr/donnees/tables/mesures.csv"
   },
   {
@@ -290,10 +290,10 @@
    "fichier": "tables/corrections.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Section « Corrections » du rapport et page /corrections/ (depuis le 07/12/2026 ; avant, dans la table historique). Une ligne par paragraphe, ligne de tableau ou point de liste d'une correction, dans l'ordre (ligne). date : jour de la correction ; rubrique : erreur (erreur, oubli ou texte inexact corrigé, données de contexte mises à jour), annonce (document ou annonce d'un candidat lu, candidatures), methode (règle, repère, choix de calcul, présentation). resume : une phrase « ce qui change pour le lecteur », sur la première ligne de la correction, obligatoire après le 07/12/2026. Table d'ajout : une ligne datée n'est jamais réécrite.",
-   "lignes": 268,
+   "lignes": 269,
    "depot": "donnees/corrections.csv",
-   "octets": 151550,
-   "sha256": "07888bb7dde22a44fa565af15bbb972caad738240545ea99c272efb1db69fd2e",
+   "octets": 152504,
+   "sha256": "c55d62596539d986a4f2bcdbcd3d0f182b773fe139f6ee148abe7d14d700bc1f",
    "adresse": "https://chiffrage2027.fr/donnees/tables/corrections.csv"
   },
   {
@@ -359,8 +359,8 @@
    "format": "JSON",
    "description": "La grille calculée : pour chaque candidat, les deux soldes, les lettres (noms de calcul), les variantes de calcul et le détail ligne par ligne.",
    "depot": "sorties/grille.json",
-   "octets": 442047,
-   "sha256": "269c72524a69295607f613b08d9fd796545f4b1ec2359f591961b7e6e73cf96d",
+   "octets": 442095,
+   "sha256": "c57891c1d922f113e3196cf6b8ab71dd0d8db33ed381056ed5a68d27dae155f3",
    "adresse": "https://chiffrage2027.fr/donnees/grille.json"
   },
   {

@@ -14,6 +14,7 @@ sys.path.insert(0, os.path.join(RACINE, "generation"))
 SORTIE = os.path.join(RACINE, "sorties", "fiche_mesures.json")
 N_PHARES = 5
 INCLUSE = "incluse dans une autre ligne"
+HORS_MESURE = ("neutre", "hors programme")
 SANS_VERDICT = ("non vérifiable", "juridiquement fragile", "à risque")   # la façon de compter le dit déjà
 
 
@@ -87,9 +88,10 @@ def lignes(c, g, facons):
                     "compte_md": None if k["regle"] == INCLUSE else k["retenu"],
                     "compte": INCLUSE if k["regle"] == INCLUSE else R.md(k["retenu"] or 0), "fragile": bool(k["fragile"]),
                     "facon": f["facon_id"], "verdict": (verdict[:1].upper() + verdict[1:]) if verdict else None, "detail": detail,
-                    "phare": False, "hors_annonce": bool(k["annonce_exclue"])})
-    # Les annonces les plus lourdes : montant annoncé le plus grand en valeur absolue, hors lignes exclues du solde annoncé ; à égalité, ordre de la table.
-    cand = [x for x in out if x["annonce_md"] and not x["hors_annonce"]]
+                    "phare": False, "hors_annonce": bool(k["annonce_exclue"]), "hors_mesure": k["regle"] in HORS_MESURE})
+    # Les annonces les plus lourdes : montant annoncé le plus grand en valeur absolue, hors lignes exclues du solde annoncé et hors
+    # lignes qui ne sont pas une mesure du programme (règle « neutre » ou « hors programme ») ; à égalité, ordre de la table.
+    cand = [x for x in out if x["annonce_md"] and not x["hors_annonce"] and not x["hors_mesure"]]
     for x in sorted(cand, key=lambda x: (-abs(x["annonce_md"]), x["rang"]))[:N_PHARES]:
         x["phare"] = True
     # Ordre d'affichage : celui de la table (des textes de détail renvoient à la ligne précédente ou suivante) ; les filtres trient.

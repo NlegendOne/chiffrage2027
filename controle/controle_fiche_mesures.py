@@ -48,7 +48,7 @@ for c in J["candidats"]:
     sf = sum(x["compte_md"] or 0 for x in L)
     v(abs(s - G[cid]["solde_2032"]) < 0.011, "%s : somme des montants comptés %.3f, solde vérifié %s" % (cid, s, G[cid]["solde_2032"]))
     v(abs(sf - G[cid]["solde_avec_fragiles"]) < 0.011, "%s : somme avec les mesures fragiles %.3f, solde %s" % (cid, sf, G[cid]["solde_avec_fragiles"]))
-    cand = sorted((x for x in L if x["annonce_md"] and not x["hors_annonce"]), key=lambda x: (-abs(x["annonce_md"]), x["rang"]))
+    cand = sorted((x for x in L if x["annonce_md"] and not x["hors_annonce"] and not x["hors_mesure"]), key=lambda x: (-abs(x["annonce_md"]), x["rang"]))
     v([x["id"] for x in cand[:5]] == [x["id"] for x in sorted((x for x in L if x["phare"]), key=lambda x: (-abs(x["annonce_md"]), x["rang"]))],
       cid + " : les annonces les plus lourdes ne sont pas les cinq plus grands montants annoncés")
 print("contrôle des mesures une par une : %d vérifications, %d écart(s)" % (n, len(ecarts)))
