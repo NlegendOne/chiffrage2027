@@ -86,6 +86,9 @@ OUVERTURES = {r["candidat_id"]: r["ouverture"] for r in TB.lire("fiches_liste_a_
 _SANS_OBJET = re.compile(r"(?:(?<=^)|(?<=\. ))[^.]*\bsans objet\b[^.]*\.(?: |$)")
 
 
+CANDIDATES = {"polony"}   # accord du titre de rubrique de la fiche de la liste à part
+
+
 def fiche_liste_a_part(fiche, cid, niv):
     """Fiche d'un candidat de la liste à part, pour sa page (choix de l'auteur du 09/12/2026) : les paragraphes de la fiche du rapport,
     rangés en trois rubriques sous une phrase d'ouverture. Ni la phrase « En une phrase » ni le tableau des résultats, sans objet
@@ -101,7 +104,7 @@ def fiche_liste_a_part(fiche, cid, niv):
     assert list(par) == attendus and statut and all(par[k] for k in attendus[1:]), ("fiche de la liste à part de forme inattendue", cid, list(par))
     h = "#" * (niv + 1) + " "
     return "\n\n".join(["**" + OUVERTURES[cid] + "**",
-                         h + "Ce qu'il propose", par["Ce que dit le programme"],
+                         h + ("Ce qu'elle propose" if cid in CANDIDATES else "Ce qu'il propose"), par["Ce que dit le programme"],
                          h + "Pourquoi nous ne pouvons pas chiffrer", par["Ce que nous en tirons (calcul de l'auteur)"],
                          "**Ce qu'il faudrait.** Au moins trois mesures chiffrées ou chiffrables : c'est le seuil à partir duquel un solde est calculé (méthode, § 1).",
                          h + "Ce que nous avons vérifié", par["Ce que disent les repères"], par["À savoir"],

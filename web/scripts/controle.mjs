@@ -364,7 +364,7 @@ if (!existsSync(sortie)) {
       // « En une phrase » ni le tableau des résultats ; il n'y a plus rien à masquer, donc plus rien à rapprocher.
       if (aPart) {
         const fiche = lit('.donnees/fragments/' + f.slug + '.fiche.html')
-        verifier('fiches, rappel masqué', fiche.trim().startsWith('<p><strong>') && !fiche.includes('<table') && !/En une phrase/.test(fiche) && fiche.includes('Ce qu\'il propose') && fiche.includes('Pourquoi nous ne pouvons pas chiffrer') && fiche.includes('Ce que nous avons vérifié'), f.slug + ' : fiche de la liste à part de forme inattendue')
+        verifier('fiches, rappel masqué', fiche.trim().startsWith('<p><strong>') && !fiche.includes('<table') && !/En une phrase/.test(fiche) && /Ce qu'(il|elle) propose/.test(fiche) && fiche.includes('Pourquoi nous ne pouvons pas chiffrer') && fiche.includes('Ce que nous avons vérifié'), f.slug + ' : fiche de la liste à part de forme inattendue')
         continue
       }
       const elements = lit('.donnees/fragments/' + f.slug + '.fiche.html').trim().split(/\n(?=<(?:p|div|ul|ol|h[1-6]|blockquote|hr)\b)/)
