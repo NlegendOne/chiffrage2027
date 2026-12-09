@@ -1037,7 +1037,7 @@ Notre chiffrage, à la valeur la plus favorable au candidat (autre bout entre pa
 
 - 500 € versés par l'État sur un plan d'épargne retraite au premier emploi : coût de 0,38 Md€ (0,41) ; calcul de l'auteur (mesure confirmée sur le site du 18/11/2026).
 - Service national obligatoire et universel : coût de 3,5 Md€ (5,0) ; durée et indemnité non publiées ; repère d'une mesure voisine, le service national universel généralisé à une classe d'âge (Cour des comptes, septembre 2024).
-- Réservistes portés de 45 000 à 250 000 : coût de 0,77 Md€ (1,21) ; calcul de l'auteur, plancher.
+- Réservistes portés de 45 000 à 250 000 : coût de 0,77 Md€ (0,93) ; calcul de l'auteur, plancher (solde seule, au-delà de la cible de 80 000 déjà inscrite dans la loi de programmation militaire).
 - Trois jours de carence dans la fonction publique : économie de 0,29 Md€ (0,11 pour l'État seul) ; même repère que pour Bruno Retailleau et Jean-Luc Mélenchon (revue de dépenses IGF-IGAS, juillet 2024).
 - Suppression intégrale de la réduction de loyer de solidarité (page « Logement », mise à jour le 20/11/2026) : coût de 0,9 Md€ (1,3) ; la RLS réduit d'autant les APL à la charge de l'État ; même repère que pour Marine Tondelier (cible de la loi de finances pour 2026 ; projet initial à l'autre bout). La contrepartie, des objectifs de production à négocier avec les bailleurs, n'est pas chiffrée.
 - « Près de 150 milliards d'économies » : total sans les mesures qui le composent, non crédité ; le résultat obtenu en le créditant est donné au point 6.
@@ -2497,6 +2497,9 @@ Les pages ont été consultées entre le 13 et le 15 novembre 2026, du 23 au 24 
 | S460 | [Avis n° 145, tome VI, sur le projet de loi de finances pour 2026 : administration pénitentiaire (5 531 places nettes créées fin octobre 2025 ; programme modulaire)](https://www.senat.fr/rap/a25-145-6/a25-145-6_mono.html) | Sénat (commission des lois) ; lu le 07/12/2026 | 2025-11 |
 | S461 | [Réponse à la question écrite n° 17137 (Assemblée nationale), 25/08/2026 : état du programme immobilier pénitentiaire et plan de 3 000 places modulaires](https://questions.assemblee-nationale.fr/q17/17-17137QE.htm) | Ministère de la Justice ; lu le 07/12/2026 | 2026-08-25 |
 | S462 | [Meeting de lancement du 6 décembre 2026 à Paris (vidéo ; extraits de la transcription automatique archivés)](https://www.youtube.com/watch?v=wTTQFMhW0vI) | Raphaël Glucksmann, chaîne YouTube du candidat ; lu le 08/12/2026 | 2026-12-06 |
+| S463 | [Communiqué du Céreq Bref n° 422, enquête 2020 auprès de la Génération 2017 : 750 000 jeunes sortent chaque année de formation initiale](https://www.cereq.fr/sites/default/files/2022-05/CP%20Bref%20422%20FINAL_0.pdf) | Céreq ; lu le 10/12/2026 | 2022-05-10 |
+| S464 | [Avis n° 141 (2025-2026) sur le projet de loi de finances pour 2026, tome VII, programme 212 : réserve opérationnelle (p. 14 à 16 : masse salariale de 194,7 M€ en 2024 et de 220,5 M€ en 2025, 48 595 réservistes au 31/10/2025, 1 557 178 jours d'activité en 2024, cible de 80 000 en 2030)](https://www.senat.fr/rap/a25-141-7/a25-141-71.pdf) | Sénat, commission des affaires étrangères, de la défense et des forces armées ; lu le 10/12/2026 | 2025-11-24 |
+| S465 | [Insee Focus n° 339, Les naissances en 2023 : naissances vivantes par an depuis 1901 (828 404 en 2008, France hors Mayotte)](https://www.insee.fr/fr/statistiques/8282356) | Insee ; lu le 10/12/2026 | 2024-11-14 |
 
 ### Documents cités sans identifiant
 

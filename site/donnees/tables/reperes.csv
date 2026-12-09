@@ -63,7 +63,7 @@ r.retraites_recul_age,retraites_recul_age,65 ans et 45 annuités,10.0,13.7,Md€
 r.epargne_retraite_versement_etat,epargne_retraite_versement_etat,500 € au premier emploi,0.375,0.414,Md€,,,,,calcul de l'auteur,,,,,,,
 r.carence_fonction_publique_trois_jours.1,carence_fonction_publique_trois_jours,3 jours,0.112,0.289,Md€,,,,,calcul de l'auteur,,,,,,,
 r.carence_fonction_publique_trois_jours.2,carence_fonction_publique_trois_jours,3 jours et autorisations d'absence,0.144,0.356,Md€,,,,,,"revue de dépenses (IGF-IGAS), lue sur le document",2024,,,,,
-r.reservistes,reservistes,Réservistes portés de 45 000 à 250 000,0.771,1.212,Md€,,,,,calcul de l'auteur,,,,,,,
+r.reservistes,reservistes,Réservistes portés de 45 000 à 250 000,0.771,0.93,Md€,,,,,calcul de l'auteur,,,,,,,
 r.service_national_civique,service_national_civique,Service national obligatoire et universel (600 000 jeunes par an) ; dix mois ; un mois,3.5,5.0,Md€,,,,,calcul de l'auteur,,,,,,,
 r.prisons_places,prisons_places,"coût moyen d'une journée de détention x 365 (methode.md, § 2, règle 13)",,,€ par place et par an,cout_journee_detention,365,,,calcul de l'auteur,,,,,,,
 r.peines_planchers,peines_planchers,Peines plancher pour les crimes et délits ; Rétablir les peines planchers pour les récidivistes ; Rétablissement des peines planchers,0.189,0.189,Md€,,,,,calcul de l'auteur,,,,,,,

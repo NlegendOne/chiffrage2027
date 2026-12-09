@@ -412,6 +412,25 @@
 },
 {
 "section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Dans la fiche d'Édouard Philippe, trois calculs sont écrits avec leur",
+"nombres": [
+"1,212",
+"0,930"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Trois calculs de la fiche d'Édouard Philippe écrits en entier, un chiffre sans",
+"nombres": [
+"500",
+"0,375",
+"0,771",
+"1,212",
+"0,930"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
 "debut": "*En bref : La bibliographie était incomplète : 37 sources y sont ajoutées. Aucun",
 "nombres": []
 },

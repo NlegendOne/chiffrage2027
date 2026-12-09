@@ -3832,7 +3832,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "La ligne n'entre pas dans « Chiffres fiables ? » : les repères ne portent que sur l'âge, pas sur les 45 annuités. Nous comptons 13,7 Md€, effet propre du passage de 64 à 65 ans en 2032. Autre hypothèse : 10 Md€ (Institut Montaigne, 2022 : 7 Md€ au lieu de 17 si l'âge s'arrête à 64 ans). Les 30 Md€ annoncés ne sont pas comptés en entier : la montée en charge « en moins de dix ans » n'est pas chiffrée par le candidat."
+     "La ligne n'entre pas dans « Chiffres fiables ? » : les repères ne portent que sur l'âge, pas sur les 45 annuités. Nous comptons 13,7 Md€, effet propre du passage de 64 à 65 ans en 2032 : 20,7 Md€ pour le report de 62 à 65 ans, moins environ 7 Md€ déjà acquis à 64 ans, soit 20,7 - 7 = 13,7 (Institut Montaigne, 2022). Autre hypothèse : 17 - 7 = 10 Md€ (même source : « autour de 7 Md€ au lieu des 17 espérés » si l'âge s'arrête à 64 ans). Les 30 Md€ annoncés ne sont pas comptés en entier : la montée en charge « en moins de dix ans » n'est pas chiffrée par le candidat."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -4003,7 +4003,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat ne chiffre pas la mesure, confirmée sur son site le 18/11/2026. Coût : 0,375 Md€ (calcul de l'auteur). Autre hypothèse : 0,414 Md€."
+     "Le candidat ne chiffre pas la mesure, confirmée sur son site le 18/11/2026. Nous comptons 0,375 Md€ (calcul de l'auteur) : 750 000 jeunes sortent chaque année de formation initiale (Céreq, Génération 2017, S463), et 750 000 x 500 € = 0,375 Md€. Autre hypothèse, une génération entière : 828 404 naissances en 2008 (Insee, S465) x 500 € = 0,414 Md€. Nombre de premiers emplois par an : non trouvé ; les sortants de formation initiale en sont l'approximation."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -4041,7 +4041,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat ne chiffre pas la mesure, confirmée sur son site le 18/11/2026. Coût : 0,771 Md€ (calcul de l'auteur), un plancher. Autre hypothèse : 1,212 Md€."
+     "Le candidat ne chiffre pas la mesure, confirmée sur son site le 18/11/2026. Nous comptons 0,771 Md€ (calcul de l'auteur). La loi de programmation militaire prévoit déjà 80 000 réservistes en 2030 : la mesure en ajoute 250 000 - 80 000 = 170 000. Coût de la solde en 2025 : 220,5 M€ pour 48 595 réservistes, soit 4 537,50 € chacun (Sénat, avis sur le PLF 2026, S464). 170 000 x 4 537,50 € = 0,771 Md€. C'est un plancher : seule la solde est comptée ; équipement, formation et encadrement : non trouvés. Autre hypothèse, comptée depuis les 45 000 réservistes que cite le candidat : 205 000 x 4 537,50 € = 0,930 Md€. Historique : jusqu'au 09/12/2026, l'autre hypothèse affichée était de 1,212 Md€, chiffre dont le calcul n'a pas été retrouvé."
     ],
     "phare": false,
     "hors_annonce": false,

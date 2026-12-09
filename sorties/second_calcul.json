@@ -1784,7 +1784,7 @@
     "P-reserve": {
      "retenu": -0.771,
      "favorable": -0.771,
-     "defavorable": -1.212,
+     "defavorable": -0.93,
      "ecart_min": null,
      "ecart_max": null
     },
@@ -1895,9 +1895,9 @@
     },
     {
      "variante": "chiffrages de l'auteur à l'autre bout",
-     "solde": -29.16,
+     "solde": -28.88,
      "lettre": "D",
-     "solde_avec_fragiles": -29.16,
+     "solde_avec_fragiles": -28.88,
      "lettre_avec_fragiles": "D"
     },
     {

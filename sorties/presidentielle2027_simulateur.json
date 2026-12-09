@@ -4524,7 +4524,7 @@
           "repere": "Les repères ne portent que sur l'âge : 20,7 Md€ à l'horizon 2032 pour le report de 62 à 65 ans, dont environ 7 Md€ déjà acquis à 64 ans (Institut Montaigne, 2022 : « autour de 7 Md€ au lieu des 17 espérés » si l'âge s'arrête à 64 ans) ; 32 Md€ par an en 2035 (chiffrages du gouvernement présentés aux partenaires sociaux en 2023, Public Sénat). 64 ans étant déjà la loi (réforme de 2023, suspendue jusqu'en janvier 2028), l'effet propre du passage à 65 ans est de 10 à 13,7 Md€ en 2032. Effet des 45 annuités : non trouvé. Nous retenons 13,7 Md€ pour 2032 ; autre hypothèse : 10 Md€.",
           "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne) ; chiffrage d'un promoteur (gouvernement, partenaires sociaux)",
           "annee_comparaison": "2022 et 2023",
-          "traitement_solde_2032": "La ligne n'entre pas dans « Chiffres fiables ? » : les repères ne portent que sur l'âge, pas sur les 45 annuités. Nous comptons 13,7 Md€, effet propre du passage de 64 à 65 ans en 2032. Autre hypothèse : 10 Md€ (Institut Montaigne, 2022 : 7 Md€ au lieu de 17 si l'âge s'arrête à 64 ans). Les 30 Md€ annoncés ne sont pas comptés en entier : la montée en charge « en moins de dix ans » n'est pas chiffrée par le candidat.",
+          "traitement_solde_2032": "La ligne n'entre pas dans « Chiffres fiables ? » : les repères ne portent que sur l'âge, pas sur les 45 annuités. Nous comptons 13,7 Md€, effet propre du passage de 64 à 65 ans en 2032 : 20,7 Md€ pour le report de 62 à 65 ans, moins environ 7 Md€ déjà acquis à 64 ans, soit 20,7 - 7 = 13,7 (Institut Montaigne, 2022). Autre hypothèse : 17 - 7 = 10 Md€ (même source : « autour de 7 Md€ au lieu des 17 espérés » si l'âge s'arrête à 64 ans). Les 30 Md€ annoncés ne sont pas comptés en entier : la montée en charge « en moins de dix ans » n'est pas chiffrée par le candidat.",
           "fragile": false,
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": 10.0,
@@ -12809,6 +12809,27 @@
       "auteur": "Raphaël Glucksmann, chaîne YouTube du candidat",
       "date": "2026-12-06",
       "url": "https://www.youtube.com/watch?v=wTTQFMhW0vI"
+    },
+    {
+      "id": "S463",
+      "titre": "Communiqué du Céreq Bref n° 422, enquête 2020 auprès de la Génération 2017 : 750 000 jeunes sortent chaque année de formation initiale",
+      "auteur": "Céreq",
+      "date": "2022-05-10",
+      "url": "https://www.cereq.fr/sites/default/files/2022-05/CP%20Bref%20422%20FINAL_0.pdf"
+    },
+    {
+      "id": "S464",
+      "titre": "Avis n° 141 (2025-2026) sur le projet de loi de finances pour 2026, tome VII, programme 212 : réserve opérationnelle (p. 14 à 16 : masse salariale de 194,7 M€ en 2024 et de 220,5 M€ en 2025, 48 595 réservistes au 31/10/2025, 1 557 178 jours d'activité en 2024, cible de 80 000 en 2030)",
+      "auteur": "Sénat, commission des affaires étrangères, de la défense et des forces armées",
+      "date": "2025-11-24",
+      "url": "https://www.senat.fr/rap/a25-141-7/a25-141-71.pdf"
+    },
+    {
+      "id": "S465",
+      "titre": "Insee Focus n° 339, Les naissances en 2023 : naissances vivantes par an depuis 1901 (828 404 en 2008, France hors Mayotte)",
+      "auteur": "Insee",
+      "date": "2024-11-14",
+      "url": "https://www.insee.fr/fr/statistiques/8282356"
     }
   ]
 }

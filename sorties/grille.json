@@ -4264,7 +4264,7 @@
      "traitement": "coût de 0,771 (1,212 à l'autre bout), calcul de l'auteur de l'audit, plancher ; mesure confirmée sur le site du 18/11/2026 ; R15 (audit des mesures non chiffrées, versé le 23/11/2026)",
      "retenu": -0.771,
      "favorable": -0.771,
-     "defavorable": -1.212,
+     "defavorable": -0.93,
      "milieu": -0.771,
      "fragile": false,
      "annonce_2032": 0.0,
@@ -4420,9 +4420,9 @@
     },
     {
      "variante": "chiffrages de l'auteur à l'autre bout",
-     "solde": -29.16,
+     "solde": -28.88,
      "lettre": "D",
-     "solde_avec_fragiles": -29.16,
+     "solde_avec_fragiles": -28.88,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
