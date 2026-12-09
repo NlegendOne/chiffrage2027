@@ -1,0 +1,49 @@
+# Supprime une branche dès qu'un push sur main vient de la fusionner.
+# La production fusionne par un push sur main, sans demande de fusion : le réglage GitHub
+# « supprimer la branche après fusion » ne joue donc pas. Ce fichier le remplace.
+# Seule permission : écrire dans le dépôt (supprimer une branche). main n'est jamais touché.
+name: Supprimer les branches fusionnées
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      a_blanc:
+        description: "Lister sans supprimer (toute branche dont le dernier commit est dans main)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+jobs:
+  supprimer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Supprimer les branches que main contient
+        env:
+          EVENEMENT: ${{ github.event_name }}
+          AVANT: ${{ github.event.before }}
+          APRES: ${{ github.sha }}
+          A_BLANC: ${{ inputs.a_blanc }}
+        run: |
+          git fetch --quiet --prune origin '+refs/heads/*:refs/remotes/origin/*'
+          git for-each-ref --format='%(refname:strip=3) %(objectname)' refs/remotes/origin | while read -r branche commit; do
+            case "$branche" in main|HEAD) continue ;; esac
+            # La branche part seulement si son dernier commit est dans main.
+            git merge-base --is-ancestor "$commit" "$APRES" || { echo "gardée (non fusionnée) : $branche"; continue; }
+            if [ "$EVENEMENT" = push ]; then
+              # ... et s'il n'y était pas avant ce push : une branche tout juste créée depuis main reste.
+              if git cat-file -e "$AVANT^{commit}" 2>/dev/null && git merge-base --is-ancestor "$commit" "$AVANT"; then
+                echo "gardée (déjà dans main avant ce push) : $branche"; continue
+              fi
+            elif [ "$A_BLANC" != "false" ]; then
+              echo "serait supprimée : $branche"; continue
+            fi
+            echo "supprimée : $branche"
+            git push --quiet origin --delete "$branche"
+          done
