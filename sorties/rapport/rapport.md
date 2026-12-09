@@ -3900,6 +3900,12 @@ Les soldes de David Lisnard (-210,0 puis -210,1) et de Jean-Luc Mélenchon (-169
 
 **Page d'un candidat : libellés des façons de compter, premiers textes de détail récrits (9 décembre 2026).** Dans la liste « Les mesures, une par une », « Coût compté en entier » devient « Coût compté » et « Créditée telle qu'annoncée » devient « Économie ou recette comptée » : les anciens libellés étaient faux quand le montant compté diffère du montant annoncé. Une huitième façon de compter, « Remplacée par une annonce plus récente », reçoit les annonces que le candidat a lui-même remplacées. Les textes de détail des lignes de Raphaël Glucksmann et d'Édouard Philippe sont récrits en phrases, à l'annexe A du rapport comme sur leurs pages : ce que dit le candidat, le repère et sa source, ce qui est compté et pourquoi, l'autre hypothèse (à la place de « l'autre bout »), puis l'historique de la ligne. Aucun fait ni aucun nombre n'est ajouté ou retiré. Les autres fiches suivront. Choix de l'auteur du 9 décembre 2026. Aucun montant compté, aucun repère, aucun verdict ne change.
 
+<!--c:C-2026-12-09-08-->
+
+*En bref : Sur la page d'un candidat de la liste à part, la fiche dit d'abord pourquoi rien n'est chiffré, puis ce qu'il propose et ce qui a été vérifié.*
+
+**Page d'un candidat de la liste à part : la fiche en trois rubriques (9 décembre 2026).** Sur la page d'un candidat de la liste à part, la fiche s'ouvre sur une phrase qui dit pourquoi rien n'est chiffré, puis range les paragraphes de la fiche du rapport en « Ce qu'il propose », « Pourquoi nous ne pouvons pas chiffrer », « Ce que nous avons vérifié » et « Ce que nous avons lu ». La phrase « Ce qu'il faudrait » rappelle le seuil de la méthode : au moins trois mesures chiffrées ou chiffrables. Le tableau des résultats, sans objet pour ces candidats, et les phrases qui ne disaient que « sans objet » ne sont plus recopiés. Le rapport garde sa fiche. Choix de l'auteur du 9 décembre 2026. Aucun chiffre ne change.
+
 #### 8 décembre 2026
 
 <!--c:C-2026-12-08-02-->
