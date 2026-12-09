@@ -56,7 +56,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Il n'existe aucun repère de la même mesure dans la grille. Elle est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -189,7 +189,7 @@
     "facon": "confrontee",
     "verdict": "Sous-estimé",
     "detail": [
-     "Même mesure du même parti (transmissions de TPE, de PME et d'ETI exonérées contre dix ans de détention) : 5,3 Md€ par an (Institut Montaigne, législatives 2024, S363), mesure que l'institut relie à son chiffrage de 2022 d'une exonération voisine : 5,3 Md€, de 2,6 à 7,9 (S240). Le dossier compte 1,75 Md€. Origine : chiffrage d'un tiers (Institut Montaigne), 2022 et 2024.",
+     "Même mesure du même parti (transmissions de TPE, de PME et d'ETI exonérées contre dix ans de détention) : 5,3 Md€ par an (Institut Montaigne, législatives 2024, S363), mesure que l'institut relie à son chiffrage de 2022 d'une exonération voisine : 5,3 Md€, de 2,6 à 7,9 (S240). Le dossier annonce 1,75 Md€. Origine : chiffrage d'un tiers (Institut Montaigne), 2022 et 2024.",
      "Dans le solde de 2032 : Le dossier annonce un coût de 1,75 Md€. Nous comptons 2,6 Md€, avec le plus petit écart de nos fourchettes (0,85 Md€) : notre incertitude profite à la candidate. Autre hypothèse : 7,9 Md€. L'Institut Montaigne a chiffré en 2024 la même mesure du même parti (transmissions de TPE, de PME et d'ETI exonérées contre dix ans de détention) à 5,3 Md€ par an, en la reliant à son chiffrage de 2022 d'une exonération voisine (5,3 Md€ ; de 2,6 à 7,9 Md€). Ligne confrontée depuis le 07/12/2026."
     ],
     "phare": false,
@@ -209,7 +209,7 @@
     "facon": "confrontee",
     "verdict": "Sous-estimé",
     "detail": [
-     "Produit de la CFE : 8 381 M€ en 2025, après 8 031 M€ en 2024 (DGCL, note d'analyse du REI 2025, mai 2026). Le dossier compte 8,1 Md€ : il manque 0,281 Md€, soit 3,5 % du montant, au-dessus du seuil de 3 %. Origine : donnée officielle (DGCL, note d'analyse du REI 2025), 2025.",
+     "Produit de la CFE : 8 381 M€ en 2025, après 8 031 M€ en 2024 (DGCL, note d'analyse du REI 2025, mai 2026). Le dossier annonce 8,1 Md€ : il manque 0,281 Md€, soit 3,5 % du montant, au-dessus du seuil de 3 %. Origine : donnée officielle (DGCL, note d'analyse du REI 2025), 2025.",
      "Dans le solde de 2032 : Le dossier annonce un coût de 8,1 Md€. Nous comptons 8,381 Md€, le produit de la CFE en 2025 (DGCL, note d'analyse du REI 2025, mai 2026). L'écart, 0,281 Md€, fait 3,5 % du montant annoncé, au-dessus du seuil de 3 % : le coût est sous-estimé. Le produit était de 8,031 Md€ en 2024 ; la hausse vient des bases. Ligne confrontée depuis le 07/12/2026."
     ],
     "phare": false,
@@ -250,7 +250,7 @@
     "verdict": "Sous-estimé possible",
     "detail": [
      "Rendement de la C3S prévu : 5 364 M€ pour 2026 et 5 466 M€ pour 2027 (PLFSS 2027, annexe 3, tableau des impositions affectées). Le coût annoncé (5,3 Md€) est inférieur de 0,064 Md€ au bas de cette fourchette, soit 1,2 % du montant : sous le seuil de 3 %, l'écart est tenu pour nul et le coût annoncé est compté. Dans l'autre hypothèse, l'écart est de 0,166 Md€. Même repère que pour la fiche Retailleau. Origine : donnée officielle (PLFSS 2027, annexe 3), 2026 et 2027.",
-     "Dans le solde de 2032 : Même repère que pour Bruno Retailleau : de 5,364 à 5,466 Md€ (rendement prévu pour 2026 et pour 2027, PLFSS 2027, annexe 3). Le coût annoncé est inférieur de 0,064 à 0,166 Md€. L'écart au bas de la fourchette est inférieur à 3 % du montant : il est tenu pour nul, et nous comptons le chiffre de la candidate (méthode, § 3, seuil du 05/12/2026). Correction du 05/12/2026."
+     "Dans le solde de 2032 : Même repère que pour Bruno Retailleau : de 5,364 à 5,466 Md€ (rendement prévu pour 2026 et pour 2027, PLFSS 2027, annexe 3). Le coût annoncé est inférieur de 0,064 à 0,166 Md€. L'écart au bas de la fourchette est inférieur à 3 % du montant : il est tenu pour nul, et nous comptons le chiffre de la candidate (méthode, § 3, seuil du 05/12/2026). Historique : ligne corrigée le 05/12/2026."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -289,7 +289,7 @@
     "verdict": "Surestimé",
     "detail": [
      "Le dossier attend 4,59 Md€ d'impôt sur les sociétés en retour de la baisse des impôts de production. Même test que pour la fiche Retailleau, dont le livret compte un retour de 25 % de la baisse : écart de 0,32 à 1,24 Md€. Ce retour n'est pas crédité au solde (méthode § 2, règle 11). Origine : calcul de l'auteur (même test que pour le livret Retailleau), 2026.",
-     "Dans le solde de 2032 : Le dossier annonce 4,59 Md€ de recettes d'impôt sur les sociétés, attendues de la baisse des impôts de production. Rien n'est compté : un effet attendu sur l'assiette d'un autre impôt ne se compte pas (méthode, § 2). La ligne est confrontée comme le retour du même type compté par le livret de Bruno Retailleau (25 % de la baisse d'impôt) : écart de 0,32 à 1,24 Md€."
+     "Dans le solde de 2032 : Le dossier annonce 4,59 Md€ de recettes d'impôt sur les sociétés, attendues de la baisse des impôts de production. Rien n'est compté : un effet attendu sur l'assiette d'un autre impôt ne se compte pas (méthode, § 2). À titre de vérification, le montant est comparé au retour du même type compté par le livret de Bruno Retailleau (25 % de la baisse d'impôt) : écart de 0,32 à 1,24 Md€."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -365,7 +365,7 @@
     "facon": "non",
     "verdict": "Surestimé",
     "detail": [
-     "Le dossier attend 18 Md€ du prélèvement de la TVA à la source. Fraude totale à la TVA : « de l'ordre de 15 milliards d'euros » (Cour des comptes, rapport de décembre 2019) ; 6 à 10 Md€ de TVA non perçue du fait d'erreurs ou d'omissions déclaratives, volontaires ou non, présentés comme un minimum (DGFiP Analyses n° 7, 03/09/2024). Ce sont des mesures de toute la fraude, pas du gain de la mesure : l'IGF (2019) juge les gains du paiement scindé « très incertains ». La ligne n'est pas créditée au solde (décision du 23/11/2026). Origine : données officielles (Cour des comptes ; DGFiP), 2019 et 2024.",
+     "Le dossier attend 18 Md€ du prélèvement de la TVA à la source. Fraude totale à la TVA : « de l'ordre de 15 milliards d'euros » (Cour des comptes, rapport de décembre 2019) ; 6 à 10 Md€ de TVA non perçue du fait d'erreurs ou d'omissions déclaratives, volontaires ou non, présentés comme un minimum (DGFiP Analyses n° 7, 03/09/2024). Ce sont des mesures de toute la fraude, pas du gain de la mesure : l'IGF (2019) juge les gains du paiement scindé « très incertains ». La ligne n'est pas créditée au solde (choix de l'auteur du 23/11/2026). Origine : données officielles (Cour des comptes ; DGFiP), 2019 et 2024.",
      "Dans le solde de 2032 : Le dossier annonce 18 Md€ en 2031. Rien n'est compté : l'Inspection générale des finances jugeait en 2019 le paiement scindé de la TVA « disproportionné » et ses recettes « très incertaines ». C'est un doute sur le mécanisme, pas un obstacle juridique : la ligne n'est ni comptée ni classée fragile. Les 18 Md€ dépassent la fraude totale à la TVA mesurée par les sources publiques : « de l'ordre de 15 milliards d'euros » (Cour des comptes, 2019), 6 à 10 Md€ au minimum (DGFiP, 2024). Autre hypothèse : 15 Md€, comme si toute la fraude disparaissait."
     ],
     "phare": true,
@@ -423,7 +423,7 @@
     "facon": "fragile",
     "verdict": "Surestimé",
     "detail": [
-     "Même mesure chiffrée par l'Institut Montaigne (législatives 2024, S358) : 2,6 Md€ par an, entre 0,6 et 3,0. Le dossier compte 12,2 Md€. Jusqu'au 4 décembre 2026, le repère était celui de mesures voisines (cinq ans de séjour, 1,6 à 2,7 Md€ ; retrait de toutes les aides aux étrangers extra-européens, 6,7 Md€). Mesure juridiquement fragile, hors solde. Origine : chiffrage d'un tiers (Institut Montaigne), 2024.",
+     "Même mesure chiffrée par l'Institut Montaigne (législatives 2024, S358) : 2,6 Md€ par an, entre 0,6 et 3,0. Le dossier annonce 12,2 Md€. Jusqu'au 4 décembre 2026, le repère était celui de mesures voisines (cinq ans de séjour, 1,6 à 2,7 Md€ ; retrait de toutes les aides aux étrangers extra-européens, 6,7 Md€). Mesure juridiquement fragile, hors du solde principal, comptée avec les mesures fragiles. Origine : chiffrage d'un tiers (Institut Montaigne), 2024.",
      "Dans le solde de 2032 : Condition de cinq ans (ici d'emploi) avant les prestations de solidarité : la mesure est juridiquement fragile pour tous les candidats (méthode, § 1), et confrontée. L'Institut Montaigne a chiffré la même mesure (législatives 2024) : 2,6 Md€ (de 0,6 à 3,0 Md€). Nous retenons 3,0 Md€, la valeur sourcée la plus favorable à la candidate, comptée seulement avec les mesures fragiles. Autre hypothèse : 0,6 Md€. Historique : jusqu'au 04/12/2026, le repère était celui de mesures voisines (1,6 à 6,7 Md€) ; correction du 05/12/2026."
     ],
     "phare": true,
@@ -443,7 +443,7 @@
     "facon": "confrontee",
     "verdict": "Surestimé",
     "detail": [
-     "Même mesure (AME remplacée par une aide d'urgence) : 0,7 Md€, estimation haute 1,1 Md€ (Institut Montaigne, 2024, S110 et S360). Le dossier compte 1,3 Md€. Origine : chiffrage d'un tiers (Institut Montaigne), 2024.",
+     "Même mesure (AME remplacée par une aide d'urgence) : 0,7 Md€, estimation haute 1,1 Md€ (Institut Montaigne, 2024, S110 et S360). Le dossier annonce 1,3 Md€. Origine : chiffrage d'un tiers (Institut Montaigne), 2024.",
      "Dans le solde de 2032 : Le dossier annonce 1,3 Md€. Nous comptons 1,1 Md€, l'estimation haute de l'Institut Montaigne (2024), valeur sourcée la plus favorable à la candidate. Autre hypothèse : 0,7 Md€, son estimation centrale. Même mesure et même repère que pour les autres candidats qui remplacent l'aide médicale d'État par une aide d'urgence (Institut Montaigne, 2024)."
     ],
     "phare": false,
@@ -482,7 +482,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Il n'existe aucun repère de la même mesure dans la grille. Elle est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -501,7 +501,7 @@
     "facon": "fragile",
     "verdict": "Surestimé de 2,0 à 3,3 Md€",
     "detail": [
-     "Même mesure chiffrée par l'Institut Montaigne (législatives 2024, S359) : 3,8 Md€ par an, entre 2,6 et 3,9 ; le haut reprend l'hypothèse du RN de 2022. Le dossier compte 5,9 Md€. Jusqu'au 6 décembre 2026, ce chiffrage était cité sans que la ligne soit confrontée. Mesure juridiquement fragile, hors solde. Origine : chiffrage d'un tiers (Institut Montaigne), 2024.",
+     "Même mesure chiffrée par l'Institut Montaigne (législatives 2024, S359) : 3,8 Md€ par an, entre 2,6 et 3,9 ; le haut reprend l'hypothèse du RN de 2022. Le dossier annonce 5,9 Md€. Jusqu'au 6 décembre 2026, ce chiffrage était cité sans que la ligne soit confrontée. Mesure juridiquement fragile, hors du solde principal, comptée avec les mesures fragiles. Origine : chiffrage d'un tiers (Institut Montaigne), 2024.",
      "Dans le solde de 2032 : Prestations réservées selon la nationalité : l'obstacle constitutionnel est documenté, comme pour le programme d'Éric Zemmour. La mesure est juridiquement fragile et confrontée (méthode, § 1). L'Institut Montaigne a chiffré la même mesure (législatives 2024, S359) : 3,8 Md€ (de 2,6 à 3,9 Md€). Nous retenons 3,9 Md€, la valeur sourcée la plus favorable à la candidate, comptée seulement avec les mesures fragiles. Autre hypothèse : 2,6 Md€. Ligne confrontée depuis le 07/12/2026 (jusque-là, le chiffrage était cité pour mémoire)."
     ],
     "phare": false,
@@ -521,7 +521,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Il n'existe aucun repère de la même mesure dans la grille. Elle est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -578,7 +578,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Il n'existe aucun repère de la même mesure dans la grille. Elle est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -597,7 +597,7 @@
     "facon": "fragile",
     "verdict": null,
     "detail": [
-     "Le dossier annonce 1,92 Md€, comptés seulement avec les mesures fragiles. Base de la fragilité : l'article 63 du traité sur le fonctionnement de l'Union européenne interdit les restrictions aux mouvements de capitaux et aux paiements vers les pays tiers. C'est un principe général : aucune décision ni analyse portant sur cette taxe n'a été trouvée (recherche du 23/11/2026). Il n'existe aucun repère de la même mesure."
+     "Le dossier annonce 1,92 Md€, comptés seulement avec les mesures fragiles. Base de la fragilité : l'article 63 du traité sur le fonctionnement de l'Union européenne interdit les restrictions aux mouvements de capitaux et aux paiements vers les pays tiers. L'obstacle documenté est ce principe général du traité : aucune décision ni analyse portant sur cette taxe n'a été trouvée (recherche du 23/11/2026). Il n'existe aucun repère de la même mesure."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -616,7 +616,7 @@
     "facon": "confrontee",
     "verdict": "Cohérent",
     "detail": [
-     "Rendement de la hausse de 1,4 point votée en LFSS 2026 (contribution financière pour l'autonomie, sur l'épargne financière seulement) : 1,5 Md€ estimé au vote (Assemblée nationale, séance du 04/12/2025), 1,2 Md€ estimé en 2026 (Sénat, commission des finances). Le dossier compte un coût de 1,5 Md€ pour y revenir. Origine : donnée officielle (Assemblée nationale ; Sénat), 2025 et 2026.",
+     "Rendement de la hausse de 1,4 point votée en LFSS 2026 (contribution financière pour l'autonomie, sur l'épargne financière seulement) : 1,5 Md€ estimé au vote (Assemblée nationale, séance du 04/12/2025), 1,2 Md€ estimé en 2026 (Sénat, commission des finances). Le dossier annonce un coût de 1,5 Md€ pour y revenir. Origine : donnée officielle (Assemblée nationale ; Sénat), 2025 et 2026.",
      "Dans le solde de 2032 : Le dossier annonce un coût de 1,5 Md€, compté en entier. La hausse sur laquelle la candidate revient (contribution financière pour l'autonomie, 1,4 point sur l'épargne financière, LFSS 2026) a un rendement estimé à 1,5 Md€ au vote (Assemblée nationale, 04/12/2025) et à 1,2 Md€ en 2026 (Sénat) : le coût annoncé est dans cette fourchette. Ligne confrontée depuis le 07/12/2026."
     ],
     "phare": false,
@@ -750,7 +750,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Il n'existe aucun repère de la même mesure dans la grille. Elle est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -788,7 +788,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Il n'existe aucun repère de la même mesure dans la grille. Elle est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -807,7 +807,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Il n'existe aucun repère de la même mesure dans la grille. Elle est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -846,7 +846,7 @@
     "verdict": "Surestimé",
     "detail": [
      "L'impôt sur la fortune financière taxe une assiette plus étroite que l'ISF. Le repère de l'ISF rétabli (4,5 Md€, Institut Avant-garde, 2026, même repère que pour les fiches Tondelier et Villepin) est donc une borne haute ; le dossier compte 5,0 Md€. Écart de 0,5 à 3,0 Md€. Origine : chiffrage d'un tiers (Institut Avant-garde), pris comme borne haute, 2026.",
-     "Dans le solde de 2032 : L'IFF taxe une assiette plus étroite que l'ISF : le repère de l'ISF rétabli (4,5 Md€, le même que pour Marine Tondelier et Dominique de Villepin) est une borne haute."
+     "Dans le solde de 2032 : L'IFF taxe une assiette plus étroite que l'ISF : le repère de l'ISF rétabli (4,5 Md€, le même que pour Marine Tondelier et Dominique de Villepin) est une borne haute. Nous comptons cette borne, 4,5 Md€ : notre incertitude profite à la candidate."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -865,7 +865,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Il n'existe aucun repère de la même mesure dans la grille. Elle est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -903,7 +903,7 @@
     "facon": "nul",
     "verdict": null,
     "detail": [
-     "Le tableau du RN donne 0,75 Md€ en 2027, puis rien ensuite."
+     "Le tableau du RN donne 0,75 Md€ en 2027, puis rien ensuite : rien n'est annoncé ni compté pour 2032."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -960,7 +960,7 @@
     "facon": "fragile",
     "verdict": "Sous-estimé possible",
     "detail": [
-     "TVA à 5,5 % sur toutes les énergies : 12 à 17 Md€ (Terra Nova, note de novembre 2026) ; 16,8 Md€ (Bercy, 14/06/2024, d'après Public Sénat). Le dossier compte 12,2 Md€, au bas du repère. Le taux réduit sur les carburants et le fioul est contraire à la directive 2006/112/CE : mesure juridiquement fragile, hors solde. Origine : chiffrage d'un tiers (Terra Nova) ; chiffre du gouvernement, 2026.",
+     "TVA à 5,5 % sur toutes les énergies : 12 à 17 Md€ (Terra Nova, note de novembre 2026) ; 16,8 Md€ (Bercy, 14/06/2024, d'après Public Sénat). Le dossier annonce 12,2 Md€, au bas du repère. Le taux réduit sur les carburants et le fioul est contraire à la directive 2006/112/CE : mesure juridiquement fragile, hors solde. Origine : chiffrage d'un tiers (Terra Nova) ; chiffre du gouvernement, 2026.",
      "Dans le solde de 2032 : Le dossier annonce un coût de 12,2 Md€. Le taux réduit sur les carburants et le fioul est contraire à la directive européenne 2006/112/CE : l'obstacle est documenté, et retenu pour tous les candidats qui proposent la mesure. Repère du coût : 12 à 17 Md€ (Terra Nova, novembre 2026 ; gouvernement). Autre hypothèse : 17 Md€."
     ],
     "phare": false,
@@ -1037,7 +1037,7 @@
     "facon": "confrontee",
     "verdict": "Sous-estimé",
     "detail": [
-     "Même mesure du même parti (immobilier sorti de l'assiette des droits de succession jusqu'à 300 000 €) : 3,8 Md€ par an, de 3,5 à 4,0 (Institut Montaigne, législatives 2022, S437 ; données de 2011 à 2022, non actualisées). Le dossier compte 1,2 Md€. Le dossier ne dit pas si l'exonération vaut par héritier ou par succession : la ligne sera revue si ce périmètre ou un chiffrage plus récent est publié. Origine : chiffrage d'un tiers (Institut Montaigne), 2022.",
+     "Même mesure du même parti (immobilier sorti de l'assiette des droits de succession jusqu'à 300 000 €) : 3,8 Md€ par an, de 3,5 à 4,0 (Institut Montaigne, législatives 2022, S437 ; données de 2011 à 2022, non actualisées). Le dossier annonce 1,2 Md€. Le dossier ne dit pas si l'exonération vaut par héritier ou par succession : la ligne sera revue si ce périmètre ou un chiffrage plus récent est publié. Origine : chiffrage d'un tiers (Institut Montaigne), 2022.",
      "Dans le solde de 2032 : Le dossier annonce un coût de 1,2 Md€. Nous comptons 3,5 Md€, avec le plus petit écart de nos fourchettes (2,3 Md€) : notre incertitude profite à la candidate. Autre hypothèse : 4,0 Md€. L'Institut Montaigne a chiffré en 2022 la même mesure du même parti : 3,8 Md€ par an (de 3,5 à 4,0 Md€), sur des données de 2011 à 2022, non actualisées. Ligne confrontée depuis le 07/12/2026."
     ],
     "phare": false,
@@ -1057,7 +1057,7 @@
     "facon": "confrontee",
     "verdict": "Sous-estimé",
     "detail": [
-     "Même mesure (donations des parents et des grands-parents exonérées jusqu'à 100 000 € tous les dix ans) : coût de 1 Md€, estimation haute 1,13 Md€ (Institut Montaigne, législatives 2024, S361). Le dossier compte 0,5 Md€. Origine : chiffrage d'un tiers (Institut Montaigne), 2024.",
+     "Même mesure (donations des parents et des grands-parents exonérées jusqu'à 100 000 € tous les dix ans) : coût de 1 Md€, estimation haute 1,13 Md€ (Institut Montaigne, législatives 2024, S361). Le dossier annonce 0,5 Md€. Origine : chiffrage d'un tiers (Institut Montaigne), 2024.",
      "Dans le solde de 2032 : L'Institut Montaigne a chiffré la même mesure (législatives 2024) : un coût de 1,0 Md€, 1,13 Md€ en estimation haute. Le coût annoncé est sous-estimé : nous comptons 1,0 Md€. Autre hypothèse : 1,13 Md€. Historique : jusqu'au 04/12/2026, le coût de la candidate était compté en entier, sans repère ; correction du 05/12/2026."
     ],
     "phare": false,
@@ -1135,7 +1135,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Le dossier du RN classe cette ligne parmi ses gains fiscaux : un gain de 0,84 Md€ en 2027 et de 0,47 Md€ en 2028, puis un coût, de 0,21 Md€ en 2029 à 0,87 Md€ en 2031. C'est le coût de 2031 qui est compté, au montant du dossier ; aucun repère de la même mesure dans la grille"
+     "Le dossier du RN classe cette ligne parmi ses gains fiscaux : un gain de 0,84 Md€ en 2027 et de 0,47 Md€ en 2028, puis un coût, de 0,21 Md€ en 2029 à 0,87 Md€ en 2031. C'est le coût de 2031 qui est compté, au montant du dossier. Il n'existe aucun repère de la même mesure."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -1230,7 +1230,7 @@
     "facon": "confrontee",
     "verdict": "Favorable au solde",
     "detail": [
-     "Rendement de la CVEC : 0,170 à 0,179 Md€ (calcul de l'auteur, même repère que pour le programme de Marine Tondelier). Le dossier compte 0,19 Md€, au-dessus du repère : un coût surestimé n'enjolive pas le programme. Origine : calcul de l'auteur, 2026.",
+     "Rendement de la CVEC : 0,170 à 0,179 Md€ (calcul de l'auteur, même repère que pour le programme de Marine Tondelier). Le dossier annonce 0,19 Md€, au-dessus du repère : un coût surestimé n'enjolive pas le programme. Origine : calcul de l'auteur, 2026.",
      "Dans le solde de 2032 : Le RN annonce un coût de 0,19 Md€. Repère : le rendement de la CVEC, de 0,170 à 0,179 Md€ (calcul de l'auteur, même repère que pour Marine Tondelier). Le coût annoncé est au-dessus du repère, de plus de 3 % : nous retenons la valeur sourcée la plus favorable à la candidate (méthode, § 2). Autre hypothèse : le montant annoncé. L'écart est nul pour « Chiffres fiables ? » (un coût surestimé n'enjolive pas le programme)."
     ],
     "phare": false,
@@ -1326,7 +1326,7 @@
     "facon": "confrontee",
     "verdict": "Sous-estimé de 0,23 à 0,56 Md€",
     "detail": [
-     "Coût du permis B : 1 335 € en boîte manuelle (Codes Rousseau, février 2026, cité par Sud Radio) ; 1 800 € (coût moyen retenu par la CAF, 2025). 700 000 x 1 335 € = 0,93 Md€, x 1 800 € = 1,26 Md€ (calcul de l'auteur). Le dossier compte 0,7 Md€. Origine : calcul de l'auteur à partir de prix publiés, 2025 et 2026.",
+     "Coût du permis B : 1 335 € en boîte manuelle (Codes Rousseau, février 2026, cité par Sud Radio) ; 1 800 € (coût moyen retenu par la CAF, 2025). 700 000 x 1 335 € = 0,93 Md€, x 1 800 € = 1,26 Md€ (calcul de l'auteur). Le dossier annonce 0,7 Md€. Origine : calcul de l'auteur à partir de prix publiés, 2025 et 2026.",
      "Dans le solde de 2032 : Le dossier annonce un coût de 0,7 Md€. Nous comptons 0,93 Md€ (700 000 jeunes x 1 335 € par permis, Codes Rousseau, février 2026). Autre hypothèse : 1,26 Md€ (1 800 € par permis, coût moyen retenu par la CAF)."
     ],
     "phare": false,
@@ -1365,7 +1365,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Nous comptons le fonctionnement : 30 000 x 365 x 129,33 € (ministère de la Justice, coût moyen de 2024) = 1,42 Md€. Pas d'autre hypothèse. Le 1,0 Md€ annuel du RN est la construction : c'est un autre objet, il n'est pas confronté. Même traitement que pour David Lisnard et Éric Zemmour. La candidate ne dit pas si ce nombre comprend les programmes déjà engagés (programme de 2018 porté à 18 000 places nettes par la loi de 2023, dont 5 531 créées fin octobre 2025, et plan de 3 000 places modulaires de 2025 : S459 à S461) : les places sont lues comme s'y ajoutant et comptées en entier ; le recouvrement n'est pas établi et n'est pas déduit, faute du nombre de places que ces programmes ouvriront d'ici 2032 (non trouvé ; choix de l'auteur du 7 décembre 2026)."
+     "Nous comptons le fonctionnement : 30 000 x 365 x 129,33 € (ministère de la Justice, coût moyen de 2024) = 1,42 Md€. Pas d'autre hypothèse. Le 1,0 Md€ annuel du RN est la construction : c'est un autre objet, qui n'est ni confronté ni ajouté au fonctionnement. Même traitement que pour David Lisnard et Éric Zemmour. La candidate ne dit pas si ce nombre comprend les programmes déjà engagés (programme de 2018 porté à 18 000 places nettes par la loi de 2023, dont 5 531 créées fin octobre 2025, et plan de 3 000 places modulaires de 2025 : S459 à S461) : les places sont lues comme s'y ajoutant et comptées en entier ; le recouvrement n'est pas établi et n'est pas déduit, faute du nombre de places que ces programmes ouvriront d'ici 2032 (non trouvé ; choix de l'auteur du 7 décembre 2026)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -1384,7 +1384,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Il n'existe aucun repère de la même mesure dans la grille. Elle est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -1479,7 +1479,7 @@
     "facon": "non",
     "verdict": null,
     "detail": [
-     "Rien n'est compté : la ligne n'a ni liste ni paramètre. Voir la ligne des effectifs des collectivités."
+     "Rien n'est compté : la ligne n'a ni liste ni paramètre. Même traitement que la ligne des dépenses des collectivités, elle aussi sans liste ni paramètre."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -1498,7 +1498,7 @@
     "facon": "confrontee",
     "verdict": "Surestimé possible",
     "detail": [
-     "Concours publics à l'audiovisuel public : 3,82 Md€ au PLF 2027 ; privatisation hors France Médias Monde : 2 Md€ (Institut Montaigne, programme du RN, 2024). Même repère que pour la fiche Zemmour. Le dossier compte 3,5 Md€, sur un périmètre plus étroit (franceinfo et Arte exclus). Origine : chiffrage d'un tiers (Institut Montaigne) ; donnée officielle (PLF 2027), 2024 et 2026.",
+     "Concours publics à l'audiovisuel public : 3,82 Md€ au PLF 2027 ; privatisation hors France Médias Monde : 2 Md€ (Institut Montaigne, programme du RN, 2024). Même repère que pour la fiche Zemmour. Le dossier annonce 3,5 Md€, sur un périmètre plus étroit (franceinfo et Arte exclus). Origine : chiffrage d'un tiers (Institut Montaigne) ; donnée officielle (PLF 2027), 2024 et 2026.",
      "Dans le solde de 2032 : Le dossier annonce 3,5 Md€, comptés en entier : le montant est dans la fourchette du repère (2 Md€ pour une privatisation, Institut Montaigne, 2024 ; 3,82 Md€ de concours publics au PLF 2027), sur un périmètre plus étroit, franceinfo et Arte étant exclus. Autre hypothèse : 2 Md€."
     ],
     "phare": false,
@@ -1518,7 +1518,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Il n'existe aucun repère de la même mesure dans la grille. Elle est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -1537,7 +1537,7 @@
     "facon": "confrontee",
     "verdict": "Cohérent",
     "detail": [
-     "Réforme, et non fin, de la politique de la ville : la fourchette de la fin de la politique de la ville (fiche Zemmour : 0,751 à 1,707 Md€ ; crédits de l'État au PLF 2027 à dépenses propres en 2032, renouvellement urbain compris) sert de borne haute. Le dossier compte 0,65 Md€, en dessous : écart nul. Origine : données officielles (Sénat, PLF 2027 et rapport n° 616) ; calcul de l'auteur, 2027 et 2032.",
+     "Réforme, et non fin, de la politique de la ville : la fourchette de la fin de la politique de la ville (fiche Zemmour : 0,751 à 1,707 Md€ ; crédits de l'État au PLF 2027 à dépenses propres en 2032, renouvellement urbain compris) sert de borne haute. Le dossier annonce 0,65 Md€, en dessous : écart nul. Origine : données officielles (Sénat, PLF 2027 et rapport n° 616) ; calcul de l'auteur, 2027 et 2032.",
      "Dans le solde de 2032 : C'est une réforme, et non la fin de la politique de la ville : la fourchette de la fin (ligne « Fin de la politique de la ville » du plan repris par Éric Zemmour, de 0,751 à 1,707 Md€) sert de borne haute. Les 0,65 Md€ annoncés sont dessous : l'écart est nul, et ils sont comptés. Historique : jusqu'au 06/12/2026, même repère que pour le programme d'Éric Zemmour, 0,65 Md€."
     ],
     "phare": false,
@@ -1557,7 +1557,7 @@
     "facon": "confrontee",
     "verdict": "Surestimé possible",
     "detail": [
-     "Réforme des aides à l'apprentissage : 0,6 Md€ selon le CAE (Focus n° 124, octobre 2025, S343), qui juge « partiellement surévalué » le chiffre de 6,2 Md€ de l'OFCE (2024). Même repère que pour la fiche Ruffin. Le dossier compte 1,6 Md€ : écart de 0 à 1,0 Md€. Origine : chiffrage d'un tiers (CAE ; OFCE), 2024 et 2025.",
+     "Réforme des aides à l'apprentissage : 0,6 Md€ selon le CAE (Focus n° 124, octobre 2025, S343), qui juge « partiellement surévalué » le chiffre de 6,2 Md€ de l'OFCE (2024). Même repère que pour la fiche Ruffin. Le dossier annonce 1,6 Md€ : écart de 0 à 1,0 Md€. Origine : chiffrage d'un tiers (CAE ; OFCE), 2024 et 2025.",
      "Dans le solde de 2032 : Le dossier annonce 1,6 Md€, comptés en entier. Repère : 0,6 Md€ pour la réforme des aides à l'apprentissage selon le CAE (2025), 6,2 Md€ selon l'OFCE (2024) ; même repère que pour les autres programmes qui réduisent ces aides. Autre hypothèse : 0,6 Md€."
     ],
     "phare": false,
@@ -1577,7 +1577,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Il n'existe aucun repère de la même mesure dans la grille. Elle est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -1596,7 +1596,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Il n'existe aucun repère de la même mesure dans la grille. Elle est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -1653,7 +1653,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Il n'existe aucun repère de la même mesure dans la grille. Elle est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -1672,7 +1672,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Il n'existe aucun repère de la même mesure dans la grille. Elle est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -1710,7 +1710,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Il n'existe aucun repère de la même mesure dans la grille. Elle est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -1786,7 +1786,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Il n'existe aucun repère de la même mesure dans la grille. Elle est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -1920,7 +1920,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Il n'existe aucun repère de la même mesure dans la grille. Elle est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -1939,7 +1939,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Il n'existe aucun repère de la même mesure dans la grille. Elle est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -2053,7 +2053,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Il n'existe aucun repère de la même mesure dans la grille. Elle est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -2072,7 +2072,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Il n'existe aucun repère de la même mesure dans la grille. Elle est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -2110,7 +2110,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Il n'existe aucun repère de la même mesure dans la grille. Elle est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -2186,7 +2186,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Il n'existe aucun repère de la même mesure dans la grille. Elle est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -2205,7 +2205,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Il n'existe aucun repère de la même mesure dans la grille. Elle est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -2281,7 +2281,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Il n'existe aucun repère de la même mesure dans la grille. Elle est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -2338,7 +2338,7 @@
     "facon": "fragile",
     "verdict": null,
     "detail": [
-     "La mesure est juridiquement fragile : la contribution au budget de l'UE est fixée par la décision ressources propres. L'obstacle est documenté, comme pour le retour au budget européen d'avant le Covid du plan repris par Éric Zemmour."
+     "La mesure est juridiquement fragile : la contribution au budget de l'UE est fixée par la décision ressources propres. L'obstacle est documenté, comme pour le retour au budget européen d'avant le Covid du plan repris par Éric Zemmour. Le montant de la candidate est compté tel quel, avec les mesures fragiles seulement."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -2357,7 +2357,7 @@
     "facon": "fragile",
     "verdict": null,
     "detail": [
-     "La mesure est juridiquement fragile : la contribution au budget de l'UE est fixée par la décision ressources propres, adoptée à l'unanimité des États membres. L'obstacle est documenté, pour le même motif que la pondération climatique de la contribution française."
+     "La mesure est juridiquement fragile : la contribution au budget de l'UE est fixée par la décision ressources propres, adoptée à l'unanimité des États membres. L'obstacle est documenté, pour le même motif que la pondération climatique de la contribution française. Le montant de la candidate est compté tel quel, avec les mesures fragiles seulement."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -2396,7 +2396,7 @@
     "verdict": "Surestimé possible",
     "detail": [
      "Verdict : surestimé possible (montant dans la fourchette des repères).",
-     "Droits de douane collectés par la France et versés au budget de l'Union, nets des frais de perception qu'elle garde déjà : 2,132 Md€ en 2025 (annexe au projet de loi de finances pour 2027), 2,237 Md€ prévus pour 2027 (projet de budget de l'Union, Commission européenne, juillet 2026). Le dossier compte 2,2 Md€. Mesure juridiquement fragile, hors solde. Origine : donnée officielle (annexe au PLF 2027 ; projet de budget de l'Union pour 2027), 2025 et 2027.",
+     "Droits de douane collectés par la France et versés au budget de l'Union, nets des frais de perception qu'elle garde déjà : 2,132 Md€ en 2025 (annexe au projet de loi de finances pour 2027), 2,237 Md€ prévus pour 2027 (projet de budget de l'Union, Commission européenne, juillet 2026). Le dossier annonce 2,2 Md€. Mesure juridiquement fragile, hors du solde principal, comptée avec les mesures fragiles. Origine : donnée officielle (annexe au PLF 2027 ; projet de budget de l'Union pour 2027), 2025 et 2027.",
      "Dans le solde de 2032 : La part des droits de douane est fixée par la décision ressources propres : la mesure est juridiquement fragile, et confrontée (méthode, § 1). Droits versés par la France au budget de l'Union, nets des frais de perception : 2,132 Md€ en 2025 (annexe au PLF 2027), 2,237 Md€ prévus pour 2027 (projet de budget de l'Union). Le montant annoncé est dans cette fourchette : il est compté tel quel avec les mesures fragiles. Ligne confrontée depuis le 07/12/2026."
     ],
     "phare": false,
@@ -2435,7 +2435,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Le RN annonce un coût brut de 18,6 Md€ pour 2032 (J.-P. Tanguy, 17/11/2026 ; Public Sénat, Capital, Euronews), compté brut (méthode, § 2). Il remplace le chiffrage de l'auteur sur le retour à 62 ans (31,5 à 34,7 Md€, Institut Montaigne, 2024), dont les paramètres diffèrent : celui-ci est gardé comme repère d'une mesure voisine, sans verdict. C'est une annonce orale, connue par la presse."
+     "Le RN annonce un coût brut de 18,6 Md€ pour 2032 (J.-P. Tanguy, 17/11/2026 ; Public Sénat, Capital, Euronews), compté brut (méthode, § 2). Il remplace le chiffrage retenu jusque-là pour le retour à 62 ans (31,5 à 34,7 Md€, Institut Montaigne, 2024), dont les paramètres diffèrent : celui-ci est gardé comme repère d'une mesure voisine, sans verdict. C'est une annonce orale, connue par la presse."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -2454,7 +2454,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le RN annonce 2,7 Md€ (Public Sénat, Capital). Aucun repère n'a été trouvé : la ligne, précise, est comptée. Le taux par trimestre manquant n'est pas publié par la candidate (aucun document du RN au 27/11/2026) : les comptes rendus de presse de la conférence du 17/11/2026 donnent 5 % (Public Sénat) ou 2,5 % (Atlasinfo). C'est sans effet sur le montant compté, celui qu'annonce le RN. Elle est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le RN annonce 2,7 Md€ (Public Sénat, Capital). Aucun repère n'a été trouvé : la ligne, précise, est comptée. Le taux par trimestre manquant n'est pas publié par la candidate (aucun document du RN au 27/11/2026) : les comptes rendus de presse de la conférence du 17/11/2026 donnent 5 % (Public Sénat) ou 2,5 % (Atlasinfo). C'est sans effet sur le montant compté, celui qu'annonce le RN. Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -2473,7 +2473,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le RN annonce 5,8 Md€ (Public Sénat, Capital). Aucun repère n'a été trouvé : la ligne, précise, est comptée. Elle est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le RN annonce 5,8 Md€ (Public Sénat, Capital). Aucun repère n'a été trouvé : la ligne, précise, est comptée. Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -2734,7 +2734,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Nous comptons le montant du candidat. Les niches ont été nommées en conférence de presse le 14 octobre 2026 (S446, à 50 min 42 : crédit d'impôt recherche, pacte Dutreil, crédit d'impôt pour l'emploi à domicile, niche Copé, « retraite et épargne salariale » (transcription automatique, peu claire à cet endroit), cotisations patronales sur les heures supplémentaires, exonérations ramenées de 3 à 2 SMIC, assurance-vie, démembrement, « et cetera »), à « raboter », sans taux ni montant par niche : la liste est identifiée (méthode, § 2). La ligne n'est pas vérifiable : il n'existe aucun repère d'un rabot sans taux. Elle est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne. Historique : jusqu'au 7 décembre 2026, la ligne n'était pas comptée, faute de liste dans le document écrit (choix de l'auteur du 7 décembre 2026)."
+     "Nous comptons le montant du candidat. Les niches ont été nommées en conférence de presse le 14 octobre 2026 (S446, à 50 min 42 : crédit d'impôt recherche, pacte Dutreil, crédit d'impôt pour l'emploi à domicile, niche Copé, « retraite et épargne salariale » (transcription automatique, peu claire à cet endroit), cotisations patronales sur les heures supplémentaires, exonérations ramenées de 3 à 2 SMIC, assurance-vie, démembrement, « et cetera »), à « raboter », sans taux ni montant par niche : la liste est connue, les taux ne le sont pas (méthode, § 2), et aucun repère ne permet de vérifier un rabot sans taux. Cette ligne est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne. Historique : jusqu'au 7 décembre 2026, la ligne n'était pas comptée, faute de liste dans le document écrit (choix de l'auteur du 7 décembre 2026)."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -2773,7 +2773,7 @@
     "facon": "non",
     "verdict": null,
     "detail": [
-     "Rien n'est compté : les paramètres ne sont pas publiés, et la mesure est impossible à chiffrer, même avec des données. Autre hypothèse, la plus favorable au candidat : le montant annoncé."
+     "Rien n'est compté : les paramètres ne sont pas publiés : la mesure ne peut donc pas être chiffrée. Autre hypothèse, la plus favorable au candidat : le montant annoncé."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -2792,7 +2792,7 @@
     "facon": "non",
     "verdict": null,
     "detail": [
-     "Rien n'est compté : le barème n'est pas publié, et la mesure est impossible à chiffrer, même avec des données. Autre hypothèse, la plus favorable au candidat : le montant annoncé."
+     "Rien n'est compté : le barème n'est pas publié : la mesure ne peut donc pas être chiffrée. Autre hypothèse, la plus favorable au candidat : le montant annoncé."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -2811,7 +2811,7 @@
     "facon": "non",
     "verdict": null,
     "detail": [
-     "Rien n'est compté : les paramètres ne sont pas publiés, et la mesure est impossible à chiffrer, même avec des données. Autre hypothèse, la plus favorable au candidat : le montant annoncé."
+     "Rien n'est compté : les paramètres ne sont pas publiés : la mesure ne peut donc pas être chiffrée. Autre hypothèse, la plus favorable au candidat : le montant annoncé."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -2830,7 +2830,7 @@
     "facon": "non",
     "verdict": null,
     "detail": [
-     "Rien n'est compté : le seuil n'est pas publié, et la mesure est impossible à chiffrer, même avec des données. Autre hypothèse, la plus favorable au candidat : le montant annoncé."
+     "Rien n'est compté : le seuil n'est pas publié : la mesure ne peut donc pas être chiffrée. Autre hypothèse, la plus favorable au candidat : le montant annoncé."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -2849,7 +2849,7 @@
     "facon": "non",
     "verdict": null,
     "detail": [
-     "Rien n'est compté : ni le taux ni l'assiette ne sont publiés, et la mesure est impossible à chiffrer, même avec des données. Autre hypothèse, la plus favorable au candidat : le montant annoncé."
+     "Rien n'est compté : ni le taux ni l'assiette ne sont publiés : la mesure ne peut donc pas être chiffrée. Autre hypothèse, la plus favorable au candidat : le montant annoncé."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -2868,7 +2868,7 @@
     "facon": "non",
     "verdict": null,
     "detail": [
-     "Rien n'est compté : les paramètres ne sont pas publiés, et la mesure est impossible à chiffrer, même avec des données. Autre hypothèse, la plus favorable au candidat : le montant annoncé."
+     "Rien n'est compté : les paramètres ne sont pas publiés : la mesure ne peut donc pas être chiffrée. Autre hypothèse, la plus favorable au candidat : le montant annoncé."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -2887,7 +2887,7 @@
     "facon": "non",
     "verdict": null,
     "detail": [
-     "Rien n'est compté : la lutte contre la fraude n'a pas d'instrument, et la mesure est impossible à chiffrer, même avec des données. Autre hypothèse, la plus favorable au candidat : le montant annoncé."
+     "Rien n'est compté : la lutte contre la fraude n'a pas d'instrument : la mesure ne peut donc pas être chiffrée. Autre hypothèse, la plus favorable au candidat : le montant annoncé."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -2907,7 +2907,7 @@
     "verdict": "Sous-estimé d'au moins 32 Md€",
     "detail": [
      "Le document LFI (octobre 2026) annonce pensions, allocations familiales et APL « rehaussées de 10 % » pour 8 Md€. Deux chiffres du candidat pour une même mesure : le moins favorable au solde (méthode, § 2). 10 % des quelque 400 Md€ de dépenses de retraite de 2024 (iFRAP, S139) font 40 Md€, allocations familiales et APL en plus (calcul de l'auteur) ; l'imprécision du candidat ne le protège pas. Origine : calcul de l'auteur à partir d'une donnée de l'iFRAP (S139), 2024.",
-     "Dans le solde de 2032 : Le candidat annonce un coût de 8 Md€. Nous comptons 40 Md€, lecture littérale de pensions et prestations « rehaussées de 10 % » (10 % des 400 Md€ de pensions, S139) : c'est le moins favorable des deux chiffrages du programme (méthode, § 2). L'Avenir en commun ne cite que les APL à +10 %."
+     "Dans le solde de 2032 : Le candidat annonce un coût de 8 Md€. Nous comptons 40 Md€, lecture littérale de pensions et prestations « rehaussées de 10 % », chiffrée par l'auteur (10 % des 400 Md€ de pensions, S139) : entre les deux lectures du programme, c'est la moins favorable au solde (méthode, § 2). L'Avenir en commun ne cite que les APL à +10 %."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3137,7 +3137,7 @@
     "facon": "nul",
     "verdict": null,
     "detail": [
-     "C'est un résultat annoncé par le candidat, pas une mesure : « un peu plus de 100 milliards » de recettes, « un peu plus de 80 milliards » de dépenses, soit « un ajustement de 25 milliards d'euros l'année prochaine » (document de LFI, p. 6). Ces recettes et ces dépenses sont déjà comptées ligne à ligne : la somme n'est pas comptée une seconde fois. Correction du 05/12/2026."
+     "C'est un résultat annoncé par le candidat, pas une mesure : « un peu plus de 100 milliards » de recettes, « un peu plus de 80 milliards » de dépenses, soit « un ajustement de 25 milliards d'euros l'année prochaine » (document de LFI, p. 6 ; les arrondis du candidat ne redonnent pas son total). Ces recettes et ces dépenses sont déjà comptées ligne à ligne : la somme n'est pas comptée une seconde fois. Historique : ligne corrigée le 05/12/2026."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3198,7 +3198,7 @@
     "detail": [
      "Verdict : sous-estimé possible (montant dans la fourchette des repères).",
      "Plan d'investissement « Automobile » (10/10/2026), p. 15 : parc public de 1,4 million de véhicules loués d'ici 2032 (« 1 million de véhicules commandés sur 3 ans », puis 200 000 par an), « opéré en lien avec des régies coopératives locales », « en s'appuyant sur les travaux » de Transport et Environnement ; coût pour l'État : 300 M€ par an. L'étude de T&E (briefing du 30/06/2026, rapport de Bernard Jullien) ne chiffre pas ce scénario ; sa mesure combine le scénario 4 (un million de voitures en trois ans : 9,5 Md€ de subvention de 2027 à 2030, aucune en 2032) et le scénario 5 (régies coopératives locales : 350 M€ par an, chiffre de la proposition de loi n° 3375). Repère en 2032 : 0 à 0,49 Md€ (0,35 rapporté à 1,4 million de véhicules ; calcul de l'auteur). Le montant du candidat est dans la fourchette. Autre lecture : le scénario 5 seul, 0,48 Md€ rapporté au parc maximal de T&E. Origine : chiffrages d'un promoteur (T&E, scénarios 4 et 5 ; proposition de loi n° 3375), rapportés au parc par l'auteur, 2026.",
-     "Dans le solde de 2032 : Le candidat écrit : « En s'appuyant sur les travaux de l'ONG Transport & Environnement France, nous mettrons en place un véritable service public de la location abordable » : 1,4 million de véhicules loués d'ici 2032, gardés 11 ans. Coût du candidat pour l'État : 300 M€ par an. C'est la même mesure que le parc social de Marine Tondelier, confronté au chiffrage du promoteur : 350 M€ par an de subvention de l'État pour un million de véhicules (proposition de loi n° 3375, article 2, IV ; rapport n° 3527, simulation établie avec T&E), rapporté au parc du candidat, soit 0,35 x 1,4 = 0,49 Md€ (calcul de l'auteur). T&E n'a pas chiffré 1,4 million de véhicules : son étude (briefing du 30/06/2026 et rapport de Bernard Jullien), lue le 06/12/2026, n'en contient pas. Son scénario 4 (un million de voitures en trois ans, location de 11 ans) concentre 9,5 Md€ de subvention de l'État sur 2027-2030 et n'en verse plus en 2032 ; son scénario 5 (régies coopératives locales) verse 350 M€ par an jusqu'en 2039. La mesure du candidat prend le « choc d'offre » du scénario 4 et les régies coopératives du scénario 5 : le repère va de 0 (scénario 4, subvention de 2032) à 0,49 Md€ (scénario 5, ou proposition de loi n° 3375 : 0,35 rapporté au parc du candidat, x 1,4 ; calcul de l'auteur). Ses 0,3 Md€ sont dans la fourchette : l'écart est nul au bas, de 0,19 Md€ dans l'autre hypothèse (méthode, § 3). Nous comptons son chiffre ; autre hypothèse, 0,49 Md€ (un repère plus bas ne fait pas compter plus que l'annonce ; méthode, § 2). Choix de l'auteur du 06/12/2026. Autre lecture publiée, une valeur unique : le scénario 5 rapporté au parc maximal de T&E (0,35 x 1,4 / 1,02 = 0,48 Md€), écart de 0,18 Md€. Historique : jusqu'au 06/12/2026, 0,49 Md€ étaient comptés, avec un écart de 0,19 Md€, et la mesure était dans la ligne des plans."
+     "Dans le solde de 2032 : Le candidat écrit : « En s'appuyant sur les travaux de l'ONG Transport & Environnement France, nous mettrons en place un véritable service public de la location abordable » : 1,4 million de véhicules loués d'ici 2032, gardés 11 ans. Coût du candidat pour l'État : 300 M€ par an. C'est la même mesure que le parc social de Marine Tondelier, confronté au chiffrage du promoteur : 350 M€ par an de subvention de l'État pour un million de véhicules (proposition de loi n° 3375, article 2, IV ; rapport n° 3527, simulation établie avec T&E), rapporté au parc du candidat, soit 0,35 x 1,4 = 0,49 Md€ (calcul de l'auteur). T&E n'a pas chiffré 1,4 million de véhicules : son étude (briefing du 30/06/2026 et rapport de Bernard Jullien), lue le 06/12/2026, n'en contient pas. Son scénario 4 (un million de voitures en trois ans, location de 11 ans) concentre 9,5 Md€ de subvention de l'État sur 2027-2030 et n'en verse plus en 2032 ; son scénario 5 (régies coopératives locales) verse 350 M€ par an jusqu'en 2039. La mesure du candidat prend le « choc d'offre » du scénario 4 et les régies coopératives du scénario 5 : le repère va de 0 (scénario 4, subvention de 2032) à 0,49 Md€ (scénario 5, ou proposition de loi n° 3375 : 0,35 rapporté au parc du candidat, x 1,4 ; calcul de l'auteur). Ses 0,3 Md€ sont dans la fourchette : l'écart est nul au bas, de 0,19 Md€ dans l'autre hypothèse (méthode, § 3). Nous comptons son chiffre ; autre hypothèse, 0,49 Md€ (méthode, § 2). Choix de l'auteur du 06/12/2026. Autre lecture publiée, une valeur unique : le scénario 5 rapporté au parc maximal de T&E (0,35 x 1,4 / 1,02 = 0,48 Md€), écart de 0,18 Md€. Historique : jusqu'au 06/12/2026, 0,49 Md€ étaient comptés, avec un écart de 0,19 Md€, et la mesure était dans la ligne des plans."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3312,7 +3312,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat ne chiffre pas la mesure. Le calcul prend les effectifs projetés par la DEPP pour la rentrée 2032 (Document de travail n° 2026-E08, scénario intermédiaire : premier degré x 0,8696 par rapport à 2025) et maintient les classes de 2025 ; une baisse d'effectifs ne donne pas d'économie. Premier degré public : 4 574 481 élèves hors ULIS / 19 = 240 762 classes pour 252 144 existantes, aucune classe n'est à créer. Second degré public (« partout »), avec la baisse des effectifs propre au public (part du public dans la baisse de 2025 à 2035, DEPP) : au collège hors Segpa, 120 762 classes de 19 pour 100 994 ; au lycée général et technologique, 61 532 pour 41 102 (les formations professionnelles et les Segpa sont déjà sous 19). Il faut donc 40 197 classes x 1,944 poste par classe (343 496 enseignants en équivalent temps plein pour 176 673 classes, DEPP, RERS 2026, § 2,05 et 9,01 ; le ratio comprend le post-bac, léger excès) = 78 153 postes. Moins les 10 000 postes déjà comptés (pas de double compte, choix de l'auteur du 23/11/2026) : 68 153 x 59 700 € = 4,069 Md€. Même montant, 4,069 Md€, dans l'autre hypothèse (élèves d'ULIS et d'UEEA compris)."
+     "Le candidat ne chiffre pas la mesure. Le calcul prend les effectifs projetés par la DEPP pour la rentrée 2032 (Document de travail n° 2026-E08, scénario intermédiaire : premier degré x 0,8696 par rapport à 2025) et maintient les classes de 2025 ; une baisse d'effectifs ne donne pas d'économie. Premier degré public : 4 574 481 élèves hors ULIS / 19 = 240 762 classes pour 252 144 existantes, aucune classe n'est à créer. Second degré public (« partout »), avec la baisse des effectifs propre au public (part du public dans la baisse de 2025 à 2035, DEPP) : au collège hors Segpa, 120 762 classes de 19 pour 100 994 ; au lycée général et technologique, 61 532 pour 41 102 (les formations professionnelles et les Segpa sont déjà sous 19). Il faut donc 40 197 classes x 1,9442 poste par classe (343 496 enseignants en équivalent temps plein pour 176 673 classes, DEPP, RERS 2026, § 2,05 et 9,01 ; le ratio comprend le post-bac, léger excès) = 78 153 postes. Moins les 10 000 postes déjà comptés (pas de double compte, choix de l'auteur du 23/11/2026) : 68 153 x 59 700 € = 4,069 Md€. Même montant, 4,069 Md€, dans l'autre hypothèse (élèves d'ULIS et d'UEEA compris)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3559,7 +3559,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat écrit : « Porter la dépense publique consacrée à l'art, à la culture et à la création à 1 % du produit intérieur brut (PIB) par an ». Le paramètre est publié, le coût ne l'est pas : il est chiffré par l'auteur. Niveau actuel : Insee, comptes de la Nation 2025 (dépenses des administrations publiques par fonction, tableau 3301, et PIB de 2025, 2 991,056 Md€, tableau 1101). Nous retenons le périmètre le plus favorable au candidat, la « création » pouvant comprendre l'audiovisuel public et l'édition : services culturels et radiodiffusion, télévision et édition, 26,803 Md€ en 2025, soit 0,8961 % du PIB ; l'écart à 1 %, 0,1039 point, x 30,2 Md€ le point (convention du rapport) = 3,14 Md€. Autre hypothèse, services culturels seuls (19,336 Md€, 0,6465 %) : 0,3535 point, soit 10,68 Md€ (calcul de l'auteur). C'est un montant annuel sans année, lu comme en vigueur en 2032."
+     "Le candidat écrit : « Porter la dépense publique consacrée à l'art, à la culture et à la création à 1 % du produit intérieur brut (PIB) par an ». Le paramètre est publié, le coût ne l'est pas : il est chiffré par l'auteur. Niveau actuel : Insee, comptes de la Nation 2025 (dépenses des administrations publiques par fonction, tableau 3301, et PIB de 2025, 2 991,056 Md€, tableau 1101). Nous retenons le périmètre le plus favorable au candidat, la « création » pouvant comprendre l'audiovisuel public et l'édition : services culturels et radiodiffusion, télévision et édition, 26,803 Md€ en 2025, soit 0,8961 % du PIB ; l'écart à 1 %, 0,1039 point, x 30,2 Md€ le point (valeur du point de PIB dans tout le rapport) = 3,14 Md€. Autre hypothèse, services culturels seuls (19,336 Md€, 0,6465 %) : 0,3535 point, soit 10,68 Md€ (calcul de l'auteur). C'est un montant annuel sans année, lu comme en vigueur en 2032."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -4197,7 +4197,7 @@
     "facon": "non",
     "verdict": null,
     "detail": [
-     "Douze lignes du tableau « 150 Md€ d'économies sur le quinquennat » (brochure du 02/12/2026, p. 21) n'ont ni levier, ni liste, ni paramètre : elles ne sont pas comptées (méthode, § 2). Ce sont : Coup d'arrêt aux dépenses publiques et gel des enveloppes budgétaires : 17 ; Reprise en main des dépenses d'arrêts maladie et de transports sanitaires : 3 ; Améliorer l'efficacité de la dépense de santé : 5 ; Maîtrise de la dépense publique locale : 5 ; Responsabilisation des assurés sur les arrêts maladie et transports sanitaires : 3 ; Train de vie de l'État et de ses opérateurs : 22 cumulés sur 2029-2032 ; Frein à la progression des dépenses sociales et des prestations sociales : 16 cumulés sur 2029-2032 ; Efficacité de la dépense de santé : 15 cumulés sur 2029-2032 ; Fin des doublons administratifs et simplification du mille-feuille territorial : 12 cumulés sur 2029-2032 ; Lutter contre les fraudes sociales et fiscales : 8 cumulés sur 2029-2032 ; Augmentation de la durée effective de travail au cours de la vie : 5 cumulés sur 2029-2032 ; Retour au travail et amélioration du taux d'emploi : 5 cumulés sur 2029-2032. Ramenées à l'année 2032, elles font 53,75 Md€ (calcul de l'auteur : étages de l'été 2027 et du budget 2028 comptés en entier, 33 ; étage « économies cumulées sur la période 2029-2032 », 83, divisé par quatre ans). Cette ligne remplace le total non rattaché, le « frein d'urgence » de 20 Md€ et l'organisation territoriale, désormais détaillés dans le tableau. La page 17 de la brochure cite « fin du mille-feuille administratif (7 à 10 Mds€) » et la page 69 « 7,5 Mds€ d'économies par la suppression d'une strate administrative », sans nommer la strate."
+     "Douze lignes du tableau « 150 Md€ d'économies sur le quinquennat » (brochure du 02/12/2026, p. 21) n'ont ni levier, ni liste, ni paramètre : elles ne sont pas comptées (méthode, § 2). Ce sont : Coup d'arrêt aux dépenses publiques et gel des enveloppes budgétaires : 17 Md€ ; Reprise en main des dépenses d'arrêts maladie et de transports sanitaires : 3 Md€ ; Améliorer l'efficacité de la dépense de santé : 5 Md€ ; Maîtrise de la dépense publique locale : 5 Md€ ; Responsabilisation des assurés sur les arrêts maladie et transports sanitaires : 3 Md€ ; Train de vie de l'État et de ses opérateurs : 22 Md€ cumulés sur 2029-2032 ; Frein à la progression des dépenses sociales et des prestations sociales : 16 Md€ cumulés sur 2029-2032 ; Efficacité de la dépense de santé : 15 Md€ cumulés sur 2029-2032 ; Fin des doublons administratifs et simplification du mille-feuille territorial : 12 Md€ cumulés sur 2029-2032 ; Lutter contre les fraudes sociales et fiscales : 8 Md€ cumulés sur 2029-2032 ; Augmentation de la durée effective de travail au cours de la vie : 5 Md€ cumulés sur 2029-2032 ; Retour au travail et amélioration du taux d'emploi : 5 Md€ cumulés sur 2029-2032. Ramenées à l'année 2032, elles font 53,75 Md€ (calcul de l'auteur : étages de l'été 2027 et du budget 2028 comptés en entier, 33 ; étage « économies cumulées sur la période 2029-2032 », 83, divisé par quatre ans). Elle remplace d'anciennes lignes de la fiche : le total non rattaché, le « frein d'urgence » de 20 Md€ et l'organisation territoriale, désormais détaillés dans le tableau. La page 17 de la brochure cite « fin du mille-feuille administratif (7 à 10 Mds€) » et la page 69 « 7,5 Mds€ d'économies par la suppression d'une strate administrative », sans nommer la strate."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -4217,7 +4217,7 @@
     "verdict": "Sous-estimé",
     "detail": [
      "La brochure « Un temps d'avance » du 02/12/2026 écrit « jusqu'à 270 € d'augmentation nette par mois pour tous les salariés, en supprimant la CSG sur les revenus d'activité » (engagement n° 10) et « la suppression de la CSG sur les salaires inférieurs à 3 000 € bruts coûte environ 40 Mds€ » (p. 17). Le texte se lit de deux façons. Lecture retenue : la CSG (9,2 % de 98,25 % du salaire brut) est supprimée pour tous les salariés sur la part du salaire qui ne dépasse pas 3 000 € bruts, soit un gain plafonné à 271 € par mois : 65,83 Md€ (calcul de l'auteur : CSG prélevée sur les salaires, 91 Md€, d'après la DREES, 2024, et la Commission des comptes de la Sécurité sociale, juin 2025 ; part du salaire sous le plafond d'après la distribution des salaires en équivalent temps plein, Insee) ; 68,72 Md€ en comptant tout sauf les indépendants. Autre lecture, publiée à côté : la CSG n'est supprimée que pour les salaires inférieurs à 3 000 € bruts, 30,69 Md€ ; le chiffre du candidat serait alors supérieur au coût calculé. Entre deux lectures de son texte, la moins favorable au solde est retenue (méthode, § 2). Le 16/11/2026, le candidat parlait d'une suppression sans plafond, « en moyenne 270 euros », pour « autour de 50 milliards » (91 Md€ selon le même calcul). Aucun chiffrage de tiers trouvé. Origine : calcul de l'auteur à partir de données officielles (DREES, Commission des comptes de la Sécurité sociale, Insee), 2024.",
-     "Dans le solde de 2032 : Le candidat écrit que « la suppression de la CSG sur les salaires inférieurs à 3 000 € bruts coûte environ 40 Mds€ » (brochure du 02/12/2026, p. 17) et promet « jusqu'à 270 € d'augmentation nette par mois pour tous les salariés » (engagement n° 10). Ce texte se lit de deux façons : la CSG est supprimée pour tous sur la part du salaire jusqu'à 3 000 € bruts (9,2 % de 98,25 % de 3 000 € = 271 € par mois, le plafond annoncé), ou seulement pour les salaires inférieurs à 3 000 € bruts. Entre deux lectures de son texte, nous retenons la moins favorable au solde (méthode, § 2) : la première, 65,83 Md€ (calcul de l'auteur : même base que la ligne de Zemmour, CSG d'activité de 107,1 Md€, DREES, 2024, dont 91,0 sur les salaires ; distribution des salaires en équivalent temps plein, Insee). L'autre lecture, publiée à côté : 30,69 Md€. Autre hypothèse de calcul : 68,72 Md€, sur la base de 95 Md€ (tout sauf la part des indépendants). Coût confronté : les 40 Md€ annoncés plus l'écart, de 25,83 à 28,72 Md€. Un contre-avis demandé à l'aveugle a retenu la même lecture, avec une certitude « moyenne ». Historique : la mesure a changé trois fois, d'une baisse de cotisations (juillet 2026) à la suppression de la ligne de CSG de tous les salariés, sans plafond (« en moyenne 270 euros », 16/11/2026, « autour de 50 milliards »), puis à la brochure du 02/12/2026 ; la formulation la plus récente est analysée."
+     "Dans le solde de 2032 : Le candidat écrit que « la suppression de la CSG sur les salaires inférieurs à 3 000 € bruts coûte environ 40 Mds€ » (brochure du 02/12/2026, p. 17) et promet « jusqu'à 270 € d'augmentation nette par mois pour tous les salariés » (engagement n° 10). Ce texte se lit de deux façons : la CSG est supprimée pour tous sur la part du salaire jusqu'à 3 000 € bruts (9,2 % de 98,25 % de 3 000 € = 271 € par mois, le plafond annoncé), ou seulement pour les salaires inférieurs à 3 000 € bruts. Entre deux lectures de son texte, nous retenons la moins favorable au solde (méthode, § 2) : la première, 65,83 Md€ (calcul de l'auteur : même base que la ligne de Zemmour, CSG d'activité de 107,1 Md€, DREES, 2024, dont 91,0 sur les salaires ; distribution des salaires en équivalent temps plein, Insee). L'autre lecture, publiée à côté : 30,69 Md€. Autre hypothèse de calcul : 68,72 Md€, sur la base de 95 Md€ (tout sauf la part des indépendants). Coût confronté : les 40 Md€ annoncés plus l'écart, de 25,83 à 28,72 Md€. Une relecture indépendante a retenu la même lecture, avec une certitude « moyenne ». Historique : la mesure a connu trois versions, d'une baisse de cotisations (juillet 2026) à la suppression de la ligne de CSG de tous les salariés, sans plafond (« en moyenne 270 euros », 16/11/2026, « autour de 50 milliards »), puis à la brochure du 02/12/2026 ; la formulation la plus récente est analysée."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -4275,7 +4275,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Mesure n° 87 du site du candidat, « Recruter 3 000 magistrats et greffiers pour raccourcir les délais de jugement » (attalpresident.fr/programme, copie archivée le 23/11/2026) : c'est une source primaire, la règle des deux sources ne vise que les annonces orales. Le candidat ne la chiffre pas. Nous comptons 3 000 x 59 700 € = 0,18 Md€, même coût par poste que pour les autres candidats (méthode, § 2). Ces postes sont comptés en plus des 100 000 postes en moins, la justice étant dite « sanctuarisée ». Le calendrier et le partage entre magistrats et greffiers ne sont pas publiés."
+     "Mesure n° 87 du site du candidat, « Recruter 3 000 magistrats et greffiers pour raccourcir les délais de jugement » (attalpresident.fr/programme, copie archivée le 23/11/2026) : la mesure figure sur le site du candidat, elle est retenue sans seconde source. Le candidat ne la chiffre pas. Nous comptons 3 000 x 59 700 € = 0,18 Md€, même coût par poste que pour les autres candidats (méthode, § 2). Ces postes sont comptés en plus des 100 000 postes en moins, la justice étant dite « sanctuarisée ». Le calendrier et le partage entre magistrats et greffiers ne sont pas publiés."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -4294,7 +4294,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Le candidat ne donne pas le coût sur son site : la page de campagne (30/05/2026), lue le 28/11/2026, décrit la mesure sans le chiffrer. Les 660 M€ par an viennent de ses amendements n° 3301 et CF2092 au projet de loi de finances pour 2026. C'est de l'argent public versé sur des comptes individuels de capitalisation : il creuse le solde de son montant, compté en entier (méthode, § 2)."
+     "Le candidat ne donne pas le coût sur son site : la page de campagne (30/05/2026), lue le 28/11/2026, décrit la mesure sans la chiffrer. Les 660 M€ par an viennent de ses amendements n° 3301 et CF2092 au projet de loi de finances pour 2026. C'est de l'argent public versé sur des comptes individuels de capitalisation : il creuse le solde de son montant, compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -4332,7 +4332,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût donné par l'entourage du candidat : 2,5 Md€ par an selon Public Sénat et l'AFP (25/08/2026). La fourchette « entre 2,5 et 3 milliards d'euros » n'est rapportée que par L'Essentiel de l'Éco (27/08/2026) : la règle des deux sources de presse indépendantes, appliquée borne par borne, ne fonde que 2,5 Md€ (choix de l'auteur du 28/11/2026). Le coût est compté en entier, son financement « notamment par des économies sur les dépenses sociales » n'étant pas détaillé (méthode, § 2). Il n'est pas confronté à un repère, comme la mesure de même forme de Raphaël Glucksmann : le repère commun (Institut Montaigne, 2022, même repère que pour Édouard Philippe et David Lisnard) chiffre une hausse en pourcentage pour tous et ne couvre que le plancher de 200 €. La répartition de la part qui monte jusqu'à 500 € n'est pas publiée."
+     "Coût donné par l'entourage du candidat : 2,5 Md€ par an selon Public Sénat et l'AFP (25/08/2026). La fourchette « entre 2,5 et 3 milliards d'euros » n'est rapportée que par L'Essentiel de l'Éco (27/08/2026) : la règle des deux sources de presse indépendantes, appliquée borne par borne, ne fonde que 2,5 Md€ (choix de l'auteur du 28/11/2026). Le coût est compté en entier, son financement « notamment par des économies sur les dépenses sociales » n'étant pas détaillé (méthode, § 2). Comme la mesure de même forme de Raphaël Glucksmann, il n'est pas confronté à un repère : le repère commun (Institut Montaigne, 2022, même repère que pour Édouard Philippe et David Lisnard) chiffre une hausse en pourcentage pour tous et ne couvre que le plancher de 200 €. La répartition de la part qui monte jusqu'à 500 € n'est pas publiée."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -4427,7 +4427,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "« Avant 25 ans, donner 1 mois de son temps au service des autres, par un service civique obligatoire » (brochure du 02/12/2026) ; « chaque jeune, avant 25 ans » (page de mesure). Le candidat ne publie ni indemnité ni coût. Même repère que pour le service civique de Raphaël Glucksmann et le service national d'Édouard Philippe : le coût de fonctionnement annuel du SNU généralisé à une classe d'âge, 3,5 à 5 Md€ (Cour des comptes, septembre 2024), d'une durée proche."
+     "« Avant 25 ans, donner 1 mois de son temps au service des autres, par un service civique obligatoire » (brochure du 02/12/2026) ; « chaque jeune, avant 25 ans » (page de mesure). Le candidat ne publie ni indemnité ni coût. Même repère que pour le service civique de Raphaël Glucksmann et le service national d'Édouard Philippe : le coût de fonctionnement annuel du service national universel (SNU) généralisé à une classe d'âge, de 3,5 à 5 Md€ (Cour des comptes, septembre 2024), dispositif d'une durée proche. Nous comptons 3,5 Md€, le bas de cette fourchette ; autre hypothèse : 5 Md€."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -4487,7 +4487,7 @@
     "facon": "confrontee",
     "verdict": "Surestimé",
     "detail": [
-     "Gouvernement : 2 à 3 Md€ pour des suppressions ou fusions d'agences (ministre des Comptes publics, juillet 2025, d'après Public Sénat). La commission d'enquête du Sénat chiffre à 540 M€ au plus les économies de fonctionnement à politiques inchangées : autre objet, non retenu comme repère. Écart : 4 - 3 à 4 - 2. Origine : chiffrage d'un promoteur (gouvernement), 2025.",
+     "Gouvernement : 2 à 3 Md€ pour des suppressions ou fusions d'agences (ministre des Comptes publics, juillet 2025, d'après Public Sénat). La commission d'enquête du Sénat chiffre à 540 M€ au plus les économies de fonctionnement à politiques inchangées : autre objet, non retenu comme repère. Écart : de 1 à 2 Md€ (4 - 3 ; 4 - 2). Origine : chiffrage d'un promoteur (gouvernement), 2025.",
      "Dans le solde de 2032 : Le candidat annonce 4 Md€. Nous comptons 3 Md€, avec le plus petit écart de nos fourchettes (1 Md€) : notre incertitude profite au candidat. Autre hypothèse : 2 Md€ (écart de 2 Md€)."
     ],
     "phare": false,
@@ -4689,7 +4689,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Enveloppe de coupe, qui relève d'un choix du candidat : nous comptons son montant. Elle est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Enveloppe de coupe, qui relève d'un choix du candidat : nous comptons son montant. Cette ligne est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -4727,7 +4727,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le levier est identifié (doublons du rapport Ravignon) : nous comptons le montant du candidat. Elle est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le levier est identifié (doublons du rapport Ravignon) : nous comptons le montant du candidat. Cette ligne est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -4766,7 +4766,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le livret donne des enveloppes de coupe : nous comptons leur montant, 24,1 Md€. La ligne « immigration volet État » (3 Md€) est retirée, car elle est déjà comptée dans les lignes de la fiche 9 du livret (le livret fait 200 pour 197) ; la ligne « autres » (4,9 Md€), floue, est traitée à part. À la lecture étroite de leur assiette, trois enveloppes la dépassent : aide au développement (0,33 Md€), MaPrimeRénov' (0,6 à 0,8 Md€), emploi et jeunesse (0,47 Md€). Autre hypothèse : 1,6 Md€ de moins ; rien n'est retiré au solde principal. Une assiette est un plafond, pas un repère de la même mesure : la ligne n'est pas confrontée. Elle est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le livret donne des enveloppes de coupe : nous comptons leur montant, 24,1 Md€. La ligne « immigration volet État » (3 Md€) est retirée, car elle est déjà comptée dans les lignes de la fiche 9 du livret ; la ligne « autres » (4,9 Md€), floue, est traitée à part. Trois coupes dépassent la dépense qu'elles visent, lue au plus étroit : aide au développement (0,33 Md€), MaPrimeRénov' (0,6 à 0,8 Md€), emploi et jeunesse (0,47 Md€), soit 1,4 à 1,6 Md€ au total. Autre hypothèse : 1,6 Md€ de moins ; rien n'est retiré au solde principal. Une assiette est un plafond, pas un repère de la même mesure : la ligne n'est pas confrontée. Cette ligne est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -4804,7 +4804,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le levier est identifié (gel des avoirs), et le montant est borné par l'écart entre les sommes notifiées et les sommes recouvrées : nous comptons le montant du candidat. Elle est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le levier est identifié (gel des avoirs), et le montant est borné par l'écart entre les sommes notifiées et les sommes recouvrées : nous comptons le montant du candidat. Cette ligne est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -4881,7 +4881,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le candidat donne deux chiffres (12 Md€ dans le livret, « près de 9 » sur la page de la mesure) : nous comptons le moins favorable, 9 Md€. Autre hypothèse : 12 Md€. Elle est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le candidat donne deux chiffres (12 Md€ dans le livret, « près de 9 » sur la page de la mesure) : nous comptons le moins favorable, 9 Md€. Autre hypothèse : 12 Md€. Cette ligne est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -4900,7 +4900,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le levier est précis (régimes spéciaux) et son effet progressif : nous comptons le montant du candidat. Elle est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le levier est précis (régimes spéciaux) et son effet progressif : nous comptons le montant du candidat. Cette ligne est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -4938,7 +4938,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le paramètre est publié (plafond de 70 % du SMIC net) : nous comptons le montant du candidat. Elle est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le paramètre est publié (plafond de 70 % du SMIC net) : nous comptons le montant du candidat. Cette ligne est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -4957,7 +4957,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Les paramètres sont publiés (6 mois, plafond) : nous comptons le montant du candidat. Sa méthode est erronée (voir le repère), mais l'écart n'est pas chiffrable. Elle est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Les paramètres sont publiés (6 mois, plafond) : nous comptons le montant du candidat. Sa méthode de calcul est erronée, mais l'écart n'est pas chiffrable. Cette ligne est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -4976,7 +4976,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Les paramètres sont publiés (rechargement 9 ou 12 mois) : nous comptons le montant du candidat. Elle est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Les paramètres sont publiés (rechargement 9 ou 12 mois) : nous comptons le montant du candidat. Cette ligne est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -4995,7 +4995,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Les paramètres sont publiés (300 €, -30 % du salaire) : nous comptons le montant du candidat. Elle est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Les paramètres sont publiés (300 €, -30 % du salaire) : nous comptons le montant du candidat. Cette ligne est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -5147,7 +5147,7 @@
     "facon": "nul",
     "verdict": null,
     "detail": [
-     "Cotisation nouvelle de 1 % des salaires, versée sur des comptes individuels de capitalisation : ce n'est ni une recette ni une dépense publique (méthode, § 2). Elle est neutre pour le solde, et n'est plus une ligne écartée pour un doute sur le mécanisme."
+     "Cotisation nouvelle de 1 % des salaires, versée sur des comptes individuels de capitalisation : ce n'est ni une recette ni une dépense publique (méthode, § 2). Elle est neutre pour le solde."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -5186,7 +5186,7 @@
     "facon": "fragile",
     "verdict": null,
     "detail": [
-     "La mesure est juridiquement fragile : l'économie est conditionnée au référendum. Elle est hors du solde principal, et comptée au montant du candidat avec les mesures fragiles. La condition de cinq ans de résidence est traitée de la même façon pour tous les candidats (choix de l'auteur du 15/11/2026)."
+     "La mesure est juridiquement fragile : l'économie est conditionnée au référendum. Elle est hors du solde principal, et comptée au montant du candidat avec les mesures fragiles. Même traitement que pour la condition de cinq ans de résidence, pour tous les candidats (choix de l'auteur du 15/11/2026)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -5205,7 +5205,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Baisses décidées : leur coût est certain, et il est compté. La mesure n° 79 du site (congé de naissance prolongé jusqu'aux six mois de l'enfant, indemnisé à 70 % du salaire sous plafond, « environ 700 millions d'euros ») n'est pas ajoutée : le livret compte déjà 3 Md€ pour « Familles et transmission d'entreprises », sans détail, et rien ne dit que ce coût s'y ajoute (non trouvé ; pas de double compte, méthode, § 2)."
+     "Baisses annoncées sans condition : leur coût est compté. La mesure n° 79 du site (congé de naissance prolongé jusqu'aux six mois de l'enfant, indemnisé à 70 % du salaire sous plafond, « environ 700 millions d'euros ») n'est pas ajoutée : le livret compte déjà 3 Md€ pour « Familles et transmission d'entreprises », sans détail, et rien ne dit que ce coût s'y ajoute : faute de l'avoir trouvé, nous ne le comptons pas une seconde fois (méthode, § 2)."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -5224,7 +5224,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Le candidat dit la mesure autofinancée. Cette neutralité repose sur 16 heures travaillées en plus, un effet de comportement, qui n'est pas compté. Nous comptons le coût statique sur les heures déjà faites, 4,3 Md€ (chiffre du candidat). Autre hypothèse, la plus favorable au candidat : 0 (lecture de la fiche)."
+     "Le candidat dit la mesure autofinancée. Cette neutralité repose sur 16 heures travaillées en plus, un effet de comportement, qui n'est pas compté. Nous comptons le coût statique sur les heures déjà faites, 4,3 Md€ (chiffre du candidat). Autre hypothèse, la plus favorable au candidat : 0, comme le dit sa fiche."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -5352,7 +5352,7 @@
     "id": "A1",
     "rang": 1,
     "theme": null,
-    "libelle": "200 Md€ d'économies « documentées », non ventilées (hors A6)",
+    "libelle": "200 Md€ d'économies « documentées », non ventilées (hors prestations sociales des étrangers, comptées à part)",
     "annonce_md": 192,
     "annonce": "+192,0",
     "compte_md": 0,
@@ -5401,7 +5401,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Baisse décidée : son coût est certain, et il est compté. Le candidat la dit financée par des économies non détaillées, qui ne sont pas comptées (méthode, § 2 ; confirmé le 24/11/2026). La capitalisation a sa propre ligne depuis le 06/12/2026 (retraites, comptes individuels de capitalisation), entrée sur les pages de son mouvement."
+     "Baisse annoncée sans condition : son coût est compté. Le candidat la dit financée par des économies non détaillées, qui ne sont pas comptées (méthode, § 2). La capitalisation a sa propre ligne depuis le 06/12/2026 (retraites, comptes individuels de capitalisation), ajoutée d'après les pages de son mouvement."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -5411,7 +5411,7 @@
     "id": "A4",
     "rang": 4,
     "theme": null,
-    "libelle": "Baisse des impôts de production (dont C3S et CVAE, ligne A8 incluse)",
+    "libelle": "Baisse des impôts de production (C3S et CVAE comprises)",
     "annonce_md": -40,
     "annonce": "-40,0",
     "compte_md": -40,
@@ -5420,7 +5420,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Enveloppe de 40 Md€, comptée en entier ; la suppression de la C3S et de la CVAE (11,5 Md€, texte ancien) est comprise dedans. Le candidat la dit financée par des économies non détaillées, qui ne sont pas comptées (méthode, § 2 ; confirmé le 24/11/2026)."
+     "Enveloppe de 40 Md€, comptée en entier ; la suppression de la C3S et de la CVAE (11,5 Md€, texte ancien) est comprise dedans. Le candidat la dit financée par des économies non détaillées, qui ne sont pas comptées (méthode, § 2)."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -5439,7 +5439,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Le candidat donne deux affectations à ces 40 Md€ : la dette (dans sa FAQ) et des hausses de rémunération (à Saint-Raphaël). Nous retenons la moins favorable au solde, une dépense de 40 Md€. Autre hypothèse, s'ils vont à la dette : 0. Le candidat les dit financés par des économies non détaillées, qui ne sont pas comptées (méthode, § 2 ; confirmé le 24/11/2026)."
+     "Le candidat donne deux affectations à ces 40 Md€ : la dette (dans sa FAQ) et des hausses de rémunération (à Saint-Raphaël). Nous retenons la moins favorable au solde, une dépense de 40 Md€. Autre hypothèse, s'ils vont à la dette : 0. Le candidat les dit financés par des économies non détaillées, qui ne sont pas comptées (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -5591,7 +5591,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat ne chiffre pas la mesure. Coût : les recettes de l'IFI en 2025 (DGFiP), même repère que chez Éric Zemmour. Le remplacement annoncé, une fiscalité foncière sur des valeurs vénales actualisées, n'a ni taux ni assiette chiffrée : il n'est pas compté (méthode, § 2), comme la compensation de l'impôt sur les sociétés de Marine Le Pen. Choix de l'auteur du 27/11/2026."
+     "Le candidat ne chiffre pas la mesure. Coût : les recettes de l'IFI en 2025, 2,3 Md€ (DGFiP), même repère que chez Éric Zemmour. Le remplacement annoncé, une fiscalité foncière sur des valeurs vénales actualisées, n'a ni taux ni assiette chiffrée : il n'est pas compté (méthode, § 2), comme la compensation de l'impôt sur les sociétés de Marine Le Pen. Choix de l'auteur du 27/11/2026."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -5629,7 +5629,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat ne chiffre pas la mesure. La mesure de la loi du 10 août 2007 ajoutait 4 000 années de détention par an (Infostat Justice n° 118, 2012) : 4 000 x 365 x 129,33 € = 0,189 Md€. Source primaire lue le 27/11/2026 (les comparateurs et agrégateurs ne sont pas admis comme sources, choix de l'auteur du 27/11/2026)."
+     "Le candidat ne chiffre pas la mesure. La mesure de la loi du 10 août 2007 ajoutait 4 000 années de détention par an (Infostat Justice n° 118, 2012) : 4 000 x 365 x 129,33 € = 0,189 Md€. Même calcul pour tous les candidats qui rétablissent des peines planchers (choix de l'auteur du 27/11/2026)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -5667,7 +5667,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Le candidat écrit : « Sur les 27 ou 28 points de cotisation retraite d'aujourd'hui, 24 iraient à la répartition et 3 à la capitalisation » ; « il faudra affecter un point de PIB par an à la capitalisation » ; « Chaque Français pourrait investir ses contributions obligatoires dans un dispositif individuel de son choix ». Des cotisations aujourd'hui affectées à des administrations publiques (régime général, Agirc-Arrco), versées sur des comptes individuels, creusent le solde de leur montant, les pensions en cours étant supposées maintenues (méthode, § 2). Le candidat donne deux chiffres le même jour ; nous comptons le moins favorable au solde, un point de PIB par an, soit 30,2 Md€ (convention du rapport). Autre hypothèse : trois points de cotisation, environ 22,2 Md€ (3 % de la masse salariale du privé soumise à cotisations en 2025, environ 740 Md€ : somme des quatre trimestres reconstitués à partir du quatrième, 185,9 Md€, et des glissements trimestriels, Urssaf, Stat'ur n° 415 ; calcul de l'auteur). C'est un montant annuel sans année, lu comme en vigueur en 2032. Ne sont pas comptées, faute de durée : la désindexation des pensions au-dessus d'au moins 2 000 € et le retour sur l'abattement de 10 % « certaines années ». L'objectif de 40 % des retraites capitalisées (116 Md€), sans calendrier, n'est pas chiffré. Historique : jusqu'au 06/12/2026, la ligne n'était pas entrée (presse seule)."
+     "Le candidat écrit : « Sur les 27 ou 28 points de cotisation retraite d'aujourd'hui, 24 iraient à la répartition et 3 à la capitalisation » ; « il faudra affecter un point de PIB par an à la capitalisation » ; « Chaque Français pourrait investir ses contributions obligatoires dans un dispositif individuel de son choix ». Des cotisations aujourd'hui affectées à des administrations publiques (régime général, Agirc-Arrco), versées sur des comptes individuels, creusent le solde de leur montant, les pensions en cours étant supposées maintenues (méthode, § 2). Le candidat donne deux chiffres le même jour ; nous comptons le moins favorable au solde, un point de PIB par an, soit 30,2 Md€ (valeur du point de PIB dans tout le rapport). Autre hypothèse : trois points de cotisation, environ 22,2 Md€ (3 % de la masse salariale du privé soumise à cotisations en 2025, environ 740 Md€ : somme des quatre trimestres reconstitués à partir du quatrième, 185,9 Md€, et des glissements trimestriels, Urssaf, Stat'ur n° 415 ; calcul de l'auteur). C'est un montant annuel sans année, lu comme en vigueur en 2032. Ne sont pas comptées, faute de durée : la désindexation des pensions au-dessus d'au moins 2 000 € et le retour sur l'abattement de 10 % « certaines années ». L'objectif de 40 % des retraites capitalisées (116 Md€), sans calendrier, n'est pas chiffré. Historique : jusqu'au 06/12/2026, la mesure n'était connue que par la presse et n'était pas comptée."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -5747,7 +5747,7 @@
     "facon": "confrontee",
     "verdict": "Surestimé",
     "detail": [
-     "Ce qui disparaît avec la politique de la ville, ce sont ses dépenses propres, pas les crédits de droit commun que le document de politique transversale « Ville » recense dans les quartiers (prestations, écoles, police : 19,98 Md€ au PLF 2026, dont 12,62 Md€ de prime d'activité et autres prestations ; selon le Sénat, cette « évaluation ne peut pas être considérée comme un chiffrage réel »). Repère de 0,751 Md€, crédits de l'État au PLF 2027 (programme 147, 0,6191 ; dotation politique de la ville, 0,1316 en crédits de paiement ; Sénat, rapports généraux du 19/11/2026), à 1,707 Md€ en 2032 (calcul de l'auteur) : programme 147 hors contribution de l'État au renouvellement urbain (0,4905), paiements du nouveau programme national de renouvellement urbain (NPNRU) par l'ANRU, quelle que soit leur ressource (État, Action Logement, bailleurs ; 4,6 Md€ de 2028 à 2032 selon le Sénat, rapport d'information n° 616, soit 0,92 par an), dotation politique de la ville (0,1316) et dépenses fiscales de la politique de la ville encore en vigueur en 2032 (0,165 : nouvelle exonération en quartier prioritaire, 0,155 à terme, et foncière solidaire, 0,010 ; l'abattement de taxe foncière prend fin en 2031 et le coût de l'exonération des zones franches en 2032 n'est pas trouvé). L'ANRU, Action Logement Services et la Caisse de garantie du logement locatif social sont des administrations publiques (Insee, liste des ODAC, 2023). Écart : 8 - 1,707 à 8 - 0,751. Origine : données officielles (Sénat, PLF 2027 et rapport n° 616) ; calcul de l'auteur, 2027 et 2032.",
+     "Ce qui disparaît avec la politique de la ville, ce sont ses dépenses propres, pas les crédits de droit commun que le document de politique transversale « Ville » recense dans les quartiers (prestations, écoles, police : 19,98 Md€ au PLF 2026, dont 12,62 Md€ de prime d'activité et autres prestations ; selon le Sénat, cette « évaluation ne peut pas être considérée comme un chiffrage réel »). Repère de 0,751 Md€, crédits de l'État au PLF 2027 (programme 147, 0,6191 ; dotation politique de la ville, 0,1316 en crédits de paiement ; Sénat, rapports généraux du 19/11/2026), à 1,707 Md€ en 2032 (calcul de l'auteur) : programme 147 hors contribution de l'État au renouvellement urbain (0,4905), paiements du nouveau programme national de renouvellement urbain (NPNRU) par l'ANRU, quelle que soit leur ressource (État, Action Logement, bailleurs ; 4,6 Md€ de 2028 à 2032 selon le Sénat, rapport d'information n° 616, soit 0,92 par an), dotation politique de la ville (0,1316) et dépenses fiscales de la politique de la ville encore en vigueur en 2032 (0,165 : nouvelle exonération en quartier prioritaire, 0,155 à terme, et foncière solidaire, 0,010 ; l'abattement de taxe foncière prend fin en 2031 et le coût de l'exonération des zones franches en 2032 n'est pas trouvé). L'ANRU, Action Logement Services et la Caisse de garantie du logement locatif social sont des administrations publiques (Insee, liste des ODAC, 2023). Écart : de 6,293 à 7,249 Md€ (8 - 1,707 ; 8 - 0,751). Origine : données officielles (Sénat, PLF 2027 et rapport n° 616) ; calcul de l'auteur, 2027 et 2032.",
      "Dans le solde de 2032 : Le plan annonce 8 Md€. Nous comptons 1,707 Md€, avec le plus petit écart de nos fourchettes (6,293 Md€) : notre incertitude profite au candidat. Autre hypothèse : 0,751 Md€ (écart de 7,249 Md€)."
     ],
     "phare": false,
@@ -5767,7 +5767,7 @@
     "facon": "confrontee",
     "verdict": "Surestimé",
     "detail": [
-     "Anah : 4,01 Md€ de budget d'aides en 2026 après un gel de crédits (délibération du 14/10/2026, LCP du 15/10/2026 ; 4,38 Md€ votés à l'origine), dont 1,4 Md€ de dotation de l'État en 2026 et 1,2 Md€ en 2027 (annexe au projet de loi de finances pour 2027, d'après l'AFP). Écart : 6 - 4,01 à 6 - 1,2. Origine : donnée officielle relayée par LCP et l'AFP, 2026.",
+     "Anah : 4,01 Md€ de budget d'aides en 2026 après un gel de crédits (délibération du 14/10/2026, LCP du 15/10/2026 ; 4,38 Md€ votés à l'origine), dont 1,4 Md€ de dotation de l'État en 2026 et 1,2 Md€ en 2027 (annexe au projet de loi de finances pour 2027, d'après l'AFP). Écart : de 1,99 à 4,8 Md€ (6 - 4,01 ; 6 - 1,2). Origine : donnée officielle relayée par LCP et l'AFP, 2026.",
      "Dans le solde de 2032 : Le plan annonce 6 Md€. Nous comptons 4,01 Md€, avec le plus petit écart de nos fourchettes (1,99 Md€) : notre incertitude profite au candidat. Autre hypothèse : 1,2 Md€ (écart de 4,8 Md€)."
     ],
     "phare": false,
@@ -5778,7 +5778,7 @@
     "id": "L9",
     "rang": 3,
     "theme": null,
-    "libelle": "Suppression de l'Ademe, hors renouvelables (ligne 6)",
+    "libelle": "Suppression de l'Ademe, hors soutien aux renouvelables, compté à part",
     "annonce_md": 3.4,
     "annonce": "+3,4",
     "compte_md": 3.4,
@@ -5787,7 +5787,7 @@
     "facon": "confrontee",
     "verdict": "Surestimé possible",
     "detail": [
-     "Ademe : 2,094 Md€ d'autorisations d'engagement au PLF 2026 ; 3,4 Md€ de crédits gérés pour le compte de l'État selon l'agence (Reporterre, 2025). Écart : 0 à 3,4 - 2,094. Origine : donnée officielle (PLF 2026) ; chiffre de l'agence relayé par la presse, 2025 et 2026.",
+     "Ademe : 2,094 Md€ d'autorisations d'engagement au PLF 2026 ; 3,4 Md€ de crédits gérés pour le compte de l'État selon l'agence (Reporterre, 2025). Écart : de 0 à 1,31 Md€ (3,4 - 2,094). Origine : donnée officielle (PLF 2026) ; chiffre de l'agence relayé par la presse, 2025 et 2026.",
      "Dans le solde de 2032 : Le plan annonce 3,4 Md€. Nous comptons 3,4 Md€, avec le plus petit écart de nos fourchettes (0 Md€) : notre incertitude profite au candidat. Autre hypothèse : 2,09 Md€ (écart de 1,31 Md€)."
     ],
     "phare": false,
@@ -5848,7 +5848,7 @@
     "detail": [
      "Verdict : surestimé possible (montant dans la fourchette des repères, de 1,21 à 1,57 Md€).",
      "Fin de l'AME sans remplacement : 1,21 Md€ de crédits et environ 1,57 Md€ de dépense réelle attendue en 2027 (Sénat, PLF 2027, mission Santé) ; 0,7 Md€ pour une AME remplacée par une aide d'urgence, autre mesure (Institut Montaigne, 2024). 1,3 Md€ entre dans la fourchette. Origine : donnée officielle (Sénat) ; chiffrage d'un tiers (Institut Montaigne), 2024 et 2026.",
-     "Dans le solde de 2032 : Le plan annonce 1,3 Md€. Nous comptons 1,3 Md€, avec le plus petit écart de nos fourchettes (0 Md€) : notre incertitude profite au candidat. Autre hypothèse : 1,21 Md€ (écart de 0,09 Md€). Fin de l'AME : fourchette de 1,21 à 1,57 Md€ (Sénat, PLF 2027)."
+     "Dans le solde de 2032 : Le plan annonce 1,3 Md€. Nous comptons 1,3 Md€, avec le plus petit écart de nos fourchettes (0 Md€) : notre incertitude profite au candidat. Autre hypothèse : 1,21 Md€ (écart de 0,09 Md€)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -5867,7 +5867,7 @@
     "facon": "confrontee",
     "verdict": "Surestimé",
     "detail": [
-     "Privatisation hors France Médias Monde : 2 Md€ (Institut Montaigne, programme du RN, 2024) ; concours publics à l'audiovisuel public : 3,82 Md€ au PLF 2027. Écart : 4 - 3,82 à 4 - 2. Origine : chiffrage d'un tiers (Institut Montaigne) ; donnée officielle (PLF 2027), 2024 et 2026.",
+     "Privatisation hors France Médias Monde : 2 Md€ (Institut Montaigne, programme du RN, 2024) ; concours publics à l'audiovisuel public : 3,82 Md€ au PLF 2027. Écart : de 0,18 à 2 Md€ (4 - 3,82 ; 4 - 2). Origine : chiffrage d'un tiers (Institut Montaigne) ; donnée officielle (PLF 2027), 2024 et 2026.",
      "Dans le solde de 2032 : Le plan annonce 4 Md€. Nous comptons 3,82 Md€, avec le plus petit écart de nos fourchettes (0,18 Md€) : notre incertitude profite au candidat. Autre hypothèse : 2 Md€ (écart de 2 Md€)."
     ],
     "phare": false,
@@ -5925,7 +5925,7 @@
     "facon": "fragile",
     "verdict": null,
     "detail": [
-     "La mesure est juridiquement fragile : elle est hors du solde principal, et comptée au montant annoncé avec les mesures fragiles. Mettre fin aux contrats en cours porte atteinte à des contrats légalement conclus (Conseil constitutionnel, 28 décembre 2020). Le plan ne dit pas s'il vise les contrats en cours ; la part qui viendrait des seuls nouveaux contrats n'est pas trouvée (rapport de la Cour des comptes de mars 2026 lu), et la ligne entière est classée (lecture de l'auteur)."
+     "La mesure est juridiquement fragile : elle est hors du solde principal, et comptée au montant annoncé avec les mesures fragiles. Mettre fin aux contrats en cours porte atteinte à des contrats légalement conclus (Conseil constitutionnel, 28 décembre 2020). Le plan ne dit pas s'il vise les contrats en cours ; la part qui viendrait des seuls nouveaux contrats n'est pas trouvée dans le rapport de la Cour des comptes de mars 2026, et la ligne entière est classée fragile (lecture de l'auteur)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -6001,7 +6001,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Mesure précise (suppression de la mise en relation), sans repère public : nous comptons le chiffre du candidat. Elle est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Mesure précise (suppression de la mise en relation), sans repère public : nous comptons le chiffre du candidat. Cette ligne est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -6059,7 +6059,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Mesure précise (CESE et Ceser), sans repère public : nous comptons le chiffre du candidat. La ligne reste dans le solde strict : elle s'appuie sur une donnée officielle (budget du CESE au PLF 2026 ; budgets des Ceser)."
+     "Mesure précise (CESE et Ceser), sans chiffrage d'un tiers de la même mesure : nous comptons le chiffre du candidat. La ligne reste dans le solde strict : elle s'appuie sur une donnée officielle (budget du CESE au PLF 2026 ; budgets des Ceser)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -6097,7 +6097,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Mesure précise, que personne n'a chiffrée : nous comptons le chiffre du candidat. Elle est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne. Il existe un plafond brut, qui n'est pas une économie : le parc généraliste coûtait 2,3 Md€ en 2024 pour 192 570 personnes, dont 39 000 à 78 000 en situation irrégulière (IGF, IGAS et IGA, 2025 ; la borne haute est une extrapolation que la mission dit fragile). La ligne n'est pas classée juridiquement fragile : le texte en cause est une loi ordinaire. En droit, le Comité européen des droits sociaux a jugé en 2014, contre les Pays-Bas, que refuser l'hébergement d'urgence aux adultes en situation irrégulière violait la Charte sociale européenne ; aucune décision visant la France n'a été trouvée."
+     "Mesure précise, que personne n'a chiffrée : nous comptons le chiffre du candidat. Cette ligne est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne. Il existe un plafond brut, qui n'est pas une économie : le parc généraliste coûtait 2,3 Md€ en 2024 pour 192 570 personnes, dont 39 000 à 78 000 en situation irrégulière (IGF, IGAS et IGA, 2025 ; la borne haute est une extrapolation que la mission dit fragile). La ligne n'est pas classée juridiquement fragile : le texte en cause est une loi ordinaire. En droit, le Comité européen des droits sociaux a jugé en 2014, contre les Pays-Bas, que refuser l'hébergement d'urgence aux adultes en situation irrégulière violait la Charte sociale européenne ; aucune décision visant la France n'a été trouvée."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -6154,7 +6154,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Mesure précise (aides à la presse), sans repère public : nous comptons le chiffre du candidat. Les aides directes à la presse font 0,178 Md€ au PLF 2027 ; les 0,022 Md€ au-delà supposent une assiette élargie aux dépenses fiscales. La ligne reste dans le solde strict : elle s'appuie sur une donnée officielle (aides directes à la presse au PLF 2027)."
+     "Mesure précise (aides à la presse), sans chiffrage d'un tiers de la même mesure : nous comptons le chiffre du candidat. Les aides directes à la presse font 0,178 Md€ au PLF 2027 ; les 0,022 Md€ au-delà supposent une assiette élargie aux dépenses fiscales. La ligne reste dans le solde strict : elle s'appuie sur une donnée officielle (aides directes à la presse au PLF 2027)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -6173,7 +6173,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Mesure précise, sans repère public : nous comptons le chiffre du candidat. La subvention de l'État au fonds paritaire fait 0,035 Md€ en 2025 ; les 0,065 Md€ au-delà supposent une assiette élargie au crédit d'impôt ou à la contribution des employeurs. La ligne reste dans le solde strict : elle s'appuie sur une donnée officielle (subvention de l'État au fonds paritaire)."
+     "Mesure précise, sans chiffrage d'un tiers de la même mesure : nous comptons le chiffre du candidat. La subvention de l'État au fonds paritaire fait 0,035 Md€ en 2025 ; les 0,065 Md€ au-delà supposent une assiette élargie au crédit d'impôt ou à la contribution des employeurs. La ligne reste dans le solde strict : elle s'appuie sur une donnée officielle (subvention de l'État au fonds paritaire)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -6192,7 +6192,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat ne chiffre pas la mesure dans son plan. Nous comptons 70,3 % des 152,4 Md€ de CSG de 2024 (DREES, tableau 1), soit 107,1 Md€. Autres hypothèses : 108,1 Md€ (70,3 % des 153,8 Md€ de CSG brute, Commission des comptes de la Sécurité sociale) ; la plus favorable au candidat, 87,5 Md€ (chiffre du livre de Sarah Knafo, « Le Casse du siècle », non lu directement ; connu par deux sources : citation du livre par BFMTV le 02/09/2026, lue dans sa reprise par Yahoo, et tribune d'Économie Matin, qui donne la page 185)."
+     "Le candidat ne chiffre pas la mesure dans son plan. Nous comptons la part de la CSG prélevée sur les revenus d'activité, 70,3 % des 152,4 Md€ de CSG de 2024 (DREES, tableau 1), soit 107,1 Md€. Autres hypothèses : 108,1 Md€ (70,3 % des 153,8 Md€ de CSG brute, Commission des comptes de la Sécurité sociale) ; la plus favorable au candidat, 87,5 Md€ (chiffre du livre de Sarah Knafo, « Le Casse du siècle », non lu directement ; connu par deux sources : citation du livre par BFMTV le 02/09/2026, lue dans sa reprise par Yahoo, et tribune d'Économie Matin, qui donne la page 185)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -6230,7 +6230,7 @@
     "facon": "fragile",
     "verdict": null,
     "detail": [
-     "Le candidat a fait deux promesses (un tiers de l'accise en mai, 40 centimes en novembre) : nous analysons la plus récente, qui est aussi la moins favorable au solde. Coût : 0,40 € x 47,5 milliards de litres = 19,0 Md€ (calcul de l'auteur). Autre hypothèse, la plus favorable au candidat : 12 Md€, le chiffre de Sarah Knafo (manque à gagner de la baisse de l'accise sur son simulateur combienjegagne.fr, lu le 23/11/2026) ; elle parle pour son camp et non comme tiers, son chiffre est rangé du côté « ce que dit le candidat » (choix de l'auteur du 23/11/2026). La mesure est juridiquement fragile, l'accise passant sous les minima de la directive 2003/96/CE : elle est hors du solde principal, comptée avec les mesures fragiles. Historique : jusqu'au 23/11/2026, l'hypothèse favorable était de 10,5 Md€ ; le montant compté n'a pas changé."
+     "Le candidat a fait deux promesses (un tiers de l'accise en mai, 40 centimes en novembre) : nous analysons la plus récente, qui est aussi la moins favorable au solde. Coût : 0,40 € x 47,5 milliards de litres = 19,0 Md€ (calcul de l'auteur). Autre hypothèse, la plus favorable au candidat : 12 Md€, le chiffre de Sarah Knafo (manque à gagner de la baisse de l'accise sur son simulateur combienjegagne.fr, lu le 23/11/2026) ; elle parle pour son camp et non comme tiers, son chiffre est rangé du côté « ce que dit le candidat » (choix de l'auteur du 23/11/2026). La mesure est juridiquement fragile, l'accise passant sous les minima de la directive 2003/96/CE : elle est hors du solde principal, où ce coût ne figure donc pas, et comptée avec les mesures fragiles. Historique : jusqu'au 23/11/2026, l'hypothèse favorable était de 10,5 Md€ ; le montant compté n'a pas changé."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -6249,7 +6249,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat ne chiffre pas la mesure. Nous comptons les recettes de l'IFI en 2025 (DGFiP)."
+     "Le candidat ne chiffre pas la mesure. Nous comptons les recettes de l'IFI en 2025, 2,3 Md€ (DGFiP)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -6325,7 +6325,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le candidat dit : « La réforme du chômage va rapporter 30 milliards » (annonce orale, rapportée par deux sources de presse : compte rendu d'Europe 1, Économie Matin). Les leviers et les paramètres sont nommés : nous comptons le chiffre du candidat (méthode, § 2). Elle est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne. Aucun tiers n'a chiffré ces paramètres : l'Unédic a chiffré la réforme de 2024 (4 à 5,4 Md€), repère d'autres programmes, qui n'est pas la même mesure. Vérification partielle de l'auteur sur les données de l'Unédic (choix de l'auteur du 27/11/2026) : deux des quatre paramètres sont chiffrables, la fin de l'indemnisation après une rupture conventionnelle (9,4 Md€ de dépenses d'allocation en 2024 ; Unédic, panorama statistique, 2026) et la durée ramenée à douze mois (près de 6 Md€ ; scénario interne de l'Unédic de mai 2024, rapporté par Le Monde et l'AFP), qui recoupe en partie la précédente. Trois mois de travail pour un mois indemnisé et une allocation de 75 % puis 50 % du salaire, plus élevée au départ qu'aujourd'hui, ne sont pas chiffrables avec les données publiées. La somme des deux premiers (15,4 Md€ au plus) ne borne pas l'ensemble : le chiffre du candidat est compté, non vérifiable, notre incertitude lui profitant."
+     "Le candidat dit : « La réforme du chômage va rapporter 30 milliards » (annonce orale, rapportée par deux sources de presse : compte rendu d'Europe 1, Économie Matin). Les leviers et les paramètres sont nommés : nous comptons le chiffre du candidat (méthode, § 2). Cette ligne est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne. Aucun tiers n'a chiffré ces paramètres : l'Unédic a chiffré la réforme de 2024 (4 à 5,4 Md€), repère d'autres programmes, qui n'est pas la même mesure. Vérification partielle de l'auteur sur les données de l'Unédic (choix de l'auteur du 27/11/2026) : deux des quatre paramètres sont chiffrables, la fin de l'indemnisation après une rupture conventionnelle (9,4 Md€ de dépenses d'allocation en 2024 ; Unédic, panorama statistique, 2026) et la durée ramenée à douze mois (près de 6 Md€ ; scénario interne de l'Unédic de mai 2024, rapporté par Le Monde et l'AFP), qui recoupe en partie la précédente. Trois mois de travail pour un mois indemnisé et une allocation de 75 % puis 50 % du salaire, plus élevée au départ qu'aujourd'hui, ne sont pas chiffrables avec les données publiées. La somme des deux premiers (15,4 Md€ au plus) ne borne pas l'ensemble : le chiffre du candidat est compté, non vérifiable, notre incertitude lui profitant."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -6479,7 +6479,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "La candidate ne chiffre pas la mesure. Règle de proportion sur le chiffrage de l'Institut Montaigne (2024 : 19,2 Md€ pour +14,39 %), même base que pour François Ruffin, Raphaël Glucksmann et Jean-Luc Mélenchon. La hausse est de 5,4 % depuis 1 897,35 € brut (1er décembre 2026, décret n° 2026-1082 du 25/11/2026). Les 3,7 Md€ de masse salariale publique sont retirés, car ils sont déjà comptés dans la hausse des catégories C et B : 15,5 x 5,4 / 14,39 = 5,82 Md€. Autre hypothèse : +7,1 % depuis 1 867,02 € (juin 2026), masse publique comprise, soit 9,50 Md€."
+     "La candidate ne chiffre pas la mesure. Règle de proportion sur le chiffrage de l'Institut Montaigne (2024 : 19,2 Md€ pour +14,39 %), même base que pour François Ruffin, Raphaël Glucksmann et Jean-Luc Mélenchon. La hausse est de 5,4 % depuis 1 897,35 € brut (1er décembre 2026, décret n° 2026-1082 du 25/11/2026). Les 3,7 Md€ de masse salariale publique sont retirés, car ils sont déjà comptés dans la hausse des catégories C et B : 15,5 x 5,4 / 14,39 = 5,82 Md€. Autre hypothèse : +7,1 % (7,12 % avant arrondi) depuis 1 867,02 € (juin 2026), masse publique comprise, soit 9,50 Md€."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -6555,7 +6555,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "La candidate ne chiffre pas la mesure. La garantie vaut 50 % du SMIC net du programme (2 000 € brut : 791,6 €). Pour les foyers au RSA (651,69 € en avril 2026) : 1 840 200 foyers (DREES, fin 2024) x 139,9 € x 12 = 3,09 Md€, au taux d'une personne seule, nouveaux entrants non comptés. Pour les jeunes de 18 à 24 ans : 420 000 (Observatoire des inégalités, 2021) x 791,6 € x 12 = 3,99 Md€. Autre hypothèse : avec 4,6 Md€ pour les jeunes (DREES, 2016), 7,69 Md€. Une vérification au SMIC actuel (739 €) trouve 5,65 Md€."
+     "La candidate ne chiffre pas la mesure. La garantie vaut 50 % du SMIC net du programme (2 000 € brut), soit 791,6 € par mois. Pour les foyers au RSA (651,69 € en avril 2026) : 1 840 200 foyers (DREES, fin 2024) x 139,9 € x 12 = 3,09 Md€, au taux d'une personne seule, nouveaux entrants non comptés. Pour les jeunes de 18 à 24 ans : 420 000 (Observatoire des inégalités, 2021) x 791,6 € x 12 = 3,99 Md€. Autre hypothèse : avec 4,6 Md€ pour les jeunes (DREES, 2016), 7,69 Md€. Une vérification au SMIC actuel (739 €) trouve 5,65 Md€."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -6612,7 +6612,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "La candidate ne chiffre pas la mesure. Le programme rend ce congé obligatoire (p. 124) : tous les seconds parents le prennent en entier, y compris ceux qui ne prennent pas le congé actuel. Coût constaté en 2023 : 700 M€ d'indemnités de paternité et d'accueil du jeune enfant pour 25 jours, avec un recours de 71 % (rapport de la mission d'information sur les congés parentaux, commission des affaires sociales de l'Assemblée nationale, compte rendu du 15/10/2025), soit 39,4 M€ par jour pour tous les seconds parents. Nous comptons 112 jours x 39,4 M€ = 4,42 Md€, moins la dépense actuelle (0,70 Md€), soit 3,72 Md€. Les indemnités sont supposées plafonnées comme aujourd'hui : le surcoût d'un congé payé « à 100 % du salaire mensuel de base » au-dessus du plafond n'est pas trouvé, il n'est pas compté. Historique : avant le 06/12/2026, seuls les 87 jours ajoutés étaient comptés (4,44 Md€ sur l'estimation de l'Élysée de 2020, puis 3,43 Md€ sur le coût constaté)."
+     "La candidate ne chiffre pas la mesure. Le programme rend ce congé obligatoire (p. 124) : tous les seconds parents le prennent en entier, y compris ceux qui ne prennent pas le congé actuel. Coût constaté en 2023 : 700 M€ d'indemnités de paternité et d'accueil du jeune enfant pour 25 jours, avec un recours de 71 % (rapport de la mission d'information sur les congés parentaux, commission des affaires sociales de l'Assemblée nationale, compte rendu du 15/10/2025), soit 39,4 M€ par jour pour tous les seconds parents. Nous comptons 112 jours x 39,4 M€ (39,44 avant arrondi) = 4,42 Md€, moins la dépense actuelle (0,70 Md€), soit 3,72 Md€. Les indemnités sont supposées plafonnées comme aujourd'hui : le surcoût d'un congé payé « à 100 % du salaire mensuel de base » au-dessus du plafond n'est pas trouvé, il n'est pas compté. Historique : avant le 06/12/2026, seuls les 87 jours ajoutés étaient comptés (4,44 Md€ sur l'estimation de l'Élysée de 2020, puis 3,43 Md€ sur le coût constaté)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -6747,7 +6747,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "La candidate ne chiffre pas la mesure. Abroger ces réformes coûte ce qu'elles rapportent. Réforme 2019-2021 : 2,26 Md€ par an (Unédic, 2021). Contracyclicité de 2023 : 4,2 à 4,5 Md€ par an en régime de croisière (Unédic, 2023)."
+     "La candidate ne chiffre pas la mesure. Abroger ces réformes coûte ce qu'elles rapportent. Réforme 2019-2021 : 2,26 Md€ par an (Unédic, 2021). Modulation des droits selon la conjoncture (« contracyclicité ») de 2023 : 4,2 à 4,5 Md€ par an en régime de croisière (Unédic, 2023). Nous comptons 2,26 + 4,2 = 6,46 Md€, le bas de la fourchette ; autre hypothèse : 6,76 Md€."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -6804,7 +6804,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "La candidate ne chiffre pas la mesure. Un point de CSG vaut 16,9 à 18,0 Md€ (calcul de l'auteur sur la CSG 2024, DREES ; même repère que pour Dominique de Villepin et Éric Zemmour ; 17,6 Md€ en 2024 selon le rapport de la Sécurité sociale). Autre hypothèse : le point hors revenus du capital, déjà visés par la ligne « CSG sur les revenus du capital +3 points », soit 15,06 Md€. La progressivité, sans barème, n'est pas chiffrée."
+     "La candidate ne chiffre pas la mesure. Un point de CSG vaut 16,9 à 18,0 Md€ (calcul de l'auteur sur la CSG 2024, DREES ; même repère que pour Dominique de Villepin et Éric Zemmour ; 17,6 Md€ en 2024 selon le rapport de la Sécurité sociale). Nous comptons 18,0 Md€, la valeur la plus favorable à la candidate. Autre hypothèse : le point hors revenus du capital, déjà visés par la ligne « CSG sur les revenus du capital +3 points », soit 15,06 Md€. La progressivité, sans barème, n'est pas chiffrée."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -6823,7 +6823,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "La candidate ne chiffre pas la mesure. Repère : +1,4 point sur tous les revenus du capital rapporte 2,7 à 2,8 Md€ (chiffrages du PLFSS 2026 cités en séance). Règle de proportion pour 3 points : x 3 / 1,4."
+     "La candidate ne chiffre pas la mesure. Repère : +1,4 point sur tous les revenus du capital rapporte 2,7 à 2,8 Md€ (chiffrages du PLFSS 2026 cités en séance). Règle de proportion pour 3 points (x 3 / 1,4) : 5,8 à 6,0 Md€ ; nous comptons 6,0 Md€."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -7032,7 +7032,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "La candidate ne chiffre pas la mesure. L'enseignement privé sous contrat a un coût total de 13,83 Md€ en 2022, dont 10,4 Md€ de fonds publics (DEPP, citée par la mission Vannier-Weissberg, 2024). À 50 %, le financement public serait de 6,92 Md€ : l'économie est de 3,49 Md€."
+     "La candidate ne chiffre pas la mesure. L'enseignement privé sous contrat a un coût total de 13,83 Md€ en 2022, dont 10,4 Md€ de fonds publics (DEPP, citée par la mission Vannier-Weissberg, 2024). À 50 %, le financement public serait de 6,92 Md€ : l'économie est de 3,49 Md€ (calculée avant arrondi)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -7146,7 +7146,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "La candidate ne chiffre pas la mesure. Il n'existe pas de chiffrage à 1,6 SMIC. Nous comptons 8 Md€, le rendement au-delà de 2 SMIC (A.-L. Delatte, citée au Sénat, PLFSS 2025), borne basse de la mesure. Autres repères : 10 Md€ au-delà de 1,4 SMIC (FO) ; 6 Md€ au-delà de 2 SMIC (G. Cette). Ces repères sont antérieurs à la réforme de 2026, qui a déjà réduit une partie de ces exonérations ; un repère postérieur n'a pas été trouvé, et les repères antérieurs sont gardés (limite 11 de la méthode)."
+     "La candidate ne chiffre pas la mesure. Il n'existe pas de chiffrage à 1,6 SMIC. Nous comptons 8 Md€, le rendement au-delà de 2 SMIC (A.-L. Delatte, citée au Sénat, PLFSS 2025), borne basse de la mesure, puisqu'un seuil à 2 SMIC rapporte moins qu'un seuil à 1,6 SMIC. Autres repères : 10 Md€ au-delà de 1,4 SMIC (FO) ; 6 Md€ au-delà de 2 SMIC (G. Cette). Ces repères sont antérieurs à la réforme de 2026, qui a déjà réduit une partie de ces exonérations ; un repère postérieur n'a pas été trouvé, et les repères antérieurs sont gardés (limite 11 de la méthode)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -7317,7 +7317,7 @@
     "facon": "non",
     "verdict": null,
     "detail": [
-     "Bénéficiaires du RSA et masse salariale au SMIC à Mayotte, rendement de la CVEC : non trouvés. Rien n'est compté."
+     "Bénéficiaires du RSA et masse salariale au SMIC à Mayotte : non trouvés. Rien n'est compté."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -7395,7 +7395,7 @@
     "detail": [
      "Verdict : surestimé possible (montant dans la fourchette des repères).",
      "Livret « Pour un État-providence climatique » (24/11/2026), p. 7, et proposition de loi n° 3128 (article 3) : « environ 1 milliard d'euros par an », sur les revenus d'activité des salariés et des agents publics. Repère du rendement brut : 0,1 % x 739,9 Md€ de masse salariale privée de 2025 (Urssaf) = 0,74, à 0,1 % x (739,9 + 370,0 Md€ de rémunération des agents publics de 2025, cotisations employeur comprises, Insee) = 1,11, majorant ; le montant de la candidate est dans la fourchette. Le solde ne compte que la part privée (0,74) : la part des employeurs publics est interne aux administrations. Origine : calcul de l'auteur à partir de données officielles (Urssaf ; Insee, comptes nationaux), 2025.",
-     "Dans le solde de 2032 : La candidate écrit : « Le rendement d'une telle cotisation serait d'environ 1 milliard d'euros par an » (livret, p. 7 ; proposition de loi n° 3128). L'assiette couvre les revenus d'activité des salariés et des agents publics. Nous comptons la seule masse salariale privée de 2025 : 0,1 % x 739,9 Md€ (Urssaf) = 0,74 Md€. La part payée par les employeurs publics est interne aux administrations (même traitement que sa cotisation vieillesse). Repère du rendement brut : de 0,74 à 1,11 Md€ avec la rémunération des agents publics de 2025, cotisations employeur comprises (Insee, majorant). Le montant de la candidate est dans la fourchette : l'écart est nul, de 0,26 Md€ au bas de la fourchette."
+     "Dans le solde de 2032 : La candidate écrit : « Le rendement d'une telle cotisation serait d'environ 1 milliard d'euros par an » (livret, p. 7 ; proposition de loi n° 3128). L'assiette couvre les revenus d'activité des salariés et des agents publics. Nous comptons la seule masse salariale privée de 2025 : 0,1 % x 739,9 Md€ (Urssaf) = 0,74 Md€. La part payée par les employeurs publics est interne aux administrations (même traitement que sa cotisation vieillesse). Repère du rendement brut : de 0,74 à 1,11 Md€ avec la rémunération des agents publics de 2025, cotisations employeur comprises (Insee, majorant). Le montant de la candidate est dans la fourchette : l'écart est tenu pour nul. Il dépasse de 0,26 Md€ le bas de cette fourchette, que nous comptons."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -7627,7 +7627,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Le candidat écrit : « à hauteur de 15 milliards annuels, versés sur les comptes individuels ». De l'argent public versé sur des comptes individuels creuse le solde de son montant (méthode, § 2). Les revenus du Fonds France, s'ils financent ces versements, sont des revenus d'actifs publics : il n'y a donc pas d'autre hypothèse à 0. Le classement du Fonds France, à créer, n'est pas vérifiable."
+     "Le candidat écrit : « à hauteur de 15 milliards annuels, versés sur les comptes individuels ». De l'argent public versé sur des comptes individuels creuse le solde de son montant (méthode, § 2). Même si les revenus du Fonds France payaient ces versements, ce serait de l'argent public : le coût reste de 15 Md€, sans autre hypothèse à 0. On ne peut pas savoir si ce fonds, qui n'existe pas encore, serait classé dans les administrations publiques."
     ],
     "phare": true,
     "hors_annonce": false,

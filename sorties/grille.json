@@ -5970,7 +5970,7 @@
     {
      "id": "A1",
      "mesure_id": "lisnard.a1",
-     "libelle": "200 Md€ d'économies « documentées », non ventilées (hors A6)",
+     "libelle": "200 Md€ d'économies « documentées », non ventilées (hors prestations sociales des étrangers, comptées à part)",
      "nature": "économie",
      "montant_candidat": 192,
      "categorie": "non rattaché",
@@ -6021,7 +6021,7 @@
     {
      "id": "A4",
      "mesure_id": "lisnard.a4",
-     "libelle": "Baisse des impôts de production (dont C3S et CVAE, ligne A8 incluse)",
+     "libelle": "Baisse des impôts de production (C3S et CVAE comprises)",
      "nature": "coût",
      "montant_candidat": 40,
      "categorie": "enveloppe",
@@ -6471,7 +6471,7 @@
     {
      "id": "L9",
      "mesure_id": "zemmour.l9",
-     "libelle": "Suppression de l'Ademe, hors renouvelables (ligne 6)",
+     "libelle": "Suppression de l'Ademe, hors soutien aux renouvelables, compté à part",
      "nature": "économie ou recette",
      "montant_candidat": 3.4,
      "categorie": "confrontée",

@@ -101,7 +101,7 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 ## impots_production_baisse : lignes sans repère alors que la mesure type en a un
 
 - `philippe.a2` (enveloppe) : 50 Md€ d'impôts de production en moins
-- `lisnard.a4` (enveloppe) : Baisse des impôts de production (dont C3S et CVAE, ligne A8 incluse)
+- `lisnard.a4` (enveloppe) : Baisse des impôts de production (C3S et CVAE comprises)
 - `zemmour.z-prod` (non vérifiable floue) : Suppression des « principaux impôts de production »
 
 ## location_sociale_vehicules : 2 repères

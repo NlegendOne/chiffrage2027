@@ -95,7 +95,7 @@ r.epide_places,epide_places,5 000 places de plus en EPIDE,0.19,0.245,Md€,,,,,c
 r.politique_ville.1,politique_ville,Fin de la politique de la ville,0.751,1.707,Md€,,,,,calcul de l'auteur,"données officielles (Sénat, PLF 2027 et rapport n° 616) ; calcul de l'auteur",2027 et 2032,,,,,
 r.politique_ville.2,politique_ville,Rationalisation des dépenses : Réforme de la politique de la ville + Quartiers 2030,0.0,1.707,Md€,,,,,calcul de l'auteur,"données officielles (Sénat, PLF 2027 et rapport n° 616) ; calcul de l'auteur",2027 et 2032,,,,,
 r.anah_suppression,anah_suppression,Suppression de l'Anah,1.2,4.01,Md€,,,,,donnée officielle,donnée officielle relayée par LCP et l'AFP,2026,,,,,
-r.ademe_suppression,ademe_suppression,"Suppression de l'Ademe, hors renouvelables (ligne 6)",2.094,3.4,Md€,,,,,donnée officielle,donnée officielle (PLF 2026) ; chiffre de l'agence relayé par la presse,2025 et 2026,,,,,
+r.ademe_suppression,ademe_suppression,"Suppression de l'Ademe, hors soutien aux renouvelables, compté à part",2.094,3.4,Md€,,,,,donnée officielle,donnée officielle (PLF 2026) ; chiffre de l'agence relayé par la presse,2025 et 2026,,,,,
 r.apd_baisse,apd_baisse,Suppression de l'aide publique au développement et de l'AFD,3.17,3.17,Md€,,,,,donnée officielle,"donnée officielle (Sénat, PLF 2027)",2026,,,,,
 r.etudiants_etrangers_droits,etudiants_etrangers_droits,Fin de la gratuité des études pour les étudiants étrangers,3.7,3.7,Md€,,,,,tiers,chiffrage d'un tiers (Campus France),2022,,,,,
 r.ame_suppression,ame_suppression,supprimée,1.21,1.57,Md€,,,,,donnée officielle,donnée officielle (Sénat) ; chiffrage d'un tiers (Institut Montaigne),2024 et 2026,,,,,
