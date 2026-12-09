@@ -126,12 +126,8 @@ const sections = [
         </div>
         <AideInfobulles class="mt-4" />
       </template>
-      <!-- Liste à part : les quatre lignes du tableau de la fiche, dont trois disent la même chose, tiennent en deux. -->
+      <!-- Liste à part : trois des quatre lignes du tableau de la fiche disent sans objet, comme le statut en tête de page ; reste la transparence. -->
       <dl v-else class="max-w-3xl divide-y divide-default overflow-hidden rounded-xl border border-default">
-        <div class="ligne-detail">
-          <dt><Libelle t="Sur la grille"><Terme t="liste à part" /></Libelle></dt>
-          <dd><Segments :parts="g.caTient(c)" /></dd>
-        </div>
         <div class="ligne-detail">
           <dt><Libelle t="Transparence"><InfoBulle titre="Transparence" :texte="g.GM.transparence" libelle="Comment la transparence est mesurée" /></Libelle></dt>
           <dd><Segments :parts="g.transparence(c)" /></dd>

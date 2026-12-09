@@ -3876,6 +3876,12 @@ Les soldes de David Lisnard (-210,0 puis -210,1) et de Jean-Luc Mélenchon (-169
 
 **Page d'un candidat : « Les mesures, une par une » (9 décembre 2026).** Sur la page de chaque candidat de la grille, une liste unique remplace les deux tableaux de l'annexe A qui reprenaient les mêmes mesures (« Lignes vérifiées » et « Solde 2032 après vérification ») : une ligne par mesure, avec le montant annoncé, le montant compté dans le solde de 2032, la façon dont nous la comptons et, quand elle en a un, son verdict ; le détail d'une ligne s'ouvre au clic, et la liste se filtre. Sept façons de compter regroupent les règles de calcul, sans en changer aucune. En tête, les cinq montants les plus élevés annoncés par le candidat, choisis par la même règle pour tous. Les deux tableaux restent dans le rapport, mot pour mot. Choix de l'auteur du 9 décembre 2026. Aucun montant, aucun verdict, aucun résultat de la grille ne change.
 
+<!--c:C-2026-12-09-04-->
+
+*En bref : Sur la page d'un candidat de la liste à part, les parties sans objet ne sont plus recopiées ; le rapport garde tout.*
+
+**Page d'un candidat de la liste à part : parties sans objet retirées (9 décembre 2026).** Sur la page d'un candidat de la liste à part, « En bref » ne répète plus que le résultat est sans objet : le statut en tête de page le dit. Le détail ne recopie plus les parties de l'annexe A qui n'ont pas d'objet pour lui (le solde de 2032, jamais calculé sur la liste à part ; une partie qui ne dit que « sans objet » ; le tableau des sept critères de transparence quand aucun n'est rempli, sa phrase restant). Le rapport garde tout son texte. Choix de l'auteur du 9 décembre 2026. Aucun chiffre ne change.
+
 #### 8 décembre 2026
 
 <!--c:C-2026-12-08-02-->

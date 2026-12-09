@@ -58,6 +58,30 @@ def annexe_sans_tableaux(annexe):
     return t
 
 
+def annexe_liste_a_part(annexe):
+    """Annexe A d'un candidat de la liste à part, pour sa page (choix de l'auteur du 09/12/2026) : sans la partie 6 (solde, jamais
+    calculé sur la liste à part), sans les parties dont le texte commence par « Sans objet », et sans le tableau des sept critères
+    quand aucun n'est rempli (sa phrase reste). Le rapport garde tout."""
+    blocs, tete = [], []
+    for l in annexe.split("\n"):
+        if re.match(r"#### \d\. ", l):
+            blocs.append([l])
+        elif blocs:
+            blocs[-1].append(l)
+        else:
+            tete.append(l)
+    out = list(tete)
+    for b in blocs:
+        n, corps = b[0][5], "\n".join(b[1:]).strip()
+        if n == "6" or corps.startswith("Sans objet"):
+            continue
+        if n == "7" and corps.startswith("0 critère sur 7"):
+            b = [l for l in b if not l.startswith("|")]
+        out += b
+    assert len(blocs) == 8, "annexe A de forme inattendue"
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(out))
+
+
 DOMAINE = "https://chiffrage2027.fr"
 NOM = "Nicolas Langlois d'Estaintot"
 CONTACT = "contact@chiffrage2027.fr"
@@ -561,6 +585,8 @@ def construire(sortie):
         mesures = FM.rendre(MESURES, cid, e) if en_grille else ""
         if mesures:
             annexe = annexe_sans_tableaux(annexe)
+        if groupe == "a_part":
+            annexe = annexe_liste_a_part(annexe)
         corps = ('<header class="site-tete wrap"><p class="fil"><a href="/">Les candidats</a></p>'
                  '<h1>' + e(titre_h1) + '</h1>'
                  '<p class="chapo">' + e(c["parti"]) + ' · <span class="statut">' + e(statut) + '</span></p>'
@@ -573,7 +599,7 @@ def construire(sortie):
                  + relier(vers_html(decaler("\n".join(l for l in fiche.split("\n") if not (en_grille and l.startswith("**En une phrase.**"))), niv + 1, 3)), ici)
                  + mesures
                  + '<h2 id="detail">Le détail des calculs</h2><p class="fil">Annexe A du <a href="/rapport/">rapport</a>'
-                 + (", sans ses tableaux de lignes : ils sont dans « Les mesures, une par une », plus haut, et dans le rapport. " if mesures else ", reprise telle quelle. ")
+                 + (", sans ses tableaux de lignes : ils sont dans « Les mesures, une par une », plus haut, et dans le rapport. " if mesures else ", sans ses parties sans objet pour un candidat de la liste à part (solde, tableau vide) : le texte complet est dans le rapport. " if groupe == "a_part" else ", reprise telle quelle. ")
                  + 'Le nombre de lignes dépend de ce que le candidat publie : il varie beaucoup d\'une fiche à l\'autre.</p>'
                  + relier(vers_html(decaler(annexe, 4, 3)), ici).replace("« Les mesures, une par une », plus haut sur cette page", '« <a href="#mesures">Les mesures, une par une</a> », plus haut sur cette page') + "</div>")
         desc = c["resume_neutre"].split(". ")[0].rstrip(".") + "."

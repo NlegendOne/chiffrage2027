@@ -357,6 +357,9 @@ if (!existsSync(sortie)) {
       const masques = [resultat, tout, tableau].filter(Boolean).length
       verifier('fiches, rappel masqué', dansGrille ? resultat && masques === 1 : aPart ? (tout || tableau) && masques === 1 : !masques, f.slug + ' : masquage inattendu (' + (resultat ? 'tableau de résultats' : tout ? 'phrase et tableau' : tableau ? 'tableau' : 'aucun') + ')')
       if (!masques) continue
+      // Liste à part : les trois lignes « Sans objet » du tableau masqué ne sont plus redites dans « En bref » ; l'étiquette de statut,
+      // en tête de page, doit les porter.
+      if (aPart) verifier('fiches, rappel masqué', /Liste à part\s*:\s*signe du solde non établi/.test(sansInsecables(plat(html[f.chemin] || ''))), f.slug + ' : étiquette « Liste à part : signe du solde non établi » absente')
       const elements = lit('.donnees/fragments/' + f.slug + '.fiche.html').trim().split(/\n(?=<(?:p|div|ul|ol|h[1-6]|blockquote|hr)\b)/)
       if (tout) pareil('fiches, rappel masqué', elements[1] || '', 'En une phrase. ' + texteSegments(g.phrase(c)), f.slug + ' : deuxième élément de la fiche')
       const masque = elements[resultat ? 1 : 2] || ''
