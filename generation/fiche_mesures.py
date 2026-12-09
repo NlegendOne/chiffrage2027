@@ -70,7 +70,7 @@ def lignes(c, g, facons):
         f = facon_de(k, facons)
         m = k["montant_candidat"]
         chiffre = isinstance(m, (int, float))
-        signe = {"améliore": "+", "dégrade": "-"}.get(k["sens"], "") if chiffre and m else ""
+        sens = {"améliore": 1, "dégrade": -1}.get(k["sens"])
         theme = R.THEMES.match(k["libelle"])
         # Détail : le texte de la partie 4 (repère et origine, ou motif), puis celui de la partie 6 (traitement), tels que publiés.
         # Une ligne que le rapport n'écrit dans aucun de ses deux tableaux (rien d'annoncé, rien de compté) donne son traitement publié.
@@ -78,20 +78,21 @@ def lignes(c, g, facons):
         t = T6.get(k["ligne_id"]) or (R.cell(k["traitement_publie"]) if k["traitement_publie"] and not detail else "")
         if t and t != "non trouvé" and t not in detail:
             detail.append(("Dans le solde de 2032 : " + t) if detail else t)
-        verdict = l["verdict"] if l and l.get("categorie") not in SANS_VERDICT else None
+        # Verdict court dans la ligne ; le verdict publié, quand il est plus long, est donné dans le détail, mot pour mot.
+        verdict = l["categorie"] if l and not k["fragile"] and l.get("categorie") not in SANS_VERDICT else None
+        if verdict and l["verdict"] != verdict:
+            detail.insert(0, "Verdict : " + l["verdict"] + ".")
         out.append({"id": k["ligne_id"], "rang": rang, "theme": theme.group(1) if theme else None, "libelle": R.lib(k["libelle"]),
-                    "annonce_md": m if chiffre else None, "annonce": (signe + R.md(m, False)) if chiffre else "non chiffré",
+                    "annonce_md": m if chiffre else None, "annonce": (R.md(m * sens) if sens and m else R.md(m, False)) if chiffre else "non chiffré",
                     "compte_md": None if k["regle"] == INCLUSE else k["retenu"],
                     "compte": INCLUSE if k["regle"] == INCLUSE else R.md(k["retenu"] or 0), "fragile": bool(k["fragile"]),
                     "facon": f["facon_id"], "verdict": (verdict[:1].upper() + verdict[1:]) if verdict else None, "detail": detail,
                     "phare": False, "hors_annonce": bool(k["annonce_exclue"])})
-    ordre = {f["facon_id"]: f["ordre"] for f in facons}
     # Les annonces les plus lourdes : montant annoncé le plus grand en valeur absolue, hors lignes exclues du solde annoncé ; à égalité, ordre de la table.
     cand = [x for x in out if x["annonce_md"] and not x["hors_annonce"]]
     for x in sorted(cand, key=lambda x: (-abs(x["annonce_md"]), x["rang"]))[:N_PHARES]:
         x["phare"] = True
-    # Ordre d'affichage : façon de compter, puis montant compté décroissant en valeur absolue, puis ordre de la table.
-    out.sort(key=lambda x: (ordre[x["facon"]], -abs(x["compte_md"] or 0), x["rang"]))
+    # Ordre d'affichage : celui de la table (des textes de détail renvoient à la ligne précédente ou suivante) ; les filtres trient.
     return out
 
 
@@ -126,14 +127,15 @@ def rendre(D, cid, e=H.escape):
         return '<span class="facon f-%s">%s</span>' % (x["facon"], e(F[x["facon"]]["libelle"]))
 
     def compte(x):
-        return e(x["compte"]) + (" à part" if x["fragile"] else "")
+        return e(x["compte"]) + (" à part" if x["fragile"] and x["compte_md"] else "")
 
     h = ['<h2 id="mesures">Les mesures, une par une</h2>',
-         '<p>Une ligne par mesure du programme : ce que le candidat annonce, ce que nous comptons dans le solde de 2032, et comment. '
-         'Montants en Md€ ; « + » réduit le déficit, « - » le creuse. Le montant annoncé est celui du candidat, tel qu\'il le donne.</p>']
+         '<p>Une ligne par mesure : ce que le programme annonce, ce que nous comptons dans le solde de 2032, et comment. '
+         'Montants en Md€ ; « + » réduit le déficit, « - » le creuse. Le montant annoncé est celui du programme ; le signe est le nôtre, '
+         'et quand le montant porte sur une autre période que 2032, le détail de la ligne le dit.</p>']
     if phares:
         h += ['<h3 id="mesures-lourdes">Les annonces les plus lourdes</h3>',
-              '<p>Les montants les plus élevés annoncés par le candidat, cinq au plus, avec ce que nous en comptons.</p>', '<ul class="lourdes">']
+              '<p>Les montants les plus élevés que le programme annonce lui-même, cinq au plus, avec ce que nous en comptons.</p>', '<ul class="lourdes">']
         for x in phares:
             h.append('<li><span class="m">%s</span> <span class="a">annoncé : <b>%s</b></span> <span class="c">compté : <b>%s</b></span> %s</li>'
                      % (e(x["libelle"]), e(x["annonce"]), compte(x), facon(x)))
@@ -143,13 +145,13 @@ def rendre(D, cid, e=H.escape):
     for f in presentes:
         h.append('<li><span class="facon f-%s">%s.</span> %s</li>' % (f["id"], e(f["libelle"]), e(f["definition"])))
     h.append('</ul>')
-    h.append('<p class="filtres" data-filtre="facon"><button type="button" data-v="" aria-pressed="true">Toutes <b>%d</b></button>' % len(L)
+    h.append('<p class="filtres" data-filtre="facon"><span>Filtrer par façon de compter :</span> <button type="button" data-v="" aria-pressed="true">Toutes <b>%d</b></button>' % len(L)
              + "".join('<button type="button" data-v="%s" aria-pressed="false">%s <b>%d</b></button>' % (f["id"], e(f["libelle"]), sum(1 for x in L if x["facon"] == f["id"])) for f in presentes) + '</p>')
     if len(themes) > 1:
-        h.append('<p class="filtres" data-filtre="theme"><button type="button" data-v="" aria-pressed="true">Tous les thèmes</button>'
+        h.append('<p class="filtres" data-filtre="theme"><span>Filtrer par thème :</span> <button type="button" data-v="" aria-pressed="true">Tous les thèmes</button>'
                  + "".join('<button type="button" data-v="%s" aria-pressed="false">%s <b>%d</b></button>' % (e(t), e(t), sum(1 for x in L if x["theme"] == t)) for t in themes) + '</p>')
-    h.append('<details class="toutes"><summary>Afficher les %d mesures, une par ligne ; ouvrez une ligne pour lire le détail</summary>' % len(L))
-    h.append('<p class="mesures-tete" aria-hidden="true"><span>Mesure</span><span>Annoncé</span><span>Compté</span><span>Comment nous la comptons</span></p>')
+    h.append('<details class="toutes"><summary><span class="ferme">Afficher les %d mesures, une par ligne ; ouvrez une ligne pour lire le détail</span><span class="ouvert">Replier la liste</span></summary>' % len(L))
+    h.append('<p class="mesures-tete" aria-hidden="true"><span>Mesure</span><span>Annoncé (Md€)</span><span>Compté en 2032 (Md€)</span><span>Façon de compter et verdict</span></p>')
     h.append('<ul class="mesures">')
     for x in L:
         tete = ('<span class="m">%s%s</span><span class="a"><i>Annoncé : </i>%s</span><span class="c"><i>Compté : </i>%s</span><span class="f">%s%s</span>'

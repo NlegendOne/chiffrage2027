@@ -100,3 +100,5 @@ details[open] > summary .partie-desc::before, details[open] > summary .corr-titr
 .prose .mesures details p{margin:8px 0 4px;color:var(--encre-2)}
 .prose .facon{font-weight:600}
 .prose .filtres,.prose .mesures-tete{display:none}
+.prose details.toutes > summary .ouvert,.prose details.toutes[open] > summary .ferme{display:none}
+.prose details.toutes[open] > summary .ouvert{display:inline}

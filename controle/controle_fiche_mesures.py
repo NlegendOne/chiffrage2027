@@ -41,6 +41,8 @@ for c in J["candidats"]:
         m = k["montant_candidat"] if isinstance(k["montant_candidat"], (int, float)) else None
         v(x["annonce_md"] == m, "%s %s : annoncé %s, grille %s" % (cid, x["id"], x["annonce_md"], m))
         v(x["fragile"] == bool(k["fragile"]) and (x["facon"] == "fragile") == x["fragile"], "%s %s : mesure fragile mal rangée" % (cid, x["id"]))
+        v(not (x["annonce"].startswith("+-") or x["annonce"].startswith("--")), "%s %s : signe du montant annoncé « %s »" % (cid, x["id"], x["annonce"]))
+        v(all(p.strip() and not p.startswith("non trouvé") and p.count("(") >= p.count(")") for p in x["detail"]), "%s %s : détail vide, « non trouvé » ou parenthèse orpheline" % (cid, x["id"]))
         v(not x["verdict"] or "non vérifiable" not in x["verdict"].lower(), "%s %s : verdict « non vérifiable » écrit" % (cid, x["id"]))
     s = sum(x["compte_md"] or 0 for x in L if not x["fragile"])
     sf = sum(x["compte_md"] or 0 for x in L)
