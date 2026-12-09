@@ -258,7 +258,15 @@ def regle_appliquee(k):
     elif r in _R_NULLE:
         t = "Sans effet sur le solde de 2032 (méthode, § 2)"
     elif r in _R_AUTEUR:
-        t = "Chiffrée " + ("par un tiers" if r == "chiffrage d'un tiers" else "par l'auteur") + ", bout favorable au candidat retenu (méthode, § 2)"
+        qui = "Chiffrée " + ("par un tiers" if r == "chiffrage d'un tiers" else "par l'auteur")
+        ret, fav, dfv = (k.get(c) for c in ("retenu", "favorable", "defavorable"))
+        proche = lambda x, y: x is not None and y is not None and abs(x - y) < 5e-4
+        if fav is None or dfv is None or proche(fav, dfv):
+            t = qui + " (méthode, § 2)"
+        elif proche(ret, fav):
+            t = qui + ", bout favorable au candidat retenu (méthode, § 2)"
+        else:
+            t = qui + ", valeur retenue et autre hypothèse dans le détail (méthode, § 2)"
     elif r == "confrontée":
         t = "Montant du candidat confronté à un repère de la même mesure (méthode, § 3)"
     elif r == "non trouvé":
