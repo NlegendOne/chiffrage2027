@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{d as e,qn as t,ur as n}from"#entry";import{t as r}from"./BBG9sxPk.js";var i={};function a(e,i){return n(),t(r,{nom:`rapport`,repere:`Le rapport`})}var o=e(i,[[`render`,a]]);export{o as default};

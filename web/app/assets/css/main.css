@@ -205,3 +205,58 @@ h1, h2, h3, .titre { font-family: var(--font-titre); font-stretch: 88%; letter-s
 .rapport [id="qui-sont-les-organismes-cités"] + p + .tableau td:empty { display: none; }
 .rapport [id="qui-sont-les-organismes-cités"] + p + .tableau td:first-child { padding-bottom: .5rem; font-size: 1.0625rem; font-weight: 600; color: var(--ui-text-highlighted); }
 .rapport [id="qui-sont-les-organismes-cités"] + p + .tableau td:not(:first-child)[data-label]:not([data-label=""])::before { content: attr(data-label); display: block; font-size: .75rem; font-weight: 500; color: var(--ui-text-muted); }
+/* « Les mesures, une par une » (fiche d'un candidat de la grille) : la liste du générateur, une ligne par mesure. Aucune couleur :
+   celles des verdicts leur restent réservées. */
+.mesures-fiche { max-width: 64rem; font-size: .9375rem; line-height: 1.6; color: var(--ui-text); }
+.mesures-fiche > p { max-width: 48rem; margin: 0 0 1rem; color: var(--ui-text-muted); }
+.mesures-fiche h3 { margin: 2.75rem 0 .75rem; font-size: 1.25rem; line-height: 1.3; font-weight: 700; color: var(--ui-text-highlighted); scroll-margin-top: calc(var(--ui-header-height) + 1.5rem); }
+.mesures-fiche a { color: var(--ui-primary); text-decoration: underline; text-underline-offset: 3px; }
+.mesures-fiche ul { list-style: none; margin: 0; padding: 0; }
+.mesures-fiche .facon { font-weight: 600; color: var(--ui-text-highlighted); }
+.mesures-fiche .facons { display: grid; gap: .5rem 2rem; margin-bottom: 1.5rem; color: var(--ui-text-muted); }
+@media (min-width: 48rem) { .mesures-fiche .facons { grid-template-columns: 1fr 1fr; } }
+.mesures-fiche .lourdes { border-top: 1px solid var(--ui-border); }
+.mesures-fiche .lourdes li { display: grid; grid-template-columns: 1fr auto auto; gap: .15rem 1.5rem; padding: .85rem 0; border-bottom: 1px solid var(--ui-border); align-items: baseline; }
+.mesures-fiche .lourdes .m { grid-column: 1 / -1; font-weight: 600; color: var(--ui-text-highlighted); }
+.mesures-fiche .lourdes .facon { grid-column: 1; grid-row: 2; font-weight: 400; color: var(--ui-text-muted); }
+.mesures-fiche .lourdes .a, .mesures-fiche .lourdes .c { grid-row: 2; white-space: nowrap; color: var(--ui-text-muted); font-variant-numeric: tabular-nums; }
+.mesures-fiche .lourdes b { color: var(--ui-text-highlighted); }
+.mesures-fiche .filtres { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: .75rem; max-width: none; }
+.mesures-fiche .filtres button { min-height: 2rem; padding: .25rem .8rem; border: 1px solid var(--ui-border-accented); border-radius: 999px; background: var(--ui-bg); color: var(--ui-text); font-size: .875rem; cursor: pointer; }
+.mesures-fiche .filtres button:hover { background: var(--ui-bg-elevated); }
+.mesures-fiche .filtres button:focus-visible { outline: 2px solid var(--ui-primary); outline-offset: 2px; }
+.mesures-fiche .filtres button[aria-pressed="true"] { border-color: var(--ui-primary); box-shadow: inset 0 0 0 1px var(--ui-primary); font-weight: 600; }
+.mesures-fiche .filtres b { margin-left: .2rem; font-weight: 400; color: var(--ui-text-muted); }
+.mesures-fiche details.toutes { margin-top: 1rem; }
+.mesures-fiche details.toutes > summary { display: inline-flex; align-items: center; min-height: 2.5rem; padding: .4rem 1rem; border: 1px solid var(--ui-border-accented); border-radius: calc(var(--ui-radius) * 1.5); background: var(--ui-bg); font-weight: 500; cursor: pointer; }
+.mesures-fiche details.toutes[open] > summary { margin-bottom: 1rem; }
+.mesures-fiche .mesures-tete, .mesures-fiche .mesures summary, .mesures-fiche .mesures .sans-detail { display: grid; grid-template-columns: minmax(0, 1fr) 5.5rem 5.5rem 15rem; gap: .25rem 1rem; align-items: baseline; }
+.mesures-fiche .mesures-tete { max-width: none; margin: 0; padding: .5rem 1.75rem .5rem 0; border-bottom: 2px solid var(--ui-border-accented); font-size: .75rem; font-weight: 600; color: var(--ui-text-muted); }
+.mesures-fiche .mesures-tete span:nth-child(2), .mesures-fiche .mesures-tete span:nth-child(3), .mesures-fiche .mesures .a, .mesures-fiche .mesures .c { text-align: right; font-variant-numeric: tabular-nums; }
+.mesures-fiche .mesures > li { border-bottom: 1px solid var(--ui-border); }
+.mesures-fiche .mesures summary, .mesures-fiche .mesures .sans-detail { padding: .7rem 1.75rem .7rem 0; position: relative; }
+.mesures-fiche .mesures summary { list-style: none; cursor: pointer; }
+.mesures-fiche .mesures summary::-webkit-details-marker { display: none; }
+.mesures-fiche .mesures summary::after { content: ""; position: absolute; right: .25rem; top: 1rem; width: 1rem; height: 1rem; background: var(--ui-text-muted);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center / contain no-repeat; }
+.mesures-fiche .mesures details[open] > summary::after { transform: rotate(180deg); }
+.mesures-fiche .mesures summary:hover { background: var(--ui-bg-elevated); }
+.mesures-fiche .mesures summary:focus-visible { outline: 2px solid var(--ui-primary); outline-offset: -2px; }
+.mesures-fiche .mesures .m { font-weight: 500; color: var(--ui-text-highlighted); }
+.mesures-fiche .mesures small { display: block; font-size: .75rem; font-weight: 400; color: var(--ui-text-muted); }
+.mesures-fiche .mesures i { display: none; font-style: normal; font-size: .75rem; color: var(--ui-text-muted); }
+.mesures-fiche .mesures .c { font-weight: 600; color: var(--ui-text-highlighted); }
+.mesures-fiche .mesures .f { font-size: .875rem; }
+.mesures-fiche .mesures .f .facon { font-weight: 400; color: var(--ui-text); }
+.mesures-fiche .mesures .v { display: block; color: var(--ui-text-muted); }
+.mesures-fiche .mesures details > p { max-width: 48rem; margin: 0; padding: 0 0 .9rem; color: var(--ui-text-muted); }
+@media (max-width: 47.99rem) {
+  .mesures-fiche .mesures-tete { display: none; }
+  .mesures-fiche .mesures summary, .mesures-fiche .mesures .sans-detail { grid-template-columns: auto 1fr; }
+  .mesures-fiche .mesures .m, .mesures-fiche .mesures .f { grid-column: 1 / -1; }
+  .mesures-fiche .mesures .a, .mesures-fiche .mesures .c { text-align: left; }
+  .mesures-fiche .mesures i { display: inline; }
+  .mesures-fiche .lourdes li { grid-template-columns: auto 1fr; }
+  .mesures-fiche .lourdes .facon { grid-column: 1 / -1; grid-row: 3; }
+}
+@media print { .mesures-fiche .filtres { display: none; } }

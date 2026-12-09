@@ -40,6 +40,8 @@ python3 controle/controle_textes_travail.py $R $G $S/pages
 python3 controle/controle_statuts_sources.py $R $G $S/pages $J
 python3 controle/controle_phrases.py $R $J $S/grille.json controle/reference/grille_v612.json controle/reference/controle_phrases_admis.json
 python3 controle/controle_historique.py $R controle/reference/controle_historique_ref.json
+python3 generation/fiche_mesures.py
+python3 controle/controle_fiche_mesures.py $S/fiche_mesures.json $S/grille.json $J
 echo "== 6. Relevé des changements depuis la dernière version publiée"
 python3 controle/releve_changements.py
 echo "== 6 bis. Données ouvertes : contrôles ; avant l'étape du site, /donnees/ est retiré de site/ (l'étape 8 le réécrit)"

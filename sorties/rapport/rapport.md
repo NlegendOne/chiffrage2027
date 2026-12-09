@@ -3870,6 +3870,12 @@ Les soldes de David Lisnard (-210,0 puis -210,1) et de Jean-Luc Mélenchon (-169
 
 **Première phrase de l'accueil raccourcie (9 décembre 2026).** L'accueil dit désormais ce que le site contient et que les règles sont les mêmes pour tous les candidats. Les phrases sur la date de la méthode, sur les règles ajoutées depuis et sur les limites de lecture ouvrent maintenant la page Méthode, mot pour mot. Aucun chiffre ne change.
 
+<!--c:C-2026-12-09-03-->
+
+*En bref : Sur la page d'un candidat de la grille, une liste unique des mesures, filtrable, remplace deux tableaux qui se répétaient ; aucun chiffre ne change.*
+
+**Page d'un candidat : « Les mesures, une par une » (9 décembre 2026).** Sur la page de chaque candidat de la grille, une liste unique remplace les deux tableaux de l'annexe A qui reprenaient les mêmes mesures (« Lignes vérifiées » et « Solde 2032 après vérification ») : une ligne par mesure, avec le montant annoncé, le montant compté dans le solde de 2032, la façon dont nous la comptons et, quand elle en a un, son verdict ; le détail d'une ligne s'ouvre au clic, et la liste se filtre. Sept façons de compter regroupent les règles de calcul, sans en changer aucune. En tête, les cinq montants les plus élevés annoncés par le candidat, choisis par la même règle pour tous. Les deux tableaux restent dans le rapport, mot pour mot. Choix de l'auteur du 9 décembre 2026. Aucun montant, aucun verdict, aucun résultat de la grille ne change.
+
 #### 8 décembre 2026
 
 <!--c:C-2026-12-08-02-->

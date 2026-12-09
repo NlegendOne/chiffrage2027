@@ -1322,5 +1322,42 @@
     "requis": true
    }
   }
+ },
+ "facons_de_compter": {
+  "description": "Façons de compter une mesure dans le solde de 2032, telles que la page d'un candidat les affiche dans « Les mesures, une par une » (choix de l'auteur du 09/12/2026). Elles regroupent les règles de calcul d'une ligne (colonne regle de la table mesures) sans en changer aucune. condition : « fragile » (toute ligne juridiquement fragile, quelle que soit sa règle), « creuse » ou « réduit » (selon le signe du montant compté), « toutes ».",
+  "cle": [
+   "facon_id"
+  ],
+  "colonnes": {
+   "facon_id": {
+    "type": "id",
+    "requis": true
+   },
+   "ordre": {
+    "type": "entier",
+    "requis": true
+   },
+   "libelle": {
+    "type": "texte",
+    "requis": true
+   },
+   "definition": {
+    "type": "texte",
+    "requis": true
+   },
+   "regles": {
+    "type": "liste"
+   },
+   "condition": {
+    "type": "choix",
+    "requis": true,
+    "valeurs": [
+     "toutes",
+     "fragile",
+     "creuse",
+     "réduit"
+    ]
+   }
+  }
  }
 }

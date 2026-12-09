@@ -313,6 +313,12 @@ if (!existsSync(sortie)) {
   // Textes du rapport repris tels quels.
   const fragments = { 'rapport': '/rapport/', 'methode': '/methode/', 'corrections': '/corrections/', 'annonces-modifiees': '/annonces-modifiees/', 'mentions-legales': '/mentions-legales/', 'qui-est-candidat': '/candidats/' }
   for (const c of json('site.json').candidats) { fragments[c.slug + '.fiche'] = c.chemin; fragments[c.slug + '.detail'] = c.chemin }
+  // « Les mesures, une par une » : tout candidat de la grille l'a, aucun autre ; son texte est celui du générateur.
+  for (const c of json('site.json').candidats) {
+    const a = existsSync(join(web, '.donnees/fragments/' + c.slug + '.mesures.html'))
+    verifier('mesures une par une', a === (c.groupe === 'grille'), c.slug + ' : liste ' + (a ? 'présente hors grille' : 'absente'))
+    if (a) fragments[c.slug + '.mesures'] = c.chemin
+  }
   for (const [nom, chemin] of Object.entries(fragments)) verifier('textes du rapport', (html[chemin] || '').includes(lit('.donnees/fragments/' + nom + '.html').trim()), nom + ' absent ou modifié dans ' + chemin)
   // Le titre et la signature du rapport s'affichent dans l'en-tête de sa page, avant le texte.
   {

@@ -72,8 +72,8 @@
    "description": "Une ligne par mesure d'un candidat (ligne de la grille). regle : règle de la méthode appliquée ; sens : effet sur le solde public.",
    "lignes": 408,
    "depot": "donnees/mesures.csv",
-   "octets": 410446,
-   "sha256": "9d0d476a968f8578e987e1dcb058814a8c0aa5a5ca57ba9f61211ee9200c0ea7",
+   "octets": 410472,
+   "sha256": "db5117592180e47b4273336d4285d2986fdd3e7b444e79c17fd6ff5e632c4c77",
    "adresse": "https://chiffrage2027.fr/donnees/tables/mesures.csv"
   },
   {
@@ -290,10 +290,10 @@
    "fichier": "tables/corrections.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Section « Corrections » du rapport et page /corrections/ (depuis le 07/12/2026 ; avant, dans la table historique). Une ligne par paragraphe, ligne de tableau ou point de liste d'une correction, dans l'ordre (ligne). date : jour de la correction ; rubrique : erreur (erreur, oubli ou texte inexact corrigé, données de contexte mises à jour), annonce (document ou annonce d'un candidat lu, candidatures), methode (règle, repère, choix de calcul, présentation). resume : une phrase « ce qui change pour le lecteur », sur la première ligne de la correction, obligatoire après le 07/12/2026. Table d'ajout : une ligne datée n'est jamais réécrite.",
-   "lignes": 265,
+   "lignes": 266,
    "depot": "donnees/corrections.csv",
-   "octets": 148503,
-   "sha256": "599226505fe5af5d51e0091b3feb4336d563b39ce7ba1ee995f3310b1fe2e56e",
+   "octets": 149562,
+   "sha256": "df6e274e7fbc80ec4cd76efdeac620044794707fe403630ac20e2fe926abaf24",
    "adresse": "https://chiffrage2027.fr/donnees/tables/corrections.csv"
   },
   {
@@ -327,12 +327,22 @@
    "adresse": "https://chiffrage2027.fr/donnees/tables/organismes.csv"
   },
   {
+   "fichier": "tables/facons_de_compter.csv",
+   "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
+   "description": "Façons de compter une mesure dans le solde de 2032, telles que la page d'un candidat les affiche dans « Les mesures, une par une » (choix de l'auteur du 09/12/2026). Elles regroupent les règles de calcul d'une ligne (colonne regle de la table mesures) sans en changer aucune. condition : « fragile » (toute ligne juridiquement fragile, quelle que soit sa règle), « creuse » ou « réduit » (selon le signe du montant compté), « toutes ».",
+   "lignes": 7,
+   "depot": "donnees/facons_de_compter.csv",
+   "octets": 2048,
+   "sha256": "d7d6f88f6918fd6ed522cc09c7a16f57e270d68bfd13124969fe8e8f239acf8e",
+   "adresse": "https://chiffrage2027.fr/donnees/tables/facons_de_compter.csv"
+  },
+  {
    "fichier": "tables/schema.json",
    "format": "JSON",
    "description": "Schéma des tables : colonnes, types, clés, références, description de chaque table.",
    "depot": "donnees/schema.json",
-   "octets": 26355,
-   "sha256": "5e1f24575c08d6ee95996159bcb8b24e21f9638d4d671f716833f32afca3d38f",
+   "octets": 27341,
+   "sha256": "fb2bd8c956ef5786cda7cc8d023a14defb31f8f8bf5e5b8c7551a0c8bc1ca076",
    "adresse": "https://chiffrage2027.fr/donnees/tables/schema.json"
   },
   {

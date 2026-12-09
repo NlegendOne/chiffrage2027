@@ -88,3 +88,15 @@ details > summary::-webkit-details-marker { display: none; }
 .partie-desc::before, .corr-titre::before, details.sous-partie > summary h3::before { content: "▸ "; }
 details[open] > summary .partie-desc::before, details[open] > summary .corr-titre::before, details.sous-partie[open] > summary h3::before { content: "▾ "; }
 @media print { .partie-desc::before, .corr-titre::before, details.sous-partie > summary h3::before { content: ""; } }
+/* « Les mesures, une par une » (page d'un candidat, 09/12/2026) */
+.prose .lourdes,.prose .mesures,.prose .facons{list-style:none;padding-left:0}
+.prose .lourdes li,.prose .mesures li{border-bottom:var(--fin) solid var(--filet);padding:8px 0;margin:0}
+.prose .lourdes .m,.prose .mesures .m{display:block;font-weight:600}
+.prose .mesures small{display:block;font-weight:400;color:var(--encre-2)}
+.prose .mesures .a,.prose .mesures .c,.prose .lourdes .a,.prose .lourdes .c{margin-right:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.prose .mesures i{font-style:normal;color:var(--encre-2)}
+.prose .mesures .v{color:var(--encre-2)}
+.prose .mesures summary{cursor:pointer}
+.prose .mesures details p{margin:8px 0 4px;color:var(--encre-2)}
+.prose .facon{font-weight:600}
+.prose .filtres,.prose .mesures-tete{display:none}

@@ -29,8 +29,8 @@ onBeforeUnmount(() => removeEventListener('hashchange', versAncre))
 const horsGrille = gr.liste_a_part === null || gr.liste_a_part === undefined
 const fragiles = parMesures(dansGrille ? g.listeFragiles(c) : [])
 const sections = [
-  { label: 'En bref', to: '#resume' }, { label: 'La fiche', to: '#fiche' }, { label: 'Le détail des calculs', to: '#detail' }
-].filter(s => !horsGrille || s.to !== '#resume')
+  { label: 'En bref', to: '#resume' }, { label: 'Les mesures, une par une', to: '#mesures' }, { label: 'La fiche', to: '#fiche' }, { label: 'Le détail des calculs', to: '#detail' }
+].filter(s => (!horsGrille || s.to !== '#resume') && (p.mesures || s.to !== '#mesures'))
 </script>
 
 <template>
@@ -145,6 +145,10 @@ const sections = [
       </div>
     </SectionPage>
 
+    <SectionPage v-if="p.mesures" id="mesures" titre="Les mesures, une par une" fond>
+      <MesuresFiche :nom="slug + '.mesures'" />
+    </SectionPage>
+
     <SectionPage id="fiche" titre="La fiche" class="border-t border-default">
       <div :class="dansGrille ? 'sans-resultat' : p.phraseReprise ? 'sans-rappel' : gr.liste_a_part ? 'sans-tableau' : undefined">
         <TexteRepris :nom="slug + '.fiche'" />
@@ -153,7 +157,7 @@ const sections = [
 
     <SectionPage id="detail" titre="Le détail des calculs" fond>
       <template #intro>
-        L'annexe du rapport pour ce programme : documents lus, lignes vérifiées une à une, solde 2032 et sources. Elle est repliée<template v-if="!p.detailCourt"> ; choisissez une partie pour l'ouvrir</template>.
+        L'annexe du rapport pour ce programme : documents lus, analyse, solde 2032, transparence et sources. Elle est repliée<template v-if="!p.detailCourt"> ; choisissez une partie pour l'ouvrir</template>.
         <!-- eslint-disable-next-line vue/no-v-html -->
         <span v-if="p.filDetail" class="mt-3 block text-base [&>a]:text-primary [&>a]:underline [&>a]:underline-offset-4" v-html="p.filDetail" />
       </template>

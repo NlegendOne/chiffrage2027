@@ -164,7 +164,12 @@ for (const [id, chemin] of Object.entries(adresses)) {
   const mFiche = '<h2 id="fiche">La fiche</h2>'
   const mDetail = p.match(/<h2 id="detail">Le détail des calculs<\/h2><p class="fil">(.*?)<\/p>/s)
   if (!p.startsWith(mFiche) || !mDetail) arret('page candidat de forme inattendue : ' + slug)
-  fragments[slug + '.fiche'] = p.slice(mFiche.length, mDetail.index)
+  // « Les mesures, une par une » (candidat de la grille) : entre la fiche et le détail, écrite par le générateur.
+  const mMesures = '<h2 id="mesures">Les mesures, une par une</h2>'
+  const iMesures = p.indexOf(mMesures)
+  if (iMesures > mDetail.index) arret('« Les mesures, une par une » après le détail : ' + slug)
+  fragments[slug + '.fiche'] = p.slice(mFiche.length, iMesures < 0 ? mDetail.index : iMesures)
+  if (iMesures >= 0) fragments[slug + '.mesures'] = p.slice(iMesures + mMesures.length, mDetail.index)
   fragments[slug + '.detail'] = p.slice(mDetail.index + mDetail[0].length)
   const g = c.grille || {}
   const groupe = g.retire ? 'retire' : g.liste_a_part === true ? 'a_part' : g.liste_a_part === false ? 'grille' : null
@@ -178,6 +183,7 @@ for (const [id, chemin] of Object.entries(adresses)) {
     h1: decoder(entre(html, '</p><h1>', '</h1>', 'titre de ' + slug)),
     statutPage: decoder(sansBalises(entre(html, '<span class="statut">', '</span>', 'statut de ' + slug))),
     sommaireDetail: sommaire(fragments[slug + '.detail'], [3]),
+    mesures: iMesures >= 0,
     autreBoutFiables: autreBout ? typo(autreBout[1]) : null,
     // Annexe de quelques paragraphes (candidat sans programme chiffré) : la page l'affiche en entier, sans repli.
     detailCourt: sansBalises(fragments[slug + '.detail']).length < 6000,

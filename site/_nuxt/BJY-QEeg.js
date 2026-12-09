@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{d as e,qn as t,ur as n}from"#entry";import{t as r}from"./BiTB64RR.js";var i={};function a(e,i){return n(),t(r,{nom:`annonces-modifiees`,repere:`Comprendre`})}var o=e(i,[[`render`,a]]);export{o as default};

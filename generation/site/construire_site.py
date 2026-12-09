@@ -25,7 +25,38 @@ from controle_textes_travail import chercher_html, chercher  # noqa: E402  (cont
 from moteur import tables as TB  # noqa: E402
 sys.path.insert(0, os.path.join(RACINE, "generation"))
 from donnees_ouvertes import construire as _donnees_ouvertes  # noqa: E402
+import fiche_mesures as FM  # noqa: E402
 DONNEES_OUVERTES = set(_donnees_ouvertes()[0])   # fichiers servis à /donnees/ (pour le contrôle des liens)
+
+# « Les mesures, une par une » (choix de l'auteur du 09/12/2026) : liste unique de la page d'un candidat de la grille.
+MESURES = json.load(open(FM.SORTIE, encoding="utf-8"))
+
+
+def annexe_sans_tableaux(annexe):
+    """Annexe A d'un candidat de la grille, pour sa page : les tableaux des parties 4 et 6 y sont remplacés par la liste
+    « Les mesures, une par une » ; titres, ancres, phrase de solde, choix de calcul et remarques restent. Le rapport garde tout."""
+    out, partie = [], None
+    for l in annexe.split("\n"):
+        m = re.match(r"#### (\d)\. ", l)
+        if m:
+            partie = m.group(1)
+            out.append(l)
+            if partie == "4":
+                out += ["", "Les lignes vérifiées sont dans « Les mesures, une par une », plus haut sur cette page, avec leur repère et leur verdict ; les tableaux complets sont dans le rapport.", ""]
+            continue
+        if partie == "4":
+            continue
+        if partie == "6":
+            if l.startswith("|") or l == "Lignes annoncées avec un montant et non comptées dans le solde :":
+                continue
+            fin = " Calcul de l'auteur, poste par poste :"
+            if l.endswith(fin):
+                l = l[:-len(fin)] + " Calcul de l'auteur ; chaque poste est dans « Les mesures, une par une », plus haut sur cette page, et le tableau complet dans le rapport."
+        out.append(l)
+    t = re.sub(r"\n{3,}", "\n\n", "\n".join(out))
+    assert t.count("« Les mesures, une par une », plus haut sur cette page") == 2, "annexe A de forme inattendue"
+    return t
+
 
 DOMAINE = "https://chiffrage2027.fr"
 NOM = "Nicolas Langlois d'Estaintot"
@@ -527,6 +558,9 @@ def construire(sortie):
         titre_h1 = ("Programme %s 2027 : ce qu'il propose, pourquoi il n'est pas chiffré" if groupe == "a_part"
                     else "Programme %s 2027 : ce qu'il coûte, ce qui est vérifié") % de_nom
         en_grille = groupe == "grille" and GRILLE.get(cid, {}).get("ca_tient")
+        mesures = FM.rendre(MESURES, cid, e) if en_grille else ""
+        if mesures:
+            annexe = annexe_sans_tableaux(annexe)
         corps = ('<header class="site-tete wrap"><p class="fil"><a href="/">Les candidats</a></p>'
                  '<h1>' + e(titre_h1) + '</h1>'
                  '<p class="chapo">' + e(c["parti"]) + ' · <span class="statut">' + e(statut) + '</span></p>'
@@ -537,9 +571,11 @@ def construire(sortie):
                  '<div class="wrap prose"><h2 id="fiche">La fiche</h2>'
                  # la tête de page dit déjà les deux axes : la phrase longue du rapport n'est pas répétée sur la page d'un candidat (08/12/2026)
                  + relier(vers_html(decaler("\n".join(l for l in fiche.split("\n") if not (en_grille and l.startswith("**En une phrase.**"))), niv + 1, 3)), ici)
-                 + '<h2 id="detail">Le détail des calculs</h2><p class="fil">Annexe A du <a href="/rapport/">rapport</a>, reprise telle quelle. '
-                 'Le nombre de lignes dépend de ce que le candidat publie : il varie beaucoup d\'une fiche à l\'autre.</p>'
-                 + relier(vers_html(decaler(annexe, 4, 3)), ici) + "</div>")
+                 + mesures
+                 + '<h2 id="detail">Le détail des calculs</h2><p class="fil">Annexe A du <a href="/rapport/">rapport</a>'
+                 + (", sans ses tableaux de lignes : ils sont dans « Les mesures, une par une », plus haut, et dans le rapport. " if mesures else ", reprise telle quelle. ")
+                 + 'Le nombre de lignes dépend de ce que le candidat publie : il varie beaucoup d\'une fiche à l\'autre.</p>'
+                 + relier(vers_html(decaler(annexe, 4, 3)), ici).replace("« Les mesures, une par une », plus haut sur cette page", '« <a href="#mesures">Les mesures, une par une</a> », plus haut sur cette page') + "</div>")
         desc = c["resume_neutre"].split(". ")[0].rstrip(".") + "."
         if len(desc) > 200:
             desc = desc[:197].rsplit(" ", 1)[0] + "…"
