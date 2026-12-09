@@ -112,8 +112,8 @@
    "description": "Textes rédigés des lignes affichées dans les fiches (verdict, chiffre de comparaison, traitement). Les nombres de ces textes sont contrôlés contre les sorties.",
    "lignes": 202,
    "depot": "donnees/fiches_lignes.csv",
-   "octets": 135981,
-   "sha256": "79c9cbff75e4681b36bf74340e4ceecdd5ddedd5f468c25879be57579806572d",
+   "octets": 136181,
+   "sha256": "5cdf3b905a9acbca51161aeba28bdb215ad14823c1e900e71258d42db5e6cd8c",
    "adresse": "https://chiffrage2027.fr/donnees/tables/fiches_lignes.csv"
   },
   {
@@ -377,8 +377,8 @@
    "format": "JSON",
    "description": "Le jeu publié, celui que les pages « Le budget » et « Et pour moi ? » embarquent : candidats, mesures, budget, ménages, textes de méthode.",
    "depot": "sorties/presidentielle2027_simulateur.json",
-   "octets": 655687,
-   "sha256": "d24acd0d9303cf6b8264761a42cd97b3aa770dffda65cb6378dab45499f0b9fd",
+   "octets": 655887,
+   "sha256": "11106509d518680c9d72490e778f62b218a9eff1124ab7ea5969b072ce046901",
    "adresse": "https://chiffrage2027.fr/donnees/presidentielle2027_simulateur.json"
   }
  ]
