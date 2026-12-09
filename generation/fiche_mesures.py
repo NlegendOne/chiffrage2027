@@ -72,8 +72,16 @@ def lignes(c, g, facons):
             continue
         f = facon_de(k, facons)
         m = k["montant_candidat"]
-        chiffre = isinstance(m, (int, float))
+        # Montant annoncé : son niveau de 2032, celui du solde annoncé (registre, 09/12/2026). Une annonce remplacée, qui
+        # n'entre plus dans le solde annoncé, garde son montant d'origine, signé par le sens de la mesure.
+        chiffre = m not in (None, "") or bool(k.get("annonce_2032"))
         sens = {"améliore": 1, "dégrade": -1}.get(k["sens"])
+        if not chiffre:
+            a32 = None
+        elif k["annonce_exclue"] or k.get("annonce_2032") is None:
+            a32 = (m * sens if sens else m) if isinstance(m, (int, float)) else None
+        else:
+            a32 = k["annonce_2032"]
         theme = R.THEMES.match(k["libelle"])
         # Détail : le texte de la partie 4 (repère et origine, ou motif), puis celui de la partie 6 (traitement), tels que publiés.
         # Une ligne que le rapport n'écrit dans aucun de ses deux tableaux (rien d'annoncé, rien de compté) donne son traitement publié.
@@ -86,12 +94,12 @@ def lignes(c, g, facons):
         if verdict and l["verdict"] != verdict:
             detail.insert(0, "Verdict : " + l["verdict"] + ".")
         out.append({"id": k["ligne_id"], "rang": rang, "theme": theme.group(1) if theme else None, "libelle": R.lib(k["libelle"]),
-                    "annonce_md": m if chiffre else None, "annonce": (R.md(m * sens) if sens and m else R.md(m, False)) if chiffre else "non chiffré",
+                    "annonce_md": a32, "annonce": "non chiffré" if a32 is None else R.md(a32),
                     "compte_md": None if k["regle"] == INCLUSE else k["retenu"],
                     "compte": INCLUSE if k["regle"] == INCLUSE else R.md(k["retenu"] or 0), "fragile": bool(k["fragile"]),
                     "facon": f["facon_id"], "verdict": (verdict[:1].upper() + verdict[1:]) if verdict else None, "detail": detail,
                     "phare": False, "hors_annonce": bool(k["annonce_exclue"]), "hors_mesure": k["regle"] in HORS_MESURE})
-    # Les annonces les plus lourdes : montant annoncé le plus grand en valeur absolue, hors lignes exclues du solde annoncé et hors
+    # Les annonces les plus lourdes : niveau de 2032 annoncé le plus grand en valeur absolue, hors lignes exclues du solde annoncé et hors
     # lignes qui ne sont pas une mesure du programme (règle « neutre » ou « hors programme ») ; à égalité, ordre de la table.
     cand = [x for x in out if x["annonce_md"] and not x["hors_annonce"] and not x["hors_mesure"]]
     for x in sorted(cand, key=lambda x: (-abs(x["annonce_md"]), x["rang"]))[:N_PHARES]:
@@ -135,8 +143,9 @@ def rendre(D, cid, e=H.escape):
 
     h = ['<h2 id="mesures">Les mesures, une par une</h2>',
          '<p>Une ligne par mesure : ce que le programme annonce, ce que nous comptons dans le solde de 2032, et comment. '
-         'Montants en Md€ ; « + » réduit le déficit, « - » le creuse. Le montant annoncé est celui du programme ; le signe est le nôtre, '
-         'et quand le montant porte sur une autre période que 2032, le détail de la ligne le dit.</p>']
+         'Montants en Md€ ; « + » réduit le déficit, « - » le creuse. Le montant annoncé est celui du programme, ramené à l\'année 2032 comme dans le solde annoncé : '
+         'une enveloppe sur plusieurs années est divisée par sa durée, une mesure d\'une seule année vaut zéro en 2032. '
+         'Le montant d\'origine et sa période sont dans le détail de la ligne.</p>']
     if phares:
         h += ['<h3 id="mesures-lourdes">Les annonces les plus lourdes</h3>',
               '<p>Les montants les plus élevés que le programme annonce lui-même, cinq au plus, avec ce que nous en comptons.</p>', '<ul class="lourdes">']

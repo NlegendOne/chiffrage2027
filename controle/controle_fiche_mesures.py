@@ -38,7 +38,15 @@ for c in J["candidats"]:
             v(x["compte_md"] is None, "%s %s : montant compté hors grille" % (cid, x["id"]))
             continue
         v(x["compte_md"] == k["retenu"], "%s %s : compté %s, grille %s" % (cid, x["id"], x["compte_md"], k["retenu"]))
-        m = k["montant_candidat"] if isinstance(k["montant_candidat"], (int, float)) else None
+        mc = k["montant_candidat"]
+        if mc in (None, "") and not k.get("annonce_2032"):
+            m = None
+        elif k.get("annonce_2032") is None:
+            # annonce remplacée : montant d'origine, signé par le sens de la mesure (la valeur absolue est contrôlée)
+            m = abs(mc) if isinstance(mc, (int, float)) else None
+            x = dict(x, annonce_md=abs(x["annonce_md"]) if x["annonce_md"] is not None else None)
+        else:
+            m = k["annonce_2032"]
         v(x["annonce_md"] == m, "%s %s : annoncé %s, grille %s" % (cid, x["id"], x["annonce_md"], m))
         v(x["fragile"] == bool(k["fragile"]) and (x["facon"] == "fragile") == x["fragile"], "%s %s : mesure fragile mal rangée" % (cid, x["id"]))
         v(not (x["annonce"].startswith("+-") or x["annonce"].startswith("--")), "%s %s : signe du montant annoncé « %s »" % (cid, x["id"], x["annonce"]))

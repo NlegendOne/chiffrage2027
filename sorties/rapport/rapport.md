@@ -3356,6 +3356,12 @@ Les changements de résultat de la grille que les corrections ci-dessous décriv
 
 **Annexe A, tableau « Solde 2032 » : libellé de la façon de compter corrigé (9 décembre 2026).** Pour toute ligne chiffrée par l'auteur ou par un tiers, la colonne écrivait « bout favorable au candidat retenu ». C'était faux pour huit lignes, dont le montant compté n'est pas la valeur la plus favorable de la fourchette (créations de postes et CVAE de Marine Tondelier, agents publics et enseignants de David Lisnard, CSG et carburants d'Éric Zemmour, fonds de capitalisation de Marine Le Pen, exonérations au-delà de 1,6 SMIC de Marine Tondelier), et sans objet pour les lignes qui n'ont qu'une valeur. Le libellé est désormais lu sur les montants de la grille, de la même façon pour tous. Le texte de détail de ces lignes était juste. Aucun montant ne change.
 
+<!--c:C-2026-12-09-14-->
+
+*En bref : Dans la liste des mesures, le montant annoncé est désormais celui de l'année 2032, comme dans le solde annoncé ; aucun solde ne change.*
+
+**« Les mesures, une par une » : le montant annoncé est ramené à l'année 2032 (9 décembre 2026).** Sur la page de chaque candidat, la colonne « Annoncé » affichait le montant du programme tel qu'il est dit : une enveloppe sur plusieurs années y côtoyait des montants annuels, et le choix des « annonces les plus lourdes » en dépendait. Elle affiche désormais le niveau de 2032 de l'annonce, celui qui entre dans le solde annoncé : une enveloppe sur plusieurs années est divisée par sa durée, une mesure d'une seule année vaut zéro en 2032. Le montant d'origine et sa période restent dans le détail de la ligne. Une annonce remplacée garde son montant d'origine. Deux défauts de la même colonne sont corrigés : le signe d'une ligne d'ajustement de Bruno Retailleau, et la mention « non chiffré » sur ses mesures d'âge, pour lesquelles il donne deux chiffres. Défaut relevé par une relecture indépendante, choix de l'auteur du 9 décembre 2026. Aucun montant compté, aucun solde ne change.
+
 #### 8 décembre 2026
 
 <!--c:C-2026-12-08-01-->
