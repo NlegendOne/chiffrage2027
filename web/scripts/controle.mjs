@@ -360,6 +360,13 @@ if (!existsSync(sortie)) {
       // Liste à part : les trois lignes « Sans objet » du tableau masqué ne sont plus redites dans « En bref » ; l'étiquette de statut,
       // en tête de page, doit les porter.
       if (aPart) verifier('fiches, rappel masqué', /Liste à part\s*:\s*signe du solde non établi/.test(sansInsecables(plat(html[f.chemin] || ''))), f.slug + ' : étiquette « Liste à part : signe du solde non établi » absente')
+      // Liste à part, depuis le 09/12/2026 : la fiche de la page est rangée en trois rubriques par le générateur, sans la phrase
+      // « En une phrase » ni le tableau des résultats ; il n'y a plus rien à masquer, donc plus rien à rapprocher.
+      if (aPart) {
+        const fiche = lit('.donnees/fragments/' + f.slug + '.fiche.html')
+        verifier('fiches, rappel masqué', fiche.trim().startsWith('<p><strong>') && !fiche.includes('<table') && !/En une phrase/.test(fiche) && fiche.includes('Ce qu\'il propose') && fiche.includes('Pourquoi nous ne pouvons pas chiffrer') && fiche.includes('Ce que nous avons vérifié'), f.slug + ' : fiche de la liste à part de forme inattendue')
+        continue
+      }
       const elements = lit('.donnees/fragments/' + f.slug + '.fiche.html').trim().split(/\n(?=<(?:p|div|ul|ol|h[1-6]|blockquote|hr)\b)/)
       if (tout) pareil('fiches, rappel masqué', elements[1] || '', 'En une phrase. ' + texteSegments(g.phrase(c)), f.slug + ' : deuxième élément de la fiche')
       const masque = elements[resultat ? 1 : 2] || ''

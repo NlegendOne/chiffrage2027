@@ -1360,5 +1360,22 @@
     ]
    }
   }
+ },
+ "fiches_liste_a_part": {
+  "description": "Phrase d'ouverture de la page d'un candidat de la liste à part (choix de l'auteur du 09/12/2026) : elle dit en une ou deux phrases pourquoi rien n'est chiffré. Les trois rubriques de la page reprennent les paragraphes de la fiche du rapport.",
+  "cle": [
+   "candidat_id"
+  ],
+  "colonnes": {
+   "candidat_id": {
+    "type": "id",
+    "requis": true,
+    "ref": "candidats"
+   },
+   "ouverture": {
+    "type": "texte",
+    "requis": true
+   }
+  }
  }
 }

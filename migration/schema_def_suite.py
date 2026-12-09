@@ -46,4 +46,6 @@ T2 = {
     "organisme_id:id! nom:texte! forme_juridique:texte creation:texte financement:texte presentation:texte orientation:texte source_url:texte! source_titre:texte date_lecture:date!"),
  "facons_de_compter": ("facon_id", "Façons de compter une mesure dans le solde de 2032, telles que la page d'un candidat les affiche dans « Les mesures, une par une » (choix de l'auteur du 09/12/2026). Elles regroupent les règles de calcul d'une ligne (colonne regle de la table mesures) sans en changer aucune. condition : « fragile » (toute ligne juridiquement fragile, quelle que soit sa règle), « remplacée » (ligne exclue du solde annoncé parce qu'une annonce plus récente la remplace), « creuse » ou « réduit » (selon le signe du montant compté), « toutes ».",
     "facon_id:id! ordre:entier! libelle:texte! definition:texte! regles:liste condition:choix!=toutes|fragile|creuse|réduit|remplacée"),
+ "fiches_liste_a_part": ("candidat_id", "Phrase d'ouverture de la page d'un candidat de la liste à part (choix de l'auteur du 09/12/2026) : elle dit en une ou deux phrases pourquoi rien n'est chiffré. Les trois rubriques de la page reprennent les paragraphes de la fiche du rapport.",
+    "candidat_id:id!>candidats ouverture:texte!"),
 }

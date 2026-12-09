@@ -337,12 +337,22 @@
    "adresse": "https://chiffrage2027.fr/donnees/tables/facons_de_compter.csv"
   },
   {
+   "fichier": "tables/fiches_liste_a_part.csv",
+   "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
+   "description": "Phrase d'ouverture de la page d'un candidat de la liste à part (choix de l'auteur du 09/12/2026) : elle dit en une ou deux phrases pourquoi rien n'est chiffré. Les trois rubriques de la page reprennent les paragraphes de la fiche du rapport.",
+   "lignes": 4,
+   "depot": "donnees/fiches_liste_a_part.csv",
+   "octets": 562,
+   "sha256": "9d942727b300ca61cb12e8de9530102483342191c23201291b5cfd92d26190b9",
+   "adresse": "https://chiffrage2027.fr/donnees/tables/fiches_liste_a_part.csv"
+  },
+  {
    "fichier": "tables/schema.json",
    "format": "JSON",
    "description": "Schéma des tables : colonnes, types, clés, références, description de chaque table.",
    "depot": "donnees/schema.json",
-   "octets": 27458,
-   "sha256": "8be3de1851a78738888cb94d6de2482d421f6ebdebc14d33d8dfe001aff4afe1",
+   "octets": 27955,
+   "sha256": "ebf9adcae881b5d4aa45f98079827775b27e883b0ec6b945423e8740905589b5",
    "adresse": "https://chiffrage2027.fr/donnees/tables/schema.json"
   },
   {

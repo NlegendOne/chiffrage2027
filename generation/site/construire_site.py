@@ -82,6 +82,32 @@ def annexe_liste_a_part(annexe):
     return re.sub(r"\n{3,}", "\n\n", "\n".join(out))
 
 
+OUVERTURES = {r["candidat_id"]: r["ouverture"] for r in TB.lire("fiches_liste_a_part")}
+_SANS_OBJET = re.compile(r"(?:(?<=^)|(?<=\. ))[^.]*\bsans objet\b[^.]*\.(?: |$)")
+
+
+def fiche_liste_a_part(fiche, cid, niv):
+    """Fiche d'un candidat de la liste à part, pour sa page (choix de l'auteur du 09/12/2026) : les paragraphes de la fiche du rapport,
+    rangés en trois rubriques sous une phrase d'ouverture. Ni la phrase « En une phrase » ni le tableau des résultats, sans objet
+    (le statut en tête de page les dit) ; une phrase qui ne dit que « sans objet » n'est pas recopiée. Le rapport garde sa fiche."""
+    par, statut = {}, None
+    for l in fiche.split("\n"):
+        m = re.match(r"\*\*([^*]+?)\.\*\* (.*)$", l)
+        if m:
+            par[m.group(1)] = _SANS_OBJET.sub("", m.group(2)).strip()
+        elif l.startswith("*") and not l.startswith("**") and statut is None:
+            statut = l
+    attendus = ["En une phrase", "Ce que dit le programme", "Ce que disent les repères", "Ce que nous en tirons (calcul de l'auteur)", "À savoir", "Pour vérifier"]
+    assert list(par) == attendus and statut and all(par[k] for k in attendus[1:]), ("fiche de la liste à part de forme inattendue", cid, list(par))
+    h = "#" * (niv + 1) + " "
+    return "\n\n".join(["**" + OUVERTURES[cid] + "**",
+                         h + "Ce qu'il propose", par["Ce que dit le programme"],
+                         h + "Pourquoi nous ne pouvons pas chiffrer", par["Ce que nous en tirons (calcul de l'auteur)"],
+                         "**Ce qu'il faudrait.** Au moins trois mesures chiffrées ou chiffrables : c'est le seuil à partir duquel un solde est calculé (méthode, § 1).",
+                         h + "Ce que nous avons vérifié", par["Ce que disent les repères"], par["À savoir"],
+                         h + "Ce que nous avons lu", statut, par["Pour vérifier"]])
+
+
 DOMAINE = "https://chiffrage2027.fr"
 NOM = "Nicolas Langlois d'Estaintot"
 CONTACT = "contact@chiffrage2027.fr"
@@ -587,6 +613,7 @@ def construire(sortie):
             annexe = annexe_sans_tableaux(annexe)
         if groupe == "a_part":
             annexe = annexe_liste_a_part(annexe)
+            fiche = fiche_liste_a_part(fiche, cid, niv)
         corps = ('<header class="site-tete wrap"><p class="fil"><a href="/">Les candidats</a></p>'
                  '<h1>' + e(titre_h1) + '</h1>'
                  '<p class="chapo">' + e(c["parti"]) + ' · <span class="statut">' + e(statut) + '</span></p>'
