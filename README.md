@@ -35,7 +35,7 @@ Depuis le 06/12/2026, le dossier est construit sur des tables : les données col
 | `site/` | Le site publié, tel qu'il est servi, avec chaque version de données à son adresse datée (`/versions/AAAA-MM-JJ/`). Tout commit sur `main` est publié sur chiffrage2027.fr (Cloudflare Workers, réglages dans `wrangler.jsonc`). |
 | `migration/` | Les outils joués une fois le 06/12/2026 pour passer aux tables, le catalogue des mesures types (deux relevés et leur rapprochement) et la porte de contrôle (`porte_de_controle.md`). Ils sont gardés comme trace : ils lisaient l'ancienne chaîne et ne se rejouent pas. |
 | `travail/` | Le dossier de travail de la production : méthode (`methode.md`), journal (`journal_projet.md`), registre des arbitrages (`registre_arbitrages.md`), relevés des mises à jour (`releves/`), veille, contrôles datés et seconds calculs (`controle/`), fiches et notes de lecture par candidat et index daté des copies de sources (`sources/`), outil d'archivage des copies (`outils/archiver_copies.py`), polices des captures de contrôle (`polices2/`). |
-| `CLAUDE.md` | Les consignes de travail de la production : règles de fond, délégation des arbitrages, mode d'emploi d'une mise à jour, dettes connues. |
+| `CLAUDE.md` | Les consignes de travail de la production : règles de fond, délégation des arbitrages, mode d'emploi d'une mise à jour. Les dettes connues sont dans `travail/dettes.md`. |
 
 ## Comment un chiffre arrive sur le site
 
@@ -60,7 +60,7 @@ Ce qu'il faut savoir avant de s'y fier :
 - la table `lectures` liste ce que les règles générales ne redonnent pas, chacune avec son motif ; les asymétries relevées par la migration (`migration/porte_de_controle.md`) ont été corrigées ou documentées le 06/12/2026 ;
 - les sources reprises de la version du 05/12/2026 n'ont pas toutes leur copie archivée rattachée dans la table `sources` ; le contrôle des tables en donne le compte et refuse toute source nouvelle sans copie ;
 - la chaîne lit trois choses hors des tables : le registre des arbitrages (`travail/registre_arbitrages.md`, recopié dans la table `decisions`), l'index des empreintes (`travail/sources/archives/empreintes.csv`) et les polices des captures (`travail/polices2/`) ;
-- les autres dettes connues sont listées dans `CLAUDE.md` (« Dettes connues »).
+- les autres dettes connues sont listées dans `travail/dettes.md`.
 
 ## Ce que le dépôt ne contient pas
 
