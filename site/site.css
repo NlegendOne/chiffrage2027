@@ -268,3 +268,5 @@ body{margin:0}
 .p27 .prose .mesures details p{margin:8px 0 4px;color:var(--encre-2)}
 .p27 .prose .facon{font-weight:600}
 .p27 .prose .filtres,.p27 .prose .mesures-tete{display:none}
+.p27 .prose details.toutes > summary .ouvert,.p27 .prose details.toutes[open] > summary .ferme{display:none}
+.p27 .prose details.toutes[open] > summary .ouvert{display:inline}

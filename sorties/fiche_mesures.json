@@ -177,8 +177,8 @@
     "facon": "confrontee",
     "verdict": "Sous-estimé",
     "detail": [
-     "Même mesure du même parti (transmissions de TPE, de PME et d'ETI exonérées contre dix ans de détention) : 5,3 Md€ par an (Institut Montaigne, législatives 2024, S363), mesure rapprochée par l'institut de son chiffrage de 2022 d'une exonération voisine : 5,3 Md€, de 2,6 à 7,9 (S240). Le dossier compte 1,75 Md€. Origine : chiffrage d'un tiers (Institut Montaigne), 2022 et 2024.",
-     "Dans le solde de 2032 : Coût annoncé : 1,75 Md€. Compté dans le solde : 2,6 Md€, avec le plus petit écart de nos fourchettes (0,85) : notre incertitude profite à la candidate. À l'autre bout : 7,9 Md€. L'Institut Montaigne a chiffré en 2024 la même mesure du même parti (transmissions de TPE, de PME et d'ETI exonérées contre dix ans de détention) à 5,3 Md€ par an, en la rapprochant de son chiffrage de 2022 d'une exonération voisine (5,3 ; 2,6 à 7,9). Ligne confrontée depuis le 07/12/2026."
+     "Même mesure du même parti (transmissions de TPE, de PME et d'ETI exonérées contre dix ans de détention) : 5,3 Md€ par an (Institut Montaigne, législatives 2024, S363), mesure que l'institut relie à son chiffrage de 2022 d'une exonération voisine : 5,3 Md€, de 2,6 à 7,9 (S240). Le dossier compte 1,75 Md€. Origine : chiffrage d'un tiers (Institut Montaigne), 2022 et 2024.",
+     "Dans le solde de 2032 : Coût annoncé : 1,75 Md€. Compté dans le solde : 2,6 Md€, avec le plus petit écart de nos fourchettes (0,85) : notre incertitude profite à la candidate. À l'autre bout : 7,9 Md€. L'Institut Montaigne a chiffré en 2024 la même mesure du même parti (transmissions de TPE, de PME et d'ETI exonérées contre dix ans de détention) à 5,3 Md€ par an, en la reliant à son chiffrage de 2022 d'une exonération voisine (5,3 ; 2,6 à 7,9). Ligne confrontée depuis le 07/12/2026."
     ],
     "phare": false,
     "hors_annonce": false
@@ -6158,7 +6158,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Règle de proportion (Institut Montaigne 2024 : 19,2 Md€ pour +14,39 %), même base que pour Ruffin, Glucksmann et Mélenchon : +5,4 % depuis 1 897,35 € brut (1er décembre 2026, décret n° 2026-1082 du 25/11/2026) ; sans les 3,7 Md€ de masse salariale publique, déjà comptés dans la hausse des catégories C et B (rapprochement R6) : 15,5 x 5,4 / 14,39 = 5,82 ; autre bout : +7,1 % depuis 1 867,02 € (juin 2026), masse publique comprise = 9,50"
+     "Règle de proportion (Institut Montaigne 2024 : 19,2 Md€ pour +14,39 %), même base que pour Ruffin, Glucksmann et Mélenchon : +5,4 % depuis 1 897,35 € brut (1er décembre 2026, décret n° 2026-1082 du 25/11/2026) ; autre bout : +7,1 % depuis 1 867,02 € (juin 2026), masse publique comprise = 9,50"
     ],
     "phare": false,
     "hors_annonce": false
@@ -6736,7 +6736,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Congé de la LFSS 2026 (un ou deux mois par parent, 70 % puis 60 %) : environ 0,6 Md€ en fin de montée en charge (Public Sénat, 2025) ; x (3 x 80) / (70 + 60) - 0,6 = 0,51 ; paramètres confirmés : un ou deux mois par parent, 70 % puis 60 % (LFSS 2026, loi n° 2025-1403 du 30/12/2025, en vigueur le 01/07/2026) ; ajouté au rapprochement R6"
+     "Congé de la LFSS 2026 (un ou deux mois par parent, 70 % puis 60 %) : environ 0,6 Md€ en fin de montée en charge (Public Sénat, 2025) ; x (3 x 80) / (70 + 60) - 0,6 = 0,51 ; paramètres confirmés : un ou deux mois par parent, 70 % puis 60 % (LFSS 2026, loi n° 2025-1403 du 30/12/2025, en vigueur le 01/07/2026)"
     ],
     "phare": false,
     "hors_annonce": false
@@ -6772,7 +6772,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Même repère que pour le programme de Ruffin : 2,5 Md€ (CAE, 2024, réforme du CIR des grandes entreprises) à 0,4 (CAE, 2025) ; la subvention de 50 % des projets avec un laboratoire (p. 97), sans volume, n'est pas chiffrée ; ajouté au rapprochement R6"
+     "Même repère que pour le programme de Ruffin : 2,5 Md€ (CAE, 2024, réforme du CIR des grandes entreprises) à 0,4 (CAE, 2025) ; la subvention de 50 % des projets avec un laboratoire (p. 97), sans volume, n'est pas chiffrée"
     ],
     "phare": false,
     "hors_annonce": false
@@ -6790,7 +6790,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Pas de chiffrage à 1,6 SMIC : 8 Md€ au-delà de 2 SMIC (A.-L. Delatte, citée au Sénat, PLFSS 2025), borne basse de la mesure ; 10 Md€ au-delà de 1,4 SMIC (FO) ; 6 Md€ au-delà de 2 SMIC (G. Cette) ; repères antérieurs à la réforme de 2026, qui a déjà réduit une partie de ces exonérations ; ajoutée au rapprochement R6"
+     "Pas de chiffrage à 1,6 SMIC : 8 Md€ au-delà de 2 SMIC (A.-L. Delatte, citée au Sénat, PLFSS 2025), borne basse de la mesure ; 10 Md€ au-delà de 1,4 SMIC (FO) ; 6 Md€ au-delà de 2 SMIC (G. Cette) ; repères antérieurs à la réforme de 2026, qui a déjà réduit une partie de ces exonérations"
     ],
     "phare": false,
     "hors_annonce": false
@@ -6808,7 +6808,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Point de cotisation déplafonnée (7,1 Md€) moins point plafonné (6,2 Md€) (rapport de la Sécurité sociale 2024) = 0,9 Md€ par point au-delà du plafond ; ajouté au rapprochement R6"
+     "Point de cotisation déplafonnée (7,1 Md€) moins point plafonné (6,2 Md€) (rapport de la Sécurité sociale 2024) = 0,9 Md€ par point au-delà du plafond"
     ],
     "phare": false,
     "hors_annonce": false
