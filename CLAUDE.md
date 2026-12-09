@@ -57,4 +57,11 @@ Forme : français, direct et pédagogique, aucun tiret cadratin. Montants en Md�
 - Les heures se lisent à l'horloge (`TZ=Europe/Paris date`), jamais de tête.
 - Un site qui refuse la lecture (franceinfo, Légifrance, annexes du PLF sur budget.gouv.fr) : donner le lien à Nicolas. Une protection anti-robot ne se contourne pas.
 
+## Tenir ces consignes courtes
+
+- Une consigne ne s'ajoute qu'à la deuxième fois qu'une même erreur se produit ; la première fois, on corrige et on l'écrit au journal. Exception : ce qui touche un chiffre publié ou l'égalité de traitement entre candidats reçoit un contrôle bloquant dès la première fois.
+- Toute consigne ajoutée en remplace ou en fusionne une autre, ou dit en une ligne pourquoi aucune ne peut partir. Le compte rendu donne le nombre de consignes ajoutées et retirées.
+- À chaque mise à jour de données, la production retire les consignes devenues fausses, redondantes avec un contrôle ou liées à un incident clos, après le contre-avis d'un agent sans contexte, et les liste dans son compte rendu. La méthode et les précédents du registre ne sont pas concernés.
+- Une note de travail appliquée (suggestion, point d'étape) est supprimée par la session qui l'a appliquée, une fois ses décisions recopiées au journal.
+
 Ce qui reste à résorber dans le dépôt : `travail/dettes.md`.
