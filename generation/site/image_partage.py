@@ -1,4 +1,4 @@
-"""Image de partage des réseaux sociaux (balise og:image), 1200 x 630 pixels : gabarits/site/partage.png.
+"""Image de partage des réseaux sociaux (balise og:image), 2400 x 1260 pixels (1200 x 630 en double densité, nette sur un écran haute définition) : gabarits/site/partage.png.
 
 Elle ne porte aucun chiffre ni résultat : les réseaux gardent un aperçu en cache plusieurs jours, et un chiffre
 y serait périmé dès la mise à jour suivante. Les textes sont ceux de l'accueil, mot pour mot.
@@ -50,13 +50,13 @@ def main():
     try:
         with sync_playwright() as p:
             nav = p.chromium.launch()
-            page = nav.new_page(viewport={"width": 1200, "height": 630}, device_scale_factor=1)
+            page = nav.new_page(viewport={"width": 1200, "height": 630}, device_scale_factor=2)
             page.goto(fichier.as_uri())
             page.evaluate("document.fonts.ready")
             page.wait_for_timeout(300)
             hauteur = page.evaluate("document.querySelector('.cadre').scrollHeight")
             assert hauteur <= 630, "le texte déborde de l'image (%d px)" % hauteur
-            page.screenshot(path=str(SORTIE), clip={"x": 0, "y": 0, "width": 1200, "height": 630})
+            page.screenshot(path=str(SORTIE), clip={"x": 0, "y": 0, "width": 1200, "height": 630}, scale="device")
             nav.close()
     finally:
         os.remove(fichier)
