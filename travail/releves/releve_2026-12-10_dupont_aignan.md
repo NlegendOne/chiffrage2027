@@ -152,9 +152,9 @@ Bloc « 25 milliards pour les services publics et les territoires » (p. 15 et 1
 | 30 000 postes d'aides-soignants, assistants | 0,5 | 1 | 1,5 | 1,5 | 1,5 |
 | TVA réduite sur les travaux d'adaptation du logement des personnes âgées | 0,2 | 0,4 | 0,5 | 0,5 | 0,5 |
 | **Bloc (écrit)** | 20 | 22 | 24 | 25 | 25 |
-| Somme recalculée des sous-totaux écrits (famille, jeunes, territoires, santé, handicap, professeurs, dépendance) | 20,3 | 22,4 | 24,2 | 25 | 25 |
+| Somme recalculée des sous-totaux écrits (famille, jeunes, territoires, santé, handicap, professeurs, dépendance) | 20,3 | 22,4 | 23,9 | 24,7 | 25 |
 
-Sous-totaux écrits : famille 1,9 / 2,3 / 2,7 / 3,0 / 3,0 ; jeunes 0,3 / 0,5 / 0,7 / 0,9 / 1,0 ; territoires 3 / 3,6 / 3,7 / 3,8 / 4 ; santé 2 ; handicap 2,4 / 2,6 / 2,8 / 3 / 3 ; professeurs 8 ; dépendance « financée par le redéploiement de la CRDS » 2,7 / 3,4 / 4 / 4 / 4. Les sommes des lignes donnent les sous-totaux, sauf territoires en 2027-28 (3,0 écrit 3) et jeunes ; le total du bloc ne tombe juste qu'en 2030-31 et 2031-32.
+Sous-totaux écrits : famille 1,9 / 2,3 / 2,7 / 3,0 / 3,0 ; jeunes 0,3 / 0,5 / 0,7 / 0,9 / 1,0 ; territoires 3 / 3,6 / 3,7 / 3,8 / 4 ; santé 2 ; handicap 2,4 / 2,6 / 2,8 / 3 / 3 ; professeurs 8 ; dépendance « financée par le redéploiement de la CRDS » 2,7 / 3,4 / 4 / 4 / 4. Les sommes des lignes donnent les sous-totaux ; le total du bloc ne tombe juste qu'en 2031-32 (corrigé au rapprochement : la première version de ce relevé donnait 24,2 et 25 en 2029-30 et 2030-31).
 
 Total des dépenses nouvelles (p. 10 et 19) : 90 Md€ en 2031-32 (20 + 25 + 20 + 25 = 90, juste).
 
@@ -254,3 +254,32 @@ Eurostat (niveau de vie, 2026) ; douanes (commerce extérieur, 2025) ; « travau
 9. Dépendance « financée par le redéploiement de la CRDS » : transfert entre administrations (règle 16) ; la dépense reste comptée.
 10. Réindexation des pensions et des traitements sur l'inflation (n° 14) : sans coût annoncé.
 11. Les « années » 2027-28 à 2031-32 du plan ne sont pas définies ; la dernière colonne est lue comme 2032.
+
+## Rapprochement avec le second relevé (10/12/2026, 15 h 31)
+
+Le second relevé (`releve_2026-12-10_dupont_aignan_aveugle.md`) a été fait par un agent qui n'avait pas vu celui-ci. Tous les montants des lignes des tableaux concordent, colonne par colonne, et tous les totaux écrits par le plan aussi. Écarts, un par un :
+
+| # | Point | Premier relevé | Second relevé | Résolution |
+|---|---|---|---|---|
+| 1 | Somme des sous-totaux du bloc « services publics », 2029-30 et 2030-31 | 24,2 et 25 | 23,9 et 24,7 | erreur d'addition du premier relevé, corrigée ci-dessus (2,7 + 0,7 + 3,7 + 2 + 2,8 + 8 + 4 = 23,9 ; 3 + 0,9 + 3,8 + 2 + 3 + 8 + 4 = 24,7) |
+| 2 | Tableau p. 18 : déficit 2031 et dette 2029 | non vu | recettes - dépenses 2031 = -72 (écrit -73) ; 3 927 + 117 = 4 044 (écrit 4 045) ; dette/PIB 2030 = 129,5 % (écrit 130 %) | vérifié : exact ; ajouté aux incohérences internes |
+| 3 | Graphique p. 19, ressources 2027-28 | non vu | barre vers 52 pour 61 au tableau | vérifié sur l'image : exact ; incohérence interne |
+| 4 | Graphiques p. 20 | déficit 2027 et 2032, dette, dépense | mêmes constats, plus 2028 et 2031 | concordant ; lecture à l'œil, pas de chiffre retenu |
+| 5 | Inflation et dépenses de 2027 | non vu | le PIB en euros croît exactement comme la croissance en volume ; environ 10 Md€ de dépenses 2027 inexpliqués | calcul du relevé, vérifié (3 030 x 1,008 = 3 054) ; à dire comme remarque de l'auteur |
+| 6 | Âge de départ | non vu | page « Économie et travail » (18/11/2026) : « L'âge de départ à la retraite restera au niveau actuel de 62 ans et 9 mois » | vérifié sur la copie du 06/12/2026 ; oubli du premier relevé : mesure nouvelle, à traiter (registre) |
+| 7 | Défense | 2,3 % du PIB (plan) | page « Défense » (04/12/2026) : « atteindre le chiffre raisonnable de 2,5% du PIB » ; « construction de deux porte-avions » | vérifié ; oubli du premier relevé : deux chiffres du candidat, à traiter (registre) |
+| 8 | Contribution à l'UE | 15 (plan), 10 (page européenne) | aussi 10,7 Md€ net (page « Agriculture », 04/12/2026 : 25,3 versés en 2025, environ 16 reçus) ; PAC de 9 Md€ versée par le ministère de l'Agriculture ; page « Refonder » (09/06/2026) : la France « stoppera sa contribution financière à l'UE » pendant les négociations | vérifié ; trois chiffres du candidat pour la même mesure |
+| 9 | Patrimoine | 0,4 en 2031-32 (plan) | page « Culture » (04/12/2026) : crédits doublés « pour atteindre 1 milliard d'euros par an. Les 500 millions supplémentaires […] » | vérifié : deux chiffres pour la même mesure, 0,4 et 0,5 |
+| 10 | Français de l'étranger | CSG et CRDS « allégées » (0,7) | page du 04/12/2026 : CSG et CRDS supprimées sur les revenus de source française des Français hors UE ; bourses scolaires triplées (114 M€ en 2023, financées par des économies sur l'AFD) ; mécénat de l'AEFE déductible à 80 % | vérifié ; deux versions de la même mesure (sans chiffre sur la page) ; bourses : mesure nouvelle |
+| 11 | Parlement | non vu | page « Refonder » (09/06/2026) : indemnités des parlementaires -25 %, 500 députés, 300 sénateurs | vérifié ; mesure nouvelle |
+| 12 | Énergie (page du 29/10/2025) | 4 Md€ redéployés (3 isolation, 1 nucléaire), prime à la conversion 1 Md€ | aussi MaPrimeRénov' doublée « de 3 à 6 milliards » | vérifié ; même question que la prime (registre) |
+| 13 | Sécurité | 20 000 surveillants | aussi un « droit de timbre » de 150 à 500 € par condamnation | vérifié ; recette sans volume, non chiffrable |
+| 14 | Outre-mer (02/11/2026) | non vu | billets d'avion divisés par deux (dispositif de la Corse étendu) | vérifié ; sans coût ni paramètre de dépense : non chiffrable |
+| 15 | Logement (03/12/2026) | 400 000 logements, donations, garantie des loyers | aussi PTZ relevé, APL accession, résidence principale sortie de l'IFI, avantage de type Pinel | vérifié ; non chiffrés (paramètres manquants) |
+| 16 | Agriculture (04/12/2026) | cotisations « supprimées » remplacées par une taxe | aussi garantie de 50 % des prêts, prix garantis, retraites agricoles au minimum vieillesse | vérifié ; non chiffrés |
+| 17 | Médecine | non vu | bourse contre 3 ans d'installation (page « Équilibre du territoire ») au lieu de 5 (plan) | sans effet sur le montant du plan ; dit dans le texte |
+| 18 | Mesure 18 | 1 Md€ sur la ligne IS du tableau | le milliard est placé après le forfait social dans la mesure, sur l'IS dans le tableau | une seule ligne au montant du tableau ; ambiguïté dite |
+| 19 | Mesure 17 et ligne des donations | « diviser par 2 les durées » (tableau) | pages logement (2026) et retraites (2024) : délai de 15 à 10 ans | dit dans le texte ; montant du tableau |
+| 20 | Pages antérieures à la déclaration | contexte | même liste, avec dépendance à 10 Md€ et 80 000 postes, santé à 2,5 Md€ pour les lits, impôt sur les très grandes fortunes | contexte seulement (§ 4, règle du 28/11/2026) |
+
+Conclusion : aucun montant des tableaux du plan n'est en écart. Les oublis du premier relevé (points 6 à 16) sont repris ; ceux qui demandent un choix sont soumis au registre.
