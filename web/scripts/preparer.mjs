@@ -112,7 +112,7 @@ function verser(nom, chemin, extra = {}) {
   pages.rapport.chapo = tete[2]
   pages.rapport.sommaire = sommaire(fragments.rapport, [2])
 }
-for (const nom of ['methode', 'corrections', 'annonces-modifiees', 'mentions-legales', 'en-bref', 'incoherences', 'signaler']) {
+for (const nom of ['methode', 'corrections', 'annonces-modifiees', 'mentions-legales', 'en-bref', 'incoherences', 'signaler', 'qui-sommes-nous', 'donnees-et-code']) {
   const html = verser(nom, nom)
   fragments[nom] = prose(html)
   // Sections de niveau 2 dans le rapport, devenues des pages : leurs sous-titres montent d'un niveau, sans saut sous le titre de page.
@@ -268,7 +268,7 @@ for (const [nom, html] of Object.entries(fragments)) {
 rmSync(join(PUBLIC, 'polices'), { recursive: true, force: true })
 cpSync(join(V1, 'polices'), join(PUBLIC, 'polices'), { recursive: true })
 // site.css n'est plus lue par les pages, mais son adresse reste servie : aucune adresse publiée ne disparaît (contrôle 8).
-for (const f of ['favicon.svg', 'robots.txt', 'llms.txt', 'site.css']) cpSync(join(V1, f), join(PUBLIC, f))
+for (const f of ['favicon.svg', 'robots.txt', 'llms.txt', 'site.css', 'partage.png']) cpSync(join(V1, f), join(PUBLIC, f))
 // Fichiers de Nuxt nommés par leur empreinte ; textes du rapport chargés par les pages, à ne pas indexer seuls.
 writeFileSync(join(PUBLIC, '_headers'), lire('_headers').trimEnd() + '\n\n/_nuxt/*\n  Cache-Control: public, max-age=31536000, immutable\n\n/_contenu/*\n  X-Robots-Tag: noindex\n')
 

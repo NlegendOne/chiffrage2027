@@ -117,6 +117,8 @@ CONTACT = "contact@chiffrage2027.fr"
 # Depuis la migration en tables (06/12/2026) : le site se génère depuis les sorties de la chaîne (sorties/), elles-mêmes générées
 # depuis les tables ; la date du site est celle des données (champ date_mise_a_jour du jeu). Aucune liste de versions ici.
 SORTIES = os.path.join(RACINE, "sorties")
+PROFIL_AUTEUR = ('<p><strong>Parcours.</strong> <a rel="me noopener" href="https://www.linkedin.com/in/nicolas-langlois-d-estaintot/">'
+                 'Profil LinkedIn de l\'auteur</a>.</p>')
 RAPPORT_MD = os.path.join(SORTIES, "rapport", "rapport.md")
 PAGES = os.path.join(SORTIES, "pages")
 JEU = os.path.join(SORTIES, "presidentielle2027_simulateur.json")
@@ -269,9 +271,10 @@ def nav(courant):
 
 def pied():
     return ('<footer class="site-pied wrap">'
-            '<p>Présidentielle 2027, par ' + e(NOM) + '. Outil d\'information, pas une consigne de vote. Projet personnel et citoyen, sans financement ni commanditaire. '
+            '<p>Présidentielle 2027, par ' + e(NOM) + '. Outil d\'information, pas une consigne de vote. Projet personnel et citoyen, sans financement ni commanditaire. Ni compte, ni cookie, ni traceur publicitaire. '
             'Réalisé avec l\'assistance d\'une IA (lecture des documents, calculs, rédaction) ; l\'auteur a fixé la méthode, tranche ce qui engage son nom et répond des chiffres et des verdicts.</p>'
             '<ul><li><a href="/en-bref/">L\'essentiel en une page</a></li><li><a href="/incoherences/">Incohérences</a></li><li><a href="/corrections/">Corrections</a></li><li><a href="/annonces-modifiees/">Annonces modifiées</a></li><li><a href="/methode/">Méthode</a></li>'
+            '<li><a href="/qui-sommes-nous/">Qui sommes-nous</a></li><li><a href="/donnees-et-code/">Données et code</a></li>'
             '<li><a href="/mentions-legales/">Mentions légales</a></li><li><a href="/signaler/">Signaler une erreur</a></li><li><a href="mailto:' + CONTACT + '">' + CONTACT + '</a></li></ul>'
             '</footer>')
 
@@ -551,6 +554,8 @@ def construire(sortie):
     for f in os.listdir(POLICES_DIR):
         ecrire("/polices/" + f, open(os.path.join(POLICES_DIR, f), "rb").read(), binaire=True)
     ecrire("/site.css", feuille_site())
+    # image de partage des réseaux (generation/site/image_partage.py), sans chiffre : un aperçu gardé en cache ne se périme pas
+    ecrire("/partage.png", open(os.path.join(GAB_SITE, "partage.png"), "rb").read(), binaire=True)
     ecrire("/favicon.svg", '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#0b0b0c"/>'
            '<text x="32" y="44" text-anchor="middle" font-family="Arial Narrow,Arial,sans-serif" font-weight="700" font-size="34" fill="#ffffff">27</text></svg>\n')
 
@@ -689,6 +694,26 @@ def construire(sortie):
     sg = open(os.path.join(GAB_SITE, "signaler.html"), encoding="utf-8").read()
     ecrire("/signaler/", page("/signaler/", "Signaler une erreur : chiffrage2027.fr", "Comment signaler une erreur ou demander une rectification sur chiffrage2027.fr : ce qu'il faut envoyer, et ce qui se passe ensuite.",
                               tete("Signaler une erreur", None) + '<div class="wrap prose">' + sg + "</div>"))
+
+    # ---- qui sommes-nous : la section « Qui a fait ce travail, et comment » du rapport, reprise telle quelle,
+    # avec le lien vers le profil de l'auteur après le paragraphe « L'auteur » (choix L1 à L3 du 07/12/2026)
+    qs = open(os.path.join(GAB_SITE, "qui_sommes_nous.html"), encoding="utf-8").read()
+    m_qui = re.search(r"^### Qui a fait ce travail, et comment\n(.*?)(?=^#{1,3} )", md, flags=re.S | re.M)
+    assert m_qui, "section « Qui a fait ce travail, et comment » introuvable dans le rapport"
+    qui = vers_html(m_qui.group(1).strip())
+    assert qui.startswith("<p><strong>L'auteur.</strong>") or qui.startswith("<p><strong>L’auteur.</strong>"), "le paragraphe « L'auteur » n'ouvre plus la section"
+    fin_auteur = qui.index("</p>") + len("</p>")
+    qui = qui[:fin_auteur] + "\n" + PROFIL_AUTEUR + qui[fin_auteur:]
+    assert qs.count("<!--qui-a-fait-ce-travail-->") == 1, "gabarit de « Qui sommes-nous » : marque de la section absente"
+    ecrire("/qui-sommes-nous/", page("/qui-sommes-nous/", "Qui sommes-nous : chiffrage2027.fr",
+                                     "L'auteur de chiffrage2027.fr, ses intérêts déclarés, le rôle de l'intelligence artificielle et les contrôles des chiffres.",
+                                     tete("Qui sommes-nous", None) + '<div class="wrap prose">' + qs.replace("<!--qui-a-fait-ce-travail-->", qui) + "</div>"))
+
+    # ---- données et code
+    dc = open(os.path.join(GAB_SITE, "donnees_et_code.html"), encoding="utf-8").read()
+    ecrire("/donnees-et-code/", page("/donnees-et-code/", "Données et code : chiffrage2027.fr",
+                                     "Les données, la méthode et le code de chiffrage2027.fr : licences, fichiers à télécharger, dépôt public et façon de citer.",
+                                     tete("Données et code", None) + '<div class="wrap prose">' + dc + "</div>"))
 
     # ---- les deux pages interactives
     fiches = {cid: adresse[cid] for cid, *_ in CANDIDATS}

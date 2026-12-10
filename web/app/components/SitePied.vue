@@ -17,7 +17,8 @@ const colonnes: { label: string, children: { label: string, to: string, externe?
     { label: 'Incohérences', to: '/incoherences/' }
   ] },
   { label: 'À propos', children: [
-    { label: 'Qui a fait ce travail', to: '/rapport/#qui-a-fait-ce-travail-et-comment', externe: true },
+    { label: 'Qui sommes-nous', to: '/qui-sommes-nous/' },
+    { label: 'Données et code', to: '/donnees-et-code/' },
     { label: 'Mentions légales', to: '/mentions-legales/' },
     { label: 'Signaler une erreur', to: '/signaler/' },
     { label: CONTACT, to: 'mailto:' + CONTACT, externe: true }
@@ -58,7 +59,7 @@ const colonnes: { label: string, children: { label: string, to: string, externe?
 
     <template #left>
       <p class="text-sm text-muted">
-        Présidentielle 2027, par {{ AUTEUR }}. {{ T_SITE.mention }} {{ T_SITE.statut }}
+        Présidentielle 2027, par <NuxtLink to="/qui-sommes-nous/" class="underline underline-offset-4 hover:text-highlighted">{{ AUTEUR }}</NuxtLink>. {{ T_SITE.mention }} {{ T_SITE.statut }} {{ T_SITE.viePrivee }}
       </p>
     </template>
 
