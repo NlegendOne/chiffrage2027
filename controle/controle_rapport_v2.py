@@ -23,7 +23,7 @@ GR = json.load(open(os.path.join(os.path.dirname(os.path.abspath(args[1])), "gri
 GRID = [c for c in D["candidats"] if c["grille"].get("liste_a_part") is False]
 NOMS = {"attal": "Gabriel Attal", "glucksmann": "Raphaël Glucksmann", "le-pen": "Marine Le Pen", "lisnard": "David Lisnard", "melenchon": "Jean-Luc Mélenchon",
         "philippe": "Édouard Philippe", "retailleau": "Bruno Retailleau", "roussel": "Fabien Roussel", "ruffin": "François Ruffin", "tondelier": "Marine Tondelier",
-        "villepin": "Dominique de Villepin", "zemmour": "Éric Zemmour"}
+        "villepin": "Dominique de Villepin", "zemmour": "Éric Zemmour", "dupont-aignan": "Nicolas Dupont-Aignan"}
 err, ok = [], 0
 # Vocabulaire aligné le 16/11/2026 (décision de 17 h 01, étendue au rapport) : seuils, calculs et clés inchangés.
 AXE = "Chiffres fiables ?"
