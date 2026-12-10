@@ -1027,7 +1027,7 @@ Suite du 10/12/2026, 16 h 19 : contre-avis sur H5 (électricité à 11 c€/kWh,
 
 Suite du 10/12/2026, simulateur des ménages : second calculateur (simulateur/calc2/calc2.py) complété pour Nicolas Dupont-Aignan par un agent qui n'a lu que calc2.py et la table menages_parametres, à partir des règles H1 à H3 recopiées. Rapprochement sur la grille de 6 000 situations : 0 écart de plus d'1 € entre moteur.py et calc2.py, 0 écart entre moteur.py et moteur.js. Ambiguïtés signalées par l'agent, sans effet sur les entrées possibles : temps partiel (les salaires saisis partent du SMIC à temps plein) ; demi-part du parent isolé, non modélisée par les deux calculateurs ; allocations familiales des familles de 4 enfants et plus, limite commune aux deux calculateurs, à inscrire à la dette. Deux défauts de contrôle corrigés en passant : la comparaison des trois calculateurs ne bloquait pas la chaîne en cas d'écart (elle bloque désormais) ; le moteur recopié dans le gabarit de l'ancienne page « Et pour moi ? » n'était comparé à aucune référence (la construction vérifie désormais qu'il est identique à simulateur/moteur.js).
 
-## 10/12/2026, 17 h 14 : suites de la relecture indépendante des textes de Nicolas Dupont-Aignan, écrit avant toute modification
+## 10/12/2026, 16 h 49 : suites de la relecture indépendante des textes de Nicolas Dupont-Aignan, écrit avant toute modification
 
 Relecture par un agent sans contexte de la fiche, de l'annexe A et des 90 textes de détail, contre le plan et les pages archivés : 11 défauts de fond ou de fidélité, 10 de forme, 14 de clarté. Décisions :
 
