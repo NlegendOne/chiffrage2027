@@ -154,7 +154,20 @@ def _nom_de_famille(c):      # ordre alphabétique du nom de famille (« Le Pen 
 CANDIDATS = [(c["candidat_id"], c["titre_fiche"], c["nom"], _GROUPE[c["grille_statut"]])
              for g in ("grille", "a_part", "retire") for c in sorted((c for c in _C if _GROUPE[c["grille_statut"]] == g), key=_nom_de_famille)]
 SLUGS = {c["candidat_id"]: c["slug"] for c in _C}
-GROUPES = [("grille", "Dans la grille"), ("a_part", "Liste à part (signe du solde non établi)"), ("retire", "Candidat retiré")]
+GROUPES = [("grille", "Dans la grille"), ("a_part", "Liste à part (signe du solde non établi)"), ("retire", "Hors du dossier")]
+_TABLE = {c["candidat_id"]: c for c in _C}
+
+
+def statut_hors(cid, court=False):
+    """Statut d'un candidat hors du dossier, lu dans la table candidats (10/12/2026) : retrait daté, ou critère du dossier qui n'est plus rempli."""
+    c = _TABLE[cid]
+    if c["statut"] == "retire":
+        d = c["statut_date"]
+        assert d, cid + " : candidature retirée sans date (statut_date)"
+        quand = "%s %s %s" % (("1er" if int(d[8:]) == 1 else str(int(d[8:]))), _MOIS[int(d[5:7]) - 1], d[:4])
+        return "Candidature retirée : fiche gardée, hors grille" if court else "Candidature retirée le %s ; fiche gardée, hors grille." % quand
+    assert c["grille_motif"], cid + " : hors du dossier sans motif (grille_motif)"
+    return "Hors du dossier : fiche gardée, hors grille" if court else "Hors du dossier : %s ; fiche gardée, hors grille." % c["grille_motif"]
 
 
 def sans_accents(s):
@@ -609,7 +622,7 @@ def construire(sortie):
         annexe = "\n".join(annexe.split("\n")[1:])
         c = par_id[cid]
         statut = {"grille": "Dans la grille.", "a_part": "Liste à part : signe du solde non établi.",
-                  "retire": "Candidature retirée le 21 novembre 2026 ; fiche gardée, hors grille."}[groupe]
+                  "retire": None}[groupe] or statut_hors(cid)
         # Élision devant une voyelle (« d'Éric », « d'Édouard ») : correction du 06/12/2026, relecture du 28/11, point 2.8.
         de_nom = ("d'" if nom[:1] in "AEIOUYÉÈÊÀÂÎÔ" else "de ") + nom
         # Titre propre à la liste à part (choix P9) : rien n'y est chiffré, le titre ne promet pas un coût.
@@ -652,7 +665,7 @@ def construire(sortie):
             return ('<span class="donnee"><b>Ce que le programme annonce</b> ' + e(effet_annonce(cid, False)) + '</span>'
                     '<span class="donnee"><b>Et le déficit ?</b> ' + e(effet_verifie(cid)) + ('.' + reserves_axe(cid) if AXE["candidats"][cid]["reserves"] else '') + '</span>'
                     '<span class="donnee"><b>Chiffres fiables ?</b> ' + e(niveau_fiable(cid)) + '</span>')
-        return '<span class="donnee hors">' + ("Programme non chiffrable à ce jour" if g == "a_part" else "Candidature retirée : fiche gardée, hors grille") + '</span>'
+        return '<span class="donnee hors">' + ("Programme non chiffrable à ce jour" if g == "a_part" else statut_hors(cid, court=True)) + '</span>'
 
     cartes = ""
     for g, libelle in GROUPES:

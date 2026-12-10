@@ -7,7 +7,7 @@ const AXE = useAxe()
 const groupes = [
   { titre: 'Dans la grille', note: 'Au moins trois mesures chiffrées ou chiffrables.', liste: candidats.filter(c => c.groupe === 'grille') },
   { titre: 'Liste à part', note: T_BUDGET.listeAPart.charAt(0).toUpperCase() + T_BUDGET.listeAPart.slice(1) + '.', liste: candidats.filter(c => c.groupe === 'a_part') },
-  { titre: 'Candidature retirée', note: 'Fiche gardée, hors grille.', liste: candidats.filter(c => c.groupe === 'retire') }
+  { titre: 'Hors du dossier', note: 'Fiches gardées, hors grille : candidature retirée, ou critère du dossier qui n\'est plus rempli.', liste: candidats.filter(c => c.groupe === 'retire') }
 ].filter(x => x.liste.length)
 </script>
 

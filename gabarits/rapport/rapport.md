@@ -6,9 +6,9 @@
 
 - [L'essentiel](#lessentiel) : la grille, ce que les programmes annoncent et ce que nous avons pu vérifier, six messages clés, qui a fait ce travail
 - [Glossaire](#glossaire)
-- [Fiches candidats](#fiches-candidats) : [Attal](#gabriel-attal-renaissance) · [Glucksmann](#raphaël-glucksmann-place-publique) · [Le Pen](#marine-le-pen-rassemblement-national) · [Lisnard](#david-lisnard-nouvelle-énergie) · [Mélenchon](#jean-luc-mélenchon-la-france-insoumise) · [Philippe](#édouard-philippe-horizons) · [Retailleau](#bruno-retailleau-les-républicains) · [Tondelier](#marine-tondelier-les-écologistes) · [Villepin](#dominique-de-villepin-la-france-humaniste) · [Zemmour](#éric-zemmour-reconquête)
-  - Candidat retiré : [Ruffin](#françois-ruffin-debout-)
-  - Liste à part : [Cazeneuve](#bernard-cazeneuve-la-convention) · [Polony](#natacha-polony-nous-sommes-la-france) · [Riner](#teddy-riner-sans-étiquette) · [Roussel](#fabien-roussel-pcf)
+- [Fiches candidats](#fiches-candidats) : [Attal](#gabriel-attal-renaissance) · [Dupont-Aignan](#nicolas-dupont-aignan-debout-la-france) · [Glucksmann](#raphaël-glucksmann-place-publique) · [Le Pen](#marine-le-pen-rassemblement-national) · [Lisnard](#david-lisnard-nouvelle-énergie) · [Mélenchon](#jean-luc-mélenchon-la-france-insoumise) · [Philippe](#édouard-philippe-horizons) · [Retailleau](#bruno-retailleau-les-républicains) · [Tondelier](#marine-tondelier-les-écologistes) · [Villepin](#dominique-de-villepin-la-france-humaniste) · [Zemmour](#éric-zemmour-reconquête)
+  - Liste à part : [Polony](#natacha-polony-nous-sommes-la-france) · [Riner](#teddy-riner-sans-étiquette) · [Roussel](#fabien-roussel-pcf)
+  - Hors du dossier : [Cazeneuve](#bernard-cazeneuve-la-convention) · [Ruffin](#françois-ruffin-debout-)
 - [Fiches de contexte](#fiches-de-contexte) : [Qui est candidat](#qui-est-candidat) · [Convergences et ruptures](#ce-que-disent-les-candidats--stratégies-cibles-convergences-et-ruptures) · [D'où l'on part](#doù-lon-part) · [Et pour les ménages](#et-pour-les-ménages)
 - [Quand un programme se contredit](#quand-un-programme-se-contredit) : les incohérences relevées dans les documents des candidats
 - Annexes
@@ -25,7 +25,7 @@
 
 Ce que coûtent les programmes des candidats, ce qui en est vérifiable, et ce que cela change pour un ménage, avec les mêmes règles pour tous.
 
-État au 8 décembre 2026. Pages interactives : [Le budget](https://chiffrage2027.fr/le-budget/) · [Et pour moi ?](https://chiffrage2027.fr/et-pour-moi/).
+État au 10 décembre 2026. Pages interactives : [Le budget](https://chiffrage2027.fr/le-budget/) · [Et pour moi ?](https://chiffrage2027.fr/et-pour-moi/).
 
 [[essentiel]]
 
@@ -35,7 +35,7 @@ Ce que coûtent les programmes des candidats, ce qui en est vérifiable, et ce q
 | --- | --- | --- | --- | --- | --- |
 | **Ramène le déficit sous 3 %** |  |  |  |  |  |
 | **Réduit le déficit** |  |  | Retailleau |  |  |
-| **Creuse le déficit** |  | Le Pen, Tondelier | Attal, Lisnard, Mélenchon, Zemmour |  | Glucksmann, Philippe, Villepin |
+| **Creuse le déficit** |  | Le Pen, Tondelier | Attal, Lisnard, Mélenchon, Zemmour | Dupont-Aignan | Glucksmann, Philippe, Villepin |
 
 Dans chaque case, les noms sont rangés par ordre alphabétique. Première ligne vide : aucun programme ne ramène le déficit sous 3 %. Avec les mesures juridiquement fragiles, le programme d'Éric Zemmour réduirait le déficit (+3,6 Md€).
 
@@ -43,7 +43,7 @@ Dans chaque case, les noms sont rangés par ordre alphabétique. Première ligne
 
 [[deux-soldes:essentiel]]
 
-Hors de la grille, sur la liste à part (signe du solde non établi) : Cazeneuve, Polony, Riner, Roussel (aucun programme 2027 publié au 28/11/2026). François Ruffin a retiré sa candidature le 21 novembre 2026 : il sort de la grille, sa fiche reste en fin de section. Dominique de Villepin, déclaré le 20 novembre, y figure avec son programme « Réussir à nouveau ».
+Hors de la grille, sur la liste à part (signe du solde non établi) : Polony, Riner, Roussel (aucun programme 2027 publié au 28/11/2026). Depuis le 10 décembre 2026, le dossier analyse les candidats déclarés qui obtiennent au moins 2 % des intentions de vote dans une hypothèse d'un sondage des trois derniers mois (choix de l'auteur du 10/12/2026, annexe B). Nicolas Dupont-Aignan y entre, avec le plan de financement de Debout la France du 16 novembre 2026. Bernard Cazeneuve, qu'aucun sondage de la période n'a testé, en sort. Sa fiche reste en fin de section, comme celle de François Ruffin, qui a retiré sa candidature le 21 novembre 2026. Dominique de Villepin, déclaré le 20 novembre, figure dans la grille avec son programme « Réussir à nouveau ».
 
 ### Six messages clés (analyse de l'auteur)
 
@@ -131,6 +131,33 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 **À savoir.** Aucune mesure juridiquement fragile. Le niveau « enjolivés » tient à une seule ligne, la CSG, et à la lecture retenue de son texte : comme pour tous les candidats, l'imprécision d'une annonce ne protège pas son auteur, et une précision de sa part changerait l'analyse. La part des montants enjolivés (49,7 %) est à 0,3 point du seuil de « très enjolivés » : avec ce calcul de contrôle (66,4 Md€ pour la CSG), elle serait de 50,7 %. Entre nos deux calculs, le plus favorable au candidat est retenu (méthode, § 2, règle 6). Le calendrier des 100 000 départs n'est pas publié. La brochure a été lue le 05/12/2026 ; le coût de la revalorisation des professeurs (2,5 Md€) vient de son entourage, cité par la presse.
 
 **Pour vérifier.** Les 4 lignes confrontées, le détail du solde et les 7 critères : [annexe A, Gabriel Attal](#annexe-a--gabriel-attal).
+
+### Nicolas Dupont-Aignan (Debout la France)
+
+*Candidat de Debout la France, candidature annoncée le 8 mars 2025 (Sud Radio). Programme analysé : programme et plan de financement économique de Debout la France du 16 novembre 2026 (20 p., S466), lu en entier le 10/12/2026, et 32 pages du projet en ligne, modifiées du 5 février 2024 au 4 décembre 2026 (S467 à S486), lues pour leurs mesures et leurs montants.*
+
+[[fiche:dupont-aignan:phrase]]
+
+| Repère | Résultat (calcul de l'auteur) |
+| --- | --- |
+[[fiche:dupont-aignan:ca_tient]]
+[[fiche:dupont-aignan:fragiles]]
+[[fiche:dupont-aignan:fiables]]
+[[fiche:dupont-aignan:transparence]]
+
+**Ce que dit le programme.** Le plan annonce, en fin de mandat, 100 Md€ d'économies et 40 Md€ de recettes nouvelles par an : « 140 milliards de ressources supplémentaires » qui financent « 90 milliards d'euros de baisse d'impôt et de dépenses nouvelles » et réduisent le déficit de 50 Md€ « sans compter l'effet de la croissance ». Il attend en plus 50 Md€ de recettes de la reprise (cotisations de 2 millions d'emplois, relance). Cible : un déficit de 2,0 % du PIB en 2032, sous 3 % dès 2030, avec une croissance de 2,0 % par an de 2030 à 2032. Mesures phares : sortie de l'Union européenne, SMIC à 1 600 € net par une baisse des cotisations salariales, capital de 10 000 € pour chaque nouveau-né, professeurs payés 20 % de plus.
+
+**Ce que disent les repères.** Aucun tiers n'a chiffré le plan dans son ensemble (recherche du 10/12/2026). Ses trois montants confrontés les plus élevés :
+
+- Suppression d'agences de l'État : 20 Md€ annoncés ; 2 à 3 Md€ pour des suppressions ou fusions d'agences, chiffrage d'un promoteur, 2025 (gouvernement). Les missions passant aux ministères, seules les structures disparaissent. Surestimé de 17 à 18 Md€ ; 3 Md€ sont comptés.
+- Aides sociales des étrangers, AME et mineurs isolés : 5 Md€ annoncés ; 2,81 à 4,27 Md€ pour les deux mesures chiffrables, suppression de l'AME (Sénat, PLF 2027) et cinq ans de résidence avant les prestations non contributives (Institut Montaigne, 2022), calcul de l'auteur. Surestimé de 0,73 à 2,19 Md€ ; la condition de résidence est juridiquement fragile.
+- 30 000 policiers et gendarmes et 10 000 personnels administratifs : 2,2 Md€ annoncés ; 2,388 Md€ selon le calcul de l'auteur (40 000 x 59 700 € par poste ; Insee, 2025). Sous-estimé de 0,188 Md€.
+
+**Ce que nous en tirons (calcul de l'auteur).** Ne sont pas comptées : les recettes de la reprise (50 Md€), apport de croissance au-delà du consensus ; les 40 Md€ de recettes nouvelles (fraude à la TVA, grande fraude fiscale, multinationales, taxe anti-dumping, données personnelles), sans taux ni assiette publiés ; la fraude sociale (20), les associations « clientélistes » (10) et les intérêts économisés par des emprunts à 0 % auprès de la Banque de France (10), sans instrument chiffrable. Le service civique obligatoire coûte 3,5 Md€ et non 0,5 (Cour des comptes, 2024). La défense est comptée à 2,5 % du PIB, chiffre d'une page du 4 décembre 2026, soit 6,04 Md€ de plus que les 7 Md€ du plan (2,3 %). La fin des aides à l'Ukraine (7 Md€) n'est pas comptée : la part européenne est déjà dans la sortie de l'Union, la part nationale n'est pas trouvée.
+
+**À savoir.** Juridiquement fragiles : la sortie de l'Union européenne (10 Md€ comptés, 15 au plan, 10 et 10,7 sur deux pages), l'arrêt des aides aux renouvelables (10), la condition de cinq ans de résidence (2,7), la suppression des régions et du CESE (10 annoncés pour un total non détaillé, non comptés) et la TVA supprimée sur l'accise des carburants (-4). Aucun des choix de calcul publiés en annexe ne change ces résultats. Les tableaux du plan vont de « 2027-28 » à « 2031-32 », années non définies : la dernière colonne est lue comme 2032.
+
+**Pour vérifier.** Les 7 lignes confrontées, le détail du solde et les 7 critères : [annexe A, Nicolas Dupont-Aignan](#annexe-a--nicolas-dupont-aignan).
 
 ### Raphaël Glucksmann (Place publique)
 
@@ -359,34 +386,11 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 - Fin de l'aide publique au développement : 14 Md€ annoncés ; 3,17 Md€ de crédits en 2027, donnée officielle, 2026 (Sénat, PLF 2027). Surestimé de 10,83 Md€.
 - Fin de la politique de la ville : 8 Md€ annoncés ; 0,751 à 1,707 Md€ de dépenses propres de la politique de la ville, des crédits de l'État au PLF 2027 aux dépenses de 2032 renouvellement urbain compris, données officielles (Sénat, 2026) et calcul de l'auteur. Surestimé de 6,293 Md€ (7,249 à l'autre bout).
 
-**Ce que nous en tirons (calcul de l'auteur).** Les baisses de prélèvements, sans montant, sont chiffrées et comptées : CSG des actifs -107,1 Md€, successions en ligne directe -8,5, IFI -2,3 ; peines planchers -0,2. La réforme de l'assurance chômage annoncée le 26 novembre (douze mois d'indemnisation au plus, rien après une rupture conventionnelle) est créditée à son chiffre, 30 Md€, non vérifiable : sur les données de l'Unédic, deux de ses quatre paramètres se chiffrent (fin de l'indemnisation après une rupture conventionnelle, 9,4 Md€ d'allocations en 2024 ; durée de douze mois, près de 6 Md€), et ils se recoupent ; les deux autres ne se chiffrent pas avec les données publiées. Sur les 280 Md€, 108,1, rattachés à aucune mesure, ne sont pas comptés. Six lignes sans paramètre (14,7 Md€ annoncés) non plus, dont la fin de la gratuité des études pour les étudiants étrangers : le montant des droits n'est pas publié. Solde strict, sans les économies créditées à son seul chiffre : -56,5 Md€. Deux choix changeraient le résultat : en créditant le total de 280 Md€, le solde serait de +91,1 Md€ (le déficit reviendrait sous 3 %) ; avec la CSG au chiffre du livre (87,5 Md€), de +2,6 Md€ (moins de la moitié du chemin vers 3 %). Avec les mesures juridiquement fragiles, le solde est de +3,6 Md€ (moins de la moitié du chemin vers 3 %) ; plusieurs choix de calcul le ramènent sous zéro.
+**Ce que nous en tirons (calcul de l'auteur).** Les baisses de prélèvements, sans montant, sont chiffrées et comptées : CSG des actifs -107,1 Md€, successions en ligne directe -8,5, IFI -2,3 ; peines planchers -0,2. La réforme de l'assurance chômage annoncée le 26 novembre (douze mois d'indemnisation au plus, rien après une rupture conventionnelle) est créditée à son chiffre, 30 Md€, non vérifiable : sur les données de l'Unédic, deux de ses quatre paramètres se chiffrent (fin de l'indemnisation après une rupture conventionnelle, 9,4 Md€ d'allocations en 2024 ; durée de douze mois, près de 6 Md€), et ils se recoupent ; les deux autres ne se chiffrent pas avec les données publiées. Sur les 280 Md€, 108,1, rattachés à aucune mesure, ne sont pas comptés. Six lignes sans paramètre (14,7 Md€ annoncés) non plus, dont la fin de la gratuité des études pour les étudiants étrangers : le montant des droits n'est pas publié. Solde strict, sans les économies créditées à son seul chiffre : -56,6 Md€. Deux choix changeraient le résultat : en créditant le total de 280 Md€, le solde serait de +91,1 Md€ (le déficit reviendrait sous 3 %) ; avec la CSG au chiffre du livre (87,5 Md€), de +2,5 Md€ (moins de la moitié du chemin vers 3 %). Avec les mesures juridiquement fragiles, le solde est de +3,6 Md€ (moins de la moitié du chemin vers 3 %) ; plusieurs choix de calcul le ramènent sous zéro.
 
-**À savoir.** Juridiquement fragiles : prestations réservées aux Français (17,5 Md€), renouvelables (8), budget européen (14), carburants (-19,0). Le RSA limité à trois ans (4,8) est compté : aucun obstacle juridique documenté. Le niveau « enjolivés » tient à 59 M€ d'écart : trois choix de calcul sur la politique de la ville le feraient passer à « plutôt fiables » (paiements du renouvellement urbain lus à 1 Md€ en 2032, 24,97 % ; abattement de taxe foncière supposé prolongé après 2031, 24,89 % ; exonération des zones franches comptée à son niveau de 2027, 24,97 %). Le discours de Toulon est lu sur sa transcription ; aucun document nouveau n'a été publié depuis.
+**À savoir.** Juridiquement fragiles : prestations réservées aux Français (17,5 Md€), renouvelables (8), budget européen (14), carburants (-19,0), aide juridictionnelle réservée aux Français (0,1), suppression du CESE et des Ceser (0,066, classée fragile le 10/12/2026 : la Constitution institue le CESE, art. 69 à 71). Le RSA limité à trois ans (4,8) est compté : aucun obstacle juridique documenté. Le niveau « enjolivés » tient à 59 M€ d'écart : trois choix de calcul sur la politique de la ville le feraient passer à « plutôt fiables » (paiements du renouvellement urbain lus à 1 Md€ en 2032, 24,97 % ; abattement de taxe foncière supposé prolongé après 2031, 24,89 % ; exonération des zones franches comptée à son niveau de 2027, 24,97 %). Le discours de Toulon est lu sur sa transcription ; aucun document nouveau n'a été publié depuis.
 
 **Pour vérifier.** Les 8 lignes confrontées, le détail du solde et les 7 critères : [annexe A, Éric Zemmour](#annexe-a--éric-zemmour).
-
-### Bernard Cazeneuve (La Convention)
-
-*Candidat de La Convention, candidature annoncée mi-juillet 2026 (Le Parisien). Programme analysé : lettre « Tenir la promesse de la France » (15 juillet 2026, 86 p., S92), lue en entier, et synthèse des mesures (sans date, S233), le 15/11/2026.*
-
-**En une phrase.** Liste à part : une seule mesure chiffrable, l'aide d'au moins 2 000 € par étudiant boursier ; le signe du solde n'est pas établi.
-
-| Repère | Résultat (calcul de l'auteur) |
-| --- | --- |
-| Et le déficit ? | Sans objet : liste à part (signe du solde non établi) |
-| Avec les mesures juridiquement fragiles | Sans objet : liste à part (signe du solde non établi) |
-| Chiffres fiables ? | Sans objet : liste à part (signe du solde non établi) |
-| Transparence | 0 critère sur 7 |
-
-**Ce que dit le programme.** Aucun total, aucun horizon budgétaire, aucune cible : « vérité budgétaire et maîtrise de la dette ». Ses deux montants sont par bénéficiaire. D'abord, au moins 2 000 € par étudiant boursier pendant ses deux premières années. Ensuite, une « avance jeunesse » de 3 000 € pour les 18-24 ans sans diplôme ni emploi. Le texte revendique de ne pas chiffrer : « le politique d'abord, l'expert ensuite ».
-
-**Ce que disent les repères.** Aucun montant confronté : les deux seuls montants sont par bénéficiaire, sans nombre de bénéficiaires ni périodicité. Seul contrôle possible : la dette citée par la lettre, 117,5 % du PIB au premier trimestre 2026, est exacte (Insee).
-
-**Ce que nous en tirons (calcul de l'auteur).** L'aide aux étudiants boursiers coûterait au plus 1,3 Md€ par an (656 000 boursiers en 2025-2026, SIES, x 2 000 €). L'avance jeunesse reste trop floue pour être chiffrée. Avec une seule mesure chiffrable, le programme est sous le seuil de trois mesures chiffrées ou chiffrables (choix daté, voir l'annexe C). Solde non calculé ; choix de calcul qui changerait le résultat : sans objet.
-
-**À savoir.** Aucune mesure juridiquement fragile signalée. La règle d'or sociale rétroactive est un transfert de l'État vers la Sécurité sociale. Elle est neutre pour le déficit de l'ensemble des administrations publiques, mais lourde pour l'État ; montant non chiffré. Les autres constats chiffrés de la lettre n'ont pas été vérifiés.
-
-**Pour vérifier.** Le chiffrage de l'aide aux boursiers, les mesures non chiffrées et les 7 critères : [annexe A, Bernard Cazeneuve](#annexe-a--bernard-cazeneuve).
 
 ### Natacha Polony (Nous sommes la France)
 
@@ -457,7 +461,34 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 **Pour vérifier.** Les documents lus et les 7 critères : [annexe A, Fabien Roussel](#annexe-a--fabien-roussel).
 
-### Candidats retirés
+### Hors du dossier
+
+Deux fiches sont gardées à leur adresse, hors de la grille et des pages interactives.
+
+Bernard Cazeneuve ne remplit plus, au 10 décembre 2026, le critère du dossier : aucun sondage d'intentions de vote publié depuis le 10 septembre 2026 ne l'a testé (choix de l'auteur du 10/12/2026, annexe B). Sa fiche est gardée telle qu'elle était à cette date ; il y reviendra s'il remplit de nouveau le critère.
+
+#### Bernard Cazeneuve (La Convention)
+
+*Candidat de La Convention, candidature annoncée mi-juillet 2026 (Le Parisien) ; hors du dossier depuis le 10 décembre 2026, aucun sondage d'intentions de vote ne l'ayant testé depuis le 10 septembre 2026. Programme analysé : lettre « Tenir la promesse de la France » (15 juillet 2026, 86 p., S92), lue en entier, et synthèse des mesures (sans date, S233), le 15/11/2026.*
+
+**En une phrase.** Hors du dossier depuis le 10 décembre 2026. Jusque-là sur la liste à part : une seule mesure chiffrable, l'aide d'au moins 2 000 € par étudiant boursier ; le signe du solde n'est pas établi.
+
+| Repère | Résultat (calcul de l'auteur) |
+| --- | --- |
+| Et le déficit ? | Sans objet : signe du solde non établi |
+| Avec les mesures juridiquement fragiles | Sans objet : signe du solde non établi |
+| Chiffres fiables ? | Sans objet : signe du solde non établi |
+| Transparence | 0 critère sur 7 |
+
+**Ce que dit le programme.** Aucun total, aucun horizon budgétaire, aucune cible : « vérité budgétaire et maîtrise de la dette ». Ses deux montants sont par bénéficiaire. D'abord, au moins 2 000 € par étudiant boursier pendant ses deux premières années. Ensuite, une « avance jeunesse » de 3 000 € pour les 18-24 ans sans diplôme ni emploi. Le texte revendique de ne pas chiffrer : « le politique d'abord, l'expert ensuite ».
+
+**Ce que disent les repères.** Aucun montant confronté : les deux seuls montants sont par bénéficiaire, sans nombre de bénéficiaires ni périodicité. Seul contrôle possible : la dette citée par la lettre, 117,5 % du PIB au premier trimestre 2026, est exacte (Insee).
+
+**Ce que nous en tirons (calcul de l'auteur).** L'aide aux étudiants boursiers coûterait au plus 1,3 Md€ par an (656 000 boursiers en 2025-2026, SIES, x 2 000 €). L'avance jeunesse reste trop floue pour être chiffrée. Avec une seule mesure chiffrable, le programme est sous le seuil de trois mesures chiffrées ou chiffrables (choix daté, voir l'annexe C). Solde non calculé ; choix de calcul qui changerait le résultat : sans objet.
+
+**À savoir.** Aucune mesure juridiquement fragile signalée. La règle d'or sociale rétroactive est un transfert de l'État vers la Sécurité sociale. Elle est neutre pour le déficit de l'ensemble des administrations publiques, mais lourde pour l'État ; montant non chiffré. Les autres constats chiffrés de la lettre n'ont pas été vérifiés.
+
+**Pour vérifier.** Le chiffrage de l'aide aux boursiers, les mesures non chiffrées et les 7 critères : [annexe A, Bernard Cazeneuve](#annexe-a--bernard-cazeneuve).
 
 François Ruffin a retiré sa candidature le 21 novembre 2026. Sa fiche est gardée telle qu'elle était au 16 novembre 2026, hors de la grille et des pages ; une erreur de calcul y a été corrigée le 5 décembre 2026 (section « Corrections »). Elle garde l'ancien nom de l'axe « Et le déficit ? », « Ça tient ? », et ses lettres de A à D (correspondance en annexe B).
 
@@ -499,9 +530,11 @@ Le premier tour aura lieu le dimanche 18 avril 2027, le second le dimanche 2 mai
 
 | Où | Qui | Pourquoi |
 | --- | --- | --- |
-| Dans la grille (10) | Gabriel Attal, Raphaël Glucksmann, Marine Le Pen, David Lisnard, Jean-Luc Mélenchon, Édouard Philippe, Bruno Retailleau, Marine Tondelier, Dominique de Villepin, Éric Zemmour | Au moins trois mesures chiffrées ou chiffrables |
-| Liste à part (4) | Bernard Cazeneuve, Natacha Polony, Teddy Riner, Fabien Roussel | Signe du solde non établi : une seule mesure chiffrable (Cazeneuve) ; aucun programme chiffré publié au 28/11/2026 (Polony, Riner) ; aucun programme 2027 publié au 28/11/2026 (Roussel) |
-| Retiré | François Ruffin | Candidature retirée le 21 novembre 2026 ; fiche gardée en fin de section, hors grille |
+| Dans la grille (11) | Gabriel Attal, Nicolas Dupont-Aignan, Raphaël Glucksmann, Marine Le Pen, David Lisnard, Jean-Luc Mélenchon, Édouard Philippe, Bruno Retailleau, Marine Tondelier, Dominique de Villepin, Éric Zemmour | Au moins trois mesures chiffrées ou chiffrables |
+| Liste à part (3) | Natacha Polony, Teddy Riner, Fabien Roussel | Signe du solde non établi : aucun programme chiffré publié au 28/11/2026 (Polony, Riner) ; aucun programme 2027 publié au 28/11/2026 (Roussel) |
+| Hors du dossier (2) | Bernard Cazeneuve, François Ruffin | Cazeneuve : aucun sondage d'intentions de vote ne l'a testé depuis le 10 septembre 2026 ; Ruffin : candidature retirée le 21 novembre 2026. Fiches gardées en fin de section, hors grille |
+
+Depuis le 10 décembre 2026 (choix de l'auteur), le dossier analyse les candidats déclarés qui obtiennent au moins 2 % des suffrages exprimés dans au moins une hypothèse de premier tour d'un sondage publié dans les trois derniers mois, dont la notice est déposée à la Commission des sondages. Ce critère fait entrer Nicolas Dupont-Aignan (jusqu'à 3,5 %, Ifop, enquête des 27 au 30 novembre 2026, S490) et sortir Bernard Cazeneuve. Nathalie Arthaud, François Asselineau et Xavier Bertrand n'atteignent 2 % dans aucun sondage de la période ; une personne qui ne s'est pas déclarée n'est pas analysée. Le critère est vérifié chaque semaine.
 
 Dominique de Villepin s'est déclaré le 20 novembre 2026 et a publié le même jour son programme « Réussir à nouveau ». Fabien Roussel n'a publié aucun programme 2027 : il est sur la liste à part depuis le 28/11/2026 ; son programme de 2022, lu jusque-là avec des résultats indicatifs, n'est plus compté.
 
@@ -520,11 +553,11 @@ Ce que les programmes ont en commun et ce qui les oppose : [stratégies, cibles,
 
 ### Ce que disent les candidats : stratégies, cibles, convergences et ruptures
 
-- **Trois familles de stratégies budgétaires (ce que disent les candidats).** (1) Baisser la dépense pour baisser aussi les impôts : Bruno Retailleau (197 Md€ d'économies par an en 2032, dont 51 rendus en baisses d'impôts et de cotisations), David Lisnard (200 Md€ dont 160 rendus), Marine Le Pen (140 Md€ nets d'économies d'ici 2032 et 30 Md€ de baisses d'impôts), Gabriel Attal (150 Md€ sur le quinquennat, dont 98 cumulés sur 2029-2032), Édouard Philippe (« près de 150 milliards d'économies », 50 Md€ d'impôts de production en moins contre 50 Md€ d'aides), Éric Zemmour (280 Md€ par an, dont 140 pour le déficit et 140 pour des baisses d'impôts, discours de Toulon du 21/11/2026). (2) Augmenter les prélèvements sur le capital et les hauts patrimoines pour financer de nouvelles dépenses : Jean-Luc Mélenchon (106,4 Md€ de recettes et 81,7 Md€ de dépenses en 2027), Raphaël Glucksmann (200 Md€ d'investissements publics sur le quinquennat), Marine Tondelier. (3) Refondre le système fiscal : Dominique de Villepin (suppression de toutes les niches, neuf grands impôts).
-- **Cibles de déficit.** Sous 3 % en 2031 (Retailleau, Villepin), « avant 2032 » (Attal), en 2032 au plus tard (Le Pen, dossier du 6 octobre ; « en 2030 » selon la presse) ; sous 2,5 % en fin de quinquennat (Philippe) ; équilibre, voire excédent, à l'horizon 2032 (Zemmour). Aucun candidat ne vise 3 % en 2029, date promise à l'Union européenne. Toutes supposent de renégocier la trajectoire européenne en vigueur (analyse de l'auteur).
-- **Transparence.** Un seul plan remplit les sept critères (Bruno Retailleau, livret de 15 fiches publié le 12/10/2026) ; 8 programmes sur 14 remplissent le critère « plan chiffré publié en ligne » (un document publié en ligne par le candidat ou son parti, ou sur un site vers lequel l'un des deux renvoie, porte plus de la moitié des montants retenus ; le dossier du RN, hébergé par un tiers vers lequel ni la candidate ni le parti ne renvoient, ne le remplit pas) ; dans la grille, Marine Tondelier ne remplit qu'un critère, Raphaël Glucksmann deux ; les quatre programmes de la liste à part n'en remplissent aucun.
-- **Convergences (ce que disent les candidats).** Six candidats annoncent une baisse du déficit avec une cible chiffrée (Le Pen, Retailleau, Villepin, Attal, Philippe, Zemmour). Une majorité veut baisser les impôts de production (Philippe, Le Pen, Retailleau, Lisnard, Villepin, Cazeneuve). Plusieurs proposent un étage de capitalisation pour les retraites (Philippe, Le Pen, Retailleau, Lisnard, Zemmour) ou une règle d'or budgétaire (Le Pen, Philippe, Attal, Retailleau). Philippe et Retailleau proposent tous deux une aide familiale dès le premier enfant (350 € et 240 € par mois).
-- **Ruptures.** Âge de départ : 60 ou 62 ans (Mélenchon, Le Pen ; Glucksmann, 62 ans « comme base ») contre 64 à 65 ans ou décote jusqu'à 65 ans (Philippe, Retailleau, Lisnard). Patrimoine : hausse forte (Mélenchon, Glucksmann, Villepin) contre refus de toute hausse d'impôt (Attal, Philippe, Lisnard). Effectifs publics : -400 000 non-remplacements (Retailleau), un sur trois, soit 250 000 postes (Philippe), -800 000 non-remplacements (plan relayé par Reconquête), -100 000 (Attal) contre recrutements (Mélenchon). Europe : rupture avec les traités (Mélenchon), baisse de la contribution (Le Pen), « préférence nationale » (Le Pen, Zemmour) et priorité à la production française dans la commande publique (Polony) contre ancrage européen revendiqué (Glucksmann, Philippe, Attal). Transmission : hausse des droits de succession (Mélenchon, 20 Md€ la première année) contre baisse annoncée (Retailleau) ou donations facilitées (Philippe, plafonds doublés pendant trois ans).
+- **Trois familles de stratégies budgétaires (ce que disent les candidats).** (1) Baisser la dépense pour baisser aussi les impôts : Bruno Retailleau (197 Md€ d'économies par an en 2032, dont 51 rendus en baisses d'impôts et de cotisations), David Lisnard (200 Md€ dont 160 rendus), Marine Le Pen (140 Md€ nets d'économies d'ici 2032 et 30 Md€ de baisses d'impôts), Gabriel Attal (150 Md€ sur le quinquennat, dont 98 cumulés sur 2029-2032), Édouard Philippe (« près de 150 milliards d'économies », 50 Md€ d'impôts de production en moins contre 50 Md€ d'aides), Éric Zemmour (280 Md€ par an, dont 140 pour le déficit et 140 pour des baisses d'impôts, discours de Toulon du 21/11/2026), Nicolas Dupont-Aignan (100 Md€ d'économies et 40 Md€ de recettes nouvelles, dont 90 rendus en baisses d'impôts et en dépenses nouvelles). (2) Augmenter les prélèvements sur le capital et les hauts patrimoines pour financer de nouvelles dépenses : Jean-Luc Mélenchon (106,4 Md€ de recettes et 81,7 Md€ de dépenses en 2027), Raphaël Glucksmann (200 Md€ d'investissements publics sur le quinquennat), Marine Tondelier. (3) Refondre le système fiscal : Dominique de Villepin (suppression de toutes les niches, neuf grands impôts).
+- **Cibles de déficit.** Sous 3 % en 2031 (Retailleau, Villepin), « avant 2032 » (Attal), en 2032 au plus tard (Le Pen, dossier du 6 octobre ; « en 2030 » selon la presse) ; sous 2,5 % en fin de quinquennat (Philippe) ; équilibre, voire excédent, à l'horizon 2032 (Zemmour) ; sous 3 % dès 2030 et 2,0 % en 2032 (Dupont-Aignan). Aucun candidat ne vise 3 % en 2029, date promise à l'Union européenne. Toutes supposent de renégocier la trajectoire européenne en vigueur (analyse de l'auteur).
+- **Transparence.** Un seul plan remplit les sept critères (Bruno Retailleau, livret de 15 fiches publié le 12/10/2026) ; 9 programmes sur 14 remplissent le critère « plan chiffré publié en ligne » (un document publié en ligne par le candidat ou son parti, ou sur un site vers lequel l'un des deux renvoie, porte plus de la moitié des montants retenus ; le dossier du RN, hébergé par un tiers vers lequel ni la candidate ni le parti ne renvoient, ne le remplit pas) ; dans la grille, Marine Tondelier ne remplit qu'un critère, Raphaël Glucksmann deux ; les trois programmes de la liste à part n'en remplissent aucun.
+- **Convergences (ce que disent les candidats).** Sept candidats annoncent une baisse du déficit avec une cible chiffrée (Le Pen, Retailleau, Villepin, Attal, Philippe, Zemmour, Dupont-Aignan). Une majorité veut baisser les impôts de production (Philippe, Le Pen, Retailleau, Lisnard, Villepin, Dupont-Aignan). Plusieurs proposent un étage de capitalisation pour les retraites (Philippe, Le Pen, Retailleau, Lisnard, Zemmour) ou une règle d'or budgétaire (Le Pen, Philippe, Attal, Retailleau). Philippe et Retailleau proposent tous deux une aide familiale dès le premier enfant (350 € et 240 € par mois).
+- **Ruptures.** Âge de départ : 60 ou 62 ans (Mélenchon, Le Pen ; Glucksmann, 62 ans « comme base » ; Dupont-Aignan, 62 ans et 9 mois maintenus) contre 64 à 65 ans ou décote jusqu'à 65 ans (Philippe, Retailleau, Lisnard). Patrimoine : hausse forte (Mélenchon, Glucksmann, Villepin) contre refus de toute hausse d'impôt (Attal, Philippe, Lisnard). Effectifs publics : -400 000 non-remplacements (Retailleau), un sur trois, soit 250 000 postes (Philippe), -800 000 non-remplacements (plan relayé par Reconquête), -100 000 (Attal) contre recrutements (Mélenchon). Europe : sortie de l'Union (Dupont-Aignan), rupture avec les traités (Mélenchon), baisse de la contribution (Le Pen), « préférence nationale » (Le Pen, Zemmour) et priorité à la production française dans la commande publique (Polony) contre ancrage européen revendiqué (Glucksmann, Philippe, Attal). Transmission : hausse des droits de succession (Mélenchon, 20 Md€ la première année) contre baisse annoncée (Retailleau) ou donations facilitées (Philippe, plafonds doublés pendant trois ans).
 
 ### D'où l'on part
 
@@ -669,6 +702,139 @@ Non chiffrées, paramètres manquants, comptées 0 : nouvelle réforme des retra
 #### 8. Sources de cette fiche
 
 Sources : [brochure « Un temps d'avance », 02/12/2026](https://doc.parti.re/2026/Un%20temps%20d'avance.pdf), [message du candidat sur X, 16/11/2026](https://x.com/GabrielAttal/status/2122419108696244385), presse du débat de TF1-LCI du 16/11/2026 (francemag, Politique Matin, Tout sur mes finances), DREES et Commission des comptes de la Sécurité sociale (CSG, 2024 et 2025), [Moneyvox/AFP, 3/07/2026](https://www.moneyvox.fr/impot/actualites/109548/attal-veut-100-000-departs-volontaires-de-fonctionnaires-et-impunite-budgetaire-zero), [attalpresident.fr](https://attalpresident.fr/), [page dette](https://attalpresident.fr/programme/dette-de-letat).
+
+### Annexe A · Bernard Cazeneuve
+
+Fiche courte : [Bernard Cazeneuve (La Convention)](#bernard-cazeneuve-la-convention).
+
+#### 1. Programme analysé et documents lus
+
+Statut : candidat (La Convention), candidature annoncée mi-juillet 2026 (Le Parisien). Version analysée : [« Tenir la promesse de la France », lettre aux Françaises et aux Français](https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf) du 15 juillet 2026 (86 p., dont 30 propositions p. 78 à 85), lue en entier, et [synthèse des mesures](https://assets.nationbuilder.com/laconvention/pages/2513/attachments/original/1784135398/Synthese_mesuresVfinale.pdf) (sans date), le 15/11/2026.
+
+La lettre a été lue en entier, propositions comprises (partie VIII, que son sommaire numérote VII) ; elle ne contient aucun montant budgétaire.
+
+#### 2. Ce que dit le programme
+
+**Philosophie.** Reformulation neutre : social-démocratie revendiquant le sérieux budgétaire, une fiscalité plus progressive et la défense des services publics.
+
+**Inventaire des mesures.** Règle d'or sociale (compensation intégrale et rétroactive des exonérations de cotisations depuis 2019) ; retraites : durée de cotisation plutôt que l'âge, pénibilité, carrières longues ; baisse des impôts de production gagée par une réduction des aides fiscales ; fiscalité des très grandes fortunes et des revenus du capital ; aide supplémentaire d'au moins 2 000 € par étudiant boursier pendant ses deux premières années ; « avance jeunesse » de 3 000 € pour les 18-24 ans sans diplôme ni emploi, sous conditions de ressources ; plans de dix ans pour la réindustrialisation et l'école ; réarmement « à proportion de la menace ».
+
+**Origine des chiffres.** Candidat pour les deux montants par bénéficiaire ; aucun tiers. Le texte revendique de ne pas chiffrer : « le politique d'abord, l'expert ensuite ».
+
+**Bilan : ce qu'il annonce.** Total : aucun. Horizon : aucun horizon budgétaire (« plans sur dix ans » sans montant). Cible : aucune (« vérité budgétaire et maîtrise de la dette »). Hypothèse de croissance : non trouvé.
+
+**Hypothèses macroéconomiques.** Non trouvé.
+
+**Trajectoire.** Non trouvé.
+
+#### 3. Analyse de l'auteur : faisabilité, risques, angles morts
+
+**Faisabilité.** La règle d'or sociale rétroactive est un transfert de l'État vers la Sécurité sociale : neutre pour le déficit de l'ensemble des administrations publiques, mais lourde pour le budget de l'État ; montant non chiffré.
+
+**Risques.** Équilibre non évaluable entre la baisse des impôts de production et la réduction des aides fiscales.
+
+**Angles morts.** Coût de l'ensemble des mesures ; nombre de bénéficiaires et périodicité des aides jeunesse ; caractère remboursable de l'avance.
+
+#### 4. Lignes vérifiées
+
+Aucun montant budgétaire à confronter : les deux seuls montants sont par bénéficiaire (2 000 et 3 000 €), sans nombre de bénéficiaires ni périodicité. Seul contrôle possible : le chiffre de dette que cite la lettre, 117,5 % du PIB au premier trimestre 2026 (p. 36), est exact ([Insee](https://www.insee.fr/fr/statistiques/9010340)). Les autres constats chiffrés de la lettre (exonérations patronales passées de 66 Md€ en 2017 à 80 Md€ en 2024, dette en hausse de 1 400 Md€ depuis 2017, plus de 5 Md€ par an d'allègements aux plus aisés) n'ont pas été vérifiés.
+
+#### 5. Mesures que le candidat ne chiffre pas
+
+L'aide d'au moins 2 000 € par étudiant boursier de première et deuxième années est la seule mesure chiffrable : au plus 1,3 Md€ par an (656 000 boursiers en 2025-2026, SIES, octobre 2026, x 2 000 € ; nombre de boursiers de ces deux années : non trouvé ; lecture annuelle, calcul de l'auteur). L'avance jeunesse de 3 000 € reste trop floue pour être chiffrée (unique ou non, remboursable ou non).
+
+#### 6. Solde 2032 après vérification
+
+**Solde après vérification en 2032 : non calculé ; le candidat figure sur la liste à part, comme Natacha Polony et Teddy Riner : sa lettre ne contient qu'une mesure chiffrable, sous le seuil de trois mesures chiffrées ou chiffrables (choix daté, voir l'annexe C).**
+
+Sans objet : aucun tableau de solde, le signe du solde n'est pas établi. Choix de calcul qui changeraient le résultat : sans objet (liste à part).
+
+#### 7. Transparence : les 7 critères
+
+0 critère sur 7.
+
+| Critère | Oui ou non | Justification |
+| --- | --- | --- |
+| Plan chiffré publié en ligne | Non | Lettre de 86 p. sans aucun coût ; seuls 2 000 € et 3 000 € par bénéficiaire |
+| Total en euros | Non | Aucun |
+| Total détaillé à plus de moitié | Non | Pas de total |
+| Horizon précisé | Non | « Plans sur dix ans » pour l'industrie et l'école, sans montant ni horizon budgétaire |
+| Hypothèse de croissance publiée | Non | Aucune |
+| Sources ou méthode indiquées | Non | « Plus de cent cinquante experts », sans méthode ni chiffrage publiés |
+| Cible chiffrée de solde ou de déficit | Non | « Vérité budgétaire et maîtrise de la dette », sans cible |
+
+#### 8. Sources de cette fiche
+
+Les sources de cette fiche sont citées dans le texte, aux sections 1 et 4 (lettre aux Françaises et aux Français, synthèse des mesures, Insee).
+
+### Annexe A · Nicolas Dupont-Aignan
+
+Fiche courte : [Nicolas Dupont-Aignan (Debout la France)](#nicolas-dupont-aignan-debout-la-france).
+
+#### 1. Programme analysé et documents lus
+
+Statut : candidat de Debout la France ; candidature annoncée le 8 mars 2025 ([Sud Radio](https://www.sudradio.fr/la-biographie-et-le-cv-de-nicolas-dupont-aignan)). Analysé depuis le 10 décembre 2026 : jusqu'à 3,5 % des intentions de vote dans une hypothèse de premier tour de l'enquête Ifop des 27 au 30 novembre 2026 (notice déposée à la Commission des sondages, S490).
+
+Documents lus le 10/12/2026 : le [programme et plan de financement économique](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf) de Debout la France (fichier du 16 novembre 2026, 20 p., S466), proposé au téléchargement sur la page « Économie et travail » du projet ; lu en entier, texte et images des pages, et relevé deux fois, la seconde à l'aveugle : les montants des tableaux concordent. Les 32 pages du [projet en ligne](https://www.debout-la-france.fr/projet/economie-travail/) (S467 à S486), modifiées du 5 février 2024 au 4 décembre 2026, ont été lues pour leurs mesures et leurs montants. Les pages modifiées avant la déclaration de candidature servent de contexte : elles ne fondent une ligne que si le plan ou une page plus récente reprend la mesure. Non lus : les livrets PDF auxquels renvoient les pages, et les deux livres du candidat que cite le plan pour le détail de ses économies et de ses recettes (« Où va le pognon », 2021 ; « La liberté ou la mort », 2026).
+
+Le relevé du 6 décembre 2026, fait pour l'annexe E sans ouvrir le plan, concluait à tort que le programme n'avait ni total ni cible de déficit (section « Corrections »).
+
+#### 2. Ce que dit le programme
+
+**Philosophie.** Reformulation neutre : sortir de l'Union européenne et de l'euro, produire en France et « récompenser le travail » ; réduire la dépense par la fin de la contribution européenne, la suppression d'agences et d'échelons territoriaux et la lutte contre la fraude ; baisser les prélèvements sur le travail, la production et la transmission.
+
+**Inventaire des mesures.** Le plan range ses montants en sept blocs, sur cinq colonnes de « 2027-28 » à « 2031-32 » ; la dernière est lue comme 2032. Montants de la dernière colonne :
+
+| Bloc | Principales mesures (Md€ par an) | Montant annoncé | Origine |
+| --- | --- | --- | --- |
+| Économies | Fraudes à la sécurité sociale (20) ; agences de l'État (20) ; échelon régional, intercommunalités et CESE (10) ; associations « clientélistes » (10) ; contribution à l'Union européenne (15) ; aides aux éoliennes et au solaire (10) ; emprunts à 0 % auprès de la Banque de France (10) ; aides sociales des étrangers, AME, mineurs isolés (5) | 100 Md€ | plan |
+| Recettes nouvelles | Fraude à la TVA (10) ; grande fraude fiscale (10) ; bénéfices des multinationales (10) ; taxe anti-dumping (5) ; données personnelles (5) | 40 Md€ | plan |
+| Recettes de la reprise | Cotisations de 2 millions d'emplois créés en cinq ans et relance ; selon le plan, un point de croissance vaut 10 Md€ de recettes | 50 Md€, hors du bilan | plan |
+| Relocaliser et créer des emplois | Impôts de production, sans impôt nommé (5) ; crédit d'impôt production (4) ; fonds de relocalisation (4) ; transmission d'entreprise, actionnariat salarié, embauches (3) ; agriculture (1) ; recherche et mer (3) | 20 Md€ | plan |
+| Récompenser le travail | Capital de 10 000 € pour chaque nouveau-né (6) ; TVA sur l'accise des carburants (4) ; successions et donations (4) ; TVA à 0 % sur 50 produits (3,5) ; SMIC à 1 600 € net (3) ; droits de mutation des primo-accédants (3) ; plus-values immobilières et heures supplémentaires (1,5) | 25 Md€ | plan |
+| État régalien | Défense à 2,3 % du PIB (7) ; justice (6) ; 30 000 policiers et gendarmes et 10 000 administratifs (2,2) ; 40 000 places de prison (1,8) ; francophonie et patrimoine (2) | 20 Md€ | plan |
+| Services publics et territoires | Professeurs payés 20 % de plus, et 20 % de plus contre des heures de soutien (8) ; dépendance (4, dont EHPAD 2) ; territoires (4) ; famille (3) ; handicap, dont l'AAH revalorisée de 100 € (3) | 25 Md€ | plan |
+| Hors des tableaux | Fin des aides à l'Ukraine (7, hors des totaux) ; audiovisuel public divisé par deux (2) ; défense à 2,5 % du PIB ; garde nationale de 100 000 réservistes ; 100 000 places de crèche ; MaPrimeRénov' portée de 3 à 6 Md€ ; prime à la conversion (1) ; nucléaire et déchets (1) | | plan (Ukraine) et pages du projet |
+
+**Origine des chiffres.** Candidat : tous les montants, sans source ligne par ligne ; deux règles de calcul seulement (un point de croissance vaut 10 Md€ de recettes ; 400 000 cotisants de plus par an). Le plan renvoie aux deux livres du candidat. Aucune évaluation par un tiers trouvée.
+
+**Bilan : ce qu'il annonce.** « 140 milliards de ressources supplémentaires, nous permettent de financer 90 milliards d'euros de baisse d'impôt et de dépenses nouvelles et ainsi de réduire le déficit budgétaire de 50 milliards d'euros sans compter l'effet de la croissance » (p. 10). S'y ajoutent les 50 Md€ de recettes de la reprise.
+
+**Hypothèses macroéconomiques.** Croissance en volume de 0,8 % en 2027, 1,0 % en 2028, 1,5 % en 2029, puis 2,0 % de 2030 à 2032 (p. 18). Aucune hypothèse d'inflation : le PIB en euros croît exactement comme la croissance en volume.
+
+**Trajectoire.** Déficit public de 5,8 % du PIB en 2027, 4,8 % en 2028, 3,7 % en 2029, 2,9 % en 2030, 2,2 % en 2031 et 2,0 % en 2032 ; dette de 124 % du PIB en 2027, 130 % en 2030, 129 % en 2032 (tableau, p. 18). Les graphiques des p. 19 et 20 montrent des valeurs plus favorables que ce tableau.
+
+#### 3. Analyse de l'auteur : faisabilité, risques, angles morts
+
+**Faisabilité.** Sortir de l'Union européenne demande de réviser la Constitution (« la République participe à l'Union européenne », art. 88-1), puis de négocier le retrait (article 50 du traité sur l'Union européenne, deux ans au plus) : les économies qui en dépendent ne jouent pas dès 2027. Mettre fin au soutien des contrats d'énergies renouvelables en cours porte atteinte à des contrats légalement conclus (Conseil constitutionnel, 28 décembre 2020). Les régions et le CESE sont inscrits dans la Constitution (art. 72 ; art. 69 à 71). Conditionner les prestations non contributives à cinq ans de résidence se heurte au principe d'égalité et au droit européen, comme chez les autres candidats qui le proposent.
+
+**Risques.** La moitié du redressement annoncé repose sur la croissance (50 Md€ de recettes de la reprise) ; la lutte contre la fraude sociale et fiscale porte 40 Md€ d'économies et de recettes, sans instrument chiffrable.
+
+**Angles morts.** Coût de la sortie de l'Union et de l'euro (droits de douane, taux d'intérêt, PAC payée par l'État) ; défense à 2,5 % du PIB sur une page, 2,3 % au plan ; réindexation des pensions et des traitements sur l'inflation sans coût annoncé ; âge de départ maintenu à 62 ans et 9 mois sans chiffrage ; tableaux par « années » non définies.
+
+[[annexe-a:dupont-aignan:4]]
+#### 5. Mesures que le candidat ne chiffre pas
+
+Notre chiffrage, à la valeur la plus favorable que permettent les sources (autre bout entre parenthèses) ; quand le candidat a fait deux promesses différentes, la moins favorable est retenue :
+
+- Défense portée à 2,5 % du PIB (page « Défense nationale », 4 décembre 2026) au lieu de 2,3 % (plan) : coût de 6,04 Md€ de plus que les 7 Md€ du plan ; calcul de l'auteur, 0,2 point de PIB au point de PIB commun de 30,2 Md€. Autre hypothèse : 0, le chiffre du plan.
+- Suppression de l'AME, comprise dans les 5 Md€ de la mesure n° 24 sans montant propre : économie de 1,57 Md€ (1,21) ; donnée officielle (Sénat, PLF 2027), même repère que chez Éric Zemmour.
+- 100 000 places de crèche en cinq ans : coût de 1,302 Md€ par an (1,822) ; même chiffrage d'un tiers que chez Jean-Luc Mélenchon (Institut Montaigne, 2022), ramené à 100 000 places, calcul de l'auteur.
+- Garde nationale de 100 000 réservistes : coût de 0,091 Md€ (0,233) ; 4 537,50 € de solde par réserviste (Sénat), au-delà des 80 000 réservistes que prévoit la loi de programmation militaire (autre bout : au-delà des 48 595 réservistes de 2025), calcul de l'auteur.
+- Bourses scolaires des Français de l'étranger triplées : coût de 0,212 Md€ ; deux fois les crédits de 2027 (Sénat, PLF 2027), calcul de l'auteur.
+- Parlement ramené à 500 députés et 300 sénateurs, indemnités réduites de 25 % : économie de 0,030 Md€ ; calcul de l'auteur sur l'indemnité de 7 637,39 € brut par mois (Assemblée nationale, 2026).
+- MaPrimeRénov' portée de 3 à 6 Md€, 1 Md€ pour le nucléaire et les déchets, prime à la conversion pour des véhicules produits en France (1 Md€) : chiffres du candidat sur deux pages du projet, hors du plan, comptés ; le plan, plus récent, ne les retire pas.
+- Traitements des fonctionnaires et pensions réindexés sur l'inflation : coût nul en euros constants de 2026, convention commune (24,8 Md€ à l'autre bout pour les traitements).
+- Fin des aides à l'Ukraine (7 Md€ annoncés, hors des totaux) : non comptée. La quote-part européenne est comprise dans la sortie de l'Union ; la part nationale n'est séparée dans aucune source lue.
+- Âge de départ maintenu à 62 ans et 9 mois : non chiffré ; aucun chiffrage d'un tiers de la même mesure n'a été trouvé, et la grille ne chiffre pas elle-même une réforme des retraites.
+
+Non chiffrées, paramètres manquants, comptées 0 : électricité à 11 c€/kWh et gaz moins cher, commande publique réservée aux entreprises qui produisent en France, Livret A au-dessus de l'inflation, grand emprunt national, recherche à 3 % du PIB, autoroutes renationalisées sans indemnité, 400 000 logements par an, politique agricole nationale, billets d'avion vers l'outre-mer divisés par deux.
+
+[[annexe-a:dupont-aignan:6]]
+[[annexe-a:dupont-aignan:7]]
+#### 8. Sources de cette fiche
+
+Sources : [programme et plan de financement économique](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf) (16/11/2026, S466) ; [projet en ligne de Debout la France](https://www.debout-la-france.fr/projet/economie-travail/), 32 pages (S467 à S486) ; [Sud Radio, biographie du candidat](https://www.sudradio.fr/la-biographie-et-le-cv-de-nicolas-dupont-aignan) ; notice de l'enquête Ifop déposée à la Commission des sondages (S490) ; Sénat, notes de présentation du PLF 2027 (S488, S489) ; Assemblée nationale, fiche de synthèse n° 7 (S487) ; repères communs cités ligne par ligne en section 4.
 
 ### Annexe A · Raphaël Glucksmann
 
@@ -1421,70 +1587,6 @@ Non chiffrées, paramètres manquants, comptées 0 : « remigration » et « imm
 
 Sources : discours de Toulon du 21/11/2026 (transcription de la vidéo, archivée le 23/11/2026), [site de campagne](https://www.ericzemmour.fr/priorites), [budget2027.fr](https://www.budget2027.fr/), [Les preuves](https://sarahknafo.fr/preuves), [Europe 1, 19/05/2026](https://www.europe1.fr/politique/en-direct-immigration-pouvoir-dachat-narcotrafic-ce-quil-faut-retenir-de-linterview-deric-zemmour-dans-la-france-en-face-936419), [LCP, 17/09/2026](https://lcp.fr/actualites/presidentielle-2027-eric-zemmour-officialise-sa-candidature-441871), [i24NEWS](https://www.i24news.tv/fr/actu/france/artc-eric-zemmour-officialise-sa-candidature-a-l-election-presidentielle-2027), [Sud Radio/AFP](https://www.sudradio.fr/societe/eric-zemmour-annonce-sa-candidature-a-la-presidentielle-pour-conserver-une-france-francaise), [Économie Matin](https://www.economiematin.fr/critique-economique-casse-siecle-jaouad-zemmouri-sarah-knafo-fiche-paie-2) (tribune critique).
 
-### Annexe A · Bernard Cazeneuve
-
-Fiche courte : [Bernard Cazeneuve (La Convention)](#bernard-cazeneuve-la-convention).
-
-#### 1. Programme analysé et documents lus
-
-Statut : candidat (La Convention), candidature annoncée mi-juillet 2026 (Le Parisien). Version analysée : [« Tenir la promesse de la France », lettre aux Françaises et aux Français](https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf) du 15 juillet 2026 (86 p., dont 30 propositions p. 78 à 85), lue en entier, et [synthèse des mesures](https://assets.nationbuilder.com/laconvention/pages/2513/attachments/original/1784135398/Synthese_mesuresVfinale.pdf) (sans date), le 15/11/2026.
-
-La lettre a été lue en entier, propositions comprises (partie VIII, que son sommaire numérote VII) ; elle ne contient aucun montant budgétaire.
-
-#### 2. Ce que dit le programme
-
-**Philosophie.** Reformulation neutre : social-démocratie revendiquant le sérieux budgétaire, une fiscalité plus progressive et la défense des services publics.
-
-**Inventaire des mesures.** Règle d'or sociale (compensation intégrale et rétroactive des exonérations de cotisations depuis 2019) ; retraites : durée de cotisation plutôt que l'âge, pénibilité, carrières longues ; baisse des impôts de production gagée par une réduction des aides fiscales ; fiscalité des très grandes fortunes et des revenus du capital ; aide supplémentaire d'au moins 2 000 € par étudiant boursier pendant ses deux premières années ; « avance jeunesse » de 3 000 € pour les 18-24 ans sans diplôme ni emploi, sous conditions de ressources ; plans de dix ans pour la réindustrialisation et l'école ; réarmement « à proportion de la menace ».
-
-**Origine des chiffres.** Candidat pour les deux montants par bénéficiaire ; aucun tiers. Le texte revendique de ne pas chiffrer : « le politique d'abord, l'expert ensuite ».
-
-**Bilan : ce qu'il annonce.** Total : aucun. Horizon : aucun horizon budgétaire (« plans sur dix ans » sans montant). Cible : aucune (« vérité budgétaire et maîtrise de la dette »). Hypothèse de croissance : non trouvé.
-
-**Hypothèses macroéconomiques.** Non trouvé.
-
-**Trajectoire.** Non trouvé.
-
-#### 3. Analyse de l'auteur : faisabilité, risques, angles morts
-
-**Faisabilité.** La règle d'or sociale rétroactive est un transfert de l'État vers la Sécurité sociale : neutre pour le déficit de l'ensemble des administrations publiques, mais lourde pour le budget de l'État ; montant non chiffré.
-
-**Risques.** Équilibre non évaluable entre la baisse des impôts de production et la réduction des aides fiscales.
-
-**Angles morts.** Coût de l'ensemble des mesures ; nombre de bénéficiaires et périodicité des aides jeunesse ; caractère remboursable de l'avance.
-
-#### 4. Lignes vérifiées
-
-Aucun montant budgétaire à confronter : les deux seuls montants sont par bénéficiaire (2 000 et 3 000 €), sans nombre de bénéficiaires ni périodicité. Seul contrôle possible : le chiffre de dette que cite la lettre, 117,5 % du PIB au premier trimestre 2026 (p. 36), est exact ([Insee](https://www.insee.fr/fr/statistiques/9010340)). Les autres constats chiffrés de la lettre (exonérations patronales passées de 66 Md€ en 2017 à 80 Md€ en 2024, dette en hausse de 1 400 Md€ depuis 2017, plus de 5 Md€ par an d'allègements aux plus aisés) n'ont pas été vérifiés.
-
-#### 5. Mesures que le candidat ne chiffre pas
-
-L'aide d'au moins 2 000 € par étudiant boursier de première et deuxième années est la seule mesure chiffrable : au plus 1,3 Md€ par an (656 000 boursiers en 2025-2026, SIES, octobre 2026, x 2 000 € ; nombre de boursiers de ces deux années : non trouvé ; lecture annuelle, calcul de l'auteur). L'avance jeunesse de 3 000 € reste trop floue pour être chiffrée (unique ou non, remboursable ou non).
-
-#### 6. Solde 2032 après vérification
-
-**Solde après vérification en 2032 : non calculé ; le candidat figure sur la liste à part, comme Natacha Polony et Teddy Riner : sa lettre ne contient qu'une mesure chiffrable, sous le seuil de trois mesures chiffrées ou chiffrables (choix daté, voir l'annexe C).**
-
-Sans objet : aucun tableau de solde, le signe du solde n'est pas établi. Choix de calcul qui changeraient le résultat : sans objet (liste à part).
-
-#### 7. Transparence : les 7 critères
-
-0 critère sur 7.
-
-| Critère | Oui ou non | Justification |
-| --- | --- | --- |
-| Plan chiffré publié en ligne | Non | Lettre de 86 p. sans aucun coût ; seuls 2 000 € et 3 000 € par bénéficiaire |
-| Total en euros | Non | Aucun |
-| Total détaillé à plus de moitié | Non | Pas de total |
-| Horizon précisé | Non | « Plans sur dix ans » pour l'industrie et l'école, sans montant ni horizon budgétaire |
-| Hypothèse de croissance publiée | Non | Aucune |
-| Sources ou méthode indiquées | Non | « Plus de cent cinquante experts », sans méthode ni chiffrage publiés |
-| Cible chiffrée de solde ou de déficit | Non | « Vérité budgétaire et maîtrise de la dette », sans cible |
-
-#### 8. Sources de cette fiche
-
-Les sources de cette fiche sont citées dans le texte, aux sections 1 et 4 (lettre aux Françaises et aux Français, synthèse des mesures, Insee).
-
 ### Annexe A · Natacha Polony
 
 Fiche courte : [Natacha Polony (Nous sommes la France)](#natacha-polony-nous-sommes-la-france).
@@ -1637,6 +1739,10 @@ Les sources de cette fiche sont citées dans le texte, à la section 1 (LCP, sit
 
 Méthode gelée le 15/11/2026, la même pour tous les candidats. Les choix faits en connaissant leur effet sont datés dans « Annexe C. Limites et choix faits en connaissant leur effet ».
 
+### Candidats analysés
+
+Le dossier analyse les candidats déclarés qui obtiennent au moins 2 % des suffrages exprimés dans au moins une hypothèse de premier tour d'un sondage d'intentions de vote publié dans les trois derniers mois, dont la notice est déposée à la Commission des sondages ; la notice fait foi (choix de l'auteur du 10/12/2026). Une personne pressentie mais non déclarée n'est pas analysée. Chaque candidat retenu est lu avec le même protocole, puis placé dans la grille ou sur la liste à part. Un candidat qui ne remplit plus le critère garde sa fiche à son adresse, avec son statut daté, comme un candidat retiré. Le critère est vérifié chaque semaine. Jusqu'au 10/12/2026, la liste des candidats analysés était celle du 15/11/2026 : les candidats au-dessus de 3 % de moyenne des sondages et quatre candidats ajoutés par l'auteur (annexe E).
+
 ### Ce que juge la grille : deux axes
 
 La grille juge la qualité du chiffrage des programmes, pas la valeur des mesures ni les candidats. Elle place chacun sur deux axes, sans note unique ni rang ; dans chaque case, les noms sont rangés par ordre alphabétique (les pages interactives les tirent au hasard). Fabien Roussel, sans programme 2027 publié, est sur la liste à part depuis le 28/11/2026.
@@ -1786,6 +1892,7 @@ Choix de la mise à jour de novembre 2026 (montants de l'état au 24 novembre 20
 | 06/12/2026 | Fenêtre de méthode : règles déjà pratiquées écrites pour tous (candidat sans programme pour l'élection en cours sur la liste à part ; transferts entre administrations publiques neutres ; cinq précédents du 5 décembre) ; lettre « Ça tient ? » gardée sur le solde vérifié, point de PIB gardé comme convention, coût par poste gardé avec les cotisations employeur. | Aucun calcul ne change. |
 | 24/11/2026 | Fonds de capitalisation de Marine Le Pen (12 Md€ par an) lu comme des comptes individuels, d'après la presse : les prélèvements réaffectés quittent les administrations publiques, la dépense qu'ils finançaient reste. | Lu comme un fonds collectif garanti par l'État : 0 au lieu de -12 Md€ (D dans les deux cas). Aucun document du RN n'est publié. |
 | 24/11/2026 | Raphaël Glucksmann : retour à 62 ans, enseignants et service civique de dix mois, reconfirmés en 2026 par la presse, entrent dans le calcul ; l'aide au développement à 0,7 %, écrite par son parti en 2025, n'entre pas. | Solde de -75,3 Md€ au lieu de -57,6 (D dans les deux cas). |
+| 10/12/2026 | Candidats analysés : les candidats déclarés qui obtiennent au moins 2 % dans au moins une hypothèse de premier tour d'un sondage publié dans les trois derniers mois ; les personnes non déclarées ne sont plus analysées. Autres options écartées : un seuil d'au moins 1 % ou de plus de 1 %, qui faisaient entrer d'autres candidats déclarés. | Connu en décidant : le critère fait entrer Nicolas Dupont-Aignan et sortir Bernard Cazeneuve. Aucun résultat de l'un ou de l'autre n'était calculé ; le programme de Nicolas Dupont-Aignan n'était pas encore lu. |
 
 ## Annexe D. Ménages : les six cas-types
 
@@ -1894,14 +2001,15 @@ Candidatures relevées le 14/11/2026. Groupes : (a) déclarés avec un programme
 | Gabriel Attal | Renaissance | 22 mai 2026 | (c) | Propose une « grande primaire des démocrates » depuis le 28 octobre ([LCP](https://lcp.fr/actualites/grande-primaire-des-democrates-chez-philippe-et-retailleau-la-proposition-d-attal)) |
 | David Lisnard | Nouvelle Énergie | 31 mars 2026 (après avoir quitté LR) | (c) | Demande une primaire ouverte |
 | Marine Tondelier | Les Écologistes | Candidate du parti jusqu'au vote des adhérents du 10 au 13 décembre 2026 | (c) | Ralliement possible à un autre candidat de gauche ([Public Sénat](https://www.publicsenat.fr/actualites/politique/presidentielle-2027-les-ecologistes-reportent-lheure-du-choix-a-decembre-marine-tondelier-toujours-en-lice)) |
+| Nicolas Dupont-Aignan | Debout la France | 8 mars 2025 ([Sud Radio](https://www.sudradio.fr/la-biographie-et-le-cv-de-nicolas-dupont-aignan)) | (a) | Aucune |
 | Éric Zemmour | Reconquête | Annoncée le 17 septembre 2026 (BFMTV), officialisée le 10 novembre 2026 sur TF1 ([La Gazette France avec l'AFP](https://www.lagazettefrance.fr/article/eric-zemmour-annonce-sa-candidature-a-la-presidentielle)) | (b) | Aucune |
 | François Ruffin | Debout ! | Campagne lancée le 25 avril 2026 à Lyon ([Lyon Capitale](https://www.lyoncapitale.fr/?p=495954)) ; candidature retirée le 21 novembre 2026 | retiré | Sans objet |
 | Natacha Polony | Mouvement « Nous sommes la France » | 14 octobre 2026 (France Inter) | (b) | Aucune |
-| Bernard Cazeneuve | La Convention | Mi-juillet 2026 (Le Parisien) | (b) | Aucune |
+| Bernard Cazeneuve | La Convention | Mi-juillet 2026 (Le Parisien) ; hors du dossier depuis le 10 décembre 2026 | (b) | Aucune |
 | Fabien Roussel | PCF | 6 septembre 2026 | (b) | Aucune |
 | Xavier Bertrand | Mouvement Nous France ; président LR des Hauts-de-France selon l'AFP, candidature indépendante annoncée ([LCP, 03/08/2026](https://lcp.fr/actualites/presidentielle-xavier-bertrand-indique-tester-ses-idees-et-envisager-de-concourir-en)) | A dit le 27 août 2026 qu'il serait candidat ; déclaration officielle annoncée pour la fin de l'année ([LCP](https://lcp.fr/actualites/2027-figure-de-la-droite-xavier-bertrand-confirme-qu-il-sera-candidat-a-l-election)) | (b), sans programme | Refuse une primaire |
 | Teddy Riner | Sans étiquette | 9 novembre 2026 | (b), sans programme | Aucune |
-| Olivier Becht, Karim Bouamrane, Delphine Batho, Nathalie Arthaud, Nicolas Dupont-Aignan, Florian Philippot, François Asselineau et une dizaine d'autres | Divers | 2025-2026 | (b) | Parrainages |
+| Olivier Becht, Karim Bouamrane, Delphine Batho, Nathalie Arthaud, Florian Philippot, François Asselineau et une dizaine d'autres | Divers | 2025-2026 | (b) | Parrainages |
 | Dominique de Villepin | La France humaniste | Déclaré le 20 novembre 2026, avec la publication de son programme « Réussir à nouveau » | (b) | Aucune |
 
 ### Sondages : moyenne des enquêtes récentes
@@ -1921,6 +2029,10 @@ Les instituts testent plusieurs hypothèses (avec ou sans Attal, Philippe, Lisna
 Calcul : milieu de la fourchette de chaque institut, puis moyenne simple des instituts ayant testé le candidat ; aucune pondération. Recoupement : l'agrégateur [France-Vote](https://www.france-vote.fr/sondages) donnait au 5 novembre Le Pen 34,4 %, Mélenchon 16,7 %, Philippe 16,1 % ; [PrésiTracker](https://presitracker.fr/) donnait au 11 novembre Le Pen 33,1 %, Mélenchon 17,5 %, Glucksmann 12,3 %. Candidats testés par un seul institut : Teddy Riner 4 % (OpinionWay), François Ruffin 3 % et Dominique de Villepin 2 à 3 % (Elabe), Natacha Polony 1,5 % (Elabe). Bernard Cazeneuve : non trouvé dans les enquêtes consultées.
 
 ### Candidats retenus pour l'analyse approfondie
+
+Depuis le 10 décembre 2026 (choix de l'auteur, annexe B) : les candidats déclarés qui obtiennent au moins 2 % dans au moins une hypothèse de premier tour d'un sondage publié dans les trois derniers mois, notice déposée à la Commission des sondages. Au 10/12/2026, sur les notices publiées du 10/09 au 10/12/2026, le critère retient les treize candidats déjà analysés dans la grille ou sur la liste à part, fait entrer Nicolas Dupont-Aignan (jusqu'à 3,5 %, Ifop, 27 au 30 novembre 2026, S490) et sortir Bernard Cazeneuve, qu'aucune enquête de la période n'a testé.
+
+Avant le 10 décembre 2026 (liste du 15/11/2026) :
 
 - Au-dessus de 3 % de moyenne : Le Pen, Mélenchon, Philippe, Glucksmann, Lisnard, Attal, Retailleau, Zemmour, Tondelier (3,2 %, candidature conditionnelle d'un parti représenté à l'Assemblée).
 - Ajoutés par l'auteur, parce qu'ils étaient cités dans les sondages ou pressentis : Villepin, Polony, Cazeneuve, tous déclarés depuis ; Ruffin jusqu'à son retrait du 21 novembre 2026.
@@ -2002,6 +2114,7 @@ Chaque site de campagne ou de parti a été consulté directement les 14 et 15/1
 | Zemmour | [budget2027.fr](https://www.budget2027.fr/) et [site du parti](https://www.parti-reconquete.fr/) ; [« Nos priorités pour les Français »](https://www.ericzemmour.fr/priorites) sur le site de campagne (novembre 2026) ; lus le 15/11/2026 | Plan de Sarah Knafo : 140 Md€ par an en 24 mesures chiffrées, repris à son compte par le candidat à Toulon le 21/11/2026, où il annonce 280 Md€ ; site de campagne sans montant ; aucun programme écrit publié par le candidat |
 | Tondelier | Programme « Pour une prospérité écologique » (PDF de 208 p., présenté le 13 juillet 2026), lu en entier le 15/11/2026 ; même fichier que le [PDF public](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf) (vérifié le 28/11/2026) | Ni chiffrage d'ensemble, ni total, ni cible de déficit ; le solde est reconstitué mesure par mesure par l'auteur |
 | Villepin | Programme [« Réussir à nouveau »](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/) du 20 novembre 2026 (258 propositions), lu le 23/11/2026 ; avant lui, [20 propositions économiques](https://lafrancehumaniste.fr/programme/economie.html) (PDF de 5 p., sans date) et chronique [« Big Bang : la règle républicaine »](https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html) du 28 août 2026, lues en entier le 15/11/2026 | Déficit à 2,9 % du PIB en 2031 ; croissance de 0,8 % « les premières années » ; Fonds France : 100 Md€ supplémentaires pour l'investissement (proposition 186) ; l'effort de 125 Md€ en 2031 et l'impôt unique sur le patrimoine à 8 Md€, d'août 2026, n'y figurent plus |
+| Dupont-Aignan | [Programme et plan de financement économique](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf) du 16/11/2026 (20 p.), lu en entier le 10/12/2026 ; [projet en ligne](https://www.debout-la-france.fr/projet/economie-travail/), 32 pages modifiées du 05/02/2024 au 04/12/2026 | 100 Md€ d'économies et 40 Md€ de recettes nouvelles pour 90 Md€ de baisses d'impôts et de dépenses nouvelles, plus 50 Md€ attendus de la reprise ; déficit de 2,0 % du PIB en 2032 |
 | Cazeneuve | [« Tenir la promesse de la France », lettre aux Françaises et aux Français](https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf) du 15/07/2026 (86 p.), lue en entier, et [synthèse des mesures](https://assets.nationbuilder.com/laconvention/pages/2513/attachments/original/1784135398/Synthese_mesuresVfinale.pdf), le 15/11/2026 | Mesures sans chiffrage global ni trajectoire de déficit ; aucun montant budgétaire |
 | Ruffin | [Plan de redressement](https://nouspresident.fr/plan-de-redressement/) du 21 octobre 2026 (PDF de 60 pages, lu en entier) et [programme du site de campagne](https://nouspresident.fr/notre-programme/), consultés le 15/11/2026 | 48 à 62 Md€ d'économies et de recettes en 2027, une source par ligne en annexe ; cible de déficit : aucune |
 | Roussel | Aucun programme 2027 publié ([site de campagne](https://www.fabienroussel2027.fr/), vérifié le 28/11/2026) ; [Plan Jeunesse 2027-2032](https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf) (octobre 2026), lu le 28/11/2026 ; livre-programme de 2022, lu en entier le 15/11/2026, plus compté depuis le 28/11/2026 | Liste à part en attendant un programme 2027 |
@@ -2013,12 +2126,11 @@ Chaque site de campagne ou de parti a été consulté directement les 14 et 15/1
 | Candidat | Parti | Mesures économiques connues | Chiffrage |
 | --- | --- | --- | --- |
 | Xavier Bertrand | Mouvement Nous France (président LR des Hauts-de-France selon l'AFP) | non trouvé au 06/12/2026 ; « avec un projet », dit-il le 27/08/2026 ([LCP](https://lcp.fr/actualites/2027-figure-de-la-droite-xavier-bertrand-confirme-qu-il-sera-candidat-a-l-election)) | non trouvé |
-| Nicolas Dupont-Aignan | Debout la France | Projet du parti en ligne, [« Économie et travail »](https://www.debout-la-france.fr/projet/economie-travail/) (page modifiée le 18/11/2026, lue le 06/12/2026) : une trentaine de mesures, dont une quinzaine avec un montant (dépenses, recettes ou économies) ; non analysé, candidat hors du périmètre du rapport | aucun total ni cible de déficit |
 | Nathalie Arthaud | Lutte ouvrière | Candidate désignée par le congrès des 6 et 7 décembre 2025 ([Lutte de classe n° 252](https://journal.lutte-ouvriere.org/medias/mensuelnumero/fichiers/2025/12/ldc252.pdf)) ; [brochure de campagne](https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf) (26/06/2026, extrait recopié, le site refusant le téléchargement) : hausse des salaires, des allocations et des pensions indexées sur les prix, « au moins 2 200 euros net par mois pour s'en sortir » ; non analysé, candidate hors du périmètre du rapport | aucun |
 | Olivier Becht | Apparenté au groupe Ensemble pour la République | « Projet France » présenté comme son programme ([Sud Radio, 11/10/2026](https://www.sudradio.fr/politique/olivier-becht-je-suis-candidat-a-lelection-presidentielle-et-jirai-jusquau-bout)), aucun montant dans l'entretien ; document toujours introuvable en ligne au 06/12/2026 | non trouvé |
 | Karim Bouamrane, Delphine Batho, Florian Philippot, François Asselineau, Clara Egger, Mira Markovic, Antoine Mikolajczak, Anasse Kazib, Selma Labib, Juan Branco, Benoît Mathieu, Francis Lalanne | Divers | non analysé | non trouvé |
 
-Ces candidatures ont été relevées au 14/11/2026 ; Xavier Bertrand, Nicolas Dupont-Aignan, Nathalie Arthaud et Olivier Becht ont été revérifiés le 06/12/2026, les autres noms ne l'ont pas été. Elles sont toutes subordonnées à la collecte de 500 parrainages, transmis au Conseil constitutionnel au plus tard le 12 mars 2027 à 18 heures (premier tour le 18 avril 2027). Fabien Roussel et Teddy Riner ont leur propre fiche : « Fabien Roussel (PCF) » et « Teddy Riner (sans étiquette) ».
+Ces candidatures ont été relevées au 14/11/2026 ; Xavier Bertrand, Nathalie Arthaud et Olivier Becht ont été revérifiés le 06/12/2026 ; Nicolas Dupont-Aignan, analysé depuis le 10/12/2026, a sa fiche, les autres noms ne l'ont pas été. Elles sont toutes subordonnées à la collecte de 500 parrainages, transmis au Conseil constitutionnel au plus tard le 12 mars 2027 à 18 heures (premier tour le 18 avril 2027). Fabien Roussel et Teddy Riner ont leur propre fiche : « Fabien Roussel (PCF) » et « Teddy Riner (sans étiquette) ».
 
 ### Échéances à surveiller
 
@@ -2043,7 +2155,7 @@ Ces candidatures ont été relevées au 14/11/2026 ; Xavier Bertrand, Nicolas Du
 [[historique:annonces_modifiees]]
 ## Corrections
 
-Cette section date chaque correction apportée au rapport après sa première publication. Dernière mise à jour : 10 décembre 2026 (données au 8 décembre 2026).
+Cette section date chaque correction apportée au rapport après sa première publication. Dernière mise à jour : 10 décembre 2026 (données au 10 décembre 2026).
 
 Les corrections sont rangées en trois rubriques, la plus récente d'abord dans chacune : erreurs corrigées et données mises à jour ; annonces et programmes des candidats ; méthode, choix de calcul et présentation. Le tableau qui ouvre la section reprend les résultats de la grille qui ont changé. L'axe « Et le déficit ? » s'appelait « Ça tient ? » et se notait de A à D : les lignes datées gardent le texte de leur date.
 [[corrections]]
@@ -2500,6 +2612,31 @@ Les pages ont été consultées entre le 13 et le 15 novembre 2026, du 23 au 24 
 | S463 | [Communiqué du Céreq Bref n° 422, enquête 2020 auprès de la Génération 2017 : 750 000 jeunes sortent chaque année de formation initiale](https://www.cereq.fr/sites/default/files/2022-05/CP%20Bref%20422%20FINAL_0.pdf) | Céreq ; lu le 10/12/2026 | 2022-05-10 |
 | S464 | [Avis n° 141 (2025-2026) sur le projet de loi de finances pour 2026, tome VII, programme 212 : réserve opérationnelle (p. 14 à 16 : masse salariale de 194,7 M€ en 2024 et de 220,5 M€ en 2025, 48 595 réservistes au 31/10/2025, 1 557 178 jours d'activité en 2024, cible de 80 000 en 2030)](https://www.senat.fr/rap/a25-141-7/a25-141-71.pdf) | Sénat, commission des affaires étrangères, de la défense et des forces armées ; lu le 10/12/2026 | 2025-11-24 |
 | S465 | [Insee Focus n° 339, Les naissances en 2023 : naissances vivantes par an depuis 1901 (828 404 en 2008, France hors Mayotte)](https://www.insee.fr/fr/statistiques/8282356) | Insee ; lu le 10/12/2026 | 2024-11-14 |
+| S466 | [« Économie et finances : produire en France et récompenser le travail », programme et plan de financement économique de Nicolas Dupont-Aignan (20 p.)](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf) | Debout la France ; lu le 10/12/2026 | 2026-11-16 |
+| S467 | [Projet en ligne, page « Économie et travail » (30 mesures ; lien de téléchargement du plan)](https://www.debout-la-france.fr/projet/economie-travail/) | Debout la France ; lu le 06/12/2026 | 2026-11-18 |
+| S468 | [Projet en ligne, page « Défense nationale »](https://www.debout-la-france.fr/projet/defense/) | Debout la France ; lu le 10/12/2026 | 2026-12-04 |
+| S469 | [Projet en ligne, page « Sécurité »](https://www.debout-la-france.fr/projet/securite/) | Debout la France ; lu le 10/12/2026 | 2026-12-04 |
+| S470 | [Projet en ligne, page « Immigration et assimilation »](https://www.debout-la-france.fr/projet/immigration-et-assimilation/) | Debout la France ; lu le 10/12/2026 | 2026-12-04 |
+| S471 | [Projet en ligne, page « Famille »](https://www.debout-la-france.fr/projet/famille/) | Debout la France ; lu le 10/12/2026 | 2026-12-04 |
+| S472 | [Projet en ligne, page « Combat pour les femmes »](https://www.debout-la-france.fr/projet/combat-pour-les-femmes/) | Debout la France ; lu le 10/12/2026 | 2026-12-04 |
+| S473 | [Projet en ligne, page « Éducation »](https://www.debout-la-france.fr/projet/instruction-publique/) | Debout la France ; lu le 10/12/2026 | 2026-10-12 |
+| S474 | [Projet en ligne, page « Handicap »](https://www.debout-la-france.fr/projet/handicap/) | Debout la France ; lu le 10/12/2026 | 2026-10-08 |
+| S475 | [Projet en ligne, page « Logement »](https://www.debout-la-france.fr/projet/logement/) | Debout la France ; lu le 10/12/2026 | 2026-12-03 |
+| S476 | [Projet en ligne, page « Agriculture »](https://www.debout-la-france.fr/projet/agriculture/) | Debout la France ; lu le 10/12/2026 | 2026-12-04 |
+| S477 | [Projet en ligne, page « Culture et patrimoine »](https://www.debout-la-france.fr/projet/culture-patrimoine/) | Debout la France ; lu le 10/12/2026 | 2026-12-04 |
+| S478 | [Projet en ligne, page « Équilibre du territoire »](https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/) | Debout la France ; lu le 10/12/2026 | 2026-12-04 |
+| S479 | [Projet en ligne, page « Environnement et énergie »](https://www.debout-la-france.fr/projet/environnement-energie/) | Debout la France ; lu le 10/12/2026 | 2025-10-29 |
+| S480 | [Projet en ligne, page « Automobilistes et motards »](https://www.debout-la-france.fr/projet/transport-automobilistes/) | Debout la France ; lu le 10/12/2026 | 2026-10-15 |
+| S481 | [Projet en ligne, page « Affaires européennes »](https://www.debout-la-france.fr/projet/affaires-europeennes/) | Debout la France ; lu le 10/12/2026 | 2026-11-25 |
+| S482 | [Projet en ligne, page « Justice »](https://www.debout-la-france.fr/projet/justice/) | Debout la France ; lu le 10/12/2026 | 2026-12-04 |
+| S483 | [Projet en ligne, page « Français de l'étranger »](https://www.debout-la-france.fr/projet/francais-de-l-etranger/) | Debout la France ; lu le 10/12/2026 | 2026-12-04 |
+| S484 | [Projet en ligne, page « Refonder et moraliser notre démocratie »](https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/) | Debout la France ; lu le 10/12/2026 | 2026-06-09 |
+| S485 | [Projet en ligne, page « Outre-mer »](https://www.debout-la-france.fr/projet/outre-mer/) | Debout la France ; lu le 10/12/2026 | 2026-11-02 |
+| S486 | [Projet en ligne, page « Retraites » (antérieure à la déclaration de candidature : contexte)](https://www.debout-la-france.fr/projet/retraites/) | Debout la France ; lu le 10/12/2026 | 2024-02-05 |
+| S487 | [Fiche de synthèse n° 7, « La situation matérielle du député », actualisée le 08/01/2026 : indemnité mensuelle brute de 7 637,39 € depuis le 1er janvier 2024](https://www.assemblee-nationale.fr/dyn/contenu/telechargement/631144/file/Fiche%207%20corrig%C3%A9e%20-%20Situation%20mat%C3%A9rielle%20du%20d%C3%A9put%C3%A9_actualis%C3%A9e%20080126.pdf) | Assemblée nationale ; lu le 10/12/2026 | 2026-01-08 |
+| S488 | [Note de présentation de la mission « Action extérieure de l'État », PLF 2027 : bourses scolaires de l'AEFE, 106,14 M€ en 2027 (p. 66)](https://www.senat.fr/fileadmin/cru-1796113076/Commissions/Finances/2026-2027/PLF_2027/NP/NP_AEE_PLF_2027.pdf) | Sénat, commission des finances ; lu le 10/12/2026 | 2026-11 |
+| S489 | [Note de présentation « Participation de la France au budget de l'Union européenne », PLF 2027 : solde net -9,5 Md€ en 2025 et -7,9 Md€ en 2024 (p. 12) ; dépenses de l'Union en France 16,4 Md€ en 2025, dont PAC 9,5 Md€ (p. 10) ; prélèvement sur recettes 30 906 M€ en 2027 (p. 21)](https://www.senat.fr/fileadmin/cru-1792598966/Commissions/Finances/2026-2027/PLF_2027/NP/NP_Affaires_europeennes_PLF_2027.pdf) | Sénat, commission des finances ; lu le 10/12/2026 | 2026-11 |
+| S490 | [Intentions de vote à l'élection présidentielle de 2027 (notice n° 2431, enquête du 27 au 30/11/2026) : Nicolas Dupont-Aignan jusqu'à 3,5 % dans une hypothèse de premier tour](https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2431) | Ifop, notice déposée à la Commission des sondages ; lu le 10/12/2026 | 2026-12-01 |
 
 ### Documents cités sans identifiant
 
