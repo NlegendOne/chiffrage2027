@@ -30,16 +30,16 @@ Forme : français, direct et pédagogique, aucun tiret cadratin. Montants en Md�
 
 - Les données se saisissent dans les tables de `donnees/`, les textes rédigés dans `gabarits/`. `sorties/` et `site/` sont générés, jamais édités à la main. `web/` ne porte que la présentation : aucun texte ni nombre ne s'y écrit.
 - `controle/second_calcul.py` a été écrit par un agent qui n'a lu que `donnees/` : ne jamais le corriger en regardant `moteur/`. Un écart se rapproche, se note au journal, et la règle se précise dans `donnees/LISEZ-MOI.md`. Tout changement du simulateur passe aussi par un second calcul à l'aveugle.
-- Le sens et le montant d'un solde de l'axe « Et le déficit ? » se lisent dans `sorties/axe_deficit.json`, jamais recomposés. L'axe s'affiche en mots, sans lettre.
+- Le sens et le montant d'un solde de l'axe « Et le déficit ? » se lisent dans `sorties/axe_deficit.json`, jamais recomposés.
 - On ne réécrit jamais une ligne datée (tables `corrections` et `historique`) : on en ajoute une.
 
 ## Faire une mise à jour
 
-1. Lire la source et l'archiver avec `travail/outils/archiver_copies.py` (copie dans le dépôt privé, cloné à côté ; index et empreinte ici). Ajouter sa ligne à la table `sources` et à l'annexe G de `gabarits/rapport/rapport.md`.
-2. Saisir : une ligne de `mesures`, sa ligne de `montants_annonces` (une annonce modifiée est une nouvelle ligne, l'ancienne reçoit `remplace_par`), au besoin un repère dans `reperes`, celui de la mesure type (`mesures_types`). Une lecture que les règles générales ne donnent pas va dans `lectures`, avec son motif.
+1. Lire la source et l'archiver avec `travail/outils/archiver_copies.py` (copie dans le dépôt privé, cloné à côté ; index et empreinte ici). Ajouter sa ligne à la table `sources`.
+2. Saisir : une ligne de `mesures`, sa ligne de `montants_annonces` (une annonce modifiée est une nouvelle ligne, l'ancienne reçoit `remplace_par`), au besoin un repère dans `reperes`, celui de la mesure type (`mesures_types`). Une lecture que les règles générales ne donnent pas va dans `lectures`.
 3. Programme nouveau, calcul de l'auteur nouveau ou dont le détail manque : il se fait deux fois, séparément, et les écarts se rapprochent un par un.
 4. Texte de détail d'une mesure, dans l'ordre : ce que dit le candidat, le repère et sa source, « Nous comptons X Md€ » et pourquoi, l'autre hypothèse, « Historique : » en dernière phrase. Le même texte dans `mesures.traitement_publie` et `fiches_lignes.traitement_texte`.
-5. Ajouter l'entrée de la table `corrections` (identifiant `C-AAAA-MM-JJ-NN`, rubrique, résumé d'une phrase). Au premier lot d'un jour nouveau : `date_mise_a_jour` dans `gabarits/jeu_cadre.json`, première phrase de la section « Corrections » de `rapport.md`, ligne de l'annexe F dans `historique`. « État au » ne bouge qu'à la lecture d'un document de candidat.
+5. Ajouter l'entrée de la table `corrections`. Au premier lot d'un jour nouveau : `date_mise_a_jour` dans `gabarits/jeu_cadre.json`, première phrase de la section « Corrections » de `rapport.md`, ligne de l'annexe F dans `historique`. « État au » ne bouge qu'à la lecture d'un document de candidat.
 6. Rejouer et publier :
 
        sh chaine.sh --sans-site        # lire sorties/releve_changements.md : chaque résultat qui bouge a sa cause
@@ -51,9 +51,8 @@ Forme : français, direct et pédagogique, aucun tiret cadratin. Montants en Md�
 
 ## Textes publics
 
-- « Choix de l'auteur du <date> », jamais « décision de Nicolas ». Aucun numéro de lot, code de ligne ni note de travail à l'écran.
+- « Choix de l'auteur du <date> ». Aucun numéro de lot, code de ligne ni note de travail à l'écran.
 - « Retenu » plutôt que « au bout favorable », « autre hypothèse » plutôt que « autre bout ». Décimale à virgule.
-- Un montant, un pourcentage ou un nombre d'euros écrit dans une fiche doit exister dans les données du candidat (`controle/controle_phrases.py`).
 - Les heures se lisent à l'horloge (`TZ=Europe/Paris date`), jamais de tête.
 - Un site qui refuse la lecture (franceinfo, Légifrance, annexes du PLF sur budget.gouv.fr) : donner le lien à Nicolas. Une protection anti-robot ne se contourne pas.
 
