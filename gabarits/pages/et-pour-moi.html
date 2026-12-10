@@ -504,7 +504,8 @@ function foyer(f, p) {
     net = pens.reduce((a, x) => a + x * (1 - taux[0]), 0);
     rni = rfr;
   }
-  let af_m = alloc_fam(enf, rni_af === undefined ? rni : rni_af, p) * (f.af_coef === undefined ? 1.0 : f.af_coef);
+  // af_univ : allocations familiales sans modulation selon les ressources (Dupont-Aignan, registre du 10/12/2026, H3)
+  let af_m = alloc_fam(enf, f.af_univ ? 0.0 : (rni_af === undefined ? rni : rni_af), p) * (f.af_coef === undefined ? 1.0 : f.af_coef);
   if (f.af_override !== undefined && f.af_override !== null) af_m = f.af_override;
   let pa_m = f.ria ? act_mens.reduce((a, x) => a + Math.max(0.0, p.ria_taux * (p.ria_plafond - x)), 0.0) : (act_mens.length ? prime_activite(act_mens, couple, enf, af_m, f.smic_h ? Object.assign({}, p, {smic_h: f.smic_h}) : p) : 0.0);   // R61 : seuils de la bonification au SMIC horaire du candidat
   // R94 : seconde lecture, RIA Socle (300 € par mois) pour l'adulte sans revenu d'activité d'un foyer d'actifs (livret Travail, p. 23)
@@ -515,7 +516,7 @@ function foyer(f, p) {
     const ys = f.young.filter((y, i) => [f.r1, f.r2][i] > 0);
     ys.forEach((y, i) => { if (y) { const r = pers[i]; rni_ir -= f.exo30 === "limite" ? Math.min(r, cap) : (r <= cap ? r : 0.0); } });
   }
-  const ir = impot(rni_ir, parts, couple, p);
+  const ir = impot(rni_ir, parts, couple, f.qf_plaf ? Object.assign({}, p, {qf_plaf: f.qf_plaf}) : p);   // qf_plaf : plafond du candidat (H3)
   return {parts: parts, net: net, af: af_m * 12, pa: pa_m * 12, ir: ir, rni: rni, rfr: rfr,
           dispo: net + af_m * 12 + pa_m * 12 - ir, act_mens: act_mens};
 }
@@ -531,7 +532,8 @@ function energie(inp, p) {
   const acc = p.accise[inp.carburant || "gazole"];
   const prix_ht = p.prix_carb[inp.carburant || "gazole"] / 1.2;
   const litres = +(inp.litres || 0), facture = +(inp.facture || 0);
-  return {tva_carb: 0.145 * litres * prix_ht, tva_elec: 0.145 * facture / 1.2, accises: litres * acc / 3 * 1.2, carb40: litres * 0.40};
+  return {tva_carb: 0.145 * litres * prix_ht, tva_elec: 0.145 * facture / 1.2, accises: litres * acc / 3 * 1.2, carb40: litres * 0.40,
+          tva_accise: 0.20 * acc * litres, carb13: litres * 0.13};   // Dupont-Aignan (H2) : TVA sur l'accise, calcul de l'auteur et chiffre du candidat
 }
 function prefill(carburant, p) {
   p = p || P;
@@ -581,6 +583,11 @@ function mesures_scenarios(f, e, p) {
   const smic2000 = sal_net_de_brut(2000.0, false, p)[0];
   M["tondelier"] = {smic: [g => _smic(g, smic2000, h_brut(2000.0))], abattement_pensions: ret ? [g => variante(g, {sans_abt10: true}), g => variante(g, {sans_abt10: true, csg_pens_bas: true})] : [ID]};
   M["roussel"] = {smic: [g => _smic(g, 1500.0, h_net(1500.0))], tva_energie: [["direct", e.tva_elec], ["direct", e.tva_elec + e.tva_carb]]};
+  // Dupont-Aignan (registre du 10/12/2026, H1 à H3)
+  const nda_smic = g => SAL.indexOf(g.situation) < 0 ? g : variante(g, {dnet: [g.dnet[0] + (g.r1 > 0 ? Math.max(0.0, 1600.0 - g.r1) : 0.0),
+                                                                          g.dnet[1] + (g.r2 > 0 ? Math.max(0.0, 1600.0 - g.r2) : 0.0)]});
+  M["dupont-aignan"] = {smic: [nda_smic], tva_accise: [["direct", e.tva_accise], ["direct", e.carb13]],
+                        qf_af: enf > 0 ? [g => variante(g, {qf_plaf: 2336.0, af_univ: true}), g => variante(g, {qf_plaf: 3000.0, af_univ: true})] : [ID]};
   M["polony"] = {salaire: sal ? [0.2, 0.3].map(k => g => variante(g, {dnet: [k * g.r1, k * g.r2]})) : [ID]};
   return M;
 }

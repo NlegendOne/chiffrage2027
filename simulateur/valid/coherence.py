@@ -16,6 +16,7 @@ for s in S:
         ("melenchon.cantine", s["enfants"] - (1 if s["moins3"] else 0) == 0), ("zemmour.carburants", s["litres"] == 0),
         ("le-pen.tva_carburants", s["litres"] == 0), ("le-pen.tva_elec_gaz", s["facture"] == 0),
         ("le-pen.part_entiere", s["enfants"] < 2),
+        ("dupont-aignan.smic", not sal or min(revs) >= 1600), ("dupont-aignan.tva_accise", s["litres"] == 0), ("dupont-aignan.qf_af", s["enfants"] == 0),
         ("le-pen.ir_moins30", ret or not any(y and r > 0 for y, r in zip((s.get("moins30_1"), s.get("moins30_2") and s["couple"]), (s["revenu1"], s["revenu2"] if s["couple"] else 0))))]
     for key, applies_not in conds:
         if applies_not:

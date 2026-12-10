@@ -29,6 +29,9 @@ MESURES = {  # libellé, niveau (P publiés, L lecture, I illustration), sources
     "villepin": {"salaire": ("Bascule des cotisations vers la CSG : plus de 100 € au SMIC, 200 € sur le salaire net moyen, à terme (dix ans)", "L", ["https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"])},
     "tondelier": {"smic": ("SMIC à 2 000 € brut (programme, p. 55)", "P", ["https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"]),
                   "abattement_pensions": ("Suppression de l'abattement de 10 % sur les pensions (programme, p. 66 à 68) ; au bord d'un plafond de CSG, quand aucun taux n'est stable, l'effet est donné aux deux taux", "P", ["https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"])},   # R30 : Votons remplacé par le PDF public
+    "dupont-aignan": {"smic": ("SMIC à 1 600 € net par une baisse des cotisations salariales, brut inchangé ; au-dessus de 1 600 € net, baisse dégressive non publiée, non chiffrée", "P", ["S466"]),
+                      "tva_accise": ("TVA supprimée sur l'accise des carburants : 20 % de l'accise par litre (calcul de l'auteur) ou 13 centimes par litre (chiffre du candidat)", "P", ["S466"]),
+                      "qf_af": ("Quotient familial « au niveau de 2012 » (plafond de 2 336 € par demi-part) ou à 3 000 € par demi-part (page « Famille »), et allocations familiales sans condition de ressources", "L", ["S466", "S471", "S491"])},
     # roussel : retiré le 28/11/2026 (23 h 47), aucun programme 2027 publié, non chiffré en attendant (synthese/arbitrages_r31.py)
     # 16/11/2026 (soir) : mesure de niveau « illustration » plus chiffrée (méthode § 5) : listée avec les mesures non chiffrables
 }
