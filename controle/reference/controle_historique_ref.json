@@ -6,6 +6,13 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 10/12/2026 | **Mise à jour du 10 décembre.** Les candidats analysés suivent un",
+"nombres": [
+"2"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 10/12/2026 | **Corrections du 10 décembre.** Les textes de détail de deux fich",
 "nombres": []
 },
@@ -428,6 +435,30 @@
 "1,212",
 "0,930"
 ]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : L'annexe E ne dit plus que le programme de Nicolas Dupont-Aignan n'av",
+"nombres": []
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Annexe E : le programme de Nicolas Dupont-Aignan avait bien un total et une ci",
+"nombres": [
+"140",
+"90",
+"2,0"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Le texte sur les renouvelables d'Éric Zemmour cite exactement la déci",
+"nombres": []
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Énergies renouvelables : la décision du Conseil constitutionnel citée exacteme",
+"nombres": []
 },
 {
 "section": "### Erreurs corrigées et données mises à jour",
@@ -1933,6 +1964,18 @@
 },
 {
 "section": "### Annonces et programmes des candidats",
+"debut": "*En bref : Nicolas Dupont-Aignan a désormais sa fiche et sa place dans la grille",
+"nombres": []
+},
+{
+"section": "### Annonces et programmes des candidats",
+"debut": "**Nicolas Dupont-Aignan entre dans le dossier, Bernard Cazeneuve en sort (10 déc",
+"nombres": [
+"3,5"
+]
+},
+{
+"section": "### Annonces et programmes des candidats",
 "debut": "*En bref : Le meeting de lancement de Raphaël Glucksmann a été lu : aucune mesur",
 "nombres": []
 },
@@ -2280,6 +2323,39 @@
 "section": "### Méthode, choix de calcul et présentation",
 "debut": "**Pages « Qui sommes-nous » et « Données et code », réponse aux signalements sou",
 "nombres": []
+},
+{
+"section": "### Méthode, choix de calcul et présentation",
+"debut": "*En bref : La liste des candidats analysés suit désormais une règle écrite, véri",
+"nombres": [
+"2"
+]
+},
+{
+"section": "### Méthode, choix de calcul et présentation",
+"debut": "**Candidats analysés : un critère écrit, 2 % dans un sondage récent (10 décembre",
+"nombres": [
+"2",
+"2",
+"3"
+]
+},
+{
+"section": "### Méthode, choix de calcul et présentation",
+"debut": "*En bref : La suppression du CESE est juridiquement fragile chez tous les candid",
+"nombres": [
+"0,066"
+]
+},
+{
+"section": "### Méthode, choix de calcul et présentation",
+"debut": "**Suppression du CESE : juridiquement fragile pour tous (10 décembre 2026).** La",
+"nombres": [
+"0,066",
+"-17,0",
+"-17,1",
+"0,1"
+]
 },
 {
 "section": "### Méthode, choix de calcul et présentation",

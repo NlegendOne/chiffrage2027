@@ -5925,7 +5925,7 @@
     "facon": "fragile",
     "verdict": null,
     "detail": [
-     "La mesure est juridiquement fragile : elle est hors du solde principal, et comptée au montant annoncé avec les mesures fragiles. Mettre fin aux contrats en cours porte atteinte à des contrats légalement conclus (Conseil constitutionnel, 28 décembre 2020). Le plan ne dit pas s'il vise les contrats en cours ; la part qui viendrait des seuls nouveaux contrats n'est pas trouvée dans le rapport de la Cour des comptes de mars 2026, et la ligne entière est classée fragile (lecture de l'auteur)."
+     "La mesure est juridiquement fragile : elle est hors du solde principal, et comptée au montant annoncé avec les mesures fragiles. Mettre fin aux contrats en cours toucherait des contrats légalement conclus : la loi ne peut y porter atteinte sans motif d'intérêt général suffisant (Conseil constitutionnel, 28 décembre 2020). Le plan ne dit pas s'il vise les contrats en cours ; la part qui viendrait des seuls nouveaux contrats n'est pas trouvée dans le rapport de la Cour des comptes de mars 2026, et la ligne entière est classée fragile (lecture de l'auteur)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -6055,11 +6055,11 @@
     "annonce": "+0,07",
     "compte_md": 0.066,
     "compte": "+0,07",
-    "fragile": false,
-    "facon": "creditee",
+    "fragile": true,
+    "facon": "fragile",
     "verdict": null,
     "detail": [
-     "Mesure précise (CESE et Ceser), sans chiffrage d'un tiers de la même mesure : nous comptons le chiffre du candidat. La ligne reste dans le solde strict : elle s'appuie sur une donnée officielle (budget du CESE au PLF 2026 ; budgets des Ceser)."
+     "La mesure est juridiquement fragile : le CESE est institué par la Constitution (articles 69 à 71), et le supprimer demande de la réviser. Elle est hors du solde principal, et comptée avec les mesures fragiles. Mesure précise (CESE et Ceser), sans chiffrage d'un tiers de la même mesure : nous comptons le chiffre du candidat. Historique : jusqu'au 10/12/2026, la ligne était comptée au solde principal ; elle est classée fragile par le critère appliqué le même jour à la même mesure chez un autre candidat (choix de l'auteur du 10/12/2026)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -7894,6 +7894,1694 @@
     "verdict": null,
     "detail": [
      "Le candidat ne chiffre pas la mesure (proposition 63, « en réindexant le point d'indice sur l'inflation »). Maintenir le pouvoir d'achat a un coût nul en euros constants de 2026 : c'est la convention de la grille (calcul statique ; même traitement que chez Marine Tondelier et Jean-Luc Mélenchon), et rien n'est compté. Autre hypothèse : l'écart avec un point gelé jusqu'en 2032, soit 2,4 Md€ brut par point (Bercy) x 10,32 % d'inflation cumulée 2027-2032 (Banque de France, projections de septembre 2026, prolongées) = 24,8 Md€. Ligne ajoutée le 07/12/2026."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   }
+  ],
+  "dupont-aignan": [
+   {
+    "id": "NDA-E1",
+    "rang": 0,
+    "theme": null,
+    "libelle": "Lutte contre les fraudes à la sécurité sociale (cartes Vitale, faux documents, RSA, retraites versées à l'étranger)",
+    "annonce_md": 20.0,
+    "annonce": "+20,0",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "non",
+    "verdict": null,
+    "detail": [
+     "Rien n'est compté : la lutte contre la fraude n'a pas d'instrument chiffrable ; le plan dit son estimation « plutôt basse » sans citer les travaux sur lesquels elle repose. Autre hypothèse, la plus favorable au candidat : le montant annoncé."
+    ],
+    "phare": true,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-E2a",
+    "rang": 1,
+    "theme": null,
+    "libelle": "Suppression de l'aide médicale de l'État (AME)",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 1.57,
+    "compte": "+1,6",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le plan chiffre ensemble trois mesures (5 Md€ : condition de cinq ans avant les aides non contributives, suppression de l'AME, fraudes aux mineurs isolés) et ne chiffre pas l'AME seule. Elle reçoit le même repère et le même traitement que chez Éric Zemmour : 1,21 Md€ de crédits et environ 1,57 Md€ de dépense réelle attendue en 2027 (Sénat, PLF 2027, mission Santé). Nous comptons 1,57 Md€, la valeur la plus favorable au candidat ; autre hypothèse : 1,21 Md€. La comparaison avec les 5 Md€ annoncés est faite sur la ligne de la condition de cinq ans."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-E2",
+    "rang": 2,
+    "theme": null,
+    "libelle": "Aides sociales non contributives conditionnées à cinq ans de résidence pour les étrangers, fraudes aux mineurs isolés (avec l'AME : 5 Md€)",
+    "annonce_md": 5.0,
+    "annonce": "+5,0",
+    "compte_md": 2.7,
+    "compte": "+2,7",
+    "fragile": true,
+    "facon": "fragile",
+    "verdict": "Surestimé",
+    "detail": [
+     "Verdict : surestimé (écart de 0,73 à 2,19 Md€) ; juridiquement fragile.",
+     "Somme des repères des deux mesures chiffrables : AME supprimée, 1,21 à 1,57 Md€ (Sénat, PLF 2027) ; cinq ans de résidence avant les prestations non contributives, 1,6 à 2,7 Md€ (Institut Montaigne, 2022, même repère que pour Bruno Retailleau et David Lisnard) ; soit 2,81 à 4,27 Md€. Fraudes aux mineurs isolés : aucun repère. Origine : chiffrage d'un tiers (Institut Montaigne) ; donnée officielle (Sénat), 2022 et 2026.",
+     "Dans le solde de 2032 : La condition de cinq ans avant les prestations non contributives est juridiquement fragile pour tous les candidats (méthode, § 1) : la ligne est hors du solde principal. Le plan annonce 5 Md€ pour trois mesures : cette condition, la suppression de l'AME et la lutte contre les fraudes aux mineurs isolés. Le texte de la mesure dit « 5 ans de résidence », le tableau « 5 ans de travail légal », une page du 04/12/2026 « supprimer » ces aides pour les étrangers : nous retenons la résidence, version de la mesure n° 24 du plan, la moins favorable au solde. Les 5 Md€ sont confrontés à la somme des deux repères chiffrables, AME (1,21 à 1,57 Md€) et cinq ans de résidence (Institut Montaigne, 2022, même repère que pour Bruno Retailleau et David Lisnard : 1,6 à 2,7 Md€), soit 2,81 à 4,27 Md€ : écart de 0,73 à 2,19 Md€. Les fraudes aux mineurs isolés n'ont pas d'instrument chiffrable. Avec les mesures fragiles, nous comptons 2,7 Md€ (autre hypothèse : 1,6 Md€), l'AME étant comptée à part."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-E3",
+    "rang": 3,
+    "theme": null,
+    "libelle": "Sortie de l'Union européenne : fin de la contribution nette",
+    "annonce_md": 15.0,
+    "annonce": "+15,0",
+    "compte_md": 10.0,
+    "compte": "+10,0",
+    "fragile": true,
+    "facon": "fragile",
+    "verdict": null,
+    "detail": [
+     "La mesure est juridiquement fragile : elle est hors du solde principal, et comptée avec les mesures fragiles. La Constitution dispose que « la République participe à l'Union européenne » (art. 88-1) : en sortir demande de la réviser, puis de négocier le retrait (article 50 du traité sur l'Union européenne : deux ans, prolongeables à l'unanimité). Le candidat donne trois chiffres pour la même contribution nette : 15 Md€ (plan du 16/11/2026), 10 Md€ (page du 25/11/2026), 10,7 Md€ (page du 04/12/2026). Nous comptons 10 Md€, le moins favorable au solde (méthode, § 2). Chiffres officiels, non confrontés : solde net de la France de -9,5 Md€ en 2025 et de -7,9 Md€ en 2024 (Sénat, PLF 2027). La contribution de la France doit augmenter (28,1 Md€ en 2026, 30,9 Md€ prévus en 2027) ; les soldes connus datent d'avant cette hausse : les comparer au niveau de 2032 désavantagerait le candidat, et la ligne n'est pas confrontée. Les engagements pris pendant l'appartenance (paiements restant dus) ne sont pas chiffrés. Deux pages du projet subordonnent la sortie à un référendum (pages du 25/11/2026 et du 09/06/2026) ; le plan n'en parle pas. La page du 09/06/2026 prévoit aussi d'arrêter la contribution pendant les négociations : ce serait contraire aux traités tant que la France est membre."
+    ],
+    "phare": true,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-E4",
+    "rang": 4,
+    "theme": null,
+    "libelle": "Agences de l'État supprimées progressivement, missions reprises par les ministères (ADEME, ARS, ANAH, AFITF, INERIS, VNF…)",
+    "annonce_md": 20.0,
+    "annonce": "+20,0",
+    "compte_md": 3.0,
+    "compte": "+3,0",
+    "fragile": false,
+    "facon": "confrontee",
+    "verdict": "Surestimé",
+    "detail": [
+     "Verdict : surestimé (écart de 17 à 18 Md€).",
+     "Gouvernement : 2 à 3 Md€ pour des suppressions ou fusions d'agences (ministre des Comptes publics, juillet 2025, d'après Public Sénat). Les 80 Md€ cités par le plan sont des budgets d'intervention, que les ministères reprendraient. Écart : de 17 à 18 Md€ (20 - 3 ; 20 - 2). Origine : chiffrage d'un promoteur (gouvernement), 2025.",
+     "Dans le solde de 2032 : Le plan annonce 20 Md€ « au bout de 3 ans », en rapportant l'objectif aux « 80 milliards d'euros par an » que coûteraient ces agences. Leurs missions étant reprises par les ministères, seules les structures disparaissent (lecture de l'auteur) : même repère que pour Bruno Retailleau, le chiffre du gouvernement pour des suppressions ou fusions d'agences, 2 à 3 Md€. Nous comptons 3 Md€, avec le plus petit écart de nos fourchettes (17 Md€) : notre incertitude profite au candidat. Autre hypothèse : 2 Md€ (écart de 18 Md€). La liste du plan est ouverte (« … »)."
+    ],
+    "phare": true,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-E5",
+    "rang": 5,
+    "theme": null,
+    "libelle": "Échelon régional, conseillers régionaux, intercommunalités « inutiles » et CESE supprimés (10 Md€ pour le tout)",
+    "annonce_md": 10.0,
+    "annonce": "+10,0",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": true,
+    "facon": "fragile",
+    "verdict": null,
+    "detail": [
+     "Rien n'est compté : 10 Md€ sont annoncés pour trois mesures à la fois, sans détail (méthode, § 2 : un total sans les mesures qui le composent n'est pas crédité). L'une est floue : les intercommunalités « inutiles » ne sont pas désignées. Les deux autres sont juridiquement fragiles : la Constitution nomme les régions parmi les collectivités territoriales (art. 72) et institue le CESE (art. 69 à 71). Les compétences des régions passant aux départements et à l'État, seule l'économie de structure compterait. Choix de l'auteur du 10/12/2026. Le solde en créditant ce total est donné à part."
+    ],
+    "phare": true,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-E6",
+    "rang": 6,
+    "theme": null,
+    "libelle": "Subventions aux associations « clientélistes et immigrationnistes » supprimées",
+    "annonce_md": 10.0,
+    "annonce": "+10,0",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "non",
+    "verdict": null,
+    "detail": [
+     "Rien n'est compté : les associations visées (« clientélistes et immigrationnistes ») ne sont pas définies. Autre hypothèse, la plus favorable au candidat : le montant annoncé."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-E7",
+    "rang": 7,
+    "theme": null,
+    "libelle": "Arrêt des subventions aux éoliennes et aux panneaux solaires (décret de la PPE3 annulé)",
+    "annonce_md": 10.0,
+    "annonce": "+10,0",
+    "compte_md": 10.0,
+    "compte": "+10,0",
+    "fragile": true,
+    "facon": "fragile",
+    "verdict": null,
+    "detail": [
+     "La mesure est juridiquement fragile : elle est hors du solde principal, et comptée au montant annoncé avec les mesures fragiles. Mettre fin au soutien des contrats en cours toucherait des contrats légalement conclus : la loi ne peut y porter atteinte sans motif d'intérêt général suffisant (Conseil constitutionnel, 28 décembre 2020). Le plan ne dit pas s'il vise les contrats en cours ; la part qui viendrait des seuls nouveaux contrats n'est pas trouvée, et la ligne entière est classée fragile, comme celle d'Éric Zemmour (lecture de l'auteur). Une page plus ancienne du projet (29/10/2025) parlait de redéployer 4 Md€ ; le plan, plus récent, compte 10 Md€ d'économies sans redéploiement. Avec les mesures fragiles, nous comptons 10 Md€, le chiffre du plan."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-E8",
+    "rang": 8,
+    "theme": null,
+    "libelle": "Économies d'intérêts par des emprunts à 0 % auprès de la Banque de France",
+    "annonce_md": 10.0,
+    "annonce": "+10,0",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "non",
+    "verdict": null,
+    "detail": [
+     "Rien n'est compté : une économie d'intérêts tient à un effet sur les taux, que la grille ne compte pas (méthode, § 2 : calcul statique). Le plan la fait reposer sur un financement direct de l'État par la Banque de France, « redevenue autonome », et sur une « nouvelle monnaie ». Autre hypothèse, la plus favorable au candidat : le montant annoncé."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-E9",
+    "rang": 9,
+    "theme": null,
+    "libelle": "Fin des aides à l'Ukraine (aides de la France et quote-part des aides de l'UE)",
+    "annonce_md": 7.0,
+    "annonce": "+7,0",
+    "compte_md": null,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "non",
+    "verdict": null,
+    "detail": [
+     "Rien n'est compté. Le candidat annonce 7 Md€ par an, hors des tableaux et des totaux de son plan, « en comptant les aides de la France et la quote-part des aides de l'UE dues par la France ». La quote-part européenne est déjà comprise dans la contribution nette que la sortie de l'UE supprimerait : la compter ici la compterait deux fois (méthode, § 2). La part nationale n'est séparée dans aucune source lue : non trouvée. Choix de l'auteur du 10/12/2026."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-AV",
+    "rang": 10,
+    "theme": null,
+    "libelle": "Audiovisuel public : budget divisé par deux (2 chaînes de télévision, 2 de radio)",
+    "annonce_md": 2.0,
+    "annonce": "+2,0",
+    "compte_md": 1.91,
+    "compte": "+1,9",
+    "fragile": false,
+    "facon": "confrontee",
+    "verdict": "Surestimé",
+    "detail": [
+     "Verdict : surestimé (écart de 0,09 Md€).",
+     "Dotation publique de l'audiovisuel public au PLF 2027 : 3,82 Md€ ; la moitié : 1,91 Md€ (calcul de l'auteur). Écart : 2 - 1,91 = 0,09 Md€. Origine : calcul de l'auteur à partir d'une donnée officielle (PLF 2027), 2026.",
+     "Dans le solde de 2032 : Une page du 04/12/2026 annonce une « division par 2 » du budget de l'audiovisuel public, « de 4 milliards à 2 milliards », mesure absente du plan. Dotation publique au PLF 2027, d'après la presse spécialisée : 3,82 Md€ ; sa moitié, 1,91 Md€ (calcul de l'auteur). Nous comptons 1,91 Md€ : l'économie annoncée est surestimée de 0,09 Md€. La même page prend 0,5 Md€ sur ce budget pour le patrimoine : ce coût est compté sur la ligne du patrimoine."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-PARL",
+    "rang": 11,
+    "theme": null,
+    "libelle": "Parlementaires : 500 députés, 300 sénateurs, indemnités réduites de 25 %",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0.03,
+    "compte": "+0,03",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le candidat ne chiffre pas la mesure. Indemnité parlementaire mensuelle brute : 7 637,39 € (Assemblée nationale, fiche de synthèse n° 7 actualisée le 08/01/2026 ; même indemnité pour les sénateurs, ordonnance n° 58-1210). Aujourd'hui : (577 + 348) x 7 637,39 € x 12 = 84,8 M€. Après : 800 x 7 637,39 € x 0,75 x 12 = 55,0 M€. Nous comptons 0,030 Md€ d'économie (calcul de l'auteur). C'est un plancher : crédits de collaborateurs et frais de mandat, non trouvés pour un nombre réduit d'élus, ne sont pas comptés."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-R1",
+    "rang": 12,
+    "theme": null,
+    "libelle": "Escroqueries à la TVA éradiquées (pôle de Bercy renforcé)",
+    "annonce_md": 10.0,
+    "annonce": "+10,0",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "non",
+    "verdict": null,
+    "detail": [
+     "Rien n'est compté : renforcer un service de Bercy n'est pas un instrument chiffrable. Autre hypothèse, la plus favorable au candidat : le montant annoncé."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-R2",
+    "rang": 13,
+    "theme": null,
+    "libelle": "Grande fraude fiscale (pôle de Bercy renforcé)",
+    "annonce_md": 10.0,
+    "annonce": "+10,0",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "non",
+    "verdict": null,
+    "detail": [
+     "Rien n'est compté : renforcer un service de Bercy n'est pas un instrument chiffrable. Autre hypothèse, la plus favorable au candidat : le montant annoncé."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-R3",
+    "rang": 14,
+    "theme": null,
+    "libelle": "Bénéfice consolidé des multinationales imposé au prorata du chiffre d'affaires réalisé en France",
+    "annonce_md": 10.0,
+    "annonce": "+10,0",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "non",
+    "verdict": null,
+    "detail": [
+     "Rien n'est compté : ni le taux ni l'assiette ne sont publiés. Même traitement que pour Jean-Luc Mélenchon et Marine Le Pen. Autre hypothèse, la plus favorable au candidat : le montant annoncé."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-R4",
+    "rang": 15,
+    "theme": null,
+    "libelle": "Taxe anti-dumping sur les produits qui ne respectent pas les normes sociales et fiscales",
+    "annonce_md": 5.0,
+    "annonce": "+5,0",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "non",
+    "verdict": null,
+    "detail": [
+     "Rien n'est compté : ni le taux ni les produits visés ne sont publiés. Autre hypothèse, la plus favorable au candidat : le montant annoncé."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-R5",
+    "rang": 16,
+    "theme": null,
+    "libelle": "Taxe sur l'exploitation des données personnelles",
+    "annonce_md": 5.0,
+    "annonce": "+5,0",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "non",
+    "verdict": null,
+    "detail": [
+     "Rien n'est compté : ni le taux ni l'assiette ne sont publiés. Autre hypothèse, la plus favorable au candidat : le montant annoncé."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-C",
+    "rang": 17,
+    "theme": null,
+    "libelle": "Recettes attribuées à la reprise (cotisations de 2 millions d'emplois, relance)",
+    "annonce_md": 50.0,
+    "annonce": "+50,0",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Le plan attend 50 Md€ de recettes de la reprise (35 Md€ de cotisations de 2 millions d'emplois nouveaux, 15 Md€ de relance), avec une croissance de 1,5 % en 2029 puis 2,0 % par an de 2030 à 2032. Aucun gain de croissance au-delà du consensus n'est compté (méthode, § 2) : nous comptons 0 Md€."
+    ],
+    "phare": true,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D1",
+    "rang": 18,
+    "theme": null,
+    "libelle": "Impôts de production réduits (impôts non désignés)",
+    "annonce_md": -5.0,
+    "annonce": "-5,0",
+    "compte_md": -5.0,
+    "compte": "-5,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Enveloppe annoncée par le candidat : elle est comptée en entier (méthode, § 2). Le plan ne dit pas quels impôts baissent : la baisse est comptée à son montant, comme chez Édouard Philippe et David Lisnard."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D2",
+    "rang": 19,
+    "theme": null,
+    "libelle": "Crédit d'impôt production pour les entreprises qui réinvestissent leurs bénéfices en France",
+    "annonce_md": -4.0,
+    "annonce": "-4,0",
+    "compte_md": -4.0,
+    "compte": "-4,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D3",
+    "rang": 20,
+    "theme": null,
+    "libelle": "Fonds d'investissement et de relocalisation de 4 Md€ par an (Caisse des dépôts)",
+    "annonce_md": -4.0,
+    "annonce": "-4,0",
+    "compte_md": -4.0,
+    "compte": "-4,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Enveloppe annoncée par le candidat : elle est comptée en entier (méthode, § 2). Le plan dit que ce fonds « devra, à terme, s'autofinancer » : ce retour, sans calendrier ni montant, n'est pas crédité."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D4",
+    "rang": 21,
+    "theme": null,
+    "libelle": "Transmission d'entreprise exonérée à 90 % (75 % aujourd'hui) et 100 premiers hectares agricoles exonérés",
+    "annonce_md": -1.0,
+    "annonce": "-1,0",
+    "compte_md": -1.0,
+    "compte": "-1,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D5",
+    "rang": 22,
+    "theme": null,
+    "libelle": "IS réduit d'un point par tranche de 5 % d'actionnariat salarié ; participation exonérée de forfait social",
+    "annonce_md": -1.0,
+    "annonce": "-1,0",
+    "compte_md": -1.0,
+    "compte": "-1,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). La mesure n° 18 rattache ce milliard au forfait social, le tableau à la baisse d'impôt sur les sociétés : une seule ligne, au montant du tableau."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D6",
+    "rang": 23,
+    "theme": null,
+    "libelle": "Exonérations de cotisations patronales : premier CDI d'un jeune (trois mois), chômeur de longue durée (deux ans)",
+    "annonce_md": -1.0,
+    "annonce": "-1,0",
+    "compte_md": -1.0,
+    "compte": "-1,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D7",
+    "rang": 24,
+    "theme": "Agriculture",
+    "libelle": "Fonds de désendettement et installation des jeunes agriculteurs",
+    "annonce_md": -0.5,
+    "annonce": "-0,5",
+    "compte_md": -0.5,
+    "compte": "-0,5",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Enveloppe annoncée par le candidat : elle est comptée en entier (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D8",
+    "rang": 25,
+    "theme": null,
+    "libelle": "Cotisations sociales agricoles allégées",
+    "annonce_md": -0.5,
+    "annonce": "-0,5",
+    "compte_md": -0.5,
+    "compte": "-0,5",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). Une page du 04/12/2026 parle de « supprimer » ces cotisations et de les remplacer par une taxe sur la grande distribution, sans chiffre : le seul chiffre du candidat reste celui du plan."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D9",
+    "rang": 26,
+    "theme": null,
+    "libelle": "Innovation et recherche (« paradis des chercheurs »)",
+    "annonce_md": -2.0,
+    "annonce": "-2,0",
+    "compte_md": -2.0,
+    "compte": "-2,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). L'objectif de 3 % du PIB consacrés à la recherche dès 2029, public et privé, n'est pas chiffré au-delà de ces 2 Md€."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D10",
+    "rang": 27,
+    "theme": null,
+    "libelle": "Politique de la mer",
+    "annonce_md": -1.0,
+    "annonce": "-1,0",
+    "compte_md": -1.0,
+    "compte": "-1,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Enveloppe annoncée par le candidat : elle est comptée en entier (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D11",
+    "rang": 28,
+    "theme": null,
+    "libelle": "Capital de 10 000 € pour chaque nouveau-né, bloqué jusqu'à la retraite (fonds public de capitalisation)",
+    "annonce_md": -6.0,
+    "annonce": "-6,0",
+    "compte_md": -6.0,
+    "compte": "-6,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). C'est de l'argent public versé sur des comptes individuels : il creuse le solde de son montant (méthode, § 2), comme le plan d'épargne retraite à la naissance de Gabriel Attal. Les 6 Md€ supposent environ 600 000 naissances par an ; le plan ne donne pas ce nombre."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D12",
+    "rang": 29,
+    "theme": null,
+    "libelle": "TVA à 0 % sur 50 produits de première nécessité (liste non publiée)",
+    "annonce_md": -3.5,
+    "annonce": "-3,5",
+    "compte_md": -3.5,
+    "compte": "-3,5",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). Même traitement que la TVA à 0 % de Marine Le Pen sur 100 produits."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D13",
+    "rang": 30,
+    "theme": null,
+    "libelle": "TVA supprimée sur l'accise des carburants (13 centimes par litre)",
+    "annonce_md": -4.0,
+    "annonce": "-4,0",
+    "compte_md": -4.0,
+    "compte": "-4,0",
+    "fragile": true,
+    "facon": "fragile",
+    "verdict": null,
+    "detail": [
+     "Le plan chiffre la suppression de la TVA sur l'accise à 4 Md€ (« 13 centimes » par litre). La mesure est juridiquement fragile : elle est hors du solde principal ; avec les mesures fragiles, nous comptons 4 Md€, le coût annoncé. Tant que la France est dans l'Union, les taxes sur un produit entrent dans la base de la TVA (directive 2006/112, art. 78), comme pour la TVA réduite sur les énergies de Marine Le Pen. La sortie de l'UE qui lèverait l'obstacle est elle-même fragile. Sortir un coût du solde principal améliore ce solde : la fragilité n'est pas ici une sévérité envers le candidat. Le reste de la baisse de 40 centimes annoncée (certificats d'économies d'énergie, marges des raffineurs) ne passe pas par le budget."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D14",
+    "rang": 31,
+    "theme": null,
+    "libelle": "SMIC à 1 600 € net (+98 € par mois), par une baisse dégressive des cotisations salariales",
+    "annonce_md": -3.0,
+    "annonce": "-3,0",
+    "compte_md": -3.0,
+    "compte": "-3,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). 98 € x 12 x 2,5 millions de salariés, les paramètres du candidat, font 2,94 Md€ (calcul de l'auteur), à moins de 3 % du chiffre annoncé. La hausse ne passe pas par le SMIC brut : elle ne coûte rien aux employeurs, publics compris, et n'a pas le repère des hausses du SMIC brut."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D15",
+    "rang": 32,
+    "theme": null,
+    "libelle": "Droits de succession supprimés sur la résidence principale ; donations : plafonds doublés, délais divisés par deux",
+    "annonce_md": -4.0,
+    "annonce": "-4,0",
+    "compte_md": -4.0,
+    "compte": "-4,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). Une page du 03/12/2026 dit un délai entre donations ramené de 15 à 10 ans, et non divisé par deux : le montant du plan est compté."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D16",
+    "rang": 33,
+    "theme": null,
+    "libelle": "Heures supplémentaires sans cotisations salariales, 300 heures par an au plus",
+    "annonce_md": -0.5,
+    "annonce": "-0,5",
+    "compte_md": -0.5,
+    "compte": "-0,5",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D17",
+    "rang": 34,
+    "theme": null,
+    "libelle": "Droits de mutation supprimés pour les primo-accédants",
+    "annonce_md": -3.0,
+    "annonce": "-3,0",
+    "compte_md": -3.0,
+    "compte": "-3,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). Ces droits vont surtout aux départements : la perte compte au solde de l'ensemble des administrations ; le plan ne dit pas s'il la compense."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D18",
+    "rang": 35,
+    "theme": null,
+    "libelle": "Plus-values immobilières et prélèvements sociaux exonérés après 10 ans de détention",
+    "annonce_md": -1.0,
+    "annonce": "-1,0",
+    "compte_md": -1.0,
+    "compte": "-1,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D19",
+    "rang": 36,
+    "theme": null,
+    "libelle": "Condition militaire : formation, solde, hébergement",
+    "annonce_md": -1.0,
+    "annonce": "-1,0",
+    "compte_md": -1.0,
+    "compte": "-1,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D20",
+    "rang": 37,
+    "theme": null,
+    "libelle": "Service civique obligatoire de trois mois, avec un passage du permis de conduire",
+    "annonce_md": -0.5,
+    "annonce": "-0,5",
+    "compte_md": -3.5,
+    "compte": "-3,5",
+    "fragile": false,
+    "facon": "confrontee",
+    "verdict": "Sous-estimé",
+    "detail": [
+     "Verdict : sous-estimé (écart de 3 à 4,5 Md€).",
+     "Coût de fonctionnement annuel du service national universel généralisé à une classe d'âge : 3,5 à 5 Md€ (Cour des comptes, septembre 2024), même repère pour tous les services obligatoires. Écart : de 3 à 4,5 Md€. Origine : donnée officielle (Cour des comptes), 2024.",
+     "Dans le solde de 2032 : Le plan annonce 0,5 Md€. Même repère que pour le service national ou civique obligatoire d'Édouard Philippe, de Raphaël Glucksmann et de Gabriel Attal : le coût de fonctionnement annuel du service national universel généralisé à une classe d'âge, 3,5 à 5 Md€ (Cour des comptes, septembre 2024). Nous comptons 3,5 Md€, avec le plus petit écart de nos fourchettes (3 Md€) : notre incertitude profite au candidat. Autre hypothèse : 5 Md€. Le passage du permis de conduire, compris dans la mesure, n'est pas couvert par ce repère : non chiffré."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D21",
+    "rang": 38,
+    "theme": null,
+    "libelle": "Budget du renseignement doublé",
+    "annonce_md": -1.0,
+    "annonce": "-1,0",
+    "compte_md": -1.0,
+    "compte": "-1,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D22",
+    "rang": 39,
+    "theme": null,
+    "libelle": "Second porte-avions et équipements (drones, frégates)",
+    "annonce_md": -4.5,
+    "annonce": "-4,5",
+    "compte_md": -4.5,
+    "compte": "-4,5",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D23",
+    "rang": 40,
+    "theme": null,
+    "libelle": "Défense portée à 2,5 % du PIB (page du 04/12/2026) au lieu de 2,3 % (plan)",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -6.04,
+    "compte": "-6,0",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le plan chiffre la défense à 2,3 % du PIB, « soit environ 7 milliards d'euros à l'horizon 2032 » (lignes du plan : militaires, service civique, renseignement, porte-avions et équipements) ; une page du 04/12/2026 dit 2,5 % du PIB. Deux niveaux du candidat pour la même mesure : nous retenons 2,5 %, le plus récent et le moins favorable au solde (méthode, § 2). Les 7 Md€ du plan donnent le niveau de départ ; les 0,2 point de plus valent 0,2 x 30,2 = 6,04 Md€ avec la valeur d'un point de PIB retenue pour tous (calcul de l'auteur). Cette convention, sur le PIB de 2026, minore plutôt l'écart en euros de 2032. Nous comptons 6,04 Md€. La page finance par cette hausse ses « 15 mesures », dont les « deux porte-avions » et la garde nationale : elles sont dans cette enveloppe et ne sont pas comptées à part. Autre hypothèse : aucun coût au-delà des 7 Md€ du plan, seul niveau que le candidat chiffre pour 2032, la page ne datant pas les 2,5 %."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D24",
+    "rang": 41,
+    "theme": null,
+    "libelle": "Justice : moyens renforcés, dépense par Français doublée",
+    "annonce_md": -6.0,
+    "annonce": "-6,0",
+    "compte_md": -6.0,
+    "compte": "-6,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). Une page du 04/12/2026 dit porter le budget de la justice de 10,1 à 15 Md€, soit 4,9 Md€ de plus : deux chiffres du candidat pour la même mesure, le moins favorable au solde est compté (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D25",
+    "rang": 42,
+    "theme": null,
+    "libelle": "30 000 membres des forces de l'ordre et 10 000 personnels administratifs recrutés",
+    "annonce_md": -2.2,
+    "annonce": "-2,2",
+    "compte_md": -2.388,
+    "compte": "-2,4",
+    "fragile": false,
+    "facon": "confrontee",
+    "verdict": "Sous-estimé",
+    "detail": [
+     "Verdict : sous-estimé (écart de 9 %).",
+     "40 000 postes x 59 700 € par poste (calcul de l'auteur, méthode, § 2 : rémunération des salariés des administrations publiques en 2025, cotisations employeur comprises, divisée par leur emploi en équivalent temps plein, Insee, comptes nationaux ; même coût par poste pour tous les candidats) = 2,388 Md€. Origine : calcul de l'auteur à partir de données officielles (Insee), 2025.",
+     "Dans le solde de 2032 : Le plan annonce un coût de 2,2 Md€ en 2032. Nous comptons 40 000 x 59 700 € par poste = 2,388 Md€ (même coût par poste public pour tous, méthode, § 2) : le coût annoncé est sous-estimé de 0,188 Md€. Des pages du 04/12/2026 parlent de 10 000 policiers et gendarmes et de 10 000 douaniers et policiers aux frontières : le nombre du plan, le moins favorable au solde, est retenu."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D26",
+    "rang": 43,
+    "theme": null,
+    "libelle": "Moyens matériels des policiers et gendarmes",
+    "annonce_md": -1.0,
+    "annonce": "-1,0",
+    "compte_md": -1.0,
+    "compte": "-1,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Enveloppe annoncée par le candidat : elle est comptée en entier (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D27",
+    "rang": 44,
+    "theme": null,
+    "libelle": "40 000 places de prison créées pendant le quinquennat",
+    "annonce_md": -1.8,
+    "annonce": "-1,8",
+    "compte_md": -1.888,
+    "compte": "-1,9",
+    "fragile": false,
+    "facon": "confrontee",
+    "verdict": "Sous-estimé",
+    "detail": [
+     "Verdict : sous-estimé (écart de 5 %).",
+     "40 000 places x 365 x 129,33 € (ministère de la Justice, coût moyen d'une journée de détention en 2024 ; même coût pour tous) = 1,888 Md€. Origine : calcul de l'auteur à partir d'une donnée officielle (ministère de la Justice), 2024.",
+     "Dans le solde de 2032 : Le plan compte 1,8 Md€ en 2032, après 3,9 Md€ en 2029-2030 : lu comme le coût de fonctionnement, la construction étant faite. Nous comptons 40 000 x 365 x 129,33 € (ministère de la Justice, coût moyen d'une journée de détention en 2024, le même pour tous) = 1,888 Md€ : le coût annoncé est sous-estimé de 0,088 Md€. Ce coût comprend le personnel : les 20 000 surveillants d'une page du 04/12/2026 ne sont pas comptés une seconde fois. Le candidat ne dit pas si ces places s'ajoutent aux programmes déjà engagés : elles sont comptées en entier, comme chez les autres candidats."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D28",
+    "rang": 45,
+    "theme": null,
+    "libelle": "Francophonie et diplomatie",
+    "annonce_md": -1.0,
+    "annonce": "-1,0",
+    "compte_md": -1.0,
+    "compte": "-1,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Enveloppe annoncée par le candidat : elle est comptée en entier (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D29",
+    "rang": 46,
+    "theme": null,
+    "libelle": "Patrimoine et ambition culturelle (« 1 % du budget à la culture »)",
+    "annonce_md": -1.0,
+    "annonce": "-1,0",
+    "compte_md": -1.0,
+    "compte": "-1,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Enveloppe annoncée par le candidat : elle est comptée en entier (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D30",
+    "rang": 47,
+    "theme": null,
+    "libelle": "Quotient familial, allocations familiales et PAJE ramenés au niveau de 2012",
+    "annonce_md": -1.5,
+    "annonce": "-1,5",
+    "compte_md": -1.5,
+    "compte": "-1,5",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). Une page du 04/12/2026 parle d'un quotient familial à 3 000 € par demi-part et d'allocations universelles indexées, sans chiffre : le seul chiffre du candidat reste celui du plan."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D31",
+    "rang": 48,
+    "theme": null,
+    "libelle": "Congé parental de 360 jours partagés, près de 50 % du salaire (plafond 3 000 € nets)",
+    "annonce_md": -1.5,
+    "annonce": "-1,5",
+    "compte_md": -1.5,
+    "compte": "-1,5",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). Une page du 04/12/2026 décrit un autre congé, à 75 % du SMIC pendant trois ans, sans coût ; cette version figure déjà sur une page de 2024. Le plan est le seul document qui chiffre un congé parental : son chiffre est compté (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D32",
+    "rang": 49,
+    "theme": null,
+    "libelle": "Crédit d'études ou de formation pour les jeunes sortis tôt de l'école",
+    "annonce_md": -0.4,
+    "annonce": "-0,4",
+    "compte_md": -0.4,
+    "compte": "-0,4",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D33",
+    "rang": 50,
+    "theme": null,
+    "libelle": "Pass'Sport pour tous les 6-18 ans",
+    "annonce_md": -0.1,
+    "annonce": "-0,1",
+    "compte_md": -0.1,
+    "compte": "-0,1",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D34",
+    "rang": 51,
+    "theme": null,
+    "libelle": "Plus d'étudiants boursiers",
+    "annonce_md": -0.5,
+    "annonce": "-0,5",
+    "compte_md": -0.5,
+    "compte": "-0,5",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D35",
+    "rang": 52,
+    "theme": null,
+    "libelle": "Fonds d'intervention pour les territoires oubliés",
+    "annonce_md": -1.0,
+    "annonce": "-1,0",
+    "compte_md": -1.0,
+    "compte": "-1,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Enveloppe annoncée par le candidat : elle est comptée en entier (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D36",
+    "rang": 53,
+    "theme": null,
+    "libelle": "Fonds de sauvegarde du patrimoine : dons aux communes de moins de 1 000 habitants déductibles",
+    "annonce_md": -1.0,
+    "annonce": "-1,0",
+    "compte_md": -1.0,
+    "compte": "-1,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D37",
+    "rang": 54,
+    "theme": null,
+    "libelle": "Crédits d'entretien et de restauration du patrimoine doublés",
+    "annonce_md": -0.4,
+    "annonce": "-0,4",
+    "compte_md": -0.5,
+    "compte": "-0,5",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Le plan compte 0,4 Md€ en 2032 ; une page du 04/12/2026 annonce des crédits doublés « pour atteindre 1 milliard d'euros par an », soit 500 millions de plus, pris sur l'audiovisuel public. Deux chiffres du candidat pour la même mesure : nous comptons 0,5 Md€, le moins favorable au solde (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D38",
+    "rang": 55,
+    "theme": null,
+    "libelle": "Investissements structurants pour l'éducation et l'emploi en outre-mer",
+    "annonce_md": -0.7,
+    "annonce": "-0,7",
+    "compte_md": -0.7,
+    "compte": "-0,7",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Enveloppe annoncée par le candidat : elle est comptée en entier (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D39",
+    "rang": 56,
+    "theme": null,
+    "libelle": "CSG et CRDS allégées pour les Français de l'étranger",
+    "annonce_md": -0.7,
+    "annonce": "-0,7",
+    "compte_md": -0.7,
+    "compte": "-0,7",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). Une page du 04/12/2026 parle de les supprimer pour les Français établis hors de l'UE, sans chiffre : le seul chiffre du candidat reste celui du plan (choix de l'auteur du 10/12/2026)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D40",
+    "rang": 57,
+    "theme": null,
+    "libelle": "Plan piscine à 1 €",
+    "annonce_md": -0.2,
+    "annonce": "-0,2",
+    "compte_md": -0.2,
+    "compte": "-0,2",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D41",
+    "rang": 58,
+    "theme": null,
+    "libelle": "Bourse des étudiants en médecine contre une installation en zone sous-dotée",
+    "annonce_md": -0.6,
+    "annonce": "-0,6",
+    "compte_md": -0.6,
+    "compte": "-0,6",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). Le plan dit cinq ans d'installation, une page du 04/12/2026 trois : sans effet sur le montant annoncé."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D42",
+    "rang": 59,
+    "theme": null,
+    "libelle": "Prévention en santé (cancer de l'enfant, santé au collège, drogues)",
+    "annonce_md": -0.8,
+    "annonce": "-0,8",
+    "compte_md": -0.8,
+    "compte": "-0,8",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D43",
+    "rang": 60,
+    "theme": null,
+    "libelle": "Médecine scolaire : médecins, infirmières et assistantes sociales doublés, salaires +15 %",
+    "annonce_md": -0.6,
+    "annonce": "-0,6",
+    "compte_md": -0.6,
+    "compte": "-0,6",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). Le nombre de départ des postes n'est pas publié : le coût annoncé est compté tel quel."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D44",
+    "rang": 61,
+    "theme": null,
+    "libelle": "AAH revalorisée de 100 €",
+    "annonce_md": -1.0,
+    "annonce": "-1,0",
+    "compte_md": -1.677,
+    "compte": "-1,7",
+    "fragile": false,
+    "facon": "confrontee",
+    "verdict": "Sous-estimé",
+    "detail": [
+     "Verdict : sous-estimé (écart de 68 %).",
+     "1 397 800 allocataires de l'AAH fin 2024 (DREES, Minima sociaux 2025) x 100 € x 12 = 1,677 Md€ (calcul de l'auteur). Origine : calcul de l'auteur à partir d'une donnée officielle (DREES), 2024.",
+     "Dans le solde de 2032 : Le plan annonce 1 Md€ pour « revaloriser l'AAH de 100 euros », sans période ; l'AAH étant versée chaque mois, nous lisons 100 € par mois (lecture de l'auteur). Nous comptons 1 397 800 allocataires fin 2024 (DREES, Minima sociaux 2025) x 100 € x 12 = 1,677 Md€, la même base que pour Marine Tondelier : le coût annoncé est sous-estimé de 0,677 Md€. Les nouveaux entrants ne sont pas comptés. Une page du 08/10/2026, antérieure au plan, parlait d'environ 300 € pour le seul handicap lourd : le plan, plus récent, est retenu."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D45",
+    "rang": 62,
+    "theme": null,
+    "libelle": "Accessibilité",
+    "annonce_md": -0.5,
+    "annonce": "-0,5",
+    "compte_md": -0.5,
+    "compte": "-0,5",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Enveloppe annoncée par le candidat : elle est comptée en entier (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D46",
+    "rang": 63,
+    "theme": null,
+    "libelle": "Part fiscale complète pour un enfant handicapé",
+    "annonce_md": -0.2,
+    "annonce": "-0,2",
+    "compte_md": -0.2,
+    "compte": "-0,2",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D47",
+    "rang": 64,
+    "theme": null,
+    "libelle": "Exonération de cotisations patronales pendant deux ans pour l'embauche d'un travailleur handicapé (incapacité de plus de 50 %)",
+    "annonce_md": -0.8,
+    "annonce": "-0,8",
+    "compte_md": -0.8,
+    "compte": "-0,8",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D48",
+    "rang": 65,
+    "theme": null,
+    "libelle": "Aidants",
+    "annonce_md": -0.5,
+    "annonce": "-0,5",
+    "compte_md": -0.5,
+    "compte": "-0,5",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Enveloppe annoncée par le candidat : elle est comptée en entier (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D49",
+    "rang": 66,
+    "theme": null,
+    "libelle": "Professeurs : +20 % pour tous et +20 % de plus contre des heures de soutien scolaire",
+    "annonce_md": -8.0,
+    "annonce": "-8,0",
+    "compte_md": -8.0,
+    "compte": "-8,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). Le repère commun (+20 % pour tous les enseignants, 6,67 à 7,3 Md€, Institut Montaigne, 2022) ne couvre pas les 20 % de plus payés contre des heures de soutien : ce n'est pas la même mesure, et le chiffre du candidat est gardé (méthode, § 2). Une page du 12/10/2026, antérieure au plan, parlait de +15 % en quatre ans."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D50",
+    "rang": 67,
+    "theme": null,
+    "libelle": "EHPAD : moyens de fonctionnement",
+    "annonce_md": -2.0,
+    "annonce": "-2,0",
+    "compte_md": -2.0,
+    "compte": "-2,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Enveloppe annoncée par le candidat : elle est comptée en entier (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D51",
+    "rang": 68,
+    "theme": null,
+    "libelle": "30 000 postes d'aides-soignants et d'assistants (dépendance)",
+    "annonce_md": -1.5,
+    "annonce": "-1,5",
+    "compte_md": -1.5,
+    "compte": "-1,5",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). Ces postes sont en partie dans des établissements privés : le coût par poste public commun (59 700 €) ne porte pas sur la même chose, et le coût annoncé est compté tel quel (choix de l'auteur du 10/12/2026). Le plan dit cette dépense financée par la CRDS redéployée : c'est un transfert entre administrations, neutre (méthode, § 2), et la dépense reste comptée."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-D52",
+    "rang": 69,
+    "theme": null,
+    "libelle": "TVA réduite sur les travaux d'adaptation du logement des personnes âgées",
+    "annonce_md": -0.5,
+    "annonce": "-0,5",
+    "compte_md": -0.5,
+    "compte": "-0,5",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-P2",
+    "rang": 71,
+    "theme": null,
+    "libelle": "100 000 places de crèche en cinq ans",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -1.302,
+    "compte": "-1,3",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le candidat ne chiffre pas la mesure. Même repère que pour les crèches de Jean-Luc Mélenchon : Institut Montaigne, 2022, pour 500 000 places en cinq ans (investissement de 11 à 24 Md€ ; fonctionnement à la charge du public de 4,31 Md€ par an une fois les places ouvertes), ramené à 100 000 places, toutes ouvertes en 2032. Investissement annuel : 11 / 5 / 5 = 0,44 Md€ ; fonctionnement : 4,31 / 5 = 0,862 Md€. Nous comptons 1,302 Md€ (calcul de l'auteur), la valeur sourcée la plus favorable au candidat. Autre hypothèse, avec le haut de l'investissement : 0,96 + 0,862 = 1,822 Md€. Les places ne sont pas dites gratuites."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-P3",
+    "rang": 72,
+    "theme": null,
+    "libelle": "Bourses scolaires des Français de l'étranger triplées",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -0.212,
+    "compte": "-0,21",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le candidat ne chiffre pas la mesure. Crédits des bourses scolaires en 2027 : 106,14 M€ (Sénat, note de présentation du PLF 2027). Les tripler coûte 2 x 106,14 = 212 M€ de plus, soit 0,212 Md€ (calcul de l'auteur). Le candidat la dit financée par des économies sur l'Agence française de développement, sans montant ni liste : non créditées."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-P4",
+    "rang": 73,
+    "theme": null,
+    "libelle": "Prime à la conversion pour des véhicules produits en France (1 Md€ par an)",
+    "annonce_md": -1.0,
+    "annonce": "-1,0",
+    "compte_md": -1.0,
+    "compte": "-1,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat sur une page du 29/10/2025 (« L'État investira 1 milliard d'€ par an ») : il est compté en entier (méthode, § 2). Le plan du 16/11/2026 ne reprend pas la mesure, mais ne la retire pas : un document plus récent qui se tait sur une mesure ne la retire pas (choix de l'auteur du 10/12/2026, le même pour tous)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-P5",
+    "rang": 74,
+    "theme": null,
+    "libelle": "MaPrimeRénov' portée de 3 à 6 Md€ (isolation des logements)",
+    "annonce_md": -3.0,
+    "annonce": "-3,0",
+    "compte_md": -3.0,
+    "compte": "-3,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat sur la page « Environnement et énergie » du 29/10/2025 (« nous le passerons de 3 à 6 milliards d'€ ») : il est compté en entier (méthode, § 2). La page le finançait par 4 Md€ « redéployés » des aides aux renouvelables ; le plan du 16/11/2026, plus récent, compte ces aides en économies (10 Md€) sans redéploiement, mais ne retire pas la dépense (choix de l'auteur du 10/12/2026). Autre hypothèse : la dépense abandonnée avec son financement."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-P6",
+    "rang": 75,
+    "theme": null,
+    "libelle": "1 Md€ par an pour les projets nucléaires et les déchets",
+    "annonce_md": -1.0,
+    "annonce": "-1,0",
+    "compte_md": -1.0,
+    "compte": "-1,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Coût annoncé par le candidat sur une page du 29/10/2025 (« 1 milliard à distribuer sur les projets nucléaires et déchets », financé par le même redéploiement) : il est compté en entier, chaque année, comme le flux dont il vient (méthode, § 2 ; choix de l'auteur du 10/12/2026). Le plan, plus récent, n'en parle pas et ne le retire pas."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-P8",
+    "rang": 77,
+    "theme": null,
+    "libelle": "Âge de départ à la retraite maintenu à 62 ans et 9 mois",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": null,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "non",
+    "verdict": null,
+    "detail": [
+     "Non chiffré : aucun chiffrage d'un gel durable de l'âge à 62 ans et 9 mois n'a été trouvé, et la grille ne chiffre pas elle-même une réforme des retraites (méthode, § 2). Ce zéro n'est pas une estimation : la mesure coûte par rapport au droit actuel, qui fait reprendre la hausse de l'âge en 2028. Chiffrages d'autres mesures, pour situer : la suspension en vigueur jusqu'en 2028 coûte 1,8 Md€ par an en moyenne jusqu'en 2032 (COR, juin 2026) ; un gel à 63 ans coûterait 5,8 Md€ au système de retraite en 2035 (Cour des comptes, 2025)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-I1",
+    "rang": 78,
+    "theme": null,
+    "libelle": "Traitements des fonctionnaires réindexés sur l'inflation",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le candidat ne chiffre pas la mesure. Maintenir le pouvoir d'achat a un coût nul en euros constants de 2026 : c'est la convention de la grille (calcul statique), la même que pour Marine Tondelier, Dominique de Villepin et Jean-Luc Mélenchon, et rien n'est compté. Autre hypothèse : l'écart avec un point gelé jusqu'en 2032, soit 2,4 Md€ brut par point (Bercy, 2026) x 10,32 % d'inflation cumulée 2027-2032 (Banque de France, projections de septembre 2026, prolongées) = 24,8 Md€."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-I2",
+    "rang": 79,
+    "theme": null,
+    "libelle": "Pensions de retraite réindexées sur l'inflation",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Rien n'est compté : maintenir le pouvoir d'achat des pensions a un coût nul en euros constants de 2026, convention de la grille (calcul statique), la même que pour le point d'indice."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": true
+   },
+   {
+    "id": "NDA-N1",
+    "rang": 80,
+    "theme": null,
+    "libelle": "Certificats d'économies d'énergie supprimés (17 centimes par litre de carburant)",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Rien n'est compté : les certificats d'économies d'énergie sont payés par les fournisseurs d'énergie et ne passent pas par le budget, comme pour Bruno Retailleau."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": true
+   },
+   {
+    "id": "NDA-X1",
+    "rang": 81,
+    "theme": null,
+    "libelle": "Électricité à 11 c€/kWh (prix divisé par deux), monopole d'EDF ; gaz moins cher de 20 %",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Annoncée, non chiffrable : aucun coût public publié ; EDF est hors des administrations publiques, et l'effet sur ses comptes et sur la TVA n'est pas chiffrable sans ses données. Rien n'est compté."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-X2",
+    "rang": 82,
+    "theme": null,
+    "libelle": "Commande publique réservée aux entreprises qui produisent en France (prix jusqu'à 50 % plus élevé)",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Annoncée, non chiffrable : le surcoût pour les acheteurs publics dépend de prix non publiés. Rien n'est compté."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-X3",
+    "rang": 83,
+    "theme": null,
+    "libelle": "Livret A à un taux supérieur à l'inflation",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Annoncée, non chiffrable : taux non publié ; l'effet passe par la Caisse des dépôts et les banques. Rien n'est compté."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-X4",
+    "rang": 84,
+    "theme": null,
+    "libelle": "Grand emprunt national avec un avantage fiscal",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Annoncée, non chiffrable : ni montant ni avantage publiés. Rien n'est compté."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-X5",
+    "rang": 85,
+    "theme": null,
+    "libelle": "Recherche à 3 % du PIB dès 2029 (au-delà des 2 Md€ du plan)",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Annoncée, non chiffrable : part publique non publiée. Rien n'est compté."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-X6",
+    "rang": 86,
+    "theme": null,
+    "libelle": "Autoroutes renationalisées sans indemnité, péages supprimés à l'horizon 2030",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Annoncée, non chiffrable : ni coût ni recette publiés ; une reprise sans indemnité se heurte au droit de propriété (Déclaration de 1789, art. 17). Rien n'est compté."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-X7",
+    "rang": 87,
+    "theme": null,
+    "libelle": "400 000 logements par an, PTZ et APL accession renforcés",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Annoncée, non chiffrable : aucun paramètre de dépense publié. Rien n'est compté."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-X8",
+    "rang": 88,
+    "theme": null,
+    "libelle": "Politique agricole nationale à la place de la PAC (9 Md€ versés par le ministère)",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Annoncée à 9 Md€ (page « Agriculture » du 04/12/2026), versés par le ministère de l'Agriculture : comprise dans la contribution nette à l'UE, qui déduit déjà ce que la France recevait. Rien n'est compté à part."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-X9",
+    "rang": 89,
+    "theme": null,
+    "libelle": "Billets d'avion vers l'outre-mer divisés par deux",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Annoncée, non chiffrable : coût du dispositif non publié. Rien n'est compté."
     ],
     "phare": false,
     "hors_annonce": false,

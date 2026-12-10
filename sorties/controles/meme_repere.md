@@ -2,10 +2,11 @@
 
 Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il liste, par mesure type, les repères et les lignes.
 
-## aah_revalorisation : 2 repères
+## aah_revalorisation : 3 repères
 
 - `r.aah_revalorisation.1` (+250 € par mois) : tondelier.t-aah
 - `r.aah_revalorisation.2` (au SMIC du candidat) : melenchon.m-r80-aah
+- `r.aah_revalorisation.3` (+100 € par mois) : dupont-aignan.nda-d44
 
 ## aah_revalorisation : lignes sans repère alors que la mesure type en a un
 
@@ -25,6 +26,11 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 
 - `zemmour.z-chomage` (non vérifiable précise) : Assurance chômage : douze mois d'indemnisation au plus (dix-huit aujourd'hui), allocation de 75 % du salaire p
 
+## audiovisuel_public : 2 repères
+
+- `r.audiovisuel_public` (Privatisation de l'audiovisuel public (+ cession d'actifs non chiffrée)) : zemmour.l21
+- `r.audiovisuel_public.2` (Budget de l'audiovisuel public divisé par deux) : dupont-aignan.nda-av
+
 ## audiovisuel_public : lignes sans repère alors que la mesure type en a un
 
 - `le-pen.rn25-27` (confrontée) : Rationalisation des dépenses : Baisse de la dotation à l'audiovisuel public, puis privatisation (sauf FranceIn
@@ -32,6 +38,7 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 ## carburants_taxes_baisse : lignes sans repère alors que la mesure type en a un
 
 - `le-pen.rn24-50` (coût du candidat) : Pouvoir d'achat : Retour de la TICPE au niveau de 2017
+- `dupont-aignan.nda-d13` (à risque) : TVA supprimée sur l'accise des carburants (13 centimes par litre)
 
 ## carence_fonction_publique_trois_jours : 2 repères
 
@@ -52,6 +59,11 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 
 - `r.conge_second_parent.1` (16 semaines) : tondelier.t-conge
 - `r.conge_second_parent.2` (20 semaines) : melenchon.m-r80-conge
+
+## creches_places : 2 repères
+
+- `r.creches_places` (Ouverture progressive de 500 000 places d'accueil des jeunes enfants ; crèches publiques gratuites) : melenchon.d-creches
+- `r.creches_places.2` (100 000 places d'accueil des jeunes enfants en cinq ans) : dupont-aignan.nda-p2
 
 ## csg_capital : 2 repères
 
@@ -79,10 +91,12 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 
 - `glucksmann.g-ens` (coût du candidat) : Enseignants : au moins +10 % pour tous, jusqu'à +25 % en milieu de carrière (6 Md€)
 - `attal.a-profs` (coût du candidat) : Professeurs : +200 € nets par mois dès la rentrée 2027, jusqu'à +500 € nets en milieu de carrière
+- `dupont-aignan.nda-d49` (coût du candidat) : Professeurs : +20 % pour tous et +20 % de plus contre des heures de soutien scolaire
 
 ## epargne_retraite_versement_etat : lignes sans repère alors que la mesure type en a un
 
 - `attal.a-naissance` (coût du candidat) : Plan d'épargne retraite de 1 000 € ouvert par l'État à chaque naissance
+- `dupont-aignan.nda-d11` (coût du candidat) : Capital de 10 000 € pour chaque nouveau-né, bloqué jusqu'à la retraite (fonds public de capitalisation)
 
 ## etudiants_etrangers_droits : lignes sans repère alors que la mesure type en a un
 
@@ -103,6 +117,7 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 - `philippe.a2` (enveloppe) : 50 Md€ d'impôts de production en moins
 - `lisnard.a4` (enveloppe) : Baisse des impôts de production (C3S et CVAE comprises)
 - `zemmour.z-prod` (non vérifiable floue) : Suppression des « principaux impôts de production »
+- `dupont-aignan.nda-d1` (enveloppe) : Impôts de production réduits (impôts non désignés)
 
 ## location_sociale_vehicules : 2 repères
 
@@ -111,7 +126,7 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 
 ## point_indice : 3 repères
 
-- `r.point_indice.1` (indexation sur l'inflation) : tondelier.t-indice, villepin.v-indice
+- `r.point_indice.1` (indexation sur l'inflation) : tondelier.t-indice, villepin.v-indice, dupont-aignan.nda-i1
 - `r.point_indice.2` (+10 %) : melenchon.d-indice
 - `r.point_indice.3` (indexation sur l'inflation, point déjà relevé de 10 %) : melenchon.m-indexation
 
@@ -125,11 +140,26 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 - `le-pen.rn24-03` (non vérifiable floue) : Collectivités territoriales : Ajustement des effectifs à la suite de la rationalisation des compétences des co
 - `le-pen.rn25-49` (non vérifiable précise) : Sécurité sociale : Diminuer le de 10 % les postes administratifs dans les hôpitaux publics
 - `melenchon.d-hopital` (enveloppe ou coût du candidat) : Hôpital (au moins 10 000 soignants)
+- `dupont-aignan.nda-d51` (coût du candidat) : 30 000 postes d'aides-soignants et d'assistants (dépendance)
+
+## prestations_condition_residence_5_ans : 2 repères
+
+- `r.prestations_condition_residence_5_ans` (Cinq ans de résidence pour les prestations non contributives ; Cinq ans de séjour pour les prestations (conditionnés au référendum)) : retailleau.f9-sejour, lisnard.a6
+- `r.prestations_condition_residence_5_ans.2` (Cinq ans de résidence avant les prestations non contributives et suppression de l'AME, chiffrées ensemble par le candidat : somme des deux repères communs) : dupont-aignan.nda-e2
+
+## prevention_sante : lignes sans repère alors que la mesure type en a un
+
+- `dupont-aignan.nda-d42` (coût du candidat) : Prévention en santé (cancer de l'enfant, santé au collège, drogues)
 
 ## renovations_energetiques : 2 repères
 
 - `r.renovations_energetiques.1` (500 000) : tondelier.t-renov
 - `r.renovations_energetiques.2` (700 000) : melenchon.m-renov
+
+## reservistes : 2 repères
+
+- `r.reservistes` (Réservistes portés de 45 000 à 250 000) : philippe.p-reserve
+- `r.reservistes.2` (Garde nationale de 100 000 réservistes) : dupont-aignan.nda-p1
 
 ## retour_mecanique_is : lignes sans repère alors que la mesure type en a un
 
@@ -155,6 +185,7 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 - `zemmour.l22` (non vérifiable floue) : Subventions aux associations « politisées »
 - `le-pen.rn24-06` (non vérifiable floue) : Collectivités territoriales : Baisser les dépenses des collectivités à destination des associations de relevan
 - `le-pen.rn25-26` (non vérifiable floue) : Rationalisation des dépenses : Baisser les subventions de l'Etat aux associations ne relevant pas de l'intérêt
+- `dupont-aignan.nda-e6` (non vérifiable floue) : Subventions aux associations « clientélistes et immigrationnistes » supprimées
 
 ## successions_suppression_ligne_directe : 2 repères
 
@@ -170,6 +201,10 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 
 - `r.transmission_entreprise.1` (Transmission d'entreprise « totalement libérée ») : lisnard.l-transm
 - `r.transmission_entreprise.2` (Transmissions d'entreprises exonérées de droits : estimation basse et haute de l'Institut Montaigne (2022), valeur centrale 5,3, reprise en 2024 pour la mesure du RN) : le-pen.rn24-09
+
+## transmission_entreprise : lignes sans repère alors que la mesure type en a un
+
+- `dupont-aignan.nda-d4` (coût du candidat) : Transmission d'entreprise exonérée à 90 % (75 % aujourd'hui) et 100 premiers hectares agricoles exonérés
 
 ## travail_dissimule_recouvrement : lignes sans repère alors que la mesure type en a un
 

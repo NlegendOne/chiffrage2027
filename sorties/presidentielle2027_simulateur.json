@@ -1,6 +1,6 @@
 {
   "meta": {
-    "date_recherche": "2026-12-08",
+    "date_recherche": "2026-12-10",
     "version": "données du 08/12/2026 (méthode gelée le 15/11/2026 ; corrections du 29 novembre et du 5 décembre 2026 : dernières sources relues sur les documents, agrégateurs retirés, six cas laissés ouverts tranchés ; une erreur d'attribution corrigée et un repère introuvable retiré ; fiche de Gabriel Attal refaite sur sa brochure du 2 décembre 2026 ; précisions de méthode du 5 décembre 2026, dont un seuil de 3 % sous lequel un écart est tenu pour nul ; soldes modifiés pour Gabriel Attal, David Lisnard, Jean-Luc Mélenchon, Édouard Philippe, Bruno Retailleau, Marine Tondelier et Éric Zemmour ; une lettre modifiée, « Chiffres fiables ? » de Gabriel Attal, de D à C ; variantes de calcul et libellés de cinq verdicts corrigés le 6 décembre 2026, sans solde ni lettre modifiés ; précédente version publiée : données du 28/11/2026)",
     "perimetre": "Élection présidentielle française des 18 avril et 2 mai 2027. Candidats déclarés, conditionnels et potentiels au 14/11/2026 ; analyse approfondie des candidats au-dessus de 3 % de moyenne et des candidats ajoutés par l'auteur parce qu'ils étaient cités dans les sondages ou pressentis (Lisnard, Villepin, Philippe, Zemmour, Ruffin, Polony, Cazeneuve).",
     "reference_pib": {
@@ -7123,9 +7123,9 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "C",
-          "solde_2032_md": -17.0,
+          "solde_2032_md": -17.06,
           "solde_2032_points": -0.56,
-          "solde_avec_fragiles_md": 3.6,
+          "solde_avec_fragiles_md": 3.61,
           "solde_avec_fragiles_points": 0.12,
           "part_du_chemin": null,
           "mesures_fragiles": [
@@ -7142,6 +7142,10 @@
               "montant_md": 14.0
             },
             {
+              "mesure": "Suppression du CESE et des Ceser",
+              "montant_md": 0.066
+            },
+            {
               "mesure": "Aide juridictionnelle réservée aux Français",
               "montant_md": 0.1
             },
@@ -7153,56 +7157,56 @@
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "totaux non détaillés crédités",
-              "solde_md": 91.13,
+              "solde_md": 91.06,
               "lettre": "A",
               "solde_avec_fragiles_md": 111.73,
               "lettre_avec_fragiles": "A"
             },
             {
               "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
-              "solde_md": -56.5,
+              "solde_md": -56.56,
               "lettre": "D",
               "solde_avec_fragiles_md": -35.9,
               "lettre_avec_fragiles": "D"
             },
             {
               "variante": "floues et totaux non détaillés crédités",
-              "solde_md": 105.53,
+              "solde_md": 105.47,
               "lettre": "A",
               "solde_avec_fragiles_md": 126.13,
               "lettre_avec_fragiles": "A"
             },
             {
               "variante": "écarts confrontés au milieu",
-              "solde_md": -24.37,
+              "solde_md": -24.44,
               "lettre": "D",
               "solde_avec_fragiles_md": -3.77,
               "lettre_avec_fragiles": "D"
             },
             {
               "variante": "écarts confrontés au maximum",
-              "solde_md": -31.74,
+              "solde_md": -31.81,
               "lettre": "D",
               "solde_avec_fragiles_md": -11.14,
               "lettre_avec_fragiles": "D"
             },
             {
               "variante": "chiffrages de l'auteur à l'autre bout",
-              "solde_md": -23.1,
+              "solde_md": -23.16,
               "lettre": "D",
               "solde_avec_fragiles_md": -2.5,
               "lettre_avec_fragiles": "D"
             },
             {
               "variante": "CSG au chiffre du livre (87,5)",
-              "solde_md": 2.6,
+              "solde_md": 2.53,
               "lettre": "C",
               "solde_avec_fragiles_md": 23.2,
               "lettre_avec_fragiles": "C"
             },
             {
               "variante": "Total de 280 Md€ crédité en entier",
-              "solde_md": 91.13,
+              "solde_md": 91.06,
               "lettre": "A",
               "solde_avec_fragiles_md": 111.73,
               "lettre_avec_fragiles": "A"
@@ -7213,7 +7217,7 @@
             "solde_points": 4.64,
             "annonces_chiffrees": 28,
             "mention": null,
-            "ecart_md": 157.0,
+            "ecart_md": 157.06,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -7221,7 +7225,7 @@
               },
               {
                 "poste": "mesures juridiquement fragiles",
-                "montant_md": 27.6
+                "montant_md": 27.67
               },
               {
                 "poste": "chiffres corrigés par un repère",
@@ -7245,7 +7249,7 @@
               "pourquoi": null
             }
           },
-          "solde_strict_md": -56.5,
+          "solde_strict_md": -56.56,
           "credite_au_seul_chiffre_md": 39.5
         },
         "il_dit_vrai": {
@@ -7519,7 +7523,7 @@
           "repere": "Soutien public aux renouvelables : 10,67 Md€ à la charge de l'État en 2027 (CRE), engagés par contrats pluriannuels ; aucun chiffrage trouvé de ce que l'arrêt des seuls nouveaux contrats éviterait pendant le mandat. Les seuls contrats déjà signés fin 2024 coûtent 8,3 Md€ en 2027, toutes filières renouvelables de métropole, puis ce coût baisse fortement jusqu'en 2033 (Cour des comptes, mars 2026, p. 64, S441) : le montant annoncé suppose la fin des contrats en cours. Conseil constitutionnel, 28 décembre 2020 (S440) : la loi ne peut porter atteinte aux contrats légalement conclus sans motif d'intérêt général suffisant ; une baisse du tarif de contrats photovoltaïques anciens a été admise parce qu'elle gardait aux producteurs une rémunération raisonnable. Deux modifications rétroactives de contrats en cours ont depuis été censurées dans leurs modalités (décisions de 2023 et de 2025, citées par la Cour des comptes, p. 38).",
           "origine_comparaison": "donnée officielle (CRE)",
           "annee_comparaison": "2026",
-          "traitement_solde_2032": "La mesure est juridiquement fragile : elle est hors du solde principal, et comptée au montant annoncé avec les mesures fragiles. Mettre fin aux contrats en cours porte atteinte à des contrats légalement conclus (Conseil constitutionnel, 28 décembre 2020). Le plan ne dit pas s'il vise les contrats en cours ; la part qui viendrait des seuls nouveaux contrats n'est pas trouvée dans le rapport de la Cour des comptes de mars 2026, et la ligne entière est classée fragile (lecture de l'auteur).",
+          "traitement_solde_2032": "La mesure est juridiquement fragile : elle est hors du solde principal, et comptée au montant annoncé avec les mesures fragiles. Mettre fin aux contrats en cours toucherait des contrats légalement conclus : la loi ne peut y porter atteinte sans motif d'intérêt général suffisant (Conseil constitutionnel, 28 décembre 2020). Le plan ne dit pas s'il vise les contrats en cours ; la part qui viendrait des seuls nouveaux contrats n'est pas trouvée dans le rapport de la Cour des comptes de mars 2026, et la ligne entière est classée fragile (lecture de l'auteur).",
           "fragile": true,
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": null,
@@ -7611,12 +7615,12 @@
           "nature": "économie",
           "chiffre_candidat_md": 0.066,
           "categorie": "non vérifiable",
-          "verdict": "non vérifiable",
-          "repere": "Non vérifié (montant marginal).",
+          "verdict": "juridiquement fragile",
+          "repere": "Non vérifié (montant marginal). Le CESE est institué par les articles 69 à 71 de la Constitution.",
           "origine_comparaison": "aucun chiffre de comparaison",
           "annee_comparaison": null,
-          "traitement_solde_2032": "Mesure précise (CESE et Ceser), sans chiffrage d'un tiers de la même mesure : nous comptons le chiffre du candidat. La ligne reste dans le solde strict : elle s'appuie sur une donnée officielle (budget du CESE au PLF 2026 ; budgets des Ceser).",
-          "fragile": false,
+          "traitement_solde_2032": "La mesure est juridiquement fragile : le CESE est institué par la Constitution (articles 69 à 71), et le supprimer demande de la réviser. Elle est hors du solde principal, et comptée avec les mesures fragiles. Mesure précise (CESE et Ceser), sans chiffrage d'un tiers de la même mesure : nous comptons le chiffre du candidat. Historique : jusqu'au 10/12/2026, la ligne était comptée au solde principal ; elle est classée fragile par le critère appliqué le même jour à la même mesure chez un autre candidat (choix de l'auteur du 10/12/2026).",
+          "fragile": true,
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": null,
           "repere_max_md": null
@@ -9271,54 +9275,15 @@
         "Rétablissement de la pénibilité ; durée de cotisation comme levier principal"
       ],
       "grille": {
-        "liste_a_part": true,
-        "motif": "une seule mesure chiffrable (aide d'au moins 2 000 € par étudiant boursier en première et deuxième années), sous le seuil de trois mesures chiffrées ou chiffrables fixé le 15/11/2026 ; l'avance jeunesse de 3 000 € est trop floue pour être chiffrée",
-        "transparence": {
-          "oui": 0,
-          "sur": 7,
-          "criteres": [
-            {
-              "critere": "Plan chiffré publié en ligne",
-              "oui": false,
-              "justification": "Lettre de 86 p. sans aucun coût ; seuls 2 000 € et 3 000 € par bénéficiaire"
-            },
-            {
-              "critere": "Total en euros",
-              "oui": false,
-              "justification": "Aucun"
-            },
-            {
-              "critere": "Total détaillé à plus de moitié",
-              "oui": false,
-              "justification": "Pas de total"
-            },
-            {
-              "critere": "Horizon précisé",
-              "oui": false,
-              "justification": "« Plan sur dix ans » pour l'industrie et les écoles, sans montant ni horizon budgétaire"
-            },
-            {
-              "critere": "Hypothèse de croissance publiée",
-              "oui": false,
-              "justification": "Aucune"
-            },
-            {
-              "critere": "Sources ou méthode indiquées",
-              "oui": false,
-              "justification": "« Plus de cent cinquante experts », sans méthode ni chiffrage publiés"
-            },
-            {
-              "critere": "Cible chiffrée de solde ou de déficit",
-              "oui": false,
-              "justification": "« Vérité budgétaire et maîtrise de la dette », sans cible"
-            }
-          ]
-        },
+        "liste_a_part": null,
+        "retire": true,
+        "motif": "aucun sondage d'intentions de vote ne l'a testé depuis le 10 septembre 2026 (critère du dossier du 10 décembre 2026)",
         "documents_lus": [
           "S92",
           "S233",
           "S234"
-        ]
+        ],
+        "remarques": []
       },
       "lignes_verifiees": []
     },
@@ -9727,6 +9692,854 @@
         "documents_lus": []
       },
       "lignes_verifiees": []
+    },
+    {
+      "id": "dupont-aignan",
+      "nom": "Nicolas Dupont-Aignan",
+      "parti": "Debout la France",
+      "statut": "declare",
+      "date_version_programme": {
+        "date": "2026-11-16",
+        "libelle": "Programme et plan de financement économique de Debout la France du 16/11/2026 (20 p.), lu en entier le 10/12/2026 et relevé deux fois ; 32 pages du projet en ligne, modifiées du 05/02/2024 au 04/12/2026, lues pour leurs mesures et leurs montants."
+      },
+      "resume_neutre": "Candidat de Debout la France, candidature annoncée le 8 mars 2025. Son plan du 16 novembre 2026 annonce 100 Md€ d'économies et 40 Md€ de recettes par an en 2032, qui financent 90 Md€ de dépenses nouvelles et de baisses d'impôts, soit 50 Md€ de déficit en moins, puis 50 Md€ de plus attendus de la croissance. Il propose la sortie de l'Union européenne, un SMIC à 1 600 € net par une baisse des cotisations salariales, un capital de 10 000 € à chaque naissance, la défense à 2,3 % puis 2,5 % du PIB et 40 000 places de prison. Cible : un déficit de 2,0 % du PIB en 2032.",
+      "chiffres_cles": [
+        {
+          "libelle": "Économies et recettes nouvelles en 2032",
+          "valeur": "140 Md€ par an (100 + 40)",
+          "source": "S466"
+        },
+        {
+          "libelle": "Dépenses nouvelles et baisses d'impôts",
+          "valeur": "90 Md€ par an",
+          "source": "S466"
+        },
+        {
+          "libelle": "Recettes attendues de la croissance",
+          "valeur": "50 Md€ par an",
+          "source": "S466"
+        },
+        {
+          "libelle": "Cible de déficit",
+          "valeur": "2,0 % du PIB en 2032",
+          "source": "S466"
+        }
+      ],
+      "budget": {
+        "depenses_nouvelles": {
+          "annonce": 90,
+          "sources": [
+            "S466"
+          ]
+        },
+        "economies": {
+          "annonce": 100,
+          "sources": [
+            "S466"
+          ]
+        },
+        "recettes_nouvelles": {
+          "annonce": 40,
+          "sources": [
+            "S466"
+          ]
+        },
+        "solde_net": {
+          "annonce": null,
+          "sources": []
+        }
+      },
+      "notes_budget": "Les montants viennent du plan de financement du 16 novembre 2026, lu ligne à ligne, et de pages du projet en ligne pour les mesures absentes du plan. La dernière colonne des tableaux (2031-32) est lue comme le niveau de 2032. Plusieurs pages disent autre chose que le plan (contribution à l'UE, défense, police, congé parental) : le détail est dans les remarques de la grille.",
+      "trajectoire": [
+        {
+          "annee": 2027,
+          "deficit_pct_pib": 5.8,
+          "comparateur": "=",
+          "dette_pct_pib": 124.0,
+          "source": "S466"
+        },
+        {
+          "annee": 2028,
+          "deficit_pct_pib": 4.8,
+          "comparateur": "=",
+          "dette_pct_pib": 127.0,
+          "source": "S466"
+        },
+        {
+          "annee": 2029,
+          "deficit_pct_pib": 3.7,
+          "comparateur": "=",
+          "dette_pct_pib": 129.0,
+          "source": "S466"
+        },
+        {
+          "annee": 2030,
+          "deficit_pct_pib": 2.9,
+          "comparateur": "=",
+          "dette_pct_pib": 130.0,
+          "source": "S466"
+        },
+        {
+          "annee": 2031,
+          "deficit_pct_pib": 2.2,
+          "comparateur": "=",
+          "dette_pct_pib": 129.0,
+          "source": "S466"
+        },
+        {
+          "annee": 2032,
+          "deficit_pct_pib": 2.0,
+          "comparateur": "=",
+          "dette_pct_pib": 129.0,
+          "source": "S466",
+          "note": "tableau p. 18 ; les graphiques de la p. 20 montrent d'autres valeurs (déficit vers 2,3 % et dette vers 127 % en 2032)"
+        }
+      ],
+      "mesures": [
+        {
+          "theme": "Union européenne",
+          "intitule": "Sortie de l'Union européenne : fin de la contribution nette",
+          "cout_annonce": -15,
+          "origine_chiffrage": "candidat",
+          "sources": [
+            "S466"
+          ],
+          "unite": "Md€"
+        },
+        {
+          "theme": "Dépenses de l'État",
+          "intitule": "Agences de l'État supprimées progressivement",
+          "cout_annonce": -20,
+          "origine_chiffrage": "candidat",
+          "sources": [
+            "S466"
+          ],
+          "horizon": "3 ans",
+          "unite": "Md€"
+        },
+        {
+          "theme": "Protection sociale",
+          "intitule": "Lutte contre les fraudes à la sécurité sociale",
+          "cout_annonce": -20,
+          "origine_chiffrage": "candidat",
+          "sources": [
+            "S466"
+          ],
+          "unite": "Md€"
+        },
+        {
+          "theme": "Fiscalité des ménages",
+          "intitule": "SMIC à 1 600 € net par une baisse des cotisations salariales",
+          "cout_annonce": 3,
+          "origine_chiffrage": "candidat",
+          "sources": [
+            "S466"
+          ],
+          "unite": "Md€"
+        },
+        {
+          "theme": "Famille",
+          "intitule": "Capital de 10 000 € pour chaque nouveau-né",
+          "cout_annonce": 6,
+          "origine_chiffrage": "candidat",
+          "sources": [
+            "S466"
+          ],
+          "horizon": "par an",
+          "unite": "Md€"
+        },
+        {
+          "theme": "Défense",
+          "intitule": "Défense à 2,3 % du PIB (2,5 % sur une page du 04/12/2026)",
+          "cout_annonce": 7,
+          "origine_chiffrage": "candidat",
+          "sources": [
+            "S466"
+          ],
+          "unite": "Md€"
+        },
+        {
+          "theme": "Éducation",
+          "intitule": "Professeurs : +20 %, et +20 % contre des heures de soutien",
+          "cout_annonce": 8,
+          "origine_chiffrage": "candidat",
+          "sources": [
+            "S466"
+          ],
+          "unite": "Md€"
+        }
+      ],
+      "impact_cas_types": [
+        {
+          "cas_type": "C1",
+          "min": 1009,
+          "max": 1017,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC à 1 600 € net par une baisse des cotisations salariales, brut inchangé (plan du 16/11/2026, S466) : +1 177 € de net, -186 € de prime d'activité, -104 € d'impôt = +887 € par an. TVA supprimée sur l'accise des carburants (plan du 16/11/2026, S466) : 20 % de l'accise du gazole (0,6075 €/L, S194) x 1 004 litres par an pour un ménage moyen (SDES 2024, S157) = 122 €, ou 13 centimes par litre, chiffre du candidat = 131 €, si la baisse est répercutée. Total : +1 009 € à +1 017 € par an. Électricité à 11 c€/kWh et gaz 20 % moins cher : non chiffrés (voir les effets non chiffrables).",
+          "source": "S466",
+          "niveau_confiance": "paramètres publiés",
+          "niveau_confiance_detail": "Paramètres publiés par le candidat appliqués aux barèmes 2026 ; au-dessus de 1 600 € net, baisse dégressive des cotisations non publiée."
+        },
+        {
+          "cas_type": "C2",
+          "min": 122,
+          "max": 131,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC : aucun effet, les deux salaires dépassent 1 600 € net. Quotient familial et allocations familiales « au niveau de 2012 » : aucun effet à ce revenu (l'avantage du quotient familial reste sous le plafond actuel ; les allocations sont déjà au montant plein). TVA supprimée sur l'accise des carburants (plan du 16/11/2026, S466) : 20 % de l'accise du gazole (0,6075 €/L, S194) x 1 004 litres par an pour un ménage moyen (SDES 2024, S157) = 122 €, ou 13 centimes par litre, chiffre du candidat = 131 €, si la baisse est répercutée. Total : +122 € à +131 € par an. Électricité à 11 c€/kWh et gaz 20 % moins cher : non chiffrés (voir les effets non chiffrables).",
+          "source": "S466",
+          "niveau_confiance": "paramètres publiés",
+          "niveau_confiance_detail": "Paramètres publiés par le candidat appliqués aux barèmes 2026 ; au-dessus de 1 600 € net, baisse dégressive des cotisations non publiée."
+        },
+        {
+          "cas_type": "C3",
+          "min": 122,
+          "max": 131,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC : aucun effet à ce salaire. TVA supprimée sur l'accise des carburants (plan du 16/11/2026, S466) : 20 % de l'accise du gazole (0,6075 €/L, S194) x 1 004 litres par an pour un ménage moyen (SDES 2024, S157) = 122 €, ou 13 centimes par litre, chiffre du candidat = 131 €, si la baisse est répercutée. Total : +122 € à +131 € par an. Électricité à 11 c€/kWh et gaz 20 % moins cher : non chiffrés (voir les effets non chiffrables).",
+          "source": "S466",
+          "niveau_confiance": "paramètres publiés",
+          "niveau_confiance_detail": "Paramètres publiés par le candidat appliqués aux barèmes 2026 ; au-dessus de 1 600 € net, baisse dégressive des cotisations non publiée."
+        },
+        {
+          "cas_type": "C4",
+          "min": 122,
+          "max": 131,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Pensions réindexées sur l'inflation : aucun effet en euros constants. TVA supprimée sur l'accise des carburants (plan du 16/11/2026, S466) : 20 % de l'accise du gazole (0,6075 €/L, S194) x 1 004 litres par an pour un ménage moyen (SDES 2024, S157) = 122 €, ou 13 centimes par litre, chiffre du candidat = 131 €, si la baisse est répercutée. Total : +122 € à +131 € par an. Électricité à 11 c€/kWh et gaz 20 % moins cher : non chiffrés (voir les effets non chiffrables).",
+          "source": "S466",
+          "niveau_confiance": "paramètres publiés",
+          "niveau_confiance_detail": "Paramètres publiés par le candidat appliqués aux barèmes 2026 ; au-dessus de 1 600 € net, baisse dégressive des cotisations non publiée."
+        },
+        {
+          "cas_type": "C5",
+          "min": 122,
+          "max": 131,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Aucune mesure sur les cotisations des indépendants. TVA supprimée sur l'accise des carburants (plan du 16/11/2026, S466) : 20 % de l'accise du gazole (0,6075 €/L, S194) x 1 004 litres par an pour un ménage moyen (SDES 2024, S157) = 122 €, ou 13 centimes par litre, chiffre du candidat = 131 €, si la baisse est répercutée. Total : +122 € à +131 € par an. Électricité à 11 c€/kWh et gaz 20 % moins cher : non chiffrés (voir les effets non chiffrables).",
+          "source": "S466",
+          "niveau_confiance": "paramètres publiés",
+          "niveau_confiance_detail": "Paramètres publiés par le candidat appliqués aux barèmes 2026 ; au-dessus de 1 600 € net, baisse dégressive des cotisations non publiée."
+        },
+        {
+          "cas_type": "C6",
+          "min": null,
+          "max": null,
+          "hypotheses": "Droits de succession supprimés sur la résidence principale : non chiffrables pour ce profil, la part de la résidence principale dans le patrimoine n'est pas précisée ; abattement en ligne directe « réévalué » sans montant ; donations aux plafonds doublés : profil sans donation.",
+          "source": "S466",
+          "niveau_confiance": null,
+          "niveau_confiance_detail": null
+        }
+      ],
+      "impact_deciles": [
+        {
+          "decile": 1,
+          "effet_pct_niveau_de_vie": null,
+          "source": null
+        },
+        {
+          "decile": 2,
+          "effet_pct_niveau_de_vie": null,
+          "source": null
+        },
+        {
+          "decile": 3,
+          "effet_pct_niveau_de_vie": null,
+          "source": null
+        },
+        {
+          "decile": 4,
+          "effet_pct_niveau_de_vie": null,
+          "source": null
+        },
+        {
+          "decile": 5,
+          "effet_pct_niveau_de_vie": null,
+          "source": null
+        },
+        {
+          "decile": 6,
+          "effet_pct_niveau_de_vie": null,
+          "source": null
+        },
+        {
+          "decile": 7,
+          "effet_pct_niveau_de_vie": null,
+          "source": null
+        },
+        {
+          "decile": 8,
+          "effet_pct_niveau_de_vie": null,
+          "source": null
+        },
+        {
+          "decile": 9,
+          "effet_pct_niveau_de_vie": null,
+          "source": null
+        },
+        {
+          "decile": 10,
+          "effet_pct_niveau_de_vie": null,
+          "source": null
+        }
+      ],
+      "parametres_menages": [
+        {
+          "mesure": "SMIC net, par une baisse dégressive des cotisations salariales",
+          "parametre": "smic_net_mensuel",
+          "valeur_proposee": 1600,
+          "valeur_actuelle": 1501.94,
+          "unite": "€ net par mois",
+          "assiette": "salaires",
+          "seuil": null,
+          "date_effet": null,
+          "statut": "publié",
+          "source": "S466",
+          "note": "Brut inchangé : le net d'un salarié sous 1 600 € y est porté par la baisse des cotisations ; au-dessus, barème dégressif non publié (0). Plan, mesure 12."
+        },
+        {
+          "mesure": "TVA sur l'accise des carburants",
+          "parametre": "tva_sur_accise_carburants",
+          "valeur_proposee": 0,
+          "valeur_actuelle": 20,
+          "unite": "%",
+          "assiette": "accise des carburants",
+          "seuil": null,
+          "date_effet": null,
+          "statut": "publié",
+          "source": "S466",
+          "note": "Deux lectures : 20 % de l'accise du carburant du foyer par litre (calcul de l'auteur) ; 0,13 € par litre (« 13 centimes », chiffre du candidat). Juridiquement fragile au budget."
+        },
+        {
+          "mesure": "Plafond du quotient familial par demi-part",
+          "parametre": "plafond_qf_demi_part",
+          "valeur_proposee": {
+            "min": 2336,
+            "max": 3000
+          },
+          "valeur_actuelle": 1807,
+          "unite": "€ par demi-part",
+          "assiette": null,
+          "seuil": null,
+          "date_effet": null,
+          "statut": "deux versions du candidat",
+          "source": "S466",
+          "note": "« Au niveau de 2012 » (plan) : 2 336 €, plafond appliqué aux revenus de 2010 et 2011 (BOFiP, S491) ; « 3 000 € par demi-part » (page « Famille », S471)."
+        },
+        {
+          "mesure": "Allocations familiales universelles",
+          "parametre": "modulation_allocations_familiales",
+          "valeur_proposee": 0,
+          "valeur_actuelle": null,
+          "unite": null,
+          "assiette": null,
+          "seuil": null,
+          "date_effet": null,
+          "statut": "publié",
+          "source": "S471",
+          "note": "Universalité rétablie : montant plein quels que soient les revenus ; montants inchangés."
+        }
+      ],
+      "mesures_menages_non_chiffrables": [
+        "Électricité à 11 c€/kWh et gaz 20 % moins cher, par un monopole public : le gain dépend du contrat et de la consommation, que le simulateur ne connaît pas ; le coût de la mesure n'est compté nulle part, EDF étant hors des administrations publiques",
+        "SMIC : au-dessus de 1 600 € net, baisse dégressive des cotisations dont le barème n'est pas publié",
+        "TVA à 0 % sur 50 produits de première nécessité (liste non publiée)",
+        "Droits de succession supprimés sur la résidence principale et abattement en ligne directe réévalué (part de la résidence principale non précisée dans le profil ; abattement sans montant)",
+        "Donations : plafonds d'exonération doublés, durées divisées par deux (profils sans donation)",
+        "Heures supplémentaires défiscalisées jusqu'à 300 heures par an (les profils travaillent 35 heures par semaine)",
+        "Droits de mutation supprimés pour les primo-accédants (profils sans achat)",
+        "Capital de 10 000 € pour chaque nouveau-né, bloqué jusqu'à la retraite (aucun revenu disponible)",
+        "AAH revalorisée de 100 € (profils sans AAH) ; PAJE au niveau de 2012 (prestation hors du simulateur)",
+        "Pensions et traitements réindexés sur l'inflation (calcul en euros constants : aucun effet, comme chez les autres candidats)"
+      ],
+      "grille": {
+        "liste_a_part": false,
+        "ca_tient": {
+          "lettre": "D",
+          "lettre_avec_fragiles": "D",
+          "solde_2032_md": -96.1,
+          "solde_2032_points": -3.18,
+          "solde_avec_fragiles_md": -77.4,
+          "solde_avec_fragiles_points": -2.56,
+          "part_du_chemin": null,
+          "mesures_fragiles": [
+            {
+              "mesure": "Aides sociales non contributives conditionnées à cinq ans de résidence pour les étrangers, fraudes aux mineurs isolés (avec l'AME : 5 Md€)",
+              "montant_md": 2.7
+            },
+            {
+              "mesure": "Sortie de l'Union européenne : fin de la contribution nette",
+              "montant_md": 10.0
+            },
+            {
+              "mesure": "Échelon régional, conseillers régionaux, intercommunalités « inutiles » et CESE supprimés (10 Md€ pour le tout)",
+              "montant_md": 0
+            },
+            {
+              "mesure": "Arrêt des subventions aux éoliennes et aux panneaux solaires (décret de la PPE3 annulé)",
+              "montant_md": 10.0
+            },
+            {
+              "mesure": "TVA supprimée sur l'accise des carburants (13 centimes par litre)",
+              "montant_md": -4.0
+            }
+          ],
+          "variantes_qui_changent_la_lettre": [
+            {
+              "variante": "floues et totaux non détaillés crédités",
+              "solde_md": -26.1,
+              "lettre": "D",
+              "solde_avec_fragiles_md": 2.6,
+              "lettre_avec_fragiles": "C"
+            }
+          ],
+          "annonce": {
+            "solde_md": 104.0,
+            "solde_points": 3.44,
+            "annonces_chiffrees": 70,
+            "mention": null,
+            "ecart_md": 200.1,
+            "postes": [
+              {
+                "poste": "économies et recettes non détaillées ou non créditées",
+                "montant_md": 130.0
+              },
+              {
+                "poste": "mesures juridiquement fragiles",
+                "montant_md": 36.0
+              },
+              {
+                "poste": "chiffres corrigés par un repère",
+                "montant_md": 21.04
+              },
+              {
+                "poste": "mesures que le candidat ne chiffre pas",
+                "montant_md": 5.95
+              },
+              {
+                "poste": "autres lectures de l'auteur",
+                "montant_md": 7.1
+              }
+            ],
+            "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
+            "annonce_globale": null,
+            "bilan_candidat": {
+              "montant_md": 50.0,
+              "texte": "« 140 milliards de ressources supplémentaires, nous permettent de financer 90 milliards d'euros de baisse d'impôt et de dépenses nouvelles et ainsi de réduire le déficit budgétaire de 50 milliards d'euros sans compter l'effet de la croissance »",
+              "source": "S466",
+              "ecart_md": 54.0,
+              "pourquoi": "il chiffre hors de ses totaux la fin des aides à l'Ukraine (7) et, dans des pages, des mesures absentes du plan (audiovisuel, prime à la conversion, MaPrimeRénov', nucléaire), que nous ajoutons ; sa trajectoire ajoute 50 Md€ de croissance"
+            }
+          },
+          "solde_strict_md": -96.1,
+          "credite_au_seul_chiffre_md": 0.0
+        },
+        "il_dit_vrai": {
+          "lettre": "D",
+          "rien_a_verifier": false,
+          "lignes_confrontees": 7,
+          "mention": null,
+          "montant_confronte_md": 32.5,
+          "ecarts_md": 21.773,
+          "taux": 0.66994,
+          "calcul": "21,773 ÷ 32,5 = 67,0 %"
+        },
+        "transparence": {
+          "oui": 6,
+          "sur": 7,
+          "criteres": [
+            {
+              "critere": "Plan chiffré publié en ligne",
+              "oui": true,
+              "justification": "Plan de financement du 16/11/2026, sur le site de Debout la France (lien « Je télécharge ! » de la page « Économie et travail ») : il porte presque toutes les lignes chiffrées."
+            },
+            {
+              "critere": "Total en euros",
+              "oui": true,
+              "justification": "« Ces 100 milliards d'euros d'économies et ces 40 milliards d'euros de recettes nouvelles, soit 140 milliards de ressources supplémentaires, nous permettent de financer 90 milliards d'euros de baisse d'impôt et de dépenses nouvelles » (p. 10)."
+            },
+            {
+              "critere": "Total détaillé à plus de moitié",
+              "oui": true,
+              "justification": "Tableaux ligne par ligne pour les économies, les recettes et les dépenses (p. 9 à 16)."
+            },
+            {
+              "critere": "Horizon précisé",
+              "oui": true,
+              "justification": "Tableaux de 2027-28 à 2031-32 ; trajectoire de 2026 à 2032 (p. 18)."
+            },
+            {
+              "critere": "Hypothèse de croissance publiée",
+              "oui": true,
+              "justification": "0,8 % en 2027, 1,0 % en 2028, 1,5 % en 2029, puis 2,0 % de 2030 à 2032 (p. 18) ; aucune hypothèse d'inflation."
+            },
+            {
+              "critere": "Sources ou méthode indiquées",
+              "oui": false,
+              "justification": "Deux règles de calcul seulement (un point de croissance vaut 10 Md€ ; 400 000 cotisants de plus par an) ; aucune source pour les montants des mesures ; renvoi à deux livres du candidat. Même seuil que pour Marine Le Pen et Gabriel Attal : non."
+            },
+            {
+              "critere": "Cible chiffrée de solde ou de déficit",
+              "oui": true,
+              "justification": "Déficit public de 2,0 % du PIB en 2032 (tableau, p. 18) ; « 3 % dès 2030 » (titre, p. 20)."
+            }
+          ]
+        },
+        "remarques": [
+          "Plan de financement du 16/11/2026 (20 p.), lu en entier et relevé deux fois, la seconde sans voir la première ; les montants des tableaux concordent. Les colonnes « 2027-28 » à « 2031-32 » ne sont pas définies : la dernière est lue comme 2032.",
+          "Incohérences internes du plan : total du bloc « services publics » différent de la somme de ses lignes (de 0,1 à 0,4 Md€ selon l'année, juste en 2031-32) ; tableau p. 18, déficit de 2031 et dette de 2029 décalés d'1 Md€ ; graphiques qui ne concordent pas avec les tableaux (p. 20 : dette plus basse et déficit plus élevé que dans le tableau de la p. 18 ; p. 19 : ressources de la première année plus basses que dans le tableau de la même page) ; PIB en euros qui croît exactement comme la croissance en volume, sans inflation.",
+          "Pages du projet qui disent autre chose que le plan : contribution nette à l'UE de 10 ou 10,7 Md€ (15 au plan) ; défense à 2,5 % du PIB (2,3 %) ; 10 000 policiers et gendarmes et 10 000 agents aux frontières (le plan : 30 000 membres des forces de l'ordre et 10 000 personnels administratifs) ; congé parental à 75 % du SMIC pendant trois ans ; justice de 10,1 à 15 Md€ (+6 au plan). Règle appliquée : le chiffre le moins favorable au solde, ou la version la plus récente quand elle est datée (méthode, § 2).",
+          "Mesures précises non chiffrées (0) : âge de départ maintenu à 62 ans et 9 mois (chiffrage d'un tiers non trouvé), prix de l'électricité et du gaz, commande publique réservée, Livret A, grand emprunt national, autoroutes et péages, logement, billets vers l'outre-mer."
+        ],
+        "documents_lus": [
+          "S466",
+          "S467",
+          "S468",
+          "S469",
+          "S470",
+          "S471",
+          "S472",
+          "S474",
+          "S475",
+          "S476",
+          "S477",
+          "S479",
+          "S481",
+          "S482",
+          "S483",
+          "S484"
+        ]
+      },
+      "lignes_verifiees": [
+        {
+          "id": "NDA-E1",
+          "mesure": "Lutte contre les fraudes à la sécurité sociale (cartes Vitale, faux documents, RSA, retraites versées à l'étranger)",
+          "nature": "économie",
+          "chiffre_candidat_md": 20.0,
+          "categorie": "non vérifiable",
+          "verdict": "non vérifiable",
+          "repere": "Le plan ne cite pas les « travaux d'estimation » dont il dit retenir le bas. Ce que la mesure rapporterait dépend de contrôles dont ni le nombre ni le rendement ne sont publiés.",
+          "origine_comparaison": "aucun chiffre de comparaison",
+          "annee_comparaison": null,
+          "traitement_solde_2032": "Rien n'est compté : la lutte contre la fraude n'a pas d'instrument chiffrable ; le plan dit son estimation « plutôt basse » sans citer les travaux sur lesquels elle repose. Autre hypothèse, la plus favorable au candidat : le montant annoncé.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": false,
+          "repere_min_md": null,
+          "repere_max_md": null
+        },
+        {
+          "id": "NDA-E2",
+          "mesure": "Aides sociales non contributives conditionnées à cinq ans de résidence pour les étrangers, fraudes aux mineurs isolés (avec l'AME : 5 Md€)",
+          "nature": "économie",
+          "chiffre_candidat_md": 5.0,
+          "categorie": "surestimé",
+          "verdict": "surestimé (écart de 0,73 à 2,19 Md€) ; juridiquement fragile",
+          "repere": "Somme des repères des deux mesures chiffrables : AME supprimée, 1,21 à 1,57 Md€ (Sénat, PLF 2027) ; cinq ans de résidence avant les prestations non contributives, 1,6 à 2,7 Md€ (Institut Montaigne, 2022, même repère que pour Bruno Retailleau et David Lisnard) ; soit 2,81 à 4,27 Md€. Fraudes aux mineurs isolés : aucun repère.",
+          "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne) ; donnée officielle (Sénat)",
+          "annee_comparaison": "2022 et 2026",
+          "traitement_solde_2032": "La condition de cinq ans avant les prestations non contributives est juridiquement fragile pour tous les candidats (méthode, § 1) : la ligne est hors du solde principal. Le plan annonce 5 Md€ pour trois mesures : cette condition, la suppression de l'AME et la lutte contre les fraudes aux mineurs isolés. Le texte de la mesure dit « 5 ans de résidence », le tableau « 5 ans de travail légal », une page du 04/12/2026 « supprimer » ces aides pour les étrangers : nous retenons la résidence, version de la mesure n° 24 du plan, la moins favorable au solde. Les 5 Md€ sont confrontés à la somme des deux repères chiffrables, AME (1,21 à 1,57 Md€) et cinq ans de résidence (Institut Montaigne, 2022, même repère que pour Bruno Retailleau et David Lisnard : 1,6 à 2,7 Md€), soit 2,81 à 4,27 Md€ : écart de 0,73 à 2,19 Md€. Les fraudes aux mineurs isolés n'ont pas d'instrument chiffrable. Avec les mesures fragiles, nous comptons 2,7 Md€ (autre hypothèse : 1,6 Md€), l'AME étant comptée à part.",
+          "fragile": true,
+          "compte_pour_il_dit_vrai": true,
+          "ecart_min_md": 0.73,
+          "ecart_max_md": 2.19,
+          "repere_min_md": 2.81,
+          "repere_max_md": 4.27
+        },
+        {
+          "id": "NDA-E3",
+          "mesure": "Sortie de l'Union européenne : fin de la contribution nette",
+          "nature": "économie",
+          "chiffre_candidat_md": 15.0,
+          "categorie": "à risque",
+          "verdict": "juridiquement fragile",
+          "repere": "Solde net de la France : -9,5 Md€ en 2025, -7,9 Md€ en 2024 (méthode comptable) ; dépenses de l'Union en France : 16,4 Md€ en 2025, dont 9,5 Md€ de PAC ; prélèvement sur recettes : 28,1 Md€ en 2026, 30,9 Md€ prévus en 2027 (Sénat, note de présentation du PLF 2027, S489). Années antérieures au niveau de 2032 : ligne non confrontée.",
+          "origine_comparaison": "aucun repère de la même année ; donnée officielle (Sénat, PLF 2027)",
+          "annee_comparaison": "2026",
+          "traitement_solde_2032": "La mesure est juridiquement fragile : elle est hors du solde principal, et comptée avec les mesures fragiles. La Constitution dispose que « la République participe à l'Union européenne » (art. 88-1) : en sortir demande de la réviser, puis de négocier le retrait (article 50 du traité sur l'Union européenne : deux ans, prolongeables à l'unanimité). Le candidat donne trois chiffres pour la même contribution nette : 15 Md€ (plan du 16/11/2026), 10 Md€ (page du 25/11/2026), 10,7 Md€ (page du 04/12/2026). Nous comptons 10 Md€, le moins favorable au solde (méthode, § 2). Chiffres officiels, non confrontés : solde net de la France de -9,5 Md€ en 2025 et de -7,9 Md€ en 2024 (Sénat, PLF 2027). La contribution de la France doit augmenter (28,1 Md€ en 2026, 30,9 Md€ prévus en 2027) ; les soldes connus datent d'avant cette hausse : les comparer au niveau de 2032 désavantagerait le candidat, et la ligne n'est pas confrontée. Les engagements pris pendant l'appartenance (paiements restant dus) ne sont pas chiffrés. Deux pages du projet subordonnent la sortie à un référendum (pages du 25/11/2026 et du 09/06/2026) ; le plan n'en parle pas. La page du 09/06/2026 prévoit aussi d'arrêter la contribution pendant les négociations : ce serait contraire aux traités tant que la France est membre.",
+          "fragile": true,
+          "compte_pour_il_dit_vrai": false,
+          "repere_min_md": null,
+          "repere_max_md": null
+        },
+        {
+          "id": "NDA-E4",
+          "mesure": "Agences de l'État supprimées progressivement, missions reprises par les ministères (ADEME, ARS, ANAH, AFITF, INERIS, VNF…)",
+          "nature": "économie",
+          "chiffre_candidat_md": 20.0,
+          "categorie": "surestimé",
+          "verdict": "surestimé (écart de 17 à 18 Md€)",
+          "repere": "Gouvernement : 2 à 3 Md€ pour des suppressions ou fusions d'agences (ministre des Comptes publics, juillet 2025, d'après Public Sénat). Les 80 Md€ cités par le plan sont des budgets d'intervention, que les ministères reprendraient. Écart : de 17 à 18 Md€ (20 - 3 ; 20 - 2).",
+          "origine_comparaison": "chiffrage d'un promoteur (gouvernement)",
+          "annee_comparaison": "2025",
+          "traitement_solde_2032": "Le plan annonce 20 Md€ « au bout de 3 ans », en rapportant l'objectif aux « 80 milliards d'euros par an » que coûteraient ces agences. Leurs missions étant reprises par les ministères, seules les structures disparaissent (lecture de l'auteur) : même repère que pour Bruno Retailleau, le chiffre du gouvernement pour des suppressions ou fusions d'agences, 2 à 3 Md€. Nous comptons 3 Md€, avec le plus petit écart de nos fourchettes (17 Md€) : notre incertitude profite au candidat. Autre hypothèse : 2 Md€ (écart de 18 Md€). La liste du plan est ouverte (« … »).",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": true,
+          "ecart_min_md": 17.0,
+          "ecart_max_md": 18.0,
+          "repere_min_md": 0.54,
+          "repere_max_md": 3.0
+        },
+        {
+          "id": "NDA-E5",
+          "mesure": "Échelon régional, conseillers régionaux, intercommunalités « inutiles » et CESE supprimés (10 Md€ pour le tout)",
+          "nature": "économie",
+          "chiffre_candidat_md": 10.0,
+          "categorie": "non vérifiable",
+          "verdict": "non vérifiable ; juridiquement fragile",
+          "repere": "Total non détaillé entre trois mesures, dont une non définie. Régions : article 72 de la Constitution ; CESE : articles 69 à 71.",
+          "origine_comparaison": "aucun chiffre de comparaison",
+          "annee_comparaison": null,
+          "traitement_solde_2032": "Rien n'est compté : 10 Md€ sont annoncés pour trois mesures à la fois, sans détail (méthode, § 2 : un total sans les mesures qui le composent n'est pas crédité). L'une est floue : les intercommunalités « inutiles » ne sont pas désignées. Les deux autres sont juridiquement fragiles : la Constitution nomme les régions parmi les collectivités territoriales (art. 72) et institue le CESE (art. 69 à 71). Les compétences des régions passant aux départements et à l'État, seule l'économie de structure compterait. Choix de l'auteur du 10/12/2026. Le solde en créditant ce total est donné à part.",
+          "fragile": true,
+          "compte_pour_il_dit_vrai": false,
+          "repere_min_md": null,
+          "repere_max_md": null
+        },
+        {
+          "id": "NDA-E6",
+          "mesure": "Subventions aux associations « clientélistes et immigrationnistes » supprimées",
+          "nature": "économie",
+          "chiffre_candidat_md": 10.0,
+          "categorie": "non vérifiable",
+          "verdict": "non vérifiable",
+          "repere": "Critère non défini : périmètre non vérifiable. Le plan rapporte les 10 Md€ aux 23 Md€ de subventions publiques aux associations, sans liste.",
+          "origine_comparaison": "aucun chiffre de comparaison",
+          "annee_comparaison": null,
+          "traitement_solde_2032": "Rien n'est compté : les associations visées (« clientélistes et immigrationnistes ») ne sont pas définies. Autre hypothèse, la plus favorable au candidat : le montant annoncé.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": false,
+          "repere_min_md": null,
+          "repere_max_md": null
+        },
+        {
+          "id": "NDA-E7",
+          "mesure": "Arrêt des subventions aux éoliennes et aux panneaux solaires (décret de la PPE3 annulé)",
+          "nature": "économie",
+          "chiffre_candidat_md": 10.0,
+          "categorie": "à risque",
+          "verdict": "juridiquement fragile",
+          "repere": "Soutien public aux renouvelables : 10,67 Md€ à la charge de l'État en 2027 (CRE) ; les seuls contrats signés fin 2024 coûtent 8,3 Md€ en 2027, puis ce coût baisse fortement jusqu'en 2033 (Cour des comptes, mars 2026, p. 64, S441) : le montant annoncé suppose la fin des contrats en cours. Conseil constitutionnel, 28 décembre 2020 (S440) : la loi ne peut porter atteinte aux contrats légalement conclus sans motif d'intérêt général suffisant.",
+          "origine_comparaison": "aucun repère de la même mesure ; ordre de grandeur : donnée officielle (CRE) et Cour des comptes",
+          "annee_comparaison": "2026",
+          "traitement_solde_2032": "La mesure est juridiquement fragile : elle est hors du solde principal, et comptée au montant annoncé avec les mesures fragiles. Mettre fin au soutien des contrats en cours toucherait des contrats légalement conclus : la loi ne peut y porter atteinte sans motif d'intérêt général suffisant (Conseil constitutionnel, 28 décembre 2020). Le plan ne dit pas s'il vise les contrats en cours ; la part qui viendrait des seuls nouveaux contrats n'est pas trouvée, et la ligne entière est classée fragile, comme celle d'Éric Zemmour (lecture de l'auteur). Une page plus ancienne du projet (29/10/2025) parlait de redéployer 4 Md€ ; le plan, plus récent, compte 10 Md€ d'économies sans redéploiement. Avec les mesures fragiles, nous comptons 10 Md€, le chiffre du plan.",
+          "fragile": true,
+          "compte_pour_il_dit_vrai": false,
+          "repere_min_md": null,
+          "repere_max_md": null
+        },
+        {
+          "id": "NDA-E8",
+          "mesure": "Économies d'intérêts par des emprunts à 0 % auprès de la Banque de France",
+          "nature": "économie",
+          "chiffre_candidat_md": 10.0,
+          "categorie": "non vérifiable",
+          "verdict": "non vérifiable",
+          "repere": "Mécanisme de financement, sans montant d'emprunt ni taux de référence publiés.",
+          "origine_comparaison": "aucun chiffre de comparaison",
+          "annee_comparaison": null,
+          "traitement_solde_2032": "Rien n'est compté : une économie d'intérêts tient à un effet sur les taux, que la grille ne compte pas (méthode, § 2 : calcul statique). Le plan la fait reposer sur un financement direct de l'État par la Banque de France, « redevenue autonome », et sur une « nouvelle monnaie ». Autre hypothèse, la plus favorable au candidat : le montant annoncé.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": false,
+          "repere_min_md": null,
+          "repere_max_md": null
+        },
+        {
+          "id": "NDA-E9",
+          "mesure": "Fin des aides à l'Ukraine (aides de la France et quote-part des aides de l'UE)",
+          "nature": "économie",
+          "chiffre_candidat_md": 7.0,
+          "categorie": "non vérifiable",
+          "verdict": "non vérifiable",
+          "repere": "Part nationale non trouvée dans une source primaire ; quote-part européenne comprise dans la sortie de l'UE.",
+          "origine_comparaison": "aucun chiffre de comparaison",
+          "annee_comparaison": null,
+          "traitement_solde_2032": "Rien n'est compté. Le candidat annonce 7 Md€ par an, hors des tableaux et des totaux de son plan, « en comptant les aides de la France et la quote-part des aides de l'UE dues par la France ». La quote-part européenne est déjà comprise dans la contribution nette que la sortie de l'UE supprimerait : la compter ici la compterait deux fois (méthode, § 2). La part nationale n'est séparée dans aucune source lue : non trouvée. Choix de l'auteur du 10/12/2026.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": false,
+          "repere_min_md": null,
+          "repere_max_md": null
+        },
+        {
+          "id": "NDA-AV",
+          "mesure": "Audiovisuel public : budget divisé par deux (2 chaînes de télévision, 2 de radio)",
+          "nature": "économie",
+          "chiffre_candidat_md": 2.0,
+          "categorie": "surestimé",
+          "verdict": "surestimé (écart de 0,09 Md€)",
+          "repere": "Dotation publique de l'audiovisuel public au PLF 2027 : 3,82 Md€ ; la moitié : 1,91 Md€ (calcul de l'auteur). Écart : 2 - 1,91 = 0,09 Md€.",
+          "origine_comparaison": "calcul de l'auteur à partir d'une donnée officielle (PLF 2027)",
+          "annee_comparaison": "2026",
+          "traitement_solde_2032": "Une page du 04/12/2026 annonce une « division par 2 » du budget de l'audiovisuel public, « de 4 milliards à 2 milliards », mesure absente du plan. Dotation publique au PLF 2027, d'après la presse spécialisée : 3,82 Md€ ; sa moitié, 1,91 Md€ (calcul de l'auteur). Nous comptons 1,91 Md€ : l'économie annoncée est surestimée de 0,09 Md€. La même page prend 0,5 Md€ sur ce budget pour le patrimoine : ce coût est compté sur la ligne du patrimoine.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": true,
+          "ecart_min_md": 0.09,
+          "ecart_max_md": 0.09,
+          "repere_min_md": 1.91,
+          "repere_max_md": 1.91
+        },
+        {
+          "id": "NDA-R1",
+          "mesure": "Escroqueries à la TVA éradiquées (pôle de Bercy renforcé)",
+          "nature": "recette",
+          "chiffre_candidat_md": 10.0,
+          "categorie": "non vérifiable",
+          "verdict": "non vérifiable",
+          "repere": "Le plan rapporte son objectif aux « 40 à 60 milliards qui échappent au fisc chaque année », sans source. Ce que rapporteraient des moyens nouveaux n'est pas publié.",
+          "origine_comparaison": "aucun chiffre de comparaison",
+          "annee_comparaison": null,
+          "traitement_solde_2032": "Rien n'est compté : renforcer un service de Bercy n'est pas un instrument chiffrable. Autre hypothèse, la plus favorable au candidat : le montant annoncé.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": false,
+          "repere_min_md": null,
+          "repere_max_md": null
+        },
+        {
+          "id": "NDA-R2",
+          "mesure": "Grande fraude fiscale (pôle de Bercy renforcé)",
+          "nature": "recette",
+          "chiffre_candidat_md": 10.0,
+          "categorie": "non vérifiable",
+          "verdict": "non vérifiable",
+          "repere": "Aucun instrument ni paramètre publié.",
+          "origine_comparaison": "aucun chiffre de comparaison",
+          "annee_comparaison": null,
+          "traitement_solde_2032": "Rien n'est compté : renforcer un service de Bercy n'est pas un instrument chiffrable. Autre hypothèse, la plus favorable au candidat : le montant annoncé.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": false,
+          "repere_min_md": null,
+          "repere_max_md": null
+        },
+        {
+          "id": "NDA-R3",
+          "mesure": "Bénéfice consolidé des multinationales imposé au prorata du chiffre d'affaires réalisé en France",
+          "nature": "recette",
+          "chiffre_candidat_md": 10.0,
+          "categorie": "non vérifiable",
+          "verdict": "non vérifiable",
+          "repere": "Ni taux ni assiette publiés ; le plan cite un « Accord OCDE » sans dire lequel.",
+          "origine_comparaison": "aucun chiffre de comparaison",
+          "annee_comparaison": null,
+          "traitement_solde_2032": "Rien n'est compté : ni le taux ni l'assiette ne sont publiés. Même traitement que pour Jean-Luc Mélenchon et Marine Le Pen. Autre hypothèse, la plus favorable au candidat : le montant annoncé.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": false,
+          "repere_min_md": null,
+          "repere_max_md": null
+        },
+        {
+          "id": "NDA-R4",
+          "mesure": "Taxe anti-dumping sur les produits qui ne respectent pas les normes sociales et fiscales",
+          "nature": "recette",
+          "chiffre_candidat_md": 5.0,
+          "categorie": "non vérifiable",
+          "verdict": "non vérifiable",
+          "repere": "Ni taux ni liste de produits publiés.",
+          "origine_comparaison": "aucun chiffre de comparaison",
+          "annee_comparaison": null,
+          "traitement_solde_2032": "Rien n'est compté : ni le taux ni les produits visés ne sont publiés. Autre hypothèse, la plus favorable au candidat : le montant annoncé.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": false,
+          "repere_min_md": null,
+          "repere_max_md": null
+        },
+        {
+          "id": "NDA-R5",
+          "mesure": "Taxe sur l'exploitation des données personnelles",
+          "nature": "recette",
+          "chiffre_candidat_md": 5.0,
+          "categorie": "non vérifiable",
+          "verdict": "non vérifiable",
+          "repere": "Ni taux ni assiette publiés.",
+          "origine_comparaison": "aucun chiffre de comparaison",
+          "annee_comparaison": null,
+          "traitement_solde_2032": "Rien n'est compté : ni le taux ni l'assiette ne sont publiés. Autre hypothèse, la plus favorable au candidat : le montant annoncé.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": false,
+          "repere_min_md": null,
+          "repere_max_md": null
+        },
+        {
+          "id": "NDA-D13",
+          "mesure": "TVA supprimée sur l'accise des carburants (13 centimes par litre)",
+          "nature": "coût",
+          "chiffre_candidat_md": 4.0,
+          "categorie": "à risque",
+          "verdict": "juridiquement fragile",
+          "repere": "Directive 2006/112, art. 78 : les taxes font partie de la base de la TVA.",
+          "origine_comparaison": "aucun chiffre de comparaison",
+          "annee_comparaison": null,
+          "traitement_solde_2032": "Le plan chiffre la suppression de la TVA sur l'accise à 4 Md€ (« 13 centimes » par litre). La mesure est juridiquement fragile : elle est hors du solde principal ; avec les mesures fragiles, nous comptons 4 Md€, le coût annoncé. Tant que la France est dans l'Union, les taxes sur un produit entrent dans la base de la TVA (directive 2006/112, art. 78), comme pour la TVA réduite sur les énergies de Marine Le Pen. La sortie de l'UE qui lèverait l'obstacle est elle-même fragile. Sortir un coût du solde principal améliore ce solde : la fragilité n'est pas ici une sévérité envers le candidat. Le reste de la baisse de 40 centimes annoncée (certificats d'économies d'énergie, marges des raffineurs) ne passe pas par le budget.",
+          "fragile": true,
+          "compte_pour_il_dit_vrai": false,
+          "repere_min_md": null,
+          "repere_max_md": null
+        },
+        {
+          "id": "NDA-D20",
+          "mesure": "Service civique obligatoire de trois mois, avec un passage du permis de conduire",
+          "nature": "coût",
+          "chiffre_candidat_md": 0.5,
+          "categorie": "sous-estimé",
+          "verdict": "sous-estimé (écart de 3 à 4,5 Md€)",
+          "repere": "Coût de fonctionnement annuel du service national universel généralisé à une classe d'âge : 3,5 à 5 Md€ (Cour des comptes, septembre 2024), même repère pour tous les services obligatoires. Écart : de 3 à 4,5 Md€.",
+          "origine_comparaison": "donnée officielle (Cour des comptes)",
+          "annee_comparaison": "2024",
+          "traitement_solde_2032": "Le plan annonce 0,5 Md€. Même repère que pour le service national ou civique obligatoire d'Édouard Philippe, de Raphaël Glucksmann et de Gabriel Attal : le coût de fonctionnement annuel du service national universel généralisé à une classe d'âge, 3,5 à 5 Md€ (Cour des comptes, septembre 2024). Nous comptons 3,5 Md€, avec le plus petit écart de nos fourchettes (3 Md€) : notre incertitude profite au candidat. Autre hypothèse : 5 Md€. Le passage du permis de conduire, compris dans la mesure, n'est pas couvert par ce repère : non chiffré.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": true,
+          "ecart_min_md": 3.0,
+          "ecart_max_md": 4.5,
+          "repere_min_md": 3.5,
+          "repere_max_md": 5.0
+        },
+        {
+          "id": "NDA-D25",
+          "mesure": "30 000 membres des forces de l'ordre et 10 000 personnels administratifs recrutés",
+          "nature": "coût",
+          "chiffre_candidat_md": 2.2,
+          "categorie": "sous-estimé",
+          "verdict": "sous-estimé (écart de 9 %)",
+          "repere": "40 000 postes x 59 700 € par poste (calcul de l'auteur, méthode, § 2 : rémunération des salariés des administrations publiques en 2025, cotisations employeur comprises, divisée par leur emploi en équivalent temps plein, Insee, comptes nationaux ; même coût par poste pour tous les candidats) = 2,388 Md€.",
+          "origine_comparaison": "calcul de l'auteur à partir de données officielles (Insee)",
+          "annee_comparaison": "2025",
+          "traitement_solde_2032": "Le plan annonce un coût de 2,2 Md€ en 2032. Nous comptons 40 000 x 59 700 € par poste = 2,388 Md€ (même coût par poste public pour tous, méthode, § 2) : le coût annoncé est sous-estimé de 0,188 Md€. Des pages du 04/12/2026 parlent de 10 000 policiers et gendarmes et de 10 000 douaniers et policiers aux frontières : le nombre du plan, le moins favorable au solde, est retenu.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": true,
+          "ecart_min_md": 0.188,
+          "ecart_max_md": 0.188,
+          "repere_min_md": 2.388,
+          "repere_max_md": 2.388
+        },
+        {
+          "id": "NDA-D27",
+          "mesure": "40 000 places de prison créées pendant le quinquennat",
+          "nature": "coût",
+          "chiffre_candidat_md": 1.8,
+          "categorie": "sous-estimé",
+          "verdict": "sous-estimé (écart de 5 %)",
+          "repere": "40 000 places x 365 x 129,33 € (ministère de la Justice, coût moyen d'une journée de détention en 2024 ; même coût pour tous) = 1,888 Md€.",
+          "origine_comparaison": "calcul de l'auteur à partir d'une donnée officielle (ministère de la Justice)",
+          "annee_comparaison": "2024",
+          "traitement_solde_2032": "Le plan compte 1,8 Md€ en 2032, après 3,9 Md€ en 2029-2030 : lu comme le coût de fonctionnement, la construction étant faite. Nous comptons 40 000 x 365 x 129,33 € (ministère de la Justice, coût moyen d'une journée de détention en 2024, le même pour tous) = 1,888 Md€ : le coût annoncé est sous-estimé de 0,088 Md€. Ce coût comprend le personnel : les 20 000 surveillants d'une page du 04/12/2026 ne sont pas comptés une seconde fois. Le candidat ne dit pas si ces places s'ajoutent aux programmes déjà engagés : elles sont comptées en entier, comme chez les autres candidats.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": true,
+          "ecart_min_md": 0.088,
+          "ecart_max_md": 0.088,
+          "repere_min_md": 1.888,
+          "repere_max_md": 1.888
+        },
+        {
+          "id": "NDA-D44",
+          "mesure": "AAH revalorisée de 100 €",
+          "nature": "coût",
+          "chiffre_candidat_md": 1.0,
+          "categorie": "sous-estimé",
+          "verdict": "sous-estimé (écart de 68 %)",
+          "repere": "1 397 800 allocataires de l'AAH fin 2024 (DREES, Minima sociaux 2025) x 100 € x 12 = 1,677 Md€ (calcul de l'auteur).",
+          "origine_comparaison": "calcul de l'auteur à partir d'une donnée officielle (DREES)",
+          "annee_comparaison": "2024",
+          "traitement_solde_2032": "Le plan annonce 1 Md€ pour « revaloriser l'AAH de 100 euros », sans période ; l'AAH étant versée chaque mois, nous lisons 100 € par mois (lecture de l'auteur). Nous comptons 1 397 800 allocataires fin 2024 (DREES, Minima sociaux 2025) x 100 € x 12 = 1,677 Md€, la même base que pour Marine Tondelier : le coût annoncé est sous-estimé de 0,677 Md€. Les nouveaux entrants ne sont pas comptés. Une page du 08/10/2026, antérieure au plan, parlait d'environ 300 € pour le seul handicap lourd : le plan, plus récent, est retenu.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": true,
+          "ecart_min_md": 0.677,
+          "ecart_max_md": 0.677,
+          "repere_min_md": 1.677,
+          "repere_max_md": 1.677
+        }
+      ]
     }
   ],
   "sources": [
@@ -12830,6 +13643,195 @@
       "auteur": "Insee",
       "date": "2024-11-14",
       "url": "https://www.insee.fr/fr/statistiques/8282356"
+    },
+    {
+      "id": "S466",
+      "titre": "« Économie et finances : produire en France et récompenser le travail », programme et plan de financement économique de Nicolas Dupont-Aignan (20 p.)",
+      "auteur": "Debout la France",
+      "date": "2026-11-16",
+      "url": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf"
+    },
+    {
+      "id": "S467",
+      "titre": "Projet en ligne, page « Économie et travail » (30 mesures ; lien de téléchargement du plan)",
+      "auteur": "Debout la France",
+      "date": "2026-11-18",
+      "url": "https://www.debout-la-france.fr/projet/economie-travail/"
+    },
+    {
+      "id": "S468",
+      "titre": "Projet en ligne, page « Défense nationale »",
+      "auteur": "Debout la France",
+      "date": "2026-12-04",
+      "url": "https://www.debout-la-france.fr/projet/defense/"
+    },
+    {
+      "id": "S469",
+      "titre": "Projet en ligne, page « Sécurité »",
+      "auteur": "Debout la France",
+      "date": "2026-12-04",
+      "url": "https://www.debout-la-france.fr/projet/securite/"
+    },
+    {
+      "id": "S470",
+      "titre": "Projet en ligne, page « Immigration et assimilation »",
+      "auteur": "Debout la France",
+      "date": "2026-12-04",
+      "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/"
+    },
+    {
+      "id": "S471",
+      "titre": "Projet en ligne, page « Famille »",
+      "auteur": "Debout la France",
+      "date": "2026-12-04",
+      "url": "https://www.debout-la-france.fr/projet/famille/"
+    },
+    {
+      "id": "S472",
+      "titre": "Projet en ligne, page « Combat pour les femmes »",
+      "auteur": "Debout la France",
+      "date": "2026-12-04",
+      "url": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/"
+    },
+    {
+      "id": "S473",
+      "titre": "Projet en ligne, page « Éducation »",
+      "auteur": "Debout la France",
+      "date": "2026-10-12",
+      "url": "https://www.debout-la-france.fr/projet/instruction-publique/"
+    },
+    {
+      "id": "S474",
+      "titre": "Projet en ligne, page « Handicap »",
+      "auteur": "Debout la France",
+      "date": "2026-10-08",
+      "url": "https://www.debout-la-france.fr/projet/handicap/"
+    },
+    {
+      "id": "S475",
+      "titre": "Projet en ligne, page « Logement »",
+      "auteur": "Debout la France",
+      "date": "2026-12-03",
+      "url": "https://www.debout-la-france.fr/projet/logement/"
+    },
+    {
+      "id": "S476",
+      "titre": "Projet en ligne, page « Agriculture »",
+      "auteur": "Debout la France",
+      "date": "2026-12-04",
+      "url": "https://www.debout-la-france.fr/projet/agriculture/"
+    },
+    {
+      "id": "S477",
+      "titre": "Projet en ligne, page « Culture et patrimoine »",
+      "auteur": "Debout la France",
+      "date": "2026-12-04",
+      "url": "https://www.debout-la-france.fr/projet/culture-patrimoine/"
+    },
+    {
+      "id": "S478",
+      "titre": "Projet en ligne, page « Équilibre du territoire »",
+      "auteur": "Debout la France",
+      "date": "2026-12-04",
+      "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/"
+    },
+    {
+      "id": "S479",
+      "titre": "Projet en ligne, page « Environnement et énergie »",
+      "auteur": "Debout la France",
+      "date": "2025-10-29",
+      "url": "https://www.debout-la-france.fr/projet/environnement-energie/"
+    },
+    {
+      "id": "S480",
+      "titre": "Projet en ligne, page « Automobilistes et motards »",
+      "auteur": "Debout la France",
+      "date": "2026-10-15",
+      "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/"
+    },
+    {
+      "id": "S481",
+      "titre": "Projet en ligne, page « Affaires européennes »",
+      "auteur": "Debout la France",
+      "date": "2026-11-25",
+      "url": "https://www.debout-la-france.fr/projet/affaires-europeennes/"
+    },
+    {
+      "id": "S482",
+      "titre": "Projet en ligne, page « Justice »",
+      "auteur": "Debout la France",
+      "date": "2026-12-04",
+      "url": "https://www.debout-la-france.fr/projet/justice/"
+    },
+    {
+      "id": "S483",
+      "titre": "Projet en ligne, page « Français de l'étranger »",
+      "auteur": "Debout la France",
+      "date": "2026-12-04",
+      "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/"
+    },
+    {
+      "id": "S484",
+      "titre": "Projet en ligne, page « Refonder et moraliser notre démocratie »",
+      "auteur": "Debout la France",
+      "date": "2026-06-09",
+      "url": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/"
+    },
+    {
+      "id": "S485",
+      "titre": "Projet en ligne, page « Outre-mer »",
+      "auteur": "Debout la France",
+      "date": "2026-11-02",
+      "url": "https://www.debout-la-france.fr/projet/outre-mer/"
+    },
+    {
+      "id": "S486",
+      "titre": "Projet en ligne, page « Retraites » (antérieure à la déclaration de candidature : contexte)",
+      "auteur": "Debout la France",
+      "date": "2024-02-05",
+      "url": "https://www.debout-la-france.fr/projet/retraites/"
+    },
+    {
+      "id": "S487",
+      "titre": "Fiche de synthèse n° 7, « La situation matérielle du député », actualisée le 08/01/2026 : indemnité mensuelle brute de 7 637,39 € depuis le 1er janvier 2024",
+      "auteur": "Assemblée nationale",
+      "date": "2026-01-08",
+      "url": "https://www.assemblee-nationale.fr/dyn/contenu/telechargement/631144/file/Fiche%207%20corrig%C3%A9e%20-%20Situation%20mat%C3%A9rielle%20du%20d%C3%A9put%C3%A9_actualis%C3%A9e%20080126.pdf"
+    },
+    {
+      "id": "S488",
+      "titre": "Note de présentation de la mission « Action extérieure de l'État », PLF 2027 : bourses scolaires de l'AEFE, 106,14 M€ en 2027 (p. 66)",
+      "auteur": "Sénat, commission des finances",
+      "date": "2026-11",
+      "url": "https://www.senat.fr/fileadmin/cru-1796113076/Commissions/Finances/2026-2027/PLF_2027/NP/NP_AEE_PLF_2027.pdf"
+    },
+    {
+      "id": "S489",
+      "titre": "Note de présentation « Participation de la France au budget de l'Union européenne », PLF 2027 : solde net -9,5 Md€ en 2025 et -7,9 Md€ en 2024 (p. 12) ; dépenses de l'Union en France 16,4 Md€ en 2025, dont PAC 9,5 Md€ (p. 10) ; prélèvement sur recettes 30 906 M€ en 2027 (p. 21)",
+      "auteur": "Sénat, commission des finances",
+      "date": "2026-11",
+      "url": "https://www.senat.fr/fileadmin/cru-1792598966/Commissions/Finances/2026-2027/PLF_2027/NP/NP_Affaires_europeennes_PLF_2027.pdf"
+    },
+    {
+      "id": "S490",
+      "titre": "Intentions de vote à l'élection présidentielle de 2027 (notice n° 2431, enquête du 27 au 30/11/2026) : Nicolas Dupont-Aignan jusqu'à 3,5 % dans une hypothèse de premier tour",
+      "auteur": "Ifop, notice déposée à la Commission des sondages",
+      "date": "2026-12-01",
+      "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2431"
+    },
+    {
+      "id": "S491",
+      "titre": "BOI-IR-LIQ-20-20-20, plafonnement des effets du quotient familial (version du 13/06/2013) : plafond de 2 336 € par demi-part au titre des revenus de 2010 et 2011, 2 000 € à compter de ceux de 2012",
+      "auteur": "Direction générale des finances publiques (BOFiP-Impôts)",
+      "date": "2013-06-13",
+      "url": "https://bofip.impots.gouv.fr/bofip/2494-PGP.html/identifiant=BOI-IR-LIQ-20-20-20-20130613"
+    },
+    {
+      "id": "S492",
+      "titre": "La biographie et le CV de Nicolas Dupont-Aignan : candidature à l'élection présidentielle de 2027 annoncée officiellement le 8 mars 2025",
+      "auteur": "Sud Radio",
+      "date": null,
+      "url": "https://www.sudradio.fr/la-biographie-et-le-cv-de-nicolas-dupont-aignan"
     }
   ]
 }
