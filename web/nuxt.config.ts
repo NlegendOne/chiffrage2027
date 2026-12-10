@@ -68,7 +68,8 @@ export default defineNuxtConfig({
       meta: [
         { property: 'og:type', content: 'website' }, { property: 'og:locale', content: 'fr_FR' }, { property: 'og:site_name', content: 'chiffrage2027.fr' },
         // Image de partage sans chiffre (generation/site/image_partage.py) : un aperçu gardé en cache par un réseau ne se périme pas.
-        { property: 'og:image', content: 'https://chiffrage2027.fr/partage.png' }, { property: 'og:image:width', content: '2400' },
+        // Le paramètre v change quand l'image change : LinkedIn et Facebook gardent une image par adresse.
+        { property: 'og:image', content: 'https://chiffrage2027.fr/partage.png?v=2' }, { property: 'og:image:width', content: '2400' },
         { property: 'og:image:height', content: '1260' }, { property: 'og:image:type', content: 'image/png' },
         { property: 'og:image:alt', content: 'chiffrage2027.fr : les programmes des candidats à la présidentielle 2027, chiffrés et vérifiés' },
         { name: 'twitter:card', content: 'summary_large_image' }
