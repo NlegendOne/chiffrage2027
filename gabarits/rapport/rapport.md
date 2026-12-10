@@ -68,7 +68,7 @@ La grille juge le chiffrage, pas les mesures ni les candidats. Aucune recommanda
 
 ### Qui a fait ce travail, et comment
 
-**L'auteur.** Nicolas Langlois d'Estaintot, entrepreneur et consultant indépendant, ancien cofondateur de Cayas (éducation financière) et de la marque Perus. Il est l'auteur de l'analyse et répond de chaque choix.
+**L'auteur.** Nicolas Langlois d'Estaintot est entrepreneur indépendant, à Paris. Il a cofondé Perus, marque de mode responsable qu'il a développée pendant 10 ans et distribuée dans 56 pays, puis Cayas, plateforme française indépendante de finances personnelles. Il est l'auteur de l'analyse et répond de chaque choix.
 
 **Les intérêts.** Ce site est un travail personnel et citoyen. Il n'a ni financement ni commanditaire, tout y est gratuit et l'auteur n'a rien à y vendre. L'auteur n'a aucun engagement politique : ni adhésion, ni mandat, ni don, ni travail pour un parti ou un candidat. Son activité professionnelle n'a aucun lien avec un candidat, un parti ou un acteur intéressé au résultat.
 

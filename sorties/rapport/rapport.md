@@ -81,7 +81,7 @@ La grille juge le chiffrage, pas les mesures ni les candidats. Aucune recommanda
 
 ### Qui a fait ce travail, et comment
 
-**L'auteur.** Nicolas Langlois d'Estaintot, entrepreneur et consultant indépendant, ancien cofondateur de Cayas (éducation financière) et de la marque Perus. Il est l'auteur de l'analyse et répond de chaque choix.
+**L'auteur.** Nicolas Langlois d'Estaintot est entrepreneur indépendant, à Paris. Il a cofondé Perus, marque de mode responsable qu'il a développée pendant 10 ans et distribuée dans 56 pays, puis Cayas, plateforme française indépendante de finances personnelles. Il est l'auteur de l'analyse et répond de chaque choix.
 
 **Les intérêts.** Ce site est un travail personnel et citoyen. Il n'a ni financement ni commanditaire, tout y est gratuit et l'auteur n'a rien à y vendre. L'auteur n'a aucun engagement politique : ni adhésion, ni mandat, ni don, ni travail pour un parti ou un candidat. Son activité professionnelle n'a aucun lien avec un candidat, un parti ou un acteur intéressé au résultat.
 
@@ -3906,6 +3906,14 @@ Les soldes de David Lisnard (-210,0 puis -210,1) et de Jean-Luc Mélenchon (-169
 **Ligne ajoutée.** Éric Zemmour annonce la suppression des « principaux impôts de production » (entretien au JDD du 15/11/2026, discours de Toulon du 21/11/2026), sans dire lesquels ni combien. La mesure apparaît dans sa fiche comme une ligne floue, non chiffrée, comme les niches de Dominique de Villepin. Un comparateur de tiers donne une liste et un montant (16 Md€), sans source : ils ne sont pas repris. Sans effet sur un solde ni sur une lettre.
 
 ### Méthode, choix de calcul et présentation
+
+#### 10 décembre 2026
+
+<!--c:C-2026-12-10-03-->
+
+*En bref : Le pied de page mène à deux pages nouvelles, « Qui sommes-nous » et « Données et code », et chaque signalement reçoit une réponse sous 7 jours ; aucun chiffre ne change.*
+
+**Pages « Qui sommes-nous » et « Données et code », réponse aux signalements sous 7 jours (10 décembre 2026).** Deux pages s'ajoutent au pied de page. « Qui sommes-nous » reprend la section « Qui a fait ce travail, et comment » du rapport, dont le paragraphe sur l'auteur est récrit, avec un lien vers son profil. « Données et code » réunit les licences, les fichiers de données à télécharger, le dépôt public du code et la façon de citer. La page « Signaler une erreur » s'engage désormais sur une réponse sous 7 jours, au lieu d'un délai non garanti. Une image de partage, sans chiffre, accompagne les liens publiés sur les réseaux sociaux. Aucun chiffre ne change.
 
 #### 9 décembre 2026
 

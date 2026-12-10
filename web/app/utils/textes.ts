@@ -110,6 +110,7 @@ export const T_MENAGES = poser({
 export const T_SITE = poser({
   mention: 'Outil d\'information, pas une consigne de vote.',
   statut: 'Projet personnel et citoyen, sans financement ni commanditaire.',
+  viePrivee: 'Ni compte, ni cookie, ni traceur publicitaire.',
   // Quand aucun montant n'est confronté à un repère (choix P1 du générateur, accueil et tête des fiches).
   calculAuteur: ', selon le calcul de l\'auteur',
   // Phrase de « Comment lire les cartes » de l'accueil du générateur, redite là où l'écart se voit pour la première fois.
