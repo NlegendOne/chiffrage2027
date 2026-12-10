@@ -1840,7 +1840,7 @@ Application. Les 28 et 29 novembre 2026, les sources citées sans avoir été ou
 2. Horizon des coûts de retraite : certains repères de tiers portent sur un horizon antérieur à 2032 et sont comptés en 2032 ; la suspension de la réforme de 2023 votée en LFSS 2026 n'est pas intégrée aux repères antérieurs.
 3. Quand le chiffre d'un promoteur de la mesure sert de repère, il peut rendre nul l'écart qu'il défend ; l'origine de chaque repère est affichée.
 4. Les mesures déjà inscrites au PLF 2027 (gel de prestations) sont comptées dans le solde du programme qui les reprend, la référence étant le déficit de 2026.
-5. Les autres candidatures relevées (Nathalie Arthaud, Olivier Becht, Xavier Bertrand, Nicolas Dupont-Aignan et d'autres), sans programme analysé, restent hors de la grille.
+5. Les autres candidatures relevées (Nathalie Arthaud, Olivier Becht, Xavier Bertrand et d'autres) ne sont pas analysées : elles ne remplissent pas le critère du dossier (annexe B), qui retient depuis le 10 décembre 2026 les candidats déclarés à au moins 2 % dans un sondage récent.
 6. Les lignes au mécanisme douteux, sans obstacle juridique documenté, sont non créditées, faute de catégorie propre.
 7. Un même repère pour une même mesure a été imposé là où un calcul de contrôle ou la relecture des verdicts a relevé l'écart, sans revue systématique de toutes les mesures communes (salaires des enseignants, ISF, successions, chiffrages de l'Unédic).
 8. La règle de l'estimation basse des tiers est générale, sans revue ligne par ligne de son application.

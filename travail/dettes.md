@@ -11,3 +11,4 @@ Ce qui reste à résorber dans le dépôt, sans urgence. À tenir à jour : une 
 - `llms.txt` : y écrire un résultat demanderait d'étendre `controle/controle_llms.py` aux données du candidat.
 - Données ouvertes : pas de copie à l'adresse datée, pas de page HTML d'index.
 - Les listes de candidats des formulaires de signalement (`.github/ISSUE_TEMPLATE/`) sont écrites à la main : à générer depuis la table `candidats`.
+- Simulateur des ménages : les allocations familiales s'arrêtent au barème de trois enfants (`alloc_fam`, `min(enfants, 3)`, dans `simulateur/moteur.py` et `moteur.js`) ; le montant par enfant supplémentaire n'est pas compté. Toute modification passe par un second calcul à l'aveugle.
