@@ -272,7 +272,8 @@ def foyer(f, p=P):
         rni = rfr      # impôt calculé après l'abattement des 65 ans et plus
         out["rni_af"] = rni_af
     # allocations familiales (ou revenu familial qui les remplace)
-    af_m = alloc_fam(enf, out.get("rni_af", rni), p) * f.get("af_coef", 1.0)
+    # af_univ : allocations familiales sans modulation selon les ressources (Dupont-Aignan, registre du 10/12/2026, H3)
+    af_m = alloc_fam(enf, 0.0 if f.get("af_univ") else out.get("rni_af", rni), p) * f.get("af_coef", 1.0)
     if f.get("af_override") is not None:
         af_m = f["af_override"]
     if f.get("ria"):
@@ -290,7 +291,7 @@ def foyer(f, p=P):
         for y, r in zip(ys, pers):
             if y:
                 rni_ir -= min(r, cap) if f["exo30"] == "limite" else (r if r <= cap else 0.0)
-    ir = impot(rni_ir, parts, couple, p)
+    ir = impot(rni_ir, parts, couple, dict(p, qf_plaf=f["qf_plaf"]) if f.get("qf_plaf") else p)   # qf_plaf : plafond du candidat (H3)
     out.update({"net": net, "af": af_m * 12, "pa": pa_m * 12, "ir": ir, "rni": rni, "rfr": rfr,
                 "dispo": net + af_m * 12 + pa_m * 12 - ir, "act_mens": act_mens})
     return out
@@ -317,7 +318,8 @@ def energie(inp, p=P):
     acc = p["accise"][inp.get("carburant", "gazole")]
     prix_ht = p["prix_carb"][inp.get("carburant", "gazole")] / 1.2   # prix moyen 2026 hors TVA
     litres, facture = float(inp.get("litres", 0)), float(inp.get("facture", 0))
-    return {"tva_carb": 0.145 * litres * prix_ht, "tva_elec": 0.145 * facture / 1.2, "accises": litres * acc / 3 * 1.2, "carb40": litres * 0.40}
+    return {"tva_carb": 0.145 * litres * prix_ht, "tva_elec": 0.145 * facture / 1.2, "accises": litres * acc / 3 * 1.2, "carb40": litres * 0.40,
+            "tva_accise": 0.20 * acc * litres, "carb13": litres * 0.13}   # Dupont-Aignan (H2) : TVA sur l'accise, calcul de l'auteur et chiffre du candidat
 
 
 def prefill(carburant, p=P):
@@ -390,6 +392,16 @@ def mesures_scenarios(f, e, p=P):
                       "abattement_pensions": [lambda g: variante(g, sans_abt10=True), lambda g: variante(g, sans_abt10=True, csg_pens_bas=True)] if ret else [lambda g: g]}
     M["roussel"] = {"smic": [lambda g: _smic(g, 1500.0, h_net(1500.0))],
                     "tva_energie": [("direct", e["tva_elec"]), ("direct", e["tva_elec"] + e["tva_carb"])]}
+    # Dupont-Aignan (registre du 10/12/2026, H1 à H3) : SMIC à 1 600 € net par une baisse des cotisations salariales (brut inchangé),
+    # TVA sur l'accise des carburants supprimée, quotient familial et allocations familiales « au niveau de 2012 »
+    def nda_smic(g):
+        if g["situation"] not in SAL:
+            return g
+        return variante(g, dnet=[g["dnet"][0] + (max(0.0, 1600.0 - g["r1"]) if g["r1"] > 0 else 0.0),
+                                 g["dnet"][1] + (max(0.0, 1600.0 - g["r2"]) if g["r2"] > 0 else 0.0)])
+    M["dupont-aignan"] = {"smic": [nda_smic],
+                          "tva_accise": [("direct", e["tva_accise"]), ("direct", e["carb13"])],
+                          "qf_af": [lambda g: variante(g, qf_plaf=2336.0, af_univ=True), lambda g: variante(g, qf_plaf=3000.0, af_univ=True)] if enf > 0 else [lambda g: g]}
     if sal:
         M["polony"] = {"salaire": [(lambda k: (lambda g: variante(g, dnet=[k * g["r1"], k * g["r2"]])))(k) for k in (0.2, 0.3)]}
     else:

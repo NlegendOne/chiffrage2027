@@ -2808,8 +2808,8 @@
    ]
   },
   "zemmour": {
-   "solde_2032": -17.0,
-   "solde_2032_points": -0.56,
+   "solde_2032": -17.07,
+   "solde_2032_points": -0.57,
    "solde_avec_fragiles": 3.6,
    "solde_avec_fragiles_points": 0.12,
    "ca_tient": "D",
@@ -3070,85 +3070,85 @@
    "solde_annonce": {
     "solde_md": 140.0,
     "annonces_chiffrees": 28,
-    "ecart_md": 157.0,
+    "ecart_md": 157.07,
     "postes": {
      "économies et recettes non détaillées ou non créditées": 122.83,
-     "mesures juridiquement fragiles": 27.6,
+     "mesures juridiquement fragiles": 27.67,
      "chiffres corrigés par un repère": 11.72,
      "mesures que le candidat ne chiffre pas": -5.16,
      "autres lectures de l'auteur": 0.0
     }
    },
-   "solde_strict": -56.5,
+   "solde_strict": -56.57,
    "variantes": [
     {
      "variante": "floues créditées au montant du candidat",
-     "solde": -2.6,
+     "solde": -2.67,
      "lettre": "D",
      "solde_avec_fragiles": 18.0,
      "lettre_avec_fragiles": "C"
     },
     {
      "variante": "totaux non détaillés crédités",
-     "solde": 91.13,
+     "solde": 91.07,
      "lettre": "A",
-     "solde_avec_fragiles": 111.73,
+     "solde_avec_fragiles": 111.74,
      "lettre_avec_fragiles": "A"
     },
     {
      "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
-     "solde": -56.5,
+     "solde": -56.57,
      "lettre": "D",
      "solde_avec_fragiles": -35.9,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "floues et totaux non détaillés crédités",
-     "solde": 105.53,
+     "solde": 105.47,
      "lettre": "A",
-     "solde_avec_fragiles": 126.13,
+     "solde_avec_fragiles": 126.14,
      "lettre_avec_fragiles": "A"
     },
     {
      "variante": "écarts confrontés au milieu",
-     "solde": -24.37,
+     "solde": -24.44,
      "lettre": "D",
      "solde_avec_fragiles": -3.77,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "écarts confrontés au maximum",
-     "solde": -31.75,
+     "solde": -31.81,
      "lettre": "D",
-     "solde_avec_fragiles": -11.15,
+     "solde_avec_fragiles": -11.14,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "chiffrages de l'auteur à l'autre bout",
-     "solde": -23.1,
+     "solde": -23.17,
      "lettre": "D",
      "solde_avec_fragiles": -2.5,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "CSG au chiffre du livre (87,5)",
-     "solde": 2.6,
+     "solde": 2.54,
      "lettre": "C",
-     "solde_avec_fragiles": 23.2,
+     "solde_avec_fragiles": 23.21,
      "lettre_avec_fragiles": "C"
     },
     {
      "variante": "Carburants au tiers de l'accise (10,5)",
-     "solde": -17.0,
+     "solde": -17.07,
      "lettre": "D",
      "solde_avec_fragiles": 12.1,
      "lettre_avec_fragiles": "C"
     },
     {
      "variante": "Total de 280 Md€ crédité en entier",
-     "solde": 91.13,
+     "solde": 91.07,
      "lettre": "A",
-     "solde_avec_fragiles": 111.73,
+     "solde_avec_fragiles": 111.74,
      "lettre_avec_fragiles": "A"
     }
    ]
@@ -3981,6 +3981,744 @@
      "solde": -37.31,
      "lettre": "D",
      "solde_avec_fragiles": -37.31,
+     "lettre_avec_fragiles": "D"
+    }
+   ]
+  },
+  "dupont-aignan": {
+   "solde_2032": -96.1,
+   "solde_2032_points": -3.18,
+   "solde_avec_fragiles": -77.4,
+   "solde_avec_fragiles_points": -2.56,
+   "ca_tient": "D",
+   "ca_tient_avec_fragiles": "D",
+   "lignes": {
+    "NDA-E1": {
+     "retenu": 0.0,
+     "favorable": 20.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-E2a": {
+     "retenu": 1.57,
+     "favorable": 1.57,
+     "defavorable": 1.21,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-E2": {
+     "retenu": 2.7,
+     "favorable": 2.7,
+     "defavorable": 1.6,
+     "ecart_min": 0.73,
+     "ecart_max": 2.19
+    },
+    "NDA-E3": {
+     "retenu": 10.0,
+     "favorable": 10.0,
+     "defavorable": 10.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-E4": {
+     "retenu": 3.0,
+     "favorable": 3.0,
+     "defavorable": 2.0,
+     "ecart_min": 17.0,
+     "ecart_max": 18.0
+    },
+    "NDA-E5": {
+     "retenu": 0.0,
+     "favorable": 10.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-E6": {
+     "retenu": 0.0,
+     "favorable": 10.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-E7": {
+     "retenu": 10.0,
+     "favorable": 10.0,
+     "defavorable": 10.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-E8": {
+     "retenu": 0.0,
+     "favorable": 10.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-E9": {
+     "retenu": null,
+     "favorable": null,
+     "defavorable": null,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-AV": {
+     "retenu": 1.91,
+     "favorable": 1.91,
+     "defavorable": 1.91,
+     "ecart_min": 0.09,
+     "ecart_max": 0.09
+    },
+    "NDA-PARL": {
+     "retenu": 0.03,
+     "favorable": 0.03,
+     "defavorable": 0.03,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-R1": {
+     "retenu": 0.0,
+     "favorable": 10.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-R2": {
+     "retenu": 0.0,
+     "favorable": 10.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-R3": {
+     "retenu": 0.0,
+     "favorable": 10.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-R4": {
+     "retenu": 0.0,
+     "favorable": 5.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-R5": {
+     "retenu": 0.0,
+     "favorable": 5.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-C": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D1": {
+     "retenu": -5.0,
+     "favorable": -5.0,
+     "defavorable": -5.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D2": {
+     "retenu": -4.0,
+     "favorable": -4.0,
+     "defavorable": -4.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D3": {
+     "retenu": -4.0,
+     "favorable": -4.0,
+     "defavorable": -4.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D4": {
+     "retenu": -1.0,
+     "favorable": -1.0,
+     "defavorable": -1.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D5": {
+     "retenu": -1.0,
+     "favorable": -1.0,
+     "defavorable": -1.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D6": {
+     "retenu": -1.0,
+     "favorable": -1.0,
+     "defavorable": -1.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D7": {
+     "retenu": -0.5,
+     "favorable": -0.5,
+     "defavorable": -0.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D8": {
+     "retenu": -0.5,
+     "favorable": -0.5,
+     "defavorable": -0.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D9": {
+     "retenu": -2.0,
+     "favorable": -2.0,
+     "defavorable": -2.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D10": {
+     "retenu": -1.0,
+     "favorable": -1.0,
+     "defavorable": -1.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D11": {
+     "retenu": -6.0,
+     "favorable": -6.0,
+     "defavorable": -6.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D12": {
+     "retenu": -3.5,
+     "favorable": -3.5,
+     "defavorable": -3.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D13": {
+     "retenu": -4.0,
+     "favorable": -4.0,
+     "defavorable": -4.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D14": {
+     "retenu": -3.0,
+     "favorable": -3.0,
+     "defavorable": -3.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D15": {
+     "retenu": -4.0,
+     "favorable": -4.0,
+     "defavorable": -4.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D16": {
+     "retenu": -0.5,
+     "favorable": -0.5,
+     "defavorable": -0.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D17": {
+     "retenu": -3.0,
+     "favorable": -3.0,
+     "defavorable": -3.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D18": {
+     "retenu": -1.0,
+     "favorable": -1.0,
+     "defavorable": -1.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D19": {
+     "retenu": -1.0,
+     "favorable": -1.0,
+     "defavorable": -1.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D20": {
+     "retenu": -3.5,
+     "favorable": -3.5,
+     "defavorable": -5.0,
+     "ecart_min": 3.0,
+     "ecart_max": 4.5
+    },
+    "NDA-D21": {
+     "retenu": -1.0,
+     "favorable": -1.0,
+     "defavorable": -1.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D22": {
+     "retenu": -4.5,
+     "favorable": -4.5,
+     "defavorable": -4.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D23": {
+     "retenu": -6.04,
+     "favorable": 0.0,
+     "defavorable": -6.04,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D24": {
+     "retenu": -6.0,
+     "favorable": -6.0,
+     "defavorable": -6.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D25": {
+     "retenu": -2.388,
+     "favorable": -2.388,
+     "defavorable": -2.388,
+     "ecart_min": 0.188,
+     "ecart_max": 0.188
+    },
+    "NDA-D26": {
+     "retenu": -1.0,
+     "favorable": -1.0,
+     "defavorable": -1.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D27": {
+     "retenu": -1.888,
+     "favorable": -1.888,
+     "defavorable": -1.888,
+     "ecart_min": 0.088,
+     "ecart_max": 0.088
+    },
+    "NDA-D28": {
+     "retenu": -1.0,
+     "favorable": -1.0,
+     "defavorable": -1.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D29": {
+     "retenu": -1.0,
+     "favorable": -1.0,
+     "defavorable": -1.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D30": {
+     "retenu": -1.5,
+     "favorable": -1.5,
+     "defavorable": -1.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D31": {
+     "retenu": -1.5,
+     "favorable": -1.5,
+     "defavorable": -1.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D32": {
+     "retenu": -0.4,
+     "favorable": -0.4,
+     "defavorable": -0.4,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D33": {
+     "retenu": -0.1,
+     "favorable": -0.1,
+     "defavorable": -0.1,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D34": {
+     "retenu": -0.5,
+     "favorable": -0.5,
+     "defavorable": -0.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D35": {
+     "retenu": -1.0,
+     "favorable": -1.0,
+     "defavorable": -1.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D36": {
+     "retenu": -1.0,
+     "favorable": -1.0,
+     "defavorable": -1.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D37": {
+     "retenu": -0.5,
+     "favorable": -0.5,
+     "defavorable": -0.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D38": {
+     "retenu": -0.7,
+     "favorable": -0.7,
+     "defavorable": -0.7,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D39": {
+     "retenu": -0.7,
+     "favorable": -0.7,
+     "defavorable": -0.7,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D40": {
+     "retenu": -0.2,
+     "favorable": -0.2,
+     "defavorable": -0.2,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D41": {
+     "retenu": -0.6,
+     "favorable": -0.6,
+     "defavorable": -0.6,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D42": {
+     "retenu": -0.8,
+     "favorable": -0.8,
+     "defavorable": -0.8,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D43": {
+     "retenu": -0.6,
+     "favorable": -0.6,
+     "defavorable": -0.6,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D44": {
+     "retenu": -1.677,
+     "favorable": -1.677,
+     "defavorable": -1.677,
+     "ecart_min": 0.677,
+     "ecart_max": 0.677
+    },
+    "NDA-D45": {
+     "retenu": -0.5,
+     "favorable": -0.5,
+     "defavorable": -0.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D46": {
+     "retenu": -0.2,
+     "favorable": -0.2,
+     "defavorable": -0.2,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D47": {
+     "retenu": -0.8,
+     "favorable": -0.8,
+     "defavorable": -0.8,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D48": {
+     "retenu": -0.5,
+     "favorable": -0.5,
+     "defavorable": -0.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D49": {
+     "retenu": -8.0,
+     "favorable": -8.0,
+     "defavorable": -8.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D50": {
+     "retenu": -2.0,
+     "favorable": -2.0,
+     "defavorable": -2.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D51": {
+     "retenu": -1.5,
+     "favorable": -1.5,
+     "defavorable": -1.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-D52": {
+     "retenu": -0.5,
+     "favorable": -0.5,
+     "defavorable": -0.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-P1": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-P2": {
+     "retenu": -1.302,
+     "favorable": -1.302,
+     "defavorable": -1.822,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-P3": {
+     "retenu": -0.212,
+     "favorable": -0.212,
+     "defavorable": -0.212,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-P4": {
+     "retenu": -1.0,
+     "favorable": -1.0,
+     "defavorable": -1.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-P5": {
+     "retenu": -3.0,
+     "favorable": -3.0,
+     "defavorable": -3.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-P6": {
+     "retenu": -1.0,
+     "favorable": -1.0,
+     "defavorable": -1.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-P7": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-P8": {
+     "retenu": null,
+     "favorable": null,
+     "defavorable": null,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-I1": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": -24.76,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-I2": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-N1": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-X1": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-X2": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-X3": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-X4": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-X5": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-X6": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-X7": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-X8": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "NDA-X9": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    }
+   },
+   "il_dit_vrai": {
+    "lignes_confrontees": 7,
+    "lettre": "D",
+    "montant_confronte": 32.5,
+    "ecarts_min": 21.773,
+    "ecarts_milieu": 23.753,
+    "ecarts_max": 25.733,
+    "taux": 0.66994,
+    "taux_milieu": 0.73086,
+    "taux_max": 0.79178,
+    "lettre_milieu": "D",
+    "lettre_max": "D"
+   },
+   "solde_annonce": {
+    "solde_md": 104.0,
+    "annonces_chiffrees": 70,
+    "ecart_md": 200.1,
+    "postes": {
+     "économies et recettes non détaillées ou non créditées": 130.0,
+     "mesures juridiquement fragiles": 36.0,
+     "chiffres corrigés par un repère": 21.04,
+     "mesures que le candidat ne chiffre pas": 5.95,
+     "autres lectures de l'auteur": 7.1
+    }
+   },
+   "solde_strict": -96.1,
+   "variantes": [
+    {
+     "variante": "floues créditées au montant du candidat",
+     "solde": -26.1,
+     "lettre": "D",
+     "solde_avec_fragiles": -7.4,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "totaux non détaillés crédités",
+     "solde": -96.1,
+     "lettre": "D",
+     "solde_avec_fragiles": -67.4,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
+     "solde": -96.1,
+     "lettre": "D",
+     "solde_avec_fragiles": -77.4,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "floues et totaux non détaillés crédités",
+     "solde": -26.1,
+     "lettre": "D",
+     "solde_avec_fragiles": 2.6,
+     "lettre_avec_fragiles": "C"
+    },
+    {
+     "variante": "écarts confrontés au milieu",
+     "solde": -97.35,
+     "lettre": "D",
+     "solde_avec_fragiles": -79.2,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "écarts confrontés au maximum",
+     "solde": -98.6,
+     "lettre": "D",
+     "solde_avec_fragiles": -81.0,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "chiffrages de l'auteur à l'autre bout",
+     "solde": -121.38,
+     "lettre": "D",
+     "solde_avec_fragiles": -102.68,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "Défense à 2,3 % du PIB, les 7 Md€ du plan",
+     "solde": -90.06,
+     "lettre": "D",
+     "solde_avec_fragiles": -71.36,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "Régions, intercommunalités et CESE crédités (10), comptés sans être classés fragiles",
+     "solde": -86.1,
+     "lettre": "D",
+     "solde_avec_fragiles": -67.4,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "Fin des aides à l'Ukraine créditée au chiffre du candidat (7)",
+     "solde": -89.1,
+     "lettre": "D",
+     "solde_avec_fragiles": -70.4,
      "lettre_avec_fragiles": "D"
     }
    ]

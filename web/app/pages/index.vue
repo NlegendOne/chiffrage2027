@@ -15,7 +15,7 @@ const candidats = useCandidats()
 const groupes = [
   { titre: 'Dans la grille', liste: candidats.filter(c => c.groupe === 'grille') },
   { titre: 'Liste à part', liste: candidats.filter(c => c.groupe === 'a_part') },
-  { titre: 'Candidature retirée', liste: candidats.filter(c => c.groupe === 'retire') }
+  { titre: 'Hors du dossier', liste: candidats.filter(c => c.groupe === 'retire') }
 ].filter(x => x.liste.length)
 const garanties = [
   { icon: 'i-lucide-scale', title: 'La même grille pour tous', description: 'Même profondeur de lecture pour chaque candidat. Une même mesure reçoit le même repère chez tous.' },

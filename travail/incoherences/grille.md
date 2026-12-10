@@ -5,6 +5,7 @@ Décision de Nicolas du 07/12/2026 (20 h 46 et 20 h 52) ; registre des arbitrage
 ## Périmètre
 
 - Les dix candidats de la grille : Attal, Glucksmann, Le Pen, Lisnard, Mélenchon, Philippe, Retailleau, Tondelier, Villepin, Zemmour.
+- Ajout du 10/12/2026 : Nicolas Dupont-Aignan, entré dans la grille ce jour-là (critère du dossier), relu avec la même grille, sans changement : deux relevés indépendants, rapprochement dans `rapprochement_2026-12-10_dupont_aignan.md`.
 - Les documents de la table `documents_lus` du candidat, et eux seuls : ceux sur lesquels sa fiche est établie. Pas de presse ni de tiers, sauf quand le document lu est lui-même la reprise d'une déclaration du candidat.
 - Précision du 07/12/2026 (décision de Nicolas, 21 h 31, avant le rapprochement) : parmi eux, seuls comptent les documents publiés par le candidat, sa campagne ou son parti en son nom ; pas ceux d'un groupe parlementaire.
 - Précisions du 07/12/2026 au rapprochement (registre ; décision de Nicolas de 21 h 45 pour les deux dernières) : deux passages doivent faire deux énoncés incompatibles (une variante de formulation, une omission dans une synthèse ou deux mesures distinctes n'en sont pas) ; un chiffre donné comme approximation du détail qui l'accompagne n'est pas une incohérence ; seules les mesures qui ont une portée budgétaire (une ligne du dossier) sont retenues.

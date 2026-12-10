@@ -142,3 +142,7 @@ cfe_suppression,Suppression de la cotisation foncière des entreprises,fiscalit�
 successions_exoneration_immobilier,Immobilier exonéré de droits de succession jusqu'à 300 000 €,fiscalité du patrimoine,baisse de prélèvement,
 quotient_familial_deplafonnement,Quotient familial déplafonné,fiscalité des ménages,baisse de prélèvement,
 epargne_salariale_cotisations,"Cotisations sociales étendues à l'épargne salariale, à l'intéressement, à la participation et aux actions gratuites",cotisations et CSG,recette,
+parlementaires_reduction,Moins de parlementaires et indemnités réduites,"État, agences et collectivités",économie,nombre d'élus ; baisse de l'indemnité
+defense_pib,Budget de la défense porté à un pourcentage du PIB,justice et sécurité,dépense,points de PIB
+bourses_scolaires_etranger,Bourses scolaires des Français de l'étranger relevées,"éducation, recherche et jeunesse",dépense,multiple des crédits
+retraites_gel_age,Âge de départ gelé au niveau atteint,retraites,dépense,âge

@@ -238,11 +238,16 @@ def parts_fiscales(couple, enfants):
     return p
 
 
-def impot(base, parts, couple):
+# Plafond de l'avantage en impôt par demi-part pour charges de famille (barème
+# 2026). Paramètre de impot() et de household() : seul dupont-aignan le change.
+PLAFOND_QF = 1807.0
+
+
+def impot(base, parts, couple, plafond_qf=PLAFOND_QF):
     N0 = 2.0 if couple else 1.0
     N = parts
     t1 = _bareme(base / N, BAREME_IR) * N
-    t2 = _bareme(base / N0, BAREME_IR) * N0 - 1807.0 * 2.0 * (N - N0)
+    t2 = _bareme(base / N0, BAREME_IR) * N0 - plafond_qf * 2.0 * (N - N0)
     brut = max(t1, t2)
     seuil, forf = (3277.0, 1483.0) if couple else (1982.0, 897.0)
     if brut < seuil:
@@ -276,6 +281,14 @@ def alloc_fam(enfants, rni):
     if R <= s2:
         return t2 + max(0.0, (s1 + 12.0 * t2 - R) / 12.0)
     return t3 + max(0.0, (s2 + 12.0 * t3 - R) / 12.0)
+
+
+def alloc_fam_pleine(enfants):
+    """Monthly AF without modulation by resources (dupont-aignan): the full
+    amount of the first resource bracket, whatever the income."""
+    if enfants not in BAREME_AF:
+        return 0.0
+    return BAREME_AF[enfants][0]
 
 
 # ---------------------------------------------------------------------------
@@ -359,7 +372,8 @@ def ria_socle_adultes(ctx, persons):
 def household(ctx, persons, af_mult=1.0, af_override=None,
               parts_sans_enfant=False, ir_supprime=False, ir_reduc=0.0,
               part_entiere=False, exo_moins30=None, ria=False,
-              abat_pens_nul=False, taux_implique=False, smic_candidat=None):
+              abat_pens_nul=False, taux_implique=False, smic_candidat=None,
+              plafond_qf=PLAFOND_QF, af_non_modulees=False):
     """exo_moins30: None, "limite" or "condition" (le-pen IR exemption).
 
     ria: prime d'activité replaced by the RIA (retailleau v6.1). False: no
@@ -370,6 +384,12 @@ def household(ctx, persons, af_mult=1.0, af_override=None,
     smic_candidat: None, ou la clé d'un candidat qui relève le SMIC (SMIC_RATIO).
         Les seuils de la bonification de la prime d'activité se calculent alors
         sur le SMIC horaire brut de ce candidat ; rien d'autre ne change.
+    plafond_qf: plafond de l'avantage en impôt par demi-part pour charges de
+        famille (PLAFOND_QF par défaut ; dupont-aignan : 2 336 ou 3 000 EUR).
+    af_non_modulees: allocations familiales versées au montant plein de la
+        première tranche de ressources, quel que soit le revenu (dupont-aignan).
+        Elles entrent comme d'habitude dans les ressources de la prime
+        d'activité.
     """
     couple = ctx["couple"]
     enfants = ctx["enfants"]
@@ -448,11 +468,13 @@ def household(ctx, persons, af_mult=1.0, af_override=None,
             else:  # "condition"
                 exo += r if r <= PLAFOND_MOINS30_NET else 0.0
 
-    ir = 0.0 if ir_supprime else impot(rfr - exo, parts, couple)
+    ir = 0.0 if ir_supprime else impot(rfr - exo, parts, couple, plafond_qf)
     ir -= min(ir, ir_reduc)   # philippe v4: reduction min(tax, C)
 
     if af_override is not None:
         af_m = af_override
+    elif af_non_modulees:
+        af_m = alloc_fam_pleine(enfants) * af_mult
     else:
         af_m = alloc_fam(enfants, rni) * af_mult
 
@@ -492,6 +514,15 @@ def _prix_ht_2026(carburant):
 
 def _prix_ht(carburant):  # v1-v3 implied price, no longer used
     return 1409.0 / _l0(carburant)
+
+
+# dupont-aignan : TVA supprimée sur l'accise des carburants (S466), deux lectures
+DA_TVA_SUR_ACCISE = 0.20   # (a) part de l'accise du carburant, par litre
+DA_TVA_PAR_LITRE = 0.13    # (b) EUR par litre (« 13 centimes »)
+
+# dupont-aignan : plafond par demi-part « au niveau de 2012 » (S466, S491) et
+# « 3 000 EUR par demi-part » (S471)
+DA_PLAFONDS_QF = (2336.0, 3000.0)
 
 
 def _round_half_up(x):
@@ -656,6 +687,29 @@ def t_sal_add(persons, fn):
     return out
 
 
+# dupont-aignan (règles du registre des arbitrages du 10/12/2026, table
+# menages_parametres, source S466) : SMIC à 1 600 EUR net par mois « compensé
+# par une baisse des cotisations salariales », réduction dégressive.
+# Le brut ne change pas, donc ni l'assiette S ni la CSG ni la CRDS. Pour chaque
+# salarié (cadre ou non, chaque membre d'un couple à part) dont le net mensuel
+# est strictement inférieur à 1 600 EUR, le net est porté à 1 600 EUR : le
+# supplément (1 600 - net) s'ajoute au net et au salaire imposable (cotisation
+# salariale en moins = revenu imposable en plus). Au-dessus : aucun effet (barème
+# dégressif non publié). Retraités et indépendants : aucun effet. Les seuils de
+# la bonification de la prime d'activité ne bougent pas (pas de smic_candidat).
+DA_SMIC_NET = 1600.0
+
+
+def t_dupont_smic(persons):
+    out = _copy(persons)
+    for p in out:
+        if p["kind"] == "sal" and p["net_m"] < DA_SMIC_NET:
+            x = DA_SMIC_NET - p["net_m"]
+            p["net_m"] += x
+            p["imp_m"] += x
+    return out
+
+
 def t_pct(persons, k):
     """Opérateur pct(k) (v6.1): each salarié's net and taxable monthly
     salary rise by k x his net monthly salary. No effect otherwise."""
@@ -806,6 +860,26 @@ def simulate(inp):
     rous_smic = [eff(t_smic(persons, 1500.0, cadre), smic_candidat="roussel")]
     rous_tva = [g_tva_elec, g_tva_elec + g_tva_carb]
 
+    # dupont-aignan (règles du 10/12/2026)
+    # smic : net porté à 1 600 EUR par baisse des cotisations salariales, une
+    # seule lecture (voir t_dupont_smic).
+    da_smic = [eff(t_dupont_smic(persons))]
+    # tva_accise : TVA supprimée sur l'accise des carburants, gain direct annuel.
+    # Lectures : (a) 20 % de l'accise du carburant du foyer par litre ;
+    # (b) 0,13 EUR par litre (« 13 centimes », chiffre du candidat).
+    da_tva = [DA_TVA_SUR_ACCISE * accise * litres, DA_TVA_PAR_LITRE * litres]
+    # qf_af : quotient familial et allocations familiales « au niveau de 2012 ».
+    # Chaque lecture applique les deux changements à la fois : plafond par
+    # demi-part de 2 336 EUR (lecture 1) ou 3 000 EUR (lecture 2), et allocations
+    # familiales au montant plein quel que soit le revenu. Sans enfant : une
+    # seule lecture, sans effet.
+    if enfants >= 1:
+        da_qf_kw = [{"plafond_qf": P, "af_non_modulees": True}
+                    for P in DA_PLAFONDS_QF]
+    else:
+        da_qf_kw = [{}]
+    da_qf = [eff(_copy(persons), **kw) if kw else 0.0 for kw in da_qf_kw]
+
     mesures = {
         "melenchon": {"smic": _mm(smic1700), "af10": _mm(af10),
                       "cantine": _mm(cantine), "pensions10": _mm(pensions10)},
@@ -829,6 +903,8 @@ def simulate(inp):
         "tondelier": {"smic": _mm(tond_smic),
                       "abattement_pensions": _mm(tond_abat)},
         "roussel": {"smic": _mm(rous_smic), "tva_energie": _mm(rous_tva)},
+        "dupont-aignan": {"smic": _mm(da_smic), "tva_accise": _mm(da_tva),
+                          "qf_af": _mm(da_qf)},
     }
 
     # --- candidate totals: measures applied together ---------------------
@@ -873,6 +949,12 @@ def simulate(inp):
     # roussel: SMIC 1500 + energy VAT readings (direct gains, additive)
     rous_tot = [rous_smic[0] + g for g in rous_tva]
 
+    # dupont-aignan: SMIC + quotient familial et AF dans le même foyer (un seul
+    # calcul du revenu disponible), plus le gain direct de la TVA sur l'accise ;
+    # toutes les combinaisons des lectures de qf_af et de tva_accise.
+    da_tot = [eff(t_dupont_smic(persons), **kw) + g
+              for kw in da_qf_kw for g in da_tva]
+
     candidats = {
         "melenchon": _mm(mel),
         "ruffin": _mm(smic1600),
@@ -887,6 +969,7 @@ def simulate(inp):
         "villepin": _mm(villepin),
         "tondelier": _mm(tond_tot),
         "roussel": _mm(rous_tot),
+        "dupont-aignan": _mm(da_tot),
     }
 
     base_out = {k: base[k] for k in

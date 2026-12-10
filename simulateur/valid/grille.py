@@ -69,3 +69,4 @@ if __name__ == "__main__":
     print(collections.Counter(e[1] if e[0] != "T" else "transmission." + e[3] for e in ecarts_c2).most_common(12))
     json.dump({"c2": ecarts_c2[:300], "js": ecarts_js[:50]}, open("/tmp/ecarts.json", "w"), default=str)
     for e in ecarts_c2[:8]: print("  ", e, S[e[0]] if e[0] != "T" else "")
+    sys.exit(1 if ecarts_c2 or ecarts_js else 0)   # bloquant depuis le 10/12/2026 : un écart entre calculateurs arrêtait la chaîne sans le dire

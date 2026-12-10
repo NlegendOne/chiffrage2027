@@ -32,6 +32,10 @@ def bloc(html, nom):
 
 def construire(nom, ancienne, sortie):
     gab = open(os.path.join(DEPOT, "gabarits", "pages", f"{nom}.html"), encoding="utf-8").read()
+    if nom == "et-pour-moi":   # contrôle du 10/12/2026 : le moteur copié dans le gabarit doit être simulateur/moteur.js, à l'octet près
+        i = gab.index("<script>/* Moteur du simulateur") + len("<script>")
+        assert gab[i:gab.index("</script>", i)].strip() == open(os.path.join(DEPOT, "simulateur", "moteur.js"), encoding="utf-8").read().strip(), \
+            "le moteur du gabarit et-pour-moi.html diffère de simulateur/moteur.js : recopier moteur.js dans le gabarit"
     src = open(ancienne, encoding="utf-8").read()
     out = gab
     for b in BLOCS[nom]:
