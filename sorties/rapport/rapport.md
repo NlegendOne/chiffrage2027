@@ -3252,7 +3252,7 @@ Application. Les 28 et 29 novembre 2026, les sources citées sans avoir été ou
 2. Horizon des coûts de retraite : certains repères de tiers portent sur un horizon antérieur à 2032 et sont comptés en 2032 ; la suspension de la réforme de 2023 votée en LFSS 2026 n'est pas intégrée aux repères antérieurs.
 3. Quand le chiffre d'un promoteur de la mesure sert de repère, il peut rendre nul l'écart qu'il défend ; l'origine de chaque repère est affichée.
 4. Les mesures déjà inscrites au PLF 2027 (gel de prestations) sont comptées dans le solde du programme qui les reprend, la référence étant le déficit de 2026.
-5. Les autres candidatures relevées (Nathalie Arthaud, Olivier Becht, Xavier Bertrand, Nicolas Dupont-Aignan et d'autres), sans programme analysé, restent hors de la grille.
+5. Les autres candidatures relevées (Nathalie Arthaud, Olivier Becht, Xavier Bertrand et d'autres) ne sont pas analysées : elles ne remplissent pas le critère du dossier (annexe B), qui retient depuis le 10 décembre 2026 les candidats déclarés à au moins 2 % dans un sondage récent.
 6. Les lignes au mécanisme douteux, sans obstacle juridique documenté, sont non créditées, faute de catégorie propre.
 7. Un même repère pour une même mesure a été imposé là où un calcul de contrôle ou la relecture des verdicts a relevé l'écart, sans revue systématique de toutes les mesures communes (salaires des enseignants, ISF, successions, chiffrages de l'Unédic).
 8. La règle de l'estimation basse des tiers est générale, sans revue ligne par ligne de son application.
@@ -3685,6 +3685,12 @@ Les changements de résultat de la grille que les corrections ci-dessous décriv
 *En bref : Le texte sur les renouvelables d'Éric Zemmour cite exactement la décision du Conseil constitutionnel ; aucun montant ne change.*
 
 **Énergies renouvelables : la décision du Conseil constitutionnel citée exactement (10 décembre 2026).** Le texte de détail de la fin du soutien aux renouvelables d'Éric Zemmour disait que mettre fin aux contrats en cours « porte atteinte à des contrats légalement conclus ». La décision du 28 décembre 2020 dit que la loi ne peut y porter atteinte sans motif d'intérêt général suffisant ; elle a d'ailleurs admis une baisse de tarifs. Le texte reprend désormais cette formule, la même que chez Nicolas Dupont-Aignan. La mesure reste juridiquement fragile ; aucun montant ne change.
+
+<!--c:C-2026-12-10-09-->
+
+*En bref : L'annexe C et la description du jeu de données ne rangent plus Nicolas Dupont-Aignan parmi les candidatures non analysées, et la version des données porte la date du 10 décembre ; aucun montant ne change.*
+
+**Annexe C et données : Nicolas Dupont-Aignan n'est plus compté parmi les candidatures non analysées (10 décembre 2026).** Publiée à l'entrée de Nicolas Dupont-Aignan, la version de 16 h 57 le rangeait encore, à la limite 5 de l'annexe C, parmi les candidatures « sans programme analysé » qui « restent hors de la grille », alors que sa fiche est en ligne. La description du périmètre du jeu de données parlait encore de candidats « ajoutés par l'auteur », et la version des données affichée sur « Le budget » et « Et pour moi ? » restait datée du 8 décembre. Les deux textes disent désormais le critère du dossier, et la version porte la date du 10 décembre ; aucun montant ni verdict ne change.
 
 #### 9 décembre 2026
 
