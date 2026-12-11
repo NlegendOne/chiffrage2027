@@ -744,13 +744,13 @@
     "libelle": "Supprimer l'exonération de taxe foncière sur l'éolien et augmenter la taxe éolienne en mer",
     "annonce_md": 0.2,
     "annonce": "+0,2",
-    "compte_md": 0.2,
-    "compte": "+0,2",
+    "compte_md": 0,
+    "compte": "0,0",
     "fragile": false,
-    "facon": "creditee",
+    "facon": "non",
     "verdict": null,
     "detail": [
-     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "La candidate chiffre à 0,2 Md€ par an la suppression de l'exonération de taxe foncière sur l'éolien et la hausse de la taxe éolienne en mer. L'administration ne sait pas estimer le coût de l'exonération de taxe foncière et de CFE des mâts d'éoliennes (direction de la législation fiscale, citée dans une question écrite au Sénat du 11/04/2024, S502), et la hausse de taxe n'a pas de taux. Nous ne comptons rien : un coût officiel introuvable ne compte pas, et une hausse d'impôt sans taux n'est comptée chez aucun candidat (méthode, § 2, règle 19). Autre hypothèse, la plus favorable à la candidate : le montant annoncé. Historique : jusqu'au 11/12/2026, la ligne était comptée au chiffre de la candidate, le levier étant nommé (choix de l'auteur du 11/12/2026)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -1647,13 +1647,13 @@
     "libelle": "Economies sur la politique de logement social - dont la fin d'exonération de TF sur les bailleurs sociaux",
     "annonce_md": 3.2,
     "annonce": "+3,2",
-    "compte_md": 3.2,
-    "compte": "+3,2",
+    "compte_md": 0.7,
+    "compte": "+0,7",
     "fragile": false,
-    "facon": "creditee",
+    "facon": "non",
     "verdict": null,
     "detail": [
-     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "La candidate chiffre à 3,2 Md€ par an des « économies sur la politique de logement social », dont la fin de l'exonération de taxe foncière des bailleurs sociaux. Seul cet élément a un coût officiel : 0,7 Md€ en 2015, dont près de 95 % à la charge des collectivités (Cour des comptes, référé S2017-1737, S498). Nous comptons 0,7 Md€ : le reste de la ligne n'a pas de taille (méthode, § 2, règle 19). Le coût de 2015 est pris tel quel, pour l'ensemble des logements exonérés ; une recette des collectivités améliore le solde public (règle 18), et les bailleurs sociaux ne font pas partie des administrations publiques (l'Insee compte leur cotisation à la caisse de garantie du logement social comme un impôt, S499). Autre hypothèse, la plus favorable à la candidate : le montant annoncé. Historique : jusqu'au 11/12/2026, la ligne était comptée au chiffre de la candidate, le levier étant nommé (choix de l'auteur du 11/12/2026)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -1704,13 +1704,13 @@
     "libelle": "Baisse du train de vie de l'État (Élysée, AN, Sénat, CESE, CESER, etc.)",
     "annonce_md": 0.54,
     "annonce": "+0,54",
-    "compte_md": 0.54,
-    "compte": "+0,54",
+    "compte_md": 0,
+    "compte": "0,0",
     "fragile": false,
-    "facon": "creditee",
+    "facon": "non",
     "verdict": null,
     "detail": [
-     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "La candidate chiffre à 0,54 Md€ par an une « baisse du train de vie de l'État (Élysée, AN, Sénat, CESE, CESER, etc.) ». La liste est ouverte et aucune baisse n'a de taille par institution : rien ne se chiffre sur une donnée officielle. Nous ne comptons rien (méthode, § 2, règle 19). Autre hypothèse, la plus favorable à la candidate : le montant annoncé. Historique : jusqu'au 11/12/2026, la ligne était comptée au chiffre de la candidate, le levier étant nommé (choix de l'auteur du 11/12/2026)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -1933,13 +1933,13 @@
     "libelle": "Supprimer le passage obligé par le médecin avant d'aller chez le kiné et autres spécialistes",
     "annonce_md": 1.4,
     "annonce": "+1,4",
-    "compte_md": 1.4,
-    "compte": "+1,4",
+    "compte_md": 0,
+    "compte": "0,0",
     "fragile": false,
-    "facon": "creditee",
+    "facon": "non",
     "verdict": null,
     "detail": [
-     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "La candidate chiffre à 1,4 Md€ par an la suppression du passage obligé par le médecin avant d'aller chez le kiné « et autres spécialistes ». C'est la suppression d'une règle d'accès aux soins, non d'une dépense : aucun coût officiel ne la chiffre, et la liste des spécialistes est ouverte. Nous ne comptons rien (méthode, § 2, règle 19). Autre hypothèse, la plus favorable à la candidate : le montant annoncé. Historique : jusqu'au 11/12/2026, la ligne était comptée au chiffre de la candidate, le levier étant nommé (choix de l'auteur du 11/12/2026)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -1990,13 +1990,13 @@
     "libelle": "Rationaliser les structures et les aides aux professionnels (supprimer les CPTS, usage du DPC, etc)",
     "annonce_md": 0.42,
     "annonce": "+0,42",
-    "compte_md": 0,
-    "compte": "0,0",
+    "compte_md": 0.1752,
+    "compte": "+0,18",
     "fragile": false,
     "facon": "non",
     "verdict": null,
     "detail": [
-     "Rien n'est compté : la liste est ouverte (« etc. »), comme pour le plan repris par Éric Zemmour."
+     "La candidate chiffre à 0,42 Md€ par an la rationalisation des structures et des aides aux professionnels de santé (« supprimer les CPTS, usage du DPC, etc. »). Seule la suppression des communautés professionnelles territoriales de santé (CPTS) a un coût officiel : l'assurance maladie leur a versé 175,2 M€ en 2025 (IGAS, novembre 2026, S500). Nous comptons 0,175 Md€ : « rationaliser », l'« usage du DPC » et « etc. » n'ont pas de taille (méthode, § 2, règle 19). Autre hypothèse, la plus favorable à la candidate : le montant annoncé. Historique : jusqu'au 11/12/2026, rien n'était compté, la liste étant ouverte (choix de l'auteur du 11/12/2026)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -2047,13 +2047,13 @@
     "libelle": "Réduire le coût des produits de santé (recentrage du 100 % Santé optique sur des lunettes fabriquées […]",
     "annonce_md": 0.41,
     "annonce": "+0,41",
-    "compte_md": 0.41,
-    "compte": "+0,41",
+    "compte_md": 0,
+    "compte": "0,0",
     "fragile": false,
-    "facon": "creditee",
+    "facon": "non",
     "verdict": null,
     "detail": [
-     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "La candidate chiffre à 0,41 Md€ par an, à partir de 2029, la baisse du coût des produits de santé, dont le recentrage du 100 % Santé optique sur des lunettes fabriquées en France. « Réduire » n'a pas de taille, et le coût officiel du périmètre visé n'a pas été trouvé. Nous ne comptons rien (méthode, § 2, règle 19). Autre hypothèse, la plus favorable à la candidate : le montant annoncé. Historique : jusqu'au 11/12/2026, la ligne était comptée au chiffre de la candidate, le levier étant nommé (choix de l'auteur du 11/12/2026)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -2066,13 +2066,13 @@
     "libelle": "Suppression des salles de shoot et autres politiques contestables",
     "annonce_md": 0.01,
     "annonce": "+0,01",
-    "compte_md": 0.01,
-    "compte": "+0,01",
+    "compte_md": 0,
+    "compte": "0,0",
     "fragile": false,
-    "facon": "creditee",
+    "facon": "non",
     "verdict": null,
     "detail": [
-     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "La candidate chiffre à 0,01 Md€ par an la suppression des salles de shoot « et autres politiques contestables ». Les haltes soins addictions sont une expérimentation que la loi de financement de la sécurité sociale pour 2026 prolonge jusqu'au 31 décembre 2027 (S501) : en droit actuel, elles n'existent plus en 2032, et les supprimer n'y rapporte rien. Les « autres politiques contestables » ne sont pas désignées. Nous ne comptons rien (méthode, § 2, règle 19). Autre hypothèse, la plus favorable à la candidate : le montant annoncé. Historique : jusqu'au 11/12/2026, la ligne était comptée au chiffre de la candidate, le levier étant nommé (choix de l'auteur du 11/12/2026)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -2608,13 +2608,13 @@
     "libelle": "Taxe sur les transactions financières",
     "annonce_md": 5.0,
     "annonce": "+5,0",
-    "compte_md": 5.0,
-    "compte": "+5,0",
+    "compte_md": 0,
+    "compte": "0,0",
     "fragile": false,
-    "facon": "creditee",
+    "facon": "non",
     "verdict": null,
     "detail": [
-     "Le levier est identifié (une taxe existante, relevée), mais ni le taux ni l'assiette ne sont publiés : nous comptons le chiffre du candidat. Il n'existe ni repère, ni chiffrage d'un tiers, ni calcul de l'auteur sur le même périmètre : le solde strict, publié à côté, ne compte pas cette ligne. Historique : le repère de 3 Md€ attribué jusqu'au 29/11/2026 à l'Institut Montaigne ne figure pas dans sa publication, qui donne 9,3 Md€ pour un autre périmètre (taux de 0,5 %, transactions de la journée ; législatives 2024) ; correction du 05/12/2026."
+     "Le candidat chiffre à 5 Md€ la hausse des taxes sur les transactions financières, sans taux ni assiette. Il n'existe ni repère, ni chiffrage d'un tiers, ni calcul de l'auteur sur le même périmètre. Nous ne comptons rien : une hausse d'impôt sans taux ni assiette n'est comptée chez aucun candidat (méthode, § 2, règle 19). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : le repère de 3 Md€ attribué jusqu'au 29/11/2026 à l'Institut Montaigne ne figure pas dans sa publication, qui donne 9,3 Md€ pour un autre périmètre (taux de 0,5 %, transactions de la journée ; législatives 2024) ; correction du 05/12/2026. Jusqu'au 11/12/2026, la ligne était comptée au chiffre du candidat, le levier étant identifié (choix de l'auteur du 11/12/2026)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -2728,13 +2728,13 @@
     "libelle": "Niches fiscales et sociales",
     "annonce_md": 22.0,
     "annonce": "+22,0",
-    "compte_md": 22.0,
-    "compte": "+22,0",
+    "compte_md": 0,
+    "compte": "0,0",
     "fragile": false,
-    "facon": "creditee",
+    "facon": "non",
     "verdict": null,
     "detail": [
-     "Nous comptons le montant du candidat. Les niches ont été nommées en conférence de presse le 14 octobre 2026 (S446, à 50 min 42 : crédit d'impôt recherche, pacte Dutreil, crédit d'impôt pour l'emploi à domicile, niche Copé, « retraite et épargne salariale » (transcription automatique, peu claire à cet endroit), cotisations patronales sur les heures supplémentaires, exonérations ramenées de 3 à 2 SMIC, assurance-vie, démembrement, « et cetera »), à « raboter », sans taux ni montant par niche : la liste est connue, les taux ne le sont pas (méthode, § 2), et aucun repère ne permet de vérifier un rabot sans taux. Cette ligne est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne. Historique : jusqu'au 7 décembre 2026, la ligne n'était pas comptée, faute de liste dans le document écrit (choix de l'auteur du 7 décembre 2026)."
+     "Le candidat chiffre à 22 Md€ le « rabotage et la suppression des niches fiscales et sociales les plus injustes ». Les niches ont été nommées en conférence de presse le 14 octobre 2026 (S446, à 50 min 42 : crédit d'impôt recherche, pacte Dutreil, crédit d'impôt pour l'emploi à domicile, niche Copé, « retraite et épargne salariale » (transcription automatique, peu claire à cet endroit), cotisations patronales sur les heures supplémentaires, exonérations ramenées de 3 à 2 SMIC, assurance-vie, démembrement, « et cetera »), à « raboter », sans taux ni montant par niche, et sans dire lesquelles seraient supprimées. Un rabot sans taille ne se chiffre pas sur une donnée officielle ; le seul élément qui a une taille, les exonérations ramenées à 2 SMIC, est compté sur sa propre ligne. Nous ne comptons rien ici (méthode, § 2, règle 19). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : jusqu'au 7 décembre 2026, la ligne n'était pas comptée, faute de liste dans le document écrit ; du 7 au 11 décembre 2026, elle était comptée au chiffre du candidat, la liste étant connue (choix de l'auteur du 11/12/2026)."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -3211,13 +3211,13 @@
     "libelle": "Exonérations de cotisations interrompues au-dessus de 2 SMIC",
     "annonce_md": null,
     "annonce": "non chiffré",
-    "compte_md": 0.0,
-    "compte": "0,0",
+    "compte_md": 8.0,
+    "compte": "+8,0",
     "fragile": false,
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat veut « interrompre cette subvention au-dessus de 2 SMIC » (p. 14), sans chiffrer l'économie. Même repère que pour le programme de Marine Tondelier : 8 Md€ au-delà de 2 SMIC (A.-L. Delatte, citée au Sénat, S304), 6 Md€ selon G. Cette ; ces repères sont antérieurs à la réforme des allègements de 2026. La mesure est comprise dans les 22 Md€ de niches, comptés depuis le 7 décembre 2026 (la conférence de presse du 14 octobre 2026 la cite dans la même liste, S446) : rien n'est compté ici, pour ne pas la compter deux fois (méthode, § 2)."
+     "Le candidat veut « interrompre cette subvention au-dessus de 2 SMIC » (p. 14), sans chiffrer l'économie. Même repère que pour le programme de Marine Tondelier : 8 Md€ au-delà de 2 SMIC (A.-L. Delatte, citée au Sénat, S304), 6 Md€ selon G. Cette ; ces repères sont antérieurs à la réforme des allègements de 2026. Nous comptons 8 Md€, le haut de la fourchette : notre incertitude profite au candidat (méthode, § 2). Autre hypothèse : 6 Md€. Historique : du 7 au 11 décembre 2026, rien n'était compté ici, la mesure étant comprise dans les 22 Md€ de niches, alors comptés au chiffre du candidat (choix de l'auteur du 11/12/2026)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -6034,13 +6034,13 @@
     "libelle": "Suppression d'autres structures (Arcom, Conseil national du bruit, HCE, Observatoire de la laïcité, Haut Comité pour le logement…)",
     "annonce_md": 1.0,
     "annonce": "+1,0",
-    "compte_md": 0,
-    "compte": "0,0",
-    "fragile": false,
-    "facon": "non",
+    "compte_md": 0.04998,
+    "compte": "+0,05",
+    "fragile": true,
+    "facon": "fragile",
     "verdict": null,
     "detail": [
-     "Rien n'est compté : la liste est ouverte (« … ») et son périmètre n'est pas défini. Autre hypothèse, la plus favorable au candidat : le montant annoncé."
+     "Le candidat chiffre à 1 Md€ la suppression d'« autres structures » (Arcom, Conseil national du bruit, HCE, Observatoire de la laïcité, Haut Comité pour le logement…), liste ouverte. Un seul élément a un budget officiel : l'Arcom, 49,98 M€ de crédits au projet de loi de finances pour 2027 (Sénat, S496). Pour le Conseil national du bruit, le HCE et le Haut Comité pour le logement, aucun budget propre n'a été trouvé ; l'Observatoire de la laïcité a déjà été supprimé en 2021. Nous comptons 0,050 Md€, mais seulement dans le solde avec les mesures juridiquement fragiles : l'Arcom est le coordinateur pour les services numériques que le règlement européen sur les services numériques oblige la France à désigner (art. 49 ; Conseil d'État, 17/10/2025, S497), et le candidat ne dit pas qui reprendrait ses missions (méthode, § 1 et § 2, règle 19). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : jusqu'au 11/12/2026, rien n'était compté, la liste étant ouverte (choix de l'auteur du 11/12/2026)."
     ],
     "phare": false,
     "hors_annonce": false,
