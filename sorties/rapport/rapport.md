@@ -3573,10 +3573,11 @@ Ces candidatures ont été relevées au 14/11/2026 ; Xavier Bertrand, Nathalie A
 
 ## Annexe F. Historique des versions
 
-Le rapport a été publié puis révisé les 14, 15 et 16 novembre 2026, mis à jour les 24 et 27 novembre, puis corrigé les 28 et 29 novembre et le 5 décembre, et mis à jour les 6, 7, 8, 9 et 10 décembre ; chaque ligne résume une étape, de la plus récente à la plus ancienne.
+Le rapport a été publié puis révisé les 14, 15 et 16 novembre 2026, mis à jour les 24 et 27 novembre, puis corrigé les 28 et 29 novembre et le 5 décembre, mis à jour les 6, 7, 8, 9 et 10 décembre, et corrigé le 11 décembre ; chaque ligne résume une étape, de la plus récente à la plus ancienne.
 
 | Date | Ce qui a changé |
 | --- | --- |
+| 11/12/2026 | **Corrections du 11 décembre.** La page « Signaler une erreur » annonce un droit de réponse pour les équipes de campagne : leur réponse est publiée telle quelle sur la fiche de leur candidat, datée, suivie s'il y a lieu de la nôtre. Aucun montant, aucun résultat de la grille ne change. |
 | 10/12/2026 | **Mise à jour du 10 décembre.** Les candidats analysés suivent une règle écrite : candidats déclarés, au moins 2 % dans une hypothèse d'un sondage des trois derniers mois. Nicolas Dupont-Aignan entre dans la grille, avec le plan de financement de Debout la France du 16 novembre 2026, lu en entier et relevé deux fois. Bernard Cazeneuve sort du dossier ; sa fiche est gardée. La suppression du CESE devient juridiquement fragile chez Éric Zemmour, comme chez Nicolas Dupont-Aignan. |
 | 10/12/2026 | **Corrections du 10 décembre.** Les textes de détail de deux fiches (Raphaël Glucksmann, Édouard Philippe) sont précisés après une relecture indépendante : le montant compté est écrit dans chaque texte où il manquait. Aucun montant, aucun résultat de la grille ne change. |
 | 09/12/2026 | **Corrections du 9 décembre.** La bibliographie est complétée : 37 sources lues depuis le 6 décembre y manquaient (S426 à S462). La définition de « Et le déficit ? » au glossaire est raccourcie. Aucun montant, aucun résultat de la grille ne change. |
@@ -3639,7 +3640,7 @@ Quand un candidat change un objectif, une mesure ou un chiffre, sa version la pl
 
 ## Corrections
 
-Cette section date chaque correction apportée au rapport après sa première publication. Dernière mise à jour : 10 décembre 2026 (données au 10 décembre 2026).
+Cette section date chaque correction apportée au rapport après sa première publication. Dernière mise à jour : 11 décembre 2026 (données au 10 décembre 2026).
 
 Les corrections sont rangées en trois rubriques, la plus récente d'abord dans chacune : erreurs corrigées et données mises à jour ; annonces et programmes des candidats ; méthode, choix de calcul et présentation. Le tableau qui ouvre la section reprend les résultats de la grille qui ont changé. L'axe « Et le déficit ? » s'appelait « Ça tient ? » et se notait de A à D : les lignes datées gardent le texte de leur date.
 
@@ -4255,6 +4256,14 @@ Les soldes de David Lisnard (-210,0 puis -210,1) et de Jean-Luc Mélenchon (-169
 **Ligne ajoutée.** Éric Zemmour annonce la suppression des « principaux impôts de production » (entretien au JDD du 15/11/2026, discours de Toulon du 21/11/2026), sans dire lesquels ni combien. La mesure apparaît dans sa fiche comme une ligne floue, non chiffrée, comme les niches de Dominique de Villepin. Un comparateur de tiers donne une liste et un montant (16 Md€), sans source : ils ne sont pas repris. Sans effet sur un solde ni sur une lettre.
 
 ### Méthode, choix de calcul et présentation
+
+#### 11 décembre 2026
+
+<!--c:C-2026-12-11-01-->
+
+*En bref : La page « Signaler une erreur » annonce le droit de réponse des équipes de campagne ; aucun montant ne change.*
+
+**Droit de réponse des équipes de campagne (11 décembre 2026).** La page « Signaler une erreur » dit comment une équipe de campagne peut faire publier sa réponse sur la fiche de son candidat : texte publié tel quel, daté, avec le passage concerné, suivi s'il y a lieu de notre réponse, et réponse sous 7 jours. Elle rappelle le droit de réponse prévu par la loi, ouvert à toute personne nommée sur le site. Aucun montant ni verdict ne change.
 
 #### 10 décembre 2026
 
