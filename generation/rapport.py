@@ -181,12 +181,13 @@ def bloc_fiche(c, quoi, gr):
         an = ct["annonce"]
         ann = (f"| Ce que le programme annonce | {fmt(an['solde_md'], 1, True)} Md€ en 2032 (total des {an['annonces_chiffrees']} annonces chiffrées du candidat, calcul de l'auteur) |"
                if an.get("solde_md") is not None else "| Ce que le programme annonce | Trop peu d'annonces chiffrées pour un total |")
-        return [ann, f"| Et le déficit ? | **{AX[c['id']]['libelle']}** : {fmt(ct['solde_2032_md'], 1, True)} Md€ en 2032 ({pts} point{'s' if abs(ct['solde_2032_points']) >= 2 else ''} de PIB).{reserves_axe(c['id'])} |"]
+        # Le libellé de l'axe dit déjà le montant (sorties/axe_deficit.json) : il n'est pas suivi du solde signé (doublon relevé le 09/12/2026, retiré le 11/12/2026).
+        return [ann, f"| Et le déficit ? | **{AX[c['id']]['libelle']}** en 2032 ({pts} point{'s' if abs(ct['solde_2032_points']) >= 2 else ''} de PIB).{reserves_axe(c['id'])} |"]
     if quoi == "fragiles":
         strict = (f"| Solde strict | {fmt(ct['solde_strict_md'], 1, True)} Md€ : sans les {fmt(ct['credite_au_seul_chiffre_md'], 1)} Md€ d'économies et de recettes créditées au seul chiffre du candidat |"
                   if ct.get("credite_au_seul_chiffre_md") else "| Solde strict | Identique : aucune économie ni recette créditée au seul chiffre du candidat |")
         return ["| Avec les mesures juridiquement fragiles | Aucune mesure fragile |" if not ct["mesures_fragiles"] else
-                f"| Avec les mesures juridiquement fragiles | **{AX[c['id']]['avec_fragiles']['libelle']}** : {fmt(ct['solde_avec_fragiles_md'], 1, True)} Md€ |", strict]
+                f"| Avec les mesures juridiquement fragiles | **{AX[c['id']]['avec_fragiles']['libelle']}** en 2032 |", strict]
     if quoi == "fiables":
         if vr["rien_a_verifier"]:
             n = vr["lignes_confrontees"]

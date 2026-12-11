@@ -327,7 +327,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par la candidate : il est compté en entier (méthode, § 2)."
+     "Annonce de la candidate au niveau de 2032 : 0,1 Md€. Nous comptons 0,1 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -424,7 +424,7 @@
     "verdict": "Surestimé",
     "detail": [
      "Même mesure chiffrée par l'Institut Montaigne (législatives 2024, S358) : 2,6 Md€ par an, entre 0,6 et 3,0. Le dossier annonce 12,2 Md€. Jusqu'au 4 décembre 2026, le repère était celui de mesures voisines (cinq ans de séjour, 1,6 à 2,7 Md€ ; retrait de toutes les aides aux étrangers extra-européens, 6,7 Md€). Mesure juridiquement fragile, hors du solde principal, comptée avec les mesures fragiles. Origine : chiffrage d'un tiers (Institut Montaigne), 2024.",
-     "Dans le solde de 2032 : Condition de cinq ans (ici d'emploi) avant les prestations de solidarité : la mesure est juridiquement fragile pour tous les candidats (méthode, § 1), et confrontée. L'Institut Montaigne a chiffré la même mesure (législatives 2024) : 2,6 Md€ (de 0,6 à 3,0 Md€). Nous retenons 3,0 Md€, la valeur sourcée la plus favorable à la candidate, comptée seulement avec les mesures fragiles. Autre hypothèse : 0,6 Md€. Historique : jusqu'au 04/12/2026, le repère était celui de mesures voisines (1,6 à 6,7 Md€) ; correction du 05/12/2026."
+     "Dans le solde de 2032 : Le dossier réserve les prestations de solidarité aux étrangers qui ont travaillé cinq ans en France. L'Institut Montaigne a chiffré la même mesure (législatives 2024) : 2,6 Md€ (de 0,6 à 3,0 Md€) ; la ligne est confrontée. Nous comptons 3,0 Md€, la valeur sourcée la plus favorable à la candidate, mais seulement avec les mesures fragiles : la condition de cinq ans (ici d'emploi) avant les prestations de solidarité est juridiquement fragile pour tous les candidats (méthode, § 1). Autre hypothèse : 0,6 Md€. Historique : jusqu'au 04/12/2026, le repère était celui de mesures voisines (1,6 à 6,7 Md€) ; correction du 05/12/2026."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -502,7 +502,7 @@
     "verdict": "Surestimé de 2,0 à 3,3 Md€",
     "detail": [
      "Même mesure chiffrée par l'Institut Montaigne (législatives 2024, S359) : 3,8 Md€ par an, entre 2,6 et 3,9 ; le haut reprend l'hypothèse du RN de 2022. Le dossier annonce 5,9 Md€. Jusqu'au 6 décembre 2026, ce chiffrage était cité sans que la ligne soit confrontée. Mesure juridiquement fragile, hors du solde principal, comptée avec les mesures fragiles. Origine : chiffrage d'un tiers (Institut Montaigne), 2024.",
-     "Dans le solde de 2032 : Prestations réservées selon la nationalité : l'obstacle constitutionnel est documenté, comme pour le programme d'Éric Zemmour. La mesure est juridiquement fragile et confrontée (méthode, § 1). L'Institut Montaigne a chiffré la même mesure (législatives 2024, S359) : 3,8 Md€ (de 2,6 à 3,9 Md€). Nous retenons 3,9 Md€, la valeur sourcée la plus favorable à la candidate, comptée seulement avec les mesures fragiles. Autre hypothèse : 2,6 Md€. Ligne confrontée depuis le 07/12/2026 (jusque-là, le chiffrage était cité pour mémoire)."
+     "Dans le solde de 2032 : Le dossier réserve les prestations familiales aux foyers dont au moins un des parents est français. L'Institut Montaigne a chiffré la même mesure (législatives 2024, S359) : 3,8 Md€ (de 2,6 à 3,9 Md€) ; la ligne est confrontée. Nous comptons 3,9 Md€, la valeur sourcée la plus favorable à la candidate, mais seulement avec les mesures fragiles : réserver des prestations selon la nationalité se heurte à un obstacle constitutionnel documenté, comme pour le programme d'Éric Zemmour (méthode, § 1). Autre hypothèse : 2,6 Md€. Historique : ligne confrontée depuis le 07/12/2026 (jusque-là, le chiffrage était cité pour mémoire)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -922,7 +922,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par la candidate : il est compté en entier (méthode, § 2)."
+     "Annonce de la candidate au niveau de 2032 : 0,1 Md€. Nous comptons 0,1 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -941,7 +941,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par la candidate : il est compté en entier (méthode, § 2)."
+     "Annonce de la candidate au niveau de 2032 : 3,5 Md€. Nous comptons 3,5 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -999,7 +999,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par la candidate : il est compté en entier (méthode, § 2)."
+     "Annonce de la candidate au niveau de 2032 : 1 Md€. Nous comptons 1 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -1018,7 +1018,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par la candidate, compté en entier. Le repère disponible porte sur une exonération sans plafond : ce n'est qu'une borne haute. Autre hypothèse : un coût de 3,7 Md€ (Institut Montaigne, 2024, exonération sans plafond)."
+     "Annonce de la candidate au niveau de 2032 : 2 Md€. Nous comptons 2 Md€ : un coût annoncé est compté en entier (méthode, § 2). Le repère disponible porte sur une exonération sans plafond : ce n'est qu'une borne haute. Autre hypothèse : un coût de 3,7 Md€ (Institut Montaigne, 2024, exonération sans plafond)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -1077,7 +1077,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par la candidate : il est compté en entier (méthode, § 2)."
+     "Annonce de la candidate au niveau de 2032 : 0,6 Md€. Nous comptons 0,6 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -1097,7 +1097,7 @@
     "verdict": "Sous-estimé possible",
     "detail": [
      "Le dossier ne publie ni le montant ni la durée du prêt. Sa version de 2022 (prêt de l'État jusqu'à 100 000 € à taux zéro, plus remboursé après le troisième enfant) est chiffrée 12,6 Md€ par an par l'Institut Montaigne, entre 3,5 et 30,8 (S362) ; l'Institut a repris 12,6 Md€ en 2024 pour le même intitulé (S363). Ces montants comprennent une hausse des taux d'intérêt sur toute la dette publique (7,5 Md€ au centre, 22,5 en haut), que notre calcul statique ne compte pas (méthode, § 2, règle 10). Hors cet effet : 5,1 Md€, entre 3,5 et 8,3 (calcul de l'auteur sur les composantes publiées). Le coût du dossier (3,9 Md€ en 2031) entre dans cette fourchette. Origine : chiffrage d'un tiers (Institut Montaigne), 2022.",
-     "Dans le solde de 2032 : Coût annoncé par la candidate, compté en entier (méthode, § 2). L'Institut Montaigne a chiffré la mesure dans sa version de 2022 (prêt jusqu'à 100 000 €, seule version aux paramètres publiés), reprise en 2024 sous le même intitulé : 12,6 Md€ (de 3,5 à 30,8 Md€), dont une hausse des taux sur toute la dette publique (7,5 Md€ au centre, 22,5 Md€ en haut) que le calcul statique ne compte pas (méthode, § 2). Hors cet effet : 5,1 Md€ (de 3,5 à 8,3 Md€), calcul de l'auteur. Le coût annoncé est dans la fourchette : l'écart est nul, et nous comptons 3,9 Md€. Autre hypothèse : 8,3 Md€. Historique : jusqu'au 04/12/2026, la ligne n'était pas confrontée ; correction du 05/12/2026."
+     "Dans le solde de 2032 : Annonce de la candidate au niveau de 2032 : 3,9 Md€. L'Institut Montaigne a chiffré la mesure dans sa version de 2022 (prêt jusqu'à 100 000 €, seule version aux paramètres publiés), reprise en 2024 sous le même intitulé : 12,6 Md€ (de 3,5 à 30,8 Md€), dont une hausse des taux sur toute la dette publique (7,5 Md€ au centre, 22,5 Md€ en haut) que le calcul statique ne compte pas (méthode, § 2). Hors cet effet : 5,1 Md€ (de 3,5 à 8,3 Md€), calcul de l'auteur. Le coût annoncé est dans la fourchette : l'écart est nul, et nous comptons 3,9 Md€. Autre hypothèse : 8,3 Md€. Historique : jusqu'au 04/12/2026, la ligne n'était pas confrontée ; correction du 05/12/2026."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -1192,7 +1192,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par la candidate, compté en entier (méthode, § 2). Il a été confirmé le 27/11/2026 par Jordan Bardella, compensé « à l'euro près » aux collectivités (AFP via franceinfo, Outremers360)."
+     "Annonce de la candidate au niveau de 2032 : 1,8 Md€. Nous comptons 1,8 Md€ : un coût annoncé est compté en entier (méthode, § 2). Il a été confirmé le 27/11/2026 par Jordan Bardella, compensé « à l'euro près » aux collectivités (AFP via franceinfo, Outremers360)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -1211,7 +1211,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par la candidate : il est compté en entier (méthode, § 2)."
+     "Annonce de la candidate au niveau de 2032 : 0,42 Md€. Nous comptons 0,42 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -1250,7 +1250,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par la candidate : il est compté en entier (méthode, § 2)."
+     "Annonce de la candidate au niveau de 2032 : 2,1 Md€. Nous comptons 2,1 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -1288,7 +1288,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par la candidate : il est compté en entier (méthode, § 2)."
+     "Annonce de la candidate au niveau de 2032 : 9 Md€. Nous comptons 9 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -1307,7 +1307,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par la candidate, compté en entier (méthode, § 2). Annonce du 27/11/2026 (conférence de presse sur les Outre-mer, Jordan Bardella) : effort de l'État « relevé de 10 %, soit près de 3 milliards d'euros supplémentaires d'ici 2032 » (AFP via franceinfo, Outremers360), « sur le quinquennat » selon LCP. C'est la même mesure, au même niveau en fin de mandat que dans le dossier. La lecture en cumul contredirait le profil annuel publié par le dossier, confirmé pour 2027 par le contre-budget du groupe RN : le montant compté ne change pas."
+     "Annonce de la candidate au niveau de 2032 : 3 Md€. Nous comptons 3 Md€ : un coût annoncé est compté en entier (méthode, § 2). Annonce du 27/11/2026 (conférence de presse sur les Outre-mer, Jordan Bardella) : effort de l'État « relevé de 10 %, soit près de 3 milliards d'euros supplémentaires d'ici 2032 » (AFP via franceinfo, Outremers360), « sur le quinquennat » selon LCP. C'est la même mesure, au même niveau en fin de mandat que dans le dossier. La lecture en cumul contredirait le profil annuel publié par le dossier, confirmé pour 2027 par le contre-budget du groupe RN : le montant compté ne change pas."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -1346,7 +1346,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par la candidate : il est compté en entier (méthode, § 2)."
+     "Annonce de la candidate au niveau de 2032 : 5,3 Md€. Nous comptons 5,3 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -1441,7 +1441,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Enveloppe de dépenses, comptée en entier."
+     "Enveloppe annoncée par la candidate, au niveau de 2032 : 15 Md€. Nous comptons 15 Md€ : une enveloppe annoncée est comptée en entier (méthode, § 2)."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -1805,7 +1805,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par la candidate : il est compté en entier (méthode, § 2)."
+     "Annonce de la candidate au niveau de 2032 : 0,2 Md€. Nous comptons 0,2 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -1844,7 +1844,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par la candidate, compté en entier. Autre hypothèse : si le seuil visé est celui de 60 % du revenu médian, la hausse est d'environ 250 € par mois, soit 4,19 Md€ (même repère que pour la hausse de l'AAH du programme de Marine Tondelier)."
+     "Annonce de la candidate au niveau de 2032 : 0,95 Md€. Nous comptons 0,95 Md€ : un coût annoncé est compté en entier (méthode, § 2). Autre hypothèse : si le seuil visé est celui de 60 % du revenu médian, la hausse est d'environ 250 € par mois, soit 4,19 Md€ (même repère que pour la hausse de l'AAH du programme de Marine Tondelier)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -1863,7 +1863,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par la candidate : il est compté en entier (méthode, § 2)."
+     "Annonce de la candidate au niveau de 2032 : 2 Md€. Nous comptons 2 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -1882,7 +1882,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par la candidate : il est compté en entier (méthode, § 2)."
+     "Annonce de la candidate au niveau de 2032 : 1,4 Md€. Nous comptons 1,4 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -2338,7 +2338,7 @@
     "facon": "fragile",
     "verdict": null,
     "detail": [
-     "La mesure est juridiquement fragile : la contribution au budget de l'UE est fixée par la décision ressources propres. L'obstacle est documenté, comme pour le retour au budget européen d'avant le Covid du plan repris par Éric Zemmour. Le montant de la candidate est compté tel quel, avec les mesures fragiles seulement."
+     "La candidate chiffre la mesure à 1,18 Md€. Nous comptons ce montant tel quel, 1,18 Md€, mais seulement avec les mesures fragiles : la contribution au budget de l'UE est fixée par la décision ressources propres. L'obstacle est documenté, comme pour le retour au budget européen d'avant le Covid du plan repris par Éric Zemmour."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -2357,7 +2357,7 @@
     "facon": "fragile",
     "verdict": null,
     "detail": [
-     "La mesure est juridiquement fragile : la contribution au budget de l'UE est fixée par la décision ressources propres, adoptée à l'unanimité des États membres. L'obstacle est documenté, pour le même motif que la pondération climatique de la contribution française. Le montant de la candidate est compté tel quel, avec les mesures fragiles seulement."
+     "La candidate chiffre la mesure à 13,12 Md€. Nous comptons ce montant tel quel, 13,12 Md€, mais seulement avec les mesures fragiles : la contribution au budget de l'UE est fixée par la décision ressources propres, adoptée à l'unanimité des États membres. L'obstacle est documenté, pour le même motif que la pondération climatique de la contribution française."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -2397,7 +2397,7 @@
     "detail": [
      "Verdict : surestimé possible (montant dans la fourchette des repères).",
      "Droits de douane collectés par la France et versés au budget de l'Union, nets des frais de perception qu'elle garde déjà : 2,132 Md€ en 2025 (annexe au projet de loi de finances pour 2027), 2,237 Md€ prévus pour 2027 (projet de budget de l'Union, Commission européenne, juillet 2026). Le dossier annonce 2,2 Md€. Mesure juridiquement fragile, hors du solde principal, comptée avec les mesures fragiles. Origine : donnée officielle (annexe au PLF 2027 ; projet de budget de l'Union pour 2027), 2025 et 2027.",
-     "Dans le solde de 2032 : La part des droits de douane est fixée par la décision ressources propres : la mesure est juridiquement fragile, et confrontée (méthode, § 1). Droits versés par la France au budget de l'Union, nets des frais de perception : 2,132 Md€ en 2025 (annexe au PLF 2027), 2,237 Md€ prévus pour 2027 (projet de budget de l'Union). Le montant annoncé est dans cette fourchette : il est compté tel quel avec les mesures fragiles. Ligne confrontée depuis le 07/12/2026."
+     "Dans le solde de 2032 : La candidate chiffre la mesure à 2,2 Md€. Droits versés par la France au budget de l'Union, nets des frais de perception : 2,132 Md€ en 2025 (annexe au PLF 2027), 2,237 Md€ prévus pour 2027 (projet de budget de l'Union). Le montant annoncé est dans cette fourchette. Nous comptons 2,2 Md€, mais seulement avec les mesures fragiles : la part des droits de douane est fixée par la décision ressources propres, et la mesure est juridiquement fragile (méthode, § 1). Historique : ligne confrontée depuis le 07/12/2026."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -2966,7 +2966,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier."
+     "Annonce du candidat au niveau de 2032 : 3 Md€. Nous comptons 3 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -2985,7 +2985,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier."
+     "Annonce du candidat au niveau de 2032 : 3 Md€. Nous comptons 3 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3004,7 +3004,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier."
+     "Annonce du candidat au niveau de 2032 : 2,6 Md€. Nous comptons 2,6 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3023,7 +3023,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier."
+     "Annonce du candidat au niveau de 2032 : 2 Md€. Nous comptons 2 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3042,7 +3042,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier."
+     "Annonce du candidat au niveau de 2032 : 7 Md€. Nous comptons 7 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -5186,7 +5186,7 @@
     "facon": "fragile",
     "verdict": null,
     "detail": [
-     "La mesure est juridiquement fragile : l'économie est conditionnée au référendum. Elle est hors du solde principal, et comptée au montant du candidat avec les mesures fragiles. Même traitement que pour la condition de cinq ans de résidence, pour tous les candidats (choix de l'auteur du 15/11/2026)."
+     "Le candidat chiffre l'économie à 0,9 Md€, conditionnée à un référendum. Nous comptons 0,9 Md€, mais seulement avec les mesures juridiquement fragiles : l'économie dépend du référendum, et la mesure est hors du solde principal. Même traitement que pour la condition de cinq ans de résidence, pour tous les candidats (choix de l'auteur du 15/11/2026)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -5887,7 +5887,7 @@
     "facon": "fragile",
     "verdict": null,
     "detail": [
-     "La mesure est juridiquement fragile : elle est hors du solde principal, et comptée avec les mesures fragiles au milieu de la fourchette du plan (17,5 Md€). Elle n'est pas confrontée à un repère : le seul chiffrage d'un tiers trouvé couvre moins de prestations que le plan."
+     "Le plan chiffre la mesure par une fourchette. Elle n'est pas confrontée à un repère : le seul chiffrage d'un tiers trouvé couvre moins de prestations que le plan. Nous comptons 17,5 Md€, le milieu de la fourchette du plan, mais seulement avec les mesures fragiles : la mesure est juridiquement fragile, hors du solde principal."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -5925,7 +5925,7 @@
     "facon": "fragile",
     "verdict": null,
     "detail": [
-     "La mesure est juridiquement fragile : elle est hors du solde principal, et comptée au montant annoncé avec les mesures fragiles. Mettre fin aux contrats en cours toucherait des contrats légalement conclus : la loi ne peut y porter atteinte sans motif d'intérêt général suffisant (Conseil constitutionnel, 28 décembre 2020). Le plan ne dit pas s'il vise les contrats en cours ; la part qui viendrait des seuls nouveaux contrats n'est pas trouvée dans le rapport de la Cour des comptes de mars 2026, et la ligne entière est classée fragile (lecture de l'auteur)."
+     "Le plan chiffre la mesure à 8 Md€. Mettre fin aux contrats en cours toucherait des contrats légalement conclus : la loi ne peut y porter atteinte sans motif d'intérêt général suffisant (Conseil constitutionnel, 28 décembre 2020). Le plan ne dit pas s'il vise les contrats en cours ; la part qui viendrait des seuls nouveaux contrats n'est pas trouvée dans le rapport de la Cour des comptes de mars 2026, et la ligne entière est classée fragile (lecture de l'auteur). Nous comptons 8 Md€, le montant annoncé, mais seulement avec les mesures fragiles : la mesure est hors du solde principal."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -5944,7 +5944,7 @@
     "facon": "fragile",
     "verdict": null,
     "detail": [
-     "La mesure est juridiquement fragile : elle est hors du solde principal, et comptée au montant annoncé avec les mesures fragiles. Elle n'est pas confrontée à un repère : la seconde partie de la mesure n'est pas définie."
+     "Le plan chiffre la mesure à 14 Md€. Elle n'est pas confrontée à un repère : la seconde partie de la mesure n'est pas définie. Nous comptons 14 Md€, le montant annoncé, mais seulement avec les mesures fragiles : la mesure est juridiquement fragile, hors du solde principal."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -6059,7 +6059,7 @@
     "facon": "fragile",
     "verdict": null,
     "detail": [
-     "La mesure est juridiquement fragile : le CESE est institué par la Constitution (articles 69 à 71), et le supprimer demande de la réviser. Elle est hors du solde principal, et comptée avec les mesures fragiles. Mesure précise (CESE et Ceser), sans chiffrage d'un tiers de la même mesure : nous comptons le chiffre du candidat. Historique : jusqu'au 10/12/2026, la ligne était comptée au solde principal ; elle est classée fragile par le critère appliqué le même jour à la même mesure chez un autre candidat (choix de l'auteur du 10/12/2026)."
+     "Le candidat chiffre la suppression du CESE et des Ceser à 0,066 Md€. Mesure précise, sans chiffrage d'un tiers de la même mesure : nous comptons le chiffre du candidat, 0,066 Md€, mais seulement avec les mesures fragiles. Le CESE est institué par la Constitution (articles 69 à 71), et le supprimer demande de la réviser : la mesure est hors du solde principal. Historique : jusqu'au 10/12/2026, la ligne était comptée au solde principal ; elle est classée fragile par le critère appliqué le même jour à la même mesure chez un autre candidat (choix de l'auteur du 10/12/2026)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -6116,7 +6116,7 @@
     "facon": "fragile",
     "verdict": null,
     "detail": [
-     "La mesure est juridiquement fragile : elle est hors du solde principal, et comptée au montant annoncé avec les mesures fragiles. Le 28 mai 2024, le Conseil constitutionnel a censuré, au nom de l'égalité devant la justice, l'exclusion des étrangers en situation irrégulière de l'aide juridictionnelle : réserver cette aide aux Français va plus loin. Il n'existe aucun repère de la même mesure."
+     "Le plan chiffre la mesure à 0,1 Md€. Il n'existe aucun repère de la même mesure. Nous comptons 0,1 Md€, le montant annoncé, mais seulement avec les mesures fragiles : le 28 mai 2024, le Conseil constitutionnel a censuré, au nom de l'égalité devant la justice, l'exclusion des étrangers en situation irrégulière de l'aide juridictionnelle, et réserver cette aide aux Français va plus loin. La mesure est hors du solde principal."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -7610,7 +7610,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat, sans financement : il est compté en entier."
+     "Annonce du candidat au niveau de 2032 : 3 Md€, sans financement. Nous comptons 3 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -7667,7 +7667,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat, sans financement : il est compté en entier."
+     "Annonce du candidat au niveau de 2032 : 1,5 Md€, sans financement. Nous comptons 1,5 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -7956,7 +7956,7 @@
     "detail": [
      "Verdict : surestimé (écart de 0,73 à 2,19 Md€) ; juridiquement fragile.",
      "Somme des repères des deux mesures chiffrables : AME supprimée, 1,21 à 1,57 Md€ (Sénat, PLF 2027) ; cinq ans de résidence avant les prestations non contributives, 1,6 à 2,7 Md€ (Institut Montaigne, 2022, même repère que pour Bruno Retailleau et David Lisnard) ; soit 2,81 à 4,27 Md€. Fraudes aux mineurs isolés : aucun repère. Origine : chiffrage d'un tiers (Institut Montaigne) ; donnée officielle (Sénat), 2022 et 2026.",
-     "Dans le solde de 2032 : La condition de cinq ans avant les prestations non contributives est juridiquement fragile pour tous les candidats (méthode, § 1) : la ligne est hors du solde principal. Le plan annonce 5 Md€ pour trois mesures : cette condition, la suppression de l'AME et la lutte contre les fraudes aux mineurs isolés. Le texte de la mesure dit « 5 ans de résidence », le tableau « 5 ans de travail légal », une page du 04/12/2026 « supprimer » ces aides pour les étrangers : nous retenons la résidence, version de la mesure n° 24 du plan, la moins favorable au solde. Les 5 Md€ sont confrontés à la somme des deux repères chiffrables, AME (1,21 à 1,57 Md€) et cinq ans de résidence (Institut Montaigne, 2022, même repère que pour Bruno Retailleau et David Lisnard : 1,6 à 2,7 Md€), soit 2,81 à 4,27 Md€ : écart de 0,73 à 2,19 Md€. Les fraudes aux mineurs isolés n'ont pas d'instrument chiffrable. Avec les mesures fragiles, nous comptons 2,7 Md€ (autre hypothèse : 1,6 Md€), l'AME étant comptée à part."
+     "Dans le solde de 2032 : Le plan annonce 5 Md€ pour trois mesures : la condition de cinq ans avant les prestations non contributives, la suppression de l'AME et la lutte contre les fraudes aux mineurs isolés. Le texte de la mesure dit « 5 ans de résidence », le tableau « 5 ans de travail légal », une page du 04/12/2026 « supprimer » ces aides pour les étrangers : nous retenons la résidence, version de la mesure n° 24 du plan, la moins favorable au solde. Les 5 Md€ sont confrontés à la somme des deux repères chiffrables, AME (1,21 à 1,57 Md€) et cinq ans de résidence (Institut Montaigne, 2022, même repère que pour Bruno Retailleau et David Lisnard : 1,6 à 2,7 Md€), soit 2,81 à 4,27 Md€ : écart de 0,73 à 2,19 Md€. Les fraudes aux mineurs isolés n'ont pas d'instrument chiffrable. Nous comptons 2,7 Md€, mais seulement avec les mesures fragiles : la condition de cinq ans est juridiquement fragile pour tous les candidats (méthode, § 1), et la ligne est hors du solde principal ; l'AME est comptée à part. Autre hypothèse : 1,6 Md€."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -7975,7 +7975,7 @@
     "facon": "fragile",
     "verdict": null,
     "detail": [
-     "La mesure est juridiquement fragile : elle est hors du solde principal, et comptée avec les mesures fragiles. La Constitution dispose que « la République participe à l'Union européenne » (art. 88-1) : en sortir demande de la réviser, puis de négocier le retrait (article 50 du traité sur l'Union européenne : deux ans, prolongeables à l'unanimité). Le candidat donne trois chiffres pour la même contribution nette : 15 Md€ (plan du 16/11/2026), 10 Md€ (page du 25/11/2026), 10,7 Md€ (page du 04/12/2026). Nous comptons 10 Md€, le moins favorable au solde (méthode, § 2). Chiffres officiels, non confrontés : solde net de la France de -9,5 Md€ en 2025 et de -7,9 Md€ en 2024 (Sénat, PLF 2027). La contribution de la France doit augmenter (28,1 Md€ en 2026, 30,9 Md€ prévus en 2027) ; les soldes connus datent d'avant cette hausse : les comparer au niveau de 2032 désavantagerait le candidat, et la ligne n'est pas confrontée. Les engagements pris pendant l'appartenance (paiements restant dus) ne sont pas chiffrés. Deux pages du projet subordonnent la sortie à un référendum (pages du 25/11/2026 et du 09/06/2026) ; le plan n'en parle pas. La page du 09/06/2026 prévoit aussi d'arrêter la contribution pendant les négociations : ce serait contraire aux traités tant que la France est membre."
+     "Le candidat donne trois chiffres pour la même contribution nette : 15 Md€ (plan du 16/11/2026), 10 Md€ (page du 25/11/2026), 10,7 Md€ (page du 04/12/2026). Chiffres officiels, non confrontés : solde net de la France de -9,5 Md€ en 2025 et de -7,9 Md€ en 2024 (Sénat, PLF 2027). La contribution de la France doit augmenter (28,1 Md€ en 2026, 30,9 Md€ prévus en 2027) ; les soldes connus datent d'avant cette hausse : les comparer au niveau de 2032 désavantagerait le candidat, et la ligne n'est pas confrontée. Nous comptons 10 Md€, le moins favorable au solde (méthode, § 2), mais seulement avec les mesures fragiles. La Constitution dispose que « la République participe à l'Union européenne » (art. 88-1) : en sortir demande de la réviser, puis de négocier le retrait (article 50 du traité sur l'Union européenne : deux ans, prolongeables à l'unanimité). Les engagements pris pendant l'appartenance (paiements restant dus) ne sont pas chiffrés. Deux pages du projet subordonnent la sortie à un référendum (pages du 25/11/2026 et du 09/06/2026) ; le plan n'en parle pas. La page du 09/06/2026 prévoit aussi d'arrêter la contribution pendant les négociations : ce serait contraire aux traités tant que la France est membre."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -8053,7 +8053,7 @@
     "facon": "fragile",
     "verdict": null,
     "detail": [
-     "La mesure est juridiquement fragile : elle est hors du solde principal, et comptée au montant annoncé avec les mesures fragiles. Mettre fin au soutien des contrats en cours toucherait des contrats légalement conclus : la loi ne peut y porter atteinte sans motif d'intérêt général suffisant (Conseil constitutionnel, 28 décembre 2020). Le plan ne dit pas s'il vise les contrats en cours ; la part qui viendrait des seuls nouveaux contrats n'est pas trouvée, et la ligne entière est classée fragile, comme celle d'Éric Zemmour (lecture de l'auteur). Une page plus ancienne du projet (29/10/2025) parlait de redéployer 4 Md€ ; le plan, plus récent, compte 10 Md€ d'économies sans redéploiement. Avec les mesures fragiles, nous comptons 10 Md€, le chiffre du plan."
+     "Le plan compte 10 Md€ d'économies, sans redéploiement ; une page plus ancienne du projet (29/10/2025) parlait de redéployer 4 Md€. Mettre fin au soutien des contrats en cours toucherait des contrats légalement conclus : la loi ne peut y porter atteinte sans motif d'intérêt général suffisant (Conseil constitutionnel, 28 décembre 2020). Le plan ne dit pas s'il vise les contrats en cours ; la part qui viendrait des seuls nouveaux contrats n'est pas trouvée, et la ligne entière est classée fragile, comme celle d'Éric Zemmour (lecture de l'auteur). Nous comptons 10 Md€, le chiffre du plan, mais seulement avec les mesures fragiles : la mesure est hors du solde principal."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8264,7 +8264,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Enveloppe annoncée par le candidat : elle est comptée en entier (méthode, § 2). Le plan ne dit pas quels impôts baissent : la baisse est comptée à son montant, comme chez Édouard Philippe et David Lisnard."
+     "Enveloppe annoncée par le candidat, au niveau de 2032 : 5 Md€. Nous comptons 5 Md€ : une enveloppe annoncée est comptée en entier (méthode, § 2). Le plan ne dit pas quels impôts baissent : la baisse est comptée à son montant, comme chez Édouard Philippe et David Lisnard."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8283,7 +8283,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+     "Annonce du candidat au niveau de 2032 : 4 Md€. Nous comptons 4 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8302,7 +8302,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Enveloppe annoncée par le candidat : elle est comptée en entier (méthode, § 2). Le plan dit que ce fonds « devra, à terme, s'autofinancer » : ce retour, sans calendrier ni montant, n'est pas crédité."
+     "Enveloppe annoncée par le candidat, au niveau de 2032 : 4 Md€. Nous comptons 4 Md€ : une enveloppe annoncée est comptée en entier (méthode, § 2). Le plan dit que ce fonds « devra, à terme, s'autofinancer » : ce retour, sans calendrier ni montant, n'est pas crédité."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8321,7 +8321,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+     "Annonce du candidat au niveau de 2032 : 1 Md€. Nous comptons 1 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8340,7 +8340,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). La mesure n° 18 rattache ce milliard au forfait social, le tableau à la baisse d'impôt sur les sociétés : une seule ligne, au montant du tableau."
+     "Annonce du candidat au niveau de 2032 : 1 Md€. Nous comptons 1 Md€ : un coût annoncé est compté en entier (méthode, § 2). La mesure n° 18 rattache ce milliard au forfait social, le tableau à la baisse d'impôt sur les sociétés : une seule ligne, au montant du tableau."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8359,7 +8359,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+     "Annonce du candidat au niveau de 2032 : 1 Md€. Nous comptons 1 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8378,7 +8378,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Enveloppe annoncée par le candidat : elle est comptée en entier (méthode, § 2)."
+     "Enveloppe annoncée par le candidat, au niveau de 2032 : 0,5 Md€. Nous comptons 0,5 Md€ : une enveloppe annoncée est comptée en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8397,7 +8397,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). Une page du 04/12/2026 parle de « supprimer » ces cotisations et de les remplacer par une taxe sur la grande distribution, sans chiffre : le seul chiffre du candidat reste celui du plan."
+     "Annonce du candidat au niveau de 2032 : 0,5 Md€. Nous comptons 0,5 Md€ : un coût annoncé est compté en entier (méthode, § 2). Une page du 04/12/2026 parle de « supprimer » ces cotisations et de les remplacer par une taxe sur la grande distribution, sans chiffre : le seul chiffre du candidat reste celui du plan."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8416,7 +8416,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). L'objectif de 3 % du PIB consacrés à la recherche dès 2029, public et privé, n'est pas chiffré au-delà de ces 2 Md€."
+     "Annonce du candidat au niveau de 2032 : 2 Md€. Nous comptons 2 Md€ : un coût annoncé est compté en entier (méthode, § 2). L'objectif de 3 % du PIB consacrés à la recherche dès 2029, public et privé, n'est pas chiffré au-delà de ces 2 Md€."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8435,7 +8435,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Enveloppe annoncée par le candidat : elle est comptée en entier (méthode, § 2)."
+     "Enveloppe annoncée par le candidat, au niveau de 2032 : 1 Md€. Nous comptons 1 Md€ : une enveloppe annoncée est comptée en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8454,7 +8454,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). C'est de l'argent public versé sur des comptes individuels : il creuse le solde de son montant (méthode, § 2), comme le plan d'épargne retraite à la naissance de Gabriel Attal. Les 6 Md€ supposent environ 600 000 naissances par an ; le plan ne donne pas ce nombre."
+     "Annonce du candidat au niveau de 2032 : 6 Md€. Nous comptons 6 Md€ : un coût annoncé est compté en entier (méthode, § 2). C'est de l'argent public versé sur des comptes individuels : il creuse le solde de son montant (méthode, § 2), comme le plan d'épargne retraite à la naissance de Gabriel Attal. Les 6 Md€ supposent environ 600 000 naissances par an ; le plan ne donne pas ce nombre."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8473,7 +8473,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). Même traitement que la TVA à 0 % de Marine Le Pen sur 100 produits."
+     "Annonce du candidat au niveau de 2032 : 3,5 Md€. Nous comptons 3,5 Md€ : un coût annoncé est compté en entier (méthode, § 2). Même traitement que la TVA à 0 % de Marine Le Pen sur 100 produits."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8511,7 +8511,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). 98 € x 12 x 2,5 millions de salariés, les paramètres du candidat, font 2,94 Md€ (calcul de l'auteur), à moins de 3 % du chiffre annoncé. La hausse ne passe pas par le SMIC brut : elle ne coûte rien aux employeurs, publics compris, et n'a pas le repère des hausses du SMIC brut."
+     "Annonce du candidat au niveau de 2032 : 3 Md€. Nous comptons 3 Md€ : un coût annoncé est compté en entier (méthode, § 2). 98 € x 12 x 2,5 millions de salariés, les paramètres du candidat, font 2,94 Md€ (calcul de l'auteur), à moins de 3 % du chiffre annoncé. La hausse ne passe pas par le SMIC brut : elle ne coûte rien aux employeurs, publics compris, et n'a pas le repère des hausses du SMIC brut."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8530,7 +8530,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). Une page du 03/12/2026 dit un délai entre donations ramené de 15 à 10 ans, et non divisé par deux : le montant du plan est compté."
+     "Annonce du candidat au niveau de 2032 : 4 Md€. Nous comptons 4 Md€ : un coût annoncé est compté en entier (méthode, § 2). Une page du 03/12/2026 dit un délai entre donations ramené de 15 à 10 ans, et non divisé par deux : le montant du plan est compté."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8549,7 +8549,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+     "Annonce du candidat au niveau de 2032 : 0,5 Md€. Nous comptons 0,5 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8568,7 +8568,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). Ces droits vont surtout aux départements : la perte compte au solde de l'ensemble des administrations ; le plan ne dit pas s'il la compense."
+     "Annonce du candidat au niveau de 2032 : 3 Md€. Nous comptons 3 Md€ : un coût annoncé est compté en entier (méthode, § 2). Ces droits vont surtout aux départements : la perte compte au solde de l'ensemble des administrations ; le plan ne dit pas s'il la compense."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8587,7 +8587,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+     "Annonce du candidat au niveau de 2032 : 1 Md€. Nous comptons 1 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8606,7 +8606,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+     "Annonce du candidat au niveau de 2032 : 1 Md€. Nous comptons 1 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8646,7 +8646,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+     "Annonce du candidat au niveau de 2032 : 1 Md€. Nous comptons 1 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8665,7 +8665,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+     "Annonce du candidat au niveau de 2032 : 4,5 Md€. Nous comptons 4,5 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8703,7 +8703,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). Une page du 04/12/2026 dit porter le budget de la justice de 10,1 à 15 Md€, soit 4,9 Md€ de plus : deux chiffres du candidat pour la même mesure, le moins favorable au solde est compté (méthode, § 2)."
+     "Annonce du candidat au niveau de 2032 : 6 Md€. Nous comptons 6 Md€ : un coût annoncé est compté en entier (méthode, § 2). Une page du 04/12/2026 dit porter le budget de la justice de 10,1 à 15 Md€, soit 4,9 Md€ de plus : deux chiffres du candidat pour la même mesure, le moins favorable au solde est compté (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8743,7 +8743,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Enveloppe annoncée par le candidat : elle est comptée en entier (méthode, § 2)."
+     "Enveloppe annoncée par le candidat, au niveau de 2032 : 1 Md€. Nous comptons 1 Md€ : une enveloppe annoncée est comptée en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8783,7 +8783,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Enveloppe annoncée par le candidat : elle est comptée en entier (méthode, § 2)."
+     "Enveloppe annoncée par le candidat, au niveau de 2032 : 1 Md€. Nous comptons 1 Md€ : une enveloppe annoncée est comptée en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8802,7 +8802,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Enveloppe annoncée par le candidat : elle est comptée en entier (méthode, § 2)."
+     "Enveloppe annoncée par le candidat, au niveau de 2032 : 1 Md€. Nous comptons 1 Md€ : une enveloppe annoncée est comptée en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8821,7 +8821,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). Une page du 04/12/2026 parle d'un quotient familial à 3 000 € par demi-part et d'allocations universelles indexées, sans chiffre : le seul chiffre du candidat reste celui du plan."
+     "Annonce du candidat au niveau de 2032 : 1,5 Md€. Nous comptons 1,5 Md€ : un coût annoncé est compté en entier (méthode, § 2). Une page du 04/12/2026 parle d'un quotient familial à 3 000 € par demi-part et d'allocations universelles indexées, sans chiffre : le seul chiffre du candidat reste celui du plan."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8840,7 +8840,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). Une page du 04/12/2026 décrit un autre congé, à 75 % du SMIC pendant trois ans, sans coût ; cette version figure déjà sur une page de 2024. Le plan est le seul document qui chiffre un congé parental : son chiffre est compté (méthode, § 2)."
+     "Annonce du candidat au niveau de 2032 : 1,5 Md€. Nous comptons 1,5 Md€ : un coût annoncé est compté en entier (méthode, § 2). Une page du 04/12/2026 décrit un autre congé, à 75 % du SMIC pendant trois ans, sans coût ; cette version figure déjà sur une page de 2024. Le plan est le seul document qui chiffre un congé parental : son chiffre est compté (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8859,7 +8859,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+     "Annonce du candidat au niveau de 2032 : 0,4 Md€. Nous comptons 0,4 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8878,7 +8878,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+     "Annonce du candidat au niveau de 2032 : 0,1 Md€. Nous comptons 0,1 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8897,7 +8897,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+     "Annonce du candidat au niveau de 2032 : 0,5 Md€. Nous comptons 0,5 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8916,7 +8916,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Enveloppe annoncée par le candidat : elle est comptée en entier (méthode, § 2)."
+     "Enveloppe annoncée par le candidat, au niveau de 2032 : 1 Md€. Nous comptons 1 Md€ : une enveloppe annoncée est comptée en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8935,7 +8935,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+     "Annonce du candidat au niveau de 2032 : 1 Md€. Nous comptons 1 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8973,7 +8973,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Enveloppe annoncée par le candidat : elle est comptée en entier (méthode, § 2)."
+     "Enveloppe annoncée par le candidat, au niveau de 2032 : 0,7 Md€. Nous comptons 0,7 Md€ : une enveloppe annoncée est comptée en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8992,7 +8992,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). Une page du 04/12/2026 parle de les supprimer pour les Français établis hors de l'UE, sans chiffre : le seul chiffre du candidat reste celui du plan (choix de l'auteur du 10/12/2026)."
+     "Annonce du candidat au niveau de 2032 : 0,7 Md€. Nous comptons 0,7 Md€ : un coût annoncé est compté en entier (méthode, § 2). Une page du 04/12/2026 parle de les supprimer pour les Français établis hors de l'UE, sans chiffre : le seul chiffre du candidat reste celui du plan (choix de l'auteur du 10/12/2026)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -9011,7 +9011,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+     "Annonce du candidat au niveau de 2032 : 0,2 Md€. Nous comptons 0,2 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -9030,7 +9030,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). Le plan dit cinq ans d'installation, une page du 04/12/2026 trois : sans effet sur le montant annoncé."
+     "Annonce du candidat au niveau de 2032 : 0,6 Md€. Nous comptons 0,6 Md€ : un coût annoncé est compté en entier (méthode, § 2). Le plan dit cinq ans d'installation, une page du 04/12/2026 trois : sans effet sur le montant annoncé."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -9049,7 +9049,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+     "Annonce du candidat au niveau de 2032 : 0,8 Md€. Nous comptons 0,8 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -9068,7 +9068,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). Le nombre de départ des postes n'est pas publié : le coût annoncé est compté tel quel."
+     "Annonce du candidat au niveau de 2032 : 0,6 Md€. Nous comptons 0,6 Md€ : un coût annoncé est compté en entier (méthode, § 2). Le nombre de départ des postes n'est pas publié : le coût annoncé est compté tel quel."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -9108,7 +9108,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Enveloppe annoncée par le candidat : elle est comptée en entier (méthode, § 2)."
+     "Enveloppe annoncée par le candidat, au niveau de 2032 : 0,5 Md€. Nous comptons 0,5 Md€ : une enveloppe annoncée est comptée en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -9127,7 +9127,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+     "Annonce du candidat au niveau de 2032 : 0,2 Md€. Nous comptons 0,2 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -9146,7 +9146,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+     "Annonce du candidat au niveau de 2032 : 0,8 Md€. Nous comptons 0,8 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -9165,7 +9165,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Enveloppe annoncée par le candidat : elle est comptée en entier (méthode, § 2)."
+     "Enveloppe annoncée par le candidat, au niveau de 2032 : 0,5 Md€. Nous comptons 0,5 Md€ : une enveloppe annoncée est comptée en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -9184,7 +9184,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). Le repère commun (+20 % pour tous les enseignants, 6,67 à 7,3 Md€, Institut Montaigne, 2022) ne couvre pas les 20 % de plus payés contre des heures de soutien : ce n'est pas la même mesure, et le chiffre du candidat est gardé (méthode, § 2). Une page du 12/10/2026, antérieure au plan, parlait de +15 % en quatre ans."
+     "Annonce du candidat au niveau de 2032 : 8 Md€. Nous comptons 8 Md€ : un coût annoncé est compté en entier (méthode, § 2). Le repère commun (+20 % pour tous les enseignants, 6,67 à 7,3 Md€, Institut Montaigne, 2022) ne couvre pas les 20 % de plus payés contre des heures de soutien : ce n'est pas la même mesure, et le chiffre du candidat est gardé (méthode, § 2). Une page du 12/10/2026, antérieure au plan, parlait de +15 % en quatre ans."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -9203,7 +9203,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Enveloppe annoncée par le candidat : elle est comptée en entier (méthode, § 2)."
+     "Enveloppe annoncée par le candidat, au niveau de 2032 : 2 Md€. Nous comptons 2 Md€ : une enveloppe annoncée est comptée en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -9222,7 +9222,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2). Ces postes sont en partie dans des établissements privés : le coût par poste public commun (59 700 €) ne porte pas sur la même chose, et le coût annoncé est compté tel quel (choix de l'auteur du 10/12/2026). Le plan dit cette dépense financée par la CRDS redéployée : c'est un transfert entre administrations, neutre (méthode, § 2), et la dépense reste comptée."
+     "Annonce du candidat au niveau de 2032 : 1,5 Md€. Nous comptons 1,5 Md€ : un coût annoncé est compté en entier (méthode, § 2). Ces postes sont en partie dans des établissements privés : le coût par poste public commun (59 700 €) ne porte pas sur la même chose, et le coût annoncé est compté tel quel (choix de l'auteur du 10/12/2026). Le plan dit cette dépense financée par la CRDS redéployée : c'est un transfert entre administrations, neutre (méthode, § 2), et la dépense reste comptée."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -9241,7 +9241,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat : il est compté en entier (méthode, § 2)."
+     "Annonce du candidat au niveau de 2032 : 0,5 Md€. Nous comptons 0,5 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -9298,7 +9298,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût annoncé par le candidat sur une page du 29/10/2025 (« L'État investira 1 milliard d'€ par an ») : il est compté en entier (méthode, § 2). Le plan du 16/11/2026 ne reprend pas la mesure, mais ne la retire pas : un document plus récent qui se tait sur une mesure ne la retire pas (choix de l'auteur du 10/12/2026, le même pour tous)."
+     "Annonce du candidat sur une page du 29/10/2025 (« L'État investira 1 milliard d'€ par an ») : 1 Md€ au niveau de 2032. Nous comptons 1 Md€ : un coût annoncé est compté en entier (méthode, § 2). Le plan du 16/11/2026 ne reprend pas la mesure, mais ne la retire pas : un document plus récent qui se tait sur une mesure ne la retire pas (choix de l'auteur du 10/12/2026, le même pour tous)."
     ],
     "phare": false,
     "hors_annonce": false,
