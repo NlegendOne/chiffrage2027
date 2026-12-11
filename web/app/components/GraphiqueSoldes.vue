@@ -81,7 +81,6 @@ const point: Nombre = { n: props.g.PT, d: 1, u: 'Md€', k: 'r:meta.grille.ca_ti
         <p class="flex items-center justify-end gap-2.5 max-sm:hidden">
           <span class="font-semibold text-highlighted"><N :v="l.verifie.md" /></span>
         </p>
-        <p v-if="complet" class="ecart text-xs leading-relaxed text-muted"><span class="font-semibold text-default">D'où vient l'écart</span> : <Segments :parts="g.ecart(l.c)" />.</p>
       </li>
     </ol>
 
@@ -89,6 +88,7 @@ const point: Nombre = { n: props.g.PT, d: 1, u: 'Md€', k: 'r:meta.grille.ca_ti
       <p>
         {{ T_BUDGET.soldePositif }} Le chemin entier vers 3 % représente <N :v="besoin" /> {{ T_BUDGET.cheminDe }} ; un point de PIB vaut <span class="whitespace-nowrap"><N :v="point" /><InfoBulle colle titre="Point de PIB" :texte="meta.reference_pib.methode" libelle="D'où vient le point de PIB" />.</span>
       </p>
+      <p v-if="complet">{{ T_BUDGET.detailEcart }}</p>
       <p>Ordre des candidats tiré au hasard à chaque visite. {{ T_BUDGET.sources }}, état au <!-- La date porte la classe js-etat sans attribut de portée : controle/pages/controle_statique.py la relit. --><!-- eslint-disable-next-line vue/no-v-html --><span v-html="'<span class=&quot;js-etat&quot;>' + dLong(site.date_recherche) + '</span>'" />. Soldes : calcul de <span class="whitespace-nowrap">l'auteur<InfoBulle colle titre="Sources et calcul" :texte="[T_BUDGET.methode[0]!, T_BUDGET.methode[3]!, T_BUDGET.limites[2]!]" libelle="Sources et limites du calcul" />.</span></p>
       <AideInfobulles> Une ligne du graphique donne ses chiffres de la même façon.</AideInfobulles>
     </figcaption>

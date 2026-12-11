@@ -4298,6 +4298,12 @@ Les soldes de David Lisnard (-210,0 puis -210,1) et de Jean-Luc Mélenchon (-169
 
 **Textes de détail plus lisibles, sans changement de résultat (11 décembre 2026).** Quatre retouches, pour tous les candidats. Les textes des coûts et des enveloppes annoncés, réduits à « compté en entier », disent maintenant le montant annoncé et le montant compté. Les textes des mesures juridiquement fragiles commencent par ce que dit le candidat, et la fragilité vient après le montant compté, comme pour les autres lignes. Dans le tableau de chaque fiche, le résultat « Et le déficit ? » n'est plus suivi d'un second montant qui répétait le premier. Dans les textes rédigés, « autre bout » devient « autre hypothèse ». Aucun montant, aucun solde ne change.
 
+<!--c:C-2026-12-11-07-->
+
+*En bref : Le détail de l'écart quitte le graphique de la page « Le budget » ; il reste sur chaque fiche.*
+
+**Page « Le budget » allégée (11 décembre 2026).** Le graphique des soldes ne répète plus, sous chaque candidat, le détail de l'écart entre ce que le programme annonce et ce que nous avons pu vérifier : ce détail reste sur la fiche de chaque candidat, et une phrase sous le graphique y renvoie. Aucun montant ne change.
+
 #### 10 décembre 2026
 
 <!--c:C-2026-12-10-03-->
