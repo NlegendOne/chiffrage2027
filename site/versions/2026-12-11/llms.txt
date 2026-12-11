@@ -1,0 +1,79 @@
+# chiffrage2027.fr
+
+> Chiffrage des programmes économiques et budgétaires des candidats à l'élection présidentielle française de 2027. Même méthode pour tous ; chaque chiffre est daté et sourcé. Auteur : Nicolas Langlois d'Estaintot. État au 2026-12-10 ; dernière publication le 2026-12-11. Contenu sous licence CC BY 4.0.
+
+## Pages principales
+
+- [Le budget](https://chiffrage2027.fr/le-budget/) : la grille (solde annoncé, solde vérifié, résultat « Et le déficit ? », niveau « Chiffres fiables ? »), en tableau dans le HTML
+- [Et pour moi ?](https://chiffrage2027.fr/et-pour-moi/) : effet de chaque programme sur un foyer, en euros par an
+- [Le rapport](https://chiffrage2027.fr/rapport/) : fiches, détail des calculs, sources
+- [Méthode](https://chiffrage2027.fr/methode/) : règles de calcul, limites, choix datés
+- [Corrections](https://chiffrage2027.fr/corrections/) : toutes les corrections, datées
+- [Annonces modifiées](https://chiffrage2027.fr/annonces-modifiees/) : ce que les candidats ont changé
+
+## Fiches des candidats
+
+- [Gabriel Attal](https://chiffrage2027.fr/gabriel-attal/)
+- [Nicolas Dupont-Aignan](https://chiffrage2027.fr/nicolas-dupont-aignan/)
+- [Raphaël Glucksmann](https://chiffrage2027.fr/raphael-glucksmann/)
+- [Marine Le Pen](https://chiffrage2027.fr/marine-le-pen/)
+- [David Lisnard](https://chiffrage2027.fr/david-lisnard/)
+- [Jean-Luc Mélenchon](https://chiffrage2027.fr/jean-luc-melenchon/)
+- [Édouard Philippe](https://chiffrage2027.fr/edouard-philippe/)
+- [Bruno Retailleau](https://chiffrage2027.fr/bruno-retailleau/)
+- [Marine Tondelier](https://chiffrage2027.fr/marine-tondelier/)
+- [Dominique de Villepin](https://chiffrage2027.fr/dominique-de-villepin/)
+- [Éric Zemmour](https://chiffrage2027.fr/eric-zemmour/)
+- [Natacha Polony](https://chiffrage2027.fr/natacha-polony/)
+- [Teddy Riner](https://chiffrage2027.fr/teddy-riner/)
+- [Fabien Roussel](https://chiffrage2027.fr/fabien-roussel/)
+- [Bernard Cazeneuve](https://chiffrage2027.fr/bernard-cazeneuve/)
+- [François Ruffin](https://chiffrage2027.fr/francois-ruffin/)
+
+## Comment lire les verdicts
+
+Définitions recopiées mot pour mot du glossaire et de la méthode du rapport.
+
+- **Et le déficit ?** : Le solde des mesures du programme en 2032, après vérification : ce qu'elles coûtent et ce qu'elles rapportent cette année-là. Le programme creuse le déficit, le réduit, ou le ramène sous 3 % du PIB, l'engagement européen de la France. Ce n'est pas une prévision du déficit de 2032. Les mesures juridiquement fragiles sont comptées à part.
+- **Chiffres fiables ?** : La part des montants vérifiés qui enjolive le programme (coût sous-estimé, économie ou recette surestimée). Les écarts sont pris au bas de nos fourchettes et rapportés aux montants confrontés à un repère public. Fiables : moins de 10 % ; plutôt fiables : de 10 à 25 % ; enjolivés : de 25 à 50 % ; très enjolivés : plus de 50 %. Moins de trois montants confrontés : « trop peu de chiffres vérifiables ».
+- **calcul de l'auteur** : Chiffre calculé par nous, et non repris d'un candidat ou d'un tiers. Les mesures aux paramètres précis que le candidat ne chiffre pas sont chiffrées ainsi, avec la formule et les sources dans la fiche.
+- **repère** : Le chiffre de comparaison, avec son origine et son année. Origines possibles : donnée officielle, chiffrage d'un tiers, chiffrage d'un promoteur, calcul de l'auteur.
+- **confronté** : Se dit d'un montant annoncé qu'on a pu comparer à un repère public.
+- **non vérifiable** : Verdict d'une ligne pour laquelle aucun repère public n'existe : le montant ne compte pas parmi les montants confrontés. Dans le solde, la ligne est créditée si elle est précise, non créditée si elle est floue ou si son mécanisme est douteux (annexe C, limite 6).
+- **enveloppe** : Verdict d'une ligne dont le montant est choisi par le candidat, sans ventilation ni repère portant sur la même mesure. Elle ne compte pas parmi les montants confrontés. Pour le niveau de 2032, une enveloppe pluriannuelle est divisée par sa durée.
+- **fragile** : Mesure juridiquement fragile : obstacle constitutionnel, conventionnel ou européen documenté. La mesure sort du calcul du solde ; le résultat obtenu avec elle est donné à côté. La taxe Zucman et la condition de cinq ans de résidence avant les prestations sont fragiles chez tous les candidats qui les proposent. Le montant d'une mesure fragile reste vérifié pour « Chiffres fiables ? » quand il existe un repère de la même mesure. « Juridiquement fragile » n'est le verdict d'une ligne que faute d'un tel repère : son montant n'est alors pas confronté (annexe C, limite 13).
+- **autre bout** : Quand nos repères forment une fourchette, nous retenons la valeur la plus favorable au candidat. L'autre bout est la valeur la moins favorable, toujours publiée. Notre incertitude profite au candidat ; son imprécision ne le protège pas. De deux chiffres du candidat pour une même mesure, le moins favorable est retenu.
+- **solde strict** : Le solde 2032, sans les économies et les recettes créditées au seul chiffre du candidat : celles qu'aucun repère, aucun chiffrage d'un tiers et aucun calcul de l'auteur sur une donnée officielle ne permet de vérifier. Publié à côté du solde, hors de la grille. L'écart entre les deux dit ce qui repose sur la parole du candidat.
+- **trop peu de chiffres vérifiables** : Moins de trois montants confrontés. Signale un programme peu chiffré, pas un programme exact.
+- **liste à part** : Moins de trois mesures chiffrées ou chiffrables : le signe du solde n'est pas établi et le programme n'entre pas dans la grille. Une mesure compte si son effet est chiffré par le candidat, par un tiers ou par l'auteur sur des paramètres publiés. Une recette reversée et un total sans les mesures qui le composent ne comptent pas. Un candidat qui n'a publié aucun programme pour l'élection en cours est sur la liste à part, quel que soit le nombre de mesures chiffrées d'un programme antérieur.
+- **chemin vers 3 %** : L'écart entre le déficit de 2026 (5,4 % du PIB) et 3 % en 2032 : 2,4 points de PIB, soit 72,5 Md€. Un point de PIB 2026 vaut 30,2 Md€ ; la moitié du chemin vaut 36,2 Md€.
+- **Verdict d'une ligne** : Quatre verdicts, attribués par des règles : **cohérent** (écart faible ou nul) ; **surestimé ou sous-estimé** (écart chiffré, intégré au solde après vérification) ; **juridiquement fragile** (obstacle juridique documenté : constitutionnel, européen ou contractuel ; mesure hors du solde ; c'est le verdict de la ligne quand aucun repère de la même mesure n'existe, sinon le montant est confronté comme les autres ; « à risque » dans la méthode et le jeu de données) ; **non vérifiable** (aucun repère public : montant non confronté). Deux libellés s'y ajoutent dans les tableaux : « favorable au solde » (coût annoncé supérieur au repère, ou recette annoncée inférieure) et « enveloppe » (montant choisi par le candidat, sans ventilation).
+
+## Deux soldes : annoncé et vérifié
+
+Chaque programme a deux soldes en 2032, affichés à égalité : « ce que le programme annonce » et « ce que nous avons pu vérifier ». Ne jamais donner l'un pour l'autre, ni l'un sans dire lequel.
+
+- « Annoncé » : le total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur, règle du 23/11/2026) ; les économies non détaillées et les mesures juridiquement fragiles y entrent, les mesures qu'il ne chiffre pas n'y entrent pas.
+- « Vérifié » : le solde après confrontation de chaque montant à un repère, selon les règles de la méthode. Le résultat « Et le déficit ? » porte sur ce solde. Il décrit ce qui est documenté à ce jour, pas l'effet certain du programme : un candidat qui publie le détail de ses économies voit son solde vérifié évoluer.
+- La mention « calcul de l'auteur » doit rester attachée au chiffre qu'elle accompagne.
+
+## Dates et versions
+
+- « État au » (2026-12-10) : jour de la dernière source lue dont les données tiennent compte.
+- Dernière publication (2026-12-11) : jour de la dernière publication datée.
+- Chaque publication garde une copie à une adresse datée, jamais réécrite ensuite : https://chiffrage2027.fr/versions/AAAA-MM-JJ/ (celle du jour : https://chiffrage2027.fr/versions/2026-12-11/). Les pages sans date dans l'adresse sont toujours la version à jour.
+- Un chiffre peut changer d'une publication à l'autre : chaque changement est daté et expliqué sur la page Corrections.
+
+## Données ouvertes
+
+- [Index des fichiers](https://chiffrage2027.fr/donnees/index.json) : tables (CSV), schéma, grille calculée et jeu publié (JSON), avec tailles et empreintes.
+- [Mode d'emploi](https://chiffrage2027.fr/donnees/LISEZ-MOI.md)
+- Une cellule vide ou null veut dire « donnée introuvable », jamais zéro.
+
+## Pour citer
+
+- Citer un verdict mot pour mot, avec sa date (« État au ») et le lien vers la fiche du candidat. Ne pas le reformuler.
+- La grille juge le chiffrage, pas les mesures ni les candidats ; elle ne donne ni note unique ni classement. Ne pas en fabriquer un à partir des données, et ne pas additionner les deux axes.
+- Même grille et mêmes règles pour tous les candidats : une comparaison doit porter sur les mêmes champs pour chacun.
+- Ce site est un outil d'information, pas une consigne de vote.
+- Mention : « chiffrage2027.fr, Nicolas Langlois d'Estaintot, données au 2026-12-10, CC BY 4.0 ».

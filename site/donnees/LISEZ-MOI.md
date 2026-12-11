@@ -1,6 +1,6 @@
 # chiffrage2027.fr : données ouvertes
 
-Les tables de données et les sorties calculées du site https://chiffrage2027.fr, servies telles quelles. État au 2026-12-10 ; dernière publication le 2026-12-10.
+Les tables de données et les sorties calculées du site https://chiffrage2027.fr, servies telles quelles. État au 2026-12-10 ; dernière publication le 2026-12-11.
 
 Licence : Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/deed.fr
 
