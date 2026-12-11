@@ -8009,13 +8009,13 @@
     "libelle": "Échelon régional, conseillers régionaux, intercommunalités « inutiles » et CESE supprimés (10 Md€ pour le tout)",
     "annonce_md": 10.0,
     "annonce": "+10,0",
-    "compte_md": 0,
-    "compte": "0,0",
+    "compte_md": 0.034,
+    "compte": "+0,03",
     "fragile": true,
     "facon": "fragile",
     "verdict": null,
     "detail": [
-     "Rien n'est compté : 10 Md€ sont annoncés pour trois mesures à la fois, sans détail (méthode, § 2 : un total sans les mesures qui le composent n'est pas crédité). L'une est floue : les intercommunalités « inutiles » ne sont pas désignées. Les deux autres sont juridiquement fragiles : la Constitution nomme les régions parmi les collectivités territoriales (art. 72) et institue le CESE (art. 69 à 71). Les compétences des régions passant aux départements et à l'État, seule l'économie de structure compterait. Choix de l'auteur du 10/12/2026. Le solde en créditant ce total est donné à part."
+     "Le candidat annonce 10 Md€ pour trois mesures à la fois, sans détail : suppression de l'échelon régional et des conseillers régionaux, des intercommunalités « inutiles » et du CESE. Seul le CESE a un budget officiel : 34 M€ de crédits de paiement au projet de loi de finances pour 2027 (Sénat, S503). Les intercommunalités « inutiles » ne sont pas désignées ; les compétences des régions passant aux départements et à l'État, seule l'économie de structure compterait, et elle n'a pas été trouvée. Nous comptons 0,034 Md€, mais seulement dans le solde avec les mesures juridiquement fragiles : la Constitution nomme les régions parmi les collectivités territoriales (art. 72) et institue le CESE (art. 69 à 71) (méthode, § 2, règle 19). Autre hypothèse, la plus favorable au candidat : le total annoncé ; le solde qui le crédite est donné à part. Historique : jusqu'au 11/12/2026, rien n'était compté, le total n'étant pas détaillé (choix de l'auteur du 11/12/2026)."
     ],
     "phare": true,
     "hors_annonce": false,
