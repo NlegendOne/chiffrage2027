@@ -18,6 +18,10 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 - `zemmour.l12` (non vérifiable floue) : Suppression d'autres structures (Arcom, Conseil national du bruit, HCE, Observatoire de la laïcité, Haut Comit
 - `le-pen.rn25-37` (non vérifiable floue) : Rationalisation des dépenses : Suppressions et réinternalisations d'agences et d'opérateurs
 
+## aides_presse : lignes sans repère alors que la mesure type en a un
+
+- `le-pen.rn25-28` (non vérifiable précise) : Rationalisation des dépenses : Diminution et rationalisation des aides à la presse (hors avantage postal)
+
 ## apd_baisse : lignes sans repère alors que la mesure type en a un
 
 - `le-pen.rn25-25` (non vérifiable précise) : Rationalisation des dépenses : Rationalisation de l'Aide publique au développement et de l'action extérieure d

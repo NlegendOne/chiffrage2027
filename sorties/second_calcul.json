@@ -2808,9 +2808,9 @@
    ]
   },
   "zemmour": {
-   "solde_2032": -17.07,
+   "solde_2032": -17.15,
    "solde_2032_points": -0.57,
-   "solde_avec_fragiles": 3.6,
+   "solde_avec_fragiles": 3.52,
    "solde_avec_fragiles_points": 0.12,
    "ca_tient": "D",
    "ca_tient_avec_fragiles": "C",
@@ -2970,18 +2970,18 @@
      "ecart_max": null
     },
     "L23": {
-     "retenu": 0.2,
-     "favorable": 0.2,
+     "retenu": 0.178,
+     "favorable": 0.178,
      "defavorable": 0.178,
-     "ecart_min": null,
-     "ecart_max": null
+     "ecart_min": 0.022,
+     "ecart_max": 0.022
     },
     "L24": {
-     "retenu": 0.1,
-     "favorable": 0.1,
+     "retenu": 0.035,
+     "favorable": 0.035,
      "defavorable": 0.035,
-     "ecart_min": null,
-     "ecart_max": null
+     "ecart_min": 0.065,
+     "ecart_max": 0.065
     },
     "Z-CSG": {
      "retenu": -107.1,
@@ -3055,100 +3055,100 @@
     }
    },
    "il_dit_vrai": {
-    "lignes_confrontees": 8,
+    "lignes_confrontees": 10,
     "lettre": "C",
-    "montant_confronte": 77.7,
-    "ecarts_min": 19.484,
-    "ecarts_milieu": 22.977,
-    "ecarts_max": 26.47,
-    "taux": 0.25076,
-    "taux_milieu": 0.29571,
-    "taux_max": 0.34067,
+    "montant_confronte": 78.0,
+    "ecarts_min": 19.571,
+    "ecarts_milieu": 23.064,
+    "ecarts_max": 26.557,
+    "taux": 0.25091,
+    "taux_milieu": 0.29569,
+    "taux_max": 0.34047,
     "lettre_milieu": "C",
     "lettre_max": "C"
    },
    "solde_annonce": {
     "solde_md": 140.0,
     "annonces_chiffrees": 28,
-    "ecart_md": 157.07,
+    "ecart_md": 157.15,
     "postes": {
      "économies et recettes non détaillées ou non créditées": 122.83,
      "mesures juridiquement fragiles": 27.67,
-     "chiffres corrigés par un repère": 11.72,
+     "chiffres corrigés par un repère": 11.81,
      "mesures que le candidat ne chiffre pas": -5.16,
      "autres lectures de l'auteur": 0.0
     }
    },
-   "solde_strict": -56.57,
+   "solde_strict": -56.65,
    "variantes": [
     {
      "variante": "floues créditées au montant du candidat",
-     "solde": -2.67,
+     "solde": -2.75,
      "lettre": "D",
-     "solde_avec_fragiles": 18.0,
+     "solde_avec_fragiles": 17.92,
      "lettre_avec_fragiles": "C"
     },
     {
      "variante": "totaux non détaillés crédités",
-     "solde": 91.07,
+     "solde": 90.98,
      "lettre": "A",
-     "solde_avec_fragiles": 111.74,
+     "solde_avec_fragiles": 111.65,
      "lettre_avec_fragiles": "A"
     },
     {
      "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
-     "solde": -56.57,
+     "solde": -56.65,
      "lettre": "D",
-     "solde_avec_fragiles": -35.9,
+     "solde_avec_fragiles": -35.98,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "floues et totaux non détaillés crédités",
-     "solde": 105.47,
+     "solde": 105.38,
      "lettre": "A",
-     "solde_avec_fragiles": 126.14,
+     "solde_avec_fragiles": 126.05,
      "lettre_avec_fragiles": "A"
     },
     {
      "variante": "écarts confrontés au milieu",
-     "solde": -24.44,
+     "solde": -24.53,
      "lettre": "D",
-     "solde_avec_fragiles": -3.77,
+     "solde_avec_fragiles": -3.86,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "écarts confrontés au maximum",
-     "solde": -31.81,
+     "solde": -31.9,
      "lettre": "D",
-     "solde_avec_fragiles": -11.14,
+     "solde_avec_fragiles": -11.23,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "chiffrages de l'auteur à l'autre bout",
-     "solde": -23.17,
+     "solde": -23.25,
      "lettre": "D",
-     "solde_avec_fragiles": -2.5,
+     "solde_avec_fragiles": -2.58,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "CSG au chiffre du livre (87,5)",
-     "solde": 2.54,
+     "solde": 2.45,
      "lettre": "C",
-     "solde_avec_fragiles": 23.21,
+     "solde_avec_fragiles": 23.12,
      "lettre_avec_fragiles": "C"
     },
     {
      "variante": "Carburants au tiers de l'accise (10,5)",
-     "solde": -17.07,
+     "solde": -17.15,
      "lettre": "D",
-     "solde_avec_fragiles": 12.1,
+     "solde_avec_fragiles": 12.02,
      "lettre_avec_fragiles": "C"
     },
     {
      "variante": "Total de 280 Md€ crédité en entier",
-     "solde": 91.07,
+     "solde": 90.98,
      "lettre": "A",
-     "solde_avec_fragiles": 111.74,
+     "solde_avec_fragiles": 111.65,
      "lettre_avec_fragiles": "A"
     }
    ]

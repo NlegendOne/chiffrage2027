@@ -291,133 +291,133 @@
   "zemmour": {
    "niveau": "creuse",
    "mot": "Creuse le déficit",
-   "montant_md": 17.1,
-   "montant_texte": "17,1 Md€",
+   "montant_md": 17.2,
+   "montant_texte": "17,2 Md€",
    "part_du_chemin_pct": null,
    "part_du_chemin_texte": null,
-   "libelle": "Creuse le déficit de 17,1 Md€",
-   "libelle_court": "creuse de 17,1 Md€",
-   "libelle_en_phrase": "creuse le déficit de 17,1 Md€",
-   "solde_md": -17.06,
+   "libelle": "Creuse le déficit de 17,2 Md€",
+   "libelle_court": "creuse de 17,2 Md€",
+   "libelle_en_phrase": "creuse le déficit de 17,2 Md€",
+   "solde_md": -17.15,
    "lettre_de_calcul": "D",
    "reserves": [
     {
      "type": "mesures juridiquement fragiles",
-     "solde_md": 3.61,
+     "solde_md": 3.52,
      "variante": null,
-     "texte": "Avec les mesures juridiquement fragiles : réduit de 3,6 Md€."
+     "texte": "Avec les mesures juridiquement fragiles : réduit de 3,5 Md€."
     }
    ],
    "avec_fragiles": {
     "niveau": "réduit",
-    "libelle": "Réduit le déficit de 3,6 Md€, soit 5 % du chemin vers 3 %",
-    "libelle_en_phrase": "réduit le déficit de 3,6 Md€, soit 5 % du chemin vers 3 %",
-    "solde_md": 3.61
+    "libelle": "Réduit le déficit de 3,5 Md€, soit 5 % du chemin vers 3 %",
+    "libelle_en_phrase": "réduit le déficit de 3,5 Md€, soit 5 % du chemin vers 3 %",
+    "solde_md": 3.52
    },
    "choix": [
     {
      "variante": "totaux non détaillés crédités",
      "avec_fragiles": {
       "niveau": "sous 3 %",
-      "libelle": "Ramène le déficit sous 3 % : le réduit de 111,7 Md€",
-      "libelle_en_phrase": "ramène le déficit sous 3 % : le réduit de 111,7 Md€",
-      "solde_md": 111.73
+      "libelle": "Ramène le déficit sous 3 % : le réduit de 111,6 Md€",
+      "libelle_en_phrase": "ramène le déficit sous 3 % : le réduit de 111,6 Md€",
+      "solde_md": 111.64
      },
      "niveau": "sous 3 %",
-     "libelle": "Ramène le déficit sous 3 % : le réduit de 91,1 Md€",
-     "libelle_en_phrase": "ramène le déficit sous 3 % : le réduit de 91,1 Md€",
-     "solde_md": 91.06
+     "libelle": "Ramène le déficit sous 3 % : le réduit de 91,0 Md€",
+     "libelle_en_phrase": "ramène le déficit sous 3 % : le réduit de 91,0 Md€",
+     "solde_md": 90.98
     },
     {
      "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
      "avec_fragiles": {
       "niveau": "creuse",
-      "libelle": "Creuse le déficit de 35,9 Md€",
-      "libelle_en_phrase": "creuse le déficit de 35,9 Md€",
-      "solde_md": -35.9
+      "libelle": "Creuse le déficit de 36,0 Md€",
+      "libelle_en_phrase": "creuse le déficit de 36,0 Md€",
+      "solde_md": -35.99
      },
      "niveau": "creuse",
-     "libelle": "Creuse le déficit de 56,6 Md€",
-     "libelle_en_phrase": "creuse le déficit de 56,6 Md€",
-     "solde_md": -56.56
+     "libelle": "Creuse le déficit de 56,7 Md€",
+     "libelle_en_phrase": "creuse le déficit de 56,7 Md€",
+     "solde_md": -56.65
     },
     {
      "variante": "floues et totaux non détaillés crédités",
      "avec_fragiles": {
       "niveau": "sous 3 %",
-      "libelle": "Ramène le déficit sous 3 % : le réduit de 126,1 Md€",
-      "libelle_en_phrase": "ramène le déficit sous 3 % : le réduit de 126,1 Md€",
-      "solde_md": 126.13
+      "libelle": "Ramène le déficit sous 3 % : le réduit de 126,0 Md€",
+      "libelle_en_phrase": "ramène le déficit sous 3 % : le réduit de 126,0 Md€",
+      "solde_md": 126.04
      },
      "niveau": "sous 3 %",
-     "libelle": "Ramène le déficit sous 3 % : le réduit de 105,5 Md€",
-     "libelle_en_phrase": "ramène le déficit sous 3 % : le réduit de 105,5 Md€",
-     "solde_md": 105.47
+     "libelle": "Ramène le déficit sous 3 % : le réduit de 105,4 Md€",
+     "libelle_en_phrase": "ramène le déficit sous 3 % : le réduit de 105,4 Md€",
+     "solde_md": 105.38
     },
     {
      "variante": "écarts confrontés au milieu",
      "avec_fragiles": {
       "niveau": "creuse",
-      "libelle": "Creuse le déficit de 3,8 Md€",
-      "libelle_en_phrase": "creuse le déficit de 3,8 Md€",
-      "solde_md": -3.77
+      "libelle": "Creuse le déficit de 3,9 Md€",
+      "libelle_en_phrase": "creuse le déficit de 3,9 Md€",
+      "solde_md": -3.86
      },
      "niveau": "creuse",
-     "libelle": "Creuse le déficit de 24,4 Md€",
-     "libelle_en_phrase": "creuse le déficit de 24,4 Md€",
-     "solde_md": -24.44
+     "libelle": "Creuse le déficit de 24,5 Md€",
+     "libelle_en_phrase": "creuse le déficit de 24,5 Md€",
+     "solde_md": -24.52
     },
     {
      "variante": "écarts confrontés au maximum",
      "avec_fragiles": {
       "niveau": "creuse",
-      "libelle": "Creuse le déficit de 11,1 Md€",
-      "libelle_en_phrase": "creuse le déficit de 11,1 Md€",
-      "solde_md": -11.14
+      "libelle": "Creuse le déficit de 11,2 Md€",
+      "libelle_en_phrase": "creuse le déficit de 11,2 Md€",
+      "solde_md": -11.23
      },
      "niveau": "creuse",
-     "libelle": "Creuse le déficit de 31,8 Md€",
-     "libelle_en_phrase": "creuse le déficit de 31,8 Md€",
-     "solde_md": -31.81
+     "libelle": "Creuse le déficit de 31,9 Md€",
+     "libelle_en_phrase": "creuse le déficit de 31,9 Md€",
+     "solde_md": -31.9
     },
     {
      "variante": "chiffrages de l'auteur à l'autre bout",
      "avec_fragiles": {
       "niveau": "creuse",
-      "libelle": "Creuse le déficit de 2,5 Md€",
-      "libelle_en_phrase": "creuse le déficit de 2,5 Md€",
-      "solde_md": -2.5
+      "libelle": "Creuse le déficit de 2,6 Md€",
+      "libelle_en_phrase": "creuse le déficit de 2,6 Md€",
+      "solde_md": -2.59
      },
      "niveau": "creuse",
-     "libelle": "Creuse le déficit de 23,2 Md€",
-     "libelle_en_phrase": "creuse le déficit de 23,2 Md€",
-     "solde_md": -23.16
+     "libelle": "Creuse le déficit de 23,3 Md€",
+     "libelle_en_phrase": "creuse le déficit de 23,3 Md€",
+     "solde_md": -23.25
     },
     {
      "variante": "CSG au chiffre du livre (87,5)",
      "avec_fragiles": {
       "niveau": "réduit",
-      "libelle": "Réduit le déficit de 23,2 Md€, soit 32 % du chemin vers 3 %",
-      "libelle_en_phrase": "réduit le déficit de 23,2 Md€, soit 32 % du chemin vers 3 %",
-      "solde_md": 23.2
+      "libelle": "Réduit le déficit de 23,1 Md€, soit 32 % du chemin vers 3 %",
+      "libelle_en_phrase": "réduit le déficit de 23,1 Md€, soit 32 % du chemin vers 3 %",
+      "solde_md": 23.11
      },
      "niveau": "réduit",
      "libelle": "Réduit le déficit de 2,5 Md€, soit 3 % du chemin vers 3 %",
      "libelle_en_phrase": "réduit le déficit de 2,5 Md€, soit 3 % du chemin vers 3 %",
-     "solde_md": 2.53
+     "solde_md": 2.45
     },
     {
      "variante": "Total de 280 Md€ crédité en entier",
      "avec_fragiles": {
       "niveau": "sous 3 %",
-      "libelle": "Ramène le déficit sous 3 % : le réduit de 111,7 Md€",
-      "libelle_en_phrase": "ramène le déficit sous 3 % : le réduit de 111,7 Md€",
-      "solde_md": 111.73
+      "libelle": "Ramène le déficit sous 3 % : le réduit de 111,6 Md€",
+      "libelle_en_phrase": "ramène le déficit sous 3 % : le réduit de 111,6 Md€",
+      "solde_md": 111.64
      },
      "niveau": "sous 3 %",
-     "libelle": "Ramène le déficit sous 3 % : le réduit de 91,1 Md€",
-     "libelle_en_phrase": "ramène le déficit sous 3 % : le réduit de 91,1 Md€",
-     "solde_md": 91.06
+     "libelle": "Ramène le déficit sous 3 % : le réduit de 91,0 Md€",
+     "libelle_en_phrase": "ramène le déficit sous 3 % : le réduit de 91,0 Md€",
+     "solde_md": 90.98
     }
    ]
   },

@@ -1886,7 +1886,7 @@
           "repere": null,
           "origine_comparaison": null,
           "annee_comparaison": null,
-          "traitement_solde_2032": "Rien n'est compté : le taux n'est pas publié. Même traitement que pour Jean-Luc Mélenchon. Le tableau du RN donne 11,35 Md€ en 2027, 0,34 Md€ ensuite.",
+          "traitement_solde_2032": "Rien n'est compté : le taux n'est pas publié. Même traitement que pour Jean-Luc Mélenchon. Le tableau du RN donne 11,35 Md€ en 2027, 0,34 Md€ ensuite. Le contre-budget du groupe RN donne le même montant pour 2027 ; le RN ne dit pas pourquoi la taxe rapporterait plus de trente fois plus la première année.",
           "fragile": false,
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": null,
@@ -1998,7 +1998,7 @@
           "repere": null,
           "origine_comparaison": null,
           "annee_comparaison": null,
-          "traitement_solde_2032": "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne.",
+          "traitement_solde_2032": "La candidate diminue les aides à la presse, hors aide au transport postal, et chiffre la baisse : c'est une coupe chiffrée sur une politique nommée, comptée comme les enveloppes de coupe des autres programmes (méthode, § 2). Les aides directes à la presse font près de 0,178 Md€ au PLF 2027 (S494), y compris une aide à la diffusion par la poste que la candidate exclut, pour un montant non trouvé : c'est une borne haute de la baisse, pas un repère de la mesure. La baisse annoncée pour 2031, 0,18 Md€, dépasse à peine cette borne : l'écart, inférieur à 3 % du montant, est tenu pour nul, et nous comptons le chiffre de la candidate. Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne. Historique : jusqu'au 11/12/2026, le texte disait seulement que le levier était nommé.",
           "fragile": false,
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": null,
@@ -7123,9 +7123,9 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "C",
-          "solde_2032_md": -17.06,
-          "solde_2032_points": -0.56,
-          "solde_avec_fragiles_md": 3.61,
+          "solde_2032_md": -17.15,
+          "solde_2032_points": -0.57,
+          "solde_avec_fragiles_md": 3.52,
           "solde_avec_fragiles_points": 0.12,
           "part_du_chemin": null,
           "mesures_fragiles": [
@@ -7157,58 +7157,58 @@
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "totaux non détaillés crédités",
-              "solde_md": 91.06,
+              "solde_md": 90.98,
               "lettre": "A",
-              "solde_avec_fragiles_md": 111.73,
+              "solde_avec_fragiles_md": 111.64,
               "lettre_avec_fragiles": "A"
             },
             {
               "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
-              "solde_md": -56.56,
+              "solde_md": -56.65,
               "lettre": "D",
-              "solde_avec_fragiles_md": -35.9,
+              "solde_avec_fragiles_md": -35.99,
               "lettre_avec_fragiles": "D"
             },
             {
               "variante": "floues et totaux non détaillés crédités",
-              "solde_md": 105.47,
+              "solde_md": 105.38,
               "lettre": "A",
-              "solde_avec_fragiles_md": 126.13,
+              "solde_avec_fragiles_md": 126.04,
               "lettre_avec_fragiles": "A"
             },
             {
               "variante": "écarts confrontés au milieu",
-              "solde_md": -24.44,
+              "solde_md": -24.52,
               "lettre": "D",
-              "solde_avec_fragiles_md": -3.77,
+              "solde_avec_fragiles_md": -3.86,
               "lettre_avec_fragiles": "D"
             },
             {
               "variante": "écarts confrontés au maximum",
-              "solde_md": -31.81,
+              "solde_md": -31.9,
               "lettre": "D",
-              "solde_avec_fragiles_md": -11.14,
+              "solde_avec_fragiles_md": -11.23,
               "lettre_avec_fragiles": "D"
             },
             {
               "variante": "chiffrages de l'auteur à l'autre bout",
-              "solde_md": -23.16,
+              "solde_md": -23.25,
               "lettre": "D",
-              "solde_avec_fragiles_md": -2.5,
+              "solde_avec_fragiles_md": -2.59,
               "lettre_avec_fragiles": "D"
             },
             {
               "variante": "CSG au chiffre du livre (87,5)",
-              "solde_md": 2.53,
+              "solde_md": 2.45,
               "lettre": "C",
-              "solde_avec_fragiles_md": 23.2,
+              "solde_avec_fragiles_md": 23.11,
               "lettre_avec_fragiles": "C"
             },
             {
               "variante": "Total de 280 Md€ crédité en entier",
-              "solde_md": 91.06,
+              "solde_md": 90.98,
               "lettre": "A",
-              "solde_avec_fragiles_md": 111.73,
+              "solde_avec_fragiles_md": 111.64,
               "lettre_avec_fragiles": "A"
             }
           ],
@@ -7217,7 +7217,7 @@
             "solde_points": 4.64,
             "annonces_chiffrees": 28,
             "mention": null,
-            "ecart_md": 157.06,
+            "ecart_md": 157.15,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -7229,7 +7229,7 @@
               },
               {
                 "poste": "chiffres corrigés par un repère",
-                "montant_md": 11.72
+                "montant_md": 11.81
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
@@ -7249,18 +7249,18 @@
               "pourquoi": null
             }
           },
-          "solde_strict_md": -56.56,
+          "solde_strict_md": -56.65,
           "credite_au_seul_chiffre_md": 39.5
         },
         "il_dit_vrai": {
           "lettre": "C",
           "rien_a_verifier": false,
-          "lignes_confrontees": 8,
+          "lignes_confrontees": 10,
           "mention": null,
-          "montant_confronte_md": 77.7,
-          "ecarts_md": 19.484,
-          "taux": 0.25076,
-          "calcul": "19,484 ÷ 77,7 = 25,1 %"
+          "montant_confronte_md": 78.0,
+          "ecarts_md": 19.571,
+          "taux": 0.25091,
+          "calcul": "19,571 ÷ 78,0 = 25,1 %"
         },
         "transparence": {
           "oui": 4,
@@ -7694,32 +7694,36 @@
           "mesure": "Subventions à la presse",
           "nature": "économie",
           "chiffre_candidat_md": 0.2,
-          "categorie": "non vérifiable",
-          "verdict": "non vérifiable",
-          "repere": "Aides à la presse : montant non vérifié.",
-          "origine_comparaison": "aucun chiffre de comparaison",
-          "annee_comparaison": null,
-          "traitement_solde_2032": "Mesure précise (aides à la presse), sans chiffrage d'un tiers de la même mesure : nous comptons le chiffre du candidat. Les aides directes à la presse font 0,178 Md€ au PLF 2027 ; les 0,022 Md€ au-delà supposent une assiette élargie aux dépenses fiscales. La ligne reste dans le solde strict : elle s'appuie sur une donnée officielle (aides directes à la presse au PLF 2027).",
+          "categorie": "surestimé",
+          "verdict": "surestimé",
+          "repere": "Aides directes à la presse (programme 180, action « Aides à la presse ») : près de 178 M€ de crédits de paiement au PLF 2027 (Sénat, avis de la commission de la culture). Les aides fiscales à la presse n'en font pas partie.",
+          "origine_comparaison": "donnée officielle (Sénat, PLF 2027)",
+          "annee_comparaison": "2027",
+          "traitement_solde_2032": "Le plan annonce 0,2 Md€ pour la suppression des subventions à la presse. Nous comptons 0,178 Md€, le repère : les aides directes à la presse, près de 178 M€ de crédits de paiement au PLF 2027 (Sénat, avis sur le programme 180, S494) ; écart de 0,022 Md€. Le plan parle de subventions : les aides fiscales à la presse ne sont pas comptées, il ne dit pas les supprimer. Historique : jusqu'au 11/12/2026, la ligne était comptée au chiffre du candidat, les 0,022 Md€ au-delà de la donnée officielle étant rapportés à une assiette élargie aux dépenses fiscales ; elle est désormais confrontée, comme les autres suppressions du plan (choix de l'auteur du 11/12/2026).",
           "fragile": false,
-          "compte_pour_il_dit_vrai": false,
-          "repere_min_md": null,
-          "repere_max_md": null
+          "compte_pour_il_dit_vrai": true,
+          "ecart_min_md": 0.022,
+          "ecart_max_md": 0.022,
+          "repere_min_md": 0.178,
+          "repere_max_md": 0.178
         },
         {
           "id": "L24",
           "mesure": "Subventions aux syndicats",
           "nature": "économie",
           "chiffre_candidat_md": 0.1,
-          "categorie": "non vérifiable",
-          "verdict": "non vérifiable",
-          "repere": "Aucun repère trouvé.",
-          "origine_comparaison": "aucun chiffre de comparaison",
-          "annee_comparaison": null,
-          "traitement_solde_2032": "Mesure précise, sans chiffrage d'un tiers de la même mesure : nous comptons le chiffre du candidat. La subvention de l'État au fonds paritaire fait 0,035 Md€ en 2025 ; les 0,065 Md€ au-delà supposent une assiette élargie au crédit d'impôt ou à la contribution des employeurs. La ligne reste dans le solde strict : elle s'appuie sur une donnée officielle (subvention de l'État au fonds paritaire).",
+          "categorie": "surestimé",
+          "verdict": "surestimé",
+          "repere": "Subvention de l'État au fonds paritaire du dialogue social : 34,67 M€ en 2026 (exposé d'un amendement au PLF 2026 ; convention 2024-2026).",
+          "origine_comparaison": "donnée officielle (subvention de l'État de 2026, citée à l'Assemblée nationale)",
+          "annee_comparaison": "2026",
+          "traitement_solde_2032": "Le plan annonce 0,1 Md€ pour la suppression des subventions aux syndicats. Nous comptons 0,035 Md€, le repère : la subvention de l'État au fonds paritaire du dialogue social, 34,67 M€ en 2026 (S495) ; écart de 0,065 Md€. Le crédit d'impôt sur les cotisations syndicales, versé aux adhérents, et la contribution des employeurs au fonds paritaire, un prélèvement, ne sont pas des subventions de l'État aux syndicats : ils ne sont pas comptés. Historique : jusqu'au 11/12/2026, la ligne était comptée au chiffre du candidat ; elle est désormais confrontée, comme les autres suppressions du plan (choix de l'auteur du 11/12/2026).",
           "fragile": false,
-          "compte_pour_il_dit_vrai": false,
-          "repere_min_md": null,
-          "repere_max_md": null
+          "compte_pour_il_dit_vrai": true,
+          "ecart_min_md": 0.065,
+          "ecart_max_md": 0.065,
+          "repere_min_md": 0.03467,
+          "repere_max_md": 0.03467
         },
         {
           "id": "Z-prod",
@@ -7731,7 +7735,7 @@
           "repere": null,
           "origine_comparaison": null,
           "annee_comparaison": null,
-          "traitement_solde_2032": "Le candidat annonce la mesure (JDD, 15/11/2026 ; Toulon, 21/11/2026) parmi les baisses d'impôts financées par ses 140 Md€, sans liste des impôts visés ni montant : la ligne est floue et son coût n'est pas chiffré (méthode, § 2). Le 26/11/2026, le candidat a parlé de 16 Md€ (compte rendu d'Europe 1, une seule source : non compté).",
+          "traitement_solde_2032": "Le candidat annonce la mesure (JDD, 15/11/2026 ; Toulon, 21/11/2026) parmi les baisses d'impôts financées par ses 140 Md€, sans liste des impôts visés ni montant. « Les principaux » ne dit pas lesquels : une suppression partielle sans liste est une ligne floue, et son coût n'est pas chiffré (méthode, § 2), comme une économie partielle sans liste. La suppression de tous les impôts de production, sans liste elle non plus, se chiffre sur le périmètre sourcé le plus étroit (programme de Dominique de Villepin) : « tous » désigne un périmètre, « les principaux » ne le désigne pas. Le 26/11/2026, le candidat a parlé de 16 Md€ (compte rendu d'Europe 1, une seule source : non compté ; aucune seconde source trouvée au 11/12/2026).",
           "fragile": false,
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": null,
@@ -13832,6 +13836,27 @@
       "auteur": "Sud Radio",
       "date": null,
       "url": "https://www.sudradio.fr/la-biographie-et-le-cv-de-nicolas-dupont-aignan"
+    },
+    {
+      "id": "S493",
+      "titre": "Amendement n° I-788 au projet de loi de finances pour 2026 (J.-P. Tanguy et le groupe RN, 21/10/2025, retiré) : prélèvement sur les superdividendes et les rachats d'actions au titre des années 2025 et 2026",
+      "auteur": "Assemblée nationale, groupe Rassemblement national",
+      "date": "2025-10-21",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1906A/AN/788.pdf"
+    },
+    {
+      "id": "S494",
+      "titre": "Avis sur le projet de loi de finances pour 2027, programme 180 « Presse et médias » : aides directes à la presse, près de 178 M€ de crédits de paiement en 2027 (p. 20), 49 % des 362,3 M€ du programme (p. 9)",
+      "auteur": "Sénat, commission de la culture",
+      "date": "2026-11",
+      "url": "https://www.senat.fr/rap/a26-161-42/a26-161-421.pdf"
+    },
+    {
+      "id": "S495",
+      "titre": "Amendement n° II-2265 au projet de loi de finances pour 2026, exposé sommaire : subvention de l'État au fonds paritaire du dialogue social, 34,67 M€ en 2026",
+      "auteur": "Assemblée nationale",
+      "date": "2025-11",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1906C/AN/2265.pdf"
     }
   ]
 }
