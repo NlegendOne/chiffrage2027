@@ -887,10 +887,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -83.79,
-          "solde_2032_points": -2.77,
-          "solde_avec_fragiles_md": -70.67,
-          "solde_avec_fragiles_points": -2.34,
+          "solde_2032_md": -88.67,
+          "solde_2032_points": -2.94,
+          "solde_avec_fragiles_md": -75.55,
+          "solde_avec_fragiles_points": -2.5,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -943,11 +943,11 @@
             "solde_points": 3.49,
             "annonces_chiffrees": 123,
             "mention": null,
-            "ecart_md": 189.06,
+            "ecart_md": 193.94,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
-                "montant_md": 148.65
+                "montant_md": 153.53
               },
               {
                 "poste": "mesures juridiquement fragiles",
@@ -972,8 +972,8 @@
               "pourquoi": "les retraites du dossier d'octobre (+5,5 net) sont remplacées par le projet du 17/11/2026 (-10,1), les 12 Md€ par an réaffectés au fonds de capitalisation sortent des comptes publics (-12), la suppression des intercommunalités et des métropoles (1,25) a été abandonnée le 24/11/2026 et la baisse de l'impôt sur les sociétés des TPE et PME annoncée le 25/11/2026 coûte 6,2"
             }
           },
-          "solde_strict_md": -111.09,
-          "credite_au_seul_chiffre_md": 27.3
+          "solde_strict_md": -110.21,
+          "credite_au_seul_chiffre_md": 21.54
         },
         "il_dit_vrai": {
           "lettre": "B",
@@ -1787,10 +1787,10 @@
           "chiffre_candidat_md": 0.2,
           "categorie": "non vérifiable",
           "verdict": "non vérifiable",
-          "repere": null,
+          "repere": "Coût de l'exonération de taxe foncière et de CFE des mâts d'éoliennes : non estimé par l'administration (question écrite au Sénat du 11/04/2024). Hausse de la taxe éolienne en mer : sans taux.",
           "origine_comparaison": null,
           "annee_comparaison": null,
-          "traitement_solde_2032": "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne.",
+          "traitement_solde_2032": "La candidate chiffre à 0,2 Md€ par an la suppression de l'exonération de taxe foncière sur l'éolien et la hausse de la taxe éolienne en mer. L'administration ne sait pas estimer le coût de l'exonération de taxe foncière et de CFE des mâts d'éoliennes (direction de la législation fiscale, citée dans une question écrite au Sénat du 11/04/2024, S502), et la hausse de taxe n'a pas de taux. Nous ne comptons rien : un coût officiel introuvable ne compte pas, et une hausse d'impôt sans taux n'est comptée chez aucun candidat (méthode, § 2, règle 19). Autre hypothèse, la plus favorable à la candidate : le montant annoncé. Historique : jusqu'au 11/12/2026, la ligne était comptée au chiffre de la candidate, le levier étant nommé (choix de l'auteur du 11/12/2026).",
           "fragile": false,
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": null,
@@ -2059,10 +2059,10 @@
           "chiffre_candidat_md": 3.2,
           "categorie": "non vérifiable",
           "verdict": "non vérifiable",
-          "repere": null,
+          "repere": "Liste ouverte (« dont »). Exonération de taxe foncière des logements sociaux : 0,7 Md€ en 2015, dont près de 95 % à la charge des collectivités (Cour des comptes, référé S2017-1737). Le reste de la ligne n'a pas de taille.",
           "origine_comparaison": null,
           "annee_comparaison": null,
-          "traitement_solde_2032": "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne.",
+          "traitement_solde_2032": "La candidate chiffre à 3,2 Md€ par an des « économies sur la politique de logement social », dont la fin de l'exonération de taxe foncière des bailleurs sociaux. Seul cet élément a un coût officiel : 0,7 Md€ en 2015, dont près de 95 % à la charge des collectivités (Cour des comptes, référé S2017-1737, S498). Nous comptons 0,7 Md€ : le reste de la ligne n'a pas de taille (méthode, § 2, règle 19). Le coût de 2015 est pris tel quel, pour l'ensemble des logements exonérés ; une recette des collectivités améliore le solde public (règle 18), et les bailleurs sociaux ne font pas partie des administrations publiques (l'Insee compte leur cotisation à la caisse de garantie du logement social comme un impôt, S499). Autre hypothèse, la plus favorable à la candidate : le montant annoncé. Historique : jusqu'au 11/12/2026, la ligne était comptée au chiffre de la candidate, le levier étant nommé (choix de l'auteur du 11/12/2026).",
           "fragile": false,
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": null,
@@ -2110,7 +2110,7 @@
           "repere": null,
           "origine_comparaison": null,
           "annee_comparaison": null,
-          "traitement_solde_2032": "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne.",
+          "traitement_solde_2032": "La candidate chiffre à 0,54 Md€ par an une « baisse du train de vie de l'État (Élysée, AN, Sénat, CESE, CESER, etc.) ». La liste est ouverte et aucune baisse n'a de taille par institution : rien ne se chiffre sur une donnée officielle. Nous ne comptons rien (méthode, § 2, règle 19). Autre hypothèse, la plus favorable à la candidate : le montant annoncé. Historique : jusqu'au 11/12/2026, la ligne était comptée au chiffre de la candidate, le levier étant nommé (choix de l'auteur du 11/12/2026).",
           "fragile": false,
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": null,
@@ -2206,7 +2206,7 @@
           "repere": null,
           "origine_comparaison": null,
           "annee_comparaison": null,
-          "traitement_solde_2032": "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne.",
+          "traitement_solde_2032": "La candidate chiffre à 1,4 Md€ par an la suppression du passage obligé par le médecin avant d'aller chez le kiné « et autres spécialistes ». C'est la suppression d'une règle d'accès aux soins, non d'une dépense : aucun coût officiel ne la chiffre, et la liste des spécialistes est ouverte. Nous ne comptons rien (méthode, § 2, règle 19). Autre hypothèse, la plus favorable à la candidate : le montant annoncé. Historique : jusqu'au 11/12/2026, la ligne était comptée au chiffre de la candidate, le levier étant nommé (choix de l'auteur du 11/12/2026).",
           "fragile": false,
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": null,
@@ -2251,10 +2251,10 @@
           "chiffre_candidat_md": 0.42,
           "categorie": "non vérifiable",
           "verdict": "non vérifiable",
-          "repere": null,
+          "repere": "Liste ouverte (« etc. »). Versements de l'assurance maladie aux CPTS : 175,2 M€ en 2025 (IGAS, novembre 2026). « Rationaliser » et l'« usage du DPC » n'ont pas de taille.",
           "origine_comparaison": null,
           "annee_comparaison": null,
-          "traitement_solde_2032": "Rien n'est compté : la liste est ouverte (« etc. »), comme pour le plan repris par Éric Zemmour.",
+          "traitement_solde_2032": "La candidate chiffre à 0,42 Md€ par an la rationalisation des structures et des aides aux professionnels de santé (« supprimer les CPTS, usage du DPC, etc. »). Seule la suppression des communautés professionnelles territoriales de santé (CPTS) a un coût officiel : l'assurance maladie leur a versé 175,2 M€ en 2025 (IGAS, novembre 2026, S500). Nous comptons 0,175 Md€ : « rationaliser », l'« usage du DPC » et « etc. » n'ont pas de taille (méthode, § 2, règle 19). Autre hypothèse, la plus favorable à la candidate : le montant annoncé. Historique : jusqu'au 11/12/2026, rien n'était compté, la liste étant ouverte (choix de l'auteur du 11/12/2026).",
           "fragile": false,
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": null,
@@ -2302,7 +2302,7 @@
           "repere": null,
           "origine_comparaison": null,
           "annee_comparaison": null,
-          "traitement_solde_2032": "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne.",
+          "traitement_solde_2032": "La candidate chiffre à 0,41 Md€ par an, à partir de 2029, la baisse du coût des produits de santé, dont le recentrage du 100 % Santé optique sur des lunettes fabriquées en France. « Réduire » n'a pas de taille, et le coût officiel du périmètre visé n'a pas été trouvé. Nous ne comptons rien (méthode, § 2, règle 19). Autre hypothèse, la plus favorable à la candidate : le montant annoncé. Historique : jusqu'au 11/12/2026, la ligne était comptée au chiffre de la candidate, le levier étant nommé (choix de l'auteur du 11/12/2026).",
           "fragile": false,
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": null,
@@ -2315,10 +2315,10 @@
           "chiffre_candidat_md": 0.01,
           "categorie": "non vérifiable",
           "verdict": "non vérifiable",
-          "repere": null,
+          "repere": "Haltes soins addictions : expérimentation prolongée jusqu'au 31/12/2027 (loi de financement de la sécurité sociale pour 2026), éteinte en 2032 en droit actuel. « Autres politiques contestables » : non désignées.",
           "origine_comparaison": null,
           "annee_comparaison": null,
-          "traitement_solde_2032": "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne.",
+          "traitement_solde_2032": "La candidate chiffre à 0,01 Md€ par an la suppression des salles de shoot « et autres politiques contestables ». Les haltes soins addictions sont une expérimentation que la loi de financement de la sécurité sociale pour 2026 prolonge jusqu'au 31 décembre 2027 (S501) : en droit actuel, elles n'existent plus en 2032, et les supprimer n'y rapporte rien. Les « autres politiques contestables » ne sont pas désignées. Nous ne comptons rien (méthode, § 2, règle 19). Autre hypothèse, la plus favorable à la candidate : le montant annoncé. Historique : jusqu'au 11/12/2026, la ligne était comptée au chiffre de la candidate, le levier étant nommé (choix de l'auteur du 11/12/2026).",
           "fragile": false,
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": null,
@@ -3043,10 +3043,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -195.86,
-          "solde_2032_points": -6.49,
-          "solde_avec_fragiles_md": -180.86,
-          "solde_avec_fragiles_points": -5.99,
+          "solde_2032_md": -214.86,
+          "solde_2032_points": -7.11,
+          "solde_avec_fragiles_md": -199.86,
+          "solde_avec_fragiles_points": -6.62,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -3060,11 +3060,11 @@
             "solde_points": 0.66,
             "annonces_chiffrees": 33,
             "mention": null,
-            "ecart_md": 215.71,
+            "ecart_md": 234.71,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
-                "montant_md": 21.5
+                "montant_md": 48.5
               },
               {
                 "poste": "mesures juridiquement fragiles",
@@ -3076,15 +3076,15 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 119.85
+                "montant_md": 111.85
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
             "annonce_globale": null,
             "bilan_candidat": null
           },
-          "solde_strict_md": -222.86,
-          "credite_au_seul_chiffre_md": 27.0
+          "solde_strict_md": -214.86,
+          "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
           "lettre": "C",
@@ -3477,7 +3477,7 @@
           "repere": "« En augmentant les taxes sur les transactions financières (5 milliards d'euros) » (document de LFI, S83) : ni taux ni assiette publiés. L'Institut Montaigne (législatives 2024, programme du Nouveau Front populaire) chiffre une taxation renforcée à 9,3 Md€ de recettes supplémentaires, pour un taux de 0,5 % étendu aux transactions de la journée, d'après une étude de 2023 qu'il juge « peu fiable » (application mondiale uniforme supposée) : autre périmètre, borne haute seulement. Le repère de 3 Md€ cité jusqu'au 29/11/2026 ne figure pas dans cette publication.",
           "origine_comparaison": "aucun chiffre de comparaison sur le même périmètre",
           "annee_comparaison": null,
-          "traitement_solde_2032": "Le levier est identifié (une taxe existante, relevée), mais ni le taux ni l'assiette ne sont publiés : nous comptons le chiffre du candidat. Il n'existe ni repère, ni chiffrage d'un tiers, ni calcul de l'auteur sur le même périmètre : le solde strict, publié à côté, ne compte pas cette ligne. Historique : le repère de 3 Md€ attribué jusqu'au 29/11/2026 à l'Institut Montaigne ne figure pas dans sa publication, qui donne 9,3 Md€ pour un autre périmètre (taux de 0,5 %, transactions de la journée ; législatives 2024) ; correction du 05/12/2026.",
+          "traitement_solde_2032": "Le candidat chiffre à 5 Md€ la hausse des taxes sur les transactions financières, sans taux ni assiette. Il n'existe ni repère, ni chiffrage d'un tiers, ni calcul de l'auteur sur le même périmètre. Nous ne comptons rien : une hausse d'impôt sans taux ni assiette n'est comptée chez aucun candidat (méthode, § 2, règle 19). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : le repère de 3 Md€ attribué jusqu'au 29/11/2026 à l'Institut Montaigne ne figure pas dans sa publication, qui donne 9,3 Md€ pour un autre périmètre (taux de 0,5 %, transactions de la journée ; législatives 2024) ; correction du 05/12/2026. Jusqu'au 11/12/2026, la ligne était comptée au chiffre du candidat, le levier étant identifié (choix de l'auteur du 11/12/2026).",
           "fragile": false,
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": null,
@@ -3493,7 +3493,7 @@
           "repere": "« Rabotage et suppression des niches fiscales et sociales les plus injustes », sans liste dans le document du 14 octobre 2026 (p. 13, S83). La liste est dite le même jour en conférence de presse (S446, à 50 min 42) : crédit d'impôt recherche, pacte Dutreil, crédit d'impôt pour l'emploi à domicile, niche Copé, « retraite et épargne salariale » (transcription automatique, peu claire à cet endroit), cotisations patronales sur les heures supplémentaires, exonérations ramenées de 3 à 2 SMIC, assurance-vie, démembrement, « et cetera ». Aucun taux de rabot ni montant par niche : le total ne peut pas être vérifié. Le crédit d'impôt recherche et le pacte Dutreil pèsent ensemble 13,3 Md€ s'ils sont supprimés en entier (Cour des comptes 2025 ; PLF 2026).",
           "origine_comparaison": "aucun chiffre de comparaison",
           "annee_comparaison": null,
-          "traitement_solde_2032": "Nous comptons le montant du candidat. Les niches ont été nommées en conférence de presse le 14 octobre 2026 (S446, à 50 min 42 : crédit d'impôt recherche, pacte Dutreil, crédit d'impôt pour l'emploi à domicile, niche Copé, « retraite et épargne salariale » (transcription automatique, peu claire à cet endroit), cotisations patronales sur les heures supplémentaires, exonérations ramenées de 3 à 2 SMIC, assurance-vie, démembrement, « et cetera »), à « raboter », sans taux ni montant par niche : la liste est connue, les taux ne le sont pas (méthode, § 2), et aucun repère ne permet de vérifier un rabot sans taux. Cette ligne est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne. Historique : jusqu'au 7 décembre 2026, la ligne n'était pas comptée, faute de liste dans le document écrit (choix de l'auteur du 7 décembre 2026).",
+          "traitement_solde_2032": "Le candidat chiffre à 22 Md€ le « rabotage et la suppression des niches fiscales et sociales les plus injustes ». Les niches ont été nommées en conférence de presse le 14 octobre 2026 (S446, à 50 min 42 : crédit d'impôt recherche, pacte Dutreil, crédit d'impôt pour l'emploi à domicile, niche Copé, « retraite et épargne salariale » (transcription automatique, peu claire à cet endroit), cotisations patronales sur les heures supplémentaires, exonérations ramenées de 3 à 2 SMIC, assurance-vie, démembrement, « et cetera »), à « raboter », sans taux ni montant par niche, et sans dire lesquelles seraient supprimées. Un rabot sans taille ne se chiffre pas sur une donnée officielle ; le seul élément qui a une taille, les exonérations ramenées à 2 SMIC, est compté sur sa propre ligne. Nous ne comptons rien ici (méthode, § 2, règle 19). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : jusqu'au 7 décembre 2026, la ligne n'était pas comptée, faute de liste dans le document écrit ; du 7 au 11 décembre 2026, elle était comptée au chiffre du candidat, la liste étant connue (choix de l'auteur du 11/12/2026).",
           "fragile": false,
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": null,
@@ -7125,7 +7125,7 @@
           "lettre_avec_fragiles": "C",
           "solde_2032_md": -17.15,
           "solde_2032_points": -0.57,
-          "solde_avec_fragiles_md": 3.52,
+          "solde_avec_fragiles_md": 3.57,
           "solde_avec_fragiles_points": 0.12,
           "part_du_chemin": null,
           "mesures_fragiles": [
@@ -7140,6 +7140,10 @@
             {
               "mesure": "Retour au budget de l'UE d'avant le Covid et dotation française",
               "montant_md": 14.0
+            },
+            {
+              "mesure": "Suppression d'autres structures (Arcom, Conseil national du bruit, HCE, Observatoire de la laïcité, Haut Comité pour le logement…)",
+              "montant_md": 0.04998
             },
             {
               "mesure": "Suppression du CESE et des Ceser",
@@ -7159,19 +7163,19 @@
               "variante": "totaux non détaillés crédités",
               "solde_md": 90.98,
               "lettre": "A",
-              "solde_avec_fragiles_md": 111.64,
+              "solde_avec_fragiles_md": 111.69,
               "lettre_avec_fragiles": "A"
             },
             {
               "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
               "solde_md": -56.65,
               "lettre": "D",
-              "solde_avec_fragiles_md": -35.99,
+              "solde_avec_fragiles_md": -35.94,
               "lettre_avec_fragiles": "D"
             },
             {
               "variante": "floues et totaux non détaillés crédités",
-              "solde_md": 105.38,
+              "solde_md": 104.38,
               "lettre": "A",
               "solde_avec_fragiles_md": 126.04,
               "lettre_avec_fragiles": "A"
@@ -7180,35 +7184,35 @@
               "variante": "écarts confrontés au milieu",
               "solde_md": -24.52,
               "lettre": "D",
-              "solde_avec_fragiles_md": -3.86,
+              "solde_avec_fragiles_md": -3.81,
               "lettre_avec_fragiles": "D"
             },
             {
               "variante": "écarts confrontés au maximum",
               "solde_md": -31.9,
               "lettre": "D",
-              "solde_avec_fragiles_md": -11.23,
+              "solde_avec_fragiles_md": -11.18,
               "lettre_avec_fragiles": "D"
             },
             {
               "variante": "chiffrages de l'auteur à l'autre bout",
               "solde_md": -23.25,
               "lettre": "D",
-              "solde_avec_fragiles_md": -2.59,
+              "solde_avec_fragiles_md": -2.54,
               "lettre_avec_fragiles": "D"
             },
             {
               "variante": "CSG au chiffre du livre (87,5)",
               "solde_md": 2.45,
               "lettre": "C",
-              "solde_avec_fragiles_md": 23.11,
+              "solde_avec_fragiles_md": 23.16,
               "lettre_avec_fragiles": "C"
             },
             {
               "variante": "Total de 280 Md€ crédité en entier",
               "solde_md": 90.98,
               "lettre": "A",
-              "solde_avec_fragiles_md": 111.64,
+              "solde_avec_fragiles_md": 111.69,
               "lettre_avec_fragiles": "A"
             }
           ],
@@ -7221,11 +7225,11 @@
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
-                "montant_md": 122.83
+                "montant_md": 121.83
               },
               {
                 "poste": "mesures juridiquement fragiles",
-                "montant_md": 27.67
+                "montant_md": 28.67
               },
               {
                 "poste": "chiffres corrigés par un repère",
@@ -7599,12 +7603,12 @@
           "nature": "économie",
           "chiffre_candidat_md": 1.0,
           "categorie": "non vérifiable",
-          "verdict": "non vérifiable",
-          "repere": "Liste ouverte (« … ») : le périmètre n'est pas vérifiable.",
+          "verdict": "non vérifiable ; juridiquement fragile",
+          "repere": "Liste ouverte (« … »). Arcom : 49,98 M€ de crédits en LFI 2026 et au PLF 2027 (Sénat, rapport général sur le PLF 2027) ; sa suppression est juridiquement fragile (coordinateur pour les services numériques, règlement (UE) 2022/2065, art. 49). Conseil national du bruit, HCE, Haut Comité pour le logement : budget propre non trouvé. Observatoire de la laïcité : supprimé en 2021.",
           "origine_comparaison": "aucun chiffre de comparaison",
           "annee_comparaison": null,
-          "traitement_solde_2032": "Rien n'est compté : la liste est ouverte (« … ») et son périmètre n'est pas défini. Autre hypothèse, la plus favorable au candidat : le montant annoncé.",
-          "fragile": false,
+          "traitement_solde_2032": "Le candidat chiffre à 1 Md€ la suppression d'« autres structures » (Arcom, Conseil national du bruit, HCE, Observatoire de la laïcité, Haut Comité pour le logement…), liste ouverte. Un seul élément a un budget officiel : l'Arcom, 49,98 M€ de crédits au projet de loi de finances pour 2027 (Sénat, S496). Pour le Conseil national du bruit, le HCE et le Haut Comité pour le logement, aucun budget propre n'a été trouvé ; l'Observatoire de la laïcité a déjà été supprimé en 2021. Nous comptons 0,050 Md€, mais seulement dans le solde avec les mesures juridiquement fragiles : l'Arcom est le coordinateur pour les services numériques que le règlement européen sur les services numériques oblige la France à désigner (art. 49 ; Conseil d'État, 17/10/2025, S497), et le candidat ne dit pas qui reprendrait ses missions (méthode, § 1 et § 2, règle 19). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : jusqu'au 11/12/2026, rien n'était compté, la liste étant ouverte (choix de l'auteur du 11/12/2026).",
+          "fragile": true,
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": null,
           "repere_max_md": null
@@ -13857,6 +13861,62 @@
       "auteur": "Assemblée nationale",
       "date": "2025-11",
       "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1906C/AN/2265.pdf"
+    },
+    {
+      "id": "S496",
+      "titre": "Rapport général n° 156 sur le projet de loi de finances pour 2027, tome III, annexe 10 (Direction de l'action du Gouvernement) : Arcom (programme 308, action 03), 49,98 M€ de crédits en LFI 2026 et au PLF 2027",
+      "auteur": "Sénat, commission des finances",
+      "date": "2026-11-19",
+      "url": "https://www.senat.fr/rap/l26-156-310/l26-156-3101.pdf"
+    },
+    {
+      "id": "S497",
+      "titre": "Décision n° 501359 du 17/10/2025 : l'Arcom, désignée coordinateur pour les services numériques au sens de l'article 49 du règlement (UE) 2022/2065 par la loi du 21/05/2024 (point 3)",
+      "auteur": "Conseil d'État",
+      "date": "2025-10-17",
+      "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2025-10-17/501359"
+    },
+    {
+      "id": "S498",
+      "titre": "Référé S2017-1737 du 01/06/2017, les dépenses fiscales en faveur du logement social : exonération de taxe foncière des logements sociaux, 0,7 Md€ en 2015, dont près de 95 % à la charge des collectivités (copie publiée par Dalloz Actualité)",
+      "auteur": "Cour des comptes",
+      "date": "2017-06-01",
+      "url": "https://www.dalloz-actualite.fr/sites/dalloz-actualite.fr/files/resources/2017/09/cour_des_comptes-refere_s2017-1737_.pdf"
+    },
+    {
+      "id": "S499",
+      "titre": "Comptes nationaux, base 2020, fiche méthodologique sur le périmètre des administrations publiques : la cotisation sur les loyers payée par les organismes de logement social est enregistrée en impôt sur les produits",
+      "auteur": "Insee",
+      "date": "non trouvé",
+      "url": "https://insee.fr/fr/metadonnees/source/fichier/fichemethodo6_B2020_perimetre_apu.pdf"
+    },
+    {
+      "id": "S500",
+      "titre": "Rapport n° 2026-037R, Communautés professionnelles territoriales de santé : changer de modèle pour en améliorer l'impact : versements de l'assurance maladie aux CPTS, 175,2 M€ en 2025 (§ 90)",
+      "auteur": "Inspection générale des affaires sociales",
+      "date": "2026-11",
+      "url": "https://www.vie-publique.fr/files/rapport/pdf/305682.pdf"
+    },
+    {
+      "id": "S501",
+      "titre": "Texte adopté n° 199 du 16/12/2025 (texte définitif), loi de financement de la sécurité sociale pour 2026 : expérimentation des haltes soins addictions prolongée jusqu'en 2027 (article modifiant l'article 43 de la loi n° 2016-41)",
+      "auteur": "Assemblée nationale",
+      "date": "2025-12-16",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0199_texte-adopte-provisoire.pdf"
+    },
+    {
+      "id": "S502",
+      "titre": "Question écrite de Mme Jocelyne Antoine publiée le 11/04/2024 : selon la direction de la législation fiscale, citée, l'impact de l'exonération de taxe foncière et de CFE des mâts d'éoliennes « ne peut être estimé par l'administration »",
+      "auteur": "Sénat",
+      "date": "2024-04-11",
+      "url": "https://www.senat.fr/questions/base/2024/qSEQ240411170.html"
+    },
+    {
+      "id": "S503",
+      "titre": "Note de présentation de la mission « Conseil et contrôle de l'État », projet de loi de finances pour 2027 : programme 126, Conseil économique, social et environnemental, 34 M€ de crédits de paiement en LFI 2026 et au PLF 2027",
+      "auteur": "Sénat, commission des finances",
+      "date": "2026-10-20",
+      "url": "https://www.senat.fr/fileadmin/cru-1792598966/Commissions/Finances/2026-2027/PLF_2027/NP/NP_CCE_PLF_2027.pdf"
     }
   ]
 }

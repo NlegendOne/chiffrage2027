@@ -216,5 +216,5 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 
 ## ttf : lignes sans repère alors que la mesure type en a un
 
-- `melenchon.r-ttf` (non vérifiable précise) : Taxe sur les transactions financières
+- `melenchon.r-ttf` (non vérifiable floue) : Taxe sur les transactions financières
 
