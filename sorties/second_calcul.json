@@ -3988,7 +3988,7 @@
   "dupont-aignan": {
    "solde_2032": -96.1,
    "solde_2032_points": -3.18,
-   "solde_avec_fragiles": -77.4,
+   "solde_avec_fragiles": -77.37,
    "solde_avec_fragiles_points": -2.56,
    "ca_tient": "D",
    "ca_tient_avec_fragiles": "D",
@@ -4029,9 +4029,9 @@
      "ecart_max": 18.0
     },
     "NDA-E5": {
-     "retenu": 0.0,
+     "retenu": 0.034,
      "favorable": 10.0,
-     "defavorable": 0.0,
+     "defavorable": 0.034,
      "ecart_min": null,
      "ecart_max": null
     },
@@ -4655,7 +4655,7 @@
      "variante": "floues créditées au montant du candidat",
      "solde": -26.1,
      "lettre": "D",
-     "solde_avec_fragiles": -7.4,
+     "solde_avec_fragiles": -7.37,
      "lettre_avec_fragiles": "D"
     },
     {
@@ -4669,7 +4669,7 @@
      "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
      "solde": -96.1,
      "lettre": "D",
-     "solde_avec_fragiles": -77.4,
+     "solde_avec_fragiles": -77.37,
      "lettre_avec_fragiles": "D"
     },
     {
@@ -4683,28 +4683,28 @@
      "variante": "écarts confrontés au milieu",
      "solde": -97.35,
      "lettre": "D",
-     "solde_avec_fragiles": -79.2,
+     "solde_avec_fragiles": -79.17,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "écarts confrontés au maximum",
      "solde": -98.6,
      "lettre": "D",
-     "solde_avec_fragiles": -81.0,
+     "solde_avec_fragiles": -80.97,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "chiffrages de l'auteur à l'autre bout",
      "solde": -121.38,
      "lettre": "D",
-     "solde_avec_fragiles": -102.68,
+     "solde_avec_fragiles": -102.65,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "Défense à 2,3 % du PIB, les 7 Md€ du plan",
      "solde": -90.06,
      "lettre": "D",
-     "solde_avec_fragiles": -71.36,
+     "solde_avec_fragiles": -71.33,
      "lettre_avec_fragiles": "D"
     },
     {
@@ -4718,7 +4718,7 @@
      "variante": "Fin des aides à l'Ukraine créditée au chiffre du candidat (7)",
      "solde": -89.1,
      "lettre": "D",
-     "solde_avec_fragiles": -70.4,
+     "solde_avec_fragiles": -70.37,
      "lettre_avec_fragiles": "D"
     }
    ]
