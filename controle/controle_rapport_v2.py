@@ -131,7 +131,8 @@ for c in GRID:
     bloc = "\n".join(L[j:j + 30])
     attendu("**En une phrase.** " + phrase(c, GR.get(c['id']) or {}) in bloc, f"fiche {cid} : en une phrase")
     p1 = fmt(ct["solde_2032_points"], 1, True)
-    attendu(f"| Et le déficit ? | **{AXD[cid]['libelle']}** : {fmt(ct['solde_2032_md'], 1, True)} Md€ en 2032 ({p1} point" in bloc
+    # Depuis le 11/12/2026, le libellé n'est plus suivi du solde signé : il dit déjà le montant, relu contre la grille par controle_axe_deficit.py.
+    attendu(f"| Et le déficit ? | **{AXD[cid]['libelle']}** en 2032 ({p1} point" in bloc
             and all(r["texte"] in bloc for r in AXD[cid]["reserves"]), f"fiche {cid} : ligne Et le déficit ?")
     attendu(f"| Transparence | {tr['oui']} critère{'s' if tr['oui'] > 1 else ''} sur {tr['sur']} |" in bloc, f"fiche {cid} : transparence")
     an = ct["annonce"]
@@ -140,7 +141,7 @@ for c in GRID:
     attendu((f"| Solde strict | {fmt(ct['solde_strict_md'], 1, True)} Md€ : sans les {fmt(ct['credite_au_seul_chiffre_md'], 1)} Md€" if ct.get("credite_au_seul_chiffre_md")
              else "| Solde strict | Identique") in bloc, f"fiche {cid} : solde strict")
     if ct["mesures_fragiles"]:
-        attendu(f"| Avec les mesures juridiquement fragiles | **{AXD[cid]['avec_fragiles']['libelle']}** : {fmt(ct['solde_avec_fragiles_md'], 1, True)} Md€" in bloc, f"fiche {cid} : avec fragiles")
+        attendu(f"| Avec les mesures juridiquement fragiles | **{AXD[cid]['avec_fragiles']['libelle']}** en 2032 |" in bloc, f"fiche {cid} : avec fragiles")
     else:
         attendu("| Avec les mesures juridiquement fragiles | Aucune mesure fragile |" in bloc, f"fiche {cid} : aucune mesure fragile")
     if vr["rien_a_verifier"]:
