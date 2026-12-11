@@ -290,10 +290,10 @@
    "fichier": "tables/corrections.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Section « Corrections » du rapport et page /corrections/ (depuis le 07/12/2026 ; avant, dans la table historique). Une ligne par paragraphe, ligne de tableau ou point de liste d'une correction, dans l'ordre (ligne). date : jour de la correction ; rubrique : erreur (erreur, oubli ou texte inexact corrigé, données de contexte mises à jour), annonce (document ou annonce d'un candidat lu, candidatures), methode (règle, repère, choix de calcul, présentation). resume : une phrase « ce qui change pour le lecteur », sur la première ligne de la correction, obligatoire après le 07/12/2026. Table d'ajout : une ligne datée n'est jamais réécrite.",
-   "lignes": 294,
+   "lignes": 295,
    "depot": "donnees/corrections.csv",
-   "octets": 176562,
-   "sha256": "9036369e052a7b99f23eeb2aab2cdb5443fa2653674f715b13e1183a5401fcaa",
+   "octets": 177031,
+   "sha256": "dc0030c213cb097af119e8f175ccb62dec3c3284892d09600843e01d8c64f2ba",
    "adresse": "https://chiffrage2027.fr/donnees/tables/corrections.csv"
   },
   {
