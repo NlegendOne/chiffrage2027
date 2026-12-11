@@ -884,7 +884,7 @@
     "facon": "non",
     "verdict": null,
     "detail": [
-     "Rien n'est compté : le taux n'est pas publié. Même traitement que pour Jean-Luc Mélenchon. Le tableau du RN donne 11,35 Md€ en 2027, 0,34 Md€ ensuite."
+     "Rien n'est compté : le taux n'est pas publié. Même traitement que pour Jean-Luc Mélenchon. Le tableau du RN donne 11,35 Md€ en 2027, 0,34 Md€ ensuite. Le contre-budget du groupe RN donne le même montant pour 2027 ; le RN ne dit pas pourquoi la taxe rapporterait plus de trente fois plus la première année."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -903,7 +903,7 @@
     "facon": "nul",
     "verdict": null,
     "detail": [
-     "Le tableau du RN donne 0,75 Md€ en 2027, puis rien ensuite : rien n'est annoncé ni compté pour 2032."
+     "Le tableau du RN donne 0,75 Md€ en 2027, puis rien ensuite. La seule rédaction de cette taxe publiée par le RN, un amendement de ses députés au projet de loi de finances pour 2026 (21/10/2025, retiré), la limitait aux années 2025 et 2026 (S493) : la taxe est temporaire, et rien n'est annoncé ni compté pour 2032. Un niveau de taxe ramené à celui d'une année passée reste au contraire en vigueur tant qu'il n'est pas dit temporaire : le retour de la TICPE au niveau de 2017, que le même tableau ne chiffre aussi qu'en 2027, est compté en 2032."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -980,7 +980,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Le tableau du RN donne 3,9 Md€ en 2027, puis 0. Un niveau de taxe est permanent tant qu'il n'est pas dit temporaire : nous comptons 3,9 Md€ en 2032 (lecture retenue le 23/11/2026). Autre hypothèse : 0."
+     "Le tableau du RN donne 3,9 Md€ en 2027, puis 0. Un niveau de taxe est permanent tant qu'il n'est pas dit temporaire : nous comptons 3,9 Md€ en 2032 (lecture retenue le 23/11/2026). Autre hypothèse : 0. La taxe sur les superdividendes, que le même tableau ne chiffre aussi qu'en 2027, n'est pas comptée en 2032 : le RN l'a présentée comme temporaire."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -1518,7 +1518,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "La candidate diminue les aides à la presse, hors aide au transport postal, et chiffre la baisse : c'est une coupe chiffrée sur une politique nommée, comptée comme les enveloppes de coupe des autres programmes (méthode, § 2). Les aides directes à la presse font près de 0,178 Md€ au PLF 2027 (S494), y compris une aide à la diffusion par la poste que la candidate exclut, pour un montant non trouvé : c'est une borne haute de la baisse, pas un repère de la mesure. La baisse annoncée pour 2031, 0,18 Md€, dépasse à peine cette borne : l'écart, inférieur à 3 % du montant, est tenu pour nul, et nous comptons le chiffre de la candidate. Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne. Historique : jusqu'au 11/12/2026, le texte disait seulement que le levier était nommé."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -2435,7 +2435,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Le RN annonce un coût brut de 18,6 Md€ pour 2032 (J.-P. Tanguy, 17/11/2026 ; Public Sénat, Capital, Euronews), compté brut (méthode, § 2). Il remplace le chiffrage retenu jusque-là pour le retour à 62 ans (31,5 à 34,7 Md€, Institut Montaigne, 2024), dont les paramètres diffèrent : celui-ci est gardé comme repère d'une mesure voisine, sans verdict. C'est une annonce orale, connue par la presse."
+     "Le RN annonce un coût brut de 18,6 Md€ pour 2032 (J.-P. Tanguy, 17/11/2026 ; Public Sénat, Capital, Euronews), compté brut (méthode, § 2). Il remplace le chiffrage de l'Institut Montaigne retenu jusque-là (31,5 à 34,7 Md€, 2024), qui portait sur la mesure du RN aux législatives de 2024 : abroger la réforme de 2023 et permettre un départ à 60 ans avec 40 annuités à ceux qui ont commencé à travailler avant 20 ans (S110). C'est pourquoi il est bien plus élevé que le chiffrage de l'abrogation seule, compté pour les programmes qui ne proposent qu'elle. Il est gardé comme repère d'une mesure voisine, sans verdict. C'est une annonce orale, connue par la presse."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -3099,7 +3099,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Mesure précise de L'Avenir en commun, absente du budget 2027. Chiffrage d'un tiers (Institut Montaigne, 2024) : 49 Md€ en estimation basse, moins les 8,2 Md€ de l'abrogation de la réforme de 2023 selon le même institut, mesure comptée à part, soit 40,8 Md€. Autre hypothèse : 58,8 Md€."
+     "Mesure précise de L'Avenir en commun, absente du budget 2027. Chiffrage d'un tiers (Institut Montaigne, 2024) : 49 Md€ en estimation basse, moins les 8,2 Md€ de l'abrogation de la réforme de 2023 selon le même institut, mesure comptée à part, soit 40,8 Md€. Nous comptons 40,8 Md€. L'abrogation est comptée à sa propre ligne au chiffre du candidat, 9 Md€, qui est dans la fourchette du repère, et non à 8,2 Md€ : les deux lignes ensemble dépassent donc de cette différence le chiffrage de l'institut pour la mesure entière. Ce n'est pas un double compte : chaque part est comptée une fois, l'une au chiffre du candidat, l'autre au chiffrage du tiers. Autre hypothèse : 58,8 Md€."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -6148,13 +6148,14 @@
     "libelle": "Subventions à la presse",
     "annonce_md": 0.2,
     "annonce": "+0,2",
-    "compte_md": 0.2,
-    "compte": "+0,2",
+    "compte_md": 0.178,
+    "compte": "+0,18",
     "fragile": false,
-    "facon": "creditee",
-    "verdict": null,
+    "facon": "confrontee",
+    "verdict": "Surestimé",
     "detail": [
-     "Mesure précise (aides à la presse), sans chiffrage d'un tiers de la même mesure : nous comptons le chiffre du candidat. Les aides directes à la presse font 0,178 Md€ au PLF 2027 ; les 0,022 Md€ au-delà supposent une assiette élargie aux dépenses fiscales. La ligne reste dans le solde strict : elle s'appuie sur une donnée officielle (aides directes à la presse au PLF 2027)."
+     "Aides directes à la presse (programme 180, action « Aides à la presse ») : près de 178 M€ de crédits de paiement au PLF 2027 (Sénat, avis de la commission de la culture). Les aides fiscales à la presse n'en font pas partie. Origine : donnée officielle (Sénat, PLF 2027), 2027.",
+     "Dans le solde de 2032 : Le plan annonce 0,2 Md€ pour la suppression des subventions à la presse. Nous comptons 0,178 Md€, le repère : les aides directes à la presse, près de 178 M€ de crédits de paiement au PLF 2027 (Sénat, avis sur le programme 180, S494) ; écart de 0,022 Md€. Le plan parle de subventions : les aides fiscales à la presse ne sont pas comptées, il ne dit pas les supprimer. Historique : jusqu'au 11/12/2026, la ligne était comptée au chiffre du candidat, les 0,022 Md€ au-delà de la donnée officielle étant rapportés à une assiette élargie aux dépenses fiscales ; elle est désormais confrontée, comme les autres suppressions du plan (choix de l'auteur du 11/12/2026)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -6167,13 +6168,14 @@
     "libelle": "Subventions aux syndicats",
     "annonce_md": 0.1,
     "annonce": "+0,1",
-    "compte_md": 0.1,
-    "compte": "+0,1",
+    "compte_md": 0.035,
+    "compte": "+0,04",
     "fragile": false,
-    "facon": "creditee",
-    "verdict": null,
+    "facon": "confrontee",
+    "verdict": "Surestimé",
     "detail": [
-     "Mesure précise, sans chiffrage d'un tiers de la même mesure : nous comptons le chiffre du candidat. La subvention de l'État au fonds paritaire fait 0,035 Md€ en 2025 ; les 0,065 Md€ au-delà supposent une assiette élargie au crédit d'impôt ou à la contribution des employeurs. La ligne reste dans le solde strict : elle s'appuie sur une donnée officielle (subvention de l'État au fonds paritaire)."
+     "Subvention de l'État au fonds paritaire du dialogue social : 34,67 M€ en 2026 (exposé d'un amendement au PLF 2026 ; convention 2024-2026). Origine : donnée officielle (subvention de l'État de 2026, citée à l'Assemblée nationale), 2026.",
+     "Dans le solde de 2032 : Le plan annonce 0,1 Md€ pour la suppression des subventions aux syndicats. Nous comptons 0,035 Md€, le repère : la subvention de l'État au fonds paritaire du dialogue social, 34,67 M€ en 2026 (S495) ; écart de 0,065 Md€. Le crédit d'impôt sur les cotisations syndicales, versé aux adhérents, et la contribution des employeurs au fonds paritaire, un prélèvement, ne sont pas des subventions de l'État aux syndicats : ils ne sont pas comptés. Historique : jusqu'au 11/12/2026, la ligne était comptée au chiffre du candidat ; elle est désormais confrontée, comme les autres suppressions du plan (choix de l'auteur du 11/12/2026)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -6306,7 +6308,7 @@
     "facon": "non",
     "verdict": null,
     "detail": [
-     "Le candidat annonce la mesure (JDD, 15/11/2026 ; Toulon, 21/11/2026) parmi les baisses d'impôts financées par ses 140 Md€, sans liste des impôts visés ni montant : la ligne est floue et son coût n'est pas chiffré (méthode, § 2). Le 26/11/2026, le candidat a parlé de 16 Md€ (compte rendu d'Europe 1, une seule source : non compté)."
+     "Le candidat annonce la mesure (JDD, 15/11/2026 ; Toulon, 21/11/2026) parmi les baisses d'impôts financées par ses 140 Md€, sans liste des impôts visés ni montant. « Les principaux » ne dit pas lesquels : une suppression partielle sans liste est une ligne floue, et son coût n'est pas chiffré (méthode, § 2), comme une économie partielle sans liste. La suppression de tous les impôts de production, sans liste elle non plus, se chiffre sur le périmètre sourcé le plus étroit (programme de Dominique de Villepin) : « tous » désigne un périmètre, « les principaux » ne le désigne pas. Le 26/11/2026, le candidat a parlé de 16 Md€ (compte rendu d'Europe 1, une seule source : non compté ; aucune seconde source trouvée au 11/12/2026)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -7703,7 +7705,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat ne précise ni le périmètre ni le calendrier, et ne chiffre pas la compensation par l'impôt sur les sociétés. Nous retenons le périmètre sourcé le plus étroit, CFE et C3S, aux repères officiels de ces deux impôts : 8,381 Md€ (produit de la CFE en 2025, DGCL) + 5,364 Md€ (C3S prévue pour 2026, PLFSS 2027) = 13,745 Md€ (calcul de l'auteur). Autre hypothèse : 23,8 Md€ (panier plus large). Mêmes repères que pour Marine Le Pen et Bruno Retailleau. Historique : jusqu'au 6 décembre 2026, 9,1 Md€ étaient comptés, d'après un chiffrage de 2022 de l'Institut Montaigne qui déduisait un retour d'impôt sur les sociétés."
+     "Le candidat ne précise ni le périmètre ni le calendrier, et ne chiffre pas la compensation par l'impôt sur les sociétés. Il supprime les impôts de production, tous : la mesure se chiffre, et nous retenons le périmètre sourcé le plus étroit (notre incertitude profite au candidat, méthode, § 2), CFE et C3S, aux repères officiels de ces deux impôts : 8,381 Md€ (produit de la CFE en 2025, DGCL) + 5,364 Md€ (C3S prévue pour 2026, PLFSS 2027) = 13,745 Md€ (calcul de l'auteur). Une suppression des seuls « principaux » impôts de production, sans liste ni montant, n'est pas chiffrée (programme d'Éric Zemmour). Autre hypothèse : 23,8 Md€ (panier plus large). Mêmes repères que pour Marine Le Pen et Bruno Retailleau. Historique : jusqu'au 6 décembre 2026, 9,1 Md€ étaient comptés, d'après un chiffrage de 2022 de l'Institut Montaigne qui déduisait un retour d'impôt sur les sociétés."
     ],
     "phare": false,
     "hors_annonce": false,

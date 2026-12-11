@@ -6407,9 +6407,9 @@
   },
   "zemmour": {
    "liste_a_part": false,
-   "solde_2032": -17.06,
-   "solde_2032_points": -0.56,
-   "solde_avec_fragiles": 3.61,
+   "solde_2032": -17.15,
+   "solde_2032_points": -0.57,
+   "solde_avec_fragiles": 3.52,
    "solde_avec_fragiles_points": 0.12,
    "ca_tient": "D",
    "ca_tient_avec_fragiles": "C",
@@ -6805,16 +6805,17 @@
      "libelle": "Subventions à la presse",
      "nature": "économie",
      "montant_candidat": 0.2,
-     "categorie": "non vérifiable précise",
-     "traitement": "crédité : mesure précise (aides à la presse), sans repère public ; aides directes à la presse : 0,178 au PLF 2027 ; 0,022 au-delà à l'autre bout, dans l'assiette avec les dépenses fiscales ; R15 (audit des mesures non chiffrées, versé le 23/11/2026) ; reste dans le solde strict : donnée officielle (aides directes à la presse au PLF 2027) ; R19 (fenêtre de méthode du 24/11/2026)",
-     "retenu": 0.2,
-     "favorable": 0.2,
+     "categorie": "confrontée",
+     "traitement": "confrontée : aides directes à la presse, 0,178 au PLF 2027 (S494) ; même traitement que L7, L8, L11, L14 ; registre du 11/12/2026, cas 4 ; jusqu'au 11/12/2026 : crédité au chiffre du candidat (R15, R19)",
+     "retenu": 0.178,
+     "favorable": 0.178,
      "defavorable": 0.178,
-     "milieu": 0.2,
+     "milieu": 0.178,
      "fragile": false,
      "annonce_2032": 0.2,
      "mesure_type": "aides_presse",
-     "repere": null
+     "repere": "r.aides_presse",
+     "ecart_max_applique": 0.178
     },
     {
      "id": "L24",
@@ -6822,16 +6823,17 @@
      "libelle": "Subventions aux syndicats",
      "nature": "économie",
      "montant_candidat": 0.1,
-     "categorie": "non vérifiable précise",
-     "traitement": "crédité : mesure précise, sans repère public ; subvention de l'État au fonds paritaire : 0,035 en 2025 ; 0,065 au-delà à l'autre bout, dans l'assiette avec le crédit d'impôt ou la contribution des employeurs ; R15 (audit des mesures non chiffrées, versé le 23/11/2026) ; reste dans le solde strict : donnée officielle (subvention de l'État au fonds paritaire) ; R19 (fenêtre de méthode du 24/11/2026)",
-     "retenu": 0.1,
-     "favorable": 0.1,
+     "categorie": "confrontée",
+     "traitement": "confrontée : subvention de l'État au fonds paritaire, 34,67 M€ en 2026 (S495) ; même traitement que L7, L8, L11, L14 ; registre du 11/12/2026, cas 4 ; jusqu'au 11/12/2026 : crédité au chiffre du candidat (R15, R19)",
+     "retenu": 0.035,
+     "favorable": 0.035,
      "defavorable": 0.035,
-     "milieu": 0.1,
+     "milieu": 0.035,
      "fragile": false,
      "annonce_2032": 0.1,
      "mesure_type": "subventions_syndicats",
-     "repere": null
+     "repere": "r.subventions_syndicats",
+     "ecart_max_applique": 0.035
     },
     {
      "id": "Z-CSG",
@@ -7006,7 +7008,7 @@
     }
    ],
    "il_dit_vrai": {
-    "lignes_confrontees": 8,
+    "lignes_confrontees": 10,
     "lignes": [
      {
       "id": "L1",
@@ -7055,107 +7057,119 @@
       "montant": 1.0,
       "ecart_min": 0.191,
       "ecart_max": 0.191
+     },
+     {
+      "id": "L23",
+      "montant": 0.2,
+      "ecart_min": 0.022,
+      "ecart_max": 0.022
+     },
+     {
+      "id": "L24",
+      "montant": 0.1,
+      "ecart_min": 0.065,
+      "ecart_max": 0.065
      }
     ],
-    "montant_confronte": 77.7,
-    "ecarts_min": 19.484,
-    "ecarts_milieu": 22.977,
-    "ecarts_max": 26.47,
-    "taux": 0.25076,
+    "montant_confronte": 78.0,
+    "ecarts_min": 19.571,
+    "ecarts_milieu": 23.064,
+    "ecarts_max": 26.557,
+    "taux": 0.25091,
     "lettre": "C",
-    "taux_milieu": 0.29571,
+    "taux_milieu": 0.29569,
     "lettre_milieu": "C",
-    "taux_max": 0.34067,
+    "taux_max": 0.34047,
     "lettre_max": "C",
     "mention": null
    },
    "variantes": [
     {
      "variante": "floues créditées au montant du candidat",
-     "solde": -2.66,
+     "solde": -2.75,
      "lettre": "D",
-     "solde_avec_fragiles": 18.0,
+     "solde_avec_fragiles": 17.91,
      "lettre_avec_fragiles": "C",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "totaux non détaillés crédités",
-     "solde": 91.06,
+     "solde": 90.98,
      "lettre": "A",
-     "solde_avec_fragiles": 111.73,
+     "solde_avec_fragiles": 111.64,
      "lettre_avec_fragiles": "A",
      "change_la_lettre": true,
      "change_la_lettre_avec_fragiles": true
     },
     {
      "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
-     "solde": -56.56,
+     "solde": -56.65,
      "lettre": "D",
-     "solde_avec_fragiles": -35.9,
+     "solde_avec_fragiles": -35.99,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": true
     },
     {
      "variante": "floues et totaux non détaillés crédités",
-     "solde": 105.47,
+     "solde": 105.38,
      "lettre": "A",
-     "solde_avec_fragiles": 126.13,
+     "solde_avec_fragiles": 126.04,
      "lettre_avec_fragiles": "A",
      "change_la_lettre": true,
      "change_la_lettre_avec_fragiles": true
     },
     {
      "variante": "écarts confrontés au milieu",
-     "solde": -24.44,
+     "solde": -24.52,
      "lettre": "D",
-     "solde_avec_fragiles": -3.77,
+     "solde_avec_fragiles": -3.86,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": true
     },
     {
      "variante": "écarts confrontés au maximum",
-     "solde": -31.81,
+     "solde": -31.9,
      "lettre": "D",
-     "solde_avec_fragiles": -11.14,
+     "solde_avec_fragiles": -11.23,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": true
     },
     {
      "variante": "chiffrages de l'auteur à l'autre bout",
-     "solde": -23.16,
+     "solde": -23.25,
      "lettre": "D",
-     "solde_avec_fragiles": -2.5,
+     "solde_avec_fragiles": -2.59,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": true
     },
     {
      "variante": "CSG au chiffre du livre (87,5)",
-     "solde": 2.53,
+     "solde": 2.45,
      "lettre": "C",
-     "solde_avec_fragiles": 23.2,
+     "solde_avec_fragiles": 23.11,
      "lettre_avec_fragiles": "C",
      "change_la_lettre": true,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "Carburants au tiers de l'accise (10,5)",
-     "solde": -17.06,
+     "solde": -17.15,
      "lettre": "D",
-     "solde_avec_fragiles": 12.1,
+     "solde_avec_fragiles": 12.01,
      "lettre_avec_fragiles": "C",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "Total de 280 Md€ crédité en entier",
-     "solde": 91.06,
+     "solde": 90.98,
      "lettre": "A",
-     "solde_avec_fragiles": 111.73,
+     "solde_avec_fragiles": 111.64,
      "lettre_avec_fragiles": "A",
      "change_la_lettre": true,
      "change_la_lettre_avec_fragiles": true
@@ -7172,11 +7186,11 @@
     "solde_md": 140.0,
     "annonces_chiffrees": 28,
     "mention": null,
-    "ecart_md": 157.06,
+    "ecart_md": 157.15,
     "postes": {
      "économies et recettes non détaillées ou non créditées": 122.83,
      "mesures juridiquement fragiles": 27.67,
-     "chiffres corrigés par un repère": 11.72,
+     "chiffres corrigés par un repère": 11.81,
      "mesures que le candidat ne chiffre pas": -5.16,
      "autres lectures de l'auteur": 0.0
     },
