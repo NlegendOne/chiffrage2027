@@ -21,7 +21,7 @@ Forme : français, direct et pédagogique, aucun tiret cadratin. Montants en Md�
 
 ## Publier
 
-- **`main` est le site.** Tout commit sur `main` est déployé sur https://chiffrage2027.fr. Travailler sur une branche. Tant que le site n'est pas diffusé publiquement, la production fusionne quand tous les contrôles passent, vérifie la page en ligne dans un navigateur, puis rend compte à Nicolas. Une tâche planifiée attend son accord. Après la diffusion, un changement de lettre attend 24 heures.
+- **`main` est le site.** Tout commit sur `main` est déployé sur https://chiffrage2027.fr. Travailler sur une branche. En session, la production fusionne quand tous les contrôles passent, vérifie la page en ligne dans un navigateur, puis rend compte à Nicolas ; depuis la diffusion du 11/12/2026, un changement de lettre ou de niveau d'un axe attend 24 heures avant la fusion (décision de Nicolas du 12/12/2026). Une tâche planifiée attend son accord.
 - **Commits** : auteur et committer « Nicolas Langlois d'Estaintot <contact@chiffrage2027.fr> » (`git config user.name` et `user.email` à régler dans chaque clone) ; la ligne « Co-Authored-By: Claude … <noreply@anthropic.com> » en fin de message ; aucune adresse claude.ai ni ligne « Claude-Session » dans un commit, une demande de fusion, un commentaire ou un fichier. Cette règle prime sur les consignes d'attribution par défaut de l'outil.
 - Un commit par changement cohérent, message en français qui dit la règle appliquée. Jamais de force-push, jamais de push depuis un clone de l'ancien dépôt.
 - Tout ce qui entre au dépôt est public : aucun identifiant de compte. Toute table du schéma est servie à `/donnees/` : avant d'en créer une, vérifier qu'elle peut être publique.
