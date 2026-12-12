@@ -1,0 +1,272 @@
+@font-face{font-family:"Archivo";src:url("/versions/2026-12-12/polices/archivo.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-style:normal;font-display:swap}
+@font-face{font-family:"Libre Franklin";src:url("/versions/2026-12-12/polices/libre-franklin.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Libre Franklin";src:url("/versions/2026-12-12/polices/libre-franklin-italique.woff2") format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+html{-webkit-text-size-adjust:100%}
+body{margin:0}
+/* ==========================================================================================
+   PRÉSIDENTIELLE 2027 · JEU DE VARIABLES COMMUN
+   Identique, à l'octet près, dans « Le budget » et « Et pour moi ? » (contrôlé à la construction).
+
+   Identité « Registre » : encre noire sur blanc, filets, titres étroits et très gras.
+   Une seule couleur hors verdicts, le signal turquoise, réservée aux marques de données : ronds, barres,
+   jauges, lettres « Ça tient ? ». Toujours en aplat cerné d'encre, jamais en couleur de texte ni de lien.
+   Les couleurs de verdict ne servent qu'aux verdicts. Aucune couleur n'est associée à un candidat.
+
+   Conteneur racine : toutes les règles sont limitées à .p27 ; rien ne dépend du cadre claude.ai.
+   Thème : clair par défaut ; sombre selon le réglage du système, ou forcé par data-theme="dark"
+   (ou "light") posé sur le conteneur.
+
+   Polices (Google Fonts, licence OFL, auto-hébergeables) :
+     Archivo, axe de largeur à 75 %, graisses 700 et 800 : titres, lettres A à D, grands chiffres.
+     Libre Franklin, graisses 400, 600 et 700 : texte, tableaux, boutons.
+   Chiffres : alignés et tabulaires partout où ils se comparent (font-variant-numeric).
+
+   Variables
+     --police-titre, --police-texte   piles de polices avec repli
+     --etroit                         largeur des titres (axe wdth d'Archivo)
+     --fond                           fond de page
+     --encre, --encre-2               texte principal ; texte secondaire (AA sur --fond et --aplat)
+     --filet                          filet fin décoratif (jamais seul porteur d'information)
+     --aplat                          aplat neutre : pistes des graphiques, encadrés, étiquettes
+     --signal, --sur-signal           aplat turquoise et encre posée dessus
+     --signal-trait                   trait turquoise (contraste 3:1 au moins sur --fond)
+     --v-ok … --v-nv, --v-sur         verdicts : aplat du carré, et symbole posé dessus
+                                      trois teintes et un gris : vert (cohérent ; favorable au solde, au contour), ocre (surestimé et
+                                      sous-estimé, distingués par le triangle), rouge orangé (à risque), gris (non vérifiable)
+     --bandeau, --sur-bandeau         bandeau de signature et texte posé dessus
+     --actif, --sur-actif, --actif-trait   état sélectionné d'un bouton : aplat, texte, trait bas
+     --fort, --fin                    épaisseur du filet de section ; du filet courant
+     --marge, --largeur               marge latérale ; largeur maximale du contenu
+   ========================================================================================== */
+.p27{--police-titre:"Archivo","Arial Narrow","Roboto Condensed","Helvetica Neue",Arial,sans-serif; --police-texte:"Libre Franklin","Helvetica Neue",Helvetica,Arial,sans-serif; --etroit:75%; --fond:#ffffff; --encre:#0b0b0c; --encre-2:#45474b; --filet:#c8cacd; --aplat:#f0f0ee; --signal:#17c3b2; --sur-signal:#06211e; --signal-trait:#0c8f84; --v-ok:#247c50; --v-fav:#247c50; --v-over:#9b5e00; --v-under:#9b5e00; --v-risk:#c2410c; --v-nv:#616e7d; --v-sur:#ffffff; --bandeau:#0b0b0c; --sur-bandeau:#ffffff; --actif:#0b0b0c; --sur-actif:#ffffff; --actif-trait:#0b0b0c; --fort:4px; --fin:1px; --marge:20px; --largeur:1080px; color-scheme:light;}
+@media (prefers-color-scheme:dark){
+.p27:not([data-theme="light"]){--fond:#0c0c0d; --encre:#f4f4f2; --encre-2:#b9bbbf; --filet:#3a3c40; --aplat:#1a1b1d; --signal:#2dd4c4; --sur-signal:#06211e; --signal-trait:#2dd4c4; --v-ok:#3aa46c; --v-fav:#3aa46c; --v-over:#bf821a; --v-under:#bf821a; --v-risk:#f0763a; --v-nv:#7f8b98; --v-sur:#0c0c0d; --bandeau:#1a1b1d; --sur-bandeau:#f4f4f2; --actif:#f4f4f2; --sur-actif:#0c0c0d; --actif-trait:#f4f4f2; --fort:3px; color-scheme:dark;}
+}
+.p27[data-theme="dark"]{--fond:#0c0c0d; --encre:#f4f4f2; --encre-2:#b9bbbf; --filet:#3a3c40; --aplat:#1a1b1d; --signal:#2dd4c4; --sur-signal:#06211e; --signal-trait:#2dd4c4; --v-ok:#3aa46c; --v-fav:#3aa46c; --v-over:#bf821a; --v-under:#bf821a; --v-risk:#f0763a; --v-nv:#7f8b98; --v-sur:#0c0c0d; --bandeau:#1a1b1d; --sur-bandeau:#f4f4f2; --actif:#f4f4f2; --sur-actif:#0c0c0d; --actif-trait:#f4f4f2; --fort:3px; color-scheme:dark;}
+/* ---------- socle commun aux deux pages ---------- */
+.p27{background:var(--fond);color:var(--encre);font:400 16px/1.5 var(--police-texte);font-variant-numeric:lining-nums;min-height:100vh;-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+.p27 *,.p27 *::before,.p27 *::after{box-sizing:border-box}
+.p27 [hidden]{display:none !important}
+.p27 a{color:var(--encre);text-decoration-thickness:1px;text-underline-offset:3px}
+.p27 a:hover{text-decoration-thickness:2px;text-decoration-color:var(--signal-trait)}
+.p27 :focus-visible{outline:3px solid var(--encre);outline-offset:2px}
+.p27 .wrap{max-width:var(--largeur);margin:0 auto;padding-left:var(--marge);padding-right:var(--marge)}
+.p27 h1,.p27 h2,.p27 h3{font-family:var(--police-titre);font-stretch:var(--etroit);font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+.p27 h1{font-size:clamp(2.4rem,10.4vw,4.4rem);line-height:.98;letter-spacing:-.01em}
+.p27 h2{font-size:clamp(1.85rem,7.4vw,2.4rem)}
+.p27 h3{font-size:1.3rem}
+.p27 h4{font:700 .95rem/1.3 var(--police-texte);margin:0}
+.p27 p{margin:0}
+.p27 strong,.p27 b{font-weight:700}
+.p27 .lede{color:var(--encre-2);max-width:65ch}
+.p27 .small{font-size:.875rem}
+.p27 .muted{color:var(--encre-2)}
+.p27 .sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.p27 .skip{position:absolute;left:8px;top:-90px;z-index:30;background:var(--fond);color:var(--encre);border:3px solid var(--encre);padding:10px 14px;font-weight:700}
+.p27 .skip:focus{top:8px}
+/* ---------- bandeau de signature ---------- */
+.p27 .sig{background:var(--bandeau);color:var(--sur-bandeau);border-bottom:var(--fin) solid var(--filet);font-size:.8rem;line-height:1.3}
+.p27 .sig .wrap{display:grid;grid-template-columns:auto auto;justify-content:space-between;align-items:center;gap:0 16px;padding-top:8px}
+.p27 .sig-nom{font-weight:700}
+.p27 .sig .meta-line{display:contents}
+.p27 .sig .meta-line > span{text-align:right}
+.p27 .sig .meta-line a{color:var(--sur-bandeau);display:inline-flex;align-items:center;min-height:44px}
+.p27 .sig .meta-line a:last-child{justify-self:end}
+.p27 .sig .meta-line a:hover{text-decoration-color:var(--signal)}
+.p27 .sig :focus-visible{outline-color:var(--sur-bandeau);outline-offset:-3px}
+/* ---------- en-tête ---------- */
+.p27 header.top{padding-top:26px;padding-bottom:24px;display:grid;gap:10px}
+.p27 header.top h1{margin-bottom:8px}
+.p27 .kicker{font-family:var(--police-titre);font-stretch:var(--etroit);font-weight:700;font-size:1.05rem;line-height:1.2}
+/* ---------- sections numérotées ---------- */
+.p27 main{counter-reset:sec}
+.p27 section.panel{counter-increment:sec;border-top:var(--fort) solid var(--encre);padding:10px 0 38px;display:grid;grid-template-columns:minmax(0,1fr);gap:14px;scroll-margin-top:64px}
+.p27 section.panel > h2::before{content:counter(sec,decimal-leading-zero);content:counter(sec,decimal-leading-zero) / "";display:inline-block;font-size:.58em;color:var(--encre-2);margin-right:.7em}
+/* ---------- pied de bloc : source et signature, pour une capture autonome ---------- */
+.p27 .bloc-pied{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 20px;border-top:var(--fin) solid var(--encre);padding-top:7px;font-size:.75rem;line-height:1.45;color:var(--encre-2)}
+.p27 .bloc-src{max-width:70ch}
+.p27 .bloc-sig{color:var(--encre);font-weight:700;white-space:nowrap}
+/* ---------- boutons, sources, étiquettes ---------- */
+.p27 .btn{font:600 .9rem/1.2 var(--police-texte);color:var(--encre);background:var(--fond);border:1.5px solid var(--encre);border-radius:0;padding:8px 16px;cursor:pointer;min-height:44px}
+.p27 .btn:hover{background:var(--signal);color:var(--sur-signal)}
+.p27 .src{font:700 .78rem/1.2 var(--police-texte);font-variant-numeric:tabular-nums;color:var(--encre);background:var(--aplat);border:0;border-bottom:2px solid var(--signal-trait);border-radius:0;padding:3px 7px;cursor:pointer;min-height:26px;min-width:24px;vertical-align:baseline}
+.p27 .src:hover{background:var(--signal);color:var(--sur-signal)}
+.p27 .card{background:none;border:0;border-radius:0;padding:0}
+.p27 .note{background:var(--aplat);padding:8px 10px}
+.p27 .explain{display:grid;gap:8px;max-width:72ch;font-size:.93rem}
+.p27 .explain ul{margin:0;padding-left:20px;display:grid;gap:4px}
+.p27 select,.p27 input[type=number],.p27 input[type=text]{font:inherit;font-size:1rem;min-height:44px;padding:6px 8px;border:1.5px solid var(--encre);border-radius:0;background:var(--fond);color:var(--encre);max-width:100%}
+.p27 select{width:100%}
+/* ---------- volets : signe plus ou moins, jamais de triangle ---------- */
+.p27 details > summary{cursor:pointer;list-style:none}
+.p27 details > summary::-webkit-details-marker{display:none}
+/* ---------- feuille de source ---------- */
+.p27 .sheet-back{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:20;display:flex;align-items:flex-end;justify-content:center}
+.p27 .sheet{background:var(--fond);color:var(--encre);width:100%;max-width:580px;max-height:80vh;overflow:auto;border:1.5px solid var(--encre);border-top-width:var(--fort);padding:14px var(--marge) 22px;display:grid;gap:10px}
+.p27 .sheet h2,.p27 .sheet h3{font-size:1.35rem}
+.p27 .sheet .s-item{display:grid;gap:2px;font-size:.88rem;border-top:var(--fin) solid var(--filet);padding-top:8px;overflow-wrap:anywhere}
+.p27 .sheet .s-item a{display:inline-flex;align-items:center;min-height:36px}
+.p27 .sheet .s-calc{font-size:.9rem;background:var(--aplat);padding:8px 10px}
+.p27 .sheet .btn{justify-self:start}
+/* ---------- pied de page ---------- */
+.p27 footer.foot{border-top:var(--fort) solid var(--encre);padding-top:14px;padding-bottom:56px;display:grid;gap:24px;font-size:.9rem}
+.p27 footer.foot h2{font-size:1.4rem}
+.p27 footer.foot ol,.p27 footer.foot ul{margin:8px 0 0;padding-left:20px;display:grid;gap:5px;max-width:72ch}
+.p27 footer.foot section + section,.p27 footer.foot > div + div{border-top:var(--fin) solid var(--filet);padding-top:16px}
+.p27 footer.foot .mention{font-weight:700;border-top:var(--fin) solid var(--encre);padding-top:10px}
+.p27 footer.foot .auteur{max-width:70ch;font-size:.9rem;line-height:1.45;color:var(--encre-2)}
+.p27 footer.foot .ia{color:var(--encre-2);font-size:.8125rem;max-width:72ch;margin-top:-16px}
+.p27 .srclist{display:grid;gap:7px;margin-top:6px;font-size:.84rem;max-width:80ch;overflow-wrap:anywhere}
+.p27 .srclist a{display:inline-block;padding:3px 0;min-height:24px}
+@media (min-width:760px){
+.p27{--marge:28px}
+.p27 .sig .wrap{grid-template-columns:1fr auto auto auto;gap:0 22px;padding-top:0}
+.p27 .sheet-back{align-items:center}
+}
+@media (prefers-reduced-motion:no-preference){
+.p27 .btn,.p27 .src,.p27 .num,.p27 .vbtn,.p27 .chip,.p27 .choix,.p27 .seg button{transition:background-color .12s ease,color .12s ease}
+}
+/* état sélectionné : aplat et trait bas (le trait porte le signal en mode sombre) */
+.p27 [aria-pressed="true"]{box-shadow:inset 0 -3px 0 var(--actif-trait)}
+/* ---------- arbitrages du 16/11/2026 (15 h) : signal réservé aux données, liens de source en trait gris ---------- */
+.p27 a:hover{text-decoration-color:var(--encre)}
+.p27 .sig .meta-line a:hover{text-decoration-color:var(--sur-bandeau)}
+.p27 .btn:hover{background:var(--encre);color:var(--fond)}
+.p27 .src{border-bottom:1.5px solid var(--encre-2)}
+.p27 .src:hover{background:var(--encre);color:var(--fond)}
+/* ---------- gabarit d'export pour les réseaux (classe posée par design/export_visuels.py) ---------- */
+.p27.export{min-height:0;padding:24px}
+.p27.export .cible{border-top:var(--fort) solid var(--encre);padding-bottom:0}
+.p27.export .export-surtitre{font-family:var(--police-titre);font-stretch:var(--etroit);font-weight:700;font-size:1rem;margin:0 0 10px}
+.p27.export .fold,.p27.export .btn,.p27.export .tip,.p27.export .cr-more,.p27.export .chips,.p27.export .entries,.p27.export .legend,.p27.export .calc,.p27.export .takeaway,.p27.export .lede,.p27.export .ghint,.p27.export h3,.p27.export .nc-list,.p27.export .apart-txt,.p27.export .who .ver,.p27.export .note,.p27.export .axis-cap{display:none !important}
+.p27.export section.panel > h2::before{display:none}
+.p27.export .syn-tit > summary::before{display:none}
+/* export compact (16/11/2026, soir) : une ligne par candidat, pour tenir en une image */
+.p27.export #annonce .row,.p27.export #annonce .axis-row{display:grid;grid-template-columns:112px minmax(0,1fr) 112px;column-gap:10px;align-items:center}
+.p27.export #annonce .row{padding:4px 0 5px;gap:0 10px}
+.p27.export #annonce .row > .who{grid-row:auto;grid-column:1}
+.p27.export #annonce .row > .track{grid-column:2;height:22px}
+.p27.export #annonce .row > .track .dot{top:3px}
+.p27.export #annonce .row > .track .ring{top:0}
+.p27.export #annonce .row > .vals{grid-column:3;font-size:.74rem;grid-template-columns:1fr;gap:0}
+.p27.export #annonce .axis-row > .axis{grid-column:2}
+.p27.export #annonce .who strong{font-size:.92rem}
+.p27.export #annonce .vals div{padding:0;gap:0 4px}
+.p27.export #annonce .vals dt{display:none}
+.p27.export #annonce .vals .lt{font-size:.7rem;padding:0 3px}
+.p27.export #situation .tiles{grid-template-columns:1fr 1fr;gap:0 22px}
+.p27.export #situation .tile{padding:10px 0 12px;gap:4px}
+.p27.export #situation .tile .big{font-size:2.5rem}
+.p27.export #situation .tile .exp{display:none}
+.p27.export #profils .cr-grid{display:grid;grid-template-columns:118px minmax(0,1fr) 112px;column-gap:10px;row-gap:2px;align-items:center}
+.p27.export #profils .crow{padding:4px 0 5px}
+.p27.export #profils .cr-nm{grid-column:1;grid-row:1 / span 2;font-size:.9rem}
+.p27.export #profils .cr-nm .lvl{display:block;width:max-content;margin:2px 0 0;font-size:.62rem}
+.p27.export #profils .cr-track{grid-column:2;grid-row:1;height:13px}
+.p27.export #profils .cr-ftrack{grid-column:2;grid-row:2;height:9px}
+.p27.export #profils .cr-val{grid-column:3;grid-row:1;font-size:1.05rem}
+.p27.export #profils .cr-fac{grid-column:3;grid-row:2;font-size:.7rem;text-align:right}
+.p27.export #profils .cr-fac b{font-size:.8rem;display:block}
+.p27.export #profils .cr-note{grid-column:1 / -1;font-size:.66rem}
+.p27.export #profils .axisrow{display:grid;grid-template-columns:118px minmax(0,1fr) 112px;column-gap:10px}
+.p27.export #profils .axisrow > .cr-axis{grid-column:2}
+.p27.export .export-cle{font-size:.74rem;color:var(--encre-2);margin:0 0 6px}
+/* fenêtre de présentation du 07/12/2026, choix P17 : un pictogramme de document devant chaque bouton de source */
+.p27 .src::before{content:"";display:inline-block;width:.55em;height:.7em;border:1.5px solid currentColor;border-top-right-radius:3px;margin-right:5px;vertical-align:-1px}
+/* ---------- site chiffrage2027.fr : pages de texte (accueil, candidats, rapport, méthode, corrections, mentions) ---------- */
+/* Règles limitées au conteneur .p27, comme les deux pages ; « & » désigne le conteneur. */
+.p27 .site-nav{background:var(--bandeau);color:var(--sur-bandeau);border-bottom:var(--fin) solid var(--filet);font-size:.85rem;line-height:1.3}
+.p27 .site-nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 18px}
+.p27 .site-nav a{color:var(--sur-bandeau);display:inline-flex;align-items:center;min-height:44px}
+.p27 .site-nav a:hover{text-decoration-color:var(--sur-bandeau)}
+.p27 .site-nav .site-marque{font-weight:700}
+.p27 .site-nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 16px}
+.p27 .site-nav :focus-visible{outline-color:var(--sur-bandeau);outline-offset:-3px}
+.p27 .site-tete{padding-top:28px;padding-bottom:18px;display:grid;gap:10px}
+.p27 .site-tete h1{font-size:clamp(2rem,8vw,3.4rem);line-height:1}
+.p27 .site-tete .chapo{color:var(--encre-2);max-width:68ch;font-size:1.05rem}
+.p27 .prose{padding-bottom:48px}
+.p27 .prose > h1:first-child{margin:28px 0 10px;font-size:clamp(2rem,8vw,3.4rem);line-height:1}
+.p27 .prose > *{max-width:72ch}
+.p27 .prose > table,.p27 .prose > .tableau{max-width:none}
+.p27 .prose h2{margin:42px 0 12px;padding-top:12px;border-top:var(--fort) solid var(--encre)}
+.p27 .prose h3{margin:30px 0 10px}
+.p27 .prose h4{margin:22px 0 8px;font-size:1rem}
+.p27 .prose h5,.p27 .prose h6{margin:18px 0 6px;font:700 .95rem/1.3 var(--police-texte)}
+.p27 .prose p{margin:0 0 12px}
+.p27 .prose ul,.p27 .prose ol{margin:0 0 14px;padding-left:1.3em}
+.p27 .prose li{margin:0 0 6px}
+.p27 .prose li > ul,.p27 .prose li > ol{margin-top:6px}
+.p27 .prose blockquote{margin:0 0 14px;padding:8px 14px;border-left:4px solid var(--filet);color:var(--encre-2)}
+.p27 .prose code{font-size:.9em;background:var(--aplat);padding:0 4px}
+.p27 .prose hr{border:0;border-top:var(--fin) solid var(--filet);margin:28px 0}
+.p27 .prose :target{scroll-margin-top:16px}
+.p27 .prose h2[id],.p27 .prose h3[id],.p27 .prose h4[id]{scroll-margin-top:16px}
+.p27 .tableau{overflow-x:auto;margin:0 0 16px;-webkit-overflow-scrolling:touch}
+.p27 .prose table{border-collapse:collapse;font-size:.88rem;line-height:1.35;font-variant-numeric:tabular-nums;min-width:min(100%,560px)}
+.p27 .prose th,.p27 .prose td{border-bottom:var(--fin) solid var(--filet);padding:7px 10px 7px 0;text-align:left;vertical-align:top}
+.p27 .prose thead th{border-bottom:2px solid var(--encre);font-weight:700}
+.p27 .cartes{list-style:none;padding:0;margin:0 0 18px;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.p27 .cartes li{margin:0}
+.p27 .cartes a{display:block;border:var(--fin) solid var(--filet);padding:12px 14px;text-decoration:none;min-height:44px;height:100%}
+.p27 .cartes a:hover{border-color:var(--encre)}
+.p27 .cartes .nom{display:block;font-family:var(--police-titre);font-stretch:var(--etroit);font-weight:800;font-size:1.25rem;line-height:1.1}
+.p27 .cartes .parti{display:block;color:var(--encre-2);font-size:.88rem;margin-top:3px}
+.p27 .groupe{margin:22px 0 8px;font:700 .95rem/1.3 var(--police-texte)}
+.p27 .cartes .donnee{display:block;margin-top:8px;font-size:.86rem;line-height:1.3;font-variant-numeric:tabular-nums}
+.p27 .cartes .donnee b{display:block;font-weight:700}
+.p27 .cartes .donnee.hors{color:var(--encre-2)}
+.p27 .verdicts{margin:14px 0 4px;display:grid;gap:10px;max-width:760px}
+.p27 .verdicts p{margin:0}
+.p27 .encart{background:var(--aplat);padding:14px 16px;margin:0 0 18px}
+.p27 .encart p:last-child{margin-bottom:0}
+.p27 .acces{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 18px;padding:0;list-style:none}
+.p27 .acces a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:1.5px solid var(--encre);font-weight:700;text-decoration:none}
+.p27 .acces a:hover{background:var(--aplat)}
+.p27 .statut{font-weight:600}
+.p27 .fil{font-size:.85rem;color:var(--encre-2)}
+.p27 .fil a{color:var(--encre-2)}
+.p27 .site-pied{border-top:var(--fort) solid var(--encre);padding-top:16px;padding-bottom:36px;font-size:.85rem;color:var(--encre-2);display:grid;gap:8px}
+.p27 .site-pied a{color:var(--encre-2)}
+.p27 .site-pied ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 16px}
+.p27 .site-pied li a{display:inline-flex;align-items:center;min-height:44px}
+/* fenêtre de présentation du 07/12/2026 */
+/* P15 : renvois (codes de source, annexes, méthode) devenus liens, en pointillé pour les distinguer des liens de texte */
+.p27 .prose a.ref{text-decoration-style:dotted;text-decoration-thickness:1.5px;text-underline-offset:3px}
+.p27 .prose tr:target{background:var(--aplat)}
+/* P16 : sous 600 px, chaque ligne d'un tableau devient une carte, chaque cellule précédée de l'intitulé de sa colonne */
+@media (max-width:600px){
+.p27 .tableau{overflow-x:visible}
+.p27 .prose table.en-cartes{min-width:0;width:100%}
+.p27 .prose table.en-cartes thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.p27 .prose table.en-cartes,.p27 .prose table.en-cartes tbody,.p27 .prose table.en-cartes tr,.p27 .prose table.en-cartes td{display:block;width:100%}
+.p27 .prose table.en-cartes tr{border:var(--fin) solid var(--filet);padding:8px 10px;margin:0 0 8px}
+.p27 .prose table.en-cartes td{border:0;padding:3px 0}
+.p27 .prose table.en-cartes td:empty{display:none}
+.p27 .prose table.en-cartes td[data-label]:not([data-label=""])::before{content:attr(data-label);display:block;font-weight:700;font-size:.78rem;color:var(--encre-2)}
+}
+/* Parties du rapport et corrections repliées (décisions du 07/12/2026) : le titre reste visible, le texte s'ouvre au clic */
+.p27 details.partie,.p27 details.sous-partie,.p27 details.corr{border-top: 1px solid currentColor; padding: .25em 0;}
+.p27 details > summary{cursor: pointer; list-style: none;}
+.p27 details > summary::-webkit-details-marker{display: none;}
+.p27 .partie-desc,.p27 .corr-resume{display: block; font-weight: normal; margin: .2em 0 .4em 1.2em;}
+.p27 .corr-titre{font-weight: bold;}
+.p27 .partie-desc::before,.p27 .corr-titre::before,.p27 details.sous-partie > summary h3::before{content: "▸ ";}
+.p27 details[open] > summary .partie-desc::before,.p27 details[open] > summary .corr-titre::before,.p27 details.sous-partie[open] > summary h3::before{content: "▾ ";}
+@media print{
+.p27 .partie-desc::before,.p27 .corr-titre::before,.p27 details.sous-partie > summary h3::before{content: "";}
+}
+/* « Les mesures, une par une » (page d'un candidat, 09/12/2026) */
+.p27 .prose .lourdes,.p27 .prose .mesures,.p27 .prose .facons{list-style:none;padding-left:0}
+.p27 .prose .lourdes li,.p27 .prose .mesures li{border-bottom:var(--fin) solid var(--filet);padding:8px 0;margin:0}
+.p27 .prose .lourdes .m,.p27 .prose .mesures .m{display:block;font-weight:600}
+.p27 .prose .mesures small{display:block;font-weight:400;color:var(--encre-2)}
+.p27 .prose .mesures .a,.p27 .prose .mesures .c,.p27 .prose .lourdes .a,.p27 .prose .lourdes .c{margin-right:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.p27 .prose .mesures i{font-style:normal;color:var(--encre-2)}
+.p27 .prose .mesures .v{color:var(--encre-2)}
+.p27 .prose .mesures summary{cursor:pointer}
+.p27 .prose .mesures details p{margin:8px 0 4px;color:var(--encre-2)}
+.p27 .prose .facon{font-weight:600}
+.p27 .prose .filtres,.p27 .prose .mesures-tete{display:none}
+.p27 .prose details.toutes > summary .ouvert,.p27 .prose details.toutes[open] > summary .ferme{display:none}
+.p27 .prose details.toutes[open] > summary .ouvert{display:inline}

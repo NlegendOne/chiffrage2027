@@ -1,7 +1,7 @@
 {
   "meta": {
-    "date_recherche": "2026-12-10",
-    "version": "données du 10/12/2026 (méthode gelée le 15/11/2026 ; corrections du 29 novembre et du 5 décembre 2026 : dernières sources relues sur les documents, agrégateurs retirés, six cas laissés ouverts tranchés ; une erreur d'attribution corrigée et un repère introuvable retiré ; fiche de Gabriel Attal refaite sur sa brochure du 2 décembre 2026 ; précisions de méthode du 5 décembre 2026, dont un seuil de 3 % sous lequel un écart est tenu pour nul ; soldes modifiés pour Gabriel Attal, David Lisnard, Jean-Luc Mélenchon, Édouard Philippe, Bruno Retailleau, Marine Tondelier et Éric Zemmour ; une lettre modifiée, « Chiffres fiables ? » de Gabriel Attal, de D à C ; variantes de calcul et libellés de cinq verdicts corrigés le 6 décembre 2026, sans solde ni lettre modifiés ; précédente version publiée : données du 28/11/2026)",
+    "date_recherche": "2026-12-12",
+    "version": "données du 12/12/2026 (méthode gelée le 15/11/2026 ; corrections du 29 novembre et du 5 décembre 2026 : dernières sources relues sur les documents, agrégateurs retirés, six cas laissés ouverts tranchés ; une erreur d'attribution corrigée et un repère introuvable retiré ; fiche de Gabriel Attal refaite sur sa brochure du 2 décembre 2026 ; précisions de méthode du 5 décembre 2026, dont un seuil de 3 % sous lequel un écart est tenu pour nul ; soldes modifiés pour Gabriel Attal, David Lisnard, Jean-Luc Mélenchon, Édouard Philippe, Bruno Retailleau, Marine Tondelier et Éric Zemmour ; une lettre modifiée, « Chiffres fiables ? » de Gabriel Attal, de D à C ; variantes de calcul et libellés de cinq verdicts corrigés le 6 décembre 2026, sans solde ni lettre modifiés ; précédente version publiée : données du 28/11/2026)",
     "perimetre": "Élection présidentielle française des 18 avril et 2 mai 2027. Depuis le 10/12/2026, le dossier analyse les candidats déclarés qui obtiennent au moins 2 % des suffrages exprimés dans au moins une hypothèse de premier tour d'un sondage d'intentions de vote publié dans les trois derniers mois, dont la notice est déposée à la Commission des sondages (méthode, § 1). Jusque-là, il analysait les candidats au-dessus de 3 % de moyenne des sondages et des candidats ajoutés par l'auteur (liste du 15/11/2026). Un candidat qui ne remplit plus le critère garde sa fiche, hors grille, avec son statut daté.",
     "reference_pib": {
       "valeur_md": 3020,
@@ -184,7 +184,7 @@
       "S326",
       "S327"
     ],
-    "date_mise_a_jour": "2026-12-11",
+    "date_mise_a_jour": "2026-12-12",
     "sources_lot_correctif_r32": [
       "S345",
       "S346",
@@ -3043,10 +3043,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -214.86,
-          "solde_2032_points": -7.11,
-          "solde_avec_fragiles_md": -199.86,
-          "solde_avec_fragiles_points": -6.62,
+          "solde_2032_md": -218.36,
+          "solde_2032_points": -7.23,
+          "solde_avec_fragiles_md": -203.36,
+          "solde_avec_fragiles_points": -6.73,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -3056,9 +3056,9 @@
           ],
           "variantes_qui_changent_la_lettre": [],
           "annonce": {
-            "solde_md": 19.85,
-            "solde_points": 0.66,
-            "annonces_chiffrees": 33,
+            "solde_md": 16.35,
+            "solde_points": 0.54,
+            "annonces_chiffrees": 34,
             "mention": null,
             "ecart_md": 234.71,
             "postes": [
@@ -3083,7 +3083,7 @@
             "annonce_globale": null,
             "bilan_candidat": null
           },
-          "solde_strict_md": -214.86,
+          "solde_strict_md": -218.36,
           "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
@@ -3175,7 +3175,9 @@
           "S414",
           "S415",
           "S416",
-          "S425"
+          "S425",
+          "S504",
+          "S505"
         ]
       },
       "lignes_verifiees": [
@@ -6672,7 +6674,8 @@
           "S372",
           "S388",
           "S389",
-          "S390"
+          "S390",
+          "S506"
         ]
       },
       "lignes_verifiees": [
@@ -13917,6 +13920,27 @@
       "auteur": "Sénat, commission des finances",
       "date": "2026-10-20",
       "url": "https://www.senat.fr/fileadmin/cru-1792598966/Commissions/Finances/2026-2027/PLF_2027/NP/NP_CCE_PLF_2027.pdf"
+    },
+    {
+      "id": "S504",
+      "titre": "Plan d'investissement « Restauration de la nature » (édition 2027, n° 04) : 7,28 Md€ par an dont 1,5 Md€ pour l'État (p. 20)",
+      "auteur": "La France insoumise, site de campagne de Jean-Luc Mélenchon",
+      "date": "2026-12-08",
+      "url": "https://melenchon2027.fr/wp-content/uploads/2026/12/PLAN-INVESTISSEMENT-NATURE-version-web.pdf"
+    },
+    {
+      "id": "S505",
+      "titre": "Plan thématique « Outre-mer » : plan pluriannuel d'investissement et de services publics, « 2 milliards par an, soit 10 milliards sur tout le quinquennat » (p. 6)",
+      "auteur": "La France insoumise, site de campagne de Jean-Luc Mélenchon",
+      "date": "2026-12-11",
+      "url": "https://melenchon2027.fr/wp-content/uploads/2026/12/PLAN-OUTRE-MER_ST_web.pdf"
+    },
+    {
+      "id": "S506",
+      "titre": "« L'Heure de vérité » : compte rendu de l'émission de France 2 du 10/12/2026 (désindexation partielle et provisoire des pensions au-dessus de 2 200 €)",
+      "auteur": "Nouvelle Énergie, site de David Lisnard",
+      "date": "2026-12-11",
+      "url": "https://www.unenouvelleenergie.fr/lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin/"
     }
   ]
 }
