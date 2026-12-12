@@ -70,3 +70,9 @@ Pour préparer le rapprochement ; aucune décision. Lignes actuelles : plan du 0
 ## Limites
 
 Page lue sans son code ni ses animations ; aucun document téléchargeable sur la page ; livre « Le Casse du siècle » non lu. Second relevé à l'aveugle : `releve_2026-12-12_zemmour_knafo_aveugle.md`.
+
+## Rapprochement avec le second relevé à l'aveugle (12/12/2026, 13 h 45)
+
+- Les 20 intitulés, leurs montants, les cinq dépenses nouvelles et les totaux (312, 32, 280, 140 et 140) sont identiques dans les deux relevés ; aucune addition ne diffère.
+- Points relevés par le second relevé seul, à reprendre au classement : la jauge du « constat » dit 280 Md€ « par an », sans année, quand le dossier et le bilan disent « pour l'année 2032 » ; la suppression de niches fiscales (n° 14) est rangée parmi les « dépenses en moins », sans dire si elle passe par la dépense ou par la recette ; la page ne nomme ni Éric Zemmour ni un parti (attribution au candidat à établir, comme pour la version du 07/12/2026 : critère « plan chiffré publié en ligne », méthode, § 1, et discours de Toulon du 21/11/2026, qui donne les mêmes 280, 140 et 140) ; le code de la page porte « OBJECTIF = 312 » et une valeur par mesure, sans autre détail.
+- Aucun écart à trancher sur les montants.
