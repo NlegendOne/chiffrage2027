@@ -1,6 +1,6 @@
 # Présidentielle 2027 : l'essentiel en une page
 
-*État au 8 décembre 2026. Chaque chiffre est sourcé dans l'onglet « Rapport complet ». Aucune recommandation de vote.*
+*État au 12 décembre 2026. Chaque chiffre est sourcé dans l'onglet « Rapport complet ». Aucune recommandation de vote.*
 
 Sur cette page : [Les 10 choses à retenir](#les-10-choses-à-retenir) · [La grille en un tableau](#la-grille-en-un-tableau) · [Ce que la grille ne dit pas](#ce-que-la-grille-ne-dit-pas) · [Ce qu'on ne sait pas encore](#ce-quon-ne-sait-pas-encore)
 
@@ -28,7 +28,7 @@ Sur cette page : [Les 10 choses à retenir](#les-10-choses-à-retenir) · [La gr
 | Raphaël Glucksmann | -46,0 Md€ | Creuse le déficit de 89,8 Md€ | trop peu de chiffres vérifiables | Après vérification, le programme creuse le déficit de 89,8 Md€ ; trop peu de montants confrontés à un repère pour juger de leur fiabilité. |
 | Marine Le Pen | +105,3 Md€ | Creuse le déficit de 88,7 Md€ | plutôt fiables | Après vérification, le programme creuse le déficit de 88,7 Md€ ; les montants vérifiés sont enjolivés de 19,9 %. |
 | David Lisnard | +9,8 Md€ | Creuse le déficit de 245,6 Md€ | enjolivés | Après vérification, le programme creuse le déficit de 245,6 Md€ ; les montants vérifiés sont enjolivés de 26,2 %. |
-| Jean-Luc Mélenchon | +19,9 Md€ | Creuse le déficit de 214,9 Md€ | enjolivés | Après vérification, le programme creuse le déficit de 214,9 Md€ ; les montants vérifiés sont enjolivés de 49,9 %. |
+| Jean-Luc Mélenchon | +16,4 Md€ | Creuse le déficit de 218,4 Md€ | enjolivés | Après vérification, le programme creuse le déficit de 218,4 Md€ ; les montants vérifiés sont enjolivés de 49,9 %. |
 | Édouard Philippe | +148,0 Md€ | Creuse le déficit de 25,9 Md€ | trop peu de chiffres vérifiables | Selon le calcul de l'auteur, le programme creuse le déficit de 25,9 Md€ ; trop peu de montants confrontés à un repère pour juger de leur fiabilité. |
 | Bruno Retailleau | +141,5 Md€ | Réduit le déficit de 41,3 Md€, soit 57 % du chemin vers 3 % | enjolivés | Après vérification, le programme réduit le déficit de 41,3 Md€, soit 57 % du chemin vers 3 % ; les montants vérifiés sont enjolivés de 33,5 %. |
 | Marine Tondelier | -24,2 Md€ | Creuse le déficit de 38,9 Md€ | plutôt fiables | Après vérification, le programme creuse le déficit de 38,9 Md€ ; les montants vérifiés sont enjolivés de 18,7 %. |
