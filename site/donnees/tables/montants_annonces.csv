@@ -260,13 +260,15 @@ a.melenchon.d-hopital,melenchon.d-hopital,3.0,3.0,3.0,,-3.0,non,,,,,,
 a.melenchon.d-vss,melenchon.d-vss,2.6,2.6,2.6,,-2.6,non,,,,,,
 a.melenchon.d-enfants,melenchon.d-enfants,2.0,2.0,2.0,,-2.0,non,,,,,,
 a.melenchon.d-indexation,melenchon.d-indexation,7.0,7.0,7.0,,-7.0,non,,,,,,
-a.melenchon.d-climat,melenchon.d-climat,6.7,6.7,6.7,,-6.7,non,,,,,,
+a.melenchon.d-climat,melenchon.d-climat,6.7,6.7,6.7,,-6.7,non,,,,,a.melenchon.d-climat.2,
+a.melenchon.d-climat.2,melenchon.d-climat,8.2,8.2,8.2,,-8.2,non,,S504,"plan « Restauration de la nature » du 08/12/2026 (S504), p. 20, ajouté aux plans précédents",2026-12-08,,"6,70 avec les plans BTP et logement, automobile et textile, plus 1,5 pour la restauration de la nature (A-2026-12-12-01)"
 a.melenchon.m-ajust,melenchon.m-ajust,25,25,25,,0.0,non,,,,,,"résultat annoncé de ses recettes et de ses dépenses, déjà comptées ligne à ligne : pas une annonce de plus (R40, 05/12/2026)"
 a.melenchon.m-renov,melenchon.m-renov,5.7,5.7,5.7,,-5.7,non,,,,,,
 a.melenchon.m-chauffage,melenchon.m-chauffage,1.0,1.0,1.0,,-1.0,non,,,,,,
 a.melenchon.m-location,melenchon.m-location,0.3,0.3,0.3,,-0.3,non,,,,,,
 a.melenchon.m-mer,melenchon.m-mer,0.15,0.15,0.15,,-0.15,non,,,,,,
 a.melenchon.m-racisme,melenchon.m-racisme,1.0,1.0,1.0,,-1.0,non,,,,,,
+a.melenchon.m-outremer,melenchon.m-outremer,2.0,2.0,2.0,,-2.0,non,,S505,"plan « Outre-mer » du 11/12/2026 (S505), p. 6",2026-12-11,,"« 2 milliards par an, soit 10 milliards sur tout le quinquennat » (A-2026-12-12-02)"
 a.glucksmann.g-invest,glucksmann.g-invest,200,200,200,,-40.0,non,,,,,,200 Md€ sur le quinquennat : 40 par an
 a.glucksmann.g-cepic,glucksmann.g-cepic,50.0,50.0,50.0,,0.0,non,,,,,,"ponctuel : zéro en 2032 (§ 2, règle 1)"
 a.glucksmann.g-succ,glucksmann.g-succ,15,15,15,,0.0,non,,,,,,financement de la baisse de CSG et de la hausse du SMIC : neutre selon le candidat

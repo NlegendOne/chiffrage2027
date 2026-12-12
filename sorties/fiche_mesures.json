@@ -3052,16 +3052,16 @@
     "id": "D-climat",
     "rang": 27,
     "theme": null,
-    "libelle": "Planification écologique : plans d'investissement de l'État (logement et bâtiment hors rénovation des 700 000 logements et chauffage, automobile hors location abordable, textile)",
-    "annonce_md": -6.7,
-    "annonce": "-6,7",
-    "compte_md": -6.7,
-    "compte": "-6,7",
+    "libelle": "Planification écologique : plans d'investissement de l'État (logement et bâtiment hors rénovation des 700 000 logements et chauffage, automobile hors location abordable, textile, restauration de la nature)",
+    "annonce_md": -8.2,
+    "annonce": "-8,2",
+    "compte_md": -8.2,
+    "compte": "-8,2",
     "fragile": false,
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Le candidat écrit : « Enclencher la planification écologique : 10 milliards d'euros » (document budgétaire de 2027, p. 10). Ses plans d'investissement, publiés ensuite, donnent les dépenses annuelles supplémentaires de l'État, sans année : elles sont lues comme en vigueur en 2032 (méthode, § 2). BTP et logement : 12 Md€ selon son total, 12,06 Md€ selon la somme des lignes de son tableau ; entre ces deux chiffres du candidat, le moins favorable au solde est compté. En sont retirées l'isolation (5,3 Md€) et la rénovation des logements sociaux (0,4 Md€), comptées à la ligne des rénovations, et la sortie des chaudières (1,0 Md€), comptée à sa ligne. Automobile : 1,4 Md€, dont la location abordable (0,3 Md€), comptée à sa ligne. Textile : 0,24 Md€. Il reste 6,70 Md€, comptés à la place de l'enveloppe. La colonne du pôle public bancaire (prêts, participations) n'est pas une dépense publique. Les thèmes de l'enveloppe sans montant (incendies, SDIS, agriculture) ne sont pas ajoutés. Historique : jusqu'au 06/12/2026, l'enveloppe de 10 Md€ était comptée, puis 7,94 Md€ (8,00 Md€ dans l'autre hypothèse) avec le chauffage et la location abordable."
+     "Le candidat écrit : « Enclencher la planification écologique : 10 milliards d'euros » (document budgétaire de 2027, p. 10). Ses plans d'investissement, publiés ensuite, donnent les dépenses annuelles supplémentaires de l'État, sans année : elles sont lues comme en vigueur en 2032 (méthode, § 2). BTP et logement : 12 Md€ selon son total, 12,06 Md€ selon la somme des lignes de son tableau ; entre ces deux chiffres du candidat, le moins favorable au solde est compté. En sont retirées l'isolation (5,3 Md€) et la rénovation des logements sociaux (0,4 Md€), comptées à la ligne des rénovations, et la sortie des chaudières (1,0 Md€), comptée à sa ligne. Automobile : 1,4 Md€, dont la location abordable (0,3 Md€), comptée à sa ligne. Textile : 0,24 Md€. Restauration de la nature, plan publié le 8 décembre 2026 : 1,5 Md€ par an pour l'État. Nous comptons 8,2 Md€, à la place de l'enveloppe. Ce que les plans confient au pôle public bancaire et aux autres acteurs (prêts, participations, fonds de dépollution) n'est pas une dépense publique ; le redéploiement de dépenses que le plan de la nature annonce, sans montant ni liste, n'est pas crédité. Les thèmes de l'enveloppe sans montant (incendies, SDIS, agriculture) ne sont pas ajoutés. Historique : jusqu'au 06/12/2026, l'enveloppe de 10 Md€ était comptée, puis 7,94 Md€ (8,00 Md€ dans l'autre hypothèse) avec le chauffage et la location abordable ; du 06 au 12/12/2026, 6,70 Md€, avant le plan de la nature."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3579,6 +3579,25 @@
     "verdict": null,
     "detail": [
      "Le candidat écrit : « Mettre en œuvre un plan d'action pour analyser, prévenir et lutter contre l'islamophobie, l'antisémitisme et toutes les formes de racisme et y allouer le milliard de budget nécessaire ». C'est une enveloppe annuelle du candidat : elle est comptée en entier (méthode, § 2). Il n'existe aucun repère."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "M-outremer",
+    "rang": 55,
+    "theme": null,
+    "libelle": "Plan pluriannuel d'investissement et de services publics outre-mer : « 2 milliards par an »",
+    "annonce_md": -2.0,
+    "annonce": "-2,0",
+    "compte_md": -2.0,
+    "compte": "-2,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Le candidat écrit : « Nous engagerons 2 milliards par an, soit 10 milliards sur tout le quinquennat », pour un plan pluriannuel d'investissement (canalisations, énergies renouvelables, agriculture) et de développement des services publics outre-mer (plan « Outre-mer », 11 décembre 2026). Il n'existe aucun repère. Nous comptons 2,0 Md€ : c'est une enveloppe annuelle du candidat, comptée en entier (méthode, § 2). Les autres mesures chiffrées du plan (SMIC, garantie d'autonomie, point d'indice) sont déjà comptées à leurs lignes nationales."
     ],
     "phare": false,
     "hors_annonce": false,

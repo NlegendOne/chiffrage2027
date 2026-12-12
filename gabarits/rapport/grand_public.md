@@ -1,6 +1,6 @@
 # Présidentielle 2027 : l'essentiel en une page
 
-*État au 8 décembre 2026. Chaque chiffre est sourcé dans l'onglet « Rapport complet ». Aucune recommandation de vote.*
+*État au 12 décembre 2026. Chaque chiffre est sourcé dans l'onglet « Rapport complet ». Aucune recommandation de vote.*
 
 Sur cette page : [Les 10 choses à retenir](#les-10-choses-à-retenir) · [La grille en un tableau](#la-grille-en-un-tableau) · [Ce que la grille ne dit pas](#ce-que-la-grille-ne-dit-pas) · [Ce qu'on ne sait pas encore](#ce-quon-ne-sait-pas-encore)
 

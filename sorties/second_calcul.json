@@ -1026,10 +1026,10 @@
    ]
   },
   "melenchon": {
-   "solde_2032": -214.86,
-   "solde_2032_points": -7.11,
-   "solde_avec_fragiles": -199.86,
-   "solde_avec_fragiles_points": -6.62,
+   "solde_2032": -218.36,
+   "solde_2032_points": -7.23,
+   "solde_avec_fragiles": -203.36,
+   "solde_avec_fragiles_points": -6.73,
    "ca_tient": "D",
    "ca_tient_avec_fragiles": "D",
    "lignes": {
@@ -1223,9 +1223,9 @@
      "ecart_max": null
     },
     "D-climat": {
-     "retenu": -6.7,
-     "favorable": -6.7,
-     "defavorable": -6.7,
+     "retenu": -8.2,
+     "favorable": -8.2,
+     "defavorable": -8.2,
      "ecart_min": null,
      "ecart_max": null
     },
@@ -1417,6 +1417,13 @@
      "defavorable": -1.0,
      "ecart_min": null,
      "ecart_max": null
+    },
+    "M-outremer": {
+     "retenu": -2.0,
+     "favorable": -2.0,
+     "defavorable": -2.0,
+     "ecart_min": null,
+     "ecart_max": null
     }
    },
    "il_dit_vrai": {
@@ -1433,8 +1440,8 @@
     "lettre_max": "D"
    },
    "solde_annonce": {
-    "solde_md": 19.85,
-    "annonces_chiffrees": 33,
+    "solde_md": 16.35,
+    "annonces_chiffrees": 34,
     "ecart_md": 234.71,
     "postes": {
      "économies et recettes non détaillées ou non créditées": 48.5,
@@ -1444,69 +1451,69 @@
      "autres lectures de l'auteur": 0.0
     }
    },
-   "solde_strict": -214.86,
+   "solde_strict": -218.36,
    "variantes": [
     {
      "variante": "floues créditées au montant du candidat",
-     "solde": -174.36,
+     "solde": -177.86,
      "lettre": "D",
-     "solde_avec_fragiles": -159.36,
+     "solde_avec_fragiles": -162.86,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "totaux non détaillés crédités",
-     "solde": -214.86,
+     "solde": -218.36,
      "lettre": "D",
-     "solde_avec_fragiles": -199.86,
+     "solde_avec_fragiles": -203.36,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
-     "solde": -214.86,
+     "solde": -218.36,
      "lettre": "D",
-     "solde_avec_fragiles": -199.86,
+     "solde_avec_fragiles": -203.36,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "floues et totaux non détaillés crédités",
-     "solde": -174.36,
+     "solde": -177.86,
      "lettre": "D",
-     "solde_avec_fragiles": -159.36,
+     "solde_avec_fragiles": -162.86,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "écarts confrontés au milieu",
-     "solde": -232.6,
+     "solde": -236.1,
      "lettre": "D",
-     "solde_avec_fragiles": -217.6,
+     "solde_avec_fragiles": -221.1,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "écarts confrontés au maximum",
-     "solde": -250.34,
+     "solde": -253.84,
      "lettre": "D",
-     "solde_avec_fragiles": -235.34,
+     "solde_avec_fragiles": -238.84,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "chiffrages de l'auteur à l'autre bout",
-     "solde": -287.34,
+     "solde": -290.84,
      "lettre": "D",
-     "solde_avec_fragiles": -272.34,
+     "solde_avec_fragiles": -275.84,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "Taxe Zucman comptée sans être classée fragile",
-     "solde": -199.86,
+     "solde": -203.36,
      "lettre": "D",
-     "solde_avec_fragiles": -199.86,
+     "solde_avec_fragiles": -203.36,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "Point d'indice gelé jusqu'en 2032 en l'absence de mesure (27,2)",
-     "solde": -242.05,
+     "solde": -245.55,
      "lettre": "D",
-     "solde_avec_fragiles": -227.05,
+     "solde_avec_fragiles": -230.55,
      "lettre_avec_fragiles": "D"
     }
    ]

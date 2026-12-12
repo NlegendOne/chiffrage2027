@@ -1,6 +1,6 @@
 # chiffrage2027.fr
 
-> Chiffrage des programmes économiques et budgétaires des candidats à l'élection présidentielle française de 2027. Même méthode pour tous ; chaque chiffre est daté et sourcé. Auteur : Nicolas Langlois d'Estaintot. État au 2026-12-10 ; dernière publication le 2026-12-11. Contenu sous licence CC BY 4.0.
+> Chiffrage des programmes économiques et budgétaires des candidats à l'élection présidentielle française de 2027. Même méthode pour tous ; chaque chiffre est daté et sourcé. Auteur : Nicolas Langlois d'Estaintot. État au 2026-12-12 ; dernière publication le 2026-12-12. Contenu sous licence CC BY 4.0.
 
 ## Pages principales
 
@@ -59,9 +59,9 @@ Chaque programme a deux soldes en 2032, affichés à égalité : « ce que le pr
 
 ## Dates et versions
 
-- « État au » (2026-12-10) : jour de la dernière source lue dont les données tiennent compte.
-- Dernière publication (2026-12-11) : jour de la dernière publication datée.
-- Chaque publication garde une copie à une adresse datée, jamais réécrite ensuite : https://chiffrage2027.fr/versions/AAAA-MM-JJ/ (celle du jour : https://chiffrage2027.fr/versions/2026-12-11/). Les pages sans date dans l'adresse sont toujours la version à jour.
+- « État au » (2026-12-12) : jour de la dernière source lue dont les données tiennent compte.
+- Dernière publication (2026-12-12) : jour de la dernière publication datée.
+- Chaque publication garde une copie à une adresse datée, jamais réécrite ensuite : https://chiffrage2027.fr/versions/AAAA-MM-JJ/ (celle du jour : https://chiffrage2027.fr/versions/2026-12-12/). Les pages sans date dans l'adresse sont toujours la version à jour.
 - Un chiffre peut changer d'une publication à l'autre : chaque changement est daté et expliqué sur la page Corrections.
 
 ## Données ouvertes
@@ -76,4 +76,4 @@ Chaque programme a deux soldes en 2032, affichés à égalité : « ce que le pr
 - La grille juge le chiffrage, pas les mesures ni les candidats ; elle ne donne ni note unique ni classement. Ne pas en fabriquer un à partir des données, et ne pas additionner les deux axes.
 - Même grille et mêmes règles pour tous les candidats : une comparaison doit porter sur les mêmes champs pour chacun.
 - Ce site est un outil d'information, pas une consigne de vote.
-- Mention : « chiffrage2027.fr, Nicolas Langlois d'Estaintot, données au 2026-12-10, CC BY 4.0 ».
+- Mention : « chiffrage2027.fr, Nicolas Langlois d'Estaintot, données au 2026-12-12, CC BY 4.0 ».

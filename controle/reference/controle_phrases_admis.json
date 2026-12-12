@@ -108,6 +108,9 @@
   },
   "roussel": {
    "38700": "coût par poste écrit par le document du candidat (programme de 2022)"
+  },
+  "lisnard": {
+   "2200": "paramètre du candidat : seuil de la désindexation « partielle et provisoire » des pensions dite le 10/12/2026 (France 2, S506) ; mesure non chiffrée (registre A-2026-12-12-03)"
   }
  }
 }

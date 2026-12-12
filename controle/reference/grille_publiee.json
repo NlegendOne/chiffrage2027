@@ -1,6 +1,6 @@
 {
  "meta": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "pib_point_md": 30.2,
   "reference_md": 72.48
  },
@@ -2533,10 +2533,10 @@
   },
   "melenchon": {
    "liste_a_part": false,
-   "solde_2032": -214.86,
-   "solde_2032_points": -7.11,
-   "solde_avec_fragiles": -199.86,
-   "solde_avec_fragiles_points": -6.62,
+   "solde_2032": -218.36,
+   "solde_2032_points": -7.23,
+   "solde_avec_fragiles": -203.36,
+   "solde_avec_fragiles_points": -6.73,
    "ca_tient": "D",
    "ca_tient_avec_fragiles": "D",
    "composantes": [
@@ -3015,17 +3015,17 @@
     {
      "id": "D-climat",
      "mesure_id": "melenchon.d-climat",
-     "libelle": "Planification écologique : plans d'investissement de l'État (logement et bâtiment hors rénovation des 700 000 logements et chauffage, automobile hors location abordable, textile)",
+     "libelle": "Planification écologique : plans d'investissement de l'État (logement et bâtiment hors rénovation des 700 000 logements et chauffage, automobile hors location abordable, textile, restauration de la nature)",
      "nature": "coût",
-     "montant_candidat": 6.7,
+     "montant_candidat": 8.2,
      "categorie": "enveloppe ou coût du candidat",
-     "traitement": "« Enclencher la planification écologique : 10 milliards d'euros » (document budgétaire de 2027, p. 10) ; ses plans d'investissement publiés ensuite donnent les dépenses annuelles supplémentaires de l'État, sans année, donc en vigueur en 2032 (méthode, § 2, règle 1) : BTP et logement 12 Md€ selon son total, 12,06 selon la somme des lignes de son tableau, deux chiffres du candidat dont le moins favorable au solde est compté (règle 7) ; dont isolation 5,3 et rénovation des logements sociaux 0,4, comptées à la ligne des rénovations, et sortie des chaudières 1,0, comptée à sa ligne ; automobile 1,4, dont location abordable 0,3, comptée à sa ligne ; textile 0,24 ; reste 6,70, à la place de l'enveloppe ; la colonne du pôle public bancaire (prêts, participations) n'est pas une dépense publique ; thèmes de l'enveloppe sans montant (incendies, SDIS, agriculture) non ajoutés ; jusqu'au 06/12/2026, enveloppe de 10 Md€, puis 7,94 (8,00 à l'autre bout) avec le chauffage et la location abordable ; R83, R89",
-     "retenu": -6.7,
-     "favorable": -6.7,
-     "defavorable": -6.7,
-     "milieu": -6.7,
+     "traitement": "« Enclencher la planification écologique : 10 milliards d'euros » (document budgétaire de 2027, p. 10) ; ses plans d'investissement publiés ensuite donnent les dépenses annuelles supplémentaires de l'État, sans année, donc en vigueur en 2032 (méthode, § 2, règle 1) : BTP et logement 12 Md€ selon son total, 12,06 selon la somme des lignes de son tableau, deux chiffres du candidat dont le moins favorable au solde est compté (règle 7) ; dont isolation 5,3 et rénovation des logements sociaux 0,4, comptées à la ligne des rénovations, et sortie des chaudières 1,0, comptée à sa ligne ; automobile 1,4, dont location abordable 0,3, comptée à sa ligne ; textile 0,24 ; restauration de la nature 1,5 (plan du 08/12/2026, p. 20, S504 ; somme de la colonne État égale au total ; A-2026-12-12-01) ; reste 8,20, à la place de l'enveloppe ; la colonne du pôle public bancaire et des autres acteurs (prêts, participations, fonds de dépollution) n'est pas une dépense publique ; le redéploiement de dépenses annoncé par le plan de la nature, sans montant ni liste, n'est pas crédité (règle 2) ; thèmes de l'enveloppe sans montant (incendies, SDIS, agriculture) non ajoutés ; jusqu'au 06/12/2026, enveloppe de 10 Md€, puis 7,94 (8,00 à l'autre bout) avec le chauffage et la location abordable ; du 06 au 12/12/2026, 6,70 sans la restauration de la nature ; R83, R89",
+     "retenu": -8.2,
+     "favorable": -8.2,
+     "defavorable": -8.2,
+     "milieu": -8.2,
      "fragile": false,
-     "annonce_2032": -6.7,
+     "annonce_2032": -8.2,
      "mesure_type": null,
      "repere": null
     },
@@ -3491,6 +3491,23 @@
      "annonce_2032": -1.0,
      "mesure_type": null,
      "repere": null
+    },
+    {
+     "id": "M-outremer",
+     "mesure_id": "melenchon.m-outremer",
+     "libelle": "Plan pluriannuel d'investissement et de services publics outre-mer : « 2 milliards par an »",
+     "nature": "coût",
+     "montant_candidat": 2.0,
+     "categorie": "enveloppe ou coût du candidat",
+     "traitement": "« Nous engagerons 2 milliards par an, soit 10 milliards sur tout le quinquennat », pour un plan pluriannuel d'investissement (canalisations, énergies renouvelables, agriculture) et de développement des services publics outre-mer (plan du 11/12/2026, p. 6) ; enveloppe annuelle du candidat comptée en entier (méthode, § 2, règles 1 et 5 ; même lecture que le plan contre le racisme, R97) ; aucun repère ; les autres mesures chiffrées du plan (SMIC, garantie d'autonomie, point d'indice) sont comptées à leurs lignes nationales ; A-2026-12-12-02",
+     "retenu": -2.0,
+     "favorable": -2.0,
+     "defavorable": -2.0,
+     "milieu": -2.0,
+     "fragile": false,
+     "annonce_2032": -2.0,
+     "mesure_type": null,
+     "repere": null
     }
    ],
    "il_dit_vrai": {
@@ -3608,81 +3625,81 @@
    "variantes": [
     {
      "variante": "floues créditées au montant du candidat",
-     "solde": -174.36,
+     "solde": -177.86,
      "lettre": "D",
-     "solde_avec_fragiles": -159.36,
+     "solde_avec_fragiles": -162.86,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "totaux non détaillés crédités",
-     "solde": -214.86,
+     "solde": -218.36,
      "lettre": "D",
-     "solde_avec_fragiles": -199.86,
+     "solde_avec_fragiles": -203.36,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
-     "solde": -214.86,
+     "solde": -218.36,
      "lettre": "D",
-     "solde_avec_fragiles": -199.86,
+     "solde_avec_fragiles": -203.36,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "floues et totaux non détaillés crédités",
-     "solde": -174.36,
+     "solde": -177.86,
      "lettre": "D",
-     "solde_avec_fragiles": -159.36,
+     "solde_avec_fragiles": -162.86,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "écarts confrontés au milieu",
-     "solde": -232.6,
+     "solde": -236.1,
      "lettre": "D",
-     "solde_avec_fragiles": -217.6,
+     "solde_avec_fragiles": -221.1,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "écarts confrontés au maximum",
-     "solde": -250.34,
+     "solde": -253.84,
      "lettre": "D",
-     "solde_avec_fragiles": -235.34,
+     "solde_avec_fragiles": -238.84,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "chiffrages de l'auteur à l'autre bout",
-     "solde": -287.34,
+     "solde": -290.84,
      "lettre": "D",
-     "solde_avec_fragiles": -272.34,
+     "solde_avec_fragiles": -275.84,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "Taxe Zucman comptée sans être classée fragile",
-     "solde": -199.86,
+     "solde": -203.36,
      "lettre": "D",
-     "solde_avec_fragiles": -199.86,
+     "solde_avec_fragiles": -203.36,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "Point d'indice gelé jusqu'en 2032 en l'absence de mesure (27,2)",
-     "solde": -242.05,
+     "solde": -245.55,
      "lettre": "D",
-     "solde_avec_fragiles": -227.05,
+     "solde_avec_fragiles": -230.55,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
@@ -3700,8 +3717,8 @@
     "Rémunérations publiques indexées sur l'inflation : comptées à coût nul, tous les montants étant en euros constants de 2026 (convention appliquée à tous, méthode, limite 12). Face à un point d'indice gelé jusqu'en 2032, la mesure coûterait 27,2 Md€ : cette autre hypothèse est publiée en variante, hors du solde."
    ],
    "solde_annonce": {
-    "solde_md": 19.85,
-    "annonces_chiffrees": 33,
+    "solde_md": 16.35,
+    "annonces_chiffrees": 34,
     "mention": null,
     "ecart_md": 234.71,
     "postes": {

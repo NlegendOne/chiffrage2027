@@ -1,7 +1,7 @@
 {
  "meta": {
   "axe": "Et le déficit ?",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "chemin_vers_3_pct_md": 72.48,
   "phrase_de_sens": "On additionne ce que les mesures du programme coûtent et rapportent en 2032. Ce n'est pas une prévision du déficit de 2032.",
   "note": "Libellés générés depuis la grille calculée ; aucun solde ne change. Les lettres restent des noms de calcul."
@@ -58,21 +58,21 @@
   "melenchon": {
    "niveau": "creuse",
    "mot": "Creuse le déficit",
-   "montant_md": 214.9,
-   "montant_texte": "214,9 Md€",
+   "montant_md": 218.4,
+   "montant_texte": "218,4 Md€",
    "part_du_chemin_pct": null,
    "part_du_chemin_texte": null,
-   "libelle": "Creuse le déficit de 214,9 Md€",
-   "libelle_court": "creuse de 214,9 Md€",
-   "libelle_en_phrase": "creuse le déficit de 214,9 Md€",
-   "solde_md": -214.86,
+   "libelle": "Creuse le déficit de 218,4 Md€",
+   "libelle_court": "creuse de 218,4 Md€",
+   "libelle_en_phrase": "creuse le déficit de 218,4 Md€",
+   "solde_md": -218.36,
    "lettre_de_calcul": "D",
    "reserves": [],
    "avec_fragiles": {
     "niveau": "creuse",
-    "libelle": "Creuse le déficit de 199,9 Md€",
-    "libelle_en_phrase": "creuse le déficit de 199,9 Md€",
-    "solde_md": -199.86
+    "libelle": "Creuse le déficit de 203,4 Md€",
+    "libelle_en_phrase": "creuse le déficit de 203,4 Md€",
+    "solde_md": -203.36
    },
    "choix": []
   },
