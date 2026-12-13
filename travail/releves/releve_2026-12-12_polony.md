@@ -47,3 +47,10 @@ Premier relevé, fait par la production avant le second relevé à l'aveugle (re
 ## Limites
 
 Texte extrait par `pdftotext` ; illustrations regardées par leur légende. Livres « Outre-mer » (29/11/2026) et « Handicap » (01/12/2026) du site, et quinze « autres propositions » tirées de vidéos : non lus dans ce relevé. Second relevé à l'aveugle : `releve_2026-12-12_polony_aveugle.md`.
+
+## Rapprochement avec le second relevé à l'aveugle (13/12/2026, 22 h 12, horloge du système)
+
+- Montants et paramètres identiques dans les deux relevés : 250 € net par mois jusqu'à 4 500 € brut ; fonds d'au moins 400 Md€ et 27 Md€ par an en 15 ans ; enseignants +20 % au moins ; 10 000 + 10 000 médecins, 4 000 places par an, internes de 2 500 à 3 000 € nets ; 200 000 places d'accueil d'ici 2032 ; niches fiscales 30 Md€ ; hauts patrimoines et héritages 5 Md€ ; désindexation au-dessus de 2 500 € par mois.
+- Pages : le second relevé suit la numérotation du lecteur PDF ; celle du premier relevé ci-dessus est décalée d'une page (salaires p. 4, fonds p. 5, enseignants p. 9, médecins p. 15, garde d'enfants p. 16, eau p. 17, enfance p. 18, financements p. 19, et non 3, 4, 8, 14, 15, 16, 17 et 18). La numérotation du lecteur fait foi pour la saisie.
+- Éléments sans montant relevés par le second relevé seul : sept filières stratégiques et loi de programmation à 15 ans (mesure 2 et mesure 8) ; ordonnance de sûreté de l'enfant en 24 heures, doublement des unités d'accueil pédiatrique, imprescriptibilité (mesure 15) ; désindexation : brut ou net non dit.
+- Aucun écart à trancher sur les montants.
