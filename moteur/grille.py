@@ -233,9 +233,9 @@ def annonce(K, solde, annonce_globale, P):
     l'annonce du candidat, null si l'annonce est remplacée), chiffre (le candidat chiffre la ligne) et compte_annonce."""
     tot, n, postes = 0.0, 0, {p: 0.0 for p in POSTES}
     for k in K:
-        a = k["annonce_2032"]
-        if a is None and k["annonce_exclue"]:
+        if k["annonce_exclue"]:      # annonce remplacée : hors du solde annoncé (donnees/LISEZ-MOI.md, « Pour chaque ligne non exclue »)
             continue
+        a = k["annonce_2032"]
         a = a or 0.0
         v = 0.0 if k["fragile"] else (k["retenu"] or 0.0)
         if k["chiffre"]:

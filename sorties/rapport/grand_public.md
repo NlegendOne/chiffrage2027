@@ -33,7 +33,7 @@ Sur cette page : [Les 10 choses à retenir](#les-10-choses-à-retenir) · [La gr
 | Bruno Retailleau | +141,5 Md€ | Réduit le déficit de 41,3 Md€, soit 57 % du chemin vers 3 % | enjolivés | Après vérification, le programme réduit le déficit de 41,3 Md€, soit 57 % du chemin vers 3 % ; les montants vérifiés sont enjolivés de 33,5 %. |
 | Marine Tondelier | -24,2 Md€ | Creuse le déficit de 38,9 Md€ | plutôt fiables | Après vérification, le programme creuse le déficit de 38,9 Md€ ; les montants vérifiés sont enjolivés de 18,7 %. |
 | Dominique de Villepin | +9,3 Md€ | Creuse le déficit de 12,6 Md€ | trop peu de chiffres vérifiables | Selon le calcul de l'auteur, le programme creuse le déficit de 12,6 Md€ ; trop peu de montants confrontés à un repère pour juger de leur fiabilité. |
-| Éric Zemmour | +140,0 Md€ | Creuse le déficit de 17,2 Md€ | enjolivés | Après vérification, le programme creuse le déficit de 17,2 Md€ ; les montants vérifiés sont enjolivés de 25,1 %. Avec les mesures juridiquement fragiles : réduit de 3,6 Md€. |
+| Éric Zemmour | +140,0 Md€ | Creuse le déficit de 62,4 Md€ | plutôt fiables | Après vérification, le programme creuse le déficit de 62,4 Md€ ; les montants vérifiés sont enjolivés de 24,0 %. |
 
 Hors de la grille : Bernard Cazeneuve (une seule mesure chiffrable), Natacha Polony et Teddy Riner (aucun programme chiffré publié), Fabien Roussel (aucun programme 2027 publié ; son programme de 2022 n'est plus compté). François Ruffin a retiré sa candidature le 21 novembre 2026. Dominique de Villepin est candidat depuis le 20 novembre.
 
@@ -41,7 +41,7 @@ Hors de la grille : Bernard Cazeneuve (une seule mesure chiffrable), Natacha Pol
 
 - Elle juge la qualité des chiffres, pas les idées : un programme bien chiffré peut proposer des mesures que vous rejetez, et l'inverse.
 - Si l'on croyait les candidats sur parole pour les économies qu'ils ne détaillent pas, les programmes d'Édouard Philippe, de Bruno Retailleau et d'Éric Zemmour ramèneraient le déficit sous 3 %, celui de Marine Le Pen ferait plus de la moitié du chemin ; celui de Gabriel Attal ferait plus de la moitié du chemin si les 150 Md€ de son tableau étaient comptés en entier chaque année.
-- Certaines mesures risquent d'être bloquées par le droit (taxe Zucman, conditions de résidence pour les prestations, baisse des taxes sur les carburants sous le minimum européen). Nous les mettons de côté ; les remettre ne change qu'un résultat : le programme d'Éric Zemmour réduirait le déficit au lieu de le creuser.
+- Certaines mesures risquent d'être bloquées par le droit (taxe Zucman, conditions de résidence pour les prestations, baisse des taxes sur les carburants sous le minimum européen). Nous les mettons de côté ; les remettre ne change aucun résultat de la grille.
 - À l'inverse, certaines économies sont précises mais reposent sur le seul chiffre du candidat. Sans elles, le solde de Bruno Retailleau passerait de +41,3 à -26,0 Md€.
 
 ## Ce qu'on ne sait pas encore
