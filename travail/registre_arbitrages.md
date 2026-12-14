@@ -1142,7 +1142,7 @@ Suite du 12/12/2026, 13 h 39. Mise à jour publiée à 13 h 33 sur l'accord de N
 Question de la production (13 h 34) : la consigne de CLAUDE.md (« Tant que le site n'est pas diffusé publiquement, la production fusionne quand tous les contrôles passent ») ne disait pas ce qui vaut depuis la diffusion du 11/12/2026. Trois options soumises : (1) rien ne change, la production fusionne seule quand les contrôles passent, un changement de lettre ou de niveau attend 24 heures ; (2) seule pour les textes, accord de Nicolas pour tout montant compté ; (3) accord de Nicolas pour chaque fusion. Réponse de Nicolas à 13 h 39 : « 1. ». CLAUDE.md (« Publier ») et la règle de délégation ci-dessus récrits ; une consigne modifiée, aucune ajoutée ni retirée. Aucune donnée ne change.
 
 
-## 14/12/2026, 10 h 12 : Natacha Polony, « 15 mesures pour changer la France », classement ligne par ligne et place (écrit avant le contre-avis et avant tout calcul)
+## 14/12/2026, 10 h 11 : Natacha Polony, « 15 mesures pour changer la France », classement ligne par ligne et place (écrit avant le contre-avis et avant tout calcul)
 
 Suite de A-2026-12-12-06. Deux relevés rapprochés sans écart de montant (`releves/releve_2026-12-12_polony*.md`, pages du lecteur PDF). Document du candidat pour l'élection en cours (version 1.0, fichier du 11/12/2026), mesures dites « non exhaustives », programme « intégralement chiffré » annoncé pour janvier 2027 ; cible : déficit sous 3 % en 2032. Niveaux choisis sans chiffrer aucun effet.
 
