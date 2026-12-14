@@ -84,12 +84,13 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 
 - `melenchon.r-cvae` (non vérifiable floue) : CVAE des grandes entreprises
 
-## enseignants_revalorisation : 4 repères
+## enseignants_revalorisation : 5 repères
 
 - `r.enseignants_revalorisation.1` (+15 %) : tondelier.t-ens
-- `r.enseignants_revalorisation.2` (+20 % pour tous les enseignants en activité : primaire et secondaire, public et privé (6,67) ; avec le supérieur (7,3)) : philippe.a5, lisnard.l-ens, polony.np-m6
+- `r.enseignants_revalorisation.2` (+20 % pour tous les enseignants en activité : primaire et secondaire, public et privé (6,67) ; avec le supérieur (7,3)) : philippe.a5, lisnard.l-ens
 - `r.enseignants_revalorisation.3` (+135 à +300 € nets) : retailleau.r-profs
 - `r.enseignants_revalorisation.4` (au moins +10 %) : villepin.v-scol
+- `r.enseignants_revalorisation.5` (+20 % (6,67, chiffrage d'un tiers) à +30 % (9,9 : 0,33 Md€ par point de hausse, comme les repères à +10 % et à +15 %)) : polony.np-m6
 
 ## enseignants_revalorisation : lignes sans repère alors que la mesure type en a un
 

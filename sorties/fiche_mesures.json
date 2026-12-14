@@ -8232,7 +8232,7 @@
     "facon": "nul",
     "verdict": null,
     "detail": [
-     "La candidate annonce un fonds souverain « doté d'au moins 400 milliards d'euros, alimenté notamment par l'épargne des Français grâce à des incitations fiscales », pour « injecter 27 milliards d'euros par an dans notre économie en 15 ans » (p. 5). La dotation d'un fonds est une opération financière, et la part d'argent public n'est pas dite. Aucun effet n'est établi sur le solde de 2032 : rien n'est compté, comme pour le Fonds France de Dominique de Villepin. Les incitations fiscales qui doivent l'alimenter ont leur propre ligne."
+     "La candidate annonce un fonds souverain « doté d'au moins 400 milliards d'euros, alimenté notamment par l'épargne des Français grâce à des incitations fiscales », pour « injecter 27 milliards d'euros par an dans notre économie en 15 ans » (document du 11/12/2026, p. 5) ; son discours du lendemain dit « 40 milliards d'euros par an pendant dix ans ». La dotation d'un fonds est une opération financière, et la part d'argent public n'est pas dite. Aucun effet n'est établi sur le solde de 2032 : rien n'est compté, comme pour le Fonds France de Dominique de Villepin. Les incitations fiscales qui doivent l'alimenter ont leur propre ligne."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8280,16 +8280,16 @@
     "id": "NP-M6",
     "rang": 4,
     "theme": null,
-    "libelle": "Professeurs : rémunération augmentée de 20 % au moins",
+    "libelle": "Professeurs : rémunération augmentée de 20 à 30 %",
     "annonce_md": null,
     "annonce": "non chiffré",
-    "compte_md": -6.67,
-    "compte": "-6,7",
+    "compte_md": -9.9,
+    "compte": "-9,9",
     "fragile": false,
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "La candidate annonce une augmentation de la rémunération des professeurs « de 20 % au moins, avec un effort particulier sur les milieux de carrière » (p. 9), sans la chiffrer. Chiffrage d'un tiers (Institut Montaigne, 2022, salaires de 2019) : 6,67 Md€ pour +20 % à tous les enseignants en activité du primaire et du secondaire, public et privé ; 7,3 Md€ avec le supérieur. Même repère que pour Édouard Philippe et David Lisnard. Nous comptons 6,67 Md€, la valeur sourcée la plus favorable à la candidate : « 20 % au moins » est compté à 20 %. Autre hypothèse : 7,3 Md€. La formation de 100 heures par an et les écoles normales que la même mesure annonce ne sont pas chiffrées : le document n'en donne ni l'organisation ni le coût."
+     "La candidate écrit une augmentation de la rémunération des professeurs « de 20 % au moins, avec un effort particulier sur les milieux de carrière » (document du 11/12/2026, p. 9), puis dit le lendemain : « Je revaloriserai leur rémunération de 20 à 30 % pendant mon quinquennat » (discours du 12/12/2026). Elle ne chiffre pas la mesure. Repères : 6,67 Md€ pour +20 % à tous les enseignants en activité du primaire et du secondaire, public et privé (chiffrage d'un tiers, Institut Montaigne, 2022, le même que pour Édouard Philippe et David Lisnard) ; 9,9 Md€ pour +30 %, à 0,33 Md€ par point de hausse, comme pour les autres hausses en pourcentage de la grille (calcul de l'auteur). Nous comptons 9,9 Md€ : la fourchette est celle de la candidate, et quand son texte se lit de deux façons, la plus coûteuse va au solde (méthode, § 2). Autre hypothèse : 6,67 Md€, pour une hausse de 20 %. La formation de 100 heures par an et les écoles normales que la même mesure annonce ne sont pas chiffrées : aucun document n'en donne l'organisation ni le coût."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8403,7 +8403,7 @@
     "facon": "nul",
     "verdict": null,
     "detail": [
-     "Annoncée, non chiffrée : un « plan d'urgence financé par l'État » pour l'accès à l'eau potable 24 heures sur 24 outre-mer d'ici 2032, et un plan de rénovation des canalisations (p. 17), sans montant. Rien n'est compté."
+     "Annoncée, non chiffrée : un « plan d'urgence financé par l'État » pour l'accès à l'eau potable 24 heures sur 24 outre-mer d'ici 2032, et un plan de rénovation des canalisations (p. 17), sans montant. Rien n'est compté. Le livre « Outre-mer » chiffre à part ses mesures nouvelles (ligne suivante), sans dire si ce plan en fait partie."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8480,6 +8480,310 @@
     "verdict": null,
     "detail": [
      "Annoncée, non chiffrée : « une réforme en profondeur de l'État, pour rationaliser les dépenses de fonctionnement » (p. 19), sans mesure ni montant. Rien n'est compté."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NP-H2",
+    "rang": 15,
+    "theme": null,
+    "libelle": "AESH : fonctionnaires à part entière",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -4.0,
+    "compte": "-4,0",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "La candidate écrit : « Je ferai des AESH des fonctionnaires à part entière » (livre « Handicap », promesse 2), sans chiffrer la mesure ni dire la catégorie. Même repère que pour la titularisation des AESH de Marine Tondelier et de Jean-Luc Mélenchon : un surcoût de 4,0 Md€ (4,4 Md€ dans l'autre hypothèse), contributions de pension comprises, comme le coût par poste de la grille (Cour des comptes, note structurelle de septembre 2026 ; méthode, § 2 ; choix de l'auteur du 23/11/2026). Nous comptons 4,0 Md€, la valeur la plus favorable à la candidate. Le repère porte sur 144 000 AESH ; le livre en compte « près de 135 000 »."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NP-O1",
+    "rang": 16,
+    "theme": null,
+    "libelle": "Mesures nouvelles pour les Outre-mer (Pacte 2027-2037)",
+    "annonce_md": -0.495,
+    "annonce": "-0,50",
+    "compte_md": -0.495,
+    "compte": "-0,50",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Annonce de la candidate : « Mesures nouvelles, par an 495 M€ » (livre « Outre-mer », « Ce que coûte le Pacte »). Nous comptons 0,495 Md€ : un coût annoncé est compté en entier (méthode, § 2). Le livre renvoie à une « note complémentaire » pour le détail : non trouvée. Il précise que ce montant ne comprend ni le fonds souverain des Outre-mer ni « les autres programmes restant à chiffrer »."
+    ],
+    "phare": true,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NP-O2",
+    "rang": 17,
+    "theme": null,
+    "libelle": "Nouvelle-Calédonie : conversion de la dette en dotation, jusqu'à 370 M€, une fois",
+    "annonce_md": 0.0,
+    "annonce": "0,0",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Le livre « Outre-mer » propose d'« étudier la conversion conditionnelle en dotation » de la dette calédonienne, « jusqu'à 370 M€ », une fois. Dépense ponctuelle : rien n'est compté en 2032 (méthode, § 2). Autre hypothèse : 0,37 Md€."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NP-O3",
+    "rang": 18,
+    "theme": null,
+    "libelle": "Indemnisations des essais nucléaires : environ 350 M€, une fois",
+    "annonce_md": 0.0,
+    "annonce": "0,0",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Le livre « Outre-mer » chiffre les indemnisations des essais nucléaires à environ 350 M€, une fois. Dépense ponctuelle : rien n'est compté en 2032 (méthode, § 2). Autre hypothèse : 0,35 Md€."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NP-O4",
+    "rang": 19,
+    "theme": null,
+    "libelle": "Fonds souverain de développement productif des Outre-mer : 5 Md€ sur dix ans",
+    "annonce_md": 0.0,
+    "annonce": "0,0",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Le livre « Outre-mer » annonce « 5 Md€ de capacité d'intervention du fonds souverain sur dix ans, à part : un investissement, pas une dépense annuelle », et le dit « hypothèse de travail à expertiser, ni budget voté ni promesse de rendement ». Opération financière dont la part d'argent public n'est pas dite : rien n'est compté, comme pour le fonds souverain de la mesure 2."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": true
+   },
+   {
+    "id": "NP-T1",
+    "rang": 20,
+    "theme": null,
+    "libelle": "Fret ferroviaire : au moins 2 Md€ supplémentaires dans les infrastructures et les terminaux",
+    "annonce_md": -2.0,
+    "annonce": "-2,0",
+    "compte_md": -2.0,
+    "compte": "-2,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "La candidate propose d'« investir au moins 2 milliards d'euros supplémentaires dans les infrastructures et les terminaux » pour porter le rail de 9 à 25 % des marchandises transportées (proposition « Train », 17/11/2026), sans dire si c'est par an. Nous comptons 2 Md€ par an : quand le texte de la candidate se lit de deux façons, la plus coûteuse va au solde (méthode, § 2), et « au moins 2 milliards » est compté à 2. Autre hypothèse : 0,4 Md€ par an, si les 2 Md€ sont une enveloppe pour le quinquennat (durée de cinq ans : hypothèse de l'auteur)."
+    ],
+    "phare": true,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NP-H9",
+    "rang": 21,
+    "theme": null,
+    "libelle": "Fonds national handicap de « plusieurs centaines de millions d'euros » et plan d'accessibilité des gares et des métros",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Annoncée, non chiffrée : un « Fonds national handicap de plusieurs centaines de millions d'euros » pour rendre les communes accessibles, et un plan national pour les gares et les métros (livre « Handicap », promesse 9). Le montant n'est pas précis : rien n'est compté."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NP-H4",
+    "rang": 22,
+    "theme": null,
+    "libelle": "Congé handicap rémunéré de 16 semaines",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Annoncée, non chiffrée : un congé handicap de 16 semaines, « sur le modèle du congé maternité », indemnisé dès le premier jour (livre « Handicap », promesse 4). Le nombre de bénéficiaires n'est pas dit : rien n'est compté."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NP-H6",
+    "rang": 23,
+    "theme": null,
+    "libelle": "Bilans de dépistage remboursés à 100 % dès la suspicion d'un trouble",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Annoncée, non chiffrée : la prise en charge à 100 % des bilans de dépistage dès la suspicion d'un trouble (livre « Handicap », promesse 6). Ni le nombre ni le coût des bilans ne sont dits : rien n'est compté."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NP-S1",
+    "rang": 24,
+    "theme": null,
+    "libelle": "500 maisons de santé créées ou labellisées",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Annoncée, non chiffrée : « en créant ou labellisant 500 maisons de santé » (proposition « Médecin », 23/11/2026). La part des maisons créées n'est pas dite : rien n'est compté."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NP-M12d",
+    "rang": 25,
+    "theme": null,
+    "libelle": "Hausse des consultations des médecins généralistes",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Annoncée, non chiffrée : une hausse « des consultations des médecins généralistes », en échange du service territorial obligatoire (discours du 12/12/2026), sans tarif. Rien n'est compté."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NP-A1",
+    "rang": 26,
+    "theme": null,
+    "libelle": "Revenu agricole minimum garanti au niveau du SMIC",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Annoncée, non chiffrée : « une loi sur le revenu agricole minimum garanti », aucun agriculteur à temps plein sous le SMIC, une partie des aides de la PAC pouvant être réorientée (proposition « Paysans »). Ni le mécanisme ni la part financée par ces aides ne sont dits : rien n'est compté."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NP-C1",
+    "rang": 27,
+    "theme": null,
+    "libelle": "Taxe flottante sur les carburants (TICPE)",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Annoncée, non chiffrée : « remettre en place une TICPE flottante », la taxe baissant quand le prix hors taxe monte (proposition « Carburants », 23/09/2026). Ni seuil ni taux ne sont dits : rien n'est compté."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NP-R1",
+    "rang": 28,
+    "theme": null,
+    "libelle": "Effort national de recherche et développement porté à 3 % du PIB au cours du quinquennat",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Annoncée, non chiffrable : « je porterai l'effort national de recherche et développement à 3 % du PIB au cours du quinquennat » (discours du 12/12/2026). La part publique n'est pas dite : rien n'est compté, comme pour la même annonce de Nicolas Dupont-Aignan."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NP-F5",
+    "rang": 29,
+    "theme": null,
+    "libelle": "Impôt sur le revenu : nouvelles tranches",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Annoncée, non chiffrée : « amplifier la progressivité de l'impôt sur le revenu en ajoutant de nouvelles tranches » (discours du 12/12/2026), sans barème. Rien n'est compté : une hausse d'impôt sans taux ni seuil n'est créditée chez aucun candidat (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NP-F6",
+    "rang": 30,
+    "theme": null,
+    "libelle": "Économies sur les aides aux entreprises non conditionnées",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Annoncée, non chiffrée : des économies sur « les aides aux entreprises non conditionnées », citées parmi les financements de la hausse des salaires nets (discours du 12/12/2026), sans montant ni liste. Rien n'est compté."
     ],
     "phare": false,
     "hors_annonce": false,

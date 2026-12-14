@@ -383,3 +383,8 @@ a.zemmour.z-assistanat,zemmour.z-assistanat,7.0,7.0,7.0,,7.0,non,2032,S507,"budg
 a.polony.np-m2,polony.np-m2,400.0,400.0,400.0,,0.0,non,,S508,"« 15 mesures pour changer la France », 11/12/2026 (S508), p. 5",2026-12-11,,"dotation d'un fonds : opération financière, sans montant annuel de dépense publique"
 a.polony.np-f1,polony.np-f1,30.0,30.0,30.0,,30.0,non,,S508,"« 15 mesures pour changer la France », 11/12/2026 (S508), p. 19",2026-12-11,,"montant annuel sans année, lu comme en vigueur en 2032"
 a.polony.np-f2,polony.np-f2,5.0,5.0,5.0,,5.0,non,,S508,"« 15 mesures pour changer la France », 11/12/2026 (S508), p. 19",2026-12-11,,"montant annuel sans année, lu comme en vigueur en 2032"
+a.polony.np-o1,polony.np-o1,0.495,0.495,0.495,,-0.495,non,,S513,"livre « Outre-mer » (S513), « Ce que coûte le Pacte »",2026-11-29,,"montant annuel, lu comme en vigueur en 2032"
+a.polony.np-o2,polony.np-o2,0.37,0.37,0.37,,0.0,non,,S513,"livre « Outre-mer » (S513), « Ce que coûte le Pacte »",2026-11-29,,"ponctuel : zéro en 2032 (§ 2, règle 1)"
+a.polony.np-o3,polony.np-o3,0.35,0.35,0.35,,0.0,non,,S513,"livre « Outre-mer » (S513), « Ce que coûte le Pacte »",2026-11-29,,"ponctuel : zéro en 2032 (§ 2, règle 1)"
+a.polony.np-o4,polony.np-o4,5.0,5.0,5.0,,0.0,non,,S513,"livre « Outre-mer » (S513), « Ce que coûte le Pacte »",2026-11-29,,"capacité d'intervention d'un fonds sur dix ans : opération financière, sans montant annuel de dépense publique"
+a.polony.np-t1,polony.np-t1,2.0,2.0,2.0,,-2.0,non,,S515,"proposition « Train », 17/11/2026 (S515)",2026-11-17,,"montant sans période, lu comme annuel et en vigueur en 2032 (lecture la plus coûteuse)"
