@@ -1237,3 +1237,15 @@ Lecture de la cible déjà tranchée (contre-avis du matin) : la lecture la plus
 | A-2026-12-14-31 | Champ : « internes » seuls, ou internes et docteurs juniors | (a) internes et docteurs juniors, chacun à sa rémunération moyenne ; (b) internes seuls | **(a)**, internes seuls en autre hypothèse si leur nombre s'établit sur le rapport | Le rapport et la DREES comptent les deux ensemble ; un docteur junior est en troisième cycle |
 
 Coût pour les finances publiques : hausse de rémunération brute majorée du taux de 44 % de cotisations patronales de la Cour (même convention que le coût complet d'un poste public, choix écrit le 06/12/2026).
+
+Suite du 14/12/2026, 12 h 18 (horloge du système) : contre-avis à l'aveugle sur A-2026-12-14-28 à 31 (agent sans contexte ni outil, règles citées, aucun effet chiffré), **concordant sur les quatre options (a)**, avec trois réserves, reprises ici avant tout calcul.
+- **Conversion du net au brut (A-28)** : la cible nette est convertie en brut, sans reconstituer un « net actuel » que personne ne publie. Taux lus sur la fiche de Service-Public « Cotisations salariales d'un agent contractuel de la fonction publique » (mise à jour du 01/01/2026) : assurance vieillesse 6,90 % et 0,40 %, Ircantec tranche A 2,84 %, CSG et CRDS 9,70 % sur 98,25 % du brut ; plafond de 4 005 € par mois. Limite écrite : l'assiette de la cotisation Ircantec propre aux internes n'a pas été vérifiée sur un texte ; le barème général des contractuels est appliqué et affiché comme hypothèse.
+- **Moyenne au-dessus de la cible (A-29)** : l'écart est nul, jamais négatif.
+- **Effectif (A-30)** : 39 100, constaté en 2024 (Cour des comptes). La projection vers 2032 n'est pas publiée en autre hypothèse : aucune mesure comparable d'un autre candidat n'est chiffrée sur un effectif projeté (règle 4).
+- **Champ (A-31)** : la répartition de 2024 se lit sur une source officielle, sans reprendre la part de 2020 : DREES, « Les établissements de santé en 2024 », édition 2026, fiche 05, tableau 1 : 5 798 postes de docteurs juniors au 31/12/2024. Internes : 39 100 moins 5 798. Limite écrite : les deux nombres ne viennent pas du même recensement (étudiants de troisième cycle pour la Cour, postes en établissement de santé pour la DREES).
+- **Combinaison des lectures** : une seule autre hypothèse est publiée, la moins coûteuse sur les trois axes qui viennent du texte de la candidate (2 500 € nets, base avec gardes et astreintes, internes seuls) ; le solde prend la plus coûteuse (3 000 € nets, base hors gardes et astreintes, internes et docteurs juniors).
+- **Coût public** : hausse brute majorée de 44 % de cotisations patronales (taux de la Cour, annexe n° 8).
+
+Places d'accueil (A-2026-12-14-16, niveau 1, même méthode que pour Nicolas Dupont-Aignan) : repère de l'Institut Montaigne (2022) pour 500 000 places, ramené à 200 000 places toutes ouvertes en 2032 ; bas de l'investissement au solde, haut en autre hypothèse.
+
+Les deux calculs sont faits deux fois, par deux agents qui ne se voient pas, sur cette spécification.
