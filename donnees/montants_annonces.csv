@@ -61,12 +61,15 @@ a.retailleau.r-cee,retailleau.r-cee,4,4,4,,0.0,non,,,,,,« se finance elle-même
 a.retailleau.r-rf,retailleau.r-rf,0.0,0.0,0.0,,-0.0,non,,,,,,
 a.retailleau.r-hors,retailleau.r-hors,4.56,4.56,4.56,,-4.56,non,,,,,,
 a.lisnard.a6,lisnard.a6,8.0,8.0,8.0,,8.0,non,,,,,,
-a.lisnard.a1,lisnard.a1,192,192,192,,192,non,,,,,,
+a.lisnard.a1,lisnard.a1,192,192,192,,192,non,,,,,a.lisnard.a1.2,
+a.lisnard.a1.2,lisnard.a1,162,162,162,,162,non,,,,2026-12-13,,"200 Md€ moins les 8 Md€ des prestations sous condition de résidence et les 30 Md€ des agents publics en moins, que le candidat chiffre depuis le 13/12/2026"
 a.lisnard.a7,lisnard.a7,0.7,0.7,0.7,,0.0,non,,,,,,économie « réaffectée intégralement » selon le candidat
 a.lisnard.a3,lisnard.a3,120,120,120,,-120,non,,,,,,
 a.lisnard.a4,lisnard.a4,40,40,40,,-40,non,,,,,,
 a.lisnard.a5,lisnard.a5,40,40,40,,0.0,non,,,,,,"40 Md€ « au désendettement ou à la modernisation de l'État » : le candidat ne dit pas lesquels ; compté zéro dans l'annonce, la lecture en dépense étant celle du solde vérifié"
 a.lisnard.l-capi,lisnard.l-capi,30.2,30.2,30.2,,-30.2,non,,,,,,
+a.lisnard.l-fonct,lisnard.l-fonct,30.0,30.0,30.0,,30.0,non,fin du quinquennat,S518,1 h 18 min 31,2026-12-13,,
+a.lisnard.l-accise,lisnard.l-accise,5.0,5.0,5.0,"2,5 Md€ pour les entreprises et « quasiment autant » pour les ménages",-5.0,non,,S518,1 h 00 min 30,2026-12-13,,
 a.villepin.v-niches,villepin.v-niches,,,,"paliers de l'ordre de 35 Md€ par an, par tiers",58.33,non,,,,,,"paliers de 35 Md€ par an sur cinq ans, un tiers au déficit : lecture de l'auteur de ses paramètres, la même que dans le solde vérifié"
 a.villepin.v-decarb,villepin.v-decarb,4.5,4.5,4.5,,-22.5,non,,,,,,"4,5 Md€ de plus chaque année : niveau de la cinquième année, la même lecture que dans le solde vérifié"
 a.villepin.v-violences,villepin.v-violences,3.0,3.0,3.0,,-3.0,non,,,,,,

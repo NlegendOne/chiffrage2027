@@ -74,11 +74,12 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 - `r.csg_capital.1` (+3 points) : tondelier.t-csgcap
 - `r.csg_capital.2` (1,4 point sur l'épargne financière (contribution financière pour l'autonomie, LFSS 2026)) : le-pen.rn24-31
 
-## csg_salaires_baisse : 3 repères
+## csg_salaires_baisse : 4 repères
 
 - `r.csg_salaires_baisse.1` (suppression pour les actifs) : zemmour.z-csg
 - `r.csg_salaires_baisse.2` (jusqu'à 4 000 € nets) : glucksmann.g-csg
 - `r.csg_salaires_baisse.3` (jusqu'à 3 000 € bruts) : attal.a-brut
+- `r.csg_salaires_baisse.4` (trois points de CSG sur les revenus d'activité (de 9,2 % à 6,2 %)) : lisnard.l-csg3
 
 ## cvae_retablie : lignes sans repère alors que la mesure type en a un
 

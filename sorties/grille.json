@@ -5951,10 +5951,10 @@
   },
   "lisnard": {
    "liste_a_part": false,
-   "solde_2032": -245.62,
-   "solde_2032_points": -8.13,
-   "solde_avec_fragiles": -242.92,
-   "solde_avec_fragiles_points": -8.04,
+   "solde_2032": -247.63,
+   "solde_2032_points": -8.2,
+   "solde_avec_fragiles": -244.93,
+   "solde_avec_fragiles_points": -8.11,
    "ca_tient": "D",
    "ca_tient_avec_fragiles": "D",
    "composantes": [
@@ -5979,17 +5979,17 @@
     {
      "id": "A1",
      "mesure_id": "lisnard.a1",
-     "libelle": "200 Md€ d'économies « documentées », non ventilées (hors prestations sociales des étrangers, comptées à part)",
+     "libelle": "200 Md€ d'économies « documentées », non ventilées (hors prestations sociales des étrangers et agents publics en moins, comptés à part)",
      "nature": "économie",
-     "montant_candidat": 192,
+     "montant_candidat": 162,
      "categorie": "non rattaché",
-     "traitement": "total annoncé non détaillé (192 sur 200) : non crédité ; crédité au bout favorable ; depuis le 06/12/2026, 23,88 de ces économies sont chiffrés par l'auteur (ligne des agents publics en moins) et retirés du montant crédité au bout favorable (168,12)",
+     "traitement": "total annoncé non détaillé (162 sur 200) : non crédité ; crédité dans l'autre hypothèse ; depuis le 14/12/2026, les 30 Md€ des agents publics en moins, chiffrés par le candidat à Lyon, ont leur ligne et sortent du total non détaillé (A-2026-12-14-51)",
      "retenu": 0,
-     "favorable": 168.12,
+     "favorable": 162,
      "defavorable": 0,
      "milieu": 0,
      "fragile": false,
-     "annonce_2032": 192,
+     "annonce_2032": 162,
      "mesure_type": null,
      "repere": null
     },
@@ -6234,19 +6234,20 @@
     {
      "id": "L-fonct",
      "mesure_id": "lisnard.l-fonct",
-     "libelle": "400 000 à 450 000 agents publics en moins sur le quinquennat",
-     "nature": "économie",
-     "montant_candidat": null,
-     "categorie": "chiffrage de l'auteur",
-     "traitement": "« à peu près quatre cent mille, quatre cent cinquante mille » agents publics en moins sur le quinquennat (page de son mouvement mise à jour le 27/11/2026, d'après Le Grand Oral de BFMTV et du Figaro du 22/11/2026) ; 400 000 x 59 700 € par poste (méthode, § 2, règle 9) = 23,88, borne basse de sa fourchette, son imprécision ne le protégeant pas ; autre bout : 450 000 x 59 700 € = 26,87 ; même calcul que la ligne des 400 000 départs non remplacés de Bruno Retailleau (calcul de l'auteur) ; ces postes font partie de ses 200 Md€ d'économies, dont le montant crédité au bout favorable est réduit d'autant ; R76 (06/12/2026)",
-     "retenu": 23.88,
+     "libelle": "450 000 agents publics en moins à la fin du quinquennat",
+     "nature": "économie ou recette",
+     "montant_candidat": 30.0,
+     "categorie": "confrontée",
+     "traitement": "A-2026-12-14-51, niveau 2, contre-avis concordant : annonce modifiée (450 000 postes, 30 Md€ par an) ; confrontée : 450 000 x 59 700 € = 26,87 ; le candidat compte 30,0",
+     "retenu": 26.865,
      "favorable": 26.865,
-     "defavorable": 23.88,
-     "milieu": 23.88,
+     "defavorable": 26.865,
+     "milieu": 26.865,
      "fragile": false,
-     "annonce_2032": 0.0,
+     "annonce_2032": 30.0,
      "mesure_type": "postes_publics",
-     "repere": "r.postes_publics"
+     "repere": "r.postes_publics",
+     "ecart_max_applique": 26.865
     },
     {
      "id": "L-capi",
@@ -6281,10 +6282,28 @@
      "annonce_2032": 0.0,
      "mesure_type": "quotient_familial_deplafonnement",
      "repere": "r.quotient_familial_deplafonnement"
+    },
+    {
+     "id": "L-accise",
+     "mesure_id": "lisnard.l-accise",
+     "libelle": "Suppression de la part de l'État dans l'accise sur l'électricité",
+     "nature": "coût",
+     "montant_candidat": 5.0,
+     "categorie": "confrontée",
+     "traitement": "A-2026-12-14-50, niveau 2, contre-avis concordant : coût du candidat lu à 5,0 (2,5 et « quasiment autant »), confronté à la part de l'État nette prévue en 2027 (5,1) ; écart inférieur à 3 %, nul ; en plus des enveloppes",
+     "retenu": -5.0,
+     "favorable": -5.0,
+     "defavorable": -5.0,
+     "milieu": -5.0,
+     "fragile": false,
+     "annonce_2032": -5.0,
+     "mesure_type": "accise_electricite_part_etat",
+     "repere": "r.accise_electricite_part_etat",
+     "ecart_max_applique": -5.0
     }
    ],
    "il_dit_vrai": {
-    "lignes_confrontees": 3,
+    "lignes_confrontees": 5,
     "lignes": [
      {
       "id": "A6",
@@ -6303,89 +6322,110 @@
       "montant": 0.7,
       "ecart_min": 0.0,
       "ecart_max": 0.0
+     },
+     {
+      "id": "L-fonct",
+      "montant": 30.0,
+      "ecart_min": 3.135,
+      "ecart_max": 3.135
+     },
+     {
+      "id": "L-accise",
+      "montant": 5.0,
+      "ecart_min": 0,
+      "ecart_max": 0
      }
     ],
-    "montant_confronte": 20.2,
-    "ecarts_min": 5.3,
-    "ecarts_milieu": 5.85,
-    "ecarts_max": 6.4,
-    "taux": 0.26238,
-    "lettre": "C",
-    "taux_milieu": 0.2896,
-    "lettre_milieu": "C",
-    "taux_max": 0.31683,
-    "lettre_max": "C",
+    "montant_confronte": 55.2,
+    "ecarts_min": 8.435,
+    "ecarts_milieu": 8.985,
+    "ecarts_max": 9.535,
+    "taux": 0.15281,
+    "lettre": "B",
+    "taux_milieu": 0.16277,
+    "lettre_milieu": "B",
+    "taux_max": 0.17274,
+    "lettre_max": "B",
     "mention": null
    },
    "variantes": [
     {
      "variante": "floues créditées au montant du candidat",
-     "solde": -245.62,
+     "solde": -247.63,
      "lettre": "D",
-     "solde_avec_fragiles": -242.92,
+     "solde_avec_fragiles": -244.93,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "totaux non détaillés crédités",
-     "solde": -77.5,
+     "solde": -85.63,
      "lettre": "D",
-     "solde_avec_fragiles": -74.8,
+     "solde_avec_fragiles": -82.93,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
-     "solde": -245.62,
+     "solde": -247.63,
      "lettre": "D",
-     "solde_avec_fragiles": -242.92,
+     "solde_avec_fragiles": -244.93,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "floues et totaux non détaillés crédités",
-     "solde": -77.5,
+     "solde": -85.63,
      "lettre": "D",
-     "solde_avec_fragiles": -74.8,
+     "solde_avec_fragiles": -82.93,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "écarts confrontés au milieu",
-     "solde": -245.62,
+     "solde": -247.63,
      "lettre": "D",
-     "solde_avec_fragiles": -243.47,
+     "solde_avec_fragiles": -245.48,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "écarts confrontés au maximum",
-     "solde": -245.62,
+     "solde": -247.63,
      "lettre": "D",
-     "solde_avec_fragiles": -244.02,
+     "solde_avec_fragiles": -246.03,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "chiffrages de l'auteur à l'autre bout",
-     "solde": -246.92,
+     "solde": -248.93,
      "lettre": "D",
-     "solde_avec_fragiles": -244.22,
+     "solde_avec_fragiles": -246.23,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "40 Md€ affectés à la dette (FAQ)",
-     "solde": -212.29,
+     "solde": -214.3,
      "lettre": "D",
-     "solde_avec_fragiles": -209.59,
+     "solde_avec_fragiles": -211.6,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "Baisse de trois points de CSG comptée en plus des 120 Md€ de baisse des cotisations (34,92 Md€)",
+     "solde": -282.55,
+     "lettre": "D",
+     "solde_avec_fragiles": -279.85,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
@@ -6400,15 +6440,15 @@
     "Nouveaux réacteurs nucléaires (EPR2) : six EPR (site du candidat, page écologie). Hors du solde, pour tous les programmes : le financement prévu est un prêt de l'État à EDF, qui pèse sur la dette et non sur le déficit que mesure la grille ; le coût pour l'État de la bonification de ce prêt, qui toucherait le déficit, n'est chiffré par aucune source lue (non trouvé) ; le contrat de prix garanti ne joue qu'après la mise en service, visée en 2038 pour le premier réacteur (EDF, 18 décembre 2025). La Commission européenne examine ces aides depuis le 31 mars 2026. Non vérifié : le traitement, en comptabilité nationale, d'un prêt public dont le remboursement serait jugé incertain."
    ],
    "solde_annonce": {
-    "solde_md": 9.8,
-    "annonces_chiffrees": 6,
+    "solde_md": 4.8,
+    "annonces_chiffrees": 8,
     "mention": null,
-    "ecart_md": 255.42,
+    "ecart_md": 252.43,
     "postes": {
-     "économies et recettes non détaillées ou non créditées": 192.0,
+     "économies et recettes non détaillées ou non créditées": 162.0,
      "mesures juridiquement fragiles": 8.0,
-     "chiffres corrigés par un repère": 0.0,
-     "mesures que le candidat ne chiffre pas": 15.42,
+     "chiffres corrigés par un repère": 3.14,
+     "mesures que le candidat ne chiffre pas": 39.3,
      "autres lectures de l'auteur": 40.0
     },
     "dont_credite_au_seul_chiffre_du_candidat": 0

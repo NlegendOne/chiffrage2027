@@ -6565,10 +6565,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -245.62,
-          "solde_2032_points": -8.13,
-          "solde_avec_fragiles_md": -242.92,
-          "solde_avec_fragiles_points": -8.04,
+          "solde_2032_md": -247.63,
+          "solde_2032_points": -8.2,
+          "solde_avec_fragiles_md": -244.93,
+          "solde_avec_fragiles_points": -8.11,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -6578,23 +6578,27 @@
           ],
           "variantes_qui_changent_la_lettre": [],
           "annonce": {
-            "solde_md": 9.8,
-            "solde_points": 0.32,
-            "annonces_chiffrees": 6,
+            "solde_md": 4.8,
+            "solde_points": 0.16,
+            "annonces_chiffrees": 8,
             "mention": null,
-            "ecart_md": 255.42,
+            "ecart_md": 252.43,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
-                "montant_md": 192.0
+                "montant_md": 162.0
               },
               {
                 "poste": "mesures juridiquement fragiles",
                 "montant_md": 8.0
               },
               {
+                "poste": "chiffres corrigés par un repère",
+                "montant_md": 3.14
+              },
+              {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 15.42
+                "montant_md": 39.3
               },
               {
                 "poste": "autres lectures de l'auteur",
@@ -6605,18 +6609,18 @@
             "annonce_globale": null,
             "bilan_candidat": null
           },
-          "solde_strict_md": -245.62,
+          "solde_strict_md": -247.63,
           "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
-          "lettre": "C",
+          "lettre": "B",
           "rien_a_verifier": false,
-          "lignes_confrontees": 3,
+          "lignes_confrontees": 5,
           "mention": null,
-          "montant_confronte_md": 20.2,
-          "ecarts_md": 5.3,
-          "taux": 0.26238,
-          "calcul": "5,3 ÷ 20,2 = 26,2 %"
+          "montant_confronte_md": 55.2,
+          "ecarts_md": 8.435,
+          "taux": 0.15281,
+          "calcul": "8,435 ÷ 55,2 = 15,3 %"
         },
         "transparence": {
           "oui": 3,
@@ -6675,7 +6679,8 @@
           "S388",
           "S389",
           "S390",
-          "S506"
+          "S506",
+          "S518"
         ]
       },
       "lignes_verifiees": [
@@ -6732,6 +6737,42 @@
           "ecart_max_md": 0.0,
           "repere_min_md": 0.7,
           "repere_max_md": 1.1
+        },
+        {
+          "id": "L-fonct",
+          "mesure": "450 000 agents publics en moins à la fin du quinquennat",
+          "nature": "économie ou recette",
+          "chiffre_candidat_md": 30.0,
+          "categorie": "surestimé",
+          "verdict": "surestimé",
+          "repere": "59 700 € par poste (calcul de l'auteur, méthode, § 2 : rémunération des salariés des administrations publiques en 2025, cotisations employeur comprises, divisée par leur emploi en équivalent temps plein, Insee, comptes nationaux ; même coût par poste pour tous les candidats) ; 450 000 postes = 26,87",
+          "origine_comparaison": "calcul de l'auteur à partir de données officielles (Insee)",
+          "annee_comparaison": "2025",
+          "traitement_solde_2032": "Le candidat annonce un objectif de 450 000 postes d'agents publics en moins « à la fin du quinquennat », pour « une économie de 30 milliards d'euros par an » (discours de Lyon du 13/12/2026, lu par sa transcription, qui écrit « 4500 postes » par erreur). Repère : 450 000 x 59 700 € par poste (méthode, § 2) = 26,87 Md€, le même coût par poste que pour tous les candidats. Nous comptons 26,87 Md€, le repère : le montant annoncé le dépasse de 3,13 Md€. Même traitement que la ligne des 400 000 départs non remplacés de Bruno Retailleau. Ces postes font partie de ses 200 Md€ d'économies, dont la part non détaillée est réduite d'autant. Historique : jusqu'au 14/12/2026, la ligne portait « 400 000 à 450 000 » agents en moins, sans montant du candidat (page de son mouvement du 27/11/2026), et l'auteur comptait 400 000 x 59 700 € = 23,88 Md€.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": true,
+          "ecart_min_md": 3.135,
+          "ecart_max_md": 3.135,
+          "repere_min_md": 26.865,
+          "repere_max_md": 26.865
+        },
+        {
+          "id": "L-accise",
+          "mesure": "Suppression de la part de l'État dans l'accise sur l'électricité",
+          "nature": "coût",
+          "chiffre_candidat_md": 5.0,
+          "categorie": "cohérent",
+          "verdict": "cohérent",
+          "repere": "Part de l'État dans l'accise sur l'électricité, nette des transferts et des remboursements : 5,1 Md€ prévus en 2027, après 5,4 Md€ en 2025 et 4,4 Md€ prévus en 2026 (« Voies et moyens » du PLF 2027, tome I, p. 37 et 38).",
+          "origine_comparaison": "donnée officielle (annexe « Voies et moyens » du PLF 2027)",
+          "annee_comparaison": "2027",
+          "traitement_solde_2032": "Le candidat annonce la suppression de « la part de l'État dans l'accise sur l'électricité » : « C'est 2 milliards 5 qui seront rendus aux entreprises et ce sera quasiment autant qui sera rendu aux Français avec 300 € d'économie annuelle moyenne » (discours de Lyon du 13/12/2026). Nous lisons un coût de 5 Md€ : son « quasiment autant » ne le protège pas. Repère : la part de l'État dans l'accise sur l'électricité, nette des transferts et des remboursements, est prévue à 5,1 Md€ en 2027 (5,4 Md€ en 2025, 4,4 Md€ prévus en 2026 ; « Voies et moyens » du PLF 2027, tome I, p. 37 et 38). L'écart, 0,1 Md€, est inférieur à 3 % : il est tenu pour nul. Nous comptons 5 Md€, le coût du candidat, en plus de ses baisses de cotisations et d'impôts de production : le discours ne dit pas que la mesure y est comprise. Pas d'autre hypothèse. Historique : mesure annoncée le 13/12/2026, entrée le 14/12/2026.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": true,
+          "ecart_min_md": 0,
+          "ecart_max_md": 0,
+          "repere_min_md": 5.1,
+          "repere_max_md": 5.1
         }
       ]
     },
@@ -14199,6 +14240,20 @@
       "auteur": "Natacha Polony, site de campagne",
       "date": "2026-12-12",
       "url": "https://www.npolony.fr/discours/premier-meeting"
+    },
+    {
+      "id": "S518",
+      "titre": "Discours du meeting de Lyon (Eurexpo, Chassieu), 13 décembre 2026 : vidéo intégrale, lue par sa transcription automatique (CSG des actifs de 9,2 % à 6,2 % ; part de l'État dans l'accise sur l'électricité ; 450 000 postes en moins, 30 Md€ par an ; 80 Md€ d'économies dès 2028)",
+      "auteur": "David Lisnard, meeting de Lyon",
+      "date": "2026-12-13",
+      "url": "https://www.youtube.com/watch?v=Bz6UB4q_vZk"
+    },
+    {
+      "id": "S519",
+      "titre": "« Voir ou revoir le discours de David Lisnard à la Mutualité » : page du 22 janvier 2026 qui renvoie à la vidéo du meeting du 20 janvier 2026",
+      "auteur": "Nouvelle Énergie, site de David Lisnard",
+      "date": "2026-01-22",
+      "url": "https://www.unenouvelleenergie.fr/voir-ou-revoir-le-discours-de-david-lisnard-a-la-mutualite/"
     }
   ]
 }
