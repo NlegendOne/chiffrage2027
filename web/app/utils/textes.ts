@@ -63,13 +63,12 @@ export const T_BUDGET = poser({
 export const T_MENAGES = poser({
   titre: 'Et pour moi ? Ce que les programmes changeraient pour votre foyer',
   lede: 'Le simulateur applique les mesures chiffrables de chaque programme aux barèmes 2026.',
-  factureEchelle: 'sur sa propre échelle, qui ne se lit pas sur l\'axe du gain (la plus longue correspond au plus fort déficit)',
   retire: 'absent du simulateur, sa fiche reste dans le rapport.',
   tri: { trier: 'Trier par gain, à ma demande', revenir: 'Revenir à l\'ordre tiré au hasard', parGain: 'par gain, sur le milieu de chaque fourchette, à votre demande', hasard: 'tiré au hasard à chaque visite' },
   conventions: ['Barèmes 2026', 'Calcul statique', 'En année pleine', 'Sans effet sur l\'emploi ni sur les prix'],
   deuxChiffres: {
     gain: 'Votre gain ou votre perte : ce que ses mesures chiffrables changent pour votre foyer.',
-    facture: 'Son déficit supplémentaire : le déficit qu\'il ajoute en 2032 après vérification, divisé entre tous les ménages.',
+    facture: 'Son effet sur le déficit : ce qu\'il ajoute au déficit, ou lui retire, en 2032 après vérification, divisé entre tous les ménages.',
     garde: 'C\'est une moyenne nationale, pas votre part : on ne sait pas qui le paiera (impôts, économies ou dette). Les deux chiffres ne se soustraient pas l\'un de l\'autre.'
   },
   incomplet: 'contiennent au moins une mesure chiffrable pour un ménage ; les autres mesures annoncées apparaissent en pastilles « Annoncé, non chiffrable ». Plusieurs montants dépendent d\'une lecture du texte : ils sont affichés en fourchette.',
@@ -82,6 +81,13 @@ export const T_MENAGES = poser({
   sansEffet: 'mesures annoncées mais non chiffrables, ou sans effet sur ce foyer.',
   montants: 'Variation par an, signe écrit : « + » pour un gain, « - » pour une perte.',
   factureLegende: 'C\'est une moyenne nationale, pas la part de votre foyer : ce chiffre ne dit pas qui paiera ce déficit (impôts, économies ou dette), et il ne se retranche pas de votre gain.',
+  budgetLegende: 'Sous le gain, en texte : ce que le programme ajoute au déficit, ou lui retire, ramené à un ménage',
+  pourquoi: {
+    titre: 'Pourquoi les deux chiffres se ressemblent souvent ?',
+    texte: 'Quand un programme baisse des impôts ou augmente des prestations sans les financer entièrement, l\'argent que reçoivent les ménages est une partie de ce qu\'il ajoute au déficit. Ramenés à un ménage, les deux chiffres sont alors du même ordre. Mais ils ne mesurent pas la même chose : votre gain est calculé pour votre foyer, sur les barèmes de 2026 ; l\'effet sur le déficit est une moyenne nationale, en 2032. Un déficit se paiera plus tard, par des impôts, des économies ou de la dette, et personne ne sait aujourd\'hui qui le paiera. C\'est pourquoi on ne retranche pas l\'un de l\'autre.'
+  },
+  profilsTransmission: 'Transmission d\'un patrimoine : somme versée une fois, au décès, calculée à part.',
+  transmissionUneFois: 'Montant versé une fois, pas chaque année.',
   transmissionLede: 'Bloc séparé : droits de succession pour un patrimoine transmis par un parent à ses enfants, hors assurance-vie, et effet des mesures publiées.',
   transmissionBase: '(abattement de 100 000 € par enfant, barème en ligne directe).',
   transmissionNote: 'Autres candidats : aucune mesure chiffrable sur les successions et donations.',

@@ -184,7 +184,8 @@ const ancienMenages = executerPourMoi(pageMenages, '')
 // Candidats retirés : absents du simulateur, nommés sous l'en-tête de la page.
 const retires = M.candidats.filter(c => c.statut === 'retire').map(c => c.nom)
 pareil('simulateur, candidats retirés', retires.length ? retires.join(', ') + ' : ' + STATUT_MENAGES.retire.toLowerCase() + ' ; ' + T_MENAGES.retire : '', ancienMenages.apres('.def-fac') || '', 'note des candidats retirés')
-for (const ct of M.cas_types) {
+// Le profil de transmission (C6) n'est plus un profil type : il se lit dans le bloc « Transmission », contrôlé plus bas.
+for (const ct of M.cas_types.filter(x => x.id !== 'C6')) {
   const html = ancienMenages.profil(ct.id)
   const p = sim.profil(ct.id, ordre)
   const arts = articles(html)
@@ -196,10 +197,7 @@ for (const ct of M.cas_types) {
     const bornes = montant(l.min, l.max)
     pareil('profils, montants', (bornes.length > 1 ? [l.min, l.max] : [l.min]).map(Math.round).join(' '), valeurs(art, 'data-sg').join(' '), ct.id + ' ' + l.id)
     for (const t of [l.nom + ' ' + NIVEAUX[l.niveau], bornes.join(' à ') + ' €', l.factureCourte.avant + (l.factureCourte.montant || '') + (l.factureCourte.apres || ''), l.mention || '', l.confiance, l.hypotheses]) contient('profils, textes', art, t, ct.id + ' ' + l.id)
-    verifier('profils, barre de la facture', (l.pisteFacture.length > 0) === art.includes('cr-ftrack'), ct.id + ' ' + l.id)
-    // Largeurs de la barre de la facture, sur sa propre échelle : celles de la page d'origine, au centième de point près.
-    const fac = [...(art.split('cr-ftrack')[1] || '').split('</span></span>')[0].matchAll(/left:([\d.]+)%?;\s*width:([\d.]+)%/g)].map(m => m[1] + '|' + m[2]).join(' ')
-    pareil('profils, barre de la facture', l.pisteFacture.map((b, i) => (i ? b.gauche.toFixed(2) : '0') + '|' + b.largeur.toFixed(2)).join(' '), fac, ct.id + ' ' + l.id + ', largeurs')
+    verifier('profils, plus de barre du déficit', !art.includes('cr-ftrack'), ct.id + ' ' + l.id)
   })
 }
 

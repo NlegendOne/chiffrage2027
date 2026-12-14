@@ -361,7 +361,7 @@ body{margin:0}
   <h1>Et pour moi ? Ce que les programmes changeraient pour votre foyer</h1>
   <p class="lede">Le simulateur applique les mesures chiffrables de chaque programme aux barèmes 2026.</p>
   <ul class="mentions" aria-label="Conventions du calcul"><li>Barèmes 2026</li><li>Calcul statique</li><li>En année pleine</li><li>Sans effet sur l'emploi ni sur les prix</li></ul>
-  <p class="def-fac"><strong>Deux chiffres par programme.</strong> Votre gain ou votre perte : ce que ses mesures chiffrables changent pour votre foyer. Son déficit supplémentaire : le déficit qu'il ajoute en 2032 après vérification, divisé entre tous les ménages. C'est une moyenne nationale, pas votre part : on ne sait pas qui le paiera (impôts, économies ou dette). Les deux chiffres ne se soustraient pas l'un de l'autre.</p>
+  <p class="def-fac"><strong>Deux chiffres par programme.</strong> Votre gain ou votre perte : ce que ses mesures chiffrables changent pour votre foyer. Son effet sur le déficit : ce qu'il ajoute au déficit, ou lui retire, en 2032 après vérification, divisé entre tous les ménages. C'est une moyenne nationale, pas votre part : on ne sait pas qui le paiera (impôts, économies ou dette). Les deux chiffres ne se soustraient pas l'un de l'autre.</p>
   <details class="notice" id="incomplet"><summary><span><strong>Données incomplètes</strong> : ce qui est chiffré, ce qui ne l'est pas</span></summary><p id="incompletTxt"></p></details>
 </header></div>
 <main class="wrap" id="main" tabindex="-1">
@@ -375,6 +375,7 @@ body{margin:0}
   <section class="panel" id="profils" aria-labelledby="h-syn">
     <h2 id="h-syn">Six profils types</h2>
     <div class="chips" id="synTabs" role="group" aria-label="Choisissez un profil type"></div>
+    <p class="small muted">Transmission d'un patrimoine : somme versée une fois, au décès, calculée à part. <a href="#transmission">Ouvrir le calcul de transmission</a></p>
     <div class="card" id="synBox"></div>
     <p class="bloc-pied"><span class="bloc-src">Sources : programmes des candidats et barèmes 2026 (liste en bas de page), état au <span class="js-etat"></span>. Montants : calcul de l'auteur.</span><span class="bloc-sig">Nicolas Langlois d'Estaintot</span></p>
   </section>
@@ -395,7 +396,7 @@ body{margin:0}
   <aside class="card lire" id="lire" aria-labelledby="h-lire"><h3 id="h-lire">Comment lire ces résultats</h3><div id="lireBody" class="lire-body"></div></aside>
   <section class="panel" id="transmission" aria-labelledby="h-trans">
     <h2 id="h-trans">Transmission d'un patrimoine</h2>
-    <p class="lede">Bloc séparé : droits de succession pour un patrimoine transmis par un parent à ses enfants, hors assurance-vie, et effet des mesures publiées.</p>
+    <p class="lede">Bloc séparé : droits de succession pour un patrimoine transmis par un parent à ses enfants, hors assurance-vie, et effet des mesures publiées. <strong>Montant versé une fois, pas chaque année.</strong></p>
     <div class="twocol"><form class="form card" id="formT" onsubmit="return false" aria-label="Réglages de la transmission"></form><div class="res" id="resT"></div></div>
     <p class="bloc-pied"><span class="bloc-src">Sources : programmes des candidats et barème 2026 des droits de succession (liste en bas de page), état au <span class="js-etat"></span>. Montants : calcul de l'auteur.</span><span class="bloc-sig">Nicolas Langlois d'Estaintot</span></p>
   </section>
@@ -869,7 +870,7 @@ $("entree").addEventListener("click", e => { const b = e.target.closest("[data-m
 /* ---------- cas-types ---------- */
 const SHORT = {C1: "Seul au SMIC", C2: "Couple, 2 enfants", C3: "Cadre, 80 000 € brut", C4: "Retraité, 1 600 €", C5: "Indépendant, 75 000 €", C6: "Patrimoine de 2 M€"};
 const NIV = {"paramètres publiés": "P", "hypothèse de lecture": "L", "illustration": "I"};
-$("cases").innerHTML = D.cas_types.map(c => '<button type="button" class="chip" data-cas="' + c.id + '" aria-pressed="false" title="' + esc(c.libelle) + '">' + insec(SHORT[c.id] || c.libelle) + '</button>').join("");
+$("cases").innerHTML = D.cas_types.filter(c => c.id !== "C6").map(c => '<button type="button" class="chip" data-cas="' + c.id + '" aria-pressed="false" title="' + esc(c.libelle) + '">' + insec(SHORT[c.id] || c.libelle) + '</button>').join("");
 function ordre(){ return window.__ordre || (window.__ordre = shuffle(D.candidats.filter(c => !c.grille || c.grille.liste_a_part !== null).map(c => c.id))); }
 function domainOf(vals){ let lo = 0, hi = 0; vals.forEach(v => { lo = Math.min(lo, v); hi = Math.max(hi, v); }); if (hi - lo < 1) hi = lo + 1; return [lo, hi]; }
 function valTxt(mn, mx, a){
@@ -888,13 +889,14 @@ function track(mn, mx, dom){
 function axisTxt(dom){ return '<div class="cr-grid axisrow" aria-hidden="true"><span class="cr-axis"><span>' + (dom[0] < 0 ? eur10(dom[0]) + " €" : "0 €") + '</span><span>' + eur10(dom[1]) + ' €</span></span></div>'; }
 function plage(lo, hi){ const a = d10(lo) * 10, b = d10(hi) * 10; return a === b ? grp(a) : (a === 0 ? "0" : grp(a)) + " à " + grp(b); }
 function solde(c){ const g = c.grille; return g && g.liste_a_part === false ? [g.ca_tient.solde_avec_fragiles_md, g.ca_tient.solde_2032_md] : null; }
+function effetDeficit(c){ const sv = solde(c); if (!sv) return null; const n = D.meta.nombre_menages.valeur, mn = Math.min(sv[0], sv[1]) * 1e9 / n, mx = Math.max(sv[0], sv[1]) * 1e9 / n; if (mx <= 0) return {sens: "creuse", a: -mx, b: -mn}; if (mn >= 0) return {sens: "reduit", a: mn, b: mx}; return {sens: "entre", a: -mn, b: mx}; }
 function facCourt(c){
-  const sv = solde(c), n = D.meta.nombre_menages.valeur;
-  if (!sv) return "Déficit supplémentaire : signe du solde non établi (liste à part)";
-  const mn = Math.min(sv[0], sv[1]), mx = Math.max(sv[0], sv[1]);
-  if (mn >= 0) return "Déficit supplémentaire : aucun, le programme réduit le déficit en 2032, après vérification";
-  const lo = Math.max(0, -mx) * 1e9 / n, hi = -mn * 1e9 / n;
-  return "Déficit supplémentaire de " + plage(lo, hi) + " € par ménage et par an en 2032, en moyenne";
+  const f = effetDeficit(c);
+  if (!f) return "Déficit supplémentaire : signe du solde non établi (liste à part)";
+  const u = " par ménage et par an en 2032, en moyenne";
+  if (f.sens === "creuse") return "Déficit supplémentaire de " + plage(f.a, f.b) + " €" + u;
+  if (f.sens === "reduit") return "Déficit réduit de " + plage(f.a, f.b) + " €" + u;
+  return "Déficit entre " + plage(f.a, f.a) + " € en plus et " + plage(f.b, f.b) + " € en moins" + u;
 }
 function facVals(c){ const sv = solde(c); if (!sv) return null; const mn = Math.min(sv[0], sv[1]), mx = Math.max(sv[0], sv[1]); if (mn >= 0) return null; const n = D.meta.nombre_menages.valeur; return [Math.max(0, -mx) * 1e9 / n, -mn * 1e9 / n]; }
 function fmax(){ return window.__fmax || (window.__fmax = Math.max(1, ...D.candidats.map(c => { const f = facVals(c); return f ? f[1] : 0; }))); }
@@ -902,7 +904,7 @@ function ftrack(c, dom){ const f = facVals(c); if (!f) return ''; const W = v =>
 const OPEN = new Set();
 function rowHtml(id, mn, mx, L, dom, attr, detail){
   const c = CM[id];
-  const inner = '<span class="cr-nm">' + esc(c.nom) + ' <span class="lvl ' + L + '">' + LVL[L] + '</span></span><span class="cr-val gain' + (mx < -5 ? " neg" : mn > 5 ? " pos" : "") + '">' + valTxt(mn, mx, attr) + '</span>' + track(mn, mx, dom) + ftrack(c, dom) + '<span class="cr-fac">' + esc(facCourt(c)).replace(/( de )(.+? €)/, "$1<b>$2</b>") + '</span>' + (c.mention_programme ? '<span class="cr-note">' + esc(c.mention_programme) + '</span>' : '');
+  const inner = '<span class="cr-nm">' + esc(c.nom) + ' <span class="lvl ' + L + '">' + LVL[L] + '</span></span><span class="cr-val gain' + (mx < -5 ? " neg" : mn > 5 ? " pos" : "") + '">' + valTxt(mn, mx, attr) + '</span>' + track(mn, mx, dom) + '<span class="cr-fac">' + esc(facCourt(c)).replace(/( de )(.+? €)/, "$1<b>$2</b>") + '</span>' + (c.mention_programme ? '<span class="cr-note">' + esc(c.mention_programme) + '</span>' : '');
   if (!detail) return '<article class="crow" data-cid="' + id + '"><div class="cr-grid">' + inner + '</div></article>';
   const open = OPEN.has(id);
   return '<article class="crow" data-cid="' + id + '"><button type="button" class="cr-grid" data-row="' + id + '" aria-expanded="' + open + '">' + inner + '<span class="cr-more">' + (open ? "Masquer le détail" : "Voir le détail et le calcul") + '</span></button><div class="cr-detail"' + (open ? "" : " hidden") + '>' + detail + '</div></article>';
@@ -912,7 +914,8 @@ function legendTxt(){
   return '<p><strong>Montants.</strong> Variation par an, signe écrit : « + » pour un gain, « - » pour une perte.</p>' +
     '<p><span class="k-plein" aria-hidden="true"></span>Barre pleine : borne basse ; <span class="k-hach" aria-hidden="true"></span>partie hachurée : écart entre les lectures possibles du texte ; <span class="k-zero" aria-hidden="true"></span>trait vertical : zéro.</p>' +
     '<h4>Niveaux de confiance</h4><dl class="niveaux">' + Object.keys(NIV).filter(k => def[k]).map(k => '<div><dt><span class="lvl ' + NIV[k] + '">' + LVL[NIV[k]] + '</span></dt><dd>' + esc(def[k]) + '</dd></div>').join("") + '</dl>' +
-    '<p><strong>Déficit supplémentaire du programme.</strong> Sous la barre du gain, une barre noire sur sa propre échelle, qui ne se lit pas sur l\'axe du gain (la plus longue correspond au plus fort déficit) : le déficit non financé du programme ramené à un ménage : solde après vérification ÷ ' + fmt(nm.valeur / 1e6, 1) + ' millions de ménages, soit les ' + esc(nm.libelle) + ' ' + srcBtnA(nm.sources, "Source", "Source du nombre de ménages") + '. C\'est une moyenne nationale, pas la part de votre foyer : ce chiffre ne dit pas qui paiera ce déficit (impôts, économies ou dette), et il ne se retranche pas de votre gain.</p>';
+    '<p><strong>Déficit supplémentaire du programme.</strong> Sous le gain, en texte : ce que le programme ajoute au déficit, ou lui retire, ramené à un ménage : solde après vérification ÷ ' + fmt(nm.valeur / 1e6, 1) + ' millions de ménages, soit les ' + esc(nm.libelle) + ' ' + srcBtnA(nm.sources, "Source", "Source du nombre de ménages") + '. C\'est une moyenne nationale, pas la part de votre foyer : ce chiffre ne dit pas qui paiera ce déficit (impôts, économies ou dette), et il ne se retranche pas de votre gain.</p>' +
+    '<p><strong>Pourquoi les deux chiffres se ressemblent souvent ?</strong> Quand un programme baisse des impôts ou augmente des prestations sans les financer entièrement, l\'argent que reçoivent les ménages est une partie de ce qu\'il ajoute au déficit. Ramenés à un ménage, les deux chiffres sont alors du même ordre. Mais ils ne mesurent pas la même chose : votre gain est calculé pour votre foyer, sur les barèmes de 2026 ; l\'effet sur le déficit est une moyenne nationale, en 2032. Un déficit se paiera plus tard, par des impôts, des économies ou de la dette, et personne ne sait aujourd\'hui qui le paiera. C\'est pourquoi on ne retranche pas l\'un de l\'autre.</p>';
 }
 let syn = "C2";
 const SOPEN = new Set();
@@ -925,11 +928,11 @@ function synDetail(e){
 }
 function synRow(id, e, dom){
   const c = CM[id], L = NIV[e.niveau_confiance] || "L", key = syn + ":" + id, open = SOPEN.has(key);
-  const inner = '<span class="cr-nm">' + esc(c.nom) + ' <span class="lvl ' + L + '">' + LVL[L] + '</span></span><span class="cr-val gain">' + valTxt(e.min, e.max, "data-sg") + '</span>' + track(e.min, e.max, dom) + (syn === "C6" ? '' : ftrack(c, dom)) + '<span class="cr-fac">' + esc(facCourt(c)).replace(/( de )(.+? €)/, "$1<b>$2</b>") + '</span>' + (c.mention_programme ? '<span class="cr-note">' + esc(c.mention_programme) + '</span>' : '');
+  const inner = '<span class="cr-nm">' + esc(c.nom) + ' <span class="lvl ' + L + '">' + LVL[L] + '</span></span><span class="cr-val gain">' + valTxt(e.min, e.max, "data-sg") + '</span>' + track(e.min, e.max, dom) + '<span class="cr-fac">' + esc(facCourt(c)).replace(/( de )(.+? €)/, "$1<b>$2</b>") + '</span>' + (c.mention_programme ? '<span class="cr-note">' + esc(c.mention_programme) + '</span>' : '');
   return '<article class="crow" data-cid="' + id + '"><button type="button" class="cr-grid" data-srow="' + key + '" aria-expanded="' + open + '">' + inner + '<span class="cr-more">' + (open ? "Masquer les hypothèses" : "Hypothèses et source") + '</span></button><div class="cr-detail"' + (open ? "" : " hidden") + '>' + synDetail(e) + '</div></article>';
 }
 function renderSyn(){
-  $("synTabs").innerHTML = D.cas_types.map(c => '<button type="button" class="chip" data-syn="' + c.id + '" aria-pressed="' + (c.id === syn) + '">' + insec(SHORT[c.id] || c.libelle) + '</button>').join("");
+  $("synTabs").innerHTML = D.cas_types.filter(c => c.id !== "C6").map(c => '<button type="button" class="chip" data-syn="' + c.id + '" aria-pressed="' + (c.id === syn) + '">' + insec(SHORT[c.id] || c.libelle) + '</button>').join("");
   const ct = D.cas_types.find(c => c.id === syn), rows = [], none = [], nuls = [];
   ordre().forEach(id => { const e = (CM[id].impact_cas_types || []).find(x => x.cas_type === syn); if (e && e.min !== null && e.max !== null && (Math.abs(e.min) >= 5 || Math.abs(e.max) >= 5)) rows.push([id, e]); else if (e && e.min !== null && e.max !== null) nuls.push(id); else none.push(id); });
   const dom = domainOf(rows.reduce((a, r) => a.concat([r[1].min, r[1].max]), []));
@@ -1046,14 +1049,15 @@ function gainTxt(mn, mx){
   return 'de <span data-g="' + Math.round(mn) + '">' + eur10(mn) + '</span> à <span data-g="' + Math.round(mx) + '">' + eur10(mx) + '</span> € par an';
 }
 function facture(c){
-  const sv = solde(c), n = D.meta.nombre_menages.valeur;
+  const f = effetDeficit(c), n = D.meta.nombre_menages.valeur;
   const head = '<strong>Déficit supplémentaire du programme, en moyenne par ménage.</strong> ';
-  if (!sv) return '<div class="facture">' + head + 'Signe du solde non établi (liste à part) : déficit par ménage non calculable.</div>';
-  const mn = Math.min(sv[0], sv[1]), mx = Math.max(sv[0], sv[1]);
+  if (!f) return '<div class="facture">' + head + 'Signe du solde non établi (liste à part) : déficit par ménage non calculable.</div>';
   const lien = ' <a href="' + esc(CFG.url_budget) + '#g-' + c.id + '">Voir la grille</a>';
-  if (mn >= 0) return '<div class="facture">' + head + 'En 2032, après vérification (calcul de l\'auteur), le programme réduit le déficit : pas de déficit supplémentaire par ménage.' + lien + '</div>';
-  const lo = Math.max(0, -mx) * 1e9 / n, hi = -mn * 1e9 / n;
-  return '<div class="facture">' + head + 'Déficit supplémentaire du programme en 2032 : ' + plage(lo, hi) + ' € par ménage et par an, en moyenne nationale (solde des mesures en 2032 après vérification, avec et sans les mesures juridiquement fragiles, ÷ ' + fmt(n / 1e6, 1) + ' millions de ménages ' + srcBtnA(D.meta.nombre_menages.sources, "Source", "Source du nombre de ménages") + ' ; calcul de l\'auteur). Ce n\'est pas la part de votre foyer : ce chiffre ne dit pas qui paiera ce déficit (impôts, économies ou dette), et il ne se retranche pas de votre gain.' + lien + '</div>';
+  const calc = ' (solde des mesures en 2032 après vérification, avec et sans les mesures juridiquement fragiles, ÷ ' + fmt(n / 1e6, 1) + ' millions de ménages ' + srcBtnA(D.meta.nombre_menages.sources, "Source", "Source du nombre de ménages") + ' ; calcul de l\'auteur). ';
+  const fin = ' € par ménage et par an, en moyenne nationale';
+  if (f.sens === "creuse") return '<div class="facture">' + head + 'Déficit supplémentaire du programme en 2032 : ' + plage(f.a, f.b) + fin + calc + 'Ce n\'est pas la part de votre foyer : ce chiffre ne dit pas qui paiera ce déficit (impôts, économies ou dette), et il ne se retranche pas de votre gain.' + lien + '</div>';
+  if (f.sens === "reduit") return '<div class="facture">' + head + 'Déficit réduit par le programme en 2032 : ' + plage(f.a, f.b) + fin + calc + 'Ce n\'est pas un gain pour votre foyer : ce chiffre ne dit pas à qui profitera cette réduction, et il ne s\'ajoute pas à votre gain.' + lien + '</div>';
+  return '<div class="facture">' + head + 'Effet du programme sur le déficit en 2032 : entre ' + plage(f.a, f.a) + ' € en plus et ' + plage(f.b, f.b) + ' € en moins, par ménage et par an, en moyenne nationale' + calc + 'Ce n\'est ni la part ni le gain de votre foyer : ce chiffre ne se combine pas avec votre gain.' + lien + '</div>';
 }
 function compute(){
   const x = inp();
@@ -1147,13 +1151,14 @@ function computeT(){
   const row = (id, txt, mn, mx, L, src) => '<article class="card cand" data-cid="' + id + '"><div class="who"><strong>' + esc(CM[id].nom) + '</strong></div><p class="small">' + esc(txt) + ' <span class="lvl ' + L + '">' + LVL[L] + '</span></p><p class="gain ' + (mx > 5 ? "pos" : "") + '">' + (d10(mn) === d10(mx) ? '<span data-tg="' + Math.round(mn) + '">' + eur10(mn).replace(/^\+/, "") + '</span> €' : 'de <span data-tg="' + Math.round(mn) + '">' + eur10(mn).replace(/^\+/, "") + '</span> à <span data-tg="' + Math.round(mx) + '">' + eur10(mx).replace(/^\+/, "") + '</span> €') + ' de droits en moins</p>' + srcBtnA(src, "Sources", "Sources : " + CM[id].nom + ", " + txt) + '</article>';
   let h = '<div class="card small"><strong>Droits de succession aujourd\'hui</strong> : <span data-tb="1">' + grp(Math.round(T.base_droits)) + '</span> € au total pour ' + tr.n + ' enfant' + (tr.n > 1 ? "s" : "") + ' (abattement de 100 000 € par enfant, barème en ligne directe). ' + srcBtnA(["S160"], "Sources", "Sources : droits de succession aujourd'hui") + '</div>';
   const rows = [["zemmour", "Suppression des droits de succession", T.zemmour, T.zemmour, "P", TSRC.zemmour],
+    ["lisnard", "Suppression des droits de succession en ligne directe", T.zemmour, T.zemmour, "P", TSRC.lisnard],
     ["philippe", "Abattement sur les donations doublé pendant trois ans (200 000 € par parent et par enfant), si le parent donne de son vivant", T.philippe, T.philippe, "P", ["S87"]],
     ["retailleau", "Donations de 150 000 € par parent et par enfant de moins de 30 ans sans impôt pendant trois ans : remplace ou s'ajoute aux abattements actuels", T.retailleau_min, T.retailleau_max, "L", ["S100"]]];
   if (T.villepin !== null) rows.push(["villepin", "Successions en ligne directe exonérées jusqu'à 1 M€ par enfant (lecture de l'auteur ; au-delà, barème non publié). Même montant que la suppression totale tant que chaque enfant reçoit 1 M€ ou moins", T.villepin, T.villepin, "L", TSRC.villepin]);
   const O = ordre();
   h += rows.slice().sort((a, b) => O.indexOf(a[0]) - O.indexOf(b[0])).map(r => row(...r)).join("");
   if (T.villepin === null) h += '<p class="small"><strong>' + esc(CM.villepin.nom) + '</strong> : successions en ligne directe exonérées jusqu\'à 1 M€ par enfant ; au-delà, barème non publié, non chiffrable. ' + srcBtnA(TSRC.villepin, "Sources", "Sources : " + CM.villepin.nom) + '</p>';
-  h += '<p class="small muted">Ordre des candidats tiré au hasard, le même pendant toute la visite. David Lisnard supprime lui aussi les droits de succession en ligne directe : même montant que pour Éric Zemmour. Autres candidats : aucune mesure chiffrable sur les successions et donations.</p>';
+  h += '<p class="small muted">Ordre des candidats tiré au hasard, le même pendant toute la visite. Autres candidats : aucune mesure chiffrable sur les successions et donations.</p>';
   $("resT").innerHTML = h;
   annonce("Transmission de " + grp(tr.P) + " € à " + tr.n + " enfant" + (tr.n > 1 ? "s" : "") + " : résultats mis à jour.");
 }

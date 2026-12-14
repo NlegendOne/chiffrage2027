@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Un programme dans les résultats du simulateur : le montant, sa barre, la facture du programme et le détail à déplier.
+// Un programme dans les résultats du simulateur : le montant, sa barre, l'effet du programme sur le déficit (en texte) et le détail à déplier.
 const props = defineProps<{ l: any, attribut: 'data-g' | 'data-sg', plie: string, deplie: string, sansFacture?: boolean }>()
 const ouvert = ref(false)
 const valeurs = computed(() => montant(props.l.min, props.l.max))
@@ -15,6 +15,9 @@ const bruts = computed(() => valeurs.value.length > 1 ? [props.l.min, props.l.ma
       </p>
     </div>
     <PisteMenage class="mt-3" :piste="l.piste" />
+    <p v-if="!sansFacture" class="mt-2.5 text-sm leading-relaxed text-muted">
+      {{ l.factureCourte.avant }}<template v-if="l.factureCourte.montant"><b class="aligne font-semibold text-default">{{ l.factureCourte.montant }}</b>{{ l.factureCourte.apres }}</template>
+    </p>
     <p v-if="l.mention" class="mt-1 text-sm text-muted">{{ l.mention }}</p>
     <button type="button" class="mt-2 inline-flex cursor-pointer items-center gap-1.5 rounded-md py-1 text-sm font-medium text-primary outline-primary/40 focus-visible:outline-2" :aria-expanded="ouvert" @click="ouvert = !ouvert">
       {{ ouvert ? deplie : plie }}<UIcon name="i-lucide-chevron-down" class="size-4 transition-transform" :class="ouvert ? 'rotate-180' : ''" />

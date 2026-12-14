@@ -62,7 +62,7 @@ with sync_playwright() as pw:
         if not pg.evaluate("() => document.getElementById('incompletTxt').textContent").startswith(att) or any(c["grille"].get("liste_a_part") is None for c in D["candidats"] if c["id"] in mes): errs.append((tag, "décompte des programmes", att))
         else: n_ok += 1
         # profils types : montants, niveaux de confiance, hypothèses et source de chaque ligne, contre le jeu de données
-        for cas in ("C1", "C2", "C3", "C4", "C5", "C6"):
+        for cas in ("C1", "C2", "C3", "C4", "C5"):
             pg.click(f"#synTabs [data-syn='{cas}']")
             rows = pg.evaluate("() => Array.from(document.querySelectorAll('#synChart article[data-cid]')).map(a => [a.dataset.cid, a.querySelector('.lvl').textContent, a.querySelector('.cr-detail').textContent])")
             for cid, lvl, det in rows:
@@ -78,10 +78,10 @@ with sync_playwright() as pw:
         check(pg, tag + " ouverture")
         for cas in ("C1", "C2", "C3", "C4", "C5"):
             pg.click(f"#cases [data-cas='{cas}']"); check(pg, f"{tag} {cas}")
-        pg.click("#cases [data-cas='C6']"); pg.wait_for_timeout(100)
+        if pg.locator("[data-syn='C6'], [data-cas='C6']").count(): errs.append((tag, "le profil de transmission est encore parmi les profils types"))
         tg = pg.evaluate("() => { const r = {}; document.querySelectorAll('#resT article[data-cid]').forEach(a => r[a.dataset.cid] = Array.from(a.querySelectorAll('[data-tg]')).map(x => +x.dataset.tg)); r.base = +document.querySelector('[data-tb]').textContent.replace(/\\s|\\u202f/g, ''); return r; }")
         T = M.transmission(2e6, 2)
-        for cid, exp in (("zemmour", [T["zemmour"]]), ("philippe", [T["philippe"]]), ("retailleau", [T["retailleau_min"], T["retailleau_max"]]), ("villepin", [T["villepin"]] if T["villepin"] is not None else None)):
+        for cid, exp in (("zemmour", [T["zemmour"]]), ("lisnard", [T["zemmour"]]), ("philippe", [T["philippe"]]), ("retailleau", [T["retailleau_min"], T["retailleau_max"]]), ("villepin", [T["villepin"]] if T["villepin"] is not None else None)):
             if [rnd(x) for x in exp] != tg[cid]: errs.append((tag, "C6", cid, tg[cid], exp))
             else: n_ok += 1
         if abs(tg["base"] - T["base_droits"]) > 1: errs.append((tag, "C6 base", tg["base"]))
@@ -111,7 +111,7 @@ with sync_playwright() as pw:
         pg.click("[data-k='couple'][data-v='false']"); check(pg, f"{tag} seul")
         # synthèse : chaque profil, comparé aux cas-types du JSON
         pg.click("#entree [data-mode='profil']")
-        for cas in ("C1", "C2", "C3", "C4", "C5", "C6"):
+        for cas in ("C1", "C2", "C3", "C4", "C5"):
             pg.click(f"#synTabs [data-syn='{cas}']")
             shown = pg.evaluate("() => { const r = {}; document.querySelectorAll('#synChart article[data-cid]').forEach(a => r[a.dataset.cid] = Array.from(a.querySelectorAll('[data-sg]')).map(x => +x.dataset.sg)); return r; }")
             for cand in D["candidats"]:
@@ -164,7 +164,7 @@ with sync_playwright() as pw:
         # tout le texte de la page, replis et six profils compris
         body = ""
         pg.click("#entree [data-mode='profil']")
-        for cas in ("C1", "C2", "C3", "C4", "C5", "C6"):
+        for cas in ("C1", "C2", "C3", "C4", "C5"):
             pg.click(f"#synTabs [data-syn='{cas}']"); body += pg.evaluate("() => { const b = document.body.cloneNode(true); b.querySelectorAll('script,style,template').forEach(e => e.remove()); return b.textContent; }") + "\n"
         pg.click("#entree [data-mode='situation']")
         for bad in ("—", "–", "sondage", "Sondage", "évaluation indépendante", "undefined", "NaN", "__URL", "Données version", "sur 16"):
