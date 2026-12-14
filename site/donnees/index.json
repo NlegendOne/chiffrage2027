@@ -290,10 +290,10 @@
    "fichier": "tables/corrections.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Section « Corrections » du rapport et page /corrections/ (depuis le 07/12/2026 ; avant, dans la table historique). Une ligne par paragraphe, ligne de tableau ou point de liste d'une correction, dans l'ordre (ligne). date : jour de la correction ; rubrique : erreur (erreur, oubli ou texte inexact corrigé, données de contexte mises à jour), annonce (document ou annonce d'un candidat lu, candidatures), methode (règle, repère, choix de calcul, présentation). resume : une phrase « ce qui change pour le lecteur », sur la première ligne de la correction, obligatoire après le 07/12/2026. Table d'ajout : une ligne datée n'est jamais réécrite.",
-   "lignes": 302,
+   "lignes": 303,
    "depot": "donnees/corrections.csv",
-   "octets": 185121,
-   "sha256": "db03df71cc4d93dd11c7a39283fec17e9875b0a2914d6bdad7f5ed4c69421887",
+   "octets": 190168,
+   "sha256": "5a5d89585107a191675d671bc8cd62526abdcdb6b7808eced561b09ec693558b",
    "adresse": "https://chiffrage2027.fr/donnees/tables/corrections.csv"
   },
   {
@@ -360,8 +360,8 @@
    "format": "Markdown",
    "description": "Mode d'emploi des tables et règles de calcul.",
    "depot": "donnees/LISEZ-MOI.md",
-   "octets": 14292,
-   "sha256": "40db6cbaa368db6edcd01db4663491c32fd56f72979d7e691d9256938505368d",
+   "octets": 14471,
+   "sha256": "3fcd6f6132157efdac3ab9129caaf472da38cd75e6eb0a68d45c032d632863f3",
    "adresse": "https://chiffrage2027.fr/donnees/tables/LISEZ-MOI.md"
   },
   {
