@@ -188,8 +188,8 @@ const conjointA = computed(() => st.situation === 'retraite' ? 'une pension' : s
                       <li class="flex items-center"><InfoBulle titre="Annoncé, non chiffrable" :texte="[D.meta.niveaux_confiance_cas_types.illustration, T_MENAGES.methode[1]!]" libelle="Pourquoi ces mesures ne sont pas chiffrées" /></li>
                     </ul>
                     <p data-facture>
-                      <strong class="font-semibold text-highlighted">Facture du programme, en moyenne par ménage.</strong> {{ l.facture.texte }}<template v-if="l.facture.calcul">
-                        <InfoBulle titre="Calcul" :texte="l.facture.calcul" libelle="Calcul de la facture du programme" /><SourceBtn :ids="nm.sources" label="Source" class="ml-1" />. {{ l.facture.garde }}</template>
+                      <strong class="font-semibold text-highlighted">Déficit supplémentaire du programme, en moyenne par ménage.</strong> {{ l.facture.texte }}<template v-if="l.facture.calcul">
+                        <InfoBulle titre="Calcul" :texte="l.facture.calcul" libelle="Calcul du déficit supplémentaire du programme" /><SourceBtn :ids="nm.sources" label="Source" class="ml-1" />. {{ l.facture.garde }}</template>
                       <NuxtLink v-if="l.facture.lien && chemin(l.id)" :to="chemin(l.id)" class="ml-1 font-medium text-primary underline underline-offset-4">Voir sa page</NuxtLink>
                     </p>
                   </LigneMenage>
@@ -279,7 +279,7 @@ const conjointA = computed(() => st.situation === 'retraite' ? 'une pension' : s
           <BlocAuteur />
         </Repli>
       </div>
-      <p class="mt-8 max-w-3xl text-sm leading-relaxed text-muted">Le gain, les barres, la facture et les niveaux de confiance s'expliquent là où ils s'affichent, dans leur infobulle.</p>
+      <p class="mt-8 max-w-3xl text-sm leading-relaxed text-muted">Le gain, les barres, le déficit supplémentaire et les niveaux de confiance s'expliquent là où ils s'affichent, dans leur infobulle.</p>
       <div class="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3">
         <UButton to="/rapport/" color="neutral" variant="outline">Méthode et mises à jour (rapport complet)</UButton>
         <UButton to="/le-budget/" variant="link" trailing-icon="i-lucide-arrow-right" class="px-0">Le budget : annonce, vérification et qualité du chiffrage</UButton>

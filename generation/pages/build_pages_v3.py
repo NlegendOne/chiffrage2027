@@ -336,7 +336,7 @@ def construire(nom, entree, sortie):
             ('.concat(syn === "C6" ? [] : rows.map(r => facVals(CM[r[0]])).filter(Boolean).map(f => -f[1])));', ');'),
             ('.concat(rows.map(r => facVals(CM[r.id])).filter(Boolean).map(f => -f[1])));', ');'),
             ("Sous la barre du gain, une barre tracée vers la gauche, à la même échelle : le déficit non financé du programme ramené à un ménage",
-             "Sous la barre du gain, une barre noire sur sa propre échelle, qui ne se lit pas sur l\\'axe du gain (la plus longue correspond à la plus forte facture) : le déficit non financé du programme ramené à un ménage"),
+             "Sous la barre du gain, une barre noire sur sa propre échelle, qui ne se lit pas sur l\\'axe du gain (la plus longue correspond au plus fort déficit) : le déficit non financé du programme ramené à un ménage"),
             # P7, en partie : un effet calculé et nul est dit « ne change rien » ; les données ne distinguent pas encore, pour une valeur vide,
             # « aucune mesure ne touche ce profil » de « mesure non chiffrable » : le libellé d'origine est gardé pour ce cas (dette notée au journal)
             ("rows = [], none = [];\n  ordre().forEach(", "rows = [], none = [], nuls = [];\n  ordre().forEach("),

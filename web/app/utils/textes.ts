@@ -63,14 +63,14 @@ export const T_BUDGET = poser({
 export const T_MENAGES = poser({
   titre: 'Et pour moi ? Ce que les programmes changeraient pour votre foyer',
   lede: 'Le simulateur applique les mesures chiffrables de chaque programme aux barèmes 2026.',
-  factureEchelle: 'sur sa propre échelle, qui ne se lit pas sur l\'axe du gain (la plus longue correspond à la plus forte facture)',
+  factureEchelle: 'sur sa propre échelle, qui ne se lit pas sur l\'axe du gain (la plus longue correspond au plus fort déficit)',
   retire: 'absent du simulateur, sa fiche reste dans le rapport.',
   tri: { trier: 'Trier par gain, à ma demande', revenir: 'Revenir à l\'ordre tiré au hasard', parGain: 'par gain, sur le milieu de chaque fourchette, à votre demande', hasard: 'tiré au hasard à chaque visite' },
   conventions: ['Barèmes 2026', 'Calcul statique', 'En année pleine', 'Sans effet sur l\'emploi ni sur les prix'],
   deuxChiffres: {
     gain: 'Votre gain ou votre perte : ce que ses mesures chiffrables changent pour votre foyer.',
-    facture: 'Sa facture : le déficit qu\'il laisse en 2032 après vérification, divisé entre tous les ménages.',
-    garde: 'La facture est une moyenne nationale, pas votre part : on ne sait pas qui la paiera (impôts, économies ou dette). Les deux chiffres ne se soustraient pas l\'un de l\'autre.'
+    facture: 'Son déficit supplémentaire : le déficit qu\'il ajoute en 2032 après vérification, divisé entre tous les ménages.',
+    garde: 'C\'est une moyenne nationale, pas votre part : on ne sait pas qui le paiera (impôts, économies ou dette). Les deux chiffres ne se soustraient pas l\'un de l\'autre.'
   },
   incomplet: 'contiennent au moins une mesure chiffrable pour un ménage ; les autres mesures annoncées apparaissent en pastilles « Annoncé, non chiffrable ». Plusieurs montants dépendent d\'une lecture du texte : ils sont affichés en fourchette.',
   profilsNote: 'Profils du rapport : quand une mesure dépend d\'un détail absent du profil (un enfant de moins de trois ans, par exemple), la fourchette couvre les deux cas.',

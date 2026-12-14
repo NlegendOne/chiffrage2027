@@ -16,7 +16,7 @@ const bruts = computed(() => valeurs.value.length > 1 ? [props.l.min, props.l.ma
     </div>
     <PisteMenage class="mt-3" :piste="l.piste" :facture="sansFacture ? [] : l.pisteFacture" />
     <p v-if="!sansFacture" class="mt-2.5 text-sm leading-relaxed text-muted">
-      <template v-if="l.factureCourte.montant">Facture du programme : <b class="aligne font-semibold text-default">{{ l.factureCourte.montant }}</b> par ménage et par an, en 2032</template>
+      <template v-if="l.factureCourte.montant">Déficit supplémentaire : <b class="aligne font-semibold text-default">{{ l.factureCourte.montant }}</b> par ménage et par an, en 2032</template>
       <template v-else>{{ l.factureCourte.avant }}</template>
     </p>
     <p v-if="l.mention" class="mt-1 text-sm text-muted">{{ l.mention }}</p>
