@@ -99,7 +99,7 @@ const conjointA = computed(() => st.situation === 'retraite' ? 'une pension' : s
                 <p class="mt-3 text-sm leading-relaxed text-default"><TexteSources :t="profil.description" /></p>
               </details>
               <LegendeMenage class="mt-5" :nm="nm" :sans-facture="profil.transmission" />
-              <p class="aligne mt-3 flex items-center justify-between text-xs text-muted"><span>{{ axe(profil.dom)[0] }}</span><span class="flex items-center gap-1">échelle commune des barres<InfoBulle titre="Lire les barres" :texte="[LIRE_BARRES, T_MENAGES.montants]" libelle="Comment lire les barres" /></span><span>{{ axe(profil.dom)[1] }}</span></p>
+              <p class="aligne mt-3 flex items-center justify-between text-xs text-muted"><span>{{ axe(profil.dom)[0] }}</span><span class="flex items-center gap-1">échelle des gains, commune à tous<InfoBulle titre="Lire les barres" :texte="[LIRE_BARRES, T_MENAGES.montants]" libelle="Comment lire les barres" /></span><span>{{ axe(profil.dom)[1] }}</span></p>
               <div class="mt-2 divide-y divide-default border-y border-default" :class="pret ? 'ordre-pret' : 'attente-ordre'">
                 <LigneMenage v-for="l in profil.lignes" :key="idProfil + l.id" :l="l" attribut="data-sg" plie="Hypothèses et source" deplie="Masquer les hypothèses" :sans-facture="profil.transmission">
                   <p v-if="l.confiance"><strong class="font-semibold text-highlighted">Niveau de confiance.</strong> <TexteSources :t="l.confiance" /></p>
@@ -174,7 +174,7 @@ const conjointA = computed(() => st.situation === 'retraite' ? 'une pension' : s
                 </p>
                 <p v-if="!res.lignes.length" class="mt-6 text-default">Aucun programme n'a de mesure chiffrable pour cette situation.</p>
                 <LegendeMenage v-if="res.lignes.length" class="mt-6" :nm="nm" />
-                <p v-if="res.lignes.length" class="aligne mt-4 flex items-center justify-between text-xs text-muted"><span>{{ axe(res.dom)[0] }}</span><span class="flex items-center gap-1">échelle commune des barres<InfoBulle titre="Lire les barres" :texte="[LIRE_BARRES, T_MENAGES.montants]" libelle="Comment lire les barres" /></span><span>{{ axe(res.dom)[1] }}</span></p>
+                <p v-if="res.lignes.length" class="aligne mt-4 flex items-center justify-between text-xs text-muted"><span>{{ axe(res.dom)[0] }}</span><span class="flex items-center gap-1">échelle des gains, commune à tous<InfoBulle titre="Lire les barres" :texte="[LIRE_BARRES, T_MENAGES.montants]" libelle="Comment lire les barres" /></span><span>{{ axe(res.dom)[1] }}</span></p>
                 <div v-if="res.lignes.length" class="mt-2 divide-y divide-default border-y border-default" :class="pret ? 'ordre-pret' : 'attente-ordre'" data-resultats>
                   <LigneMenage v-for="l in res.lignes" :key="l.id" :l="l" attribut="data-g" plie="Voir le détail et le calcul" deplie="Masquer le détail">
                     <p class="text-muted">{{ l.ver.texte }}</p>
@@ -247,7 +247,7 @@ const conjointA = computed(() => st.situation === 'retraite' ? 'une pension' : s
                 <p class="chiffre aligne text-xl text-highlighted sm:text-right">
                   <template v-if="l.valeurs.length > 1">de <span :data-tg="l.min">{{ l.valeurs[0] }}</span> à <span :data-tg="l.max">{{ l.valeurs[1] }}</span> €</template>
                   <template v-else><span :data-tg="l.min">{{ l.valeurs[0] }}</span> €</template>
-                  <span class="block font-sans text-sm font-normal text-muted">de droits en moins</span>
+                  <span class="block font-sans text-sm font-normal text-muted">de droits en moins, en une fois</span>
                 </p>
               </li>
             </ul>

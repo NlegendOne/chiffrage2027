@@ -300,10 +300,10 @@
    "fichier": "tables/corrections_lettres.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Lettres principales qui ont bougé (« Ça tient ? », « Chiffres fiables ? »), telles que la correction nommée les écrit ; tableau en tête de la section « Corrections ». Ni les variantes de calcul ni le solde avec les mesures juridiquement fragiles.",
-   "lignes": 9,
+   "lignes": 10,
    "depot": "donnees/corrections_lettres.csv",
-   "octets": 826,
-   "sha256": "dddc82b9aeddcd977a506e0b5c30ac58341bc13e26ad3c891d18102f55c4985d",
+   "octets": 935,
+   "sha256": "284055fc2213cbe3597debb4350eaf060007668b913fb38b07e9490c2e7ec8b8",
    "adresse": "https://chiffrage2027.fr/donnees/tables/corrections_lettres.csv"
   },
   {
@@ -351,8 +351,8 @@
    "format": "JSON",
    "description": "Schéma des tables : colonnes, types, clés, références, description de chaque table.",
    "depot": "donnees/schema.json",
-   "octets": 27955,
-   "sha256": "ebf9adcae881b5d4aa45f98079827775b27e883b0ec6b945423e8740905589b5",
+   "octets": 27978,
+   "sha256": "1be8b7704d56a38190169fa46023ff3999f1618bacf16ede3e0a89f76d200a43",
    "adresse": "https://chiffrage2027.fr/donnees/tables/schema.json"
   },
   {
@@ -360,8 +360,8 @@
    "format": "Markdown",
    "description": "Mode d'emploi des tables et règles de calcul.",
    "depot": "donnees/LISEZ-MOI.md",
-   "octets": 14078,
-   "sha256": "d3c1c500586c637762e9871a24f1609b972a1397a72a7336b22bcc62efd4887c",
+   "octets": 14292,
+   "sha256": "40db6cbaa368db6edcd01db4663491c32fd56f72979d7e691d9256938505368d",
    "adresse": "https://chiffrage2027.fr/donnees/tables/LISEZ-MOI.md"
   },
   {

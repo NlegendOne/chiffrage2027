@@ -526,7 +526,7 @@ def remplir(texte, jeu, G):
 
 RUBRIQUES = (("erreur", "Erreurs corrigées et données mises à jour"), ("annonce", "Annonces et programmes des candidats"),
              ("methode", "Méthode, choix de calcul et présentation"))
-AXES = {"ça tient": "« Ça tient ? »", "chiffres fiables": "« Chiffres fiables ? »"}
+AXES = {"ça tient": "« Ça tient ? »", "et le déficit": "« Et le déficit ? »", "chiffres fiables": "« Chiffres fiables ? »"}
 _MOIS = ("janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre")
 
 
@@ -566,6 +566,7 @@ def bloc_corrections(tables):
     out = ["", "### Résultats qui ont changé", "",
            "Les changements de résultat de la grille que les corrections ci-dessous décrivent, du plus récent au plus ancien. "
            "Chaque ligne garde le texte de sa date, y compris les lettres qui notaient alors les niveaux. "
+           "Depuis le 14 décembre 2026, « Et le déficit ? » y figure quand son mot change ou quand le solde vérifié bouge d'au moins 5 Md€ (choix de l'auteur du 14/12/2026). "
            "Les variantes de calcul et le solde avec les mesures juridiquement fragiles n'y figurent pas.", "",
            "| Date | Candidat | Axe | Avant | Après | Correction |", "| --- | --- | --- | --- | --- | --- |"]
     for l in sorted(tables["corrections_lettres"], key=lambda l: l["correction_id"], reverse=True):   # tri stable : ordre de la table dans une correction

@@ -82,7 +82,7 @@ La grille juge le chiffrage, pas les mesures ni les candidats. Aucune recommanda
 
 ### Qui a fait ce travail, et comment
 
-**L'auteur.** Nicolas Langlois d'Estaintot est entrepreneur indépendant, à Paris. Il a cofondé Perus, marque de mode responsable qu'il a développée pendant 10 ans et distribuée dans 56 pays, puis Cayas, plateforme française indépendante de finances personnelles. Il est l'auteur de l'analyse et répond de chaque choix.
+**L'auteur.** Nicolas Langlois d'Estaintot est entrepreneur indépendant. Il a cofondé Perus, marque de mode responsable qu'il a développée pendant 10 ans et distribuée dans 56 pays, puis Cayas, plateforme française indépendante de finances personnelles. Il est l'auteur de l'analyse et répond de chaque choix.
 
 **Les intérêts.** Ce site est un travail personnel et citoyen. Il n'a ni financement ni commanditaire, tout y est gratuit et l'auteur n'a rien à y vendre. L'auteur n'a aucun engagement politique : ni adhésion, ni mandat, ni don, ni travail pour un parti ou un candidat. Son activité professionnelle n'a aucun lien avec un candidat, un parti ou un acteur intéressé au résultat.
 
@@ -3661,10 +3661,11 @@ Les corrections sont rangées en trois rubriques, la plus récente d'abord dans 
 
 ### Résultats qui ont changé
 
-Les changements de résultat de la grille que les corrections ci-dessous décrivent, du plus récent au plus ancien. Chaque ligne garde le texte de sa date, y compris les lettres qui notaient alors les niveaux. Les variantes de calcul et le solde avec les mesures juridiquement fragiles n'y figurent pas.
+Les changements de résultat de la grille que les corrections ci-dessous décrivent, du plus récent au plus ancien. Chaque ligne garde le texte de sa date, y compris les lettres qui notaient alors les niveaux. Depuis le 14 décembre 2026, « Et le déficit ? » y figure quand son mot change ou quand le solde vérifié bouge d'au moins 5 Md€ (choix de l'auteur du 14/12/2026). Les variantes de calcul et le solde avec les mesures juridiquement fragiles n'y figurent pas.
 
 | Date | Candidat | Axe | Avant | Après | Correction |
 | --- | --- | --- | --- | --- | --- |
+| 14 décembre 2026 | Éric Zemmour | « Et le déficit ? » | Creuse le déficit de 17,2 Md€ | Creuse le déficit de 62,4 Md€ | « Éric Zemmour : le plan refait de Sarah Knafo est analysé (14 décembre 2026) » (annonces et programmes des candidats) |
 | 14 décembre 2026 | Éric Zemmour | « Chiffres fiables ? » | C, enjolivés | B, plutôt fiables | « Éric Zemmour : le plan refait de Sarah Knafo est analysé (14 décembre 2026) » (annonces et programmes des candidats) |
 | 6 décembre 2026 | Jean-Luc Mélenchon | « Chiffres fiables ? » | D, très enjolivés | C, enjolivés | « Jean-Luc Mélenchon : location abordable au vu de l'étude de T&E (6 décembre 2026) » (méthode, choix de calcul et présentation) |
 | 6 décembre 2026 | Jean-Luc Mélenchon | « Chiffres fiables ? » | C, enjolivés | D, très enjolivés | « Jean-Luc Mélenchon : chauffage et location abordable (6 décembre 2026) » (méthode, choix de calcul et présentation) |
