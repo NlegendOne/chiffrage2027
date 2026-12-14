@@ -15,7 +15,6 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 ## agences_operateurs : lignes sans repère alors que la mesure type en a un
 
 - `retailleau.f3-2` (non vérifiable floue) : Opérateurs hors départs
-- `zemmour.l12` (non vérifiable floue) : Suppression d'autres structures (Arcom, Conseil national du bruit, HCE, Observatoire de la laïcité, Haut Comit
 - `le-pen.rn25-37` (non vérifiable floue) : Rationalisation des dépenses : Suppressions et réinternalisations d'agences et d'opérateurs
 
 ## aides_presse : lignes sans repère alors que la mesure type en a un
@@ -177,6 +176,7 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 ## retraites_recul_age : lignes sans repère alors que la mesure type en a un
 
 - `retailleau.f6-1` (non vérifiable précise) : Retraites : mesures d'âge (63 ans, taux plein à 65 ans)
+- `zemmour.z-retraites` (non vérifiable floue) : Retraites : 64 ans, puis 65 ans à partir de 2032 ; passage progressif à la capitalisation pour les personnes n
 
 ## smic_hausse : 3 repères
 
@@ -186,7 +186,6 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 
 ## subventions_associations_baisse : lignes sans repère alors que la mesure type en a un
 
-- `zemmour.l22` (non vérifiable floue) : Subventions aux associations « politisées »
 - `le-pen.rn24-06` (non vérifiable floue) : Collectivités territoriales : Baisser les dépenses des collectivités à destination des associations de relevan
 - `le-pen.rn25-26` (non vérifiable floue) : Rationalisation des dépenses : Baisser les subventions de l'Etat aux associations ne relevant pas de l'intérêt
 - `dupont-aignan.nda-e6` (non vérifiable floue) : Subventions aux associations « clientélistes et immigrationnistes » supprimées

@@ -99,7 +99,7 @@ const conjointA = computed(() => st.situation === 'retraite' ? 'une pension' : s
                 <p class="mt-3 text-sm leading-relaxed text-default"><TexteSources :t="profil.description" /></p>
               </details>
               <LegendeMenage class="mt-5" :nm="nm" :sans-facture="profil.transmission" />
-              <p class="aligne mt-3 flex items-center justify-between text-xs text-muted"><span>{{ axe(profil.dom)[0] }}</span><span class="flex items-center gap-1">échelle commune des barres<InfoBulle titre="Lire les barres" :texte="[LIRE_BARRES, T_MENAGES.montants]" libelle="Comment lire les barres" /></span><span>{{ axe(profil.dom)[1] }}</span></p>
+              <p class="aligne mt-3 flex items-center justify-between text-xs text-muted"><span>{{ axe(profil.dom)[0] }}</span><span class="flex items-center gap-1">échelle des gains, commune à tous<InfoBulle titre="Lire les barres" :texte="[LIRE_BARRES, T_MENAGES.montants]" libelle="Comment lire les barres" /></span><span>{{ axe(profil.dom)[1] }}</span></p>
               <div class="mt-2 divide-y divide-default border-y border-default" :class="pret ? 'ordre-pret' : 'attente-ordre'">
                 <LigneMenage v-for="l in profil.lignes" :key="idProfil + l.id" :l="l" attribut="data-sg" plie="Hypothèses et source" deplie="Masquer les hypothèses" :sans-facture="profil.transmission">
                   <p v-if="l.confiance"><strong class="font-semibold text-highlighted">Niveau de confiance.</strong> <TexteSources :t="l.confiance" /></p>
@@ -174,7 +174,7 @@ const conjointA = computed(() => st.situation === 'retraite' ? 'une pension' : s
                 </p>
                 <p v-if="!res.lignes.length" class="mt-6 text-default">Aucun programme n'a de mesure chiffrable pour cette situation.</p>
                 <LegendeMenage v-if="res.lignes.length" class="mt-6" :nm="nm" />
-                <p v-if="res.lignes.length" class="aligne mt-4 flex items-center justify-between text-xs text-muted"><span>{{ axe(res.dom)[0] }}</span><span class="flex items-center gap-1">échelle commune des barres<InfoBulle titre="Lire les barres" :texte="[LIRE_BARRES, T_MENAGES.montants]" libelle="Comment lire les barres" /></span><span>{{ axe(res.dom)[1] }}</span></p>
+                <p v-if="res.lignes.length" class="aligne mt-4 flex items-center justify-between text-xs text-muted"><span>{{ axe(res.dom)[0] }}</span><span class="flex items-center gap-1">échelle des gains, commune à tous<InfoBulle titre="Lire les barres" :texte="[LIRE_BARRES, T_MENAGES.montants]" libelle="Comment lire les barres" /></span><span>{{ axe(res.dom)[1] }}</span></p>
                 <div v-if="res.lignes.length" class="mt-2 divide-y divide-default border-y border-default" :class="pret ? 'ordre-pret' : 'attente-ordre'" data-resultats>
                   <LigneMenage v-for="l in res.lignes" :key="l.id" :l="l" attribut="data-g" plie="Voir le détail et le calcul" deplie="Masquer le détail">
                     <p class="text-muted">{{ l.ver.texte }}</p>
@@ -188,8 +188,8 @@ const conjointA = computed(() => st.situation === 'retraite' ? 'une pension' : s
                       <li class="flex items-center"><InfoBulle titre="Annoncé, non chiffrable" :texte="[D.meta.niveaux_confiance_cas_types.illustration, T_MENAGES.methode[1]!]" libelle="Pourquoi ces mesures ne sont pas chiffrées" /></li>
                     </ul>
                     <p data-facture>
-                      <strong class="font-semibold text-highlighted">Facture du programme, en moyenne par ménage.</strong> {{ l.facture.texte }}<template v-if="l.facture.calcul">
-                        <InfoBulle titre="Calcul" :texte="l.facture.calcul" libelle="Calcul de la facture du programme" /><SourceBtn :ids="nm.sources" label="Source" class="ml-1" />. {{ l.facture.garde }}</template>
+                      <strong class="font-semibold text-highlighted">Déficit supplémentaire du programme, en moyenne par ménage.</strong> {{ l.facture.texte }}<template v-if="l.facture.calcul">
+                        <InfoBulle titre="Calcul" :texte="l.facture.calcul" libelle="Calcul du déficit supplémentaire du programme" /><SourceBtn :ids="nm.sources" label="Source" class="ml-1" />. {{ l.facture.garde }}</template>
                       <NuxtLink v-if="l.facture.lien && chemin(l.id)" :to="chemin(l.id)" class="ml-1 font-medium text-primary underline underline-offset-4">Voir sa page</NuxtLink>
                     </p>
                   </LigneMenage>
@@ -247,7 +247,7 @@ const conjointA = computed(() => st.situation === 'retraite' ? 'une pension' : s
                 <p class="chiffre aligne text-xl text-highlighted sm:text-right">
                   <template v-if="l.valeurs.length > 1">de <span :data-tg="l.min">{{ l.valeurs[0] }}</span> à <span :data-tg="l.max">{{ l.valeurs[1] }}</span> €</template>
                   <template v-else><span :data-tg="l.min">{{ l.valeurs[0] }}</span> €</template>
-                  <span class="block font-sans text-sm font-normal text-muted">de droits en moins</span>
+                  <span class="block font-sans text-sm font-normal text-muted">de droits en moins, en une fois</span>
                 </p>
               </li>
             </ul>
@@ -279,7 +279,7 @@ const conjointA = computed(() => st.situation === 'retraite' ? 'une pension' : s
           <BlocAuteur />
         </Repli>
       </div>
-      <p class="mt-8 max-w-3xl text-sm leading-relaxed text-muted">Le gain, les barres, la facture et les niveaux de confiance s'expliquent là où ils s'affichent, dans leur infobulle.</p>
+      <p class="mt-8 max-w-3xl text-sm leading-relaxed text-muted">Le gain, les barres, le déficit supplémentaire et les niveaux de confiance s'expliquent là où ils s'affichent, dans leur infobulle.</p>
       <div class="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3">
         <UButton to="/rapport/" color="neutral" variant="outline">Méthode et mises à jour (rapport complet)</UButton>
         <UButton to="/le-budget/" variant="link" trailing-icon="i-lucide-arrow-right" class="px-0">Le budget : annonce, vérification et qualité du chiffrage</UButton>

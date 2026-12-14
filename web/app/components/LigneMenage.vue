@@ -11,12 +11,12 @@ const bruts = computed(() => valeurs.value.length > 1 ? [props.l.min, props.l.ma
     <div class="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
       <p class="flex flex-wrap items-center gap-x-3 gap-y-1"><span class="text-lg font-semibold text-highlighted">{{ l.nom }}</span><Niveau :n="l.niveau" /></p>
       <p class="chiffre aligne text-xl text-highlighted">
-        <template v-for="(v, i) in valeurs" :key="i"><template v-if="i"> à </template><span v-bind="{ [attribut]: Math.round(bruts[i]) }">{{ v }}</span></template> €
+        <template v-for="(v, i) in valeurs" :key="i"><template v-if="i"> à </template><span v-bind="{ [attribut]: Math.round(bruts[i]) }">{{ v }}</span></template> € <span class="font-sans text-sm font-normal text-muted [word-spacing:normal] [font-stretch:normal]">{{ sansFacture ? 'en une fois' : 'par an' }}</span>
       </p>
     </div>
     <PisteMenage class="mt-3" :piste="l.piste" :facture="sansFacture ? [] : l.pisteFacture" />
-    <p v-if="!sansFacture || l.factureCourte" class="mt-2.5 text-sm leading-relaxed text-muted">
-      <template v-if="l.factureCourte.montant">Facture du programme : <b class="aligne font-semibold text-default">{{ l.factureCourte.montant }}</b> par ménage</template>
+    <p v-if="!sansFacture" class="mt-2.5 text-sm leading-relaxed text-muted">
+      <template v-if="l.factureCourte.montant">Déficit supplémentaire : <b class="aligne font-semibold text-default">{{ l.factureCourte.montant }}</b> par ménage et par an, en 2032</template>
       <template v-else>{{ l.factureCourte.avant }}</template>
     </p>
     <p v-if="l.mention" class="mt-1 text-sm text-muted">{{ l.mention }}</p>

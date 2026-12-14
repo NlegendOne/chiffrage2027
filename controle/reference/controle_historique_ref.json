@@ -6,6 +6,17 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 14/12/2026 | **Mise à jour du 14 décembre.** Le plan de Sarah Knafo repris par",
+"nombres": [
+"312",
+"32",
+"-17,2",
+"-62,4",
+"10000"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 12/12/2026 | **Mise à jour du 12 décembre.** Deux plans de Jean-Luc Mélenchon ",
 "nombres": [
 "1,5",
@@ -361,6 +372,16 @@
 ]
 },
 {
+"section": "## Annonces modifiées par les candidats",
+"debut": "| Éric Zemmour | Plan de Sarah Knafo | 24 mesures, 140 Md€ d'économies par an (b",
+"nombres": [
+"140",
+"312",
+"32",
+"280"
+]
+},
+{
 "section": "## Corrections",
 "debut": "Cette section date chaque correction apportée au rapport après sa première publi",
 "nombres": []
@@ -378,6 +399,11 @@
 {
 "section": "### Résultats qui ont changé",
 "debut": "| Date | Candidat | Axe | Avant | Après | Correction |",
+"nombres": []
+},
+{
+"section": "### Résultats qui ont changé",
+"debut": "| 14 décembre 2026 | Éric Zemmour | « Chiffres fiables ? » | C, enjolivés | B, p",
 "nombres": []
 },
 {
@@ -2006,6 +2032,40 @@
 "nombres": [
 "6,5"
 ]
+},
+{
+"section": "### Annonces et programmes des candidats",
+"debut": "*En bref : Le plan refait de Sarah Knafo, repris par Éric Zemmour, est analysé :",
+"nombres": [
+"-62,4",
+"-17,2"
+]
+},
+{
+"section": "### Annonces et programmes des candidats",
+"debut": "**Éric Zemmour : le plan refait de Sarah Knafo est analysé (14 décembre 2026).**",
+"nombres": [
+"140",
+"312",
+"32",
+"280",
+"-17,2",
+"-62,4",
+"+3,6",
+"-36,4"
+]
+},
+{
+"section": "### Annonces et programmes des candidats",
+"debut": "*En bref : Gabriel Attal : la voiture électrique à 10 000 € est ajoutée à ses me",
+"nombres": [
+"10000"
+]
+},
+{
+"section": "### Annonces et programmes des candidats",
+"debut": "**Gabriel Attal : deux pages nouvelles de son site (14 décembre 2026).** La « vo",
+"nombres": []
 },
 {
 "section": "### Annonces et programmes des candidats",

@@ -77,32 +77,32 @@ a.villepin.v-bascule,villepin.v-bascule,200,200,200,,0.0,non,,,,,,"transfert ent
 a.villepin.v-fonds,villepin.v-fonds,100,100,100,,0.0,non,,,,,,"opération sur des actifs, sans montant annuel"
 a.villepin.v-fonc,villepin.v-fonc,10,10,10,,-2.0,non,,,,,,enveloppe de 10 Md€ sur cinq ans
 a.villepin.v-ia,villepin.v-ia,1,1,1,,0.0,non,,,,,,"ponctuel : zéro en 2032 (§ 2, règle 1)"
-a.zemmour.l1,zemmour.l1,40.0,40.0,40.0,,40.0,non,,,,,,
-a.zemmour.l7,zemmour.l7,8.0,8.0,8.0,,8.0,non,,,,,,
-a.zemmour.l8,zemmour.l8,6.0,6.0,6.0,,6.0,non,,,,,,
-a.zemmour.l9,zemmour.l9,3.4,3.4,3.4,,3.4,non,,,,,,
-a.zemmour.l14,zemmour.l14,14.0,14.0,14.0,,14.0,non,,,,,,
-a.zemmour.l16,zemmour.l16,4.0,4.0,4.0,,4.0,non,,,,,,
-a.zemmour.l17,zemmour.l17,1.3,1.3,1.3,,1.3,non,,,,,,
-a.zemmour.l21,zemmour.l21,4.0,4.0,4.0,,4.0,non,,,,,,
-a.zemmour.l3,zemmour.l3,17.5,17.5,17.5,,17.5,non,,,,,,
-a.zemmour.l4,zemmour.l4,4.8,4.8,4.8,,4.8,non,,,,,,
-a.zemmour.l6,zemmour.l6,8.0,8.0,8.0,,8.0,non,,,,,,
-a.zemmour.l15,zemmour.l15,14.0,14.0,14.0,,14.0,non,,,,,,
-a.zemmour.l2,zemmour.l2,5.0,5.0,5.0,,5.0,non,,,,,,
-a.zemmour.l5,zemmour.l5,2.5,2.5,2.5,,2.5,non,,,,,,
-a.zemmour.l10,zemmour.l10,4.0,4.0,4.0,,4.0,non,,,,,,
-a.zemmour.l11,zemmour.l11,1.0,1.0,1.0,,1.0,non,,,,,,
-a.zemmour.l12,zemmour.l12,1.0,1.0,1.0,,1.0,non,,,,,,
-a.zemmour.l13,zemmour.l13,0.066,0.066,0.066,,0.066,non,,,,,,
-a.zemmour.l18,zemmour.l18,0.7,0.7,0.7,,0.7,non,,,,,,
-a.zemmour.l19,zemmour.l19,0.7,0.7,0.7,,0.7,non,,,,,,
-a.zemmour.l20,zemmour.l20,0.1,0.1,0.1,,0.1,non,,,,,,
-a.zemmour.l22,zemmour.l22,1.5,1.5,1.5,,1.5,non,,,,,,
-a.zemmour.l23,zemmour.l23,0.2,0.2,0.2,,0.2,non,,,,,,
-a.zemmour.l24,zemmour.l24,0.1,0.1,0.1,,0.1,non,,,,,,
+a.zemmour.l1,zemmour.l1,40.0,40.0,40.0,,40.0,non,,,,,a.zemmour.l1.2,
+a.zemmour.l7,zemmour.l7,8.0,8.0,8.0,,8.0,non,,,,,a.zemmour.l7.2,
+a.zemmour.l8,zemmour.l8,6.0,6.0,6.0,,6.0,oui,,,,,,version du 07/12/2026 remplacée par la mesure n° 2 du plan refait (A-2026-12-14-07)
+a.zemmour.l9,zemmour.l9,3.4,3.4,3.4,,3.4,oui,,,,,,version du 07/12/2026 remplacée par la mesure n° 2 du plan refait (A-2026-12-14-07)
+a.zemmour.l14,zemmour.l14,14.0,14.0,14.0,,14.0,non,,,,,a.zemmour.l14.2,
+a.zemmour.l16,zemmour.l16,4.0,4.0,4.0,,4.0,oui,,,,,,version du 07/12/2026 remplacée par la mesure n° 18 du plan refait (A-2026-12-14-07)
+a.zemmour.l17,zemmour.l17,1.3,1.3,1.3,,1.3,oui,,,,,,version du 07/12/2026 remplacée par la mesure n° 6 du plan refait (A-2026-12-14-07)
+a.zemmour.l21,zemmour.l21,4.0,4.0,4.0,,4.0,non,,,,,a.zemmour.l21.2,
+a.zemmour.l3,zemmour.l3,17.5,17.5,17.5,,17.5,non,,,,,a.zemmour.l3.2,
+a.zemmour.l4,zemmour.l4,4.8,4.8,4.8,,4.8,non,,,,,a.zemmour.l4.2,
+a.zemmour.l6,zemmour.l6,8.0,8.0,8.0,,8.0,non,,,,,a.zemmour.l6.2,
+a.zemmour.l15,zemmour.l15,14.0,14.0,14.0,,14.0,non,,,,,a.zemmour.l15.2,
+a.zemmour.l2,zemmour.l2,5.0,5.0,5.0,,5.0,non,,,,,a.zemmour.l2.2,
+a.zemmour.l5,zemmour.l5,2.5,2.5,2.5,,2.5,oui,,,,,,remplacée par les lignes Z-abus et Z-delinquants du plan du 12/12/2026 (A-2026-12-14-04)
+a.zemmour.l10,zemmour.l10,4.0,4.0,4.0,,4.0,oui,,,,,,version du 07/12/2026 remplacée par la mesure n° 2 du plan refait (A-2026-12-14-07)
+a.zemmour.l11,zemmour.l11,1.0,1.0,1.0,,1.0,oui,,,,,,version du 07/12/2026 remplacée par la mesure n° 2 du plan refait (A-2026-12-14-07)
+a.zemmour.l12,zemmour.l12,1.0,1.0,1.0,,1.0,oui,,,,,,version du 07/12/2026 remplacée par la mesure n° 2 du plan refait (A-2026-12-14-07)
+a.zemmour.l13,zemmour.l13,0.066,0.066,0.066,,0.066,oui,,,,,,version du 07/12/2026 remplacée par la mesure n° 2 du plan refait (A-2026-12-14-07)
+a.zemmour.l18,zemmour.l18,0.7,0.7,0.7,,0.7,oui,,,,,,version du 07/12/2026 remplacée par la mesure n° 6 du plan refait (A-2026-12-14-07)
+a.zemmour.l19,zemmour.l19,0.7,0.7,0.7,,0.7,oui,,,,,,version du 07/12/2026 remplacée par la mesure n° 6 du plan refait (A-2026-12-14-07)
+a.zemmour.l20,zemmour.l20,0.1,0.1,0.1,,0.1,oui,,,,,,version du 07/12/2026 remplacée par la mesure n° 6 du plan refait (A-2026-12-14-07)
+a.zemmour.l22,zemmour.l22,1.5,1.5,1.5,,1.5,oui,,,,,,version du 07/12/2026 remplacée par la mesure n° 20 du plan refait (A-2026-12-14-07)
+a.zemmour.l23,zemmour.l23,0.2,0.2,0.2,,0.2,oui,,,,,,version du 07/12/2026 remplacée par la mesure n° 20 du plan refait (A-2026-12-14-07)
+a.zemmour.l24,zemmour.l24,0.1,0.1,0.1,,0.1,oui,,,,,,version du 07/12/2026 remplacée par la mesure n° 20 du plan refait (A-2026-12-14-07)
 a.zemmour.z-carb,zemmour.z-carb,12,12,12,,-12.0,non,,,,,,"chiffre donné par son camp (Sarah Knafo), du côté de ce que dit le candidat"
-a.zemmour.z-total,zemmour.z-total,108.13,108.13,108.13,,108.13,non,,,,,,
+a.zemmour.z-total,zemmour.z-total,108.13,108.13,108.13,,108.13,oui,,,,,,remplacée par le détail du plan du 12/12/2026 (A-2026-12-14-06)
 a.zemmour.z-chomage,zemmour.z-chomage,30.0,30.0,30.0,,30.0,non,,,,,,
 a.le-pen.rn24-01,le-pen.rn24-01,1.3,1.3,1.3,,1.3,non,,,,,,
 a.le-pen.rn24-02,le-pen.rn24-02,0.4,0.4,0.4,,0.4,non,,,,,,
@@ -355,3 +355,28 @@ a.dupont-aignan.nda-d52,dupont-aignan.nda-d52,0.5,0.5,0.5,,-0.5,non,,S466,"plan 
 a.dupont-aignan.nda-p4,dupont-aignan.nda-p4,1.0,1.0,1.0,,-1.0,non,,S479,"page « Environnement et énergie », modifiée le 29/10/2025 (S479)",2025-10-29,,
 a.dupont-aignan.nda-p5,dupont-aignan.nda-p5,3.0,3.0,3.0,,-3.0,non,,S479,"page « Environnement et énergie », modifiée le 29/10/2025 (S479)",2025-10-29,,
 a.dupont-aignan.nda-p6,dupont-aignan.nda-p6,1.0,1.0,1.0,,-1.0,non,,S479,"page « Environnement et énergie », modifiée le 29/10/2025 (S479)",2025-10-29,,
+a.zemmour.l1.2,zemmour.l1,43.0,43.0,43.0,,43.0,non,2032,S507,"budget2027.fr, mesure n° 1 (page refaite, relevée le 12/12/2026, S507)",2026-12-12,,page refaite : 43 Md€ ; version du 07/12/2026 : 40 Md€ (A-2026-12-14-02)
+a.zemmour.l2.2,zemmour.l2,5.0,5.0,5.0,,5.0,non,2032,S507,"budget2027.fr, mesure n° 3 (page refaite, relevée le 12/12/2026, S507)",2026-12-12,,page refaite : 5 Md€ ; version du 07/12/2026 : 5 Md€ (A-2026-12-14-03)
+a.zemmour.l3.2,zemmour.l3,19.0,19.0,19.0,,19.0,non,2032,S507,"budget2027.fr, mesure n° 5 (page refaite, relevée le 12/12/2026, S507)",2026-12-12,,"page refaite : 19 Md€ ; version du 07/12/2026 : 17,5 (fourchette de 15 à 20) Md€ (A-2026-12-14-02)"
+a.zemmour.l14.2,zemmour.l14,14.0,14.0,14.0,,14.0,non,2032,S507,"budget2027.fr, mesure n° 7 (page refaite, relevée le 12/12/2026, S507)",2026-12-12,,page refaite : 14 Md€ ; version du 07/12/2026 : 14 Md€ (A-2026-12-14-03)
+a.zemmour.l15.2,zemmour.l15,18.0,18.0,18.0,,18.0,non,2032,S507,"budget2027.fr, mesure n° 8 (page refaite, relevée le 12/12/2026, S507)",2026-12-12,,page refaite : 18 Md€ ; version du 07/12/2026 : 14 Md€ (A-2026-12-14-02)
+a.zemmour.l4.2,zemmour.l4,6.0,6.0,6.0,,6.0,non,2032,S507,"budget2027.fr, mesure n° 12 (page refaite, relevée le 12/12/2026, S507)",2026-12-12,,"page refaite : 6 Md€ ; version du 07/12/2026 : 4,8 Md€ (A-2026-12-14-02)"
+a.zemmour.l6.2,zemmour.l6,8.0,8.0,8.0,,8.0,non,2032,S507,"budget2027.fr, mesure n° 16 (page refaite, relevée le 12/12/2026, S507)",2026-12-12,,page refaite : 8 Md€ ; version du 07/12/2026 : 8 Md€ (A-2026-12-14-03)
+a.zemmour.l7.2,zemmour.l7,7.0,7.0,7.0,,7.0,non,2032,S507,"budget2027.fr, mesure n° 17 (page refaite, relevée le 12/12/2026, S507)",2026-12-12,,page refaite : 7 Md€ ; version du 07/12/2026 : 8 Md€ (A-2026-12-14-02)
+a.zemmour.l21.2,zemmour.l21,4.0,4.0,4.0,,4.0,non,2032,S507,"budget2027.fr, mesure n° 19 (page refaite, relevée le 12/12/2026, S507)",2026-12-12,,page refaite : 4 Md€ ; version du 07/12/2026 : 4 Md€ (A-2026-12-14-03)
+a.zemmour.z-abus,zemmour.z-abus,12.0,12.0,12.0,,12.0,non,2032,S507,"budget2027.fr, mesure n° 11 (page refaite, relevée le 12/12/2026, S507)",2026-12-12,,mesure n° 11 du plan refait (A-2026-12-14-04)
+a.zemmour.z-delinquants,zemmour.z-delinquants,3.0,3.0,3.0,,3.0,non,2032,S507,"budget2027.fr, mesure n° 13 (page refaite, relevée le 12/12/2026, S507)",2026-12-12,,mesure n° 13 du plan refait (A-2026-12-14-04)
+a.zemmour.z-niches,zemmour.z-niches,28.0,28.0,28.0,,28.0,non,2032,S507,"budget2027.fr, mesure n° 14 (page refaite, relevée le 12/12/2026, S507)",2026-12-12,,mesure n° 14 du plan refait (A-2026-12-14-04)
+a.zemmour.z-cheque,zemmour.z-cheque,10.0,10.0,10.0,,10.0,non,2032,S507,"budget2027.fr, mesure n° 15 (page refaite, relevée le 12/12/2026, S507)",2026-12-12,,mesure n° 15 du plan refait (A-2026-12-14-04)
+a.zemmour.z-enssup,zemmour.z-enssup,20.0,20.0,20.0,,20.0,non,2032,S507,"budget2027.fr, mesure n° 18 (page refaite, relevée le 12/12/2026, S507)",2026-12-12,,mesure n° 18 du plan refait (A-2026-12-14-04)
+a.zemmour.z-retraites,zemmour.z-retraites,13.0,13.0,13.0,,13.0,non,2032,S507,"budget2027.fr, mesure n° 10 (page refaite, relevée le 12/12/2026, S507)",2026-12-12,,"« Retraites », 13 Md€, sans levier ni paramètre (A-2026-12-14-04)"
+a.zemmour.z-defense,zemmour.z-defense,16.0,16.0,16.0,,-16.0,non,2032,S507,"budget2027.fr, « Nouvelles dépenses » (page refaite, relevée le 12/12/2026, S507)",2026-12-12,,« Nouvelles dépenses » du plan refait (A-2026-12-14-05)
+a.zemmour.z-sante,zemmour.z-sante,7.0,7.0,7.0,,-7.0,non,2032,S507,"budget2027.fr, « Nouvelles dépenses » (page refaite, relevée le 12/12/2026, S507)",2026-12-12,,« Nouvelles dépenses » du plan refait (A-2026-12-14-05)
+a.zemmour.z-interieur,zemmour.z-interieur,3.0,3.0,3.0,,-3.0,non,2032,S507,"budget2027.fr, « Nouvelles dépenses » (page refaite, relevée le 12/12/2026, S507)",2026-12-12,,« Nouvelles dépenses » du plan refait (A-2026-12-14-05)
+a.zemmour.z-ecole,zemmour.z-ecole,3.0,3.0,3.0,,-3.0,non,2032,S507,"budget2027.fr, « Nouvelles dépenses » (page refaite, relevée le 12/12/2026, S507)",2026-12-12,,« Nouvelles dépenses » du plan refait (A-2026-12-14-05)
+a.zemmour.z-communes,zemmour.z-communes,3.0,3.0,3.0,,-3.0,non,2032,S507,"budget2027.fr, « Nouvelles dépenses » (page refaite, relevée le 12/12/2026, S507)",2026-12-12,,« Nouvelles dépenses » du plan refait (A-2026-12-14-05)
+a.zemmour.z-agences,zemmour.z-agences,30.0,30.0,30.0,,30.0,non,2032,S507,"budget2027.fr, mesure n° 2 (page refaite, relevée le 12/12/2026, S507)",2026-12-12,,mesure n° 2 du plan refait (A-2026-12-14-07)
+a.zemmour.z-immigration,zemmour.z-immigration,9.0,9.0,9.0,,9.0,non,2032,S507,"budget2027.fr, mesure n° 6 (page refaite, relevée le 12/12/2026, S507)",2026-12-12,,mesure n° 6 du plan refait (A-2026-12-14-07)
+a.zemmour.z-autres,zemmour.z-autres,4.0,4.0,4.0,,4.0,non,2032,S507,"budget2027.fr, mesure n° 20 (page refaite, relevée le 12/12/2026, S507)",2026-12-12,,mesure n° 20 du plan refait (A-2026-12-14-07)
+a.zemmour.z-collectivites,zemmour.z-collectivites,22.0,22.0,22.0,,22.0,non,2032,S507,"budget2027.fr, mesure n° 4 (page refaite, relevée le 12/12/2026, S507)",2026-12-12,,mesure n° 4 du plan refait (A-2026-12-14-09)
+a.zemmour.z-assistanat,zemmour.z-assistanat,7.0,7.0,7.0,,7.0,non,2032,S507,"budget2027.fr, mesure n° 9 (page refaite, relevée le 12/12/2026, S507)",2026-12-12,,"37 Md€ annoncés, moins les 30 de l'assurance chômage comptés à leur ligne (A-2026-12-14-08)"

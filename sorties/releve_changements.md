@@ -1,5 +1,5 @@
 # Relevé des changements
 
-Grille du jour comparée à la dernière grille publiée (données du 2026-12-12).
+Grille du jour comparée à la dernière grille publiée (données du 2026-12-14).
 
 Aucun changement : la grille du jour est celle qui est publiée.

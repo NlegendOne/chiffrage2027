@@ -34,8 +34,8 @@ export function montant(mn: number, mx: number): string[] {
 }
 
 // Les deux moitiés de la phrase de la facture d'un programme, dans la page d'origine : ce qu'elle mesure, et son unité.
-export const FACTURE_QUOI = 'déficit non financé'
-export const FACTURE_UNITE = ' par ménage et par an en 2032, en moyenne (pas votre part)'
+export const FACTURE_QUOI = 'déficit supplémentaire'
+export const FACTURE_UNITE = ' par ménage et par an en 2032, en moyenne'
 
 export function creerSimulateur(D: any, SIM: any, Moteur: any) {
   const MES: Record<string, Record<string, [string, Niveau, string[]]>> = SIM.mesures
@@ -131,10 +131,10 @@ export function creerSimulateur(D: any, SIM: any, Moteur: any) {
 
   function factureCourte(c: any): { avant: string, montant?: string, apres?: string } {
     const sv = solde(c)
-    if (!sv) return { avant: 'Facture du programme : signe du solde non établi (liste à part)' }
+    if (!sv) return { avant: 'Déficit supplémentaire : signe du solde non établi (liste à part)' }
     const f = factureValeurs(c)
-    if (!f) return { avant: 'Facture du programme : en 2032, après vérification, il réduit le déficit' }
-    return { avant: 'Facture du programme : ' + FACTURE_QUOI + ' de ', montant: plage(f[0], f[1]) + ' €', apres: FACTURE_UNITE }
+    if (!f) return { avant: 'Déficit supplémentaire : aucun, le programme réduit le déficit en 2032, après vérification' }
+    return { avant: 'Déficit supplémentaire de ', montant: plage(f[0], f[1]) + ' €', apres: FACTURE_UNITE }
   }
 
   // La facture a sa propre échelle, commune à tous les programmes : la plus longue barre est la plus forte facture.
@@ -156,7 +156,7 @@ export function creerSimulateur(D: any, SIM: any, Moteur: any) {
     const f = factureValeurs(c)
     if (!f) return { texte: 'En 2032, après vérification (calcul de l\'auteur), le programme réduit le déficit : pas de déficit supplémentaire par ménage.', lien: true }
     return {
-      texte: 'Déficit non financé du programme en 2032 : ' + plage(f[0], f[1]) + ' € par ménage et par an, en moyenne nationale',
+      texte: 'Déficit supplémentaire du programme en 2032 : ' + plage(f[0], f[1]) + ' € par ménage et par an, en moyenne nationale',
       calcul: 'solde des mesures en 2032 après vérification, avec et sans les mesures juridiquement fragiles, ÷ ' + fmt(menages / 1e6, 1) + ' millions de ménages ; calcul de l\'auteur',
       garde: 'Ce n\'est pas la part de votre foyer : ce chiffre ne dit pas qui paiera ce déficit (impôts, économies ou dette), et il ne se retranche pas de votre gain.',
       lien: true

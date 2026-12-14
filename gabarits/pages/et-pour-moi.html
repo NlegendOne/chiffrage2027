@@ -241,7 +241,7 @@ footer .mention{font-weight:600}
   <h1>Et pour moi ? Ce que les programmes changeraient pour votre foyer</h1>
   <p class="lede">Le simulateur applique les mesures chiffrables de chaque programme aux barèmes 2026.</p>
   <ul class="mentions" aria-label="Conventions du calcul"><li>Barèmes 2026</li><li>Calcul statique</li><li>En année pleine</li><li>Sans effet sur l'emploi ni sur les prix</li></ul>
-  <p class="def-fac"><strong>Deux chiffres par programme.</strong> Votre gain ou votre perte : ce que ses mesures chiffrables changent pour votre foyer. Sa facture : le déficit qu'il laisse en 2032 après vérification, divisé entre tous les ménages. La facture est une moyenne nationale, pas votre part : on ne sait pas qui la paiera (impôts, économies ou dette). Les deux chiffres ne se soustraient pas l'un de l'autre.</p>
+  <p class="def-fac"><strong>Deux chiffres par programme.</strong> Votre gain ou votre perte : ce que ses mesures chiffrables changent pour votre foyer. Son déficit supplémentaire : le déficit qu'il ajoute en 2032 après vérification, divisé entre tous les ménages. C'est une moyenne nationale, pas votre part : on ne sait pas qui le paiera (impôts, économies ou dette). Les deux chiffres ne se soustraient pas l'un de l'autre.</p>
   <div class="meta-line" id="metaLine"></div>
   <details class="notice" id="incomplet"><summary><span><strong>Données incomplètes</strong> : ce qu'il faut savoir</span></summary><p id="incompletTxt"></p></details>
 </header></div>
@@ -765,11 +765,11 @@ function plage(lo, hi){ const a = Math.round(lo / 10) * 10, b = Math.round(hi / 
 function solde(c){ const g = c.grille; return g && g.liste_a_part === false ? [g.ca_tient.solde_avec_fragiles_md, g.ca_tient.solde_2032_md] : null; }
 function facCourt(c){
   const sv = solde(c), n = D.meta.nombre_menages.valeur;
-  if (!sv) return "Facture du programme : signe du solde non établi (liste à part)";
+  if (!sv) return "Déficit supplémentaire : signe du solde non établi (liste à part)";
   const mn = Math.min(sv[0], sv[1]), mx = Math.max(sv[0], sv[1]);
-  if (mn >= 0) return "Facture du programme : en 2032, après vérification, il réduit le déficit";
+  if (mn >= 0) return "Déficit supplémentaire : aucun, le programme réduit le déficit en 2032, après vérification";
   const lo = Math.max(0, -mx) * 1e9 / n, hi = -mn * 1e9 / n;
-  return "Facture du programme : déficit non financé de " + plage(lo, hi) + " € par ménage et par an en 2032, en moyenne (pas votre part)";
+  return "Déficit supplémentaire de " + plage(lo, hi) + " € par ménage et par an en 2032, en moyenne";
 }
 const OPEN = new Set();
 function rowHtml(id, mn, mx, L, dom, attr, detail){
@@ -784,7 +784,7 @@ function legendTxt(){
   return '<p><strong>Montants.</strong> Variation par an, signe écrit : « + » pour un gain, « - » pour une perte.</p>' +
     '<p><span class="k-plein" aria-hidden="true"></span>Barre pleine : borne basse ; <span class="k-hach" aria-hidden="true"></span>partie hachurée : écart entre les lectures possibles du texte ; <span class="k-zero" aria-hidden="true"></span>trait vertical : zéro.</p>' +
     '<h4>Niveaux de confiance</h4><dl class="niveaux">' + Object.keys(NIV).filter(k => def[k]).map(k => '<div><dt><span class="lvl ' + NIV[k] + '">' + LVL[NIV[k]] + '</span></dt><dd>' + esc(def[k]) + '</dd></div>').join("") + '</dl>' +
-    '<p><strong>Facture du programme.</strong> Sous chaque barre, le déficit non financé du programme ramené à un ménage : solde après vérification ÷ ' + fmt(nm.valeur / 1e6, 1) + ' millions de ménages, soit les ' + esc(nm.libelle) + ' ' + srcBtnA(nm.sources, "Source", "Source du nombre de ménages") + '. C\'est une moyenne nationale, pas la part de votre foyer : ce chiffre ne dit pas qui paiera ce déficit (impôts, économies ou dette), et il ne se retranche pas de votre gain.</p>';
+    '<p><strong>Déficit supplémentaire du programme.</strong> Sous chaque barre, le déficit non financé du programme ramené à un ménage : solde après vérification ÷ ' + fmt(nm.valeur / 1e6, 1) + ' millions de ménages, soit les ' + esc(nm.libelle) + ' ' + srcBtnA(nm.sources, "Source", "Source du nombre de ménages") + '. C\'est une moyenne nationale, pas la part de votre foyer : ce chiffre ne dit pas qui paiera ce déficit (impôts, économies ou dette), et il ne se retranche pas de votre gain.</p>';
 }
 let syn = "C2";
 const SOPEN = new Set();
@@ -918,13 +918,13 @@ function gainTxt(mn, mx){
 }
 function facture(c){
   const sv = solde(c), n = D.meta.nombre_menages.valeur;
-  const head = '<strong>Facture du programme, en moyenne par ménage.</strong> ';
+  const head = '<strong>Déficit supplémentaire du programme, en moyenne par ménage.</strong> ';
   if (!sv) return '<div class="facture">' + head + 'Signe du solde non établi (liste à part) : déficit par ménage non calculable.</div>';
   const mn = Math.min(sv[0], sv[1]), mx = Math.max(sv[0], sv[1]);
   const lien = ' <a href="' + esc(CFG.url_budget) + '#g-' + c.id + '">Voir la grille</a>';
   if (mn >= 0) return '<div class="facture">' + head + 'En 2032, après vérification (calcul de l\'auteur), le programme réduit le déficit : pas de déficit supplémentaire par ménage.' + lien + '</div>';
   const lo = Math.max(0, -mx) * 1e9 / n, hi = -mn * 1e9 / n;
-  return '<div class="facture">' + head + 'Déficit non financé du programme en 2032 : ' + plage(lo, hi) + ' € par ménage et par an, en moyenne nationale (solde des mesures en 2032 après vérification, avec et sans les mesures juridiquement fragiles, ÷ ' + fmt(n / 1e6, 1) + ' millions de ménages ' + srcBtnA(D.meta.nombre_menages.sources, "Source", "Source du nombre de ménages") + ' ; calcul de l\'auteur). Ce n\'est pas la part de votre foyer : ce chiffre ne dit pas qui paiera ce déficit (impôts, économies ou dette), et il ne se retranche pas de votre gain.' + lien + '</div>';
+  return '<div class="facture">' + head + 'Déficit supplémentaire du programme en 2032 : ' + plage(lo, hi) + ' € par ménage et par an, en moyenne nationale (solde des mesures en 2032 après vérification, avec et sans les mesures juridiquement fragiles, ÷ ' + fmt(n / 1e6, 1) + ' millions de ménages ' + srcBtnA(D.meta.nombre_menages.sources, "Source", "Source du nombre de ménages") + ' ; calcul de l\'auteur). Ce n\'est pas la part de votre foyer : ce chiffre ne dit pas qui paiera ce déficit (impôts, économies ou dette), et il ne se retranche pas de votre gain.' + lien + '</div>';
 }
 function compute(){
   const x = inp();
