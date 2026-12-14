@@ -5736,9 +5736,9 @@
     "id": "L1",
     "rang": 0,
     "theme": null,
-    "libelle": "Non-remplacement de 800 000 départs administratifs sur le quinquennat (sur 2,3 millions de départs naturels)",
-    "annonce_md": 40.0,
-    "annonce": "+40,0",
+    "libelle": "Suppression de 800 000 postes d'agents publics",
+    "annonce_md": 43.0,
+    "annonce": "+43,0",
     "compte_md": 47.76,
     "compte": "+47,8",
     "fragile": false,
@@ -5747,7 +5747,7 @@
     "detail": [
      "Verdict : favorable au solde (montant annoncé inférieur au repère).",
      "800 000 postes x 59 700 € par poste (calcul de l'auteur, méthode, § 2 : rémunération des salariés des administrations publiques en 2025, cotisations employeur comprises, divisée par leur emploi en équivalent temps plein, Insee, comptes nationaux ; même coût par poste pour tous les candidats) = 47,76 Md€. Le plan compte 40 Md€ : montant inférieur au repère, sans effet défavorable sur le solde. Il compte 800 000 départs sur 2,3 millions de départs naturels, toutes causes (DGAFP : 481 600 sorties en 2024), et non sur les seuls départs à la retraite. Origine : calcul de l'auteur à partir de données officielles (Insee), 2025.",
-     "Dans le solde de 2032 : Le plan annonce 40 Md€. Repère : 800 000 x 59 700 € = 47,76 Md€. Le montant annoncé est inférieur au repère : c'est favorable au solde, et nous comptons le repère (méthode, § 2 : même règle que pour un coût annoncé supérieur au repère). Autre hypothèse : 40 Md€, le chiffre du plan."
+     "Dans le solde de 2032 : La page annonce 43 Md€ pour la suppression de 800 000 postes d'agents publics. Repère : 800 000 x 59 700 € = 47,76 Md€. Le montant annoncé est inférieur au repère : c'est favorable au solde, et nous comptons le repère (méthode, § 2 : même règle que pour un coût annoncé supérieur au repère). Autre hypothèse : 43 Md€, le chiffre du plan. Historique : 40 Md€ pour le non-remplacement de 800 000 départs administratifs dans la version du 07/12/2026."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -5758,8 +5758,8 @@
     "rang": 1,
     "theme": null,
     "libelle": "Fin de la politique de la ville",
-    "annonce_md": 8.0,
-    "annonce": "+8,0",
+    "annonce_md": 7.0,
+    "annonce": "+7,0",
     "compte_md": 1.707,
     "compte": "+1,7",
     "fragile": false,
@@ -5767,7 +5767,7 @@
     "verdict": "Surestimé",
     "detail": [
      "Ce qui disparaît avec la politique de la ville, ce sont ses dépenses propres, pas les crédits de droit commun que le document de politique transversale « Ville » recense dans les quartiers (prestations, écoles, police : 19,98 Md€ au PLF 2026, dont 12,62 Md€ de prime d'activité et autres prestations ; selon le Sénat, cette « évaluation ne peut pas être considérée comme un chiffrage réel »). Repère de 0,751 Md€, crédits de l'État au PLF 2027 (programme 147, 0,6191 ; dotation politique de la ville, 0,1316 en crédits de paiement ; Sénat, rapports généraux du 19/11/2026), à 1,707 Md€ en 2032 (calcul de l'auteur) : programme 147 hors contribution de l'État au renouvellement urbain (0,4905), paiements du nouveau programme national de renouvellement urbain (NPNRU) par l'ANRU, quelle que soit leur ressource (État, Action Logement, bailleurs ; 4,6 Md€ de 2028 à 2032 selon le Sénat, rapport d'information n° 616, soit 0,92 par an), dotation politique de la ville (0,1316) et dépenses fiscales de la politique de la ville encore en vigueur en 2032 (0,165 : nouvelle exonération en quartier prioritaire, 0,155 à terme, et foncière solidaire, 0,010 ; l'abattement de taxe foncière prend fin en 2031 et le coût de l'exonération des zones franches en 2032 n'est pas trouvé). L'ANRU, Action Logement Services et la Caisse de garantie du logement locatif social sont des administrations publiques (Insee, liste des ODAC, 2023). Écart : de 6,293 à 7,249 Md€ (8 - 1,707 ; 8 - 0,751). Origine : données officielles (Sénat, PLF 2027 et rapport n° 616) ; calcul de l'auteur, 2027 et 2032.",
-     "Dans le solde de 2032 : Le plan annonce 8 Md€. Nous comptons 1,707 Md€, avec le plus petit écart de nos fourchettes (6,293 Md€) : notre incertitude profite au candidat. Autre hypothèse : 0,751 Md€ (écart de 7,249 Md€)."
+     "Dans le solde de 2032 : Le plan annonce 7 Md€. Nous comptons 1,707 Md€, avec le plus petit écart de nos fourchettes (5,293 Md€) : notre incertitude profite au candidat. Autre hypothèse : 0,751 Md€ (écart de 6,249 Md€). Historique : 8 Md€ dans la version du 07/12/2026."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -5780,18 +5780,17 @@
     "libelle": "Suppression de l'Anah",
     "annonce_md": 6.0,
     "annonce": "+6,0",
-    "compte_md": 4.01,
-    "compte": "+4,0",
+    "compte_md": 0,
+    "compte": "0,0",
     "fragile": false,
-    "facon": "confrontee",
-    "verdict": "Surestimé",
+    "facon": "remplacee",
+    "verdict": null,
     "detail": [
-     "Anah : 4,01 Md€ de budget d'aides en 2026 après un gel de crédits (délibération du 14/10/2026, LCP du 15/10/2026 ; 4,38 Md€ votés à l'origine), dont 1,4 Md€ de dotation de l'État en 2026 et 1,2 Md€ en 2027 (annexe au projet de loi de finances pour 2027, d'après l'AFP). Écart : de 1,99 à 4,8 Md€ (6 - 4,01 ; 6 - 1,2). Origine : donnée officielle relayée par LCP et l'AFP, 2026.",
-     "Dans le solde de 2032 : Le plan annonce 6 Md€. Nous comptons 4,01 Md€, avec le plus petit écart de nos fourchettes (1,99 Md€) : notre incertitude profite au candidat. Autre hypothèse : 1,2 Md€ (écart de 4,8 Md€)."
+     "Ligne de la version du 07/12/2026, que le plan refait (budget2027.fr, relevé le 12/12/2026) ne cite plus ; la version la plus récente est seule analysée (méthode, § 2, règle 7). Voir la ligne « Suppression d'agences et d'opérateurs de l'État »."
     ],
     "phare": false,
-    "hors_annonce": false,
-    "hors_mesure": false
+    "hors_annonce": true,
+    "hors_mesure": true
    },
    {
     "id": "L9",
@@ -5800,24 +5799,23 @@
     "libelle": "Suppression de l'Ademe, hors soutien aux renouvelables, compté à part",
     "annonce_md": 3.4,
     "annonce": "+3,4",
-    "compte_md": 3.4,
-    "compte": "+3,4",
+    "compte_md": 0,
+    "compte": "0,0",
     "fragile": false,
-    "facon": "confrontee",
-    "verdict": "Surestimé possible",
+    "facon": "remplacee",
+    "verdict": null,
     "detail": [
-     "Ademe : 2,094 Md€ d'autorisations d'engagement au PLF 2026 ; 3,4 Md€ de crédits gérés pour le compte de l'État selon l'agence (Reporterre, 2025). Écart : de 0 à 1,31 Md€ (3,4 - 2,094). Origine : donnée officielle (PLF 2026) ; chiffre de l'agence relayé par la presse, 2025 et 2026.",
-     "Dans le solde de 2032 : Le plan annonce 3,4 Md€. Nous comptons 3,4 Md€, avec le plus petit écart de nos fourchettes (0 Md€) : notre incertitude profite au candidat. Autre hypothèse : 2,09 Md€ (écart de 1,31 Md€)."
+     "Ligne de la version du 07/12/2026, que le plan refait (budget2027.fr, relevé le 12/12/2026) ne cite plus ; la version la plus récente est seule analysée (méthode, § 2, règle 7). Voir la ligne « Suppression d'agences et d'opérateurs de l'État »."
     ],
     "phare": false,
-    "hors_annonce": false,
-    "hors_mesure": false
+    "hors_annonce": true,
+    "hors_mesure": true
    },
    {
     "id": "L14",
     "rang": 4,
     "theme": null,
-    "libelle": "Suppression de l'aide publique au développement et de l'AFD",
+    "libelle": "Suppression de l'aide publique au développement",
     "annonce_md": 14.0,
     "annonce": "+14,0",
     "compte_md": 3.17,
@@ -5827,9 +5825,9 @@
     "verdict": "Surestimé",
     "detail": [
      "Crédits de la mission Aide publique au développement : 3,17 Md€ en 2027 (Sénat). Les 13,9 Md€ d'APD au sens de l'OCDE (2023) comprennent des dépenses hors de cette mission (allègements de dette, étudiants, réfugiés, part européenne) que la suppression de l'APD et de l'AFD ne fait pas disparaître du budget. Origine : donnée officielle (Sénat, PLF 2027), 2026.",
-     "Dans le solde de 2032 : Le plan annonce 14 Md€. Nous comptons 3,17 Md€, le repère (écart de 10,83 Md€)."
+     "Dans le solde de 2032 : Le plan annonce 14 Md€. Nous comptons 3,17 Md€, le repère (écart de 10,83 Md€). Historique : même montant dans la version du 07/12/2026, qui nommait aussi l'AFD."
     ],
-    "phare": true,
+    "phare": false,
     "hors_annonce": false,
     "hors_mesure": false
    },
@@ -5843,14 +5841,14 @@
     "compte_md": 0,
     "compte": "0,0",
     "fragile": false,
-    "facon": "non",
+    "facon": "remplacee",
     "verdict": null,
     "detail": [
-     "Le plan écrit : « Fin de la gratuité des études pour les étudiants étrangers. 4 Md€ ». Le montant des droits demandés n'est pas publié : la mesure n'est pas chiffrable, et rien n'est compté, comme pour la hausse des frais de scolarité du dossier du RN (même grille pour tous les candidats). Autre hypothèse : 3,7 Md€, coût total des étudiants étrangers, Européens compris (Campus France, 2022), qui est un plafond et non une estimation de l'économie."
+     "Ligne de la version du 07/12/2026, que le plan refait (budget2027.fr, relevé le 12/12/2026) ne cite plus ; la version la plus récente est seule analysée (méthode, § 2, règle 7). Voir la ligne « Réforme de l'enseignement supérieur et de la formation professionnelle »."
     ],
     "phare": false,
-    "hors_annonce": false,
-    "hors_mesure": false
+    "hors_annonce": true,
+    "hors_mesure": true
    },
    {
     "id": "L17",
@@ -5859,25 +5857,23 @@
     "libelle": "Fin de l'AME",
     "annonce_md": 1.3,
     "annonce": "+1,3",
-    "compte_md": 1.3,
-    "compte": "+1,3",
+    "compte_md": 0,
+    "compte": "0,0",
     "fragile": false,
-    "facon": "confrontee",
-    "verdict": "Surestimé possible",
+    "facon": "remplacee",
+    "verdict": null,
     "detail": [
-     "Verdict : surestimé possible (montant dans la fourchette des repères, de 1,21 à 1,57 Md€).",
-     "Fin de l'AME sans remplacement : 1,21 Md€ de crédits et environ 1,57 Md€ de dépense réelle attendue en 2027 (Sénat, PLF 2027, mission Santé) ; 0,7 Md€ pour une AME remplacée par une aide d'urgence, autre mesure (Institut Montaigne, 2024). 1,3 Md€ entre dans la fourchette. Origine : donnée officielle (Sénat) ; chiffrage d'un tiers (Institut Montaigne), 2024 et 2026.",
-     "Dans le solde de 2032 : Le plan annonce 1,3 Md€. Nous comptons 1,3 Md€, avec le plus petit écart de nos fourchettes (0 Md€) : notre incertitude profite au candidat. Autre hypothèse : 1,21 Md€ (écart de 0,09 Md€)."
+     "Ligne de la version du 07/12/2026, que le plan refait (budget2027.fr, relevé le 12/12/2026) ne cite plus ; la version la plus récente est seule analysée (méthode, § 2, règle 7). Voir la ligne « Autres économies sur l'immigration et l'asile »."
     ],
     "phare": false,
-    "hors_annonce": false,
-    "hors_mesure": false
+    "hors_annonce": true,
+    "hors_mesure": true
    },
    {
     "id": "L21",
     "rang": 7,
     "theme": null,
-    "libelle": "Privatisation de l'audiovisuel public (+ cession d'actifs non chiffrée)",
+    "libelle": "Privatisation de l'audiovisuel public",
     "annonce_md": 4.0,
     "annonce": "+4,0",
     "compte_md": 3.82,
@@ -5887,7 +5883,7 @@
     "verdict": "Surestimé",
     "detail": [
      "Privatisation hors France Médias Monde : 2 Md€ (Institut Montaigne, programme du RN, 2024) ; concours publics à l'audiovisuel public : 3,82 Md€ au PLF 2027. Écart : de 0,18 à 2 Md€ (4 - 3,82 ; 4 - 2). Origine : chiffrage d'un tiers (Institut Montaigne) ; donnée officielle (PLF 2027), 2024 et 2026.",
-     "Dans le solde de 2032 : Le plan annonce 4 Md€. Nous comptons 3,82 Md€, avec le plus petit écart de nos fourchettes (0,18 Md€) : notre incertitude profite au candidat. Autre hypothèse : 2 Md€ (écart de 2 Md€)."
+     "Dans le solde de 2032 : Le plan annonce 4 Md€. Nous comptons 3,82 Md€, avec le plus petit écart de nos fourchettes (0,18 Md€) : notre incertitude profite au candidat. Autre hypothèse : 2 Md€ (écart de 2 Md€). Historique : même montant dans la version du 07/12/2026, qui mentionnait aussi une cession d'actifs non chiffrée."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -5897,18 +5893,18 @@
     "id": "L3",
     "rang": 8,
     "theme": null,
-    "libelle": "Prestations non contributives (RSA, APL, allocations familiales) réservées aux citoyens français",
-    "annonce_md": 17.5,
-    "annonce": "+17,5",
-    "compte_md": 17.5,
-    "compte": "+17,5",
+    "libelle": "Prestations sociales non contributives réservées aux Français",
+    "annonce_md": 19.0,
+    "annonce": "+19,0",
+    "compte_md": 19.0,
+    "compte": "+19,0",
     "fragile": true,
     "facon": "fragile",
     "verdict": null,
     "detail": [
-     "Le plan chiffre la mesure par une fourchette. Elle n'est pas confrontée à un repère : le seul chiffrage d'un tiers trouvé couvre moins de prestations que le plan. Nous comptons 17,5 Md€, le milieu de la fourchette du plan, mais seulement avec les mesures fragiles : la mesure est juridiquement fragile, hors du solde principal."
+     "La page chiffre la mesure à 19 Md€. Elle n'est pas confrontée à un repère : le seul chiffrage d'un tiers trouvé couvre moins de prestations que le plan. Nous comptons 19 Md€, le chiffre de la page, mais seulement avec les mesures fragiles : la mesure est juridiquement fragile, hors du solde principal. Historique : fourchette de 15 à 20 Md€ pour le RSA, les APL et les allocations familiales dans la version du 07/12/2026 (milieu compté, 17,5 Md€)."
     ],
-    "phare": true,
+    "phare": false,
     "hors_annonce": false,
     "hors_mesure": false
    },
@@ -5916,16 +5912,16 @@
     "id": "L4",
     "rang": 9,
     "theme": null,
-    "libelle": "RSA limité à trois ans pour les personnes en capacité de travailler",
-    "annonce_md": 4.8,
-    "annonce": "+4,8",
-    "compte_md": 4.8,
-    "compte": "+4,8",
+    "libelle": "Limitation à trois ans du RSA",
+    "annonce_md": 6.0,
+    "annonce": "+6,0",
+    "compte_md": 6.0,
+    "compte": "+6,0",
     "fragile": false,
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Ligne précise, sans repère d'un tiers (le calcul du plan repose sur des données de la DREES) : nous comptons le montant du plan. Aucun obstacle juridique n'est documenté (ni décision du Conseil constitutionnel ni avis du Conseil d'État sur une durée maximale du RSA ; la conditionnalité a été validée sous réserve le 14/12/2023, loi pour le plein emploi) : la ligne n'est pas classée fragile, comme la durée du RSA limitée d'Édouard Philippe."
+     "Ligne précise, sans repère d'un tiers : nous comptons 6 Md€, le montant du plan. Aucun obstacle juridique n'est documenté (ni décision du Conseil constitutionnel ni avis du Conseil d'État sur une durée maximale du RSA ; la conditionnalité a été validée sous réserve le 14/12/2023, loi pour le plein emploi) : la ligne n'est pas classée fragile, comme la durée du RSA limitée d'Édouard Philippe. Historique : 4,8 Md€ dans la version du 07/12/2026, avec un calcul sur des données de la DREES que la page refaite ne donne plus."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -5935,7 +5931,7 @@
     "id": "L6",
     "rang": 10,
     "theme": null,
-    "libelle": "Fin du soutien public aux renouvelables intermittentes",
+    "libelle": "Fin du soutien public aux énergies renouvelables",
     "annonce_md": 8.0,
     "annonce": "+8,0",
     "compte_md": 8.0,
@@ -5944,7 +5940,7 @@
     "facon": "fragile",
     "verdict": null,
     "detail": [
-     "Le plan chiffre la mesure à 8 Md€. Mettre fin aux contrats en cours toucherait des contrats légalement conclus : la loi ne peut y porter atteinte sans motif d'intérêt général suffisant (Conseil constitutionnel, 28 décembre 2020). Le plan ne dit pas s'il vise les contrats en cours ; la part qui viendrait des seuls nouveaux contrats n'est pas trouvée dans le rapport de la Cour des comptes de mars 2026, et la ligne entière est classée fragile (lecture de l'auteur). Nous comptons 8 Md€, le montant annoncé, mais seulement avec les mesures fragiles : la mesure est hors du solde principal."
+     "La page chiffre la mesure à 8 Md€. Mettre fin aux contrats en cours toucherait des contrats légalement conclus : la loi ne peut y porter atteinte sans motif d'intérêt général suffisant (Conseil constitutionnel, 28 décembre 2020). Le plan ne dit pas s'il vise les contrats en cours ; la part qui viendrait des seuls nouveaux contrats n'est pas trouvée dans le rapport de la Cour des comptes de mars 2026, et la ligne entière est classée fragile (lecture de l'auteur). Nous comptons 8 Md€, le montant annoncé, mais seulement avec les mesures fragiles : la mesure est hors du solde principal. Historique : même montant dans la version du 07/12/2026, qui visait les renouvelables « intermittentes »."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -5954,16 +5950,16 @@
     "id": "L15",
     "rang": 11,
     "theme": null,
-    "libelle": "Retour au budget de l'UE d'avant le Covid et dotation française",
-    "annonce_md": 14.0,
-    "annonce": "+14,0",
-    "compte_md": 14.0,
-    "compte": "+14,0",
+    "libelle": "Retour au budget de l'Union européenne d'avant le Covid",
+    "annonce_md": 18.0,
+    "annonce": "+18,0",
+    "compte_md": 18.0,
+    "compte": "+18,0",
     "fragile": true,
     "facon": "fragile",
     "verdict": null,
     "detail": [
-     "Le plan chiffre la mesure à 14 Md€. Elle n'est pas confrontée à un repère : la seconde partie de la mesure n'est pas définie. Nous comptons 14 Md€, le montant annoncé, mais seulement avec les mesures fragiles : la mesure est juridiquement fragile, hors du solde principal."
+     "La page chiffre la mesure à 18 Md€. Elle n'est pas confrontée à un repère : la page ne dit ni quel budget d'avant le Covid est visé ni comment la contribution française serait réduite. Nous comptons 18 Md€, le montant annoncé, mais seulement avec les mesures fragiles : la mesure est juridiquement fragile, hors du solde principal. Historique : 14 Md€ dans la version du 07/12/2026, qui y ajoutait la dotation française sans la définir."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -5973,7 +5969,7 @@
     "id": "L2",
     "rang": 12,
     "theme": null,
-    "libelle": "Gains de productivité de l'IA dans les fonctions administratives (rapport IGF-IGAS 2025 cité)",
+    "libelle": "Gains de productivité grâce à l'intelligence artificielle",
     "annonce_md": 5.0,
     "annonce": "+5,0",
     "compte_md": 0,
@@ -5982,7 +5978,7 @@
     "facon": "non",
     "verdict": null,
     "detail": [
-     "Rien n'est compté : les gains de productivité de l'IA n'ont pas de paramètre, et le rapport est cité sans chiffre. Autre hypothèse, la plus favorable au candidat : le montant annoncé."
+     "Rien n'est compté : les gains de productivité de l'IA n'ont pas de paramètre. Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : même montant dans la version du 07/12/2026, qui citait un rapport IGF-IGAS de 2025 sans en donner le chiffre."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -5998,14 +5994,14 @@
     "compte_md": 0,
     "compte": "0,0",
     "fragile": false,
-    "facon": "non",
+    "facon": "remplacee",
     "verdict": null,
     "detail": [
-     "Rien n'est compté : la lutte contre la fraude n'a pas d'instrument chiffrable. Autre hypothèse, la plus favorable au candidat : le montant annoncé."
+     "Ligne remplacée par deux lignes du plan refait (budget2027.fr, relevé le 12/12/2026) : « Lutte contre les abus du modèle social » et « Retrait des aides sociales aux délinquants et criminels »."
     ],
     "phare": false,
-    "hors_annonce": false,
-    "hors_mesure": false
+    "hors_annonce": true,
+    "hors_mesure": true
    },
    {
     "id": "L10",
@@ -6014,17 +6010,17 @@
     "libelle": "Suppression de la mise en relation de France Travail",
     "annonce_md": 4.0,
     "annonce": "+4,0",
-    "compte_md": 4.0,
-    "compte": "+4,0",
+    "compte_md": 0,
+    "compte": "0,0",
     "fragile": false,
-    "facon": "creditee",
+    "facon": "remplacee",
     "verdict": null,
     "detail": [
-     "Mesure précise (suppression de la mise en relation), sans repère public : nous comptons le chiffre du candidat. Cette ligne est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Ligne de la version du 07/12/2026, que le plan refait (budget2027.fr, relevé le 12/12/2026) ne cite plus ; la version la plus récente est seule analysée (méthode, § 2, règle 7). Voir la ligne « Suppression d'agences et d'opérateurs de l'État »."
     ],
     "phare": false,
-    "hors_annonce": false,
-    "hors_mesure": false
+    "hors_annonce": true,
+    "hors_mesure": true
    },
    {
     "id": "L11",
@@ -6033,18 +6029,17 @@
     "libelle": "Suppression des ARS",
     "annonce_md": 1.0,
     "annonce": "+1,0",
-    "compte_md": 0.809,
-    "compte": "+0,81",
+    "compte_md": 0,
+    "compte": "0,0",
     "fragile": false,
-    "facon": "confrontee",
-    "verdict": "Surestimé",
+    "facon": "remplacee",
+    "verdict": null,
     "detail": [
-     "Fonctionnement des agences régionales de santé en 2026 : subvention de l'État de 625,9 M€ en loi de finances pour 2026 (commission des finances du Sénat, note de présentation du PLF 2027, mission « Travail et emploi », p. 47, d'après les documents budgétaires) et contribution des régimes obligatoires d'assurance maladie de 183,2 M€ (arrêté du 19/01/2026, JO du 23/01/2026), soit 0,809 Md€ (calcul de l'auteur). Selon le projet annuel de performances 2026 (p. 238, lu sur le document), ce sont les deux financements du fonctionnement des agences ; les subventions d'autres programmes et la contribution de la CNSA qu'il cite (p. 240) : montants non trouvés. Le fonds d'intervention régional finance des soins et des actions de prévention que le plan ne dit pas arrêter : non compté. Le plan compte 1 Md€. Origine : données officielles (loi de finances pour 2026, d'après la commission des finances du Sénat ; arrêté du 19/01/2026), additionnées par l'auteur, 2026.",
-     "Dans le solde de 2032 : Le plan annonce 1 Md€. Nous comptons 0,809 Md€, le fonctionnement des agences régionales de santé en 2026 (subvention de l'État en loi de finances et contribution de l'assurance maladie, calcul de l'auteur). Le fonds d'intervention régional, qui finance des soins et de la prévention, n'est pas compté : le plan ne dit pas arrêter ces dépenses."
+     "Ligne de la version du 07/12/2026, que le plan refait (budget2027.fr, relevé le 12/12/2026) ne cite plus ; la version la plus récente est seule analysée (méthode, § 2, règle 7). Voir la ligne « Suppression d'agences et d'opérateurs de l'État »."
     ],
     "phare": false,
-    "hors_annonce": false,
-    "hors_mesure": false
+    "hors_annonce": true,
+    "hors_mesure": true
    },
    {
     "id": "L12",
@@ -6053,17 +6048,17 @@
     "libelle": "Suppression d'autres structures (Arcom, Conseil national du bruit, HCE, Observatoire de la laïcité, Haut Comité pour le logement…)",
     "annonce_md": 1.0,
     "annonce": "+1,0",
-    "compte_md": 0.04998,
-    "compte": "+0,05",
+    "compte_md": 0,
+    "compte": "0,0",
     "fragile": true,
     "facon": "fragile",
     "verdict": null,
     "detail": [
-     "Le candidat chiffre à 1 Md€ la suppression d'« autres structures » (Arcom, Conseil national du bruit, HCE, Observatoire de la laïcité, Haut Comité pour le logement…), liste ouverte. Un seul élément a un budget officiel : l'Arcom, 49,98 M€ de crédits au projet de loi de finances pour 2027 (Sénat, S496). Pour le Conseil national du bruit, le HCE et le Haut Comité pour le logement, aucun budget propre n'a été trouvé ; l'Observatoire de la laïcité a déjà été supprimé en 2021. Nous comptons 0,050 Md€, mais seulement dans le solde avec les mesures juridiquement fragiles : l'Arcom est le coordinateur pour les services numériques que le règlement européen sur les services numériques oblige la France à désigner (art. 49 ; Conseil d'État, 17/10/2025, S497), et le candidat ne dit pas qui reprendrait ses missions (méthode, § 1 et § 2, règle 19). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : jusqu'au 11/12/2026, rien n'était compté, la liste étant ouverte (choix de l'auteur du 11/12/2026)."
+     "Ligne de la version du 07/12/2026, que le plan refait (budget2027.fr, relevé le 12/12/2026) ne cite plus ; la version la plus récente est seule analysée (méthode, § 2, règle 7). Voir la ligne « Suppression d'agences et d'opérateurs de l'État »."
     ],
     "phare": false,
-    "hors_annonce": false,
-    "hors_mesure": false
+    "hors_annonce": true,
+    "hors_mesure": true
    },
    {
     "id": "L13",
@@ -6072,17 +6067,17 @@
     "libelle": "Suppression du CESE et des Ceser",
     "annonce_md": 0.066,
     "annonce": "+0,07",
-    "compte_md": 0.066,
-    "compte": "+0,07",
+    "compte_md": 0,
+    "compte": "0,0",
     "fragile": true,
     "facon": "fragile",
     "verdict": null,
     "detail": [
-     "Le candidat chiffre la suppression du CESE et des Ceser à 0,066 Md€. Mesure précise, sans chiffrage d'un tiers de la même mesure : nous comptons le chiffre du candidat, 0,066 Md€, mais seulement avec les mesures fragiles. Le CESE est institué par la Constitution (articles 69 à 71), et le supprimer demande de la réviser : la mesure est hors du solde principal. Historique : jusqu'au 10/12/2026, la ligne était comptée au solde principal ; elle est classée fragile par le critère appliqué le même jour à la même mesure chez un autre candidat (choix de l'auteur du 10/12/2026)."
+     "Ligne de la version du 07/12/2026, que le plan refait (budget2027.fr, relevé le 12/12/2026) ne cite plus ; la version la plus récente est seule analysée (méthode, § 2, règle 7). Voir la ligne « Suppression d'agences et d'opérateurs de l'État »."
     ],
     "phare": false,
-    "hors_annonce": false,
-    "hors_mesure": false
+    "hors_annonce": true,
+    "hors_mesure": true
    },
    {
     "id": "L18",
@@ -6094,14 +6089,14 @@
     "compte_md": 0,
     "compte": "0,0",
     "fragile": false,
-    "facon": "non",
+    "facon": "remplacee",
     "verdict": null,
     "detail": [
-     "Rien n'est compté : le plan ne donne pas le montant de la hausse des visas. Autre hypothèse, la plus favorable au candidat : le montant annoncé."
+     "Ligne de la version du 07/12/2026, que le plan refait (budget2027.fr, relevé le 12/12/2026) ne cite plus ; la version la plus récente est seule analysée (méthode, § 2, règle 7). Voir la ligne « Autres économies sur l'immigration et l'asile »."
     ],
     "phare": false,
-    "hors_annonce": false,
-    "hors_mesure": false
+    "hors_annonce": true,
+    "hors_mesure": true
    },
    {
     "id": "L19",
@@ -6110,17 +6105,17 @@
     "libelle": "Hébergement d'urgence interdit aux étrangers en situation irrégulière",
     "annonce_md": 0.7,
     "annonce": "+0,7",
-    "compte_md": 0.7,
-    "compte": "+0,7",
+    "compte_md": 0,
+    "compte": "0,0",
     "fragile": false,
-    "facon": "creditee",
+    "facon": "remplacee",
     "verdict": null,
     "detail": [
-     "Mesure précise, que personne n'a chiffrée : nous comptons le chiffre du candidat. Cette ligne est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne. Il existe un plafond brut, qui n'est pas une économie : le parc généraliste coûtait 2,3 Md€ en 2024 pour 192 570 personnes, dont 39 000 à 78 000 en situation irrégulière (IGF, IGAS et IGA, 2025 ; la borne haute est une extrapolation que la mission dit fragile). La ligne n'est pas classée juridiquement fragile : le texte en cause est une loi ordinaire. En droit, le Comité européen des droits sociaux a jugé en 2014, contre les Pays-Bas, que refuser l'hébergement d'urgence aux adultes en situation irrégulière violait la Charte sociale européenne ; aucune décision visant la France n'a été trouvée."
+     "Ligne de la version du 07/12/2026, que le plan refait (budget2027.fr, relevé le 12/12/2026) ne cite plus ; la version la plus récente est seule analysée (méthode, § 2, règle 7). Voir la ligne « Autres économies sur l'immigration et l'asile »."
     ],
     "phare": false,
-    "hors_annonce": false,
-    "hors_mesure": false
+    "hors_annonce": true,
+    "hors_mesure": true
    },
    {
     "id": "L20",
@@ -6129,17 +6124,17 @@
     "libelle": "Aide juridictionnelle réservée aux Français",
     "annonce_md": 0.1,
     "annonce": "+0,1",
-    "compte_md": 0.1,
-    "compte": "+0,1",
+    "compte_md": 0,
+    "compte": "0,0",
     "fragile": true,
     "facon": "fragile",
     "verdict": null,
     "detail": [
-     "Le plan chiffre la mesure à 0,1 Md€. Il n'existe aucun repère de la même mesure. Nous comptons 0,1 Md€, le montant annoncé, mais seulement avec les mesures fragiles : le 28 mai 2024, le Conseil constitutionnel a censuré, au nom de l'égalité devant la justice, l'exclusion des étrangers en situation irrégulière de l'aide juridictionnelle, et réserver cette aide aux Français va plus loin. La mesure est hors du solde principal."
+     "Ligne de la version du 07/12/2026, que le plan refait (budget2027.fr, relevé le 12/12/2026) ne cite plus ; la version la plus récente est seule analysée (méthode, § 2, règle 7). Voir la ligne « Autres économies sur l'immigration et l'asile »."
     ],
     "phare": false,
-    "hors_annonce": false,
-    "hors_mesure": false
+    "hors_annonce": true,
+    "hors_mesure": true
    },
    {
     "id": "L22",
@@ -6151,14 +6146,14 @@
     "compte_md": 0,
     "compte": "0,0",
     "fragile": false,
-    "facon": "non",
+    "facon": "remplacee",
     "verdict": null,
     "detail": [
-     "Rien n'est compté : le critère « politisées » n'est pas défini. Autre hypothèse, la plus favorable au candidat : le montant annoncé."
+     "Ligne de la version du 07/12/2026, que le plan refait (budget2027.fr, relevé le 12/12/2026) ne cite plus ; la version la plus récente est seule analysée (méthode, § 2, règle 7). Voir la ligne « Autres économies »."
     ],
     "phare": false,
-    "hors_annonce": false,
-    "hors_mesure": false
+    "hors_annonce": true,
+    "hors_mesure": true
    },
    {
     "id": "L23",
@@ -6167,18 +6162,17 @@
     "libelle": "Subventions à la presse",
     "annonce_md": 0.2,
     "annonce": "+0,2",
-    "compte_md": 0.178,
-    "compte": "+0,18",
+    "compte_md": 0,
+    "compte": "0,0",
     "fragile": false,
-    "facon": "confrontee",
-    "verdict": "Surestimé",
+    "facon": "remplacee",
+    "verdict": null,
     "detail": [
-     "Aides directes à la presse (programme 180, action « Aides à la presse ») : près de 178 M€ de crédits de paiement au PLF 2027 (Sénat, avis de la commission de la culture). Les aides fiscales à la presse n'en font pas partie. Origine : donnée officielle (Sénat, PLF 2027), 2027.",
-     "Dans le solde de 2032 : Le plan annonce 0,2 Md€ pour la suppression des subventions à la presse. Nous comptons 0,178 Md€, le repère : les aides directes à la presse, près de 178 M€ de crédits de paiement au PLF 2027 (Sénat, avis sur le programme 180, S494) ; écart de 0,022 Md€. Le plan parle de subventions : les aides fiscales à la presse ne sont pas comptées, il ne dit pas les supprimer. Historique : jusqu'au 11/12/2026, la ligne était comptée au chiffre du candidat, les 0,022 Md€ au-delà de la donnée officielle étant rapportés à une assiette élargie aux dépenses fiscales ; elle est désormais confrontée, comme les autres suppressions du plan (choix de l'auteur du 11/12/2026)."
+     "Ligne de la version du 07/12/2026, que le plan refait (budget2027.fr, relevé le 12/12/2026) ne cite plus ; la version la plus récente est seule analysée (méthode, § 2, règle 7). Voir la ligne « Autres économies »."
     ],
     "phare": false,
-    "hors_annonce": false,
-    "hors_mesure": false
+    "hors_annonce": true,
+    "hors_mesure": true
    },
    {
     "id": "L24",
@@ -6187,18 +6181,17 @@
     "libelle": "Subventions aux syndicats",
     "annonce_md": 0.1,
     "annonce": "+0,1",
-    "compte_md": 0.035,
-    "compte": "+0,04",
+    "compte_md": 0,
+    "compte": "0,0",
     "fragile": false,
-    "facon": "confrontee",
-    "verdict": "Surestimé",
+    "facon": "remplacee",
+    "verdict": null,
     "detail": [
-     "Subvention de l'État au fonds paritaire du dialogue social : 34,67 M€ en 2026 (exposé d'un amendement au PLF 2026 ; convention 2024-2026). Origine : donnée officielle (subvention de l'État de 2026, citée à l'Assemblée nationale), 2026.",
-     "Dans le solde de 2032 : Le plan annonce 0,1 Md€ pour la suppression des subventions aux syndicats. Nous comptons 0,035 Md€, le repère : la subvention de l'État au fonds paritaire du dialogue social, 34,67 M€ en 2026 (S495) ; écart de 0,065 Md€. Le crédit d'impôt sur les cotisations syndicales, versé aux adhérents, et la contribution des employeurs au fonds paritaire, un prélèvement, ne sont pas des subventions de l'État aux syndicats : ils ne sont pas comptés. Historique : jusqu'au 11/12/2026, la ligne était comptée au chiffre du candidat ; elle est désormais confrontée, comme les autres suppressions du plan (choix de l'auteur du 11/12/2026)."
+     "Ligne de la version du 07/12/2026, que le plan refait (budget2027.fr, relevé le 12/12/2026) ne cite plus ; la version la plus récente est seule analysée (méthode, § 2, règle 7). Voir la ligne « Autres économies »."
     ],
     "phare": false,
-    "hors_annonce": false,
-    "hors_mesure": false
+    "hors_annonce": true,
+    "hors_mesure": true
    },
    {
     "id": "Z-CSG",
@@ -6305,14 +6298,14 @@
     "compte_md": 0,
     "compte": "0,0",
     "fragile": false,
-    "facon": "non",
+    "facon": "remplacee",
     "verdict": null,
     "detail": [
-     "Le candidat annonce « un grand plan d'économie de 280 milliards d'euros, 140 milliards pour financer les baisses d'impôts [...], 140 milliards pour combler le déficit public ». Les mesures détaillées font 171,87 Md€ (plan relayé par Reconquête, 141,87 Md€, et réforme de l'assurance chômage annoncée le 26/11/2026, 30 Md€). Le reste (108,13 Md€) n'est rattaché à aucune mesure : il n'est pas compté dans le solde, et figure seulement dans une autre hypothèse, publiée à côté."
+     "Ligne remplacée par le détail du plan refait (budget2027.fr, relevé le 12/12/2026), qui rattache les 280 Md€ à des mesures."
     ],
-    "phare": true,
-    "hors_annonce": false,
-    "hors_mesure": false
+    "phare": false,
+    "hors_annonce": true,
+    "hors_mesure": true
    },
    {
     "id": "Z-prod",
@@ -6357,15 +6350,15 @@
     "rang": 32,
     "theme": "Retraites",
     "libelle": "64 ans, puis 65 ans à partir de 2032 ; passage progressif à la capitalisation pour les personnes nées après 1980",
-    "annonce_md": null,
-    "annonce": "non chiffré",
+    "annonce_md": 13.0,
+    "annonce": "+13,0",
     "compte_md": 0,
     "compte": "0,0",
     "fragile": false,
-    "facon": "nul",
+    "facon": "non",
     "verdict": null,
     "detail": [
-     "Annonce orale rapportée par une seule source (compte rendu d'Europe 1) ; seule la sortie de la répartition vers la capitalisation figure aussi dans l'entretien au JDD du 15/11/2026. Le candidat ne publie ni le calendrier du passage à 65 ans, ni la part des cotisations versée sur des comptes de capitalisation, ni un montant : la mesure n'est pas chiffrée (méthode, § 2). La règle de la méthode sur la capitalisation s'appliquera à la publication des paramètres."
+     "Rien n'est compté : la page donne 13 Md€ pour « Retraites », sans levier ni paramètre (méthode, § 2, règle 3). Les paramètres annoncés à l'oral le 26/11/2026 (64 ans, puis 65 ans à partir de 2032 ; passage progressif à la capitalisation pour les personnes nées après 1980) ne sont connus que par une seule source (méthode, § 4) : la règle de la méthode sur la capitalisation s'appliquera à leur publication. Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : mesure non chiffrée jusqu'à la page refaite, relevée le 12/12/2026."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -6387,6 +6380,272 @@
      "Le candidat ne chiffre pas la mesure. Des peines minimales générales ont ajouté 4 000 années de détention par an, effet observé de la loi du 10 août 2007 (Infostat Justice n° 118, 2012) : 4 000 x 365 x 129,33 € = 0,189 Md€. Même calcul pour tous les candidats qui nomment des peines minimales générales (choix de l'auteur du 27/11/2026)."
     ],
     "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "Z-abus",
+    "rang": 34,
+    "theme": null,
+    "libelle": "Lutte contre les abus du modèle social",
+    "annonce_md": 12.0,
+    "annonce": "+12,0",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "non",
+    "verdict": null,
+    "detail": [
+     "Rien n'est compté : la page donne un intitulé et un montant, sans levier, liste ni paramètre (méthode, § 2, règle 3). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : la version du 07/12/2026 réunissait la fraude sociale et le retrait des aides aux délinquants et criminels en une ligne de 2 à 3 Md€."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "Z-delinquants",
+    "rang": 35,
+    "theme": null,
+    "libelle": "Retrait des aides sociales aux délinquants et criminels",
+    "annonce_md": 3.0,
+    "annonce": "+3,0",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "non",
+    "verdict": null,
+    "detail": [
+     "Rien n'est compté : la page donne un intitulé et un montant, sans levier, liste ni paramètre (méthode, § 2, règle 3). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : la version du 07/12/2026 réunissait la fraude sociale et le retrait des aides aux délinquants et criminels en une ligne de 2 à 3 Md€."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "Z-niches",
+    "rang": 36,
+    "theme": null,
+    "libelle": "Suppression de niches fiscales",
+    "annonce_md": 28.0,
+    "annonce": "+28,0",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "non",
+    "verdict": null,
+    "detail": [
+     "Rien n'est compté : la page ne nomme aucune niche (méthode, § 2, règles 3 et 19). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : mesure absente de la version du 07/12/2026."
+    ],
+    "phare": true,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "Z-cheque",
+    "rang": 37,
+    "theme": null,
+    "libelle": "Fin de la politique du chèque",
+    "annonce_md": 10.0,
+    "annonce": "+10,0",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "non",
+    "verdict": null,
+    "detail": [
+     "Rien n'est compté : la page donne un intitulé et un montant, sans levier, liste ni paramètre (méthode, § 2, règle 3). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : mesure absente de la version du 07/12/2026."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "Z-enssup",
+    "rang": 38,
+    "theme": null,
+    "libelle": "Réforme de l'enseignement supérieur et de la formation professionnelle",
+    "annonce_md": 20.0,
+    "annonce": "+20,0",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "non",
+    "verdict": null,
+    "detail": [
+     "Rien n'est compté : la page donne un intitulé et un montant, sans levier, liste ni paramètre (méthode, § 2, règle 3). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : mesure absente de la version du 07/12/2026, qui avait une ligne « Fin de la gratuité des études pour les étudiants étrangers » (4 Md€), que la page refaite ne cite plus."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "Z-defense",
+    "rang": 39,
+    "theme": null,
+    "libelle": "Dépenses nouvelles : défense",
+    "annonce_md": -16.0,
+    "annonce": "-16,0",
+    "compte_md": -16.0,
+    "compte": "-16,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "La page annonce 16 Md€ de dépenses nouvelles en 2032 pour ce poste, sans détail. C'est un coût annoncé : nous le comptons en entier (méthode, § 2, règle 5). Historique : ces dépenses nouvelles n'existaient pas dans la version du 07/12/2026."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "Z-sante",
+    "rang": 40,
+    "theme": null,
+    "libelle": "Dépenses nouvelles : santé",
+    "annonce_md": -7.0,
+    "annonce": "-7,0",
+    "compte_md": -7.0,
+    "compte": "-7,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "La page annonce 7 Md€ de dépenses nouvelles en 2032 pour ce poste, sans détail. C'est un coût annoncé : nous le comptons en entier (méthode, § 2, règle 5). Historique : ces dépenses nouvelles n'existaient pas dans la version du 07/12/2026."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "Z-interieur",
+    "rang": 41,
+    "theme": null,
+    "libelle": "Dépenses nouvelles : intérieur et justice",
+    "annonce_md": -3.0,
+    "annonce": "-3,0",
+    "compte_md": -3.0,
+    "compte": "-3,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "La page annonce 3 Md€ de dépenses nouvelles en 2032 pour ce poste, sans détail. C'est un coût annoncé : nous le comptons en entier (méthode, § 2, règle 5). Historique : ces dépenses nouvelles n'existaient pas dans la version du 07/12/2026."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "Z-ecole",
+    "rang": 42,
+    "theme": null,
+    "libelle": "Dépenses nouvelles : école",
+    "annonce_md": -3.0,
+    "annonce": "-3,0",
+    "compte_md": -3.0,
+    "compte": "-3,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "La page annonce 3 Md€ de dépenses nouvelles en 2032 pour ce poste, sans détail. C'est un coût annoncé : nous le comptons en entier (méthode, § 2, règle 5). Historique : ces dépenses nouvelles n'existaient pas dans la version du 07/12/2026."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "Z-communes",
+    "rang": 43,
+    "theme": null,
+    "libelle": "Dépenses nouvelles : petites communes et outre-mer",
+    "annonce_md": -3.0,
+    "annonce": "-3,0",
+    "compte_md": -3.0,
+    "compte": "-3,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "La page annonce 3 Md€ de dépenses nouvelles en 2032 pour ce poste, sans détail. C'est un coût annoncé : nous le comptons en entier (méthode, § 2, règle 5). Historique : ces dépenses nouvelles n'existaient pas dans la version du 07/12/2026."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "Z-agences",
+    "rang": 44,
+    "theme": null,
+    "libelle": "Suppression d'agences et d'opérateurs de l'État",
+    "annonce_md": 30.0,
+    "annonce": "+30,0",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "non",
+    "verdict": null,
+    "detail": [
+     "Rien n'est compté : la page ne nomme aucun des éléments regroupés (méthode, § 2, règles 3 et 19). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : la version du 07/12/2026 nommait l'Anah (6 Md€), l'Ademe hors renouvelables (3,4), la mise en relation de France Travail (4), les ARS (1), d'autres structures (1) et le CESE avec les Ceser (0,066) ; la page refaite ne les nomme plus."
+    ],
+    "phare": true,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "Z-immigration",
+    "rang": 45,
+    "theme": null,
+    "libelle": "Autres économies sur l'immigration et l'asile",
+    "annonce_md": 9.0,
+    "annonce": "+9,0",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "non",
+    "verdict": null,
+    "detail": [
+     "Rien n'est compté : la page ne nomme aucun des éléments regroupés (méthode, § 2, règles 3 et 19). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : la version du 07/12/2026 nommait la fin de l'AME (1,3 Md€), la hausse du coût des visas (0,7), l'hébergement d'urgence interdit aux étrangers en situation irrégulière (0,7) et l'aide juridictionnelle réservée aux Français (0,1) ; la page refaite ne les nomme plus."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "Z-autres",
+    "rang": 46,
+    "theme": null,
+    "libelle": "Autres économies",
+    "annonce_md": 4.0,
+    "annonce": "+4,0",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "non",
+    "verdict": null,
+    "detail": [
+     "Rien n'est compté : la page ne nomme aucun des éléments regroupés (méthode, § 2, règles 3 et 19). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : la version du 07/12/2026 nommait les subventions aux associations « politisées » (1,5 Md€), à la presse (0,2) et aux syndicats (0,1) ; la page refaite ne les nomme plus."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "Z-collectivites",
+    "rang": 47,
+    "theme": null,
+    "libelle": "Recentrage des collectivités locales sur leurs compétences",
+    "annonce_md": 22.0,
+    "annonce": "+22,0",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "non",
+    "verdict": null,
+    "detail": [
+     "Rien n'est compté : la page ne nomme ni compétence retirée ni autre levier que l'État tient (méthode, § 2, règles 3 et 18). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : mesure absente de la version du 07/12/2026."
+    ],
+    "phare": true,
     "hors_annonce": false,
     "hors_mesure": false
    }

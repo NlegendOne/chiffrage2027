@@ -31,7 +31,7 @@ Hors de la grille : Bernard Cazeneuve (une seule mesure chiffrable), Natacha Pol
 
 - Elle juge la qualité des chiffres, pas les idées : un programme bien chiffré peut proposer des mesures que vous rejetez, et l'inverse.
 - Si l'on croyait les candidats sur parole pour les économies qu'ils ne détaillent pas, les programmes d'Édouard Philippe, de Bruno Retailleau et d'Éric Zemmour ramèneraient le déficit sous 3 %, celui de Marine Le Pen ferait plus de la moitié du chemin ; celui de Gabriel Attal ferait plus de la moitié du chemin si les 150 Md€ de son tableau étaient comptés en entier chaque année.
-- Certaines mesures risquent d'être bloquées par le droit (taxe Zucman, conditions de résidence pour les prestations, baisse des taxes sur les carburants sous le minimum européen). Nous les mettons de côté ; les remettre ne change qu'un résultat : le programme d'Éric Zemmour réduirait le déficit au lieu de le creuser.
+- Certaines mesures risquent d'être bloquées par le droit (taxe Zucman, conditions de résidence pour les prestations, baisse des taxes sur les carburants sous le minimum européen). Nous les mettons de côté ; les remettre ne change aucun résultat de la grille.
 - À l'inverse, certaines économies sont précises mais reposent sur le seul chiffre du candidat. Sans elles, le solde de Bruno Retailleau passerait de +41,3 à -26,0 Md€.
 
 ## Ce qu'on ne sait pas encore

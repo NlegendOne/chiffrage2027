@@ -18,9 +18,10 @@ retailleau,bilan du candidat,146.0,,,S217,"146 Md€ « pour le déficit » en 2
 lisnard,économies,200,,,S84 ; S85 ; S56 ; S57,,,,,,
 lisnard,recettes nouvelles,-160,,,S85,,,,,,
 lisnard,solde net,40,,,S85,,,,,,
-zemmour,économies,140,,,S88,,,,,,
-zemmour,bilan du candidat,140.0,,,S328,"« un grand plan d'économie de 280 milliards d'euros, 140 milliards pour financer les baisses d'impôts [...], 140 milliards pour combler le déficit public »",,,,,
+zemmour,économies,312,,,S507,"20 mesures d'économies « pour l'année 2032 » (page refaite, relevée le 12/12/2026) ; 140 Md€ et 24 lignes dans la version du 07/12/2026 (S88)",,,2032,oui,2026-12-12
+zemmour,bilan du candidat,140.0,,,S328 ; S507,"« un grand plan d'économie de 280 milliards d'euros, 140 milliards pour financer les baisses d'impôts [...], 140 milliards pour combler le déficit public »",,,,,
 zemmour,annonce globale sans ligne,-128.0,,,,"un coût de 128 Md€ : les « 140 milliards » qu'il dit consacrer aux baisses d'impôts (discours de Toulon, 21/11/2026), moins les 12 des carburants déjà comptés à part",,mesures que le candidat ne chiffre pas,,non,
+zemmour,dépenses nouvelles,32,,,S507,"« 32 milliards pour l'essentiel » : défense 16, santé 7, intérieur et justice 3, école 3, petites communes et outre-mer 3 (page refaite, relevée le 12/12/2026)",,,2032,oui,2026-12-12
 villepin,recettes nouvelles,8,,,S205,,,,,,
 dupont-aignan,économies,100,,,S466,,,,2031-32,,2026-11-16
 dupont-aignan,recettes nouvelles,40,,,S466,,,,2031-32,,2026-11-16

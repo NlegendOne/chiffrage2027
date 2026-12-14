@@ -18,7 +18,6 @@
   "43": "effort du PLF 2027, cité dans la situation de départ du rapport"
  },
  "zemmour": {
-  "141,9": "somme des 24 lignes annoncées du plan (vérifiée sur la grille le 05/12/2026)",
   "9,3": "chiffre de source : solde net envers l'UE cité par le livre",
   "130": "chiffre de source : tribune d'Économie Matin du 10/11/2026 (S103), déficit annuel restant après les économies du plan selon son auteur (registre, 07/12/2026)",
   "100": "annonce du candidat de mai 2026, citée comme historique",
@@ -78,10 +77,7 @@
    "72": "résultat du vote des adhérents du PCF, chiffre de source",
    "30": "paramètre du candidat : point d'indice relevé de 20 à 30 % en cinq ans"
   },
-  "zemmour": {
-   "24,97": "variantes publiées (R93) : paiements du NPNRU à 1 Md€ en 2032, (19,484 - 0,08) / 77,7 ; exonération des ZFU-TE au niveau de 2027, (19,484 - 0,086) / 77,7 ; registre A-2026-12-06-34",
-   "24,89": "variante publiée (R93) : abattement de taxe foncière en QPV supposé prolongé après 2031, (19,484 - 0,141) / 77,7 ; registre A-2026-12-06-34"
-  }
+  "zemmour": {}
  },
  "euros": {
   "glucksmann": {
