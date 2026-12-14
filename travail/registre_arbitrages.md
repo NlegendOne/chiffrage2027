@@ -1492,3 +1492,14 @@ Suite du 14/12/2026, 18 h 28 (horloge du système) : application et effets, calc
 - Effets (relevé des changements, chaque écart a sa cause) : solde vérifié de -245,62 à -236,42 Md€, « Creuse le déficit » inchangé ; avec les mesures fragiles, de -242,92 à -233,63 Md€ ; « Chiffres fiables ? » de 26,2 % à 29,0 %, « enjolivés » inchangé, sur neuf montants confrontés au lieu de trois ; aucune lettre ni aucun niveau ne change, chez aucun candidat. Le changement de lettre vu à 17 h 50 sur la saisie partielle n'existe plus.
 - Contrôles : chaîne complète passée, second calcul sans écart, contrôle téléphone sans écart. Un montant admis (2 200 €) signalé sans objet par le contrôle des phrases est retiré de la liste des admis.
 - Rien n'est fusionné : effets soumis à Nicolas.
+
+### 14/12/2026, simulateur « Et pour moi ? », lot 2 : décisions de Nicolas sur maquette (21 h 42, horloge du système)
+
+Maquette montrée à 20 h 35 (branche `simulateur-lot2-2026-12-14`, trois captures en largeur téléphone). Réponses de Nicolas, avec ses mots :
+
+- Déficit par ménage : « Je préfère garder le montant dans chaque ligne avec le texte, sans deuxième représentation graphique. » Le bloc à part de la maquette est abandonné ; la barre du déficit disparaît, le texte reste sous le gain.
+- Programme qui réduit le déficit : « Oui pour la symétrie ». Son montant par ménage s'affiche comme celui d'un programme qui le creuse (même calcul, signe inversé).
+- Encadré « Pourquoi les deux chiffres se ressemblent souvent ? » : « Oui », sous réserve de la vérification de la production.
+- Profil « Patrimoine de 2 M€ » : « Oui, on le laisse uniquement dans l'onglet transmission ».
+
+Niveau 1 pour le reste : carte de David Lisnard dans l'onglet « Transmission » (même mesure chiffrée que les autres cartes, même présentation pour tous ; la note qui le renvoyait à un autre candidat venait de la génération de la page, d'aucun arbitrage). Aucun calcul du moteur du simulateur ne change : affichage seulement. Règle d'affichage à dater au § 9 de la méthode.
