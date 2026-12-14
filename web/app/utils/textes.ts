@@ -84,7 +84,7 @@ export const T_MENAGES = poser({
   factureLegende: 'C\'est une moyenne nationale, pas la part de votre foyer : ce chiffre ne dit pas qui paiera ce déficit (impôts, économies ou dette), et il ne se retranche pas de votre gain.',
   transmissionLede: 'Bloc séparé : droits de succession pour un patrimoine transmis par un parent à ses enfants, hors assurance-vie, et effet des mesures publiées.',
   transmissionBase: '(abattement de 100 000 € par enfant, barème en ligne directe).',
-  transmissionNote: 'David Lisnard supprime lui aussi les droits de succession en ligne directe : même montant que pour Éric Zemmour. Autres candidats : aucune mesure chiffrable sur les successions et donations.',
+  transmissionNote: 'Autres candidats : aucune mesure chiffrable sur les successions et donations.',
   villepinNonChiffrable: 'successions en ligne directe exonérées jusqu\'à 1 M€ par enfant ; au-delà, barème non publié, non chiffrable.',
   partage: 'Rien n\'est enregistré ni envoyé : seule la personne à qui vous donnez le lien les verra.',
   horsChamp: [

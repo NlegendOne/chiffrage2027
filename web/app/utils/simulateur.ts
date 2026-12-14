@@ -149,6 +149,20 @@ export function creerSimulateur(D: any, SIM: any, Moteur: any) {
     return barres
   }
 
+  // Bloc « Et le budget ? » : même calcul que la facture, lu dans les deux sens (maquette du lot 2).
+  const BMAX = Math.max(1, ...D.candidats.map((c: any) => { const sv = solde(c); return sv ? Math.max(Math.abs(sv[0]), Math.abs(sv[1])) * 1e9 / menages : 0 }))
+  function budget(c: any): { sens: 'creuse' | 'reduit' | 'entre' | 'apart', texte: string, montant: string, largeur: number } {
+    const sv = solde(c)
+    if (!sv) return { sens: 'apart', texte: 'Signe du solde non établi (liste à part)', montant: '', largeur: 0 }
+    const E = (v: number) => Math.abs(v) * 1e9 / menages
+    const mn = Math.min(sv[0], sv[1])
+    const mx = Math.max(sv[0], sv[1])
+    const largeur = Math.min(100, E(sv[1]) / BMAX * 100)
+    if (mx < 0) return { sens: 'creuse', texte: 'Déficit supplémentaire', montant: plage(E(mx), E(mn)) + ' €', largeur }
+    if (mn >= 0) return { sens: 'reduit', texte: 'Déficit réduit', montant: plage(E(mn), E(mx)) + ' €', largeur }
+    return { sens: 'entre', texte: 'Entre un déficit supplémentaire et un déficit réduit', montant: plage(E(mn), 0).replace(/^/, '') + ' € de déficit en plus à ' + plage(E(mx), E(mx)) + ' € en moins', largeur }
+  }
+
   // Détail de la facture : le calcul va en infobulle, la mise en garde reste à l'écran.
   function facture(c: any): { texte: string, calcul?: string, garde?: string, lien: boolean } {
     const sv = solde(c)
@@ -199,7 +213,7 @@ export function creerSimulateur(D: any, SIM: any, Moteur: any) {
         id, nom: c.nom, min: tot.min as number, max: tot.max as number, niveau: niveau as unknown as Niveau, ver, mesures, pastilles,
         joint: Math.abs(sMin - tot.min) > 10 || Math.abs(sMax - tot.max) > 10,
         signe: tot.max < -5 ? 'neg' : tot.min > 5 ? 'pos' : '', mention: c.mention_programme || undefined,
-        factureCourte: factureCourte(c), facture: facture(c)
+        factureCourte: factureCourte(c), facture: facture(c), budget: budget(c)
       })
     }
     const dom = domaineDe(lignes.reduce((a: number[], r) => a.concat([r.min, r.max]), []))
@@ -251,7 +265,7 @@ export function creerSimulateur(D: any, SIM: any, Moteur: any) {
       const c = CM[id]
       return {
         id, nom: c.nom as string, min: e.min as number, max: e.max as number, niveau: (NIV[e.niveau_confiance] || 'L') as Niveau,
-        piste: piste(e.min, e.max, dom), pisteFacture: transmission ? [] : pisteFacture(c), factureCourte: factureCourte(c),
+        piste: piste(e.min, e.max, dom), pisteFacture: transmission ? [] : pisteFacture(c), factureCourte: factureCourte(c), budget: budget(c),
         mention: c.mention_programme || undefined, confiance: e.niveau_confiance_detail || '', hypotheses: e.hypotheses || '', source: e.source || null
       }
     })
@@ -267,6 +281,7 @@ export function creerSimulateur(D: any, SIM: any, Moteur: any) {
     const T = Moteur.transmission(P, n)
     const base: [string, string, number, number, Niveau, string[]][] = [
       ['zemmour', 'Suppression des droits de succession', T.zemmour, T.zemmour, 'P', TSRC.zemmour!],
+      ['lisnard', 'Suppression des droits de succession en ligne directe', T.zemmour, T.zemmour, 'P', TSRC.lisnard || TSRC.zemmour!],
       ['philippe', 'Abattement sur les donations doublé pendant trois ans (200 000 € par parent et par enfant), si le parent donne de son vivant', T.philippe, T.philippe, 'P', ['S87']],
       ['retailleau', 'Donations de 150 000 € par parent et par enfant de moins de 30 ans sans impôt pendant trois ans : remplace ou s\'ajoute aux abattements actuels', T.retailleau_min, T.retailleau_max, 'L', ['S100']]
     ]

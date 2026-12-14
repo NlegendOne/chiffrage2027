@@ -22,7 +22,7 @@ const onglet = ref('profils')
 // Profils types : montants publiés dans le jeu de données.
 const idProfil = ref('C2')
 const profil = computed(() => sim.profil(idProfil.value, ordre.value))
-const profils = (D.cas_types as any[]).map(c => ({ id: c.id as string, court: typo(PROFILS_COURTS[c.id] || c.libelle), libelle: c.libelle as string }))
+const profils = (D.cas_types as any[]).filter(c => c.id !== 'C6').map(c => ({ id: c.id as string, court: typo(PROFILS_COURTS[c.id] || c.libelle), libelle: c.libelle as string }))
 
 // Ma situation : réglages du foyer, calculés par le moteur.
 const st = reactive(sim.etatInitial())
@@ -90,6 +90,7 @@ const conjointA = computed(() => st.situation === 'retraite' ? 'une pension' : s
               <div class="grid grid-cols-2 gap-2 lg:grid-cols-1" role="group" aria-labelledby="choix-profil">
                 <UButton v-for="x in profils" :key="x.id" :color="idProfil === x.id ? 'primary' : 'neutral'" :variant="idProfil === x.id ? 'solid' : 'outline'" class="justify-center text-center lg:justify-start lg:text-left" :aria-pressed="idProfil === x.id" :title="x.libelle" :data-syn="x.id" @click="idProfil = x.id">{{ x.court }}</UButton>
               </div>
+              <p class="mt-4 text-sm leading-relaxed text-muted">Transmission d'un patrimoine : somme versée une fois, au décès. <button type="button" class="cursor-pointer font-medium text-primary underline underline-offset-4" @click="ouvrirProfil('C6')">Voir l'onglet Transmission</button>.</p>
             </div>
             <div class="min-w-0" data-profil>
               <h2 class="text-xl font-bold text-highlighted">{{ profil.libelle }}</h2>
@@ -111,6 +112,7 @@ const conjointA = computed(() => st.situation === 'retraite' ? 'une pension' : s
               <p v-if="profil.nuls.length" class="mt-6 text-sm leading-relaxed text-default" :class="pret ? 'ordre-pret' : 'attente-ordre'"><strong class="font-semibold text-highlighted">Ne change rien pour ce profil (moins de 5 € par an) :</strong> {{ profil.nuls.join(', ') }}.</p>
               <p v-if="profil.sans.length" class="mt-6 text-sm leading-relaxed text-default" :class="pret ? 'ordre-pret' : 'attente-ordre'"><strong class="font-semibold text-highlighted">Aucun effet chiffrable pour ce profil :</strong> {{ profil.sans.join(', ') }}.</p>
               <p class="mt-3 text-sm leading-relaxed text-muted">{{ T_MENAGES.profilsNote }}</p>
+              <BlocBudget v-if="!profil.transmission" :lignes="profil.lignes" :nm="nm" />
               <UButton class="mt-8" trailing-icon="i-lucide-arrow-right" @click="ouvrirProfil(idProfil)">{{ profil.transmission ? 'Ouvrir le calcul de transmission' : 'Personnaliser ce profil dans le simulateur' }}</UButton>
             </div>
           </div>
@@ -187,13 +189,14 @@ const conjointA = computed(() => st.situation === 'retraite' ? 'une pension' : s
                       <li v-for="x in l.pastilles" :key="x" class="rounded-md border border-dashed border-(--ui-border-accented) px-3 py-1 text-xs leading-relaxed text-muted">Annoncé, non chiffrable : {{ x }}</li>
                       <li class="flex items-center"><InfoBulle titre="Annoncé, non chiffrable" :texte="[D.meta.niveaux_confiance_cas_types.illustration, T_MENAGES.methode[1]!]" libelle="Pourquoi ces mesures ne sont pas chiffrées" /></li>
                     </ul>
-                    <p data-facture>
+                    <p v-if="false" data-facture>
                       <strong class="font-semibold text-highlighted">Déficit supplémentaire du programme, en moyenne par ménage.</strong> {{ l.facture.texte }}<template v-if="l.facture.calcul">
                         <InfoBulle titre="Calcul" :texte="l.facture.calcul" libelle="Calcul du déficit supplémentaire du programme" /><SourceBtn :ids="nm.sources" label="Source" class="ml-1" />. {{ l.facture.garde }}</template>
                       <NuxtLink v-if="l.facture.lien && chemin(l.id)" :to="chemin(l.id)" class="ml-1 font-medium text-primary underline underline-offset-4">Voir sa page</NuxtLink>
                     </p>
                   </LigneMenage>
                 </div>
+                <BlocBudget v-if="res.lignes.length" :lignes="res.lignes" :nm="nm" />
                 <div v-if="res.sans.length" class="mt-8 rounded-xl border border-default p-6" :class="pret ? 'ordre-pret' : 'attente-ordre'">
                   <p class="text-sm leading-relaxed text-default"><strong class="font-semibold text-highlighted">Sans effet chiffrable pour votre situation</strong> : {{ T_MENAGES.sansEffet }} Sélectionnez un nom pour le détail.</p>
                   <details v-for="x in res.sans" :key="x.id" class="group mt-3 border-t border-default pt-3 text-sm" :data-nid="x.id">
@@ -234,7 +237,7 @@ const conjointA = computed(() => st.situation === 'retraite' ? 'une pension' : s
             </form>
             <div class="min-w-0">
             <h2 class="text-xl font-bold text-highlighted">Transmission d'un patrimoine</h2>
-            <p class="mt-2 max-w-3xl leading-relaxed text-muted">{{ T_MENAGES.transmissionLede }}</p>
+            <p class="mt-2 max-w-3xl leading-relaxed text-muted">{{ T_MENAGES.transmissionLede }} <strong class="font-semibold text-default">Montant versé une fois, pas chaque année.</strong></p>
             <p class="mt-6 leading-relaxed text-default">
               <strong class="font-semibold text-highlighted">Droits de succession aujourd'hui</strong> : <span class="aligne font-semibold text-highlighted"><span data-tb="1">{{ transmission.droits }}</span> €</span> au total pour {{ transmission.enfants + (transmission.enfants > 1 ? ' enfants' : ' enfant') }} {{ T_MENAGES.transmissionBase }} <SourceBtn :ids="['S160']" />
             </p>
