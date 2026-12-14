@@ -33,7 +33,7 @@ Sur cette page : [Les 10 choses à retenir](#les-10-choses-à-retenir) · [La gr
 | Bruno Retailleau | +141,5 Md€ | Réduit le déficit de 41,3 Md€, soit 57 % du chemin vers 3 % | enjolivés | Après vérification, le programme réduit le déficit de 41,3 Md€, soit 57 % du chemin vers 3 % ; les montants vérifiés sont enjolivés de 33,5 %. |
 | Marine Tondelier | -24,2 Md€ | Creuse le déficit de 38,9 Md€ | plutôt fiables | Après vérification, le programme creuse le déficit de 38,9 Md€ ; les montants vérifiés sont enjolivés de 18,7 %. |
 | Dominique de Villepin | +9,3 Md€ | Creuse le déficit de 12,6 Md€ | trop peu de chiffres vérifiables | Selon le calcul de l'auteur, le programme creuse le déficit de 12,6 Md€ ; trop peu de montants confrontés à un repère pour juger de leur fiabilité. |
-| Éric Zemmour | +133,0 Md€ | Creuse le déficit de 62,4 Md€ | plutôt fiables | Après vérification, le programme creuse le déficit de 62,4 Md€ ; les montants vérifiés sont enjolivés de 24,0 %. |
+| Éric Zemmour | +140,0 Md€ | Creuse le déficit de 62,4 Md€ | plutôt fiables | Après vérification, le programme creuse le déficit de 62,4 Md€ ; les montants vérifiés sont enjolivés de 24,0 %. |
 
 Hors de la grille : Bernard Cazeneuve (une seule mesure chiffrable), Natacha Polony et Teddy Riner (aucun programme chiffré publié), Fabien Roussel (aucun programme 2027 publié ; son programme de 2022 n'est plus compté). François Ruffin a retiré sa candidature le 21 novembre 2026. Dominique de Villepin est candidat depuis le 20 novembre.
 

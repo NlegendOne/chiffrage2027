@@ -6648,6 +6648,25 @@
     "phare": true,
     "hors_annonce": false,
     "hors_mesure": false
+   },
+   {
+    "id": "Z-assistanat",
+    "rang": 48,
+    "theme": null,
+    "libelle": "Fin de l'assistanat (hors assurance chômage, comptée à sa ligne)",
+    "annonce_md": 7.0,
+    "annonce": "+7,0",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "non",
+    "verdict": null,
+    "detail": [
+     "La page annonce 37 Md€ pour « Fin de l'assistanat », sans levier ni liste. Elle est lue comme comprenant la réforme de l'assurance chômage, que le candidat chiffre à 30 Md€ et qui a sa propre ligne : seuls les 7 Md€ restants sont portés ici, pour ne pas compter deux fois les 30 (méthode, § 2, règle 17 ; choix de l'auteur du 14/12/2026). Rien n'est compté pour ces 7 Md€, sans levier ni paramètre (règle 3). Autre hypothèse, la plus favorable au candidat : 7 Md€. Historique : mesure absente de la version du 07/12/2026."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
    }
   ],
   "tondelier": [

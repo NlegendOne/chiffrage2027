@@ -3157,6 +3157,13 @@
      "defavorable": 0.0,
      "ecart_min": null,
      "ecart_max": null
+    },
+    "Z-assistanat": {
+     "retenu": 0.0,
+     "favorable": 7.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
     }
    },
    "il_dit_vrai": {
@@ -3173,11 +3180,11 @@
     "lettre_max": "C"
    },
    "solde_annonce": {
-    "solde_md": 133.0,
-    "annonces_chiffrees": 27,
-    "ecart_md": 195.38,
+    "solde_md": 140.0,
+    "annonces_chiffrees": 28,
+    "ecart_md": 202.38,
     "postes": {
-     "économies et recettes non détaillées ou non créditées": 156.0,
+     "économies et recettes non détaillées ou non créditées": 163.0,
      "mesures juridiquement fragiles": 33.0,
      "chiffres corrigés par un repère": 11.54,
      "mesures que le candidat ne chiffre pas": -5.16,
@@ -3188,9 +3195,9 @@
    "variantes": [
     {
      "variante": "floues créditées au montant du candidat",
-     "solde": 93.62,
+     "solde": 100.62,
      "lettre": "A",
-     "solde_avec_fragiles": 119.62,
+     "solde_avec_fragiles": 126.62,
      "lettre_avec_fragiles": "A"
     },
     {
@@ -3209,9 +3216,9 @@
     },
     {
      "variante": "floues et totaux non détaillés crédités",
-     "solde": 93.62,
+     "solde": 100.62,
      "lettre": "A",
-     "solde_avec_fragiles": 119.62,
+     "solde_avec_fragiles": 126.62,
      "lettre_avec_fragiles": "A"
     },
     {

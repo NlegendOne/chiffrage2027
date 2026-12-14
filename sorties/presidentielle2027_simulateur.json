@@ -184,7 +184,7 @@
       "S326",
       "S327"
     ],
-    "date_mise_a_jour": "2026-12-12",
+    "date_mise_a_jour": "2026-12-14",
     "sources_lot_correctif_r32": [
       "S345",
       "S346",
@@ -7287,29 +7287,29 @@
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "floues créditées au montant du candidat",
-              "solde_md": 93.62,
+              "solde_md": 100.62,
               "lettre": "A",
-              "solde_avec_fragiles_md": 119.62,
+              "solde_avec_fragiles_md": 126.62,
               "lettre_avec_fragiles": "A"
             },
             {
               "variante": "floues et totaux non détaillés crédités",
-              "solde_md": 93.62,
+              "solde_md": 100.62,
               "lettre": "A",
-              "solde_avec_fragiles_md": 119.62,
+              "solde_avec_fragiles_md": 126.62,
               "lettre_avec_fragiles": "A"
             }
           ],
           "annonce": {
-            "solde_md": 133.0,
-            "solde_points": 4.4,
-            "annonces_chiffrees": 27,
+            "solde_md": 140.0,
+            "solde_points": 4.64,
+            "annonces_chiffrees": 28,
             "mention": null,
-            "ecart_md": 195.38,
+            "ecart_md": 202.38,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
-                "montant_md": 156.0
+                "montant_md": 163.0
               },
               {
                 "poste": "mesures juridiquement fragiles",
@@ -7333,7 +7333,7 @@
               "montant_md": 140.0,
               "texte": "« un grand plan d'économie de 280 milliards d'euros, 140 milliards pour financer les baisses d'impôts [...], 140 milliards pour combler le déficit public »",
               "source": "S328",
-              "ecart_md": -7.0,
+              "ecart_md": 0.0,
               "pourquoi": null
             }
           },
@@ -7749,6 +7749,22 @@
           "origine_comparaison": "aucun chiffre de comparaison",
           "annee_comparaison": null,
           "traitement_solde_2032": "Rien n'est compté : la page ne nomme ni compétence retirée ni autre levier que l'État tient (méthode, § 2, règles 3 et 18). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : mesure absente de la version du 07/12/2026.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": false,
+          "repere_min_md": null,
+          "repere_max_md": null
+        },
+        {
+          "id": "Z-assistanat",
+          "mesure": "Fin de l'assistanat (hors assurance chômage, comptée à sa ligne)",
+          "nature": "économie",
+          "chiffre_candidat_md": 7.0,
+          "categorie": "non vérifiable",
+          "verdict": "non vérifiable",
+          "repere": "Aucun repère : la page ne décrit pas la mesure au-delà de son intitulé.",
+          "origine_comparaison": "aucun chiffre de comparaison",
+          "annee_comparaison": null,
+          "traitement_solde_2032": "La page annonce 37 Md€ pour « Fin de l'assistanat », sans levier ni liste. Elle est lue comme comprenant la réforme de l'assurance chômage, que le candidat chiffre à 30 Md€ et qui a sa propre ligne : seuls les 7 Md€ restants sont portés ici, pour ne pas compter deux fois les 30 (méthode, § 2, règle 17 ; choix de l'auteur du 14/12/2026). Rien n'est compté pour ces 7 Md€, sans levier ni paramètre (règle 3). Autre hypothèse, la plus favorable au candidat : 7 Md€. Historique : mesure absente de la version du 07/12/2026.",
           "fragile": false,
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": null,

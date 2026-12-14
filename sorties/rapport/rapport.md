@@ -53,7 +53,7 @@ Dans chaque case, les noms sont rangés par ordre alphabétique. Première ligne
 | Bruno Retailleau | +141,5 | +41,3 | +100,2 | non détaillé ou non crédité +65,1 |
 | Marine Tondelier | -24,2 | -38,9 | +14,7 | non chiffré par le candidat +12,1 |
 | Dominique de Villepin | +9,3 | -12,6 | +21,9 | non chiffré par le candidat +21,9 |
-| Éric Zemmour | +133,0 | -62,4 | +195,4 | non détaillé ou non crédité +156,0 |
+| Éric Zemmour | +140,0 | -62,4 | +202,4 | non détaillé ou non crédité +163,0 |
 
 Sur leurs propres chiffres, 5 programmes ramèneraient le déficit sous 3 % en 2032 (calcul de l'auteur : total des annonces chiffrées de chaque candidat, au niveau de 2032, sans correction par un repère). Le détail de l'écart, poste par poste, est en annexe A.
 
@@ -407,7 +407,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 | Repère | Résultat (calcul de l'auteur) |
 | --- | --- |
-| Ce que le programme annonce | +133,0 Md€ en 2032 (total des 27 annonces chiffrées du candidat, calcul de l'auteur) |
+| Ce que le programme annonce | +140,0 Md€ en 2032 (total des 28 annonces chiffrées du candidat, calcul de l'auteur) |
 | Et le déficit ? | **Creuse le déficit de 62,4 Md€** en 2032 (-2,1 points de PIB). |
 | Avec les mesures juridiquement fragiles | **Creuse le déficit de 36,4 Md€** en 2032 |
 | Solde strict | -98,4 Md€ : sans les 36,0 Md€ d'économies et de recettes créditées au seul chiffre du candidat |
@@ -422,7 +422,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 - Fin de l'aide publique au développement : 14 Md€ annoncés ; 3,17 Md€ de crédits en 2027, donnée officielle, 2026 (Sénat, PLF 2027). Surestimé de 10,83 Md€.
 - Fin de la politique de la ville : 7 Md€ annoncés ; 0,751 à 1,707 Md€ de dépenses propres de la politique de la ville, des crédits de l'État au PLF 2027 aux dépenses de 2032 renouvellement urbain compris, données officielles (Sénat, 2026) et calcul de l'auteur. Surestimé de 5,293 Md€ (6,249 dans l'autre hypothèse).
 
-**Ce que nous en tirons (calcul de l'auteur).** Les baisses de prélèvements, sans montant, sont chiffrées et comptées : CSG des actifs -107,1 Md€, successions en ligne directe -8,5, IFI -2,3 ; peines planchers -0,2. Les 32 Md€ de dépenses nouvelles du plan sont comptés en entier. La réforme de l'assurance chômage annoncée le 26 novembre (douze mois d'indemnisation au plus, rien après une rupture conventionnelle) est créditée à son chiffre, 30 Md€, non vérifiable : sur les données de l'Unédic, deux de ses quatre paramètres se chiffrent (fin de l'indemnisation après une rupture conventionnelle, 9,4 Md€ d'allocations en 2024 ; durée de douze mois, près de 6 Md€), et ils se recoupent ; les deux autres ne se chiffrent pas avec les données publiées. Douze des vingt mesures du plan n'ont ni levier ni paramètre : [A08-X] Md€ annoncés, non comptés, dont les 28 Md€ de niches fiscales, qui ne sont pas nommées. Les lignes de la version du 7 décembre que la page ne cite plus (Anah, Ademe, AME, CESE, notamment) sont remplacées : seule la version la plus récente est analysée. Solde strict, sans les économies créditées à son seul chiffre : -98,4 Md€. Un choix changerait le résultat : en créditant les mesures sans levier, le solde serait de [A08-Y] Md€ (le déficit reviendrait sous 3 %). Avec la CSG au chiffre du livre (87,5 Md€), il serait de -42,8 Md€. Avec les mesures juridiquement fragiles, le solde est de -36,4 Md€.
+**Ce que nous en tirons (calcul de l'auteur).** Les baisses de prélèvements, sans montant, sont chiffrées et comptées : CSG des actifs -107,1 Md€, successions en ligne directe -8,5, IFI -2,3 ; peines planchers -0,2. Les 32 Md€ de dépenses nouvelles du plan sont comptés en entier. La réforme de l'assurance chômage annoncée le 26 novembre (douze mois d'indemnisation au plus, rien après une rupture conventionnelle) est créditée à son chiffre, 30 Md€, non vérifiable : sur les données de l'Unédic, deux de ses quatre paramètres se chiffrent (fin de l'indemnisation après une rupture conventionnelle, 9,4 Md€ d'allocations en 2024 ; durée de douze mois, près de 6 Md€), et ils se recoupent ; les deux autres ne se chiffrent pas avec les données publiées. Douze des vingt mesures du plan n'ont ni levier ni paramètre : 163 Md€, non comptés, dont les 28 Md€ de niches fiscales, qui ne sont pas nommées ; la « Fin de l'assistanat » y est portée pour 7 des 37 Md€ annoncés, le reste étant lu comme la réforme de l'assurance chômage, comptée à sa ligne. Les lignes de la version du 7 décembre que la page ne cite plus (Anah, Ademe, AME, CESE, notamment) sont remplacées : seule la version la plus récente est analysée. Solde strict, sans les économies créditées à son seul chiffre : -98,4 Md€. Un choix changerait le résultat : en créditant les mesures sans levier, le solde serait de +100,6 Md€ (le déficit reviendrait sous 3 %). Avec la CSG au chiffre du livre (87,5 Md€), il serait de -42,8 Md€. Avec les mesures juridiquement fragiles, le solde est de -36,4 Md€.
 
 **À savoir.** Juridiquement fragiles : prestations réservées aux Français (19 Md€), renouvelables (8), budget européen (18), carburants (-19,0). Le RSA limité à trois ans (6) est compté : aucun obstacle juridique documenté. Les chiffres sont « plutôt fiables » au bas de nos fourchettes, « enjolivés » au milieu et dans l'autre hypothèse ; six des dix montants confrontés jusqu'au 7 décembre (Anah, Ademe, ARS, AME, presse, syndicats) ne figurent plus dans le plan refait. Le discours de Toulon est lu sur sa transcription ; le plan refait, sur la page relevée le 12 décembre 2026.
 
@@ -806,7 +806,7 @@ Solde 2032 vérifié sans les mesures fragiles, en Md€ et en points de PIB (ca
 | Bruno Retailleau | +41,3 Md€ (+1,37 pt) | Réduit le déficit | Réduit le déficit de 44,9 Md€, soit 62 % du chemin vers 3 % | enjolivés (33,5 % : 22,54 Md€ sur 67,2, 14 montants) | 7/7 | lignes floues créditées au montant du candidat : ramène le déficit sous 3 % : le réduit de 98,1 Md€ ; lignes floues et totaux non détaillés crédités : ramène le déficit sous 3 % : le réduit de 98,1 Md€ ; écarts confrontés au milieu : réduit le déficit de 35,0 Md€, soit 48 % du chemin vers 3 % ; écarts confrontés au maximum : réduit le déficit de 28,6 Md€, soit 39 % du chemin vers 3 % |
 | Marine Tondelier | -38,9 Md€ (-1,29 pt) | Creuse le déficit | Creuse le déficit de 18,9 Md€ | plutôt fiables (18,7 % : 2,53 Md€ sur 13,5, 5 montants) | 1/7 | postes au programme de juillet seulement (30 200, 1,80) : creuse le déficit de 19,8 Md€ (avec les mesures fragiles : réduit le déficit de 0,2 Md€, soit moins de 1 % du chemin vers 3 %) |
 | Dominique de Villepin | -12,6 Md€ (-0,42 pt) | Creuse le déficit | aucune mesure fragile | trop peu de chiffres vérifiables (0 montant confronté) | 4/7 | budget de décarbonation lu comme un niveau annuel (4,5) : réduit le déficit de 5,5 Md€, soit 8 % du chemin vers 3 % |
-| Éric Zemmour | -62,4 Md€ (-2,07 pt) | Creuse le déficit | Creuse le déficit de 36,4 Md€ | plutôt fiables (24,0 % : 16,30 Md€ sur 68,0, 4 montants) | 5/7 | lignes floues créditées au montant du candidat : ramène le déficit sous 3 % : le réduit de 93,6 Md€ ; lignes floues et totaux non détaillés crédités : ramène le déficit sous 3 % : le réduit de 93,6 Md€ |
+| Éric Zemmour | -62,4 Md€ (-2,07 pt) | Creuse le déficit | Creuse le déficit de 36,4 Md€ | plutôt fiables (24,0 % : 16,30 Md€ sur 68,0, 4 montants) | 5/7 | lignes floues créditées au montant du candidat : ramène le déficit sous 3 % : le réduit de 100,6 Md€ ; lignes floues et totaux non détaillés crédités : ramène le déficit sous 3 % : le réduit de 100,6 Md€ |
 
 
 ### Deux soldes : ce que le programme annonce, ce que nous avons pu vérifier
@@ -825,7 +825,7 @@ Solde 2032 vérifié sans les mesures fragiles, en Md€ et en points de PIB (ca
 | Bruno Retailleau | +141,5 | 41 | +65,1 | +4,5 | +17,8 | +3,8 | +9,0 | +41,3 | -26,0 |
 | Marine Tondelier | -24,2 | 11 | 0,0 | 0,0 | +2,6 | +12,1 | 0,0 | -38,9 | -38,9 |
 | Dominique de Villepin | +9,3 | 8 | 0,0 | 0,0 | 0,0 | +21,9 | 0,0 | -12,6 | -12,6 |
-| Éric Zemmour | +133,0 | 27 | +156,0 | +33,0 | +11,5 | -5,2 | 0,0 | -62,4 | -98,4 |
+| Éric Zemmour | +140,0 | 28 | +163,0 | +33,0 | +11,5 | -5,2 | 0,0 | -62,4 | -98,4 |
 
 
 **Bilans publiés dans les programmes.** Quand un programme publie lui-même un total en euros, il est donné ici, avec l'écart à notre total des annonces et sa cause. Les autres programmes ne donnent qu'une cible en pourcentage du PIB, ou aucun total.
@@ -835,7 +835,7 @@ Solde 2032 vérifié sans les mesures fragiles, en Md€ et en points de PIB (ca
 - Marine Le Pen : solde net de 140,3 Md€ en 2031 (somme des lignes du dossier du RN ; les diapositives donnent aussi 141,7 et 136,2) (S331). Écart avec notre total : -35,0 Md€ (calcul de l'auteur) : les retraites du dossier d'octobre (+5,5 net) sont remplacées par le projet du 17/11/2026 (-10,1), les 12 Md€ par an réaffectés au fonds de capitalisation sortent des comptes publics (-12), la suppression des intercommunalités et des métropoles (1,25) a été abandonnée le 24/11/2026 et la baisse de l'impôt sur les sociétés des TPE et PME annoncée le 25/11/2026 coûte 6,2.
 - Édouard Philippe : « près de 150 milliards d'économies » en fin de quinquennat (un total d'économies, pas un solde) (S332). Écart avec notre total : -2,0 Md€ (calcul de l'auteur) : son seul coût chiffré vient en moins : fonds d'adaptation (2) ; ses 50 Md€ de baisse des impôts de production et ses 50 Md€ de baisse des aides aux entreprises s'annulent.
 - Bruno Retailleau : 146 Md€ « pour le déficit » en 2032 (197 Md€ d'économies, dont 51 rendus aux ménages et aux entreprises) (S217). Écart avec notre total : -4,5 Md€ (calcul de l'auteur) : il chiffre des coûts hors de ses totaux, que nous ajoutons : intelligence artificielle (9,8 sur cinq ans, soit 1,96 par an), éloignements (2,4), fonds France Production (0,2).
-- Éric Zemmour : « un grand plan d'économie de 280 milliards d'euros, 140 milliards pour financer les baisses d'impôts [...], 140 milliards pour combler le déficit public » (S328). Écart avec notre total : -7,0 Md€ (calcul de l'auteur).
+- Éric Zemmour : « un grand plan d'économie de 280 milliards d'euros, 140 milliards pour financer les baisses d'impôts [...], 140 milliards pour combler le déficit public » (S328). Notre total retrouve ce chiffre.
 
 Lecture : l'écart ne dit pas qui a raison. Il dit où les chiffres divergent : des économies que le candidat n'a pas encore détaillées, des mesures qui butent sur le droit, des montants que les repères corrigent, des mesures qu'il ne chiffre pas. Quand un candidat détaille ses économies, son solde vérifié bouge.
 
@@ -919,7 +919,7 @@ Notre chiffrage, à la valeur la plus favorable au candidat (autre hypothèse en
 - Un mois d'engagement civique obligatoire avant 25 ans : coût de 3,5 Md€ (5,0) ; même repère que pour le service civique de Raphaël Glucksmann et le service national d'Édouard Philippe (Cour des comptes, septembre 2024, service généralisé à une classe d'âge), d'une durée proche de celle de la mesure ; ni indemnité ni coût publiés.
 - Suppression de la CVAE menée à terme : coût nul en 2032 ; la CVAE disparaît déjà au 1er janvier 2030 en droit actuel (loi 2025-127, art. 62), même repère que pour Bruno Retailleau et Marine Le Pen (calcul de l'auteur) ; calendrier non trouvé : une suppression avancée avant 2030 coûterait de 2027 à 2029, hors de l'année 2032 que mesure la grille.
 
-Non chiffrées, paramètres manquants, comptées 0 : nouvelle réforme des retraites (durée de cotisation plutôt qu'âge), plan contre les arrêts maladie, suppression d'un échelon de collectivité, primes de départ des fonctionnaires, aide aux professionnels dépendants d'un véhicule, stabilité des prix de l'électricité, bouclier tarifaire sur l'eau, leasing de voitures électriques pour les travailleurs de première ligne (loyer et volume non publiés), formation de 200 000 professionnels de la petite enfance d'ici 2030 (coût non publié), rénovation des établissements scolaires et adaptation au changement climatique en cinq ans (article du 11/10/2026).
+Non chiffrées, paramètres manquants, comptées 0 : nouvelle réforme des retraites (durée de cotisation plutôt qu'âge), plan contre les arrêts maladie, suppression d'un échelon de collectivité, primes de départ des fonctionnaires, aide aux professionnels dépendants d'un véhicule, stabilité des prix de l'électricité, bouclier tarifaire sur l'eau, leasing de voitures électriques pour les travailleurs de première ligne (loyer et volume non publiés), formation de 200 000 professionnels de la petite enfance d'ici 2030 (coût non publié), rénovation des établissements scolaires et adaptation au changement climatique en cinq ans (article du 11/10/2026), voiture électrique française à 10 000 € (« conditions industrielles, budgétaires et fiscales » non publiées ; site, mesure du 10/10/2026, lue le 12/12/2026). La proposition de réserver de nouveau le repas Crous à 1 euro aux étudiants boursiers et précaires, publiée sur son site le 21/11/2026, vient de la convention de jeunes de son « Pacte pour la jeunesse » ; la page dit qu'elle ne figure pas parmi ses mesures : elle n'est pas analysée.
 
 #### 6. Solde 2032 après vérification
 
@@ -2901,6 +2901,7 @@ Autres lignes, non comptées dans « Chiffres fiables ? » (juridiquement fragil
 | Autres économies sur l'immigration et l'asile | 9,0 Md€ | Rien n'est compté : la page ne nomme aucun des éléments regroupés (méthode, § 2, règles 3 et 19). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : la version du 07/12/2026 nommait la fin de l'AME (1,3 Md€), la hausse du coût des visas (0,7), l'hébergement d'urgence interdit aux étrangers en situation irrégulière (0,7) et l'aide juridictionnelle réservée aux Français (0,1) ; la page refaite ne les nomme plus. | Non vérifiable |
 | Autres économies | 4,0 Md€ | Rien n'est compté : la page ne nomme aucun des éléments regroupés (méthode, § 2, règles 3 et 19). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : la version du 07/12/2026 nommait les subventions aux associations « politisées » (1,5 Md€), à la presse (0,2) et aux syndicats (0,1) ; la page refaite ne les nomme plus. | Non vérifiable |
 | Recentrage des collectivités locales sur leurs compétences | 22,0 Md€ | Rien n'est compté : la page ne nomme ni compétence retirée ni autre levier que l'État tient (méthode, § 2, règles 3 et 18). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : mesure absente de la version du 07/12/2026. | Non vérifiable |
+| Fin de l'assistanat (hors assurance chômage, comptée à sa ligne) | 7,0 Md€ | La page annonce 37 Md€ pour « Fin de l'assistanat », sans levier ni liste. Elle est lue comme comprenant la réforme de l'assurance chômage, que le candidat chiffre à 30 Md€ et qui a sa propre ligne : seuls les 7 Md€ restants sont portés ici, pour ne pas compter deux fois les 30 (méthode, § 2, règle 17 ; choix de l'auteur du 14/12/2026). Rien n'est compté pour ces 7 Md€, sans levier ni paramètre (règle 3). Autre hypothèse, la plus favorable au candidat : 7 Md€. Historique : mesure absente de la version du 07/12/2026. | Non vérifiable |
 
 #### 5. Mesures que le candidat ne chiffre pas
 
@@ -2977,11 +2978,12 @@ Lignes annoncées avec un montant et non comptées dans le solde :
 | Autres économies sur l'immigration et l'asile | 9,0 Md€ | Non comptée : levier, liste ou mécanisme non décrit par le candidat (méthode, § 2) | Rien n'est compté : la page ne nomme aucun des éléments regroupés (méthode, § 2, règles 3 et 19). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : la version du 07/12/2026 nommait la fin de l'AME (1,3 Md€), la hausse du coût des visas (0,7), l'hébergement d'urgence interdit aux étrangers en situation irrégulière (0,7) et l'aide juridictionnelle réservée aux Français (0,1) ; la page refaite ne les nomme plus. |
 | Autres économies | 4,0 Md€ | Non comptée : levier, liste ou mécanisme non décrit par le candidat (méthode, § 2) | Rien n'est compté : la page ne nomme aucun des éléments regroupés (méthode, § 2, règles 3 et 19). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : la version du 07/12/2026 nommait les subventions aux associations « politisées » (1,5 Md€), à la presse (0,2) et aux syndicats (0,1) ; la page refaite ne les nomme plus. |
 | Recentrage des collectivités locales sur leurs compétences | 22,0 Md€ | Non comptée : levier, liste ou mécanisme non décrit par le candidat (méthode, § 2) | Rien n'est compté : la page ne nomme ni compétence retirée ni autre levier que l'État tient (méthode, § 2, règles 3 et 18). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : mesure absente de la version du 07/12/2026. |
+| Fin de l'assistanat (hors assurance chômage, comptée à sa ligne) | 7,0 Md€ | Non comptée : levier, liste ou mécanisme non décrit par le candidat (méthode, § 2) | La page annonce 37 Md€ pour « Fin de l'assistanat », sans levier ni liste. Elle est lue comme comprenant la réforme de l'assurance chômage, que le candidat chiffre à 30 Md€ et qui a sa propre ligne : seuls les 7 Md€ restants sont portés ici, pour ne pas compter deux fois les 30 (méthode, § 2, règle 17 ; choix de l'auteur du 14/12/2026). Rien n'est compté pour ces 7 Md€, sans levier ni paramètre (règle 3). Autre hypothèse, la plus favorable au candidat : 7 Md€. Historique : mesure absente de la version du 07/12/2026. |
 
 Choix de calcul qui changeraient le résultat :
 
-- Floues créditées au montant du candidat : ramène le déficit sous 3 % : le réduit de 93,6 Md€.
-- Floues et totaux non détaillés crédités : ramène le déficit sous 3 % : le réduit de 93,6 Md€.
+- Floues créditées au montant du candidat : ramène le déficit sous 3 % : le réduit de 100,6 Md€.
+- Floues et totaux non détaillés crédités : ramène le déficit sous 3 % : le réduit de 100,6 Md€.
 
 Remarques de calcul :
 
@@ -3583,10 +3585,11 @@ Ces candidatures ont été relevées au 14/11/2026 ; Xavier Bertrand, Nathalie A
 
 ## Annexe F. Historique des versions
 
-Le rapport a été publié puis révisé les 14, 15 et 16 novembre 2026, mis à jour les 24 et 27 novembre, puis corrigé les 28 et 29 novembre et le 5 décembre, mis à jour les 6, 7, 8, 9 et 10 décembre, corrigé le 11 décembre et mis à jour le 12 décembre ; chaque ligne résume une étape, de la plus récente à la plus ancienne.
+Le rapport a été publié puis révisé les 14, 15 et 16 novembre 2026, mis à jour les 24 et 27 novembre, puis corrigé les 28 et 29 novembre et le 5 décembre, mis à jour les 6, 7, 8, 9 et 10 décembre, corrigé le 11 décembre et mis à jour les 12 et 14 décembre ; chaque ligne résume une étape, de la plus récente à la plus ancienne.
 
 | Date | Ce qui a changé |
 | --- | --- |
+| 14/12/2026 | **Mise à jour du 14 décembre.** Le plan de Sarah Knafo repris par Éric Zemmour, refait sur budget2027.fr, est analysé dans sa nouvelle version : 20 mesures pour 2032, 312 Md€ d'économies et 32 Md€ de dépenses nouvelles. Les mesures sans levier ne sont pas créditées, les dépenses nouvelles sont comptées en entier. Son solde vérifié passe de -17,2 à -62,4 Md€ ; ses chiffres deviennent « plutôt fiables ». La voiture électrique à 10 000 € de Gabriel Attal s'ajoute à ses mesures non chiffrées. |
 | 12/12/2026 | **Mise à jour du 12 décembre.** Deux plans de Jean-Luc Mélenchon publiés dans la semaine sont comptés : « Restauration de la nature » (1,5 Md€ par an pour l'État) et « Outre-mer » (2 Md€ par an). Son solde vérifié passe de -214,9 à -218,4 Md€, sans changement de résultat. La fiche de David Lisnard précise sa désindexation des pensions, toujours non chiffrée. |
 | 11/12/2026 | **Corrections du 11 décembre.** La page « Signaler une erreur » annonce un droit de réponse pour les équipes de campagne : leur réponse est publiée telle quelle sur la fiche de leur candidat, datée, suivie s'il y a lieu de la nôtre. Aucun montant, aucun résultat de la grille ne change. |
 | 10/12/2026 | **Mise à jour du 10 décembre.** Les candidats analysés suivent une règle écrite : candidats déclarés, au moins 2 % dans une hypothèse d'un sondage des trois derniers mois. Nicolas Dupont-Aignan entre dans la grille, avec le plan de financement de Debout la France du 16 novembre 2026, lu en entier et relevé deux fois. Bernard Cazeneuve sort du dossier ; sa fiche est gardée. La suppression du CESE devient juridiquement fragile chez Éric Zemmour, comme chez Nicolas Dupont-Aignan. |
@@ -3662,6 +3665,7 @@ Les changements de résultat de la grille que les corrections ci-dessous décriv
 
 | Date | Candidat | Axe | Avant | Après | Correction |
 | --- | --- | --- | --- | --- | --- |
+| 14 décembre 2026 | Éric Zemmour | « Chiffres fiables ? » | C, enjolivés | B, plutôt fiables | « Éric Zemmour : le plan refait de Sarah Knafo est analysé (14 décembre 2026) » (annonces et programmes des candidats) |
 | 6 décembre 2026 | Jean-Luc Mélenchon | « Chiffres fiables ? » | D, très enjolivés | C, enjolivés | « Jean-Luc Mélenchon : location abordable au vu de l'étude de T&E (6 décembre 2026) » (méthode, choix de calcul et présentation) |
 | 6 décembre 2026 | Jean-Luc Mélenchon | « Chiffres fiables ? » | C, enjolivés | D, très enjolivés | « Jean-Luc Mélenchon : chauffage et location abordable (6 décembre 2026) » (méthode, choix de calcul et présentation) |
 | 6 décembre 2026 | Marine Tondelier | « Chiffres fiables ? » | trop peu de chiffres vérifiables | B, plutôt fiables | « Marine Tondelier : bases de calcul de son livret (6 décembre 2026) » (annonces et programmes des candidats) |
@@ -4142,6 +4146,20 @@ Les soldes de David Lisnard (-210,0 puis -210,1) et de Jean-Luc Mélenchon (-169
 **Correction de fait.** Le chiffre de 6,5 % de déficit « à politique inchangée » est attribué au Gouvernement, et non au Haut Conseil des finances publiques.
 
 ### Annonces et programmes des candidats
+
+#### 14 décembre 2026
+
+<!--c:C-2026-12-14-01-->
+
+*En bref : Le plan refait de Sarah Knafo, repris par Éric Zemmour, est analysé : solde vérifié de -62,4 Md€ (-17,2 avant), chiffres « plutôt fiables » au lieu d'« enjolivés ».*
+
+**Éric Zemmour : le plan refait de Sarah Knafo est analysé (14 décembre 2026).** La page budget2027.fr, relevée le 12 décembre, remplace les 24 lignes et les 140 Md€ du plan par 20 mesures « pour l'année 2032 » : 312 Md€ d'économies, dont 32 Md€ financent des dépenses nouvelles, soit les 280 Md€ annoncés à Toulon. Seule cette version est analysée. Les lignes que la page ne cite plus (Anah, Ademe, ARS, AME, CESE, presse et syndicats, notamment) sont remplacées ; les mesures qui n'ont qu'un intitulé et un montant (agences et opérateurs, collectivités, niches fiscales, retraites, entre autres) ne sont pas créditées ; les dépenses nouvelles sont comptées en entier. Le solde vérifié passe de -17,2 à -62,4 Md€ ; avec les mesures juridiquement fragiles, de +3,6 à -36,4 Md€. « Chiffres fiables ? » passe de « enjolivés » à « plutôt fiables » : quatre montants sont confrontés au lieu de dix. Le total étant désormais détaillé, la fiche remplit 5 critères de transparence sur 7 au lieu de 4.
+
+<!--c:C-2026-12-14-02-->
+
+*En bref : Gabriel Attal : la voiture électrique à 10 000 € est ajoutée à ses mesures non chiffrées ; aucun montant ne change.*
+
+**Gabriel Attal : deux pages nouvelles de son site (14 décembre 2026).** La « voiture électrique française à 10 000 euros » s'ajoute à ses mesures non chiffrées : les conditions « industrielles, budgétaires et fiscales » qu'il dit avoir identifiées ne sont pas publiées. Le repas Crous à 1 euro de nouveau réservé aux étudiants boursiers et précaires est une proposition de la convention de jeunes de son « Pacte pour la jeunesse » ; la page dit qu'elle ne figure pas parmi ses mesures : elle n'est pas analysée. Aucun montant ne change.
 
 #### 12 décembre 2026
 

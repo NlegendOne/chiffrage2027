@@ -18,6 +18,7 @@ Grille du jour comparée à la dernière grille publiée (données du 2026-12-12
 - ligne ajoutée : Autres économies sur l'immigration et l'asile (comptée +0,00 Md€)
 - ligne ajoutée : Autres économies (comptée +0,00 Md€)
 - ligne ajoutée : Recentrage des collectivités locales sur leurs compétences (comptée +0,00 Md€)
+- ligne ajoutée : Fin de l'assistanat (hors assurance chômage, comptée à sa ligne) (comptée +0,00 Md€)
 - Suppression de 800 000 postes d'agents publics : autre bout : 40.0 devient 43.0 ; montant du candidat : 40.0 devient 43.0
 - Fin de la politique de la ville : montant du candidat : 8.0 devient 7.0
 - Suppression de l'Anah : compté : 4.01 devient 0 ; autre bout : 1.2 devient 0 ; règle : confrontée devient neutre
@@ -44,10 +45,10 @@ Grille du jour comparée à la dernière grille publiée (données du 2026-12-12
 - solde avec les mesures fragiles : +3,57 devient -36,38 Md€
 - **lettre avec les mesures fragiles : C devient D** (cause : les lignes ci-dessus)
 - **« Chiffres fiables ? » : C devient B** (cause : les lignes ci-dessus)
-- variante « floues créditées au montant du candidat » : -3,75 (D) devient +93,62 (A) ; avec les mesures fragiles, +17,91 (C) devient +119,62 (A)
+- variante « floues créditées au montant du candidat » : -3,75 (D) devient +100,62 (A) ; avec les mesures fragiles, +17,91 (C) devient +126,62 (A)
 - variante « totaux non détaillés crédités » : +90,98 (A) devient -62,38 (D) ; avec les mesures fragiles, +111,69 (A) devient -36,38 (D)
 - variante « solde strict : économies et recettes créditées au seul chiffre du cand » : -56,65 (D) devient -98,38 (D) ; avec les mesures fragiles, -35,94 (D) devient -72,38 (D)
-- variante « floues et totaux non détaillés crédités » : +104,38 (A) devient +93,62 (A) ; avec les mesures fragiles, +126,04 (A) devient +119,62 (A)
+- variante « floues et totaux non détaillés crédités » : +104,38 (A) devient +100,62 (A) ; avec les mesures fragiles, +126,04 (A) devient +126,62 (A)
 - variante « écarts confrontés au milieu » : -24,52 (D) devient -66,15 (D) ; avec les mesures fragiles, -3,81 (D) devient -40,15 (D)
 - variante « écarts confrontés au maximum » : -31,90 (D) devient -69,92 (D) ; avec les mesures fragiles, -11,18 (D) devient -43,92 (D)
 - variante « chiffrages de l'auteur à l'autre bout » : -23,25 (D) devient -68,48 (D) ; avec les mesures fragiles, -2,54 (D) devient -42,48 (D)

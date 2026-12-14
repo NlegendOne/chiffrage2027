@@ -1,6 +1,6 @@
 {
  "meta": {
-  "date": "2026-12-12",
+  "date": "2026-12-14",
   "pib_point_md": 30.2,
   "reference_md": 72.48
  },
@@ -7244,6 +7244,23 @@
      "annonce_2032": 22.0,
      "mesure_type": null,
      "repere": null
+    },
+    {
+     "id": "Z-assistanat",
+     "mesure_id": "zemmour.z-assistanat",
+     "libelle": "Fin de l'assistanat (hors assurance chômage, comptée à sa ligne)",
+     "nature": "économie",
+     "montant_candidat": 7.0,
+     "categorie": "non vérifiable floue",
+     "traitement": "mesure n° 9 du plan refait, 37 Md€, dont l'assurance chômage, comptée à sa ligne pour 30 (A-2026-12-14-08, décision de Nicolas du 14/12/2026)",
+     "retenu": 0,
+     "favorable": 7.0,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false,
+     "annonce_2032": 7.0,
+     "mesure_type": null,
+     "repere": null
     }
    ],
    "il_dit_vrai": {
@@ -7289,9 +7306,9 @@
    "variantes": [
     {
      "variante": "floues créditées au montant du candidat",
-     "solde": 93.62,
+     "solde": 100.62,
      "lettre": "A",
-     "solde_avec_fragiles": 119.62,
+     "solde_avec_fragiles": 126.62,
      "lettre_avec_fragiles": "A",
      "change_la_lettre": true,
      "change_la_lettre_avec_fragiles": true
@@ -7316,9 +7333,9 @@
     },
     {
      "variante": "floues et totaux non détaillés crédités",
-     "solde": 93.62,
+     "solde": 100.62,
      "lettre": "A",
-     "solde_avec_fragiles": 119.62,
+     "solde_avec_fragiles": 126.62,
      "lettre_avec_fragiles": "A",
      "change_la_lettre": true,
      "change_la_lettre_avec_fragiles": true
@@ -7377,12 +7394,12 @@
     "Limitation du RSA à trois ans (6 Md€) : non classée fragile, faute d'obstacle juridique documenté (même traitement que chez Philippe) ; comptée dans le solde, non vérifiable faute de repère de tiers."
    ],
    "solde_annonce": {
-    "solde_md": 133.0,
-    "annonces_chiffrees": 27,
+    "solde_md": 140.0,
+    "annonces_chiffrees": 28,
     "mention": null,
-    "ecart_md": 195.38,
+    "ecart_md": 202.38,
     "postes": {
-     "économies et recettes non détaillées ou non créditées": 156.0,
+     "économies et recettes non détaillées ou non créditées": 163.0,
      "mesures juridiquement fragiles": 33.0,
      "chiffres corrigés par un repère": 11.54,
      "mesures que le candidat ne chiffre pas": -5.16,
