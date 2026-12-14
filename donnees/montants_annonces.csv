@@ -62,7 +62,7 @@ a.retailleau.r-rf,retailleau.r-rf,0.0,0.0,0.0,,-0.0,non,,,,,,
 a.retailleau.r-hors,retailleau.r-hors,4.56,4.56,4.56,,-4.56,non,,,,,,
 a.lisnard.a6,lisnard.a6,8.0,8.0,8.0,,8.0,non,,,,,,
 a.lisnard.a1,lisnard.a1,192,192,192,,192,non,,,,,a.lisnard.a1.2,
-a.lisnard.a1.2,lisnard.a1,162,162,162,,162,non,,,,2026-12-13,,"200 Md€ moins les 8 Md€ des prestations sous condition de résidence et les 30 Md€ des agents publics en moins, que le candidat chiffre depuis le 13/12/2026"
+a.lisnard.a1.2,lisnard.a1,128,128,128,,128,non,,,,2026-12-13,,"200 Md€ moins les montants annoncés des lignes qui ont leur ligne propre : prestations sous condition de résidence (8), agents publics (30, Lyon, 13/12/2026), et six lignes de la liste du 20/01/2026 (agences 12,5 ; aides aux entreprises 9 ; politique de la ville 5 ; aide au développement 4 ; audiovisuel public 2,5 ; CESE et CESER 1)"
 a.lisnard.a7,lisnard.a7,0.7,0.7,0.7,,0.0,non,,,,,,économie « réaffectée intégralement » selon le candidat
 a.lisnard.a3,lisnard.a3,120,120,120,,-120,non,,,,,,
 a.lisnard.a4,lisnard.a4,40,40,40,,-40,non,,,,,,
@@ -70,6 +70,13 @@ a.lisnard.a5,lisnard.a5,40,40,40,,0.0,non,,,,,,"40 Md€ « au désendettement o
 a.lisnard.l-capi,lisnard.l-capi,30.2,30.2,30.2,,-30.2,non,,,,,,
 a.lisnard.l-fonct,lisnard.l-fonct,30.0,30.0,30.0,,30.0,non,fin du quinquennat,S518,1 h 18 min 31,2026-12-13,,
 a.lisnard.l-accise,lisnard.l-accise,5.0,5.0,5.0,"2,5 Md€ pour les entreprises et « quasiment autant » pour les ménages",-5.0,non,,S518,1 h 00 min 30,2026-12-13,,
+a.lisnard.l-agences,lisnard.l-agences,10,15,12.5,10 à 15 Md€,12.5,non,première année,S521,diapositive du 20/01/2026,2026-01-20,,
+a.lisnard.l-aidesent,lisnard.l-aidesent,8,10,9,8 à 10 Md€,9,non,première année,S521,diapositive du 20/01/2026,2026-01-20,,
+a.lisnard.l-enr,lisnard.l-enr,6,6,6,,0,non,première année,S521,diapositive du 20/01/2026,2026-01-20,,
+a.lisnard.l-ville,lisnard.l-ville,5,5,5,,5,non,première année,S521,diapositive du 20/01/2026,2026-01-20,,
+a.lisnard.l-apd,lisnard.l-apd,3,5,4,3 à 5 Md€,4,non,première année,S521,diapositive du 20/01/2026,2026-01-20,,
+a.lisnard.l-audio,lisnard.l-audio,2,3,2.5,2 à 3 Md€,2.5,non,première année,S521,diapositive du 20/01/2026,2026-01-20,,
+a.lisnard.l-cese,lisnard.l-cese,1,1,1,,1,non,première année,S521,diapositive du 20/01/2026,2026-01-20,,
 a.villepin.v-niches,villepin.v-niches,,,,"paliers de l'ordre de 35 Md€ par an, par tiers",58.33,non,,,,,,"paliers de 35 Md€ par an sur cinq ans, un tiers au déficit : lecture de l'auteur de ses paramètres, la même que dans le solde vérifié"
 a.villepin.v-decarb,villepin.v-decarb,4.5,4.5,4.5,,-22.5,non,,,,,,"4,5 Md€ de plus chaque année : niveau de la cinquième année, la même lecture que dans le solde vérifié"
 a.villepin.v-violences,villepin.v-violences,3.0,3.0,3.0,,-3.0,non,,,,,,

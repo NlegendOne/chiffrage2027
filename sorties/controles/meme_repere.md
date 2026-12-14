@@ -23,6 +23,7 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 
 ## apd_baisse : lignes sans repère alors que la mesure type en a un
 
+- `lisnard.l-apd` (non vérifiable précise) : Réduction de l'aide publique au développement
 - `le-pen.rn25-25` (non vérifiable précise) : Rationalisation des dépenses : Rationalisation de l'Aide publique au développement et de l'action extérieure d
 
 ## assurance_chomage_duree_12_mois : lignes sans repère alors que la mesure type en a un
@@ -31,7 +32,7 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 
 ## audiovisuel_public : 2 repères
 
-- `r.audiovisuel_public` (Privatisation de l'audiovisuel public (+ cession d'actifs non chiffrée)) : zemmour.l21
+- `r.audiovisuel_public` (Privatisation de l'audiovisuel public (+ cession d'actifs non chiffrée)) : lisnard.l-audio, zemmour.l21
 - `r.audiovisuel_public.2` (Budget de l'audiovisuel public divisé par deux) : dupont-aignan.nda-av
 
 ## audiovisuel_public : lignes sans repère alors que la mesure type en a un
@@ -139,7 +140,7 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 ## politique_ville : 2 repères
 
 - `r.politique_ville.1` (Fin de la politique de la ville) : zemmour.l7
-- `r.politique_ville.2` (Rationalisation des dépenses : Réforme de la politique de la ville + Quartiers 2030) : le-pen.rn25-29
+- `r.politique_ville.2` (Rationalisation des dépenses : Réforme de la politique de la ville + Quartiers 2030) : lisnard.l-ville, le-pen.rn25-29
 
 ## postes_publics : lignes sans repère alors que la mesure type en a un
 

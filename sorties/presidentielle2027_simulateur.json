@@ -6558,43 +6558,48 @@
       ],
       "mesures_menages_non_chiffrables": [
         "Désindexation des pensions au-dessus d'environ 2 000 € par mois (seuil exact non publié)",
-        "Alignement de la CSG des actifs sur celle des inactifs (6,6 %), compris ou non dans la hausse du net"
+        "CSG des actifs ramenée de 9,2 % à 6,2 % (discours de Lyon du 13/12/2026), comprise ou non dans la hausse du net",
+        "Suppression de la part de l'État dans l'accise sur l'électricité (300 € par an en moyenne selon le candidat, discours de Lyon du 13/12/2026)"
       ],
       "grille": {
         "liste_a_part": false,
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -247.63,
-          "solde_2032_points": -8.2,
-          "solde_avec_fragiles_md": -244.93,
-          "solde_avec_fragiles_points": -8.11,
+          "solde_2032_md": -236.42,
+          "solde_2032_points": -7.83,
+          "solde_avec_fragiles_md": -233.63,
+          "solde_avec_fragiles_points": -7.74,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
               "mesure": "Cinq ans de résidence pour les prestations non contributives",
               "montant_md": 2.7
+            },
+            {
+              "mesure": "Suppression du CESE et des CESER",
+              "montant_md": 0.094
             }
           ],
           "variantes_qui_changent_la_lettre": [],
           "annonce": {
             "solde_md": 4.8,
             "solde_points": 0.16,
-            "annonces_chiffrees": 8,
+            "annonces_chiffrees": 14,
             "mention": null,
-            "ecart_md": 252.43,
+            "ecart_md": 241.22,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
-                "montant_md": 162.0
+                "montant_md": 137.0
               },
               {
                 "poste": "mesures juridiquement fragiles",
-                "montant_md": 8.0
+                "montant_md": 9.0
               },
               {
                 "poste": "chiffres corrigés par un repère",
-                "montant_md": 3.14
+                "montant_md": 15.93
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
@@ -6609,18 +6614,18 @@
             "annonce_globale": null,
             "bilan_candidat": null
           },
-          "solde_strict_md": -247.63,
-          "credite_au_seul_chiffre_md": 0.0
+          "solde_strict_md": -240.42,
+          "credite_au_seul_chiffre_md": 4.0
         },
         "il_dit_vrai": {
-          "lettre": "B",
+          "lettre": "C",
           "rien_a_verifier": false,
-          "lignes_confrontees": 5,
+          "lignes_confrontees": 9,
           "mention": null,
-          "montant_confronte_md": 55.2,
-          "ecarts_md": 8.435,
-          "taux": 0.15281,
-          "calcul": "8,435 ÷ 55,2 = 15,3 %"
+          "montant_confronte_md": 76.2,
+          "ecarts_md": 22.134,
+          "taux": 0.29047,
+          "calcul": "22,134 ÷ 76,2 = 29,0 %"
         },
         "transparence": {
           "oui": 3,
@@ -6664,8 +6669,8 @@
           ]
         },
         "remarques": [
-          "Non chiffrées (0) : barème des successions, défense, magistrats, médecins, versement automatique des prestations, énergies renouvelables ramenées « dans le droit commun » (sommes réinvesties dans le nucléaire, sans montant), objectif de 40 % des retraites capitalisées (116 Md€, sans calendrier) ; alignement de la CSG des actifs sur 6,6 % dit compris dans les 120.",
-          "Condition de cinq ans de résidence (8 Md€ annoncés, 2,7 après vérification) : classée juridiquement fragile, comme chez Retailleau, donc exclue du solde ; son montant reste confronté pour « Chiffres fiables ? ».",
+          "Non chiffrées (0) : barème des successions, défense, magistrats, médecins, versement automatique des prestations, énergies renouvelables ramenées « dans le droit commun » (sommes réinvesties dans le nucléaire selon le programme ; 6 Md€ d'économies selon sa liste du 20/01/2026 : la moins favorable des deux affectations est retenue), objectif de 40 % des retraites capitalisées (116 Md€, sans calendrier) ; CSG des actifs ramenée de 9,2 % à 6,2 % (Lyon, 13/12/2026), lue comme comprise dans les 120.",
+          "Condition de cinq ans de résidence (8 Md€ annoncés, 2,7 après vérification) : classée juridiquement fragile, comme chez Retailleau, donc exclue du solde ; son montant reste confronté pour « Chiffres fiables ? ». À Lyon, le 13/12/2026, il a parlé de dix ans, sans montant : la ligne reste lue sur la page de son mouvement.",
           "doublement des procureurs chiffré par l'auteur ; les autres magistrats restent non chiffrés.",
           "Entretien au Figaro Magazine du 26/11/2026 (sécurité, justice, immigration) : aucun montant budgétaire nouveau. Mesures nouvelles sans montant, non chiffrées : réseau d'établissements disciplinaires pour jeunes délinquants, revalorisation financière des enquêteurs, fin de la carte scolaire « au moins en milieu urbain », titres de séjour légaux « en dessous de 100 000 par an ». Économie annoncée sans montant, non créditée : détenus dangereux accueillis dans les prisons de pays partenaires contre « un accord financier inférieur à 130 euros par place ». Les « 30 000 places de prison » qui « manquent » sont un constat : l'engagement compté reste celui de son site, vingt mille places.",
           "Capitalisation des retraites : comptée depuis le 06/12/2026, un point de PIB par an (30,2 Md€), le plus élevé de ses deux chiffres du 22/11/2026 ; trois points de cotisation, environ 22,2 Md€, dans l'autre hypothèse. Les pistes de financement de la transition (désindexation des pensions au-dessus d'au moins 2 000 € et abattement de 10 % « certaines années ») n'ont pas de durée : non créditées.",
@@ -6680,7 +6685,9 @@
           "S389",
           "S390",
           "S506",
-          "S518"
+          "S518",
+          "S520",
+          "S521"
         ]
       },
       "lignes_verifiees": [
@@ -6694,7 +6701,7 @@
           "repere": "Institut Montaigne (2022), même mesure (5 ans, prestations non contributives) : 2,1 Md€ par an, fourchette 1,6 à 2,7. Même le retrait de toutes les aides non contributives aux étrangers extra-européens était chiffré à 6,7 Md€. Repère en euros 2022, non revalorisé (l'inflation ajouterait environ 0,3 au haut de fourchette). Second repère de 5,8 Md€ attribué à l'OID par le livret Retailleau : non trouvé dans le livret lu ni par recherche (15/11/2026).",
           "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne)",
           "annee_comparaison": "2022",
-          "traitement_solde_2032": "Le candidat annonce 8 Md€. Le montant retenu est de 2,7 Md€, avec le plus petit écart de nos fourchettes (5,3 Md€) : notre incertitude profite au candidat. Autre hypothèse : 1,6 Md€ (écart de 6,4 Md€). La condition de cinq ans de résidence est traitée de la même façon pour tous les candidats (choix de l'auteur du 15/11/2026). Le montant reste confronté pour « Chiffres fiables ? ». La mesure est juridiquement fragile : elle est hors du solde principal, comptée seulement avec les mesures fragiles.",
+          "traitement_solde_2032": "Le candidat annonce 8 Md€. Le montant retenu est de 2,7 Md€, avec le plus petit écart de nos fourchettes (5,3 Md€) : notre incertitude profite au candidat. Autre hypothèse : 1,6 Md€ (écart de 6,4 Md€). La condition de cinq ans de résidence est traitée de la même façon pour tous les candidats (choix de l'auteur du 15/11/2026). Le montant reste confronté pour « Chiffres fiables ? ». La mesure est juridiquement fragile : elle est hors du solde principal, comptée seulement avec les mesures fragiles. Le 13/12/2026, à Lyon, le candidat a parlé de dix ans de résidence, sans montant : ni montant ni repère trouvé pour cette durée. La ligne reste lue sur la page de son mouvement (mise à jour le 27/11/2026), qui dit cinq ans et 8 Md€ ; si cette page change, ou s'il chiffre la condition de dix ans, la ligne sortira de « Chiffres fiables ? ». Historique : le 20/01/2026, sa liste d'économies comptait 10 à 12 Md€ pour la « fin des prestations non contributives pour les étrangers », sans durée.",
           "fragile": true,
           "compte_pour_il_dit_vrai": true,
           "ecart_min_md": 5.3,
@@ -6773,6 +6780,94 @@
           "ecart_max_md": 0,
           "repere_min_md": 5.1,
           "repere_max_md": 5.1
+        },
+        {
+          "id": "L-agences",
+          "mesure": "Suppression et fusion des agences et opérateurs",
+          "nature": "économie",
+          "chiffre_candidat_md": 12.5,
+          "categorie": "surestimé",
+          "verdict": "surestimé (écart de 9,5 à 10,5 Md€)",
+          "repere": "Gouvernement : 2 à 3 Md€ pour des suppressions ou fusions d'agences (ministre des Comptes publics, juillet 2025, d'après Public Sénat). Les 86 à 110 Md€ que cite le candidat sont pour l'essentiel des budgets d'intervention, qui ne disparaissent pas avec les structures. Écart : de 9,5 à 10,5 Md€ (12,5 - 3 ; 12,5 - 2).",
+          "origine_comparaison": "chiffrage d'un promoteur (gouvernement)",
+          "annee_comparaison": "2025",
+          "traitement_solde_2032": "Le candidat annonce 10 à 15 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Montant confronté : 12,5 Md€, le milieu de sa fourchette. Repère : même repère que pour Bruno Retailleau et Nicolas Dupont-Aignan, le chiffre du gouvernement pour des suppressions ou fusions d'agences, 2 à 3 Md€ ; les budgets d'intervention de ces agences (86 à 110 Md€ selon le candidat) ne disparaissent pas avec leurs structures. Nous comptons 3 Md€, avec le plus petit écart de nos fourchettes (9,5 Md€) : notre incertitude profite au candidat. Autre hypothèse : 2 Md€ (écart de 10,5 Md€). Historique : ligne entrée le 14/12/2026, à la lecture de la liste projetée le 20/01/2026 ; jusque-là, cette économie était comprise dans le total non détaillé.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": true,
+          "ecart_min_md": 9.5,
+          "ecart_max_md": 10.5,
+          "repere_min_md": 0.54,
+          "repere_max_md": 3.0
+        },
+        {
+          "id": "L-ville",
+          "mesure": "Fin de la « gabegie » des politiques de la ville",
+          "nature": "économie",
+          "chiffre_candidat_md": 5,
+          "categorie": "surestimé",
+          "verdict": "surestimé",
+          "repere": "Fin de la politique de la ville : 0,751 à 1,707 Md€ (crédits de l'État au PLF 2027 ; dépenses propres de la politique de la ville en 2032, renouvellement urbain compris). Le candidat n'annonce pas sa suppression : cette fourchette est une borne haute. Écart : de 3,293 à 5 Md€ (5 - 1,707 ; 5 - 0).",
+          "origine_comparaison": "données officielles (Sénat, PLF 2027 et rapport n° 616) ; calcul de l'auteur",
+          "annee_comparaison": "2027 et 2032",
+          "traitement_solde_2032": "Le candidat annonce 5 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Il ne dit pas supprimer la politique de la ville : comme pour la réforme annoncée par Marine Le Pen, la fourchette de sa suppression (0,751 à 1,707 Md€ : crédits de l'État au PLF 2027, à dépenses propres en 2032, renouvellement urbain compris ; calcul de l'auteur) sert de borne haute. Nous comptons 1,707 Md€, avec le plus petit écart de nos fourchettes (3,293 Md€) : notre incertitude profite au candidat. Autre hypothèse : 0 Md€, la mesure n'ayant pas de taille (écart de 5 Md€). Historique : ligne entrée le 14/12/2026 ; jusque-là, cette économie était comprise dans le total non détaillé.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": true,
+          "ecart_min_md": 3.293,
+          "ecart_max_md": 5.0,
+          "repere_min_md": 0.0,
+          "repere_max_md": 1.707
+        },
+        {
+          "id": "L-apd",
+          "mesure": "Réduction de l'aide publique au développement",
+          "nature": "économie",
+          "chiffre_candidat_md": 4,
+          "categorie": "non vérifiable",
+          "verdict": "non vérifiable",
+          "repere": null,
+          "origine_comparaison": null,
+          "annee_comparaison": null,
+          "traitement_solde_2032": "Le candidat annonce 3 à 5 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Coupe chiffrée sur une politique nommée : elle est comptée, comme celle de Marine Le Pen. Les crédits de la mission (3,17 Md€) en sont une borne haute, pas un repère de la mesure : comptée au seul chiffre du candidat, la ligne n'entre pas dans le solde strict, publié à côté. Nous comptons 4 Md€, le milieu de sa fourchette. Pas d'autre hypothèse. Historique : ligne entrée le 14/12/2026 ; jusque-là, cette économie était comprise dans le total non détaillé.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": false,
+          "repere_min_md": null,
+          "repere_max_md": null
+        },
+        {
+          "id": "L-audio",
+          "mesure": "Privatisation de l'audiovisuel public",
+          "nature": "économie",
+          "chiffre_candidat_md": 2.5,
+          "categorie": "surestimé",
+          "verdict": "possible",
+          "repere": "Privatisation hors France Médias Monde : 2 Md€ (Institut Montaigne, programme du RN, 2024) ; concours publics à l'audiovisuel public : 3,82 Md€ au PLF 2027. Le montant confronté (2,5 Md€) est dans cette fourchette.",
+          "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne) ; donnée officielle (PLF 2027)",
+          "annee_comparaison": "2024 et 2026",
+          "traitement_solde_2032": "Le candidat annonce 2 à 3 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Montant confronté : 2,5 Md€, le milieu de sa fourchette. Repère, le même que pour Éric Zemmour : 2 Md€ pour la privatisation hors France Médias Monde (Institut Montaigne, 2024) à 3,82 Md€ de concours publics à l'audiovisuel public (PLF 2027). Son montant est dans cette fourchette : l'écart est nul. Nous comptons 2,5 Md€. Autre hypothèse : 2 Md€ (écart de 0,5 Md€). Historique : ligne entrée le 14/12/2026 ; jusque-là, cette économie était comprise dans le total non détaillé.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": true,
+          "ecart_min_md": 0.0,
+          "ecart_max_md": 0.5,
+          "repere_min_md": 2.0,
+          "repere_max_md": 3.82
+        },
+        {
+          "id": "L-cese",
+          "mesure": "Suppression du CESE et des CESER",
+          "nature": "économie",
+          "chiffre_candidat_md": 1,
+          "categorie": "surestimé",
+          "verdict": "surestimé",
+          "repere": "CESE : 34 M€ de crédits de paiement au PLF 2027 (Sénat). CESER : 50 à 60 M€ de budgets cumulés, ordre de grandeur de l'exposé des motifs d'une proposition de loi (Assemblée nationale, 2024) ; aucune donnée officielle consolidée trouvée. Écart : de 0,906 à 0,916 Md€.",
+          "origine_comparaison": "donnée officielle (Sénat, PLF 2027) ; ordre de grandeur d'une proposition de loi (Assemblée nationale)",
+          "annee_comparaison": "2024 et 2027",
+          "traitement_solde_2032": "Le candidat annonce 1 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Repère : le budget du CESE, 34 M€ de crédits de paiement au PLF 2027 (Sénat), et les budgets cumulés des CESER, 50 à 60 M€ selon l'exposé des motifs d'une proposition de loi qui demande leur suppression (Assemblée nationale, 2024 ; aucune donnée officielle consolidée trouvée), soit 0,084 à 0,094 Md€. Nous comptons 0,094 Md€, avec le plus petit écart de nos fourchettes (0,906 Md€), mais seulement dans le solde avec les mesures juridiquement fragiles : le CESE est institué par la Constitution (art. 69 à 71), comme pour Nicolas Dupont-Aignan. Autre hypothèse : 0,084 Md€ (écart de 0,916 Md€). Le montant reste confronté pour « Chiffres fiables ? ». Historique : ligne entrée le 14/12/2026 ; jusque-là, cette économie était comprise dans le total non détaillé.",
+          "fragile": true,
+          "compte_pour_il_dit_vrai": true,
+          "ecart_min_md": 0.906,
+          "ecart_max_md": 0.916,
+          "repere_min_md": 0.084,
+          "repere_max_md": 0.094
         }
       ]
     },
@@ -14254,6 +14349,27 @@
       "auteur": "Nouvelle Énergie, site de David Lisnard",
       "date": "2026-01-22",
       "url": "https://www.unenouvelleenergie.fr/voir-ou-revoir-le-discours-de-david-lisnard-a-la-mutualite/"
+    },
+    {
+      "id": "S520",
+      "titre": "Discours de la Maison de la Mutualité, Paris, 20 janvier 2026 : vidéo intégrale, lue par sa transcription automatique (200 Md€ d'économies, 80 Md€ la première année ; 40, 40 et 120 Md€ ; 12 Md€ d'aides non contributives aux étrangers)",
+      "auteur": "David Lisnard, meeting de la Mutualité",
+      "date": "2026-01-20",
+      "url": "https://www.youtube.com/watch?v=NPLdqhuClvI"
+    },
+    {
+      "id": "S521",
+      "titre": "Diapositive « liste d'économies » projetée pendant le discours de la Mutualité du 20 janvier 2026 : dix lignes chiffrées (agences, prestations des étrangers, aides aux entreprises, départs à la retraite, énergies intermittentes, politique de la ville, aide au développement, audiovisuel public, AME, CESE et CESER)",
+      "auteur": "David Lisnard, meeting de la Mutualité",
+      "date": "2026-01-20",
+      "url": "https://www.youtube.com/watch?v=NPLdqhuClvI"
+    },
+    {
+      "id": "S522",
+      "titre": "Proposition de loi n° 413 visant à supprimer les conseils économiques, sociaux et environnementaux régionaux (15 octobre 2024) : exposé des motifs, budgets cumulés des CESER « entre 50 et 60 millions d'euros »",
+      "auteur": "Assemblée nationale",
+      "date": "2024-10-15",
+      "url": "https://questions.assemblee-nationale.fr/dyn/17/textes/l17b0413_proposition-loi.pdf"
     }
   ]
 }

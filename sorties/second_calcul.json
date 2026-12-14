@@ -2581,10 +2581,10 @@
    ]
   },
   "lisnard": {
-   "solde_2032": -247.63,
-   "solde_2032_points": -8.2,
-   "solde_avec_fragiles": -244.93,
-   "solde_avec_fragiles_points": -8.11,
+   "solde_2032": -236.43,
+   "solde_2032_points": -7.83,
+   "solde_avec_fragiles": -233.64,
+   "solde_avec_fragiles_points": -7.74,
    "ca_tient": "D",
    "ca_tient_avec_fragiles": "D",
    "lignes": {
@@ -2597,7 +2597,7 @@
     },
     "A1": {
      "retenu": 0.0,
-     "favorable": 162.0,
+     "favorable": 128.0,
      "defavorable": 0.0,
      "ecart_min": null,
      "ecart_max": null
@@ -2741,96 +2741,145 @@
      "defavorable": -5.0,
      "ecart_min": 0.0,
      "ecart_max": 0.0
+    },
+    "L-agences": {
+     "retenu": 3.0,
+     "favorable": 3.0,
+     "defavorable": 2.0,
+     "ecart_min": 9.5,
+     "ecart_max": 10.5
+    },
+    "L-aidesent": {
+     "retenu": 0.0,
+     "favorable": 9.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "L-enr": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "L-ville": {
+     "retenu": 1.707,
+     "favorable": 1.707,
+     "defavorable": 0.0,
+     "ecart_min": 3.293,
+     "ecart_max": 5.0
+    },
+    "L-apd": {
+     "retenu": 4.0,
+     "favorable": 4.0,
+     "defavorable": 4.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "L-audio": {
+     "retenu": 2.5,
+     "favorable": 2.5,
+     "defavorable": 2.0,
+     "ecart_min": 0.0,
+     "ecart_max": 0.5
+    },
+    "L-cese": {
+     "retenu": 0.094,
+     "favorable": 0.094,
+     "defavorable": 0.084,
+     "ecart_min": 0.906,
+     "ecart_max": 0.916
     }
    },
    "il_dit_vrai": {
-    "lignes_confrontees": 5,
-    "lettre": "B",
-    "montant_confronte": 55.2,
-    "ecarts_min": 8.435,
-    "ecarts_milieu": 8.985,
-    "ecarts_max": 9.535,
-    "taux": 0.15281,
-    "taux_milieu": 0.16277,
-    "taux_max": 0.17274,
-    "lettre_milieu": "B",
-    "lettre_max": "B"
+    "lignes_confrontees": 9,
+    "lettre": "C",
+    "montant_confronte": 76.2,
+    "ecarts_min": 22.134,
+    "ecarts_milieu": 24.293,
+    "ecarts_max": 26.451,
+    "taux": 0.29047,
+    "taux_milieu": 0.31881,
+    "taux_max": 0.34713,
+    "lettre_milieu": "C",
+    "lettre_max": "C"
    },
    "solde_annonce": {
     "solde_md": 4.8,
-    "annonces_chiffrees": 8,
-    "ecart_md": 252.43,
+    "annonces_chiffrees": 14,
+    "ecart_md": 241.23,
     "postes": {
-     "économies et recettes non détaillées ou non créditées": 162.0,
-     "mesures juridiquement fragiles": 8.0,
-     "chiffres corrigés par un repère": 3.14,
+     "économies et recettes non détaillées ou non créditées": 137.0,
+     "mesures juridiquement fragiles": 9.0,
+     "chiffres corrigés par un repère": 15.93,
      "mesures que le candidat ne chiffre pas": 39.3,
      "autres lectures de l'auteur": 40.0
     }
    },
-   "solde_strict": -247.63,
+   "solde_strict": -240.43,
    "variantes": [
     {
      "variante": "floues créditées au montant du candidat",
-     "solde": -247.63,
+     "solde": -236.43,
      "lettre": "D",
-     "solde_avec_fragiles": -244.93,
+     "solde_avec_fragiles": -233.64,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "totaux non détaillés crédités",
-     "solde": -85.63,
+     "solde": -99.43,
      "lettre": "D",
-     "solde_avec_fragiles": -82.93,
+     "solde_avec_fragiles": -96.64,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
-     "solde": -247.63,
+     "solde": -240.43,
      "lettre": "D",
-     "solde_avec_fragiles": -244.93,
+     "solde_avec_fragiles": -237.64,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "floues et totaux non détaillés crédités",
-     "solde": -85.63,
+     "solde": -99.43,
      "lettre": "D",
-     "solde_avec_fragiles": -82.93,
+     "solde_avec_fragiles": -96.64,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "écarts confrontés au milieu",
-     "solde": -247.63,
+     "solde": -238.03,
      "lettre": "D",
-     "solde_avec_fragiles": -245.48,
+     "solde_avec_fragiles": -235.79,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "écarts confrontés au maximum",
-     "solde": -247.63,
+     "solde": -239.63,
      "lettre": "D",
-     "solde_avec_fragiles": -246.03,
+     "solde_avec_fragiles": -237.95,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "chiffrages de l'auteur à l'autre bout",
-     "solde": -248.93,
+     "solde": -237.73,
      "lettre": "D",
-     "solde_avec_fragiles": -246.23,
+     "solde_avec_fragiles": -234.94,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "40 Md€ affectés à la dette (FAQ)",
-     "solde": -214.3,
+     "solde": -203.1,
      "lettre": "D",
-     "solde_avec_fragiles": -211.6,
+     "solde_avec_fragiles": -200.31,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "Baisse de trois points de CSG comptée en plus des 120 Md€ de baisse des cotisations (34,92 Md€)",
-     "solde": -282.55,
+     "solde": -271.35,
      "lettre": "D",
-     "solde_avec_fragiles": -279.85,
+     "solde_avec_fragiles": -268.56,
      "lettre_avec_fragiles": "D"
     }
    ]
