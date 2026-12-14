@@ -1432,3 +1432,22 @@ Suite du 14/12/2026, 18 h 01 (horloge du système).
 
 - **Second relevé à l'aveugle du discours de la Mutualité** (agent qui n'a lu que la transcription ; fichier `travail/releves/releve_2026-12-14_lisnard_mutualite_aveugle.md`) : mêmes montants que le relevé de la production, aucun écart (200 Md€ documentés, 300 visés, 80 la première année, environ 7 points de PIB ; 40, 40 et 120 Md€ ; presque 400 € nets par mois ; 12 Md€ d'aides aux étrangers ; 10 ou 20 % sur 86 à 110 Md€ d'agences, sans montant d'économie). Il ajoute deux éléments sans montant : le partage par moitié des économies de non-remplacement entre le budget et les agents, décrit pour la mairie de Cannes puis étendu à l'État sans paramètre, et le retour fiscal de 20 % sur les 120 Md€, hypothèse du candidat. Il confirme le manque principal : la diapositive « liste d'économies à réaliser pour être à 80 milliards » n'est pas dans la transcription.
 - Conséquence : aucun montant de ce discours ne contredit la fiche ; le détail des 80 Md€ reste non lu tant que la diapositive n'est pas vue. Capture demandée à Nicolas.
+
+Suite du 14/12/2026, 18 h 05 (horloge du système), écrite avant tout calcul.
+
+- **A-2026-12-14-52, décision de Nicolas (18 h 04) : « Ok »** à l'option retenue par le second contre-avis. La ligne garde la confrontation des 8 Md€ au repère des cinq ans, parce que ce montant n'a été annoncé qu'avec cette condition, sur une page du mouvement toujours en ligne. La condition de dix ans dite à Lyon est citée avec sa date, montant et repère « non trouvé ». Condition de sortie : si la page est modifiée, ou si le candidat rattache un montant aux dix ans, la ligne sort de « Chiffres fiables ? ».
+- **Diapositive du discours de la Mutualité** (capture transmise par Nicolas à 18 h 04, archivée ; vers 1 h 26 de la vidéo). Dix lignes, recopiées :
+  1. Suppression et fusion des agences et opérateurs : 10 à 15 milliards.
+  2. Fin des prestations non contributives pour les étrangers : 10 à 12 milliards.
+  3. Suppression des aides aux entreprises à faible effet de levier : 8 à 10 milliards.
+  4. Non-remplacement ciblé de 100 000 départs à la retraite : 7 milliards.
+  5. Fin des subventions aux énergies intermittentes : 6 milliards.
+  6. Fin de la gabegie des politiques de la ville : 5 milliards.
+  7. Réduction de l'aide publique au développement : 3 à 5 milliards.
+  8. Privatisation de l'audiovisuel public : 2 à 3 milliards.
+  9. Transformation de l'AME en aide médicale d'urgence : 1 milliard.
+  10. Suppression du CESE et des CESER : 1 milliard.
+  Le candidat la présente comme « une liste d'économies à réaliser pour être à 80 milliards » la première année ; la diapositive ne porte ni total ni horizon.
+- **Fait vérifié le 14/12/2026** : la page du mouvement « Quelles économies David Lisnard propose-t-il, et où exactement ? » dit les 80 Md€ de la première année « détaillées à la Mutualité ». Le mouvement renvoie donc aujourd'hui à cette liste : elle fait partie du programme en vigueur. La fiche publiée dit ces économies non détaillées « faute de mesures publiées » : c'est inexact pour la part que la liste nomme, et au détriment du candidat. Correction à faire, avec la même grille que pour les autres candidats.
+- **Ce que la grille contient déjà** pour ces lignes (mesures types et repères communs) : agences et opérateurs (règle du 23/11/2026), prestations sous condition de résidence, postes publics (coût d'un poste), politique de la ville, aide publique au développement, audiovisuel public, AME remplacée, CESE (précédent du 10/12/2026). Sans mesure type à ce jour : aides aux entreprises, subventions aux énergies intermittentes.
+- **Cas à classer avant toute saisie** (niveau à choisir sans chiffrer aucun effet) : le rattachement de chaque ligne à sa mesure type ; la lecture de montants donnés pour la première année au niveau de 2032 ; l'articulation avec les lignes existantes (total non détaillé, prestations des étrangers à 8 Md€ sur la page du 27/11/2026, AME, 450 000 postes et 30 Md€ dits à Lyon) ; la somme de la liste, qui n'atteint pas 80 Md€. Rien n'est saisi ; second relevé de la diapositive et contre-avis à l'aveugle à venir.
