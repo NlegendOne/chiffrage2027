@@ -1314,3 +1314,16 @@ Le discours du 12/12 n'a pas fait l'objet de deux relevés : le cas du fonds sou
 - Simulateur « Et pour moi ? » : texte seul corrigé (la mesure est la hausse de 250 € nets jusqu'à 4 500 € brut, non chiffrée faute de barème) ; le paramètre et le moteur ne sont pas touchés ; le chiffrage est un lot à part (décision de Nicolas, 12 h 52).
 - Note complémentaire du livre « Outre-mer » (question de Nicolas, 13 h 40 ; écrit à 13 h 40) : la première mention « non trouvée » reposait sur la seule page du livre. Cherchée ensuite dans le fichier PDF du livre (47 pages, 29/11/2026), sa version texte, le fichier PDF du livre « Handicap » (17 pages), le plan du site (5 154 adresses, aucune note), trois adresses probables (introuvables) et une recherche sur le web (aucun résultat). Les PDF portent les mêmes montants que les pages, aucun de plus. La note n'est pas publiée ; le texte de la source le dit. Validation des effets par Nicolas à 13 h 40 (« Oui ») : publication.
 - Fiche 05 de la DREES (S511) : fichier transmis par Nicolas à 14 h 00, lu en entier et archivé (écrit à 14 h 00). Le tableau 1 confirme 5 798 postes de docteurs juniors au 31/12/2024 ; aucun chiffre ne change. La source a désormais sa copie.
+
+### 14/12/2026, passation de 14 h 06 et arbitrages de Nicolas sur Natacha Polony, écrits à 14 h 20 (horloge du système), avant toute application
+
+Passation : la conversation de production est, depuis 14 h 06, celle que Nicolas a ouverte à cette heure ; celle du matin est arrêtée. Vérifié à la reprise sur deux clones neufs : `main` à dc9f92f, aucune branche ouverte, chaîne sans site passée, relevé « Aucun changement ». Publier reste à Nicolas : la production prépare sur une branche et lui soumet la fusion.
+
+Quatre points laissés à Nicolas le matin (niveau 3), posés un par un sur questionnaire, sans le chiffrage d'aucune option ; il retient chaque fois l'option recommandée par la production.
+
+| N° | Cas | Décision de Nicolas | Suite |
+|---|---|---|---|
+| A-2026-12-14-41, suite | Fonds souverain : deux énoncés (document du 11/12/2026 et discours du 12/12/2026) | 14 h 11 : « Oui, après second relevé » | Second relevé à l'aveugle du discours selon la grille du 07/12/2026, par un agent qui ne lit que la grille et les textes de la candidate ; le cas entre dans la table `incoherences` s'il est confirmé ; relevé gardé en fichier dans `travail/incoherences/` |
+| A-2026-12-14-46 | « Ce que le programme annonce » affiché pour une candidate qui ne publie aucun total (seuil de trois annonces chiffrées, règle du 23/11/2026) | 14 h 12 : « Confirmer telle quelle » | Rien ne change |
+| A-2026-12-14-40, suite | Professeurs : fourchette de coût comptée à son haut, « au moins X » compté à X | 14 h 14 : « Garder, noter pour la fenêtre » | Rien ne change au compte ; l'asymétrie et la phrase du § 2 de la méthode (« son bas est compté au solde », sans distinguer coût et économie) vont à l'ordre du jour de la prochaine fenêtre de méthode |
+| A-2026-12-14-39, suite | Transparence, critère « horizon précisé » | 14 h 14 : « Maintenir, définir en fenêtre » | Le critère reste à oui, par égalité avec les précédents de la table `transparence` ; sa définition écrite va à la même fenêtre de méthode, avec relecture de tous les candidats |
