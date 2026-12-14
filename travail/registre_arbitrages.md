@@ -1406,3 +1406,8 @@ Suite du 14/12/2026, 17 h 50 (horloge du système). Réponses de Nicolas, avec s
 - A-2026-12-14-52 (dix ans de résidence) : pas encore tranché. Nicolas demande : « ça porte bien sur la même mesure le repère de l'institut montaigne, non ? ». Réponse à lui donner avant de reposer la question ; la ligne des prestations n'est pas touchée.
 - Discours de la Mutualité du 20/01/2026, jamais relevé : « Attendre la transcription ». Rien ne se publie sur David Lisnard tant que ce discours n'est pas relevé.
 - Effets des cas A-49 à A-51 (un changement de lettre de « Chiffres fiables ? ») : « Attendre 24 heures ». La saisie reste sur la branche `lisnard-lyon-2026-12-14`, chaîne non passante tant que le message clé n'est pas récrit.
+
+Suite du 14/12/2026, 17 h 57 (horloge du système), écrite avant tout calcul.
+
+- A-2026-12-14-52 : à la proposition de confronter les 8 Md€ à une plage allant du repère des cinq ans au retrait de toutes les aides non contributives aux étrangers extra-européens, en retenant le haut, Nicolas répond : « Testons ça ». Repère nouveau, niveau 2 : contre-avis à l'aveugle demandé avant toute application ; aucun effet chiffré d'ici là.
+- Discours de la Mutualité du 20/01/2026 : transcription automatique transmise par Nicolas à 17 h 56, archivée (copie au dépôt privé, index et empreinte ici). Lecture complète par la production, puis second relevé des montants par un agent qui ne lit que la transcription. Limite : les diapositives projetées pendant le discours, dont une « liste d'économies à réaliser pour être à 80 milliards », ne sont pas dans la transcription.
