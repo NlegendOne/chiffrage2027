@@ -389,6 +389,40 @@
 ]
 },
 {
+"section": "## Annonces modifiées par les candidats",
+"debut": "| David Lisnard | Agents publics | « À peu près quatre cent mille, quatre cent c",
+"nombres": [
+"7"
+]
+},
+{
+"section": "## Annonces modifiées par les candidats",
+"debut": "| David Lisnard | CSG des actifs | Alignement sur celle des inactifs, « 6,6 % » ",
+"nombres": [
+"6,6",
+"9,2",
+"6,2",
+"120"
+]
+},
+{
+"section": "## Annonces modifiées par les candidats",
+"debut": "| David Lisnard | Prestations non contributives des étrangers | « Fin » de ces p",
+"nombres": [
+"12",
+"8",
+"8"
+]
+},
+{
+"section": "## Annonces modifiées par les candidats",
+"debut": "| David Lisnard | Aide médicale de l'État | Transformée en aide médicale d'urgen",
+"nombres": [
+"1",
+"0,7"
+]
+},
+{
 "section": "## Corrections",
 "debut": "Cette section date chaque correction apportée au rapport après sa première publi",
 "nombres": []
@@ -417,6 +451,14 @@
 "section": "### Résultats qui ont changé",
 "debut": "| Date | Candidat | Axe | Avant | Après | Correction |",
 "nombres": []
+},
+{
+"section": "### Résultats qui ont changé",
+"debut": "| 14 décembre 2026 | David Lisnard | « Et le déficit ? » | Creuse le déficit de ",
+"nombres": [
+"245,6",
+"236,4"
+]
 },
 {
 "section": "### Résultats qui ont changé",
@@ -1973,6 +2015,38 @@
 "section": "### Méthode, choix de calcul et présentation",
 "debut": "**Ce qui change dans la méthode.** Un « solde strict » est publié à côté du sold",
 "nombres": []
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : David Lisnard : sa liste d'économies du 20 janvier, que nous n'avions",
+"nombres": [
+"-245,6",
+"-236,4"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**David Lisnard : sa liste d'économies du 20 janvier 2026 et son discours de Lyo",
+"nombres": [
+"200",
+"65",
+"15",
+"3",
+"5",
+"1,707",
+"2,5",
+"4",
+"1",
+"0,094",
+"30",
+"26,87",
+"5",
+"120",
+"8",
+"128",
+"-245,6",
+"-236,4"
+]
 },
 {
 "section": "### Erreurs corrigées et données mises à jour",

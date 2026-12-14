@@ -148,3 +148,5 @@ bourses_scolaires_etranger,Bourses scolaires des Français de l'étranger relev�
 retraites_gel_age,Âge de départ gelé au niveau atteint,retraites,dépense,âge
 internes_remuneration,Rémunération des internes en médecine,emploi public et rémunérations publiques,dépense,€ nets par mois
 medecine_places,Places en études de médecine,"éducation, recherche et jeunesse",dépense,places de plus par an
+accise_electricite_part_etat,Suppression de la part de l'État dans l'accise sur l'électricité,fiscalité de l'énergie,baisse de prélèvement,
+cese_ceser_suppression,Suppression du CESE et des CESER,institutions,économie,
