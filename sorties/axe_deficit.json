@@ -406,6 +406,54 @@
     }
    ]
   },
+  "polony": {
+   "niveau": "creuse",
+   "mot": "Creuse le déficit",
+   "montant_md": 19.9,
+   "montant_texte": "19,9 Md€",
+   "part_du_chemin_pct": null,
+   "part_du_chemin_texte": null,
+   "libelle": "Creuse le déficit de 19,9 Md€",
+   "libelle_court": "creuse de 19,9 Md€",
+   "libelle_en_phrase": "creuse le déficit de 19,9 Md€",
+   "solde_md": -19.85,
+   "lettre_de_calcul": "D",
+   "reserves": [],
+   "avec_fragiles": {
+    "niveau": "creuse",
+    "libelle": "Creuse le déficit de 19,9 Md€",
+    "libelle_en_phrase": "creuse le déficit de 19,9 Md€",
+    "solde_md": -19.85
+   },
+   "choix": [
+    {
+     "variante": "floues créditées au montant du candidat",
+     "avec_fragiles": {
+      "niveau": "réduit",
+      "libelle": "Réduit le déficit de 15,2 Md€, soit 21 % du chemin vers 3 %",
+      "libelle_en_phrase": "réduit le déficit de 15,2 Md€, soit 21 % du chemin vers 3 %",
+      "solde_md": 15.15
+     },
+     "niveau": "réduit",
+     "libelle": "Réduit le déficit de 15,2 Md€, soit 21 % du chemin vers 3 %",
+     "libelle_en_phrase": "réduit le déficit de 15,2 Md€, soit 21 % du chemin vers 3 %",
+     "solde_md": 15.15
+    },
+    {
+     "variante": "floues et totaux non détaillés crédités",
+     "avec_fragiles": {
+      "niveau": "réduit",
+      "libelle": "Réduit le déficit de 15,2 Md€, soit 21 % du chemin vers 3 %",
+      "libelle_en_phrase": "réduit le déficit de 15,2 Md€, soit 21 % du chemin vers 3 %",
+      "solde_md": 15.15
+     },
+     "niveau": "réduit",
+     "libelle": "Réduit le déficit de 15,2 Md€, soit 21 % du chemin vers 3 %",
+     "libelle_en_phrase": "réduit le déficit de 15,2 Md€, soit 21 % du chemin vers 3 %",
+     "solde_md": 15.15
+    }
+   ]
+  },
   "dupont-aignan": {
    "niveau": "creuse",
    "mot": "Creuse le déficit",

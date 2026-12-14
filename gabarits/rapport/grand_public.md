@@ -1,6 +1,6 @@
 # Présidentielle 2027 : l'essentiel en une page
 
-*État au 12 décembre 2026. Chaque chiffre est sourcé dans l'onglet « Rapport complet ». Aucune recommandation de vote.*
+*État au 14 décembre 2026. Chaque chiffre est sourcé dans l'onglet « Rapport complet ». Aucune recommandation de vote.*
 
 Sur cette page : [Les 10 choses à retenir](#les-10-choses-à-retenir) · [La grille en un tableau](#la-grille-en-un-tableau) · [Ce que la grille ne dit pas](#ce-que-la-grille-ne-dit-pas) · [Ce qu'on ne sait pas encore](#ce-quon-ne-sait-pas-encore)
 
@@ -25,7 +25,7 @@ Sur cette page : [Les 10 choses à retenir](#les-10-choses-à-retenir) · [La gr
 | --- | --- | --- | --- | --- |
 [[grand-public]]
 
-Hors de la grille : Bernard Cazeneuve (une seule mesure chiffrable), Natacha Polony et Teddy Riner (aucun programme chiffré publié), Fabien Roussel (aucun programme 2027 publié ; son programme de 2022 n'est plus compté). François Ruffin a retiré sa candidature le 21 novembre 2026. Dominique de Villepin est candidat depuis le 20 novembre.
+Hors de la grille : Bernard Cazeneuve (une seule mesure chiffrable), Teddy Riner (aucun programme chiffré publié), Fabien Roussel (aucun programme 2027 publié ; son programme de 2022 n'est plus compté). François Ruffin a retiré sa candidature le 21 novembre 2026. Dominique de Villepin est candidat depuis le 20 novembre.
 
 ## Ce que la grille ne dit pas
 

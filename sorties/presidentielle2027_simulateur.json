@@ -1,6 +1,6 @@
 {
   "meta": {
-    "date_recherche": "2026-12-12",
+    "date_recherche": "2026-12-14",
     "version": "données du 12/12/2026 (méthode gelée le 15/11/2026 ; corrections du 29 novembre et du 5 décembre 2026 : dernières sources relues sur les documents, agrégateurs retirés, six cas laissés ouverts tranchés ; une erreur d'attribution corrigée et un repère introuvable retiré ; fiche de Gabriel Attal refaite sur sa brochure du 2 décembre 2026 ; précisions de méthode du 5 décembre 2026, dont un seuil de 3 % sous lequel un écart est tenu pour nul ; soldes modifiés pour Gabriel Attal, David Lisnard, Jean-Luc Mélenchon, Édouard Philippe, Bruno Retailleau, Marine Tondelier et Éric Zemmour ; une lettre modifiée, « Chiffres fiables ? » de Gabriel Attal, de D à C ; variantes de calcul et libellés de cinq verdicts corrigés le 6 décembre 2026, sans solde ni lettre modifiés ; précédente version publiée : données du 28/11/2026)",
     "perimetre": "Élection présidentielle française des 18 avril et 2 mai 2027. Depuis le 10/12/2026, le dossier analyse les candidats déclarés qui obtiennent au moins 2 % des suffrages exprimés dans au moins une hypothèse de premier tour d'un sondage d'intentions de vote publié dans les trois derniers mois, dont la notice est déposée à la Commission des sondages (méthode, § 1). Jusque-là, il analysait les candidats au-dessus de 3 % de moyenne des sondages et des candidats ajoutés par l'auteur (liste du 15/11/2026). Un candidat qui ne remplit plus le critère garde sa fiche, hors grille, avec son statut daté.",
     "reference_pib": {
@@ -77,7 +77,7 @@
         "Même mesure, même repère : contribution de 2 % sur les dividendes à 6,01 Md€ pour tous.",
         "Chaque verdict porte l'origine et l'année de son chiffre de comparaison."
       ],
-      "liste_a_part": "Programmes dont on ne peut établir le signe du solde : moins de trois mesures chiffrées ou chiffrables (règle du 15/11/2026, après-midi), ou aucun programme chiffré : Cazeneuve, Polony, Riner ; aucun programme 2027 publié : Roussel (décision du 28/11/2026).",
+      "liste_a_part": "Programmes dont on ne peut établir le signe du solde : moins de trois mesures chiffrées ou chiffrables (règle du 15/11/2026, après-midi), ou aucun programme chiffré : Cazeneuve, Riner ; aucun programme 2027 publié : Roussel (décision du 28/11/2026).",
       "transparence": "Sept critères en oui ou non, chacun justifié, donnés à côté de la grille ; ils ne changent pas les résultats de la grille. Plan chiffré publié : oui si le document porte plus de la moitié des montants retenus et s'il est publié en ligne par le candidat ou son parti, ou sur un site vers lequel l'un des deux renvoie (règle confirmée le 15/11/2026, condition de publication précisée le 28/11/2026).",
       "decisions": "Choix du 15/11/2026, arbitrés après la présentation des résultats et publiés avec leur date ; décisions prises après la relecture indépendante des verdicts du 15/11/2026, datées dans le rapport (annexe C)."
     },
@@ -8825,15 +8825,30 @@
       "parti": "Nous sommes la France",
       "statut": "declare",
       "date_version_programme": {
-        "date": null,
-        "libelle": "Déclaration de candidature (France Inter, 14/10/2026) et entretiens ; programme chiffré : non trouvé au 28/11/2026."
+        "date": "2026-12-11",
+        "libelle": "« 15 mesures pour changer la France. Les premiers engagements de Natacha Polony pour l'élection présidentielle de 2027 », fichier du 11/12/2026 (20 p.), lu en entier le 12/12/2026 et relevé deux fois ; livres « Outre-mer » et « Handicap », quinze autres propositions et discours du 12/12/2026, lus le 14/12/2026. Programme « intégralement chiffré » : annoncé pour janvier 2027."
       },
-      "resume_neutre": "Propose un état d'urgence de la production avec priorité aux produits français dans la commande publique. Supprimerait les aides aux entreprises non conditionnées à une production en France. Annonce une hausse des salaires de 20 à 30 % sans modalités précisées. Programme chiffré : non trouvé au 28/11/2026.",
+      "resume_neutre": "Candidate du mouvement « Nous sommes la France », déclarée le 14 octobre 2026. Ses « 15 mesures » du 11 décembre 2026 visent un déficit public sous 3 % du PIB d'ici 2032. Elle propose 250 € nets de plus par mois pour les salaires jusqu'à 4 500 € brut, par un basculement de cotisations vers une CSG à assiette élargie, un fonds souverain d'au moins 400 Md€ alimenté par l'épargne, une hausse de 20 à 30 % de la rémunération des professeurs, 200 000 places d'accueil des jeunes enfants d'ici 2032 et le statut de fonctionnaire pour les AESH. Financements annoncés : 30 Md€ d'économies sur les niches fiscales et 5 Md€ sur les très hauts patrimoines et les héritages. Ces mesures sont dites non exhaustives ; un programme « intégralement chiffré » est annoncé pour janvier 2027.",
       "chiffres_cles": [
         {
-          "libelle": "Hausse des salaires annoncée",
-          "valeur": "20 à 30 %",
-          "source": "S351"
+          "libelle": "Cible de déficit",
+          "valeur": "sous 3 % du PIB d'ici 2032",
+          "source": "S508"
+        },
+        {
+          "libelle": "Économies sur les niches fiscales",
+          "valeur": "30 Md€",
+          "source": "S508"
+        },
+        {
+          "libelle": "Très hauts patrimoines et héritages",
+          "valeur": "5 Md€ de recettes",
+          "source": "S508"
+        },
+        {
+          "libelle": "Hausse du salaire net",
+          "valeur": "250 € par mois jusqu'à 4 500 € brut",
+          "source": "S508"
         }
       ],
       "budget": {
@@ -8854,33 +8869,91 @@
           "sources": []
         }
       },
-      "trajectoire": [],
+      "notes_budget": "Les montants et les paramètres viennent des « 15 mesures » du 11 décembre 2026, des livres « Outre-mer » et « Handicap », de la proposition « Train » et du discours du 12 décembre 2026, lus en entier. Aucun document ne donne de total. La candidate chiffre deux financements (30 et 5 Md€), sans liste ni taux, et deux dépenses : 495 M€ par an pour l'outre-mer et au moins 2 Md€ pour le fret ferroviaire.",
+      "trajectoire": [
+        {
+          "annee": 2032,
+          "deficit_pct_pib": 3.0,
+          "comparateur": "<",
+          "dette_pct_pib": null,
+          "source": "S508",
+          "note": "« sous les 3 % du PIB d'ici 2032 » (p. 3 et 19) ; trajectoire annoncée pour janvier 2027"
+        }
+      ],
       "mesures": [
         {
-          "theme": "Europe et commerce",
-          "intitule": "Priorité à la production française dans la commande publique",
+          "theme": "Travail et salaires",
+          "intitule": "Salaires nets : 250 € de plus par mois jusqu'à 4 500 € brut, par un basculement de cotisations vers une CSG à assiette élargie",
           "cout_annonce": null,
           "origine_chiffrage": "aucun",
           "sources": [
-            "S70"
+            "S508"
           ]
         },
         {
           "theme": "Fiscalité des entreprises",
-          "intitule": "Suppression des aides non conditionnées à une production en France",
+          "intitule": "Fonds souverain d'au moins 400 Md€, alimenté par l'épargne des Français ; contribution sur les gains de l'intelligence artificielle et de la robotisation",
           "cout_annonce": null,
           "origine_chiffrage": "aucun",
           "sources": [
-            "S70"
+            "S508"
           ]
         },
         {
-          "theme": "Travail et salaires",
-          "intitule": "Hausse des salaires de 20 à 30 %",
+          "theme": "Éducation",
+          "intitule": "Professeurs : rémunération augmentée de 20 à 30 %, 100 heures de formation par an",
           "cout_annonce": null,
           "origine_chiffrage": "aucun",
           "sources": [
-            "S351"
+            "S508",
+            "S517"
+          ]
+        },
+        {
+          "theme": "Protection sociale",
+          "intitule": "Médecins : service territorial obligatoire de trois ans, 4 000 places de plus par an en médecine, internes payés de 2 500 à 3 000 € nets par mois",
+          "cout_annonce": null,
+          "origine_chiffrage": "aucun",
+          "sources": [
+            "S508"
+          ]
+        },
+        {
+          "theme": "Famille",
+          "intitule": "Droit à une solution de garde dès six mois : 200 000 places d'accueil d'ici 2032",
+          "cout_annonce": null,
+          "origine_chiffrage": "aucun",
+          "sources": [
+            "S508"
+          ]
+        },
+        {
+          "theme": "Fiscalité des ménages",
+          "intitule": "Économies sur les niches fiscales (non nommées)",
+          "cout_annonce": -30,
+          "origine_chiffrage": "candidat",
+          "sources": [
+            "S508"
+          ],
+          "unite": "Md€"
+        },
+        {
+          "theme": "Fiscalité du capital",
+          "intitule": "Fiscalité des très hauts patrimoines et des héritages de plusieurs millions d'euros",
+          "cout_annonce": -5,
+          "origine_chiffrage": "candidat",
+          "sources": [
+            "S508"
+          ],
+          "unite": "Md€"
+        },
+        {
+          "theme": "Retraites",
+          "intitule": "Désindexation des pensions de retraite supérieures à 2 500 € par mois",
+          "cout_annonce": null,
+          "origine_chiffrage": "aucun",
+          "sources": [
+            "S508"
           ]
         }
       ],
@@ -9011,24 +9084,77 @@
         }
       ],
       "mesures_menages_non_chiffrables": [
-        "Hausse des salaires de 20 à 30 % (modalités non publiées)"
+        "Hausse du salaire net de 250 € par mois jusqu'à 4 500 € brut (barème du basculement vers la CSG non publié)"
       ],
       "grille": {
-        "liste_a_part": true,
-        "motif": "aucun programme chiffré publié au 28/11/2026",
+        "liste_a_part": false,
+        "ca_tient": {
+          "lettre": "D",
+          "lettre_avec_fragiles": "D",
+          "solde_2032_md": -19.85,
+          "solde_2032_points": -0.66,
+          "solde_avec_fragiles_md": -19.85,
+          "solde_avec_fragiles_points": -0.66,
+          "part_du_chemin": null,
+          "mesures_fragiles": [],
+          "variantes_qui_changent_la_lettre": [
+            {
+              "variante": "floues créditées au montant du candidat",
+              "solde_md": 15.15,
+              "lettre": "C",
+              "solde_avec_fragiles_md": 15.15,
+              "lettre_avec_fragiles": "C"
+            },
+            {
+              "variante": "floues et totaux non détaillés crédités",
+              "solde_md": 15.15,
+              "lettre": "C",
+              "solde_avec_fragiles_md": 15.15,
+              "lettre_avec_fragiles": "C"
+            }
+          ],
+          "annonce": {
+            "solde_md": 32.51,
+            "solde_points": 1.08,
+            "annonces_chiffrees": 6,
+            "mention": null,
+            "ecart_md": 52.36,
+            "postes": [
+              {
+                "poste": "économies et recettes non détaillées ou non créditées",
+                "montant_md": 35.0
+              },
+              {
+                "poste": "mesures que le candidat ne chiffre pas",
+                "montant_md": 17.35
+              }
+            ],
+            "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
+            "annonce_globale": null,
+            "bilan_candidat": null
+          },
+          "solde_strict_md": -19.85,
+          "credite_au_seul_chiffre_md": 0.0
+        },
+        "il_dit_vrai": {
+          "lettre": null,
+          "rien_a_verifier": true,
+          "lignes_confrontees": 0,
+          "mention": "moins de 3 montants confrontés"
+        },
         "transparence": {
-          "oui": 0,
+          "oui": 2,
           "sur": 7,
           "criteres": [
             {
               "critere": "Plan chiffré publié en ligne",
               "oui": false,
-              "justification": "Aucun programme chiffré publié au 28/11/2026"
+              "justification": "Les documents du site portent moins de la moitié des montants retenus ici : 30 et 5 Md€ de financements (document du 11/12/2026), 495 M€ par an pour l'outre-mer, 2 Md€ pour le fret ferroviaire. Les autres montants retenus (professeurs, AESH, places d'accueil, internes) sont des chiffrages de l'auteur. Programme « intégralement chiffré » annoncé pour janvier 2027."
             },
             {
               "critere": "Total en euros",
               "oui": false,
-              "justification": "Aucun"
+              "justification": "Aucun total : deux financements chiffrés (30 et 5 Md€), dits « non exhaustifs » (p. 19), et le coût des mesures nouvelles pour l'outre-mer (495 M€ par an). Même lecture que pour Raphaël Glucksmann et Marine Tondelier."
             },
             {
               "critere": "Total détaillé à plus de moitié",
@@ -9037,29 +9163,78 @@
             },
             {
               "critere": "Horizon précisé",
-              "oui": false,
-              "justification": "Aucun"
+              "oui": true,
+              "justification": "Déficit sous 3 % du PIB « d'ici 2032 » (document, p. 3 et 19) ; 200 000 places d'accueil « d'ici 2032 » (p. 16) ; professeurs « pendant mon quinquennat » (discours du 12/12/2026) ; Pacte des Outre-mer 2027-2037. Les 30 et 5 Md€ n'ont pas d'année."
             },
             {
               "critere": "Hypothèse de croissance publiée",
               "oui": false,
-              "justification": "Aucune"
+              "justification": "Aucune ; la trajectoire budgétaire est annoncée pour janvier 2027 (p. 3)."
             },
             {
               "critere": "Sources ou méthode indiquées",
               "oui": false,
-              "justification": "Aucune"
+              "justification": "Aucune source ni calcul pour les montants ; la contribution sur l'intelligence artificielle est dite « inspirée des travaux du Fonds monétaire international », sans référence (p. 19)."
             },
             {
               "critere": "Cible chiffrée de solde ou de déficit",
-              "oui": false,
-              "justification": "Aucune"
+              "oui": true,
+              "justification": "« Ramener le déficit public sous les 3 % du PIB d'ici 2032 » (p. 3 et 19)."
             }
           ]
         },
-        "documents_lus": []
+        "remarques": [
+          "« 15 mesures pour changer la France » (fichier du 11/12/2026, 20 p.), lu en entier et relevé deux fois, la seconde sans voir la première ; aucun écart de montant. Lus en entier le 14/12/2026 : les livres « Outre-mer » et « Handicap », les quinze autres propositions du site et le discours du 12/12/2026. Le document dit ses mesures « non exhaustives » et annonce pour janvier 2027 un programme « intégralement chiffré », avec sa trajectoire budgétaire : la fiche sera relue à sa publication.",
+          "La candidate chiffre deux dépenses : 495 M€ par an de mesures nouvelles pour l'outre-mer et au moins 2 Md€ pour le fret ferroviaire. Quatre mesures qu'elle ne chiffre pas sont chiffrées par l'auteur sur des repères publics : la rémunération des professeurs, le statut de fonctionnaire des AESH, les places d'accueil des jeunes enfants et la rémunération des internes. Ses deux financements (30 Md€ sur les niches fiscales, 5 Md€ sur les très hauts patrimoines et les héritages) n'ont ni liste ni taux : ils ne sont pas comptés.",
+          "Mesures précises non chiffrées (0) : peines planchers dès la première condamnation (durée non dite, aucun chiffrage de la même mesure trouvé), 4 000 places de plus par an en médecine, service territorial obligatoire des nouveaux médecins, hausse des consultations des généralistes, 500 maisons de santé créées ou labellisées, congé handicap de 16 semaines, bilans de dépistage remboursés à 100 %, fonds national handicap, revenu agricole minimum, taxe flottante sur les carburants, recherche à 3 % du PIB, nouvelles tranches d'impôt sur le revenu, économies sur les aides aux entreprises, désindexation des pensions supérieures à 2 500 € par mois, contribution sur les gains de l'intelligence artificielle, incitations fiscales du fonds souverain, plan d'urgence pour l'eau outre-mer, réforme de l'État.",
+          "Mesures sans effet budgétaire chiffrable, citées sans ligne : priorité à la production française dans la commande publique, encadrement national des loyers, certifications nationales de la sixième à la terminale, places des filières de formation, référendum d'initiative citoyenne, plan immigration (regroupement familial après cinq ans de résidence et 2 SMIC bruts de revenus), protection de l'enfance."
+        ],
+        "documents_lus": [
+          "S508",
+          "S509",
+          "S517",
+          "S513",
+          "S514",
+          "S515",
+          "S516",
+          "S351",
+          "S70"
+        ]
       },
-      "lignes_verifiees": []
+      "lignes_verifiees": [
+        {
+          "id": "NP-F1",
+          "mesure": "Économies sur les niches fiscales",
+          "nature": "recette",
+          "chiffre_candidat_md": 30.0,
+          "categorie": "non vérifiable",
+          "verdict": "non vérifiable",
+          "repere": "Aucune niche n'est nommée : ni liste des dispositifs supprimés, ni taille du recentrage des autres.",
+          "origine_comparaison": "aucun chiffre de comparaison",
+          "annee_comparaison": null,
+          "traitement_solde_2032": "La candidate annonce « 30 milliards d'euros d'économies sur les niches fiscales, en supprimant les dispositifs inefficaces et en recentrant les autres sur leur utilité économique et sociale » (p. 19). Rien n'est compté : le document ne nomme aucune niche (méthode, § 2), comme pour les niches de Jean-Luc Mélenchon et d'Éric Zemmour. C'est un montant annuel sans année, lu comme en vigueur en 2032. Autre hypothèse, la plus favorable à la candidate : le montant annoncé.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": false,
+          "repere_min_md": null,
+          "repere_max_md": null
+        },
+        {
+          "id": "NP-F2",
+          "mesure": "Fiscalité des très hauts patrimoines et des héritages de plusieurs millions d'euros",
+          "nature": "recette",
+          "chiffre_candidat_md": 5.0,
+          "categorie": "non vérifiable",
+          "verdict": "non vérifiable",
+          "repere": "Ni taux, ni seuil, ni assiette publiés.",
+          "origine_comparaison": "aucun chiffre de comparaison",
+          "annee_comparaison": null,
+          "traitement_solde_2032": "La candidate annonce « 5 milliards d'euros de recettes supplémentaires grâce à une réforme de la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d'euros, en préservant les actifs industriels et productifs » (p. 19). Rien n'est compté : ni taux, ni seuil, ni assiette ne sont publiés (méthode, § 2), comme pour les successions de Raphaël Glucksmann. C'est un montant annuel sans année, lu comme en vigueur en 2032. Autre hypothèse, la plus favorable à la candidate : le montant annoncé.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": false,
+          "repere_min_md": null,
+          "repere_max_md": null
+        }
+      ]
     },
     {
       "id": "cazeneuve",
@@ -13954,6 +14129,76 @@
       "auteur": "Sarah Knafo, relayé par Reconquête",
       "date": "consulté le 2026-12-12",
       "url": "https://www.budget2027.fr/"
+    },
+    {
+      "id": "S508",
+      "titre": "« 15 mesures pour changer la France. Les premiers engagements de Natacha Polony pour l'élection présidentielle de 2027 » (décembre 2026, 20 p.)",
+      "auteur": "Natacha Polony, site de campagne",
+      "date": "2026-12-11",
+      "url": "https://www.npolony.fr/projet/mesures/programme-mesures.pdf"
+    },
+    {
+      "id": "S509",
+      "titre": "Page « Les 15 mesures » (présentation des quinze mesures, sans montant de plus que le document)",
+      "auteur": "Natacha Polony, site de campagne",
+      "date": "consulté le 2026-12-12",
+      "url": "https://www.npolony.fr/projet/mesures"
+    },
+    {
+      "id": "S510",
+      "titre": "« Le troisième cycle des études de médecine », communication à la commission des affaires sociales du Sénat (juillet 2026, publiée le 14 octobre 2026) : 39 100 internes et docteurs juniors en 2024 (tableau n° 12, p. 82) ; rémunération moyenne de 2024, environ 29 100 € bruts par an hors gardes et astreintes et 37 700 € avec pour un interne, 33 600 € et 41 700 € pour un docteur junior (p. 83) ; cotisations patronales de 44 % (annexe n° 8)",
+      "auteur": "Cour des comptes",
+      "date": "2026-10-14",
+      "url": "https://www.vie-publique.fr/files/rapport/pdf/305088.pdf"
+    },
+    {
+      "id": "S511",
+      "titre": "« Les établissements de santé en 2024 », édition 2026, fiche 05, « Les postes de personnel médical ou pharmaceutique » : 5 798 postes de docteurs juniors au 31 décembre 2024 (tableau 1, SAE 2024)",
+      "auteur": "DREES",
+      "date": "2026-07",
+      "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-07/ES%202026%20-%20Fiche%2005%20-%20Les%20postes%20de%20personnel%20m%C3%A9dical%20ou%20pharmaceutique.pdf"
+    },
+    {
+      "id": "S512",
+      "titre": "« Cotisations salariales d'un agent contractuel de la fonction publique », fiche vérifiée le 1er janvier 2026 : assurance vieillesse 6,90 % dans la limite de 4 005 € par mois et 0,40 % sur le tout, Ircantec tranche A 2,84 %, CSG 9,2 % et CRDS 0,5 % sur 98,25 % de la rémunération",
+      "auteur": "Service-Public (Direction de l'information légale et administrative)",
+      "date": "2026-01-01",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F469"
+    },
+    {
+      "id": "S513",
+      "titre": "Livre « Outre-mer : aux avant-postes » (présentation du 29 novembre 2026 et texte du programme) : 495 M€ par an de mesures nouvelles, deux versements ponctuels, fonds souverain de 5 Md€ sur dix ans",
+      "auteur": "Natacha Polony, site de campagne",
+      "date": "2026-11-29",
+      "url": "https://www.npolony.fr/projet/outre-mer"
+    },
+    {
+      "id": "S514",
+      "titre": "Livre « Handicap : une France qui n'oublie personne » (1er décembre 2026) : dix promesses, dont les AESH fonctionnaires et un congé handicap de 16 semaines",
+      "auteur": "Natacha Polony, site de campagne",
+      "date": "2026-12-01",
+      "url": "https://www.npolony.fr/projet/handicap"
+    },
+    {
+      "id": "S515",
+      "titre": "Proposition « Le train doit de nouveau relier nos territoires » (présentation d'une vidéo du 17 novembre 2026) : au moins 2 Md€ supplémentaires pour le fret ferroviaire",
+      "auteur": "Natacha Polony, site de campagne",
+      "date": "2026-11-17",
+      "url": "https://www.npolony.fr/projet/train"
+    },
+    {
+      "id": "S516",
+      "titre": "Page « Le projet » et quatorze autres propositions (médecin, paysans, carburants, eau, écoliers, enfants, entretien, forêts, canicules, la main, produire, Corse, monnaie, Alexandrie), présentations de vidéos du 30 mai au 23 novembre 2026",
+      "auteur": "Natacha Polony, site de campagne",
+      "date": "consulté le 2026-12-14",
+      "url": "https://www.npolony.fr/projet"
+    },
+    {
+      "id": "S517",
+      "titre": "Discours du premier meeting, Paris, 12 décembre 2026 : texte de la version presse publié par la campagne (« seul le prononcé fait foi »)",
+      "auteur": "Natacha Polony, site de campagne",
+      "date": "2026-12-12",
+      "url": "https://www.npolony.fr/discours/premier-meeting"
     }
   ]
 }
