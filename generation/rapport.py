@@ -524,8 +524,12 @@ def remplir(texte, jeu, G):
     return out
 
 
-RUBRIQUES = (("erreur", "Erreurs corrigées et données mises à jour"), ("annonce", "Annonces et programmes des candidats"),
-             ("methode", "Méthode, choix de calcul et présentation"))
+# Ordre d'affichage (choix de l'auteur du 14/12/2026) : ce qu'un lecteur cherche d'abord, les annonces des candidats, puis la méthode, puis les erreurs.
+RUBRIQUES = (("annonce", "Annonces et programmes des candidats"), ("methode", "Méthode, choix de calcul et présentation"),
+             ("erreur", "Erreurs corrigées et données mises à jour"))
+# Tableau « Résultats qui ont changé » : après cette date, « avant » et « après » s'écrivent en mots, sans la lettre du niveau.
+DATE_SANS_LETTRE = "2026-12-14"
+_LETTRE_NIVEAU = re.compile(r"^\s*[A-D]\s*(,|\(|$)")
 AXES = {"ça tient": "« Ça tient ? »", "et le déficit": "« Et le déficit ? »", "chiffres fiables": "« Chiffres fiables ? »"}
 _MOIS = ("janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre")
 
@@ -565,7 +569,7 @@ def bloc_corrections(tables):
     noms = {c["candidat_id"]: c["nom"] for c in tables["candidats"]}
     out = ["", "### Résultats qui ont changé", "",
            "Les changements de résultat de la grille que les corrections ci-dessous décrivent, du plus récent au plus ancien. "
-           "Chaque ligne garde le texte de sa date, y compris les lettres qui notaient alors les niveaux. "
+           "Chaque ligne garde le texte de sa date, y compris les lettres qui notaient alors les niveaux ; les lignes postérieures au 14 décembre 2026 s'écrivent en mots, sans lettre. "
            "Depuis le 14 décembre 2026, « Et le déficit ? » y figure quand son mot change ou quand le solde vérifié bouge d'au moins 5 Md€ (choix de l'auteur du 14/12/2026). "
            "Les variantes de calcul et le solde avec les mesures juridiquement fragiles n'y figurent pas.", "",
            "| Date | Candidat | Axe | Avant | Après | Correction |", "| --- | --- | --- | --- | --- | --- |"]
@@ -573,6 +577,8 @@ def bloc_corrections(tables):
         e = ent.get(l["correction_id"])
         if not e:
             raise ValueError(f"corrections_lettres : correction {l['correction_id']} absente de la table corrections")
+        if e["date"] > DATE_SANS_LETTRE and (_LETTRE_NIVEAU.match(l["avant"]) or _LETTRE_NIVEAU.match(l["apres"])):
+            raise ValueError(f"corrections_lettres : {l['correction_id']} écrit un niveau avec sa lettre ; depuis le 15/12/2026, en mots seulement")
         m = re.match(r"\*\*(.+?)\.?\*\*", e["lignes"][0])
         titre = m.group(1) if m else e["lignes"][0][:60]
         rub = dict(RUBRIQUES)[e["rubrique"]].lower()

@@ -38,7 +38,7 @@ Conventions des cellules :
 | `situation_depart`, `trajectoire_reference` | Point de départ des finances publiques. |
 | `historique` | Sections datées du rapport (annexe F, annonces modifiées) : une ligne garde la valeur de sa date. |
 | `corrections` | Section « Corrections » et page /corrections/ : une ligne par paragraphe d'une correction, avec sa date et sa rubrique (erreur, annonce, méthode). Une ligne datée n'est jamais réécrite. |
-| `corrections_lettres` | Résultats de la grille qui ont bougé, tels que la correction nommée les écrit (tableau en tête de la section « Corrections ») : « Chiffres fiables ? » quand son niveau change ; « Et le déficit ? », depuis le 14/12/2026, quand son mot change ou quand le solde vérifié bouge d'au moins 5 Md€, avant et après en mots et en montant. |
+| `corrections_lettres` | Résultats de la grille qui ont bougé, tels que la correction nommée les écrit (tableau en tête de la section « Corrections ») : « Chiffres fiables ? » quand son niveau change ; « Et le déficit ? », depuis le 14/12/2026, quand son mot change ou quand le solde vérifié bouge d'au moins 5 Md€, avant et après en mots et en montant. Après le 14/12/2026, « avant » et « après » s'écrivent en mots, sans la lettre du niveau (contrôle bloquant du générateur) ; les lignes antérieures gardent leur texte. |
 | `decisions` | Arbitrages délégués (registre). |
 
 ## Colonnes qui servent au calcul

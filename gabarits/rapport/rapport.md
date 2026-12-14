@@ -2182,7 +2182,9 @@ Ces candidatures ont été relevées au 14/11/2026 ; Xavier Bertrand, Nathalie A
 
 Cette section date chaque correction apportée au rapport après sa première publication. Dernière mise à jour : 14 décembre 2026 (données au 14 décembre 2026).
 
-Les corrections sont rangées en trois rubriques, la plus récente d'abord dans chacune : erreurs corrigées et données mises à jour ; annonces et programmes des candidats ; méthode, choix de calcul et présentation. Le tableau qui ouvre la section reprend les résultats de la grille qui ont changé. L'axe « Et le déficit ? » s'appelait « Ça tient ? » et se notait de A à D : les lignes datées gardent le texte de leur date.
+Les corrections sont rangées en trois rubriques, la plus récente d'abord dans chacune : annonces et programmes des candidats ; méthode, choix de calcul et présentation ; erreurs corrigées et données mises à jour. Le tableau qui ouvre la section reprend les résultats de la grille qui ont changé.
+
+**Pour lire les lignes anciennes.** Les lignes datées gardent le texte de leur date, avec les lettres qui notaient alors les niveaux. Jusqu'au 7 décembre 2026, l'axe « Et le déficit ? » s'appelait « Ça tient ? » : A, le programme ramène le déficit sous 3 % en 2032 ; B, il fait plus de la moitié du chemin vers 3 % ; C, il réduit le déficit sans faire la moitié du chemin ; D, il le creuse. Pour « Chiffres fiables ? » : A, fiables ; B, plutôt fiables ; C, enjolivés ; D, très enjolivés.
 [[corrections]]
 ## Annexe G. Bibliographie
 
