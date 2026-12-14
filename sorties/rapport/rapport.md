@@ -82,7 +82,7 @@ La grille juge le chiffrage, pas les mesures ni les candidats. Aucune recommanda
 
 ### Qui a fait ce travail, et comment
 
-**L'auteur.** Nicolas Langlois d'Estaintot est entrepreneur indépendant, à Paris. Il a cofondé Perus, marque de mode responsable qu'il a développée pendant 10 ans et distribuée dans 56 pays, puis Cayas, plateforme française indépendante de finances personnelles. Il est l'auteur de l'analyse et répond de chaque choix.
+**L'auteur.** Nicolas Langlois d'Estaintot est entrepreneur indépendant. Il a cofondé Perus, marque de mode responsable qu'il a développée pendant 10 ans et distribuée dans 56 pays, puis Cayas, plateforme française indépendante de finances personnelles. Il est l'auteur de l'analyse et répond de chaque choix.
 
 **Les intérêts.** Ce site est un travail personnel et citoyen. Il n'a ni financement ni commanditaire, tout y est gratuit et l'auteur n'a rien à y vendre. L'auteur n'a aucun engagement politique : ni adhésion, ni mandat, ni don, ni travail pour un parti ou un candidat. Son activité professionnelle n'a aucun lien avec un candidat, un parti ou un acteur intéressé au résultat.
 
@@ -633,11 +633,11 @@ Aucune étude par niveau de revenu n'est publiée (IPP, OFCE, OpenFisca, Institu
 
 **Ce que montrent les calculs.** Un gain affiché n'arrive jamais entier. Au SMIC, une hausse à 1 700 € net rapporterait +1 134 € par an et non +2 377 €. La prime d'activité baisse et l'impôt apparaît.
 
-**Facture du programme.** Deux chiffres sont donnés pour chaque programme, et ils ne se soustraient pas. Le gain d'un ménage ne dit rien de qui paiera ensuite. Le solde 2032 vérifié d'un programme, ramené à un ménage, donne ce qui reste à financer. Il est divisé par 31,93 millions de résidences principales (Insee, 1er janvier 2026, S357). Cela se paiera plus tard, par l'impôt, des économies ou la dette. Ce n'est pas une facture individuelle, ni la part d'un ménage donné.
+**Déficit supplémentaire par ménage.** Deux chiffres sont donnés pour chaque programme, et ils ne se soustraient pas. Le gain d'un ménage ne dit rien de qui paiera ensuite. Le solde 2032 vérifié d'un programme, ramené à un ménage, donne ce qui reste à financer. Il est divisé par 31,93 millions de résidences principales (Insee, 1er janvier 2026, S357). Cela se paiera plus tard, par l'impôt, des économies ou la dette. Ce n'est pas une facture individuelle, ni la part d'un ménage donné.
 
 **Ménages étrangers (choix de l'auteur du 7 décembre 2026).** Aucun cas-type n'est un ménage étranger. Plusieurs programmes réservent des prestations aux Français ou les conditionnent, pour les étrangers, à une durée de résidence ou d'emploi ; celles qui butent sur un obstacle juridique documenté sont classées juridiquement fragiles et sortent du solde principal. Leur effet sur un ménage étranger n'est pas chiffré ici ; chaque fiche concernée décrit les mesures.
 
-Les six cas-types, le détail par candidat et le tableau de la facture des programmes par ménage : « Annexe D. Ménages : les six cas-types ». Pour votre propre situation : [« Et pour moi ? »](https://chiffrage2027.fr/et-pour-moi/).
+Les six cas-types, le détail par candidat et le tableau du déficit supplémentaire par ménage : « Annexe D. Ménages : les six cas-types ». Pour votre propre situation : [« Et pour moi ? »](https://chiffrage2027.fr/et-pour-moi/).
 
 ## Quand un programme se contredit
 
@@ -3397,7 +3397,7 @@ Exonération d'impôt sur le revenu des moins de 30 ans (Le Pen) : les cas-types
 
 Une mesure non financée est payée plus tard : par l'impôt futur, par des coupes ailleurs ou par la dette. Exemple (calcul de l'auteur) : 10 Md€ par an non financés pendant cinq ans ajoutent 50 Md€ de dette, soit environ 2,3 Md€ d'intérêts par an au taux de l'OAT à 10 ans du 10 novembre (4,66 %). Les gains affichés pour un ménage doivent donc être lus avec le financement de la mesure : qui paie, et quand.
 
-### Facture des programmes, en moyenne par ménage
+### Déficit supplémentaire des programmes, en moyenne par ménage
 
 Le gain d'un ménage ne dit rien de qui paiera ensuite. Ramené à un ménage (31,93 millions de résidences principales au 1er janvier 2026, Insee, S357), le solde 2032 vérifié de chaque programme donne l'ordre de grandeur de ce qui reste à financer plus tard, par l'impôt, des économies ou la dette (calcul de l'auteur ; un solde positif réduit le déficit). Ce n'est pas une facture individuelle : elle se répartirait selon le financement choisi, et elle ne se retranche pas du gain d'un ménage.
 
@@ -3661,10 +3661,11 @@ Les corrections sont rangées en trois rubriques, la plus récente d'abord dans 
 
 ### Résultats qui ont changé
 
-Les changements de résultat de la grille que les corrections ci-dessous décrivent, du plus récent au plus ancien. Chaque ligne garde le texte de sa date, y compris les lettres qui notaient alors les niveaux. Les variantes de calcul et le solde avec les mesures juridiquement fragiles n'y figurent pas.
+Les changements de résultat de la grille que les corrections ci-dessous décrivent, du plus récent au plus ancien. Chaque ligne garde le texte de sa date, y compris les lettres qui notaient alors les niveaux. Depuis le 14 décembre 2026, « Et le déficit ? » y figure quand son mot change ou quand le solde vérifié bouge d'au moins 5 Md€ (choix de l'auteur du 14/12/2026). Les variantes de calcul et le solde avec les mesures juridiquement fragiles n'y figurent pas.
 
 | Date | Candidat | Axe | Avant | Après | Correction |
 | --- | --- | --- | --- | --- | --- |
+| 14 décembre 2026 | Éric Zemmour | « Et le déficit ? » | Creuse le déficit de 17,2 Md€ | Creuse le déficit de 62,4 Md€ | « Éric Zemmour : le plan refait de Sarah Knafo est analysé (14 décembre 2026) » (annonces et programmes des candidats) |
 | 14 décembre 2026 | Éric Zemmour | « Chiffres fiables ? » | C, enjolivés | B, plutôt fiables | « Éric Zemmour : le plan refait de Sarah Knafo est analysé (14 décembre 2026) » (annonces et programmes des candidats) |
 | 6 décembre 2026 | Jean-Luc Mélenchon | « Chiffres fiables ? » | D, très enjolivés | C, enjolivés | « Jean-Luc Mélenchon : location abordable au vu de l'étude de T&E (6 décembre 2026) » (méthode, choix de calcul et présentation) |
 | 6 décembre 2026 | Jean-Luc Mélenchon | « Chiffres fiables ? » | C, enjolivés | D, très enjolivés | « Jean-Luc Mélenchon : chauffage et location abordable (6 décembre 2026) » (méthode, choix de calcul et présentation) |
