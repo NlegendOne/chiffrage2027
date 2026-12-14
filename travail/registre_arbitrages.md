@@ -1321,12 +1321,12 @@ Passation : la conversation de production est, depuis 14 h 06, celle que Nicolas
 
 Quatre points laissés à Nicolas le matin (niveau 3), posés un par un sur questionnaire, sans le chiffrage d'aucune option ; il retient chaque fois l'option recommandée par la production.
 
-| N° | Cas | Décision de Nicolas | Suite |
-|---|---|---|---|
-| A-2026-12-14-41, suite | Fonds souverain : deux énoncés (document du 11/12/2026 et discours du 12/12/2026) | 14 h 11 : « Oui, après second relevé » | Second relevé à l'aveugle du discours selon la grille du 07/12/2026, par un agent qui ne lit que la grille et les textes de la candidate ; le cas entre dans la table `incoherences` s'il est confirmé ; relevé gardé en fichier dans `travail/incoherences/` |
-| A-2026-12-14-46 | « Ce que le programme annonce » affiché pour une candidate qui ne publie aucun total (seuil de trois annonces chiffrées, règle du 23/11/2026) | 14 h 12 : « Confirmer telle quelle » | Rien ne change |
-| A-2026-12-14-40, suite | Professeurs : fourchette de coût comptée à son haut, « au moins X » compté à X | 14 h 14 : « Garder, noter pour la fenêtre » | Rien ne change au compte ; l'asymétrie et la phrase du § 2 de la méthode (« son bas est compté au solde », sans distinguer coût et économie) vont à l'ordre du jour de la prochaine fenêtre de méthode |
-| A-2026-12-14-39, suite | Transparence, critère « horizon précisé » | 14 h 14 : « Maintenir, définir en fenêtre » | Le critère reste à oui, par égalité avec les précédents de la table `transparence` ; sa définition écrite va à la même fenêtre de méthode, avec relecture de tous les candidats |
+| N° | Cas | Options | Décision | Règle ou précédent | Niveau |
+|---|---|---|---|---|---|
+| A-2026-12-14-41, suite | Fonds souverain : deux énoncés (document du 11/12/2026 et discours du 12/12/2026), entrée dans la table des incohérences | (a) oui, après un second relevé à l'aveugle du discours ; (b) oui, tout de suite ; (c) non, fiche seulement ; (d) attendre le programme de janvier 2027 | **(a)**, décision de Nicolas (14 h 11) : le cas entre dans la table `incoherences` si le second relevé le confirme ; relevé gardé en fichier dans `travail/incoherences/` | Grille des incohérences du 07/12/2026 (deux relevés indépendants) | 3 |
+| A-2026-12-14-46 | « Ce que le programme annonce » affiché pour une candidate qui ne publie aucun total (seuil de trois annonces chiffrées) | (a) confirmer la règle telle quelle ; (b) la confirmer et ajouter une phrase ; (c) fenêtre de méthode | **(a)**, décision de Nicolas (14 h 12) : rien ne change | Règle du solde annoncé du 23/11/2026, fixée avant de voir son effet | 3 |
+| A-2026-12-14-40, suite | Professeurs : fourchette de coût comptée à son haut, « au moins X » compté à X | (a) garder la règle et inscrire l'asymétrie à la prochaine fenêtre de méthode ; (b) garder et publier la limite ; (c) garder sans suite ; (d) fenêtre de méthode maintenant | **(a)**, décision de Nicolas (14 h 14) : rien ne change au compte ; l'asymétrie et la phrase du § 2 de la méthode (« son bas est compté au solde », sans distinguer coût et économie) vont à la prochaine fenêtre de méthode | Méthode, § 2, règle 6 ; règle de fond 5 | 3 |
+| A-2026-12-14-39, suite | Transparence, critère « horizon précisé » | (a) maintenir oui et définir le critère par écrit à la prochaine fenêtre de méthode ; (b) maintenir sans suite ; (c) passer à non | **(a)**, décision de Nicolas (14 h 14) : le critère reste à oui ; sa définition écrite va à la même fenêtre, avec relecture de tous les candidats | Précédents de la table `transparence` ; règle de fond 4 | 3 |
 
 ### 14/12/2026, Natacha Polony, places en médecine : donnée officielle cherchée, cas écrit à 14 h 23 (horloge du système), avant le contre-avis et avant tout calcul
 
