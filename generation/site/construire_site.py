@@ -438,6 +438,40 @@ def plier_corrections(h):
     n = h.count("<!--c:")
     h = re.sub(r"<!--c:(C-\d{4}-\d\d-\d\d-\d\d)-->(.*?)(?=<!--c:|<h[1-4][ >]|\Z)", un, h, flags=re.S)
     assert h.count('<details class="corr">') == n and "<!--c:" not in h, "correction non repliée"
+    return limiter_rubriques(h)
+
+
+RUBRIQUES_CORR = ("Annonces et programmes des candidats", "Méthode, choix de calcul et présentation", "Erreurs corrigées et données mises à jour")
+CORR_VISIBLES = 10
+
+
+def limiter_rubriques(h):
+    """Chaque rubrique des corrections montre ses jours les plus récents, jusqu'à compter au moins dix corrections ; les jours plus anciens
+    sont repliés dessous (choix de l'auteur du 14/12/2026). Aucun texte ne change ; une ancre vers un jour replié l'ouvre (TexteRepris)."""
+    vues = 0
+    for titre in RUBRIQUES_CORR:
+        m = re.search(r"<h(\d)[^>]*>" + re.escape(e(titre)) + r"</h\1>", h)
+        assert m, "rubrique des corrections introuvable : " + titre
+        niv = int(m.group(1))
+        suite = re.search(r"<h[1-%d][ >]" % niv, h[m.end():])
+        fin = m.end() + suite.start() if suite else len(h)
+        bloc = h[m.end():fin]
+        jours = [x.start() for x in re.finditer(r"<h%d[ >]" % (niv + 1), bloc)]
+        assert jours and not bloc[:jours[0]].strip(), "rubrique des corrections sans titre de jour : " + titre
+        compte, coupe = 0, None
+        for k, d in enumerate(jours):
+            if compte >= CORR_VISIBLES:
+                coupe = d
+                break
+            compte += bloc[d:jours[k + 1] if k + 1 < len(jours) else len(bloc)].count('<details class="corr">')
+        vues += 1
+        if coupe is None:
+            continue
+        reste = bloc[coupe:].count('<details class="corr">')
+        bloc = (bloc[:coupe] + '<details class="sous-partie corr-anciennes"><summary><span class="corr-titre">Afficher les %d corrections précédentes</span></summary>\n'
+                % reste + bloc[coupe:].rstrip() + "\n</details>\n")
+        h = h[:m.end()] + bloc + h[fin:]
+    assert vues == len(RUBRIQUES_CORR)
     return h
 
 

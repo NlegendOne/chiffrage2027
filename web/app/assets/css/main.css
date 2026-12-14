@@ -192,6 +192,13 @@ h1, h2, h3, .titre { font-family: var(--font-titre); font-stretch: 88%; letter-s
 .rapport .corr-titre { font-weight: 600; color: var(--ui-text-highlighted); }
 .rapport details.corr[open] { padding-bottom: 1rem; }
 .rapport details details:last-child { margin-bottom: 0; }
+/* Corrections plus anciennes d'une rubrique : la ligne qui les ouvre se présente comme un bouton. */
+.rapport details.corr-anciennes { border: 0; margin-top: 1.25rem; }
+.rapport details.corr-anciennes > summary { display: inline-block; padding: .7rem 2.9rem .7rem 1.1rem; border: 1px solid var(--ui-primary); background: var(--ui-bg-elevated); }
+.rapport details.corr-anciennes > summary .corr-titre { color: var(--ui-primary); }
+.rapport details.corr-anciennes > summary::after { top: .85rem; right: .9rem; background: var(--ui-primary); }
+.rapport details.corr-anciennes > summary:hover { background: var(--ui-bg-accented); }
+.rapport details.corr-anciennes[open] > summary { margin-bottom: .5rem; }
 /* Partie d'une barre du simulateur qui dépend de la lecture du texte (barres et leur légende). */
 .hachure { background: repeating-linear-gradient(135deg, var(--donnee) 0 2px, var(--donnee-pale) 2px 5px); }
 
