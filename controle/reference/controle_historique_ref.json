@@ -6,6 +6,13 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 14/12/2026, suite | **Suite de la mise à jour du 14 décembre.** Natacha Polony",
+"nombres": [
+"-10,1"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 14/12/2026 | **Mise à jour du 14 décembre.** Le plan de Sarah Knafo repris par",
 "nombres": [
 "312",
@@ -394,12 +401,29 @@
 {
 "section": "### Résultats qui ont changé",
 "debut": "Les changements de résultat de la grille que les corrections ci-dessous décriven",
-"nombres": []
+"nombres": [
+"5"
+]
 },
 {
 "section": "### Résultats qui ont changé",
 "debut": "| Date | Candidat | Axe | Avant | Après | Correction |",
 "nombres": []
+},
+{
+"section": "### Résultats qui ont changé",
+"debut": "| 14 décembre 2026 | Natacha Polony | « Et le déficit ? » | Liste à part : signe",
+"nombres": [
+"10,1"
+]
+},
+{
+"section": "### Résultats qui ont changé",
+"debut": "| 14 décembre 2026 | Éric Zemmour | « Et le déficit ? » | Creuse le déficit de 1",
+"nombres": [
+"17,2",
+"62,4"
+]
 },
 {
 "section": "### Résultats qui ont changé",
@@ -2066,6 +2090,28 @@
 "section": "### Annonces et programmes des candidats",
 "debut": "**Gabriel Attal : deux pages nouvelles de son site (14 décembre 2026).** La « vo",
 "nombres": []
+},
+{
+"section": "### Annonces et programmes des candidats",
+"debut": "*En bref : Natacha Polony quitte la liste à part et entre dans la grille : ses «",
+"nombres": [
+"10,1"
+]
+},
+{
+"section": "### Annonces et programmes des candidats",
+"debut": "**Natacha Polony entre dans la grille (14 décembre 2026).** Natacha Polony a pub",
+"nombres": [
+"20",
+"6,67",
+"2,604",
+"3000",
+"0,847",
+"30",
+"5",
+"-10,1",
+"24,9"
+]
 },
 {
 "section": "### Annonces et programmes des candidats",

@@ -63,10 +63,11 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 - `r.conge_second_parent.1` (16 semaines) : tondelier.t-conge
 - `r.conge_second_parent.2` (20 semaines) : melenchon.m-r80-conge
 
-## creches_places : 2 repères
+## creches_places : 3 repères
 
 - `r.creches_places` (Ouverture progressive de 500 000 places d'accueil des jeunes enfants ; crèches publiques gratuites) : melenchon.d-creches
 - `r.creches_places.2` (100 000 places d'accueil des jeunes enfants en cinq ans) : dupont-aignan.nda-p2
+- `r.creches_places.3` (200 000 places d'accueil des jeunes enfants d'ici 2032) : polony.np-m13
 
 ## csg_capital : 2 repères
 
@@ -86,7 +87,7 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 ## enseignants_revalorisation : 4 repères
 
 - `r.enseignants_revalorisation.1` (+15 %) : tondelier.t-ens
-- `r.enseignants_revalorisation.2` (+20 % pour tous les enseignants en activité : primaire et secondaire, public et privé (6,67) ; avec le supérieur (7,3)) : philippe.a5, lisnard.l-ens
+- `r.enseignants_revalorisation.2` (+20 % pour tous les enseignants en activité : primaire et secondaire, public et privé (6,67) ; avec le supérieur (7,3)) : philippe.a5, lisnard.l-ens, polony.np-m6
 - `r.enseignants_revalorisation.3` (+135 à +300 € nets) : retailleau.r-profs
 - `r.enseignants_revalorisation.4` (au moins +10 %) : villepin.v-scol
 

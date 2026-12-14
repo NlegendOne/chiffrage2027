@@ -25,7 +25,7 @@ Sur cette page : [Les 10 choses à retenir](#les-10-choses-à-retenir) · [La gr
 | --- | --- | --- | --- | --- |
 [[grand-public]]
 
-Hors de la grille : Bernard Cazeneuve (une seule mesure chiffrable), Natacha Polony et Teddy Riner (aucun programme chiffré publié), Fabien Roussel (aucun programme 2027 publié ; son programme de 2022 n'est plus compté). François Ruffin a retiré sa candidature le 21 novembre 2026. Dominique de Villepin est candidat depuis le 20 novembre.
+Hors de la grille : Bernard Cazeneuve (une seule mesure chiffrable), Teddy Riner (aucun programme chiffré publié), Fabien Roussel (aucun programme 2027 publié ; son programme de 2022 n'est plus compté). François Ruffin a retiré sa candidature le 21 novembre 2026. Dominique de Villepin est candidat depuis le 20 novembre.
 
 ## Ce que la grille ne dit pas
 

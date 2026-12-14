@@ -6,8 +6,8 @@
 
 - [L'essentiel](#lessentiel) : la grille, ce que les programmes annoncent et ce que nous avons pu vérifier, six messages clés, qui a fait ce travail
 - [Glossaire](#glossaire)
-- [Fiches candidats](#fiches-candidats) : [Attal](#gabriel-attal-renaissance) · [Dupont-Aignan](#nicolas-dupont-aignan-debout-la-france) · [Glucksmann](#raphaël-glucksmann-place-publique) · [Le Pen](#marine-le-pen-rassemblement-national) · [Lisnard](#david-lisnard-nouvelle-énergie) · [Mélenchon](#jean-luc-mélenchon-la-france-insoumise) · [Philippe](#édouard-philippe-horizons) · [Retailleau](#bruno-retailleau-les-républicains) · [Tondelier](#marine-tondelier-les-écologistes) · [Villepin](#dominique-de-villepin-la-france-humaniste) · [Zemmour](#éric-zemmour-reconquête)
-  - Liste à part : [Polony](#natacha-polony-nous-sommes-la-france) · [Riner](#teddy-riner-sans-étiquette) · [Roussel](#fabien-roussel-pcf)
+- [Fiches candidats](#fiches-candidats) : [Attal](#gabriel-attal-renaissance) · [Dupont-Aignan](#nicolas-dupont-aignan-debout-la-france) · [Glucksmann](#raphaël-glucksmann-place-publique) · [Le Pen](#marine-le-pen-rassemblement-national) · [Lisnard](#david-lisnard-nouvelle-énergie) · [Mélenchon](#jean-luc-mélenchon-la-france-insoumise) · [Philippe](#édouard-philippe-horizons) · [Polony](#natacha-polony-nous-sommes-la-france) · [Retailleau](#bruno-retailleau-les-républicains) · [Tondelier](#marine-tondelier-les-écologistes) · [Villepin](#dominique-de-villepin-la-france-humaniste) · [Zemmour](#éric-zemmour-reconquête)
+  - Liste à part : [Riner](#teddy-riner-sans-étiquette) · [Roussel](#fabien-roussel-pcf)
   - Hors du dossier : [Cazeneuve](#bernard-cazeneuve-la-convention) · [Ruffin](#françois-ruffin-debout-)
 - [Fiches de contexte](#fiches-de-contexte) : [Qui est candidat](#qui-est-candidat) · [Convergences et ruptures](#ce-que-disent-les-candidats--stratégies-cibles-convergences-et-ruptures) · [D'où l'on part](#doù-lon-part) · [Et pour les ménages](#et-pour-les-ménages)
 - [Quand un programme se contredit](#quand-un-programme-se-contredit) : les incohérences relevées dans les documents des candidats
@@ -27,7 +27,7 @@ Ce que coûtent les programmes des candidats, ce qui en est vérifiable, et ce q
 
 État au 12 décembre 2026. Pages interactives : [Le budget](https://chiffrage2027.fr/le-budget/) · [Et pour moi ?](https://chiffrage2027.fr/et-pour-moi/).
 
-Sur leurs propres chiffres, cinq programmes ramèneraient le déficit sous 3 % du PIB en 2032. Après vérification mesure par mesure, aucun ne le ramène : un seul le réduit et dix le creusent (calcul de l'auteur). Chez sept des onze programmes comparables, la plus grosse part de l'écart vient d'économies et de recettes annoncées sans le détail qui permettrait de les vérifier. Le résultat « Et le déficit ? » décrit ce qui est documenté à ce jour, pas l'effet certain d'un programme : un candidat qui publie le détail de ses économies voit son solde vérifié évoluer.
+Sur leurs propres chiffres, cinq programmes ramèneraient le déficit sous 3 % du PIB en 2032. Après vérification mesure par mesure, aucun ne le ramène : un seul le réduit et onze le creusent (calcul de l'auteur). Chez sept des douze programmes comparables, la plus grosse part de l'écart vient d'économies et de recettes annoncées sans le détail qui permettrait de les vérifier. Le résultat « Et le déficit ? » décrit ce qui est documenté à ce jour, pas l'effet certain d'un programme : un candidat qui publie le détail de ses économies voit son solde vérifié évoluer.
 
 ### La grille
 
@@ -35,7 +35,7 @@ Sur leurs propres chiffres, cinq programmes ramèneraient le déficit sous 3 % d
 | --- | --- | --- | --- | --- | --- |
 | **Ramène le déficit sous 3 %** |  |  |  |  |  |
 | **Réduit le déficit** |  |  | Retailleau |  |  |
-| **Creuse le déficit** |  | Le Pen, Tondelier, Zemmour | Attal, Lisnard, Mélenchon | Dupont-Aignan | Glucksmann, Philippe, Villepin |
+| **Creuse le déficit** |  | Le Pen, Tondelier, Zemmour | Attal, Lisnard, Mélenchon | Dupont-Aignan | Glucksmann, Philippe, Polony, Villepin |
 
 Dans chaque case, les noms sont rangés par ordre alphabétique. Première ligne vide : aucun programme ne ramène le déficit sous 3 %. Avec les mesures juridiquement fragiles, aucun programme ne change de ligne.
 
@@ -50,6 +50,7 @@ Dans chaque case, les noms sont rangés par ordre alphabétique. Première ligne
 | David Lisnard | +9,8 | -245,6 | +255,4 | non détaillé ou non crédité +192,0 |
 | Jean-Luc Mélenchon | +16,4 | -218,4 | +234,7 | non chiffré par le candidat +111,9 |
 | Édouard Philippe | +148,0 | -25,9 | +173,9 | non détaillé ou non crédité +170,0 |
+| Natacha Polony | trop peu d'annonces chiffrées | -10,1 | sans objet |  |
 | Bruno Retailleau | +141,5 | +41,3 | +100,2 | non détaillé ou non crédité +65,1 |
 | Marine Tondelier | -24,2 | -38,9 | +14,7 | non chiffré par le candidat +12,1 |
 | Dominique de Villepin | +9,3 | -12,6 | +21,9 | non chiffré par le candidat +21,9 |
@@ -57,15 +58,15 @@ Dans chaque case, les noms sont rangés par ordre alphabétique. Première ligne
 
 Sur leurs propres chiffres, 5 programmes ramèneraient le déficit sous 3 % en 2032 (calcul de l'auteur : total des annonces chiffrées de chaque candidat, au niveau de 2032, sans correction par un repère). Le détail de l'écart, poste par poste, est en annexe A.
 
-Hors de la grille, sur la liste à part (signe du solde non établi) : Polony, Riner, Roussel (aucun programme 2027 publié au 28/11/2026). Depuis le 10 décembre 2026, le dossier analyse les candidats déclarés qui obtiennent au moins 2 % des intentions de vote dans une hypothèse d'un sondage des trois derniers mois (choix de l'auteur du 10/12/2026, annexe B). Nicolas Dupont-Aignan y entre, avec le plan de financement de Debout la France du 16 novembre 2026. Bernard Cazeneuve, qu'aucun sondage de la période n'a testé, en sort. Sa fiche reste en fin de section, comme celle de François Ruffin, qui a retiré sa candidature le 21 novembre 2026. Dominique de Villepin, déclaré le 20 novembre, figure dans la grille avec son programme « Réussir à nouveau ».
+Hors de la grille, sur la liste à part (signe du solde non établi) : Riner, Roussel (aucun programme 2027 publié au 28/11/2026). Natacha Polony en sort le 14 décembre 2026 : ses « 15 mesures pour changer la France », publiées le 11 décembre, contiennent trois mesures chiffrables, et elle entre dans la grille. Depuis le 10 décembre 2026, le dossier analyse les candidats déclarés qui obtiennent au moins 2 % des intentions de vote dans une hypothèse d'un sondage des trois derniers mois (choix de l'auteur du 10/12/2026, annexe B). Nicolas Dupont-Aignan y entre, avec le plan de financement de Debout la France du 16 novembre 2026. Bernard Cazeneuve, qu'aucun sondage de la période n'a testé, en sort. Sa fiche reste en fin de section, comme celle de François Ruffin, qui a retiré sa candidature le 21 novembre 2026. Dominique de Villepin, déclaré le 20 novembre, figure dans la grille avec son programme « Réussir à nouveau ».
 
 ### Six messages clés (analyse de l'auteur)
 
 1. **Un seul programme réduit le déficit de plus de la moitié du chemin vers 3 %, grâce à des économies comptées à son seul chiffre.** Bruno Retailleau fait 57 % du chemin vers 3 % (+41,3 Md€ en 2032). C'est aussi le seul plan qui remplit les sept critères de transparence. Mais 67,3 Md€ de ses économies sont précises sans être vérifiables : ni repère, ni chiffrage d'un tiers, ni calcul possible de notre côté. Sans elles, son solde tombe à -26,0 Md€ (message 3).
-2. **Dix programmes creusent le déficit**, de -12,6 Md€ (Villepin) à -245,6 Md€ (Lisnard). Deux raisons dominent. Des coûts annoncés sans financement sont comptés en entier. Des économies annoncées sans les mesures qui les portent ne sont pas créditées. Exemples : 168 des 200 Md€ de David Lisnard ; douze des dix-sept lignes d'économies de Gabriel Attal ; les 50 Md€ d'aides aux entreprises d'Édouard Philippe ; douze des vingt mesures du plan d'Éric Zemmour.
+2. **Onze programmes creusent le déficit**, de -10,1 Md€ (Polony) à -245,6 Md€ (Lisnard). Deux raisons dominent. Des coûts annoncés sans financement sont comptés en entier. Des économies annoncées sans les mesures qui les portent ne sont pas créditées. Exemples : 168 des 200 Md€ de David Lisnard ; douze des dix-sept lignes d'économies de Gabriel Attal ; les 50 Md€ d'aides aux entreprises d'Édouard Philippe ; douze des vingt mesures du plan d'Éric Zemmour.
 3. **À côté du solde, un « solde strict » dit ce qui repose sur la parole du candidat.** Le solde crédite une économie précise au chiffre du candidat, même quand personne ne peut la vérifier. Le solde strict la retire. Il s'écarte du solde chez quatre candidats : Gabriel Attal (de -60,9 à -70,9 Md€), Marine Le Pen (de -88,7 à -110,2 Md€), Bruno Retailleau (de +41,3 à -26,0 Md€) et Éric Zemmour (de -62,4 à -98,4 Md€). Il n'entre pas dans la grille : il dépend en partie des calculs que nous avons pu faire, et il y reviendra quand les programmes seront plus précis (annexe C).
-4. **La grille mesure ce qui est écrit, pas ce qui est promis.** En créditant les totaux non détaillés et les lignes floues, les programmes d'Édouard Philippe, de Bruno Retailleau et d'Éric Zemmour ramèneraient le déficit sous 3 %, et celui de Marine Le Pen ferait plus de la moitié du chemin. Celui de Gabriel Attal creuserait encore le déficit ; il ferait plus de la moitié du chemin si les trois étages de son tableau étaient lus comme des niveaux annuels. Ces résultats supposent que des économies sans contenu publié seront trouvées. Le programme de Dominique de Villepin cesserait de creuser le déficit si son budget de décarbonation se lisait comme un niveau annuel et non comme une hausse répétée chaque année. La taxe Zucman, juridiquement fragile, ne fait plus franchir aucun seuil.
-5. **« Chiffres fiables ? » tient parfois à une ligne, et à la façon de la lire.** Gabriel Attal chiffre la suppression de la CSG sur les salaires à « environ 40 Mds€ ». Si elle vaut pour tous les salariés jusqu'à 3 000 € bruts, lecture retenue, elle coûte 65,8 Md€ (calcul de l'auteur sur les recettes de 2024) et ses chiffres sont « enjolivés » (49,7 % des montants confrontés, juste sous le seuil de « très enjolivés ») ; si elle ne vaut que pour les salaires inférieurs à 3 000 € bruts, autre lecture de son texte, elle coûte 30,7 Md€ et ses chiffres seraient « fiables ». Ailleurs, « Chiffres fiables ? » reste sensible aux fourchettes : les chiffres de Marine Le Pen sont « plutôt fiables » au bas des nôtres (19,9 %) et « très enjolivés » dans l'autre hypothèse (55,5 %) ; ceux de Jean-Luc Mélenchon, « enjolivés » au bas (49,9 %), juste sous le seuil, deviennent « très enjolivés » au milieu (65 %) et avec chacun des deux choix de calcul publiés dans sa fiche ; ceux de Marine Tondelier et d'Éric Zemmour, « plutôt fiables » au bas (18,7 et 24,0 %), sont « enjolivés » au milieu (26 et 26 %) et dans l'autre hypothèse (34 et 28 %) ; ceux de Bruno Retailleau restent « enjolivés » d'un bout à l'autre (33,5 à 47,8 %) ; ceux de David Lisnard (26,2 %) sont juste au-dessus du seuil d'« enjolivés ». Trois programmes comptent moins de trois montants confrontés : « trop peu de chiffres vérifiables » signale un programme peu chiffré, pas un programme exact.
+4. **La grille mesure ce qui est écrit, pas ce qui est promis.** En créditant les totaux non détaillés et les lignes floues, les programmes d'Édouard Philippe, de Bruno Retailleau et d'Éric Zemmour ramèneraient le déficit sous 3 %, et celui de Marine Le Pen ferait plus de la moitié du chemin. Celui de Natacha Polony réduirait le déficit au lieu de le creuser, sans faire la moitié du chemin. Celui de Gabriel Attal creuserait encore le déficit ; il ferait plus de la moitié du chemin si les trois étages de son tableau étaient lus comme des niveaux annuels. Ces résultats supposent que des économies sans contenu publié seront trouvées. Le programme de Dominique de Villepin cesserait de creuser le déficit si son budget de décarbonation se lisait comme un niveau annuel et non comme une hausse répétée chaque année. La taxe Zucman, juridiquement fragile, ne fait plus franchir aucun seuil.
+5. **« Chiffres fiables ? » tient parfois à une ligne, et à la façon de la lire.** Gabriel Attal chiffre la suppression de la CSG sur les salaires à « environ 40 Mds€ ». Si elle vaut pour tous les salariés jusqu'à 3 000 € bruts, lecture retenue, elle coûte 65,8 Md€ (calcul de l'auteur sur les recettes de 2024) et ses chiffres sont « enjolivés » (49,7 % des montants confrontés, juste sous le seuil de « très enjolivés ») ; si elle ne vaut que pour les salaires inférieurs à 3 000 € bruts, autre lecture de son texte, elle coûte 30,7 Md€ et ses chiffres seraient « fiables ». Ailleurs, « Chiffres fiables ? » reste sensible aux fourchettes : les chiffres de Marine Le Pen sont « plutôt fiables » au bas des nôtres (19,9 %) et « très enjolivés » dans l'autre hypothèse (55,5 %) ; ceux de Jean-Luc Mélenchon, « enjolivés » au bas (49,9 %), juste sous le seuil, deviennent « très enjolivés » au milieu (65 %) et avec chacun des deux choix de calcul publiés dans sa fiche ; ceux de Marine Tondelier et d'Éric Zemmour, « plutôt fiables » au bas (18,7 et 24,0 %), sont « enjolivés » au milieu (26 et 26 %) et dans l'autre hypothèse (34 et 28 %) ; ceux de Bruno Retailleau restent « enjolivés » d'un bout à l'autre (33,5 à 47,8 %) ; ceux de David Lisnard (26,2 %) sont juste au-dessus du seuil d'« enjolivés ». Quatre programmes comptent moins de trois montants confrontés : « trop peu de chiffres vérifiables » signale un programme peu chiffré, pas un programme exact.
 6. **Pour les ménages, un gain affiché n'arrive jamais entier.** Au SMIC, un salaire porté à 1 700 € net (Mélenchon) rapporte +1 134 € par an et non +2 377 € (calcul de l'auteur, sur le SMIC du 1er décembre 2026). La prime d'activité baisse et l'impôt apparaît. Et un programme qui creuse le déficit se paiera plus tard, par l'impôt, des économies ou la dette.
 
 Par sujet (retraites, impôts, effectifs publics, Europe) : [ce que les programmes ont en commun et ce qui les oppose](#ce-que-disent-les-candidats--stratégies-cibles-convergences-et-ruptures).
@@ -116,7 +117,7 @@ Les termes propres à ce rapport. Les pages interactives emploient les mêmes mo
 
 ## Fiches candidats
 
-Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les dix premières portent sur les programmes placés dans la grille ; les quatre suivantes, sur la liste à part ; la dernière, sur un candidat retiré. Chaque fiche renvoie à son détail en annexe A.
+Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les douze premières portent sur les programmes placés dans la grille ; les deux suivantes, sur la liste à part ; les deux dernières, sur des candidats hors du dossier. Chaque fiche renvoie à son détail en annexe A.
 
 ### Gabriel Attal (Renaissance)
 
@@ -318,6 +319,35 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 **Pour vérifier.** Les lignes examinées, le détail du solde et les 7 critères : [annexe A, Édouard Philippe](#annexe-a--édouard-philippe).
 
+### Natacha Polony (Nous sommes la France)
+
+*Candidate du mouvement « Nous sommes la France », déclarée le 14 octobre 2026 sur France Inter (S70). Programme analysé : « 15 mesures pour changer la France. Les premiers engagements de Natacha Polony pour l'élection présidentielle de 2027 » (fichier du 11 décembre 2026, 20 p., S508), lu en entier le 12/12/2026 et relevé deux fois ; un programme « intégralement chiffré » est annoncé pour janvier 2027.*
+
+**En une phrase.** Selon le calcul de l'auteur, le programme creuse le déficit de 10,1 Md€ ; trop peu de montants confrontés à un repère pour juger de leur fiabilité ; selon d'autres lectures publiées, le programme ferait moins de la moitié du chemin vers 3 %.
+
+| Repère | Résultat (calcul de l'auteur) |
+| --- | --- |
+| Ce que le programme annonce | Trop peu d'annonces chiffrées pour un total |
+| Et le déficit ? | **Creuse le déficit de 10,1 Md€** en 2032 (-0,3 point de PIB). |
+| Avec les mesures juridiquement fragiles | Aucune mesure fragile |
+| Solde strict | Identique : aucune économie ni recette créditée au seul chiffre du candidat |
+| Chiffres fiables ? | Trop peu de chiffres vérifiables (0 montant confronté) |
+| Transparence | 3 critères sur 7 |
+
+**Ce que dit le programme.** Quinze mesures, dites « non exhaustives », dans « un cadre budgétaire exigeant » : un déficit public sous 3 % du PIB d'ici 2032. Le document ne donne ni le coût de ses mesures ni un total. Il chiffre deux financements : 30 Md€ d'économies sur les niches fiscales ; 5 Md€ de recettes sur les très hauts patrimoines et les héritages de plusieurs millions d'euros. Mesures phares : 250 € nets de plus par mois pour les salaires jusqu'à 4 500 € brut, par un basculement de cotisations vers une CSG à assiette élargie ; un fonds souverain d'au moins 400 Md€, alimenté par l'épargne des Français ; des professeurs payés 20 % de plus au moins ; 200 000 places d'accueil des jeunes enfants d'ici 2032 ; un service territorial obligatoire de trois ans pour les nouveaux médecins. Hypothèse de croissance : non trouvée ; le programme chiffré et sa trajectoire budgétaire sont annoncés pour janvier 2027.
+
+**Ce que disent les repères.** Aucun montant confronté : les deux montants du document n'ont ni liste ni taux, et aucun repère ne porte sur la même chose. Trois mesures que la candidate ne chiffre pas se chiffrent sur des repères publics :
+
+- Professeurs payés 20 % de plus au moins : 6,67 à 7,3 Md€, chiffrage d'un tiers, 2022 (Institut Montaigne), le même que pour Édouard Philippe et David Lisnard.
+- 200 000 places d'accueil des jeunes enfants : 2,604 à 3,644 Md€ par an, chiffrage d'un tiers de 2022 pour 500 000 places (Institut Montaigne), ramené à 200 000 places (calcul de l'auteur).
+- Internes payés de 2 500 à 3 000 € nets par mois : jusqu'à 0,847 Md€, calcul de l'auteur sur des données officielles de 2024 et de 2026 (Cour des comptes, DREES, Service-Public) ; aucun coût dans l'autre lecture du texte.
+
+**Ce que nous en tirons (calcul de l'auteur).** Trois coûts sont comptés : les professeurs (6,67 Md€), les places d'accueil (2,604 Md€) et les internes (0,847 Md€, la lecture la plus coûteuse de son texte). Ne sont pas comptés : les 30 Md€ d'économies sur les niches fiscales, dont aucune n'est nommée, et les 5 Md€ sur les très hauts patrimoines et les héritages, sans taux ni seuil. La hausse des salaires nets est un transfert de cotisations vers la CSG, le fonds souverain une opération financière : rien n'est compté, le document ne donnant ni le barème de l'un ni la part d'argent public de l'autre. Les peines planchers dès la première condamnation ne sont pas chiffrées : leur durée n'est pas dite, et aucun chiffrage de la même mesure n'a été trouvé. Le solde ne porte donc que sur trois mesures : il dit ce que ce document permet de vérifier, pas le coût du programme annoncé pour janvier 2027.
+
+**À savoir.** Aucune mesure n'est classée juridiquement fragile. Un choix de calcul change le sens du solde : en créditant les deux financements annoncés sans liste ni taux, le programme réduirait le déficit au lieu de le creuser (annexe A). Obstacle juridique signalé, sans montant : la priorité à la production française dans la commande publique se heurte à l'égalité de traitement entre entreprises de l'UE (directive 2014/24/UE, article 18) ; une origine de production n'est pas une nationalité d'entreprise, et la mesure ne doit pas être lue comme une « préférence nationale ». Non lus : la présentation animée du site, ses livrets « Outre-mer » et « Handicap » et les « autres propositions » tirées de vidéos.
+
+**Pour vérifier.** Le détail du solde, les mesures non chiffrées et les 7 critères : [annexe A, Natacha Polony](#annexe-a--natacha-polony).
+
 ### Bruno Retailleau (Les Républicains)
 
 *Candidat des Républicains, désigné par les adhérents le 19 avril 2026. Programme analysé : livret « Rétablir l'ordre dans les comptes publics » (17 p., 12 octobre 2026, S217) et projet du site de campagne (S221), lus le 15/11/2026.*
@@ -427,29 +457,6 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 **À savoir.** Juridiquement fragiles : prestations réservées aux Français (19 Md€), renouvelables (8), budget européen (18), carburants (-19,0). Le RSA limité à trois ans (6) est compté : aucun obstacle juridique documenté. Les chiffres sont « plutôt fiables » au bas de nos fourchettes, « enjolivés » au milieu et dans l'autre hypothèse ; six des dix montants confrontés jusqu'au 7 décembre (Anah, Ademe, ARS, AME, presse, syndicats) ne figurent plus dans le plan refait. Le discours de Toulon est lu sur sa transcription ; le plan refait, sur la page relevée le 12 décembre 2026. Pourquoi le solde vérifié a changé le 14 décembre 2026 : le plan refait ajoute 32 Md€ de dépenses nouvelles, comptées en entier ; la plupart des économies que nous avions pu confronter à un repère n'y figurent plus ; ses économies nouvelles n'ont qu'un intitulé et un montant, et ne sont pas créditées. Si le candidat en publie le détail, le solde vérifié évoluera ([Corrections](#corrections)).
 
 **Pour vérifier.** Les 4 lignes confrontées, le détail du solde et les 7 critères : [annexe A, Éric Zemmour](#annexe-a--éric-zemmour).
-
-### Natacha Polony (Nous sommes la France)
-
-*Candidate déclarée le 14 octobre 2026 sur France Inter (mouvement « Nous sommes la France », S70). Programme analysé : déclaration de candidature, connue par LCP (14/10/2026, S351) ; programme chiffré : non trouvé au 28/11/2026.*
-
-**En une phrase.** Liste à part : aucun programme chiffré publié au 28/11/2026.
-
-| Repère | Résultat (calcul de l'auteur) |
-| --- | --- |
-| Et le déficit ? | Sans objet : liste à part (signe du solde non établi) |
-| Avec les mesures juridiquement fragiles | Sans objet : liste à part (signe du solde non établi) |
-| Chiffres fiables ? | Sans objet : liste à part (signe du solde non établi) |
-| Transparence | 0 critère sur 7 |
-
-**Ce que dit le programme.** Elle veut un « état d'urgence de la production » et la priorité à la production française dans la commande publique. Elle supprimerait les aides aux entreprises qui ne sont pas conditionnées à une production en France. Elle annonce une hausse des salaires de 20 à 30 %, sans modalités. Total, horizon, cible de déficit et hypothèse de croissance : non trouvé.
-
-**Ce que disent les repères.** Aucun montant confronté : aucun programme chiffré publié.
-
-**Ce que nous en tirons (calcul de l'auteur).** La hausse des salaires de 20 à 30 % est trop floue pour être chiffrée : part des cotisations, champ et calendrier non précisés. Solde non calculé : la candidate figure sur la liste à part, faute de programme chiffré. Choix de calcul qui changerait le résultat : sans objet.
-
-**À savoir.** Obstacle juridique signalé, sans montant. La priorité à la production française dans la commande publique se heurte à l'égalité de traitement entre entreprises de l'UE (directive 2014/24/UE, article 18). Une origine de production n'est pas une nationalité d'entreprise : la mesure ne doit pas être lue comme une « préférence nationale ».
-
-**Pour vérifier.** Les mesures relevées et les 7 critères : [annexe A, Natacha Polony](#annexe-a--natacha-polony).
 
 ### Teddy Riner (sans étiquette)
 
@@ -566,13 +573,13 @@ Le premier tour aura lieu le dimanche 18 avril 2027, le second le dimanche 2 mai
 
 | Où | Qui | Pourquoi |
 | --- | --- | --- |
-| Dans la grille (11) | Gabriel Attal, Nicolas Dupont-Aignan, Raphaël Glucksmann, Marine Le Pen, David Lisnard, Jean-Luc Mélenchon, Édouard Philippe, Bruno Retailleau, Marine Tondelier, Dominique de Villepin, Éric Zemmour | Au moins trois mesures chiffrées ou chiffrables |
-| Liste à part (3) | Natacha Polony, Teddy Riner, Fabien Roussel | Signe du solde non établi : aucun programme chiffré publié au 28/11/2026 (Polony, Riner) ; aucun programme 2027 publié au 28/11/2026 (Roussel) |
+| Dans la grille (12) | Gabriel Attal, Nicolas Dupont-Aignan, Raphaël Glucksmann, Marine Le Pen, David Lisnard, Jean-Luc Mélenchon, Édouard Philippe, Natacha Polony, Bruno Retailleau, Marine Tondelier, Dominique de Villepin, Éric Zemmour | Au moins trois mesures chiffrées ou chiffrables |
+| Liste à part (2) | Teddy Riner, Fabien Roussel | Signe du solde non établi : aucun programme chiffré publié au 28/11/2026 (Riner) ; aucun programme 2027 publié au 28/11/2026 (Roussel) |
 | Hors du dossier (2) | Bernard Cazeneuve, François Ruffin | Cazeneuve : aucun sondage d'intentions de vote ne l'a testé depuis le 10 septembre 2026 ; Ruffin : candidature retirée le 21 novembre 2026. Fiches gardées en fin de section, hors grille |
 
 Depuis le 10 décembre 2026 (choix de l'auteur), le dossier analyse les candidats déclarés qui obtiennent au moins 2 % des suffrages exprimés dans au moins une hypothèse de premier tour d'un sondage publié dans les trois derniers mois, dont la notice est déposée à la Commission des sondages. Ce critère fait entrer Nicolas Dupont-Aignan (jusqu'à 3,5 %, Ifop, enquête des 27 au 30 novembre 2026, S490) et sortir Bernard Cazeneuve. Nathalie Arthaud, François Asselineau et Xavier Bertrand n'atteignent 2 % dans aucun sondage de la période ; une personne qui ne s'est pas déclarée n'est pas analysée. Le critère est vérifié chaque semaine.
 
-Dominique de Villepin s'est déclaré le 20 novembre 2026 et a publié le même jour son programme « Réussir à nouveau ». Fabien Roussel n'a publié aucun programme 2027 : il est sur la liste à part depuis le 28/11/2026 ; son programme de 2022, lu jusque-là avec des résultats indicatifs, n'est plus compté.
+Dominique de Villepin s'est déclaré le 20 novembre 2026 et a publié le même jour son programme « Réussir à nouveau ». Natacha Polony a publié le 11 décembre 2026 ses « 15 mesures pour changer la France » : trois de ces mesures sont chiffrables, et elle passe de la liste à part à la grille le 14 décembre 2026. Fabien Roussel n'a publié aucun programme 2027 : il est sur la liste à part depuis le 28/11/2026 ; son programme de 2022, lu jusque-là avec des résultats indicatifs, n'est plus compté.
 
 **Ce qu'on ne sait pas encore.**
 
@@ -581,7 +588,7 @@ Dominique de Villepin s'est déclaré le 20 novembre 2026 et a publié le même 
 - Une primaire de la droite et du centre reste en débat, sans date : au dîner du 30 novembre 2026 autour de Gérard Larcher, Gabriel Attal, David Lisnard et Bruno Retailleau s'y sont dits favorables, Édouard Philippe opposé ([LCP, 01/12/2026](https://lcp.fr/actualites/presidentielle-pourquoi-rien-n-a-avance-sur-le-mode-de-selection-d-un-candidat-de-la)).
 - Éric Zemmour a repris à son compte, à Toulon le 21 novembre 2026, le plan chiffré de son parti ; refait entre le 7 et le 12 décembre 2026, ce plan détaille désormais les 280 Md€ en 20 mesures et 32 Md€ de dépenses nouvelles. Sources : [annexe A, Éric Zemmour](#annexe-a--éric-zemmour).
 - Raphaël Glucksmann a tenu son meeting de lancement le 6 décembre 2026, sans mesure chiffrée nouvelle, et dit qu'il détaillera « bientôt » son programme complet (S462) ; David Lisnard annonce sa réforme des retraites pour décembre ou janvier ; le RN n'a publié aucun document sur son projet de retraites du 17 novembre.
-- Teddy Riner annonce un programme « prochainement » (S316, 10/11/2026) ; Natacha Polony n'a publié aucun programme chiffré.
+- Teddy Riner annonce un programme « prochainement » (S316, 10/11/2026) ; Natacha Polony annonce pour janvier 2027 son programme « intégralement chiffré », avec sa trajectoire budgétaire (S508).
 
 Candidatures, sondages et échéances en détail : « Annexe E. Contexte : calendrier, candidatures, point de départ ».
 
@@ -590,9 +597,9 @@ Ce que les programmes ont en commun et ce qui les oppose : [stratégies, cibles,
 ### Ce que disent les candidats : stratégies, cibles, convergences et ruptures
 
 - **Trois familles de stratégies budgétaires (ce que disent les candidats).** (1) Baisser la dépense pour baisser aussi les impôts : Bruno Retailleau (197 Md€ d'économies par an en 2032, dont 51 rendus en baisses d'impôts et de cotisations), David Lisnard (200 Md€ dont 160 rendus), Marine Le Pen (140 Md€ nets d'économies d'ici 2032 et 30 Md€ de baisses d'impôts), Gabriel Attal (150 Md€ sur le quinquennat, dont 98 cumulés sur 2029-2032), Édouard Philippe (« près de 150 milliards d'économies », 50 Md€ d'impôts de production en moins contre 50 Md€ d'aides), Éric Zemmour (280 Md€ par an, dont 140 pour le déficit et 140 pour des baisses d'impôts, discours de Toulon du 21/11/2026 ; 20 mesures dans le plan refait relevé le 12/12/2026), Nicolas Dupont-Aignan (100 Md€ d'économies et 40 Md€ de recettes nouvelles, dont 90 rendus en baisses d'impôts et en dépenses nouvelles). (2) Augmenter les prélèvements sur le capital et les hauts patrimoines pour financer de nouvelles dépenses : Jean-Luc Mélenchon (106,4 Md€ de recettes et 81,7 Md€ de dépenses en 2027), Raphaël Glucksmann (200 Md€ d'investissements publics sur le quinquennat), Marine Tondelier. (3) Refondre le système fiscal : Dominique de Villepin (suppression de toutes les niches, neuf grands impôts).
-- **Cibles de déficit.** Sous 3 % en 2031 (Retailleau, Villepin), « avant 2032 » (Attal), en 2032 au plus tard (Le Pen, dossier du 6 octobre ; « en 2030 » selon la presse) ; sous 2,5 % en fin de quinquennat (Philippe) ; équilibre, voire excédent, à l'horizon 2032 (Zemmour) ; sous 3 % dès 2030 et 2,0 % en 2032 (Dupont-Aignan). Aucun candidat ne vise 3 % en 2029, date promise à l'Union européenne. Toutes supposent de renégocier la trajectoire européenne en vigueur (analyse de l'auteur).
-- **Transparence.** Un seul plan remplit les sept critères (Bruno Retailleau, livret de 15 fiches publié le 12/10/2026) ; 9 programmes sur 14 remplissent le critère « plan chiffré publié en ligne » (un document publié en ligne par le candidat ou son parti, ou sur un site vers lequel l'un des deux renvoie, porte plus de la moitié des montants retenus ; le dossier du RN, hébergé par un tiers vers lequel ni la candidate ni le parti ne renvoient, ne le remplit pas) ; dans la grille, Marine Tondelier ne remplit qu'un critère, Raphaël Glucksmann deux ; les trois programmes de la liste à part n'en remplissent aucun.
-- **Convergences (ce que disent les candidats).** Sept candidats annoncent une baisse du déficit avec une cible chiffrée (Le Pen, Retailleau, Villepin, Attal, Philippe, Zemmour, Dupont-Aignan). Une majorité veut baisser les impôts de production (Philippe, Le Pen, Retailleau, Lisnard, Villepin, Dupont-Aignan). Plusieurs proposent un étage de capitalisation pour les retraites (Philippe, Le Pen, Retailleau, Lisnard, Zemmour) ou une règle d'or budgétaire (Le Pen, Philippe, Attal, Retailleau). Philippe et Retailleau proposent tous deux une aide familiale dès le premier enfant (350 € et 240 € par mois).
+- **Cibles de déficit.** Sous 3 % en 2031 (Retailleau, Villepin), « avant 2032 » (Attal), en 2032 au plus tard (Le Pen, dossier du 6 octobre ; « en 2030 » selon la presse) ; sous 2,5 % en fin de quinquennat (Philippe) ; équilibre, voire excédent, à l'horizon 2032 (Zemmour) ; sous 3 % dès 2030 et 2,0 % en 2032 (Dupont-Aignan) ; sous 3 % d'ici 2032 (Polony). Aucun candidat ne vise 3 % en 2029, date promise à l'Union européenne. Toutes supposent de renégocier la trajectoire européenne en vigueur (analyse de l'auteur).
+- **Transparence.** Un seul plan remplit les sept critères (Bruno Retailleau, livret de 15 fiches publié le 12/10/2026) ; 10 programmes sur 14 remplissent le critère « plan chiffré publié en ligne » (un document publié en ligne par le candidat ou son parti, ou sur un site vers lequel l'un des deux renvoie, porte plus de la moitié des montants retenus ; le dossier du RN, hébergé par un tiers vers lequel ni la candidate ni le parti ne renvoient, ne le remplit pas) ; dans la grille, Marine Tondelier ne remplit qu'un critère, Raphaël Glucksmann deux ; les deux programmes de la liste à part n'en remplissent aucun.
+- **Convergences (ce que disent les candidats).** Huit candidats annoncent une baisse du déficit avec une cible chiffrée (Le Pen, Retailleau, Villepin, Attal, Philippe, Zemmour, Dupont-Aignan, Polony). Une majorité veut baisser les impôts de production (Philippe, Le Pen, Retailleau, Lisnard, Villepin, Dupont-Aignan). Plusieurs proposent un étage de capitalisation pour les retraites (Philippe, Le Pen, Retailleau, Lisnard, Zemmour) ou une règle d'or budgétaire (Le Pen, Philippe, Attal, Retailleau). Philippe et Retailleau proposent tous deux une aide familiale dès le premier enfant (350 € et 240 € par mois).
 - **Ruptures.** Âge de départ : 60 ou 62 ans (Mélenchon, Le Pen ; Glucksmann, 62 ans « comme base » ; Dupont-Aignan, 62 ans et 9 mois maintenus) contre 64 à 65 ans ou décote jusqu'à 65 ans (Philippe, Retailleau, Lisnard). Patrimoine : hausse forte (Mélenchon, Glucksmann, Villepin) contre refus de toute hausse d'impôt (Attal, Philippe, Lisnard). Effectifs publics : -400 000 non-remplacements (Retailleau), un sur trois, soit 250 000 postes (Philippe), -800 000 non-remplacements (plan relayé par Reconquête), -100 000 (Attal) contre recrutements (Mélenchon). Europe : sortie de l'Union (Dupont-Aignan), rupture avec les traités (Mélenchon), baisse de la contribution (Le Pen), « préférence nationale » (Le Pen, Zemmour) et priorité à la production française dans la commande publique (Polony) contre ancrage européen revendiqué (Glucksmann, Philippe, Attal). Transmission : hausse des droits de succession (Mélenchon, 20 Md€ la première année) contre baisse annoncée (Retailleau) ou donations facilitées (Philippe, plafonds doublés pendant trois ans).
 
 ### D'où l'on part
@@ -756,6 +763,10 @@ Aucune incohérence retenue dans les documents lus.
 
 Aucune incohérence retenue dans les documents lus.
 
+### Natacha Polony
+
+Aucune incohérence retenue dans les documents lus.
+
 ### Bruno Retailleau
 
 - **Verser 240 euros par mois par enfant mineur** (deux périmètres). La mesure annonce la fusion de douze dispositifs dans le revenu familial ; son paragraphe de financement nomme quatre dispositifs supprimés.
@@ -803,6 +814,7 @@ Solde 2032 vérifié sans les mesures fragiles, en Md€ et en points de PIB (ca
 | Jean-Luc Mélenchon | -218,4 Md€ (-7,23 pt) | Creuse le déficit | Creuse le déficit de 203,4 Md€ | enjolivés (49,9 % : 59,36 Md€ sur 119,0, 16 montants) | 4/7 | aucun |
 | Marine Le Pen | -88,7 Md€ (-2,94 pt) | Creuse le déficit | Creuse le déficit de 75,6 Md€ | plutôt fiables (19,9 % : 19,38 Md€ sur 97,5, 22 montants) | 5/7 | lignes floues créditées au montant du candidat : réduit le déficit de 35,2 Md€, soit 48 % du chemin vers 3 % ; lignes floues et totaux non détaillés crédités : réduit le déficit de 38,8 Md€, soit 53 % du chemin vers 3 % |
 | Édouard Philippe | -25,9 Md€ (-0,86 pt) | Creuse le déficit | aucune mesure fragile | trop peu de chiffres vérifiables (0 montant confronté) | 4/7 | totaux non détaillés crédités : ramène le déficit sous 3 % : le réduit de 102,3 Md€ ; lignes floues et totaux non détaillés crédités : ramène le déficit sous 3 % : le réduit de 102,3 Md€ |
+| Natacha Polony | -10,1 Md€ (-0,34 pt) | Creuse le déficit | aucune mesure fragile | trop peu de chiffres vérifiables (0 montant confronté) | 3/7 | lignes floues créditées au montant du candidat : réduit le déficit de 24,9 Md€, soit 34 % du chemin vers 3 % ; lignes floues et totaux non détaillés crédités : réduit le déficit de 24,9 Md€, soit 34 % du chemin vers 3 % |
 | Bruno Retailleau | +41,3 Md€ (+1,37 pt) | Réduit le déficit | Réduit le déficit de 44,9 Md€, soit 62 % du chemin vers 3 % | enjolivés (33,5 % : 22,54 Md€ sur 67,2, 14 montants) | 7/7 | lignes floues créditées au montant du candidat : ramène le déficit sous 3 % : le réduit de 98,1 Md€ ; lignes floues et totaux non détaillés crédités : ramène le déficit sous 3 % : le réduit de 98,1 Md€ ; écarts confrontés au milieu : réduit le déficit de 35,0 Md€, soit 48 % du chemin vers 3 % ; écarts confrontés au maximum : réduit le déficit de 28,6 Md€, soit 39 % du chemin vers 3 % |
 | Marine Tondelier | -38,9 Md€ (-1,29 pt) | Creuse le déficit | Creuse le déficit de 18,9 Md€ | plutôt fiables (18,7 % : 2,53 Md€ sur 13,5, 5 montants) | 1/7 | postes au programme de juillet seulement (30 200, 1,80) : creuse le déficit de 19,8 Md€ (avec les mesures fragiles : réduit le déficit de 0,2 Md€, soit moins de 1 % du chemin vers 3 %) |
 | Dominique de Villepin | -12,6 Md€ (-0,42 pt) | Creuse le déficit | aucune mesure fragile | trop peu de chiffres vérifiables (0 montant confronté) | 4/7 | budget de décarbonation lu comme un niveau annuel (4,5) : réduit le déficit de 5,5 Md€, soit 8 % du chemin vers 3 % |
@@ -822,6 +834,7 @@ Solde 2032 vérifié sans les mesures fragiles, en Md€ et en points de PIB (ca
 | David Lisnard | +9,8 | 6 | +192,0 | +8,0 | 0,0 | +15,4 | +40,0 | -245,6 | -245,6 |
 | Jean-Luc Mélenchon | +16,4 | 34 | +48,5 | +15,0 | +59,4 | +111,9 | 0,0 | -218,4 | -218,4 |
 | Édouard Philippe | +148,0 | 5 | +170,0 | 0,0 | +12,3 | -7,1 | -1,3 | -25,9 | -25,9 |
+| Natacha Polony | non calculé | 2 | sans objet | sans objet | sans objet | sans objet | sans objet | -10,1 | -10,1 |
 | Bruno Retailleau | +141,5 | 41 | +65,1 | +4,5 | +17,8 | +3,8 | +9,0 | +41,3 | -26,0 |
 | Marine Tondelier | -24,2 | 11 | 0,0 | 0,0 | +2,6 | +12,1 | 0,0 | -38,9 | -38,9 |
 | Dominique de Villepin | +9,3 | 8 | 0,0 | 0,0 | 0,0 | +21,9 | 0,0 | -12,6 | -12,6 |
@@ -2206,6 +2219,122 @@ Remarques de calcul :
 
 Sources : [AFP via La Gazette France, 29/09/2026](https://www.lagazettefrance.fr/article/age-de-depart-a-65-ans-45-annuites-de-cotisation-edouard-philippe-devoile-son-projet-de-reforme-des-retraites), [LCP](https://lcp.fr/actualites/retraites-edouard-philippe-veut-porter-l-age-de-depart-a-65-ans-et-la-duree-de), [Euronews](https://fr.euronews.com/2026/10/09/presidentielle-2027-edouard-philippe-mise-sur-le-travail-et-la-reduction-des-depenses-publ), [Public Sénat, 6/11/2025](https://www.publicsenat.fr/actualites/economie/entreprises-un-deal-a-250-milliards-deuros-sur-un-quinquennat-que-represente-la-proposition-dedouard-philippe), [La Gazette France/AFP](https://www.lagazettefrance.fr/article/edouard-philippe-refute-promettre-aux-francais-du-sang-et-des-larmes) (2 % en 2032).
 
+### Annexe A · Natacha Polony
+
+Fiche courte : [Natacha Polony (Nous sommes la France)](#natacha-polony-nous-sommes-la-france).
+
+#### 1. Programme analysé et documents lus
+
+Statut : candidate déclarée le 14 octobre 2026 sur France Inter (mouvement « Nous sommes la France ») ([Brut/AFP](https://www.brut.media/fr/articles/france/politique/l-essayiste-natacha-polony-candidate-a-la-presidentielle), S70). Elle remplit le critère du dossier : au moins 2 % des intentions de vote dans les enquêtes de Cluster17 pour Politico des 9 et 10 novembre et des 24 au 26 novembre 2026 (notices). Dans la grille depuis le 14 décembre 2026 ; jusque-là sur la liste à part, faute de programme chiffré.
+
+Document lu : [« 15 mesures pour changer la France. Les premiers engagements de Natacha Polony pour l'élection présidentielle de 2027 »](https://www.npolony.fr/projet/mesures/programme-mesures.pdf) (fichier du 11 décembre 2026, 20 p., S508), publié sur le site de campagne ; lu en entier le 12/12/2026, texte de toutes les pages, et relevé deux fois, la seconde sans voir la première : aucun écart de montant. Les illustrations sont lues par leur légende ; le document écrit que « seuls les nombres du texte y ont une valeur ». La page [« Les 15 mesures »](https://www.npolony.fr/projet/mesures) du site (S509) présente les mêmes mesures. Non lus : la présentation animée du site, ses livrets « Outre-mer » (29 novembre 2026) et « Handicap » (1er décembre 2026) et les « autres propositions » tirées de vidéos.
+
+Jusqu'au 14 décembre 2026, la fiche reposait sur la déclaration de candidature, connue par [LCP](https://lcp.fr/actualites/oui-je-suis-candidate-a-l-election-presidentielle-annonce-natacha-polony-443808) (14/10/2026, S351 ; l'entretien de France Inter n'a pas été écouté) : une hausse des salaires de 20 à 30 %, sans modalités, et la suppression des aides aux entreprises non conditionnées à une production en France. Le document du 11 décembre ne reprend ni ce taux ni cette suppression.
+
+#### 2. Ce que dit le programme
+
+**Philosophie.** Dans ses termes : « Reconstruire notre puissance économique, sauver notre école, restaurer notre démocratie et l'autorité de l'État » (p. 1). Reformulation neutre : réindustrialiser par un fonds souverain et par la commande publique, augmenter le salaire net par un transfert de cotisations vers la CSG, revaloriser les professeurs et les internes, avec un déficit public ramené sous 3 % du PIB d'ici 2032.
+
+**Inventaire des mesures.** Le document numérote quinze mesures en trois parties, puis une page de financement :
+
+| Partie | Mesures | Montant ou paramètre annoncé | Pages |
+| --- | --- | --- | --- |
+| Économie | 1. Salaires nets augmentés de 250 € par mois jusqu'à 4 500 € brut, par un basculement de cotisations vers une CSG à assiette élargie ; 2. fonds souverain alimenté par l'épargne des Français, un million d'emplois industriels directs d'ici 2040 ; 3. priorité à la production française, puis européenne, dans la commande publique ; 4. encadrement national des loyers par points, loyers plafonnés gelés pendant cinq ans ; 5. contribution sur les gains de l'intelligence artificielle et de la robotisation | Fonds « d'au moins 400 milliards d'euros », pour « injecter 27 milliards d'euros par an » en 15 ans ; aucun coût | p. 4 à 8 |
+| École | 6. Écoles normales, 100 heures de formation par an, rémunération des professeurs augmentée « de 20 % au moins » ; 7. certifications nationales anonymes de la sixième à la terminale ; 8. places des filières de formation adaptées aux besoins | Aucun coût | p. 9 à 11 |
+| Démocratie et État | 9. Référendum d'initiative citoyenne ; 10. peines planchers de prison ferme dès la première condamnation pour violence, port d'arme ou narcotrafic ; 11. plan immigration (regroupement familial après cinq ans de résidence et avec 2 SMIC bruts de revenus, délit de séjour irrégulier rétabli) ; 12. service territorial obligatoire de trois ans pour les nouveaux médecins, 10 000 généralistes et 10 000 spécialistes de plus dans les territoires sous-dotés, 4 000 places de plus par an en médecine, internes payés de 2 500 à 3 000 € nets par mois ; 13. droit à une solution de garde dès six mois, 200 000 places d'accueil d'ici 2032 ; 14. plan Eau ; 15. protection de l'enfance | Aucun coût | p. 12 à 18 |
+| Financement | Économies sur les niches fiscales ; fiscalité des très hauts patrimoines et des héritages de plusieurs millions d'euros ; désindexation des pensions supérieures à 2 500 € par mois ; réforme de l'État ; basculement des cotisations vers la CSG ; contribution sur les « surprofits » de l'intelligence artificielle et de la robotisation | 30 Md€ pour les niches, 5 Md€ pour les patrimoines et les héritages ; les autres sans montant | p. 19 |
+
+**Origine des chiffres.** Candidate : les deux montants, sans source ni calcul. La contribution sur l'intelligence artificielle est dite « inspirée des travaux du Fonds monétaire international », sans référence. Aucune évaluation par un tiers n'est citée.
+
+**Bilan : ce qu'elle annonce.** Aucun total. « Plusieurs leviers de financement et d'économies sont identifiés à ce stade » (p. 19) : 30 Md€ et 5 Md€ ; « ces premières mesures ne sont pas exhaustives ». Cible : « ramener le déficit public sous les 3 % du PIB d'ici 2032 » et « une balance commerciale à l'équilibre d'ici 2035 » (p. 3).
+
+**Hypothèses macroéconomiques.** Non trouvé.
+
+**Trajectoire.** Non trouvé : le programme « intégralement chiffré » et « sa trajectoire budgétaire » sont annoncés pour janvier 2027 (p. 3 et 19).
+
+#### 3. Analyse de l'auteur : faisabilité, risques, angles morts
+
+**Faisabilité.** Une priorité à la production française dans la commande publique se heurte au principe d'égalité de traitement et de non-discrimination entre entreprises de l'UE (directive 2014/24/UE sur les marchés publics, article 18). Une origine de production n'est pas une nationalité d'entreprise : la mesure ne doit pas être lue comme une « préférence nationale ».
+
+**Risques.** Les deux financements chiffrés n'ont ni liste ni taux. Le document ne dit pas si le basculement de cotisations vers la CSG est neutre pour les finances publiques, alors qu'il annonce 250 € nets de plus par mois.
+
+**Angles morts.** Coût de chacune des quinze mesures ; part d'argent public du fonds souverain et coût de ses incitations fiscales ; durée des peines planchers ; année de départ et durée des 4 000 places de plus par an en médecine ; durée et taux de la désindexation des pensions.
+
+#### 4. Lignes vérifiées
+
+Aucun montant du programme n'a pu être confronté à un repère de la même mesure.
+
+
+Autres lignes, non comptées dans « Chiffres fiables ? » (juridiquement fragiles ou non vérifiables) :
+
+| Mesure | Montant annoncé | Pourquoi | Verdict |
+| --- | --- | --- | --- |
+| Économies sur les niches fiscales | 30,0 Md€ | La candidate annonce « 30 milliards d'euros d'économies sur les niches fiscales, en supprimant les dispositifs inefficaces et en recentrant les autres sur leur utilité économique et sociale » (p. 19). Rien n'est compté : le document ne nomme aucune niche (méthode, § 2), comme pour les niches de Jean-Luc Mélenchon et d'Éric Zemmour. C'est un montant annuel sans année, lu comme en vigueur en 2032. Autre hypothèse, la plus favorable à la candidate : le montant annoncé. | Non vérifiable |
+| Fiscalité des très hauts patrimoines et des héritages de plusieurs millions d'euros | 5,0 Md€ | La candidate annonce « 5 milliards d'euros de recettes supplémentaires grâce à une réforme de la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d'euros, en préservant les actifs industriels et productifs » (p. 19). Rien n'est compté : ni taux, ni seuil, ni assiette ne sont publiés (méthode, § 2), comme pour les successions de Raphaël Glucksmann. C'est un montant annuel sans année, lu comme en vigueur en 2032. Autre hypothèse, la plus favorable à la candidate : le montant annoncé. | Non vérifiable |
+
+#### 5. Mesures que le candidat ne chiffre pas
+
+Notre chiffrage, à la valeur la plus favorable que permettent les sources (autre hypothèse entre parenthèses) ; quand le texte de la candidate se lit de deux façons, la moins favorable au solde est retenue :
+
+- Professeurs, rémunération augmentée de 20 % au moins : coût de 6,67 Md€ (7,3) ; chiffrage d'un tiers (Institut Montaigne, 2022, S238), même repère que pour Édouard Philippe et David Lisnard.
+- 200 000 places d'accueil des jeunes enfants d'ici 2032 : coût de 2,604 Md€ par an (3,644) ; même chiffrage d'un tiers que pour Jean-Luc Mélenchon et Nicolas Dupont-Aignan (Institut Montaigne, 2022), ramené à 200 000 places, calcul de l'auteur.
+- Internes payés de 2 500 à 3 000 € nets par mois : coût de 0,847 Md€ (aucun coût dans l'autre hypothèse) ; calcul de l'auteur sur les effectifs et les rémunérations de 2024 (Cour des comptes, S510 ; DREES, S511) et sur les taux de cotisations d'un agent contractuel de la fonction publique (Service-Public, S512). Le texte de la ligne donne les hypothèses et les trois limites du calcul.
+- Peines planchers de prison ferme dès la première condamnation : non chiffrées. La durée des peines n'est pas dite, et le chiffre retenu pour les peines planchers d'autres candidats, qui mesure l'effet de la loi de 2007 sur les récidivistes, ne vaut pas pour cette mesure (choix de l'auteur du 14/12/2026).
+- 4 000 places de plus par an en médecine : non chiffrées, faute d'année de départ, de durée et de coût par place ; une donnée officielle sur le coût d'une place est recherchée (choix de l'auteur du 14/12/2026).
+- Salaires nets augmentés de 250 € par mois par un basculement de cotisations vers la CSG : transfert entre prélèvements, rien n'est compté, comme pour Dominique de Villepin.
+- Fonds souverain d'au moins 400 Md€ : opération financière, rien n'est compté, comme pour le Fonds France de Dominique de Villepin.
+
+Non chiffrées, paramètres manquants, comptées 0 : service territorial obligatoire des nouveaux médecins, incitations fiscales du fonds souverain, contribution sur les gains de l'intelligence artificielle et de la robotisation, désindexation des pensions supérieures à 2 500 € par mois, réforme de l'État, plan d'urgence pour l'eau outre-mer. Sans effet budgétaire chiffrable, citées sans ligne : priorité à la production française dans la commande publique, encadrement des loyers, certifications nationales, places des filières de formation, référendum d'initiative citoyenne, plan immigration, protection de l'enfance.
+
+#### 6. Solde 2032 après vérification
+
+**Solde après vérification en 2032 : -10,1 Md€, soit -0,3 point de PIB, sans les mesures juridiquement fragiles. Aucune mesure juridiquement fragile.** Calcul de l'auteur, poste par poste :
+
+| Poste | Md€ | Règle appliquée | Traitement |
+| --- | --- | --- | --- |
+| Professeurs : rémunération augmentée de 20 % au moins | -6,7 | Chiffrée par l'auteur, bout favorable au candidat retenu (méthode, § 2) | La candidate annonce une augmentation de la rémunération des professeurs « de 20 % au moins, avec un effort particulier sur les milieux de carrière » (p. 9), sans la chiffrer. Chiffrage d'un tiers (Institut Montaigne, 2022, salaires de 2019) : 6,67 Md€ pour +20 % à tous les enseignants en activité du primaire et du secondaire, public et privé ; 7,3 Md€ avec le supérieur. Même repère que pour Édouard Philippe et David Lisnard. Nous comptons 6,67 Md€, la valeur sourcée la plus favorable à la candidate : « 20 % au moins » est compté à 20 %. Autre hypothèse : 7,3 Md€. La formation de 100 heures par an et les écoles normales que la même mesure annonce ne sont pas chiffrées : le document n'en donne ni l'organisation ni le coût. |
+| Internes en médecine : rémunération portée de 2 500 à 3 000 € nets par mois | -0,85 | Chiffrée par l'auteur, valeur retenue et autre hypothèse dans le détail (méthode, § 2) | La candidate annonce « une revalorisation des rémunérations des internes de 2 500 à 3 000 € nets mensuels » (p. 15), sans coût. Le texte ne dit pas si c'est la fourchette visée ou le passage d'un niveau à l'autre, ni si les gardes sont comprises, ni quelles années d'internat sont visées. Repères : 39 100 internes et docteurs juniors en 2024, payés en moyenne environ 29 100 € bruts par an pour un interne et 33 600 € pour un docteur junior, hors gardes et astreintes (Cour des comptes, « Le troisième cycle des études de médecine », octobre 2026) ; 5 798 postes de docteurs juniors fin 2024 (DREES, « Les établissements de santé en 2024 »), soit 33 302 internes. Hypothèse de calcul : 3 000 € nets par mois correspondent à 44 815 € bruts par an, avec les cotisations salariales d'un agent contractuel de la fonction publique, soit 19,67 % du brut (vieillesse 6,90 % et 0,40 %, Ircantec 2,84 %, CSG et CRDS 9,70 % sur 98,25 % du brut ; Service-Public, 1er janvier 2026). La hausse est de 15 715 € bruts par an pour un interne et de 11 215 € pour un docteur junior. Nous comptons 0,847 Md€, cotisations patronales de 44 % comprises (taux de la Cour des comptes ; calcul de l'auteur) : entre les lectures que le texte de la candidate permet, la plus coûteuse est retenue (méthode, § 2 ; choix de l'auteur du 14/12/2026). Autre hypothèse : aucun coût, si la cible est de 2 500 € nets, gardes et astreintes comprises, pour les seuls internes ; le brut correspondant, 37 346 € par an, est juste sous leur rémunération moyenne avec gardes et astreintes (37 700 €). Trois limites. Les taux de cotisations sont ceux du barème général des contractuels publics : l'assiette de la cotisation Ircantec propre aux internes n'a pas été vérifiée. L'effectif total vient de la Cour des comptes et le nombre de docteurs juniors de la DREES, qui ne viennent pas du même recensement (étudiants de troisième cycle pour l'une, postes en établissement de santé pour l'autre). Le zéro de l'autre hypothèse compare la cible à une moyenne : il ne dit rien des internes payés sous la cible. |
+| 200 000 places d'accueil des jeunes enfants d'ici 2032 | -2,6 | Chiffrée par l'auteur, bout favorable au candidat retenu (méthode, § 2) | La candidate annonce que « 200 000 places d'accueil supplémentaires seront créées d'ici 2032 » (p. 16), sans coût ni payeur. Même repère que pour les crèches de Jean-Luc Mélenchon et de Nicolas Dupont-Aignan : Institut Montaigne, 2022, pour 500 000 places en cinq ans (investissement de 11 à 24 Md€ ; fonctionnement à la charge du public de 4,31 Md€ par an une fois les places ouvertes), ramené à 200 000 places, toutes ouvertes en 2032. Investissement annuel : 11 / 5 x 0,4 = 0,88 Md€ ; fonctionnement : 4,31 x 0,4 = 1,724 Md€. Nous comptons 2,604 Md€ (calcul de l'auteur), la valeur sourcée la plus favorable à la candidate. Autre hypothèse, avec le haut de l'investissement : 1,92 + 1,724 = 3,644 Md€. Les places ne sont pas dites gratuites. |
+| **Solde sans les mesures juridiquement fragiles** | **-10,1** |  |  |
+
+Lignes annoncées avec un montant et non comptées dans le solde :
+
+| Ligne | Annoncé | Règle appliquée | Pourquoi |
+| --- | --- | --- | --- |
+| Fonds souverain d'au moins 400 Md€, alimenté notamment par l'épargne des Français | 400,0 Md€ | Sans effet sur le solde de 2032 (méthode, § 2) | La candidate annonce un fonds souverain « doté d'au moins 400 milliards d'euros, alimenté notamment par l'épargne des Français grâce à des incitations fiscales », pour « injecter 27 milliards d'euros par an dans notre économie en 15 ans » (p. 5). La dotation d'un fonds est une opération financière, et la part d'argent public n'est pas dite. Aucun effet n'est établi sur le solde de 2032 : rien n'est compté, comme pour le Fonds France de Dominique de Villepin. Les incitations fiscales qui doivent l'alimenter ont leur propre ligne. |
+| Économies sur les niches fiscales | 30,0 Md€ | Non comptée : levier, liste ou mécanisme non décrit par le candidat (méthode, § 2) | La candidate annonce « 30 milliards d'euros d'économies sur les niches fiscales, en supprimant les dispositifs inefficaces et en recentrant les autres sur leur utilité économique et sociale » (p. 19). Rien n'est compté : le document ne nomme aucune niche (méthode, § 2), comme pour les niches de Jean-Luc Mélenchon et d'Éric Zemmour. C'est un montant annuel sans année, lu comme en vigueur en 2032. Autre hypothèse, la plus favorable à la candidate : le montant annoncé. |
+| Fiscalité des très hauts patrimoines et des héritages de plusieurs millions d'euros | 5,0 Md€ | Non comptée : levier, liste ou mécanisme non décrit par le candidat (méthode, § 2) | La candidate annonce « 5 milliards d'euros de recettes supplémentaires grâce à une réforme de la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d'euros, en préservant les actifs industriels et productifs » (p. 19). Rien n'est compté : ni taux, ni seuil, ni assiette ne sont publiés (méthode, § 2), comme pour les successions de Raphaël Glucksmann. C'est un montant annuel sans année, lu comme en vigueur en 2032. Autre hypothèse, la plus favorable à la candidate : le montant annoncé. |
+
+Choix de calcul qui changeraient le résultat :
+
+- Floues créditées au montant du candidat : réduit le déficit de 24,9 Md€, soit 34 % du chemin vers 3 %.
+- Floues et totaux non détaillés crédités : réduit le déficit de 24,9 Md€, soit 34 % du chemin vers 3 %.
+
+Remarques de calcul :
+
+- « 15 mesures pour changer la France » (fichier du 11/12/2026, 20 p.), lu en entier et relevé deux fois, la seconde sans voir la première ; aucun écart de montant. Le document dit ses mesures « non exhaustives » et annonce pour janvier 2027 un programme « intégralement chiffré », avec sa trajectoire budgétaire : la fiche sera relue à sa publication.
+- Le document ne chiffre le coût d'aucune de ses mesures. Trois sont chiffrées par l'auteur sur des repères publics : la rémunération des professeurs, les places d'accueil des jeunes enfants et la rémunération des internes. Ses deux montants (30 Md€ sur les niches fiscales, 5 Md€ sur les très hauts patrimoines et les héritages) n'ont ni liste ni taux : ils ne sont pas comptés.
+- Mesures précises non chiffrées (0) : peines planchers dès la première condamnation (durée non dite, aucun chiffrage de la même mesure trouvé), 4 000 places de plus par an en médecine, service territorial obligatoire des nouveaux médecins, désindexation des pensions supérieures à 2 500 € par mois, contribution sur les gains de l'intelligence artificielle, incitations fiscales du fonds souverain, plan d'urgence pour l'eau outre-mer, réforme de l'État.
+- Mesures sans effet budgétaire chiffrable, citées sans ligne : priorité à la production française dans la commande publique, encadrement national des loyers, certifications nationales de la sixième à la terminale, places des filières de formation, référendum d'initiative citoyenne, plan immigration (regroupement familial après cinq ans de résidence et 2 SMIC bruts de revenus), protection de l'enfance.
+
+#### 7. Transparence : les 7 critères
+
+3 critères sur 7.
+
+| Critère | Oui ou non | Justification |
+| --- | --- | --- |
+| Plan chiffré publié en ligne | Oui | Document de 20 p. publié sur le site de la candidate (11/12/2026) : il porte les deux seuls montants budgétaires retenus ici (30 et 5 Md€). Il ne donne le coût d'aucune mesure et renvoie à un programme « intégralement chiffré » en janvier 2027. |
+| Total en euros | Non | Aucun total : deux financements chiffrés (30 et 5 Md€), dits « non exhaustifs » (p. 19). Même lecture que pour Raphaël Glucksmann et Marine Tondelier. |
+| Total détaillé à plus de moitié | Non | Pas de total |
+| Horizon précisé | Oui | Déficit sous 3 % du PIB « d'ici 2032 » (p. 3 et 19) ; 200 000 places d'accueil « d'ici 2032 » (p. 16). Les 30 et 5 Md€ n'ont pas d'année. |
+| Hypothèse de croissance publiée | Non | Aucune ; la trajectoire budgétaire est annoncée pour janvier 2027 (p. 3). |
+| Sources ou méthode indiquées | Non | Aucune source ni calcul pour les montants ; la contribution sur l'intelligence artificielle est dite « inspirée des travaux du Fonds monétaire international », sans référence (p. 19). |
+| Cible chiffrée de solde ou de déficit | Oui | « Ramener le déficit public sous les 3 % du PIB d'ici 2032 » (p. 3 et 19). |
+
+#### 8. Sources de cette fiche
+
+Sources : [« 15 mesures pour changer la France »](https://www.npolony.fr/projet/mesures/programme-mesures.pdf) (11/12/2026, S508) ; page [« Les 15 mesures »](https://www.npolony.fr/projet/mesures) (S509) ; [Brut/AFP](https://www.brut.media/fr/articles/france/politique/l-essayiste-natacha-polony-candidate-a-la-presidentielle) (S70) ; [LCP](https://lcp.fr/actualites/oui-je-suis-candidate-a-l-election-presidentielle-annonce-natacha-polony-443808) (S351) ; Cour des comptes, « Le troisième cycle des études de médecine » (S510) ; DREES, « Les établissements de santé en 2024 », fiche 05 (S511) ; Service-Public, cotisations salariales d'un agent contractuel de la fonction publique (S512) ; repères communs cités ligne par ligne en sections 5 et 6.
+
 ### Annexe A · Bruno Retailleau
 
 Fiche courte : [Bruno Retailleau (Les Républicains)](#bruno-retailleau-les-républicains).
@@ -3011,60 +3140,6 @@ Remarques de calcul :
 
 Sources : discours de Toulon du 21/11/2026 (transcription de la vidéo, archivée le 23/11/2026), [site de campagne](https://www.ericzemmour.fr/priorites), [budget2027.fr](https://www.budget2027.fr/) (version du 12/12/2026 ; version précédente lue jusqu'au 07/12/2026), [Les preuves](https://sarahknafo.fr/preuves), [Europe 1, 19/05/2026](https://www.europe1.fr/politique/en-direct-immigration-pouvoir-dachat-narcotrafic-ce-quil-faut-retenir-de-linterview-deric-zemmour-dans-la-france-en-face-936419), [LCP, 17/09/2026](https://lcp.fr/actualites/presidentielle-2027-eric-zemmour-officialise-sa-candidature-441871), [i24NEWS](https://www.i24news.tv/fr/actu/france/artc-eric-zemmour-officialise-sa-candidature-a-l-election-presidentielle-2027), [Sud Radio/AFP](https://www.sudradio.fr/societe/eric-zemmour-annonce-sa-candidature-a-la-presidentielle-pour-conserver-une-france-francaise), [Économie Matin](https://www.economiematin.fr/critique-economique-casse-siecle-jaouad-zemmouri-sarah-knafo-fiche-paie-2) (tribune critique).
 
-### Annexe A · Natacha Polony
-
-Fiche courte : [Natacha Polony (Nous sommes la France)](#natacha-polony-nous-sommes-la-france).
-
-#### 1. Programme analysé et documents lus
-
-Statut : candidate déclarée le 14 octobre 2026 sur France Inter (mouvement « Nous sommes la France ») ([Brut/AFP](https://www.brut.media/fr/articles/france/politique/l-essayiste-natacha-polony-candidate-a-la-presidentielle)). Version analysée : déclaration de candidature, connue par [LCP](https://lcp.fr/actualites/oui-je-suis-candidate-a-l-election-presidentielle-annonce-natacha-polony-443808) (14/10/2026, lu le 28/11/2026 ; l'entretien de France Inter n'a pas été écouté) ; programme chiffré : non trouvé au 28/11/2026.
-
-#### 2. Ce que dit le programme
-
-**Philosophie.** Dans ses termes : un « état d'urgence de la production » (LCP, 14/10/2026). Reformulation neutre : réindustrialiser par la commande publique et la conditionnalité des aides, augmenter les salaires.
-
-**Mesures.** Priorité à la production française dans la commande publique ; suppression des aides aux entreprises qui ne sont pas conditionnées à une production en France ; hausse des salaires de 20 à 30 %, annoncée sans modalités (LCP, 14/10/2026).
-
-**Ce qu'elle annonce.** Total, horizon, cible de déficit et hypothèse de croissance : non trouvé.
-
-#### 3. Analyse de l'auteur : faisabilité, risques, angles morts
-
-**Faisabilité.** Une priorité à la production française dans la commande publique se heurte au principe d'égalité de traitement et de non-discrimination entre entreprises de l'UE (directive 2014/24/UE sur les marchés publics, article 18). Une origine de production n'est pas une nationalité d'entreprise : la mesure ne doit pas être lue comme une « préférence nationale ».
-
-**Risques et angles morts.** Financement de la baisse des cotisations ; aucun objectif de déficit.
-
-#### 4. Lignes vérifiées
-
-Aucun montant à confronter.
-
-#### 5. Mesures que le candidat ne chiffre pas
-
-La hausse des salaires de 20 à 30 % est trop floue pour être chiffrée (part des cotisations, champ et calendrier non précisés).
-
-#### 6. Solde 2032 après vérification
-
-**Solde après vérification en 2032 : non calculé ; la candidate figure sur la liste à part, faute de programme chiffré.**
-
-Sans objet : aucun montant publié. Choix de calcul qui changeraient le résultat : sans objet (liste à part).
-
-#### 7. Transparence : les 7 critères
-
-0 critère sur 7.
-
-| Critère | Oui ou non | Justification |
-| --- | --- | --- |
-| Plan chiffré publié en ligne | Non | Aucun programme chiffré publié au 28/11/2026 |
-| Total en euros | Non | Aucun |
-| Total détaillé à plus de moitié | Non | Pas de total |
-| Horizon précisé | Non | Aucun |
-| Hypothèse de croissance publiée | Non | Aucune |
-| Sources ou méthode indiquées | Non | Aucune |
-| Cible chiffrée de solde ou de déficit | Non | Aucune |
-
-#### 8. Sources de cette fiche
-
-Les sources de cette fiche sont citées dans le texte, à la section 1 (Brut/AFP, LCP).
-
 ### Annexe A · Teddy Riner
 
 Fiche courte : [Teddy Riner (sans étiquette)](#teddy-riner-sans-étiquette).
@@ -3250,7 +3325,7 @@ Application. Les 28 et 29 novembre 2026, les sources citées sans avoir été ou
 
 **Cette analyse photographie des programmes inachevés : la plupart des chiffres changeront d'ici mars 2027.**
 
-- **Programmes partiels.** Six programmes de la grille seulement détaillent plus de la moitié de leur total (Attal, par sa brochure du 2 décembre 2026 ; Dupont-Aignan, par le plan de financement du 16 novembre 2026 ; Le Pen, par le dossier du RN du 6 octobre 2026 ; Mélenchon ; Retailleau ; Zemmour, par le plan relayé par Reconquête, refait et relevé le 12 décembre 2026) ; les autres avancent des enveloppes ou des mesures isolées. Les sites de campagne ont été consultés du 14 au 15/11/2026, puis à chaque mise à jour ; Natacha Polony et Teddy Riner n'avaient publié aucun programme chiffré au 28/11/2026.
+- **Programmes partiels.** Six programmes de la grille seulement détaillent plus de la moitié de leur total (Attal, par sa brochure du 2 décembre 2026 ; Dupont-Aignan, par le plan de financement du 16 novembre 2026 ; Le Pen, par le dossier du RN du 6 octobre 2026 ; Mélenchon ; Retailleau ; Zemmour, par le plan relayé par Reconquête, refait et relevé le 12 décembre 2026) ; les autres avancent des enveloppes ou des mesures isolées. Les sites de campagne ont été consultés du 14 au 15/11/2026, puis à chaque mise à jour ; Teddy Riner n'avait publié aucun programme chiffré au 28/11/2026 ; Natacha Polony a publié le 11/12/2026 quinze premières mesures, et annonce son programme chiffré pour janvier 2027.
 - **Sources secondaires.** Quelques chiffres viennent de médias secondaires (Économie Matin, Echos Plus, AZERTAC) ; ils sont signalés comme tels. Les agrégateurs et comparateurs de programmes ne sont plus cités comme sources depuis le 29 novembre 2026 (règle du 27/11/2026).
 - **Aucune évaluation indépendante d'ensemble.** Aucun chiffrage complet (Institut Montaigne, iFRAP, OFCE, IPP, Fipeco) ni microsimulation par décile n'existe au 15/11/2026. Le fact-check est celui de l'auteur : il compare chaque chiffre à une donnée officielle ou au chiffrage d'une mesure comparable par un tiers, souvent de 2022 ou 2024 (année toujours affichée), sans effets de comportement ni bouclage macroéconomique. Il repère les écarts importants ; il n'établit pas un solde exact.
 - **Horizons hétérogènes.** Les candidats chiffrent pour 2027 (Mélenchon), en fin de mandat, « sur le quinquennat » ou sans horizon. La grille ramène tout au niveau de 2032 (montant annuel sans année supposé en vigueur, enveloppe pluriannuelle divisée par sa durée, recette ponctuelle comptée zéro) : c'est une convention, la même pour tous (règle de calcul 1 de l'annexe B).
@@ -3410,6 +3485,7 @@ Le gain d'un ménage ne dit rien de qui paiera ensuite. Ramené à un ménage (3
 | Jean-Luc Mélenchon | -218,4 Md€ | -6 839 € | -6 369 € |
 | Marine Le Pen | -88,7 Md€ | -2 777 € | -2 366 € |
 | Édouard Philippe | -25,9 Md€ | -811 € | identique |
+| Natacha Polony | -10,1 Md€ | -317 € | identique |
 | Bruno Retailleau | +41,3 Md€ | +1 295 € | +1 407 € |
 | Marine Tondelier | -38,9 Md€ | -1 219 € | -593 € |
 | Dominique de Villepin | -12,6 Md€ | -393 € | identique |
@@ -3552,7 +3628,8 @@ Chaque site de campagne ou de parti a été consulté directement les 14 et 15/1
 | Cazeneuve | [« Tenir la promesse de la France », lettre aux Françaises et aux Français](https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf) du 15/07/2026 (86 p.), lue en entier, et [synthèse des mesures](https://assets.nationbuilder.com/laconvention/pages/2513/attachments/original/1784135398/Synthese_mesuresVfinale.pdf), le 15/11/2026 | Mesures sans chiffrage global ni trajectoire de déficit ; aucun montant budgétaire |
 | Ruffin | [Plan de redressement](https://nouspresident.fr/plan-de-redressement/) du 21 octobre 2026 (PDF de 60 pages, lu en entier) et [programme du site de campagne](https://nouspresident.fr/notre-programme/), consultés le 15/11/2026 | 48 à 62 Md€ d'économies et de recettes en 2027, une source par ligne en annexe ; cible de déficit : aucune |
 | Roussel | Aucun programme 2027 publié ([site de campagne](https://www.fabienroussel2027.fr/), vérifié le 28/11/2026) ; [Plan Jeunesse 2027-2032](https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf) (octobre 2026), lu le 28/11/2026 ; livre-programme de 2022, lu en entier le 15/11/2026, plus compté depuis le 28/11/2026 | Liste à part en attendant un programme 2027 |
-| Polony, Riner | Polony : déclaration de candidature, connue par [LCP](https://lcp.fr/actualites/oui-je-suis-candidate-a-l-election-presidentielle-annonce-natacha-polony-443808) (14/10/2026) ; Riner : aucun document | Aucun programme chiffré publié au 15/11/2026 |
+| Polony | [« 15 mesures pour changer la France »](https://www.npolony.fr/projet/mesures/programme-mesures.pdf) du 11/12/2026 (20 p.), lu en entier le 12/12/2026 ; avant lui, déclaration de candidature, connue par [LCP](https://lcp.fr/actualites/oui-je-suis-candidate-a-l-election-presidentielle-annonce-natacha-polony-443808) (14/10/2026) | 30 Md€ d'économies sur les niches fiscales et 5 Md€ de recettes sur les très hauts patrimoines et les héritages ; déficit sous 3 % du PIB d'ici 2032 ; aucun coût de mesure ; programme « intégralement chiffré » annoncé pour janvier 2027 |
+| Riner | Aucun document | Aucun programme chiffré publié au 15/11/2026 |
 | Knafo (non candidate) | budget2027.fr ; livre « Le Casse du siècle », non lu directement (chiffres connus par une tribune d'Économie Matin, S103) | 140 Md€ d'économies en 24 mesures ; 103,5 Md€ de baisses d'impôts chiffrées dans le livre |
 
 ### Autres candidatures
@@ -3576,6 +3653,7 @@ Ces candidatures ont été relevées au 14/11/2026 ; Xavier Bertrand, Nathalie A
 | 10 au 13 décembre 2026 | Vote des adhérents Écologistes | Maintien ou retrait de Marine Tondelier |
 | Sans date | Éventuelle primaire de la droite et du centre (pas d'accord au 30 novembre 2026) | Nombre de candidats du bloc central et de la droite |
 | Au plus tard début avril 2027 (communiqué de la Cour du 8 juillet 2026 ; calendrier susceptible d'évoluer) | Décision de la Cour de cassation sur le pourvoi de Marine Le Pen | Maintien ou non de sa candidature avant le premier tour |
+| Janvier 2027 (annoncé par la candidate le 11 décembre 2026) | Programme « intégralement chiffré » de Natacha Polony, avec sa trajectoire budgétaire | Ses « 15 mesures » ne donnent le coût d'aucune mesure ; sa fiche sera relue à la publication |
 | Début 2027 | Chiffrage complet de L'Avenir en commun | Première ventilation pluriannuelle de La France insoumise |
 | Premier trimestre 2027 | Chiffrage des programmes par l'Institut Montaigne | Première évaluation tierce homogène |
 | 7 février 2027 | Date limite du décret de convocation | Calendrier officiel |
@@ -3589,6 +3667,7 @@ Le rapport a été publié puis révisé les 14, 15 et 16 novembre 2026, mis à 
 
 | Date | Ce qui a changé |
 | --- | --- |
+| 14/12/2026, suite | **Suite de la mise à jour du 14 décembre.** Natacha Polony quitte la liste à part et entre dans la grille, avec ses « 15 mesures pour changer la France » du 11 décembre. Trois mesures sont chiffrées par l'auteur (professeurs, places d'accueil des jeunes enfants, internes) ; ses deux financements, sans liste ni taux, ne sont pas comptés. Solde vérifié : -10,1 Md€ ; trop peu de chiffres vérifiables. |
 | 14/12/2026 | **Mise à jour du 14 décembre.** Le plan de Sarah Knafo repris par Éric Zemmour, refait sur budget2027.fr, est analysé dans sa nouvelle version : 20 mesures pour 2032, 312 Md€ d'économies et 32 Md€ de dépenses nouvelles. Les mesures sans levier ne sont pas créditées, les dépenses nouvelles sont comptées en entier. Son solde vérifié passe de -17,2 à -62,4 Md€ ; ses chiffres deviennent « plutôt fiables ». La voiture électrique à 10 000 € de Gabriel Attal s'ajoute à ses mesures non chiffrées. |
 | 12/12/2026 | **Mise à jour du 12 décembre.** Deux plans de Jean-Luc Mélenchon publiés dans la semaine sont comptés : « Restauration de la nature » (1,5 Md€ par an pour l'État) et « Outre-mer » (2 Md€ par an). Son solde vérifié passe de -214,9 à -218,4 Md€, sans changement de résultat. La fiche de David Lisnard précise sa désindexation des pensions, toujours non chiffrée. |
 | 11/12/2026 | **Corrections du 11 décembre.** La page « Signaler une erreur » annonce un droit de réponse pour les équipes de campagne : leur réponse est publiée telle quelle sur la fiche de leur candidat, datée, suivie s'il y a lieu de la nôtre. Aucun montant, aucun résultat de la grille ne change. |
@@ -3665,6 +3744,7 @@ Les changements de résultat de la grille que les corrections ci-dessous décriv
 
 | Date | Candidat | Axe | Avant | Après | Correction |
 | --- | --- | --- | --- | --- | --- |
+| 14 décembre 2026 | Natacha Polony | « Et le déficit ? » | Liste à part : signe du solde non établi | Creuse le déficit de 10,1 Md€ | « Natacha Polony entre dans la grille (14 décembre 2026) » (annonces et programmes des candidats) |
 | 14 décembre 2026 | Éric Zemmour | « Et le déficit ? » | Creuse le déficit de 17,2 Md€ | Creuse le déficit de 62,4 Md€ | « Éric Zemmour : le plan refait de Sarah Knafo est analysé (14 décembre 2026) » (annonces et programmes des candidats) |
 | 14 décembre 2026 | Éric Zemmour | « Chiffres fiables ? » | C, enjolivés | B, plutôt fiables | « Éric Zemmour : le plan refait de Sarah Knafo est analysé (14 décembre 2026) » (annonces et programmes des candidats) |
 | 6 décembre 2026 | Jean-Luc Mélenchon | « Chiffres fiables ? » | D, très enjolivés | C, enjolivés | « Jean-Luc Mélenchon : location abordable au vu de l'étude de T&E (6 décembre 2026) » (méthode, choix de calcul et présentation) |
@@ -4161,6 +4241,12 @@ Les soldes de David Lisnard (-210,0 puis -210,1) et de Jean-Luc Mélenchon (-169
 *En bref : Gabriel Attal : la voiture électrique à 10 000 € est ajoutée à ses mesures non chiffrées ; aucun montant ne change.*
 
 **Gabriel Attal : deux pages nouvelles de son site (14 décembre 2026).** La « voiture électrique française à 10 000 euros » s'ajoute à ses mesures non chiffrées : les conditions « industrielles, budgétaires et fiscales » qu'il dit avoir identifiées ne sont pas publiées. Le repas Crous à 1 euro de nouveau réservé aux étudiants boursiers et précaires est une proposition de la convention de jeunes de son « Pacte pour la jeunesse » ; la page dit qu'elle ne figure pas parmi ses mesures : elle n'est pas analysée. Aucun montant ne change.
+
+<!--c:C-2026-12-14-03-->
+
+*En bref : Natacha Polony quitte la liste à part et entre dans la grille : ses « 15 mesures » creusent le déficit de 10,1 Md€, sur trois mesures chiffrables seulement.*
+
+**Natacha Polony entre dans la grille (14 décembre 2026).** Natacha Polony a publié le 11 décembre 2026 « 15 mesures pour changer la France » (S508), document lu en entier et relevé deux fois, la seconde sans voir la première. Il ne donne le coût d'aucune mesure, mais trois se chiffrent sur des repères publics : la rémunération des professeurs augmentée de 20 % au moins (6,67 Md€, même repère que pour Édouard Philippe et David Lisnard), 200 000 places d'accueil des jeunes enfants (2,604 Md€, même méthode que pour Nicolas Dupont-Aignan) et les internes payés de 2 500 à 3 000 € nets par mois (0,847 Md€, calcul de l'auteur fait deux fois, séparément). Avec trois mesures chiffrables, la candidate quitte la liste à part. Ses deux financements chiffrés, 30 Md€ sur les niches fiscales et 5 Md€ sur les très hauts patrimoines et les héritages, n'ont ni liste ni taux : ils ne sont pas comptés. Les peines planchers dès la première condamnation et les 4 000 places de plus par an en médecine ne sont pas chiffrées (choix de l'auteur du 14/12/2026). Solde vérifié : -10,1 Md€ ; en créditant les deux financements, le programme réduirait le déficit de 24,9 Md€. « Chiffres fiables ? » : trop peu de chiffres vérifiables. La fiche remplit 3 critères de transparence sur 7. Ce solde ne porte que sur trois mesures : la candidate annonce pour janvier 2027 un programme « intégralement chiffré ».
 
 #### 12 décembre 2026
 
@@ -5179,6 +5265,11 @@ Les pages ont été consultées entre le 13 et le 15 novembre 2026, du 23 au 24 
 | S505 | [Plan thématique « Outre-mer » : plan pluriannuel d'investissement et de services publics, « 2 milliards par an, soit 10 milliards sur tout le quinquennat » (p. 6)](https://melenchon2027.fr/wp-content/uploads/2026/12/PLAN-OUTRE-MER_ST_web.pdf) | La France insoumise, site de campagne de Jean-Luc Mélenchon ; lu le 12/12/2026 | 2026-12-11 |
 | S506 | [« L'Heure de vérité » : compte rendu de l'émission de France 2 du 10/12/2026 (désindexation partielle et provisoire des pensions au-dessus de 2 200 €)](https://www.unenouvelleenergie.fr/lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin/) | Nouvelle Énergie, site de David Lisnard ; lu le 12/12/2026 | 2026-12-11 |
 | S507 | [280 milliards de dépenses en moins : le plan de Sarah Knafo (20 mesures pour l'année 2032, page refaite)](https://www.budget2027.fr/) | Sarah Knafo, relayé par Reconquête | consulté le 12/12/2026 |
+| S508 | [« 15 mesures pour changer la France. Les premiers engagements de Natacha Polony pour l'élection présidentielle de 2027 » (décembre 2026, 20 p.)](https://www.npolony.fr/projet/mesures/programme-mesures.pdf) | Natacha Polony, site de campagne ; lu le 12/12/2026 | 2026-12-11 |
+| S509 | [Page « Les 15 mesures » (présentation des quinze mesures, sans montant de plus que le document)](https://www.npolony.fr/projet/mesures) | Natacha Polony, site de campagne | consulté le 12/12/2026 |
+| S510 | [« Le troisième cycle des études de médecine », communication à la commission des affaires sociales du Sénat (juillet 2026, publiée le 14 octobre 2026) : 39 100 internes et docteurs juniors en 2024 (tableau n° 12, p. 82) ; rémunération moyenne de 2024, environ 29 100 € bruts par an hors gardes et astreintes et 37 700 € avec pour un interne, 33 600 € et 41 700 € pour un docteur junior (p. 83) ; cotisations patronales de 44 % (annexe n° 8)](https://www.vie-publique.fr/files/rapport/pdf/305088.pdf) | Cour des comptes ; lu le 14/12/2026 | 2026-10-14 |
+| S511 | [« Les établissements de santé en 2024 », édition 2026, fiche 05, « Les postes de personnel médical ou pharmaceutique » : 5 798 postes de docteurs juniors au 31 décembre 2024 (tableau 1, SAE 2024)](https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-07/ES%202026%20-%20Fiche%2005%20-%20Les%20postes%20de%20personnel%20m%C3%A9dical%20ou%20pharmaceutique.pdf) | DREES ; lu le 14/12/2026 | 2026-07 |
+| S512 | [« Cotisations salariales d'un agent contractuel de la fonction publique », fiche vérifiée le 1er janvier 2026 : assurance vieillesse 6,90 % dans la limite de 4 005 € par mois et 0,40 % sur le tout, Ircantec tranche A 2,84 %, CSG 9,2 % et CRDS 0,5 % sur 98,25 % de la rémunération](https://www.service-public.gouv.fr/particuliers/vosdroits/F469) | Service-Public (Direction de l'information légale et administrative) ; lu le 14/12/2026 | 2026-01-01 |
 
 ### Documents cités sans identifiant
 

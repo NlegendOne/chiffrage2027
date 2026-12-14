@@ -473,7 +473,7 @@ def messages_cles(jeu, G):
     verifie(ct["retailleau"]["credite_au_seul_chiffre_md"] > 0 and ct["retailleau"]["solde_strict_md"] < 0, "son solde strict « tombe » sous zéro")
     # message 4
     ft = "floues et totaux non détaillés crédités"
-    attendu4 = {"philippe": "A", "retailleau": "A", "zemmour": "A", "le-pen": "B"}
+    attendu4 = {"philippe": "A", "retailleau": "A", "zemmour": "A", "le-pen": "B", "polony": "C"}
     vu4 = {cid: [v["lettre"] for v in ct[cid]["variantes_qui_changent_la_lettre"] if v["variante"] == ft and v["lettre"] != ct[cid]["lettre"]] for cid in ct}
     verifie({cid: l[0] for cid, l in vu4.items() if l} == attendu4, "lettres en créditant les totaux et les lignes floues : " + str({k: v for k, v in vu4.items() if v}))
     verifie(ct["attal"]["lettre"] == "D" and [v["lettre"] for v in var("attal", "Les trois étages")] == ["B"], "Gabriel Attal resterait en D, ou passerait en B")
