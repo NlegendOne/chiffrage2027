@@ -358,6 +358,68 @@ def construire(nom, entree, sortie):
              'p.textContent = r.map(c => c.nom).join(", ") + " : " + STATUT.retire.toLowerCase() + " ; absent du simulateur, sa fiche reste dans le rapport."; el.after(p); })();')):
             assert out.count(x) == 1, (x[:70], out.count(x))
             out = out.replace(x, y)
+    if nom == "et-pour-moi":
+        # Lot 2 du simulateur (choix de l'auteur du 14/12/2026, sur maquette) : l'effet du programme sur le déficit se lit en texte sous le gain,
+        # sans barre, et dans les deux sens (un programme qui réduit le déficit a son montant) ; le profil de transmission quitte les profils types ;
+        # David Lisnard a sa carte dans le bloc « Transmission », comme tout candidat dont la mesure y est chiffrée. Aucun calcul du moteur ne change.
+        GARDE = {"creuse": "Ce n\\'est pas la part de votre foyer : ce chiffre ne dit pas qui paiera ce déficit (impôts, économies ou dette), et il ne se retranche pas de votre gain.",
+                 "reduit": "Ce n\\'est pas un gain pour votre foyer : ce chiffre ne dit pas à qui profitera cette réduction, et il ne s\\'ajoute pas à votre gain.",
+                 "entre": "Ce n\\'est ni la part ni le gain de votre foyer : ce chiffre ne se combine pas avec votre gain."}
+        EFFET = ("function effetDeficit(c){ const sv = solde(c); if (!sv) return null; const n = D.meta.nombre_menages.valeur, mn = Math.min(sv[0], sv[1]) * 1e9 / n, mx = Math.max(sv[0], sv[1]) * 1e9 / n; "
+                 "if (mx <= 0) return {sens: \"creuse\", a: -mx, b: -mn}; if (mn >= 0) return {sens: \"reduit\", a: mn, b: mx}; return {sens: \"entre\", a: -mn, b: mx}; }\n")
+        FIN = {"avant": "Ces gains sont-ils financés ? Voir l\\'effet de chaque programme sur le déficit, sous la liste.",
+               "titre": "Ces gains sont-ils financés ?",
+               "sous": "Effet de chaque programme sur le déficit public en 2032, après vérification, en euros par ménage et par an, moyenne nationale.",
+               "chapeau": "Ce n\\'est pas la facture de votre foyer. C\\'est ce que le programme ajoute au déficit public, ou lui retire, divisé par le nombre de ménages. Personne ne sait aujourd\\'hui qui le paiera : ne le retranchez pas de votre gain."}
+        POURQUOI = ("Quand un programme baisse des impôts ou augmente des prestations sans les financer entièrement, l\\'argent que reçoivent les ménages est une partie de ce qu\\'il ajoute au déficit. "
+                    "Ramenés à un ménage, les deux chiffres sont alors du même ordre. Mais ils ne mesurent pas la même chose : votre gain est calculé pour votre foyer, sur les barèmes de 2026 ; "
+                    "l\\'effet sur le déficit est une moyenne nationale, en 2032. Un déficit se paiera plus tard, par des impôts, des économies ou de la dette, et personne ne sait aujourd\\'hui qui le paiera. "
+                    "C\\'est pourquoi on ne retranche pas l\\'un de l\\'autre.")
+        # Choix de l'auteur du 15/12/2026 : dans la ligne d'un programme, un rappel sans chiffre ; les montants dans un bloc à part, sous la liste, sans barre.
+        COURT = (EFFET + "function facCourt(c){\n  const f = effetDeficit(c);\n  if (!f) return \"Déficit public : signe du solde non établi (liste à part)\";\n"
+                 "  if (f.sens === \"creuse\") return \"Déficit public : en hausse\";\n"
+                 "  if (f.sens === \"reduit\") return \"Déficit public : en baisse\";\n"
+                 "  return \"Déficit public : en hausse ou en baisse, selon les mesures comptées\";\n}\n"
+                 "function finTxt(c){\n  const f = effetDeficit(c);\n  if (!f) return \"Signe du solde non établi (liste à part)\";\n"
+                 "  if (f.sens === \"creuse\") return \"Déficit supplémentaire : \" + plage(f.a, f.b) + \" €\";\n"
+                 "  if (f.sens === \"reduit\") return \"Déficit réduit : \" + plage(f.a, f.b) + \" €\";\n"
+                 "  return \"Entre un déficit supplémentaire et un déficit réduit : \" + plage(f.a, f.a) + \" € en plus à \" + plage(f.b, f.b) + \" € en moins\";\n}\n"
+                 "function blocFin(ids){ return '<section class=\"card fin\"><h3>" + FIN["titre"] + "</h3><p class=\"small muted\">" + FIN["sous"] + "</p><p class=\"small\">" + FIN["chapeau"] + "</p><ul class=\"fin-liste\">' + "
+                 "ids.map(id => '<li data-fid=\"' + id + '\"><strong>' + esc(CM[id].nom) + '</strong> <span>' + esc(finTxt(CM[id])) + '</span></li>').join(\"\") + "
+                 "'</ul><p class=\"small\"><strong>Pourquoi les deux chiffres se ressemblent souvent ?</strong> " + POURQUOI + "</p></section>'; }\n")
+        DETAIL = ("function facture(c){\n  const f = effetDeficit(c), n = D.meta.nombre_menages.valeur;\n"
+                  "  const head = '<strong>Déficit supplémentaire du programme, en moyenne par ménage.</strong> ';\n"
+                  "  if (!f) return '<div class=\"facture\">' + head + 'Signe du solde non établi (liste à part) : déficit par ménage non calculable.</div>';\n"
+                  "  const lien = ' <a href=\"' + esc(CFG.url_budget) + '#g-' + c.id + '\">Voir la grille</a>';\n"
+                  "  const calc = ' (solde des mesures en 2032 après vérification, avec et sans les mesures juridiquement fragiles, ÷ ' + fmt(n / 1e6, 1) + ' millions de ménages ' + srcBtnA(D.meta.nombre_menages.sources, \"Source\", \"Source du nombre de ménages\") + ' ; calcul de l\\'auteur). ';\n"
+                  "  const fin = ' € par ménage et par an, en moyenne nationale';\n"
+                  "  if (f.sens === \"creuse\") return '<div class=\"facture\">' + head + 'Déficit supplémentaire du programme en 2032 : ' + plage(f.a, f.b) + fin + calc + '" + GARDE["creuse"] + "' + lien + '</div>';\n"
+                  "  if (f.sens === \"reduit\") return '<div class=\"facture\">' + head + 'Déficit réduit par le programme en 2032 : ' + plage(f.a, f.b) + fin + calc + '" + GARDE["reduit"] + "' + lien + '</div>';\n"
+                  "  return '<div class=\"facture\">' + head + 'Effet du programme sur le déficit en 2032 : entre ' + plage(f.a, f.a) + ' € en plus et ' + plage(f.b, f.b) + ' € en moins, par ménage et par an, en moyenne nationale' + calc + '" + GARDE["entre"] + "' + lien + '</div>';\n}\n")
+        for motif, neuf in ((r"function facCourt\(c\)\{\n.*?\n\}\n", COURT), (r"function facture\(c\)\{\n.*?\n\}\n", DETAIL)):
+            assert len(re.findall(motif, out, flags=re.S)) == 1, motif
+            out = re.sub(motif, lambda m, neuf=neuf: neuf, out, count=1, flags=re.S)
+        for x, y in (
+            ("track(mn, mx, dom) + ftrack(c, dom) + '<span class=\"cr-fac\">'", "track(mn, mx, dom) + '<span class=\"cr-fac\">'"),
+            ("track(e.min, e.max, dom) + (syn === \"C6\" ? '' : ftrack(c, dom)) + '<span class=\"cr-fac\">'", "track(e.min, e.max, dom) + '<span class=\"cr-fac\">'"),
+            ("Sous la barre du gain, une barre noire sur sa propre échelle, qui ne se lit pas sur l\\'axe du gain (la plus longue correspond au plus fort déficit) : le déficit non financé du programme ramené à un ménage : solde",
+             "Sous chaque gain, un rappel sans chiffre : le programme fait monter ou baisser le déficit public. Les montants sont sous la liste, dans « Ces gains sont-ils financés ? » : solde"),
+            ("  h += axisTxt(dom) + '<div class=\"chart\" id=\"synChart\">' + rows.map(r => synRow(r[0], r[1], dom)).join(\"\") + '</div>';",
+             "  h += '<p class=\"small\">" + FIN["avant"] + "</p>';\n  h += axisTxt(dom) + '<div class=\"chart\" id=\"synChart\">' + rows.map(r => synRow(r[0], r[1], dom)).join(\"\") + '</div>';\n  if (rows.length) h += blocFin(rows.map(r => r[0]));"),
+            ("let h = rows.length ? axisTxt(dom) + '<div class=\"chart\">'", "let h = rows.length ? '<p class=\"small\">" + FIN["avant"] + "</p>' + axisTxt(dom) + '<div class=\"chart\">'"),
+            ("  if (none.length) h += '<div class=\"card none\">", "  if (rows.length) h += blocFin(rows.map(r => r.id));\n  if (none.length) h += '<div class=\"card none\">"),
+            ("Son déficit supplémentaire : le déficit qu'il ajoute en 2032 après vérification, divisé entre tous les ménages.", "Son effet sur le déficit : ce qu'il ajoute au déficit, ou lui retire, en 2032 après vérification, divisé entre tous les ménages."),
+            ("$(\"cases\").innerHTML = D.cas_types.map(", "$(\"cases\").innerHTML = D.cas_types.filter(c => c.id !== \"C6\").map("),
+            ("$(\"synTabs\").innerHTML = D.cas_types.map(", "$(\"synTabs\").innerHTML = D.cas_types.filter(c => c.id !== \"C6\").map("),
+            ('<div class="chips" id="synTabs" role="group" aria-label="Choisissez un profil type"></div>',
+             '<div class="chips" id="synTabs" role="group" aria-label="Choisissez un profil type"></div>\n    <p class="small muted">Transmission d\'un patrimoine : somme versée une fois, au décès, calculée à part. <a href="#transmission">Ouvrir le calcul de transmission</a></p>'),
+            ("et effet des mesures publiées.</p>", "et effet des mesures publiées. <strong>Montant versé une fois, pas chaque année.</strong></p>"),
+            ('const rows = [["zemmour", "Suppression des droits de succession", T.zemmour, T.zemmour, "P", TSRC.zemmour],',
+             'const rows = [["zemmour", "Suppression des droits de succession", T.zemmour, T.zemmour, "P", TSRC.zemmour],\n    ["lisnard", "Suppression des droits de succession en ligne directe", T.zemmour, T.zemmour, "P", TSRC.lisnard],'),
+            ("David Lisnard supprime lui aussi les droits de succession en ligne directe : même montant que pour Éric Zemmour. Autres candidats", "Autres candidats")):
+            assert out.count(x) == 1, (x[:70], out.count(x))
+            out = out.replace(x, y)
+        assert "ftrack(c, dom) +" not in out
     # Fenêtre de présentation du 07/12/2026, choix A1 (arbitré le 28/11/2026) : l'axe s'écrit « Ça tient ? » partout, comme « Chiffres fiables ? ».
     # Hors blocs de données : les textes du jeu suivent les tables et les gabarits du rapport.
     def _interro(s):

@@ -56,9 +56,11 @@ def etats(pg, nom, visiter):
         visiter("tout déplié, toutes les cartes, comparaison")
     else:
         for cas in ("C1", "C2", "C3", "C4", "C5", "C6"):
+            if not pg.locator(f"#synTabs [data-syn='{cas}']").count(): continue  # le profil de transmission n'est plus un profil type (14/12/2026)
             pg.click(f"#synTabs [data-syn='{cas}']"); pg.evaluate(DEPLIER); visiter("profil " + cas)
         pg.click("#entree [data-mode='situation']")
         for cas in ("C1", "C2", "C3", "C4", "C5", "C6"):
+            if not pg.locator(f"#cases [data-cas='{cas}']").count(): continue
             pg.evaluate(DEPLIER); pg.click(f"#cases [data-cas='{cas}']")
             pg.evaluate("() => document.querySelectorAll('[data-row][aria-expanded=false]').forEach(b => b.click())")
             pg.evaluate("() => document.querySelectorAll('[data-casc][aria-expanded=false]').forEach(b => b.click())")

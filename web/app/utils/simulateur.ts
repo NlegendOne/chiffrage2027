@@ -34,8 +34,11 @@ export function montant(mn: number, mx: number): string[] {
 }
 
 // Les deux moitiés de la phrase de la facture d'un programme, dans la page d'origine : ce qu'elle mesure, et son unité.
-export const FACTURE_QUOI = 'déficit supplémentaire'
-export const FACTURE_UNITE = ' par ménage et par an en 2032, en moyenne'
+export const GARDE = {
+  creuse: 'Ce n\'est pas la part de votre foyer : ce chiffre ne dit pas qui paiera ce déficit (impôts, économies ou dette), et il ne se retranche pas de votre gain.',
+  reduit: 'Ce n\'est pas un gain pour votre foyer : ce chiffre ne dit pas à qui profitera cette réduction, et il ne s\'ajoute pas à votre gain.',
+  entre: 'Ce n\'est ni la part ni le gain de votre foyer : ce chiffre ne se combine pas avec votre gain.'
+}
 
 export function creerSimulateur(D: any, SIM: any, Moteur: any) {
   const MES: Record<string, Record<string, [string, Niveau, string[]]>> = SIM.mesures
@@ -119,48 +122,45 @@ export function creerSimulateur(D: any, SIM: any, Moteur: any) {
     return g && g.liste_a_part === false ? [g.ca_tient.solde_avec_fragiles_md, g.ca_tient.solde_2032_md] : null
   }
 
-  // Facture du programme : déficit non financé en 2032, ramené à un ménage.
-  function factureValeurs(c: any): [number, number] | null {
+  // Effet du programme sur le déficit en 2032, ramené à un ménage : lu dans les deux sens (choix de l'auteur du 14/12/2026).
+  // creuse : [bas, haut] du déficit en plus ; reduit : [bas, haut] du déficit en moins ; entre : [déficit en plus, déficit en moins].
+  function effetDeficit(c: any): { sens: 'creuse' | 'reduit' | 'entre', a: number, b: number } | null {
     const sv = solde(c)
     if (!sv) return null
-    const mn = Math.min(sv[0], sv[1])
-    const mx = Math.max(sv[0], sv[1])
-    if (mn >= 0) return null
-    return [Math.max(0, -mx) * 1e9 / menages, -mn * 1e9 / menages]
+    const mn = Math.min(sv[0], sv[1]) * 1e9 / menages
+    const mx = Math.max(sv[0], sv[1]) * 1e9 / menages
+    if (mx <= 0) return { sens: 'creuse', a: -mx, b: -mn }
+    if (mn >= 0) return { sens: 'reduit', a: mn, b: mx }
+    return { sens: 'entre', a: -mn, b: mx }
   }
 
+  // Dans la ligne d'un programme : un rappel sans chiffre. Les montants sont dans le bloc « Ces gains sont-ils financés ? ».
   function factureCourte(c: any): { avant: string, montant?: string, apres?: string } {
-    const sv = solde(c)
-    if (!sv) return { avant: 'Déficit supplémentaire : signe du solde non établi (liste à part)' }
-    const f = factureValeurs(c)
-    if (!f) return { avant: 'Déficit supplémentaire : aucun, le programme réduit le déficit en 2032, après vérification' }
-    return { avant: 'Déficit supplémentaire de ', montant: plage(f[0], f[1]) + ' €', apres: FACTURE_UNITE }
+    const f = effetDeficit(c)
+    if (!f) return { avant: 'Déficit public : signe du solde non établi (liste à part)' }
+    if (f.sens === 'creuse') return { avant: 'Déficit public : en hausse' }
+    if (f.sens === 'reduit') return { avant: 'Déficit public : en baisse' }
+    return { avant: 'Déficit public : en hausse ou en baisse, selon les mesures comptées' }
   }
 
-  // La facture a sa propre échelle, commune à tous les programmes : la plus longue barre est la plus forte facture.
-  // Elle ne se lit pas sur l'axe du gain.
-  const FMAX = Math.max(1, ...D.candidats.map((c: any) => factureValeurs(c)?.[1] ?? 0))
-  function pisteFacture(c: any): Barre[] {
-    const f = factureValeurs(c)
-    if (!f) return []
-    const W = (v: number) => Math.min(100, v / FMAX * 100)
-    const barres: Barre[] = [{ gauche: 0, largeur: W(f[0]), genre: 'fac', clair: false }]
-    if (W(f[1]) - W(f[0]) > 0.05) barres.push({ gauche: W(f[0]), largeur: W(f[1]) - W(f[0]), genre: 'fac', clair: true })
-    return barres
+  // Ligne du bloc « Ces gains sont-ils financés ? » : le montant par ménage, l'unité étant dite une fois dans le sous-titre du bloc.
+  function financement(c: any): string {
+    const f = effetDeficit(c)
+    if (!f) return 'Signe du solde non établi (liste à part)'
+    if (f.sens === 'creuse') return 'Déficit supplémentaire : ' + plage(f.a, f.b) + ' €'
+    if (f.sens === 'reduit') return 'Déficit réduit : ' + plage(f.a, f.b) + ' €'
+    return 'Entre un déficit supplémentaire et un déficit réduit : ' + plage(f.a, f.a) + ' € en plus à ' + plage(f.b, f.b) + ' € en moins'
   }
 
-  // Détail de la facture : le calcul va en infobulle, la mise en garde reste à l'écran.
+  // Détail : le calcul va en infobulle, la mise en garde reste à l'écran.
   function facture(c: any): { texte: string, calcul?: string, garde?: string, lien: boolean } {
-    const sv = solde(c)
-    if (!sv) return { texte: 'Signe du solde non établi (liste à part) : déficit par ménage non calculable.', lien: false }
-    const f = factureValeurs(c)
-    if (!f) return { texte: 'En 2032, après vérification (calcul de l\'auteur), le programme réduit le déficit : pas de déficit supplémentaire par ménage.', lien: true }
-    return {
-      texte: 'Déficit supplémentaire du programme en 2032 : ' + plage(f[0], f[1]) + ' € par ménage et par an, en moyenne nationale',
-      calcul: 'solde des mesures en 2032 après vérification, avec et sans les mesures juridiquement fragiles, ÷ ' + fmt(menages / 1e6, 1) + ' millions de ménages ; calcul de l\'auteur',
-      garde: 'Ce n\'est pas la part de votre foyer : ce chiffre ne dit pas qui paiera ce déficit (impôts, économies ou dette), et il ne se retranche pas de votre gain.',
-      lien: true
-    }
+    const f = effetDeficit(c)
+    if (!f) return { texte: 'Signe du solde non établi (liste à part) : déficit par ménage non calculable.', lien: false }
+    const calcul = 'solde des mesures en 2032 après vérification, avec et sans les mesures juridiquement fragiles, ÷ ' + fmt(menages / 1e6, 1) + ' millions de ménages ; calcul de l\'auteur'
+    const fin = ' € par ménage et par an, en moyenne nationale'
+    if (f.sens === 'creuse') return { texte: 'Déficit supplémentaire du programme en 2032 : ' + plage(f.a, f.b) + fin, calcul, garde: GARDE.creuse, lien: true }
+    if (f.sens === 'reduit') return { texte: 'Déficit réduit par le programme en 2032 : ' + plage(f.a, f.b) + fin, calcul, garde: GARDE.reduit, lien: true }
+    return { texte: 'Effet du programme sur le déficit en 2032 : entre ' + plage(f.a, f.a) + ' € en plus et ' + plage(f.b, f.b) + ' € en moins, par ménage et par an, en moyenne nationale', calcul, garde: GARDE.entre, lien: true }
   }
 
   function version(c: any): { texte: string, mention?: string } {
@@ -199,11 +199,11 @@ export function creerSimulateur(D: any, SIM: any, Moteur: any) {
         id, nom: c.nom, min: tot.min as number, max: tot.max as number, niveau: niveau as unknown as Niveau, ver, mesures, pastilles,
         joint: Math.abs(sMin - tot.min) > 10 || Math.abs(sMax - tot.max) > 10,
         signe: tot.max < -5 ? 'neg' : tot.min > 5 ? 'pos' : '', mention: c.mention_programme || undefined,
-        factureCourte: factureCourte(c), facture: facture(c)
+        factureCourte: factureCourte(c), facture: facture(c), financement: financement(c)
       })
     }
     const dom = domaineDe(lignes.reduce((a: number[], r) => a.concat([r.min, r.max]), []))
-    lignes.forEach((r) => { r.piste = piste(r.min, r.max, dom); r.pisteFacture = pisteFacture(CM[r.id]) })
+    lignes.forEach((r) => { r.piste = piste(r.min, r.max, dom) })
     const b = R.base
     return {
       nonCalcule: false as const, lignes, sans, dom, tri: st.tri,
@@ -251,7 +251,7 @@ export function creerSimulateur(D: any, SIM: any, Moteur: any) {
       const c = CM[id]
       return {
         id, nom: c.nom as string, min: e.min as number, max: e.max as number, niveau: (NIV[e.niveau_confiance] || 'L') as Niveau,
-        piste: piste(e.min, e.max, dom), pisteFacture: transmission ? [] : pisteFacture(c), factureCourte: factureCourte(c),
+        piste: piste(e.min, e.max, dom), factureCourte: factureCourte(c), financement: financement(c),
         mention: c.mention_programme || undefined, confiance: e.niveau_confiance_detail || '', hypotheses: e.hypotheses || '', source: e.source || null
       }
     })
@@ -267,6 +267,7 @@ export function creerSimulateur(D: any, SIM: any, Moteur: any) {
     const T = Moteur.transmission(P, n)
     const base: [string, string, number, number, Niveau, string[]][] = [
       ['zemmour', 'Suppression des droits de succession', T.zemmour, T.zemmour, 'P', TSRC.zemmour!],
+      ['lisnard', 'Suppression des droits de succession en ligne directe', T.zemmour, T.zemmour, 'P', TSRC.lisnard || TSRC.zemmour!],
       ['philippe', 'Abattement sur les donations doublé pendant trois ans (200 000 € par parent et par enfant), si le parent donne de son vivant', T.philippe, T.philippe, 'P', ['S87']],
       ['retailleau', 'Donations de 150 000 € par parent et par enfant de moins de 30 ans sans impôt pendant trois ans : remplace ou s\'ajoute aux abattements actuels', T.retailleau_min, T.retailleau_max, 'L', ['S100']]
     ]
