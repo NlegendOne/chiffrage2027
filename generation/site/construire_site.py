@@ -445,7 +445,7 @@ def plier_corrections(h):
     return filtre_candidats(limiter_rubriques(h), compte)
 
 
-# Filtre par candidat de la page des corrections (choix de l'auteur du 14/12/2026) : une correction est rattachée à chaque candidat
+# Filtre par candidat de la page des corrections (choix de l'auteur du 15/12/2026) : une correction est rattachée à chaque candidat
 # que son texte nomme (nom de famille, mot entier). Le nombre de corrections de chaque bouton est porté par un attribut, pas par le texte : le contrôle des nombres du rapport compare le texte de la page à sa source. Les boutons sont écrits ici, dans l'ordre alphabétique des noms ; la page ne fait que masquer.
 def _nom_famille(nom):
     return nom.split(" ", 1)[1].replace("de Villepin", "Villepin")
@@ -461,7 +461,7 @@ def filtre_candidats(h, compte):
     noms = sorted([(c[0], c[2]) for c in CANDIDATS if compte.get(c[0])], key=lambda x: sans_accents(_nom_famille(x[1])))
     total, sans = h.count('<details class="corr" '), h.count('<details class="corr" data-cands="">')
     assert m and noms and sans, "filtre des corrections : rubrique, candidats ou corrections sans candidat introuvables"
-    choix = [("", "Tous les candidats", total)] + [(cid, nom, compte[cid]) for cid, nom in noms] + [("_aucun", "Méthode et présentation", sans)]
+    choix = [("", "Tous les candidats", total)] + [(cid, nom, compte[cid]) for cid, nom in noms] + [("_aucun", "Sans candidat nommé", sans)]
     boutons = "".join('<button type="button" class="corr-puce" data-cand="%s" aria-pressed="%s">%s<span class="corr-nb" data-nb="%d"></span></button>'
                       % (cid, "false" if cid else "true", e(nom), nb) for cid, nom, nb in choix)
     options = "".join('<option value="%s" data-nb="%d">%s</option>' % (cid, nb, e(nom)) for cid, nom, nb in choix)
