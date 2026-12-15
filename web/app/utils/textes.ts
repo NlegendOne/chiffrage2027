@@ -53,7 +53,7 @@ export const T_BUDGET = poser({
   limites: [
     'Le repère commun (3 % de déficit en 2032) est un parti pris : il juge chaque programme à l\'aune de l\'engagement européen, pas de ses propres objectifs.',
     'Plusieurs programmes sont incomplets, non officialisés ou anciens : la fiche le signale.',
-    'Les verdicts et les chiffrages de l\'auteur sont la part subjective du travail ; une seconde relecture des verdicts, par une autre session de l\'assistant, a eu lieu le 15/11/2026.',
+    'Les verdicts et les chiffrages de l\'auteur sont la part subjective du travail ; chaque solde est recalculé une seconde fois, sans voir le premier calcul, par une autre session de l\'assistant, et les verdicts sont relus de la même façon.',
     'Les choix du 15/11/2026 ont été arbitrés après avoir vu les résultats : ils sont datés, et le résultat obtenu avec l\'autre choix est donné quand il diffère.',
     'Les programmes évoluent : chaque fiche indique la date du programme analysé.'
   ],
