@@ -4058,6 +4058,12 @@ Les changements de résultat de la grille que les corrections ci-dessous décriv
 
 **Page « Corrections » : filtre par candidat (15 décembre 2026).** Un filtre, placé avant la liste, ne montre que les corrections dont le texte nomme le candidat choisi : des boutons sur grand écran, une liste déroulante au téléphone, dans l'ordre alphabétique des noms. Une correction qui nomme plusieurs candidats apparaît pour chacun ; celles qui n'en nomment aucun ont leur propre choix, « Sans candidat nommé ». Le tableau « Résultats qui ont changé » n'est pas filtré. Choix de l'auteur du 15 décembre 2026. Aucun texte de correction, aucun calcul ni aucun résultat ne change.
 
+<!--c:C-2026-12-15-03-->
+
+*En bref : L'infobulle « Sources et calcul » de la page « Le budget » décrit les contrôles actuels, sans date ; aucun résultat ne change.*
+
+**Page « Le budget » : l'infobulle « Sources et calcul » est mise à jour (15 décembre 2026).** Elle disait qu'une seconde relecture des verdicts avait eu lieu le 15/11/2026, ce qui ne décrivait plus les contrôles faits depuis. Elle dit désormais, comme le rapport : chaque solde est recalculé une seconde fois, sans voir le premier calcul, par une autre session de l'assistant, et les verdicts sont relus de la même façon. Aucun calcul ni aucun résultat ne change.
+
 #### 14 décembre 2026
 
 <!--c:C-2026-12-14-05-->
