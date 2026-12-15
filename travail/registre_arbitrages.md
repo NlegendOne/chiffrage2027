@@ -1503,3 +1503,9 @@ Maquette montrée à 20 h 35 (branche `simulateur-lot2-2026-12-14`, trois captur
 - Profil « Patrimoine de 2 M€ » : « Oui, on le laisse uniquement dans l'onglet transmission ».
 
 Niveau 1 pour le reste : carte de David Lisnard dans l'onglet « Transmission » (même mesure chiffrée que les autres cartes, même présentation pour tous ; la note qui le renvoyait à un autre candidat venait de la génération de la page, d'aucun arbitrage). Aucun calcul du moteur du simulateur ne change : affichage seulement. Règle d'affichage à dater au § 9 de la méthode.
+
+### 15/12/2026, simulateur, lot 2 : retour de Nicolas et avis demandé (11 h 25 à 11 h 31, horloge du système)
+
+- Nicolas, 11 h 25, sur la version prête depuis la veille (montant du déficit en texte dans chaque ligne) : « Je trouve que c'est encore confusant comme affichage : le gain pour soit avec l'échelle, et le déficit supplémentaire en même temps. Il faut peut être segmenter les sections […]. Tu peux faire appel à un expert UX / édito pour trancher ? »
+- Avis d'un agent chargé du design d'information et de l'écriture d'interface, sur les captures, les retours de lecteurs et les contraintes, sans l'avis de la production : la proximité crée la confusion, pas le libellé ; bloc à part sous la liste, sans barre, déplié ; dans chaque ligne, un rappel sans chiffre ; titre « Ces gains sont-ils financés ? » ; la négation en tête du chapeau ; légende « ramené à un ménage » supprimée. Risque signalé : le contrepoids passe sous la liste, d'où le rappel dans chaque ligne et une phrase avant la liste.
+- Nicolas, 11 h 31 : « Yes » au bloc à part sans barres avec le rappel « Déficit public : en hausse / en baisse » ; « Agreed » pour garder « après vérification » dans le sous-titre ; « Go ». Ces décisions remplacent, pour l'emplacement du montant, celle du 14/12 à 21 h 42. Aucun calcul ne change ; la mention datée du § 5 de la méthode est récrite au 15/12/2026 ; correction C-2026-12-15-01.

@@ -50,7 +50,7 @@ La refonte a été écrite sur les données du 05/12/2026, puis reportée sur l'
 - fiche d'un candidat : « En bref » s'ouvre sur la phrase de la fiche du rapport (autre bout des fourchettes, autres lectures publiées) ; tuile « Ce que nous avons pu vérifier » ; ligne « État au » sous le titre ; renvoi à l'annexe A au-dessus du détail ;
 - graphique des soldes : rond des mesures fragiles retiré (leur solde reste dans l'infobulle de chaque ligne et dans le tableau), trait de l'écart en légende, « D'où vient l'écart » sous chaque ligne sur la page du budget ;
 - lignes vérifiées : d'abord celles qui sont confrontées à un repère, bouton « Afficher toutes les lignes », compte des lignes masquées ;
-- simulateur : tri sur le milieu de chaque fourchette, effet du programme sur le déficit en texte sous le gain, sans barre et dans les deux sens (14/12/2026), liste « Ne change rien pour ce profil », note des candidats retirés ;
+- simulateur : tri sur le milieu de chaque fourchette, effet du programme sur le déficit dans un bloc à part sous la liste, sans barre et dans les deux sens, rappel sans chiffre dans chaque ligne (15/12/2026), liste « Ne change rien pour ce profil », note des candidats retirés ;
 - grille lisible sans JavaScript de la page du budget, reprise du générateur, et date « État au » dans le HTML servi.
 
 ## Report sur l'axe « Et le déficit ? » (08/12/2026)

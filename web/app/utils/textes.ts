@@ -81,7 +81,12 @@ export const T_MENAGES = poser({
   sansEffet: 'mesures annoncées mais non chiffrables, ou sans effet sur ce foyer.',
   montants: 'Variation par an, signe écrit : « + » pour un gain, « - » pour une perte.',
   factureLegende: 'C\'est une moyenne nationale, pas la part de votre foyer : ce chiffre ne dit pas qui paiera ce déficit (impôts, économies ou dette), et il ne se retranche pas de votre gain.',
-  budgetLegende: 'Sous le gain, en texte : ce que le programme ajoute au déficit, ou lui retire, ramené à un ménage',
+  financement: {
+    avant: 'Ces gains sont-ils financés ? Voir l\'effet de chaque programme sur le déficit, sous la liste.',
+    titre: 'Ces gains sont-ils financés ?',
+    sousTitre: 'Effet de chaque programme sur le déficit public en 2032, après vérification, en euros par ménage et par an, moyenne nationale.',
+    chapeau: 'Ce n\'est pas la facture de votre foyer. C\'est ce que le programme ajoute au déficit public, ou lui retire, divisé par le nombre de ménages. Personne ne sait aujourd\'hui qui le paiera : ne le retranchez pas de votre gain.'
+  },
   pourquoi: {
     titre: 'Pourquoi les deux chiffres se ressemblent souvent ?',
     texte: 'Quand un programme baisse des impôts ou augmente des prestations sans les financer entièrement, l\'argent que reçoivent les ménages est une partie de ce qu\'il ajoute au déficit. Ramenés à un ménage, les deux chiffres sont alors du même ordre. Mais ils ne mesurent pas la même chose : votre gain est calculé pour votre foyer, sur les barèmes de 2026 ; l\'effet sur le déficit est une moyenne nationale, en 2032. Un déficit se paiera plus tard, par des impôts, des économies ou de la dette, et personne ne sait aujourd\'hui qui le paiera. C\'est pourquoi on ne retranche pas l\'un de l\'autre.'

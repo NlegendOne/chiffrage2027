@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Légende des résultats, juste au-dessus : le gain ou la perte du foyer, sa partie hachurée, et l'effet du programme sur le déficit, dit en texte sous chaque gain.
+// Légende des barres, juste au-dessus des résultats : le gain ou la perte du foyer et sa partie hachurée. L'effet sur le déficit a son bloc sous la liste.
 defineProps<{ nm: { valeur: number, libelle: string }, sansFacture?: boolean }>()
 </script>
 
@@ -10,9 +10,6 @@ defineProps<{ nm: { valeur: number, libelle: string }, sansFacture?: boolean }>(
     </li>
     <li class="flex items-start gap-2.5 text-muted">
       <i class="hachure mt-1.5 h-3 w-6 shrink-0 rounded-xs" aria-hidden="true" /><span>Partie hachurée : écart entre les lectures possibles du texte. Trait vertical : zéro du gain.</span>
-    </li>
-    <li v-if="!sansFacture" class="flex items-start gap-2.5 text-muted">
-      <span class="w-6 shrink-0" aria-hidden="true" /><span>{{ T_MENAGES.budgetLegende }}<InfoBulle titre="Effet du programme sur le déficit" :texte="[T_MENAGES.deuxChiffres.facture, T_MENAGES.deuxChiffres.garde, 'Solde après vérification ÷ ' + fmt(nm.valeur / 1e6, 1) + ' millions de ménages, soit les ' + nm.libelle + '.', T_MENAGES.limites[3]!]" libelle="Comment lire l'effet du programme sur le déficit" /></span>
     </li>
   </ul>
 </template>

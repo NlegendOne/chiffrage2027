@@ -3711,10 +3711,11 @@ Ces candidatures ont été relevées au 14/11/2026 ; Xavier Bertrand, Nathalie A
 
 ## Annexe F. Historique des versions
 
-Le rapport a été publié puis révisé les 14, 15 et 16 novembre 2026, mis à jour les 24 et 27 novembre, puis corrigé les 28 et 29 novembre et le 5 décembre, mis à jour les 6, 7, 8, 9 et 10 décembre, corrigé le 11 décembre et mis à jour les 12 et 14 décembre ; chaque ligne résume une étape, de la plus récente à la plus ancienne.
+Le rapport a été publié puis révisé les 14, 15 et 16 novembre 2026, mis à jour les 24 et 27 novembre, puis corrigé les 28 et 29 novembre et le 5 décembre, mis à jour les 6, 7, 8, 9 et 10 décembre, corrigé le 11 décembre et mis à jour les 12, 14 et 15 décembre ; chaque ligne résume une étape, de la plus récente à la plus ancienne.
 
 | Date | Ce qui a changé |
 | --- | --- |
+| 15/12/2026 | **Simulateur « Et pour moi ? ».** L'effet de chaque programme sur le déficit public se lit dans un bloc à part, sous la liste des gains, et dans les deux sens ; la transmission d'un patrimoine n'est plus un profil type ; David Lisnard a sa carte dans le calcul de transmission. Aucun résultat ne change. |
 | 14/12/2026, suite | **Suite de la mise à jour du 14 décembre.** Natacha Polony quitte la liste à part et entre dans la grille, avec ses « 15 mesures pour changer la France » du 11 décembre, ses livres « Outre-mer » et « Handicap », ses autres propositions et son discours du 12 décembre. Deux dépenses qu'elle chiffre sont comptées (outre-mer, fret ferroviaire) ; quatre mesures sont chiffrées par l'auteur (professeurs, AESH, places d'accueil des jeunes enfants, internes) ; ses deux financements, sans liste ni taux, ne sont pas comptés. Solde vérifié : -19,9 Md€ ; trop peu de chiffres vérifiables. |
 | 14/12/2026 | **Mise à jour du 14 décembre.** Le plan de Sarah Knafo repris par Éric Zemmour, refait sur budget2027.fr, est analysé dans sa nouvelle version : 20 mesures pour 2032, 312 Md€ d'économies et 32 Md€ de dépenses nouvelles. Les mesures sans levier ne sont pas créditées, les dépenses nouvelles sont comptées en entier. Son solde vérifié passe de -17,2 à -62,4 Md€ ; ses chiffres deviennent « plutôt fiables ». La voiture électrique à 10 000 € de Gabriel Attal s'ajoute à ses mesures non chiffrées. |
 | 12/12/2026 | **Mise à jour du 12 décembre.** Deux plans de Jean-Luc Mélenchon publiés dans la semaine sont comptés : « Restauration de la nature » (1,5 Md€ par an pour l'État) et « Outre-mer » (2 Md€ par an). Son solde vérifié passe de -214,9 à -218,4 Md€, sans changement de résultat. La fiche de David Lisnard précise sa désindexation des pensions, toujours non chiffrée. |
@@ -3786,7 +3787,7 @@ Quand un candidat change un objectif, une mesure ou un chiffre, sa version la pl
 
 ## Corrections
 
-Cette section date chaque correction apportée au rapport après sa première publication. Dernière mise à jour : 14 décembre 2026 (données au 14 décembre 2026).
+Cette section date chaque correction apportée au rapport après sa première publication. Dernière mise à jour : 15 décembre 2026 (données au 14 décembre 2026).
 
 Les corrections sont rangées en trois rubriques, la plus récente d'abord dans chacune : annonces et programmes des candidats ; méthode, choix de calcul et présentation ; erreurs corrigées et données mises à jour. Le tableau qui ouvre la section reprend les résultats de la grille qui ont changé.
 
@@ -4042,6 +4043,14 @@ Les changements de résultat de la grille que les corrections ci-dessous décriv
 **Ligne ajoutée.** Éric Zemmour annonce la suppression des « principaux impôts de production » (entretien au JDD du 15/11/2026, discours de Toulon du 21/11/2026), sans dire lesquels ni combien. La mesure apparaît dans sa fiche comme une ligne floue, non chiffrée, comme les niches de Dominique de Villepin. Un comparateur de tiers donne une liste et un montant (16 Md€), sans source : ils ne sont pas repris. Sans effet sur un solde ni sur une lettre.
 
 ### Méthode, choix de calcul et présentation
+
+#### 15 décembre 2026
+
+<!--c:C-2026-12-15-01-->
+
+*En bref : Dans le simulateur, l'effet de chaque programme sur le déficit a son bloc à part sous les gains, et se lit dans les deux sens ; aucun résultat ne change.*
+
+**Simulateur « Et pour moi ? » : le gain du foyer et l'effet sur le déficit sont séparés (15 décembre 2026).** Des lecteurs prenaient le déficit par ménage affiché sous chaque gain pour ce que le programme leur coûterait, ou retranchaient un chiffre de l'autre. Chaque ligne ne montre plus que le gain ou la perte du foyer, avec un rappel sans chiffre : « Déficit public : en hausse » ou « en baisse ». Les montants par ménage sont réunis sous la liste, dans un bloc à part, « Ces gains sont-ils financés ? », pour les mêmes programmes et dans le même ordre, sans barre. Un programme qui réduit le déficit y a désormais son montant, comme ceux qui le creusent. La transmission d'un patrimoine, versée une fois, n'est plus un profil type : elle se lit dans le calcul de transmission, où David Lisnard a désormais sa carte comme les autres candidats dont la mesure est chiffrée. Choix de l'auteur du 15 décembre 2026. Aucun calcul ni aucun résultat ne change.
 
 #### 14 décembre 2026
 

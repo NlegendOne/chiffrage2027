@@ -144,6 +144,7 @@ function comparerResultats(ancien, st, ou) {
   articles(partie[0]).forEach((art, i) => {
     const l = r.lignes[i]
     if (!l) return
+    contient('simulateur, bloc du financement', partie[0].split('class="card fin"')[1] || '', l.nom + ' ' + l.financement, ou + ' ' + l.id)
     const o = ou + ' ' + l.id
     const bornes = montant(l.min, l.max)
     pareil('simulateur, montants', (bornes.length > 1 ? [l.min, l.max] : [l.min]).map(Math.round).join(' '), valeurs(art.split('<div class="cr-detail"')[0], 'data-g').join(' '), o)
@@ -198,6 +199,7 @@ for (const ct of M.cas_types.filter(x => x.id !== 'C6')) {
     pareil('profils, montants', (bornes.length > 1 ? [l.min, l.max] : [l.min]).map(Math.round).join(' '), valeurs(art, 'data-sg').join(' '), ct.id + ' ' + l.id)
     for (const t of [l.nom + ' ' + NIVEAUX[l.niveau], bornes.join(' à ') + ' €', l.factureCourte.avant + (l.factureCourte.montant || '') + (l.factureCourte.apres || ''), l.mention || '', l.confiance, l.hypotheses]) contient('profils, textes', art, t, ct.id + ' ' + l.id)
     verifier('profils, plus de barre du déficit', !art.includes('cr-ftrack'), ct.id + ' ' + l.id)
+    contient('profils, bloc du financement', html.split('class="card fin"')[1] || '', l.nom + ' ' + l.financement, ct.id + ' ' + l.id)
   })
 }
 

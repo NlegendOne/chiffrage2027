@@ -6,6 +6,11 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 15/12/2026 | **Simulateur « Et pour moi ? ».** L'effet de chaque programme sur",
+"nombres": []
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 14/12/2026, suite | **Suite de la mise à jour du 14 décembre.** Natacha Polony",
 "nombres": [
 "-19,9"
@@ -1138,6 +1143,16 @@
 "nombres": [
 "16"
 ]
+},
+{
+"section": "### Méthode, choix de calcul et présentation",
+"debut": "*En bref : Dans le simulateur, l'effet de chaque programme sur le déficit a son ",
+"nombres": []
+},
+{
+"section": "### Méthode, choix de calcul et présentation",
+"debut": "**Simulateur « Et pour moi ? » : le gain du foyer et l'effet sur le déficit sont",
+"nombres": []
 },
 {
 "section": "### Méthode, choix de calcul et présentation",

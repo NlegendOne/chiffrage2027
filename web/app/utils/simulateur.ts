@@ -39,7 +39,6 @@ export const GARDE = {
   reduit: 'Ce n\'est pas un gain pour votre foyer : ce chiffre ne dit pas à qui profitera cette réduction, et il ne s\'ajoute pas à votre gain.',
   entre: 'Ce n\'est ni la part ni le gain de votre foyer : ce chiffre ne se combine pas avec votre gain.'
 }
-export const FACTURE_UNITE = ' par ménage et par an en 2032, en moyenne'
 
 export function creerSimulateur(D: any, SIM: any, Moteur: any) {
   const MES: Record<string, Record<string, [string, Niveau, string[]]>> = SIM.mesures
@@ -135,12 +134,22 @@ export function creerSimulateur(D: any, SIM: any, Moteur: any) {
     return { sens: 'entre', a: -mn, b: mx }
   }
 
+  // Dans la ligne d'un programme : un rappel sans chiffre. Les montants sont dans le bloc « Ces gains sont-ils financés ? ».
   function factureCourte(c: any): { avant: string, montant?: string, apres?: string } {
     const f = effetDeficit(c)
-    if (!f) return { avant: 'Déficit supplémentaire : signe du solde non établi (liste à part)' }
-    if (f.sens === 'creuse') return { avant: 'Déficit supplémentaire de ', montant: plage(f.a, f.b) + ' €', apres: FACTURE_UNITE }
-    if (f.sens === 'reduit') return { avant: 'Déficit réduit de ', montant: plage(f.a, f.b) + ' €', apres: FACTURE_UNITE }
-    return { avant: 'Déficit entre ', montant: plage(f.a, f.a) + ' € en plus et ' + plage(f.b, f.b) + ' € en moins', apres: FACTURE_UNITE }
+    if (!f) return { avant: 'Déficit public : signe du solde non établi (liste à part)' }
+    if (f.sens === 'creuse') return { avant: 'Déficit public : en hausse' }
+    if (f.sens === 'reduit') return { avant: 'Déficit public : en baisse' }
+    return { avant: 'Déficit public : en hausse ou en baisse, selon les mesures comptées' }
+  }
+
+  // Ligne du bloc « Ces gains sont-ils financés ? » : le montant par ménage, l'unité étant dite une fois dans le sous-titre du bloc.
+  function financement(c: any): string {
+    const f = effetDeficit(c)
+    if (!f) return 'Signe du solde non établi (liste à part)'
+    if (f.sens === 'creuse') return 'Déficit supplémentaire : ' + plage(f.a, f.b) + ' €'
+    if (f.sens === 'reduit') return 'Déficit réduit : ' + plage(f.a, f.b) + ' €'
+    return 'Entre un déficit supplémentaire et un déficit réduit : ' + plage(f.a, f.a) + ' € en plus à ' + plage(f.b, f.b) + ' € en moins'
   }
 
   // Détail : le calcul va en infobulle, la mise en garde reste à l'écran.
@@ -190,7 +199,7 @@ export function creerSimulateur(D: any, SIM: any, Moteur: any) {
         id, nom: c.nom, min: tot.min as number, max: tot.max as number, niveau: niveau as unknown as Niveau, ver, mesures, pastilles,
         joint: Math.abs(sMin - tot.min) > 10 || Math.abs(sMax - tot.max) > 10,
         signe: tot.max < -5 ? 'neg' : tot.min > 5 ? 'pos' : '', mention: c.mention_programme || undefined,
-        factureCourte: factureCourte(c), facture: facture(c)
+        factureCourte: factureCourte(c), facture: facture(c), financement: financement(c)
       })
     }
     const dom = domaineDe(lignes.reduce((a: number[], r) => a.concat([r.min, r.max]), []))
@@ -242,7 +251,7 @@ export function creerSimulateur(D: any, SIM: any, Moteur: any) {
       const c = CM[id]
       return {
         id, nom: c.nom as string, min: e.min as number, max: e.max as number, niveau: (NIV[e.niveau_confiance] || 'L') as Niveau,
-        piste: piste(e.min, e.max, dom), factureCourte: factureCourte(c),
+        piste: piste(e.min, e.max, dom), factureCourte: factureCourte(c), financement: financement(c),
         mention: c.mention_programme || undefined, confiance: e.niveau_confiance_detail || '', hypotheses: e.hypotheses || '', source: e.source || null
       }
     })
