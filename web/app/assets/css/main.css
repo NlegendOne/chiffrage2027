@@ -193,6 +193,20 @@ h1, h2, h3, .titre { font-family: var(--font-titre); font-stretch: 88%; letter-s
 .rapport details.corr[open] { padding-bottom: 1rem; }
 .rapport details details:last-child { margin-bottom: 0; }
 /* Corrections plus anciennes d'une rubrique : la ligne qui les ouvre se présente comme un bouton. */
+.rapport .corr-filtre { margin: 1.5rem 0 0; padding: 1rem 1.1rem; border: 1px solid var(--ui-border); border-radius: .75rem; background: var(--ui-bg-elevated); }
+.rapport .corr-filtre-titre { display: block; margin: 0 0 .6rem; font-weight: 600; color: var(--ui-text-highlighted); }
+.rapport .corr-puces { display: none; flex-wrap: wrap; gap: .5rem; }
+.rapport .corr-choix { display: block; width: 100%; padding: .7rem .8rem; border: 1px solid var(--ui-border-accented); border-radius: .5rem; background: var(--ui-bg); color: var(--ui-text); font-size: 1rem; }
+@media (min-width: 768px) { .rapport .corr-puces { display: flex; } .rapport .corr-choix { display: none; } }
+.rapport .corr-compte { margin: .5rem 0 0; font-size: .875rem; font-weight: 600; color: var(--ui-text-highlighted); }
+.rapport .corr-compte:empty { display: none; }
+.rapport [hidden] { display: none !important; }
+.rapport .corr-puce { padding: .45rem .8rem; border: 1px solid var(--ui-border-accented); border-radius: 999px; background: var(--ui-bg); color: var(--ui-text); font-size: .875rem; line-height: 1.2; cursor: pointer; }
+.rapport .corr-puce:hover { border-color: var(--ui-primary); }
+.rapport .corr-puce[aria-pressed="true"] { border-color: var(--ui-primary); background: var(--ui-primary); color: var(--ui-bg); }
+.rapport .corr-nb::after { content: attr(data-nb); margin-left: .35rem; opacity: .85; font-variant-numeric: tabular-nums; }
+.rapport .corr-filtre-note { margin: .7rem 0 0; font-size: .8rem; color: var(--ui-text-muted); }
+.rapport details.corr[hidden], .rapport details.corr-anciennes[hidden] { display: none; }
 .rapport details.corr-anciennes { border: 0; margin-top: 1.25rem; }
 .rapport details.corr-anciennes > summary { display: inline-block; padding: .7rem 2.9rem .7rem 1.1rem; border: 1px solid var(--ui-primary); background: var(--ui-bg-elevated); }
 .rapport details.corr-anciennes > summary .corr-titre { color: var(--ui-primary); }

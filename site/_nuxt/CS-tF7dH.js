@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{d as e,qn as t,ur as n}from"#entry";import{t as r}from"./1fYM06he.js";var i={};function a(e,i){return n(),t(r,{nom:`signaler`,repere:`À propos`})}var o=e(i,[[`render`,a]]);export{o as default};

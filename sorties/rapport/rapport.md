@@ -4052,6 +4052,12 @@ Les changements de résultat de la grille que les corrections ci-dessous décriv
 
 **Simulateur « Et pour moi ? » : le gain du foyer et l'effet sur le déficit sont séparés (15 décembre 2026).** Des lecteurs prenaient le déficit par ménage affiché sous chaque gain pour ce que le programme leur coûterait, ou retranchaient un chiffre de l'autre. Chaque ligne ne montre plus que le gain ou la perte du foyer, avec un rappel sans chiffre : « Déficit public : en hausse » ou « en baisse ». Les montants par ménage sont réunis sous la liste, dans un bloc à part, « Ces gains sont-ils financés ? », pour les mêmes programmes et dans le même ordre, sans barre. Un programme qui réduit le déficit y a désormais son montant, comme ceux qui le creusent. La transmission d'un patrimoine, versée une fois, n'est plus un profil type : elle se lit dans le calcul de transmission, où David Lisnard a désormais sa carte comme les autres candidats dont la mesure est chiffrée. Choix de l'auteur du 15 décembre 2026. Aucun calcul ni aucun résultat ne change.
 
+<!--c:C-2026-12-15-02-->
+
+*En bref : La page « Corrections » peut se filtrer par candidat ; aucun texte ni aucun résultat ne change.*
+
+**Page « Corrections » : filtre par candidat (15 décembre 2026).** Un filtre, placé avant la liste, ne montre que les corrections dont le texte nomme le candidat choisi : des boutons sur grand écran, une liste déroulante au téléphone, dans l'ordre alphabétique des noms. Une correction qui nomme plusieurs candidats apparaît pour chacun ; celles qui n'en nomment aucun ont leur propre choix, « Sans candidat nommé ». Le tableau « Résultats qui ont changé » n'est pas filtré. Choix de l'auteur du 15 décembre 2026. Aucun texte de correction, aucun calcul ni aucun résultat ne change.
+
 #### 14 décembre 2026
 
 <!--c:C-2026-12-14-05-->
