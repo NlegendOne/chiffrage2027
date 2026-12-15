@@ -455,13 +455,21 @@ _NOMS_CORR = [(c[0], re.compile(r"(?<![\w-])" + re.escape(_nom_famille(c[2])) + 
 
 
 def filtre_candidats(h, compte):
+    """Boutons sur grand écran, liste déroulante sur téléphone (choix de l'auteur du 15/12/2026, après avis d'ergonomie) : mêmes choix, même ordre alphabétique,
+    jamais triés par nombre. Les corrections qui ne nomment aucun candidat ont leur propre choix, en dernier."""
     m = re.search(r"<h(\d)[^>]*>" + re.escape(e(RUBRIQUES_CORR[0])) + r"</h\1>", h)
     noms = sorted([(c[0], c[2]) for c in CANDIDATS if compte.get(c[0])], key=lambda x: sans_accents(_nom_famille(x[1])))
-    assert m and noms, "filtre des corrections : rubrique ou candidats introuvables"
-    boutons = '<button type="button" class="corr-puce" data-cand="" aria-pressed="true">Tous les candidats</button>' + "".join(
-        '<button type="button" class="corr-puce" data-cand="%s" aria-pressed="false">%s<span class="corr-nb" data-nb="%d"></span></button>' % (cid, e(nom), compte[cid]) for cid, nom in noms)
-    barre = ('<div class="corr-filtre" role="group" aria-label="Filtrer les corrections par candidat"><p class="corr-filtre-titre">Filtrer par candidat</p>'
-             '<div class="corr-puces">%s</div><p class="corr-filtre-note">Une correction apparaît pour chaque candidat que son texte nomme. Le tableau des résultats qui ont changé n\'est pas filtré.</p></div>\n' % boutons)
+    total, sans = h.count('<details class="corr" '), h.count('<details class="corr" data-cands="">')
+    assert m and noms and sans, "filtre des corrections : rubrique, candidats ou corrections sans candidat introuvables"
+    choix = [("", "Tous les candidats", total)] + [(cid, nom, compte[cid]) for cid, nom in noms] + [("_aucun", "Méthode et présentation", sans)]
+    boutons = "".join('<button type="button" class="corr-puce" data-cand="%s" aria-pressed="%s">%s<span class="corr-nb" data-nb="%d"></span></button>'
+                      % (cid, "false" if cid else "true", e(nom), nb) for cid, nom, nb in choix)
+    options = "".join('<option value="%s" data-nb="%d">%s</option>' % (cid, nb, e(nom)) for cid, nom, nb in choix)
+    barre = ('<div class="corr-filtre"><label class="corr-filtre-titre" for="corr-choix">Filtrer par candidat</label>'
+             '<select id="corr-choix" class="corr-choix">%s</select>'
+             '<div class="corr-puces" role="group" aria-label="Filtrer par candidat">%s</div>'
+             '<p class="corr-filtre-note">Une correction apparaît pour chaque candidat que son texte nomme. Le tableau des résultats qui ont changé n\'est pas filtré.</p>'
+             '<p class="corr-compte" aria-live="polite" data-un="correction affichée" data-plusieurs="corrections affichées"></p></div>\n' % (options, boutons))
     return h[:m.start()] + barre + h[m.start():]
 
 
