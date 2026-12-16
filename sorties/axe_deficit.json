@@ -1,7 +1,7 @@
 {
  "meta": {
   "axe": "Et le déficit ?",
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "chemin_vers_3_pct_md": 72.48,
   "phrase_de_sens": "On additionne ce que les mesures du programme coûtent et rapportent en 2032. Ce n'est pas une prévision du déficit de 2032.",
   "note": "Libellés générés depuis la grille calculée ; aucun solde ne change. Les lettres restent des noms de calcul."
@@ -333,41 +333,6 @@
      "libelle": "Ramène le déficit sous 3 % : le réduit de 100,6 Md€",
      "libelle_en_phrase": "ramène le déficit sous 3 % : le réduit de 100,6 Md€",
      "solde_md": 100.62
-    }
-   ]
-  },
-  "tondelier": {
-   "niveau": "creuse",
-   "mot": "Creuse le déficit",
-   "montant_md": 38.9,
-   "montant_texte": "38,9 Md€",
-   "part_du_chemin_pct": null,
-   "part_du_chemin_texte": null,
-   "libelle": "Creuse le déficit de 38,9 Md€",
-   "libelle_court": "creuse de 38,9 Md€",
-   "libelle_en_phrase": "creuse le déficit de 38,9 Md€",
-   "solde_md": -38.93,
-   "lettre_de_calcul": "D",
-   "reserves": [],
-   "avec_fragiles": {
-    "niveau": "creuse",
-    "libelle": "Creuse le déficit de 18,9 Md€",
-    "libelle_en_phrase": "creuse le déficit de 18,9 Md€",
-    "solde_md": -18.93
-   },
-   "choix": [
-    {
-     "variante": "Postes au programme de juillet seulement (30 200, 1,80)",
-     "avec_fragiles": {
-      "niveau": "réduit",
-      "libelle": "Réduit le déficit de 0,2 Md€, soit moins de 1 % du chemin vers 3 %",
-      "libelle_en_phrase": "réduit le déficit de 0,2 Md€, soit moins de 1 % du chemin vers 3 %",
-      "solde_md": 0.16
-     },
-     "niveau": "creuse",
-     "libelle": "Creuse le déficit de 19,8 Md€",
-     "libelle_en_phrase": "creuse le déficit de 19,8 Md€",
-     "solde_md": -19.84
     }
    ]
   },

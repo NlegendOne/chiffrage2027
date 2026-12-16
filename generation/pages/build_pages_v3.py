@@ -353,9 +353,9 @@ def construire(nom, entree, sortie):
             # P23 : un candidat retiré est dit absent du simulateur (nom et date lus dans les données)
             ('$("lireBody").innerHTML = legendTxt();',
              '$("lireBody").innerHTML = legendTxt();\n'
-             '(function(){ const r = D.candidats.filter(c => c.statut === "retire"), el = document.querySelector(".def-fac"); if (!r.length || !el) return; '
+             '(function(){ const r = D.candidats.filter(c => c.statut === "retire").sort((a, b) => String(a.statut_date).localeCompare(String(b.statut_date))), el = document.querySelector(".def-fac"); if (!r.length || !el) return; '
              'const p = document.createElement("p"); p.className = "small"; p.id = "retires"; '
-             'p.textContent = r.map(c => c.nom).join(", ") + " : " + STATUT.retire.toLowerCase() + " ; absent du simulateur, sa fiche reste dans le rapport."; el.after(p); })();')):
+             'p.textContent = r.map(c => c.nom + " (" + STATUT.retire.toLowerCase() + " le " + dateLongue(c.statut_date) + ")").join(", ") + " : " + (r.length > 1 ? "absents du simulateur, leurs fiches restent dans le rapport." : "absent du simulateur, sa fiche reste dans le rapport."); el.after(p); })();')):
             assert out.count(x) == 1, (x[:70], out.count(x))
             out = out.replace(x, y)
     if nom == "et-pour-moi":

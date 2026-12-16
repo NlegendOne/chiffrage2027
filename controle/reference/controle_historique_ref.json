@@ -6,6 +6,11 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 16/12/2026 | **Retrait de Marine Tondelier.** Les adhérents des Écologistes on",
+"nombres": []
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 15/12/2026 | **Simulateur « Et pour moi ? ».** L'effet de chaque programme sur",
 "nombres": []
 },
@@ -428,6 +433,11 @@
 ]
 },
 {
+"section": "## Annonces modifiées par les candidats",
+"debut": "| Marine Tondelier | Candidature | Candidate des Écologistes, candidature soumis",
+"nombres": []
+},
+{
 "section": "## Corrections",
 "debut": "Cette section date chaque correction apportée au rapport après sa première publi",
 "nombres": []
@@ -455,6 +465,18 @@
 {
 "section": "### Résultats qui ont changé",
 "debut": "| Date | Candidat | Axe | Avant | Après | Correction |",
+"nombres": []
+},
+{
+"section": "### Résultats qui ont changé",
+"debut": "| 16 décembre 2026 | Marine Tondelier | « Et le déficit ? » | Creuse le déficit ",
+"nombres": [
+"38,9"
+]
+},
+{
+"section": "### Résultats qui ont changé",
+"debut": "| 16 décembre 2026 | Marine Tondelier | « Chiffres fiables ? » | Plutôt fiables ",
 "nombres": []
 },
 {
@@ -524,6 +546,18 @@
 "section": "### Résultats qui ont changé",
 "debut": "| 24 novembre 2026 | Marine Le Pen | « Chiffres fiables ? » | trop peu de chiffr",
 "nombres": []
+},
+{
+"section": "### Annonces et programmes des candidats",
+"debut": "*En bref : Marine Tondelier a retiré sa candidature le 13 décembre : elle sort d",
+"nombres": []
+},
+{
+"section": "### Annonces et programmes des candidats",
+"debut": "**Marine Tondelier a retiré sa candidature (16 décembre 2026).** Le 13 décembre ",
+"nombres": [
+"67"
+]
 },
 {
 "section": "### Annonces et programmes des candidats",
