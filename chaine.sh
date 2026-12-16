@@ -44,6 +44,7 @@ python3 generation/fiche_mesures.py
 python3 controle/controle_fiche_mesures.py $S/fiche_mesures.json $S/grille.json $J
 echo "== 6. Relevé des changements depuis la dernière version publiée"
 python3 controle/releve_changements.py
+python3 controle/controle_seuil_resultats.py
 echo "== 6 bis. Données ouvertes : contrôles ; avant l'étape du site, /donnees/ est retiré de site/ (l'étape 8 le réécrit)"
 python3 generation/donnees_ouvertes.py
 [ "$1" = "--sans-site" ] || python3 generation/donnees_ouvertes.py --retirer site
