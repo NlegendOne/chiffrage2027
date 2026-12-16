@@ -4074,6 +4074,12 @@ Les changements de résultat de la grille que les corrections ci-dessous décriv
 
 **Fiches des candidats : l'écart entre annoncé et vérifié se lit en cascade (16 décembre 2026).** Sur la fiche de chaque candidat de la grille, la ligne « D'où vient l'écart » montre désormais le chemin du total annoncé au solde vérifié : une barre par cause de l'écart, dans le même ordre qu'avant. Chaque cause est affichée par son effet sur le solde : un montant négatif le fait reculer, un montant positif le relève. La liste à puces qui donnait ces mêmes montants est remplacée par la cascade. Règle d'affichage : aucun montant, aucun calcul ne change.
 
+<!--c:C-2026-12-16-05-->
+
+*En bref : Sur la page de comparaison, les causes de l'écart s'affichent comme sur les fiches, par leur effet sur le solde ; aucun résultat ne change.*
+
+**Page de comparaison : les causes de l'écart affichées comme sur les fiches (16 décembre 2026).** Dans la comparaison de deux programmes, la ligne « D'où vient l'écart » suit la convention des fiches : l'écart entre annoncé et vérifié est donné sans signe, et chaque cause par son effet sur le solde (un montant négatif le fait reculer, un montant positif le relève). Règle d'affichage : aucun montant, aucun calcul ne change.
+
 #### 15 décembre 2026
 
 <!--c:C-2026-12-15-01-->

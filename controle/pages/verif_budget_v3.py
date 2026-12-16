@@ -255,12 +255,14 @@ with sync_playwright() as pw:
             errors.append(f"[{tag}] débordement horizontal de {ow} px (tout déplié)")
         if tag == "ordinateur":
             pg.close(); continue
-        for k, txt, d, s in pg.eval_on_selector_all("[data-k]", "els => els.map(e => [e.dataset.k, e.textContent, +(e.dataset.d || 0), e.dataset.s === '1'])"):
+        for k, txt, d, s, oppose in pg.eval_on_selector_all("[data-k]", "els => els.map(e => [e.dataset.k, e.textContent, +(e.dataset.d || 0), e.dataset.s === '1', e.dataset.oppose === '1'])"):
             n_num += 1
             try:
                 v = expected(k)
             except Exception as ex:
                 errors.append(f"clé inconnue {k} ({ex})"); continue
+            if oppose and v is not None:   # poste de l'écart affiché par son effet sur le solde : signe opposé à celui du jeu
+                v = -v
             if v is None or fmt(v, d, s) != txt.replace("\u202f", " ").replace("\u00a0", " "):
                 errors.append(f"montant {k} : page {txt!r} / jeu {None if v is None else fmt(v, d, s)!r}")
         for k, txt in pg.eval_on_selector_all("[data-t]", "els => els.map(e => [e.dataset.t, e.textContent])"):
