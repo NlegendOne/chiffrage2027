@@ -481,8 +481,10 @@ function num(v, dec, o){
   o = o || {};
   if (v === null || v === undefined || Number.isNaN(v)) return nul(o.nul || "nc");
   const calc = o.calc ? ' data-calc="' + esc(o.calc) + '"' : "";
-  const lab = esc((o.label ? o.label + " : " : "") + fmt(v, dec, o.sign) + (o.unit ? " " + o.unit : "") + ". Voir la source.");
-  return '<button type="button" class="num" aria-label="' + lab + '" data-k="' + esc(o.k) + '" data-d="' + dec + '" data-s="' + (o.sign ? 1 : 0) + '"' + srcAttr(o.src) + calc + '>' + fmt(v, dec, o.sign) + '</button>' + (o.unit ? " " + o.unit : "");
+  // oppose : le nombre s'affiche au signe opposé (effet d'un poste de l'écart sur le solde) ; le contrôle le lit dans data-oppose.
+  const w = o.oppose ? -v : v;
+  const lab = esc((o.label ? o.label + " : " : "") + fmt(w, dec, o.sign) + (o.unit ? " " + o.unit : "") + ". Voir la source.");
+  return '<button type="button" class="num" aria-label="' + lab + '" data-k="' + esc(o.k) + '" data-d="' + dec + '" data-s="' + (o.sign ? 1 : 0) + '"' + (o.oppose ? ' data-oppose="1"' : "") + srcAttr(o.src) + calc + '>' + fmt(w, dec, o.sign) + '</button>' + (o.unit ? " " + o.unit : "");
 }
 const NUL = {nc: "Non chiffré par le candidat", calc: "Non calculable", verif: "Non vérifiable", pub: "Aucune cible publiée"};
 function nul(kind){ return '<span class="nul">' + NUL[kind] + '</span>'; }
@@ -624,7 +626,7 @@ function rEcart(c){
   const g = c.grille; if (g.liste_a_part) return SANS;
   const an = g.ca_tient.annonce;
   if (an.ecart_md === null || an.ecart_md === undefined) return '<span class="nul">Sans objet : trop peu d\'annonces chiffrées</span>';
-  return md(c, "ca_tient.annonce.ecart_md", 1, {sign: true, unit: "Md€"}) + ' entre ce qu\'il annonce et ce que nous avons pu vérifier' + (an.postes.length ? ' : ' + an.postes.map((x, i) => t(x.poste, "g:" + c.id + ":ca_tient.annonce.postes." + i + ".poste") + ' ' + md(c, "ca_tient.annonce.postes." + i + ".montant_md", 1, {sign: true, unit: "Md€"})).join(" ; ") : '');
+  return md(c, "ca_tient.annonce.ecart_md", 1, {unit: "Md€"}) + ' entre ce qu\'il annonce et ce que nous avons pu vérifier' + (an.postes.length ? ' : ' + an.postes.map((x, i) => t(x.poste, "g:" + c.id + ":ca_tient.annonce.postes." + i + ".poste") + ' ' + md(c, "ca_tient.annonce.postes." + i + ".montant_md", 1, {sign: true, unit: "Md€", oppose: true})).join(" ; ") : '');
 }
 function rStrict(c){
   const g = c.grille; if (g.liste_a_part) return SANS;

@@ -305,7 +305,7 @@ if (!existsSync(sortie)) {
         formulesVues.add(k)
         verifier('formules identiques à la page d\'origine', calcul !== undefined && formules.has(k) && serre(calcul) === serre(formules.get(k)), chemin + ' ' + k + ' : « ' + calcul + ' » au lieu de « ' + formules.get(k) + ' »')
       }
-      if (ancien !== undefined && !oppose) { memes++; verifier('nombres identiques à la page d\'origine', serre(ancien) === serre(m[2]), chemin + ' ' + k + ' : « ' + m[2] + ' » au lieu de « ' + ancien + ' »') }
+      if (ancien !== undefined) { memes++; verifier('nombres identiques à la page d\'origine', serre(ancien) === serre(m[2]), chemin + ' ' + k + ' : « ' + m[2] + ' » au lieu de « ' + ancien + ' »') }
     }
   }
   verifier('nombres identiques à la page d\'origine', memes > 100, 'seulement ' + memes + ' nombres rapprochés')
