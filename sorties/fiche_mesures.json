@@ -5458,7 +5458,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Le candidat donne deux affectations à ces 40 Md€ : la dette (dans sa FAQ) et des hausses de rémunération (à Saint-Raphaël). Nous retenons la moins favorable au solde, une dépense de 40 Md€. Autre hypothèse, s'ils vont à la dette : 0. Le candidat les dit financés par des économies non détaillées, qui ne sont pas comptées (méthode, § 2)."
+     "Le candidat a d'abord affecté ces 40 Md€ à la baisse de la dette (discours de la Mutualité du 20/01/2026), puis à « moderniser l'État » (meeting de Saint-Raphaël du 03/07/2026, d'après la réponse écrite de son mouvement du 27/11/2026, qui cite les deux). Nous comptons une dépense de 40 Md€, la version la plus récente. Autre hypothèse, s'ils allaient à la dette : 0. Le candidat les dit financés par des économies non détaillées, qui ne sont pas comptées (méthode, § 2). Historique : jusqu'au 16/12/2026, ce texte donnait pour seconde affectation des hausses de rémunération, ce qu'aucune source ne dit."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -5471,13 +5471,13 @@
     "libelle": "Enseignants +20 %",
     "annonce_md": null,
     "annonce": "non chiffré",
-    "compte_md": 0,
-    "compte": "0,0",
+    "compte_md": -6.67,
+    "compte": "-6,7",
     "fragile": false,
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Rien n'est compté ici, pour ne pas compter deux fois : la hausse est comprise dans les 40 Md€ de « modernisation » retenus en dépense. Autre hypothèse, si les 40 Md€ vont à la dette : 6,67 Md€ (Institut Montaigne, 2022 : +20 % à tous les enseignants en activité du primaire et du secondaire), 7,3 Md€ avec le supérieur. Même repère que pour Édouard Philippe. Historique : jusqu'au 6 décembre 2026, 5,1 Md€, estimation faite pour une hausse concentrée sur les débuts et milieux de carrière, que le candidat n'annonce pas."
+     "Mesure précise (hausse de 20 % des rémunérations enseignantes, sur cinq ans), que le candidat ne chiffre pas et dont il ne dit pas le financement. Chiffrage d'un tiers (Institut Montaigne, 2022) : 6,67 Md€ pour +20 % à tous les enseignants en activité du primaire et du secondaire. Nous comptons 6,67 Md€. Autre hypothèse : 7,3 Md€, supérieur compris. Même repère que pour Édouard Philippe. Historique : jusqu'au 16/12/2026, rien n'était compté, la hausse étant lue comme comprise dans les 40 Md€ de « modernisation » ; aucune source ne dit que ces 40 Md€ financent des hausses de rémunération. Jusqu'au 6 décembre 2026, 5,1 Md€, estimation faite pour une hausse concentrée sur les débuts et milieux de carrière, que le candidat n'annonce pas."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -5668,7 +5668,7 @@
     "verdict": "Surestimé",
     "detail": [
      "59 700 € par poste (calcul de l'auteur, méthode, § 2 : rémunération des salariés des administrations publiques en 2025, cotisations employeur comprises, divisée par leur emploi en équivalent temps plein, Insee, comptes nationaux ; même coût par poste pour tous les candidats) ; 450 000 postes = 26,87 Origine : calcul de l'auteur à partir de données officielles (Insee), 2025.",
-     "Dans le solde de 2032 : Le candidat annonce un objectif de 450 000 postes d'agents publics en moins « à la fin du quinquennat », pour « une économie de 30 milliards d'euros par an » (discours de Lyon du 13/12/2026, lu par sa transcription, qui écrit « 4500 postes » par erreur). Repère : 450 000 x 59 700 € par poste (méthode, § 2) = 26,87 Md€, le même coût par poste que pour tous les candidats. Nous comptons 26,87 Md€, le repère : le montant annoncé le dépasse de 3,13 Md€. Même traitement que la ligne des 400 000 départs non remplacés de Bruno Retailleau. Ces postes font partie de ses 200 Md€ d'économies, dont la part non détaillée est réduite d'autant. Historique : jusqu'au 14/12/2026, la ligne portait « 400 000 à 450 000 » agents en moins, sans montant du candidat (page de son mouvement du 27/11/2026), et l'auteur comptait 400 000 x 59 700 € = 23,88 Md€."
+     "Dans le solde de 2032 : Le candidat annonce un objectif de 450 000 postes d'agents publics en moins « à la fin du quinquennat », pour « une économie de 30 milliards d'euros par an » (discours de Lyon du 13/12/2026, lu par sa transcription, qui écrit « 4500 postes » par erreur). Repère : 450 000 x 59 700 € par poste (méthode, § 2) = 26,87 Md€, le même coût par poste que pour tous les candidats. Nous comptons 26,87 Md€, le repère : le montant annoncé le dépasse de 3,13 Md€. Même traitement que la ligne des 400 000 départs non remplacés de Bruno Retailleau. Ces postes font partie de ses 200 Md€ d'économies, dont la part non détaillée est réduite d'autant. Le candidat veut aussi des fonctionnaires « bien mieux payés » et décrit, pour la mairie de Cannes, un partage des économies de non-remplacement dont une moitié revient aux agents (discours de la Mutualité du 20/01/2026) ; il ne donne aucune part pour l'État : rien n'est déduit de ces 26,87 Md€. Historique : jusqu'au 14/12/2026, la ligne portait « 400 000 à 450 000 » agents en moins, sans montant du candidat (page de son mouvement du 27/11/2026), et l'auteur comptait 400 000 x 59 700 € = 23,88 Md€."
     ],
     "phare": true,
     "hors_annonce": false,
