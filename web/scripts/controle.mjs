@@ -294,7 +294,9 @@ if (!existsSync(sortie)) {
       const attr = nom => (new RegExp(nom + '="([^"]*)"').exec(m[1]) || [])[1]
       const [k, d, s] = [attr('data-k'), +attr('data-d'), attr('data-s') === '1']
       const v = donnee(k)
-      const attendu = typeof v === 'number' ? fmt(v, d, s) : null
+      // Cascade de l'écart : un poste s'affiche par son effet sur le solde, soit le nombre du jeu au signe opposé.
+      const oppose = attr('data-oppose') === '1'
+      const attendu = typeof v === 'number' ? fmt(oppose ? -v : v, d, s) : null
       verifier('nombres affichés', attendu !== null && serre(m[2]) === serre(attendu), chemin + ' ' + k + ' : affiché « ' + m[2] + ' », donnée ' + v)
       const ancien = anciens.get(k + '|' + d + '|' + (s ? 1 : 0))
       // La formule d'un nombre est celle de la page d'origine, et aucun nombre n'en reçoit une nouvelle.
@@ -303,7 +305,7 @@ if (!existsSync(sortie)) {
         formulesVues.add(k)
         verifier('formules identiques à la page d\'origine', calcul !== undefined && formules.has(k) && serre(calcul) === serre(formules.get(k)), chemin + ' ' + k + ' : « ' + calcul + ' » au lieu de « ' + formules.get(k) + ' »')
       }
-      if (ancien !== undefined) { memes++; verifier('nombres identiques à la page d\'origine', serre(ancien) === serre(m[2]), chemin + ' ' + k + ' : « ' + m[2] + ' » au lieu de « ' + ancien + ' »') }
+      if (ancien !== undefined && !oppose) { memes++; verifier('nombres identiques à la page d\'origine', serre(ancien) === serre(m[2]), chemin + ' ' + k + ' : « ' + m[2] + ' » au lieu de « ' + ancien + ' »') }
     }
   }
   verifier('nombres identiques à la page d\'origine', memes > 100, 'seulement ' + memes + ' nombres rapprochés')

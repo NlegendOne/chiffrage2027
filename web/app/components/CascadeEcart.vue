@@ -2,7 +2,7 @@
 import type { Segment, Nombre } from '~/utils/grille'
 
 // Cascade de l'écart entre annoncé et vérifié : une ligne par étape, lue de haut en bas. La barre d'un poste part d'où
-// s'arrête la précédente ; les montants sont ceux de la liste placée dessous. Affichage seul (choix de l'auteur du 16/12/2026).
+// s'arrête la précédente ; un poste s'affiche par son effet sur le solde. Affichage seul (choix de l'auteur du 16/12/2026).
 const props = defineProps<{ etapes: { libelle: string, valeur: Segment, de: number, a: number, type: 'annonce' | 'poste' | 'verifie' }[] }>()
 const bornes = computed(() => {
   const v = props.etapes.flatMap(e => [e.de, e.a]).concat(0)
@@ -15,7 +15,7 @@ const estNombre = (s: Segment): s is Nombre => typeof s === 'object' && 'n' in s
 </script>
 
 <template>
-  <figure class="cascade mb-4 max-w-xl" data-cascade>
+  <figure class="cascade mt-4 max-w-xl" data-cascade>
     <figcaption class="mb-2 text-sm leading-relaxed text-muted">Du total annoncé au solde vérifié, poste par poste.</figcaption>
     <ol class="space-y-2.5">
       <li v-for="(e, i) in etapes" :key="i" :class="e.type === 'poste' ? '' : 'font-medium text-highlighted'">

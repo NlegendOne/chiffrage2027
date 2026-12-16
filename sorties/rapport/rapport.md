@@ -4068,6 +4068,12 @@ Les changements de résultat de la grille que les corrections ci-dessous décriv
 
 **Fiches hors du dossier et simulateur : deux lignes retirées (16 décembre 2026).** La mention « État au » ne figure plus en tête des fiches gardées hors du dossier (Bernard Cazeneuve, François Ruffin, Marine Tondelier) : ces fiches ne sont plus mises à jour, et chacune dit à quelle date elle a été arrêtée. La phrase qui nommait, en tête du simulateur « Et pour moi ? », les candidats retirés est supprimée : leurs fiches restent dans le rapport et sur la page des candidats. Aucun texte d'analyse, aucun calcul ne change.
 
+<!--c:C-2026-12-16-04-->
+
+*En bref : Sur chaque fiche, l'écart entre ce que le programme annonce et ce qui est vérifié se lit en cascade, cause par cause ; aucun résultat ne change.*
+
+**Fiches des candidats : l'écart entre annoncé et vérifié se lit en cascade (16 décembre 2026).** Sur la fiche de chaque candidat de la grille, la ligne « D'où vient l'écart » montre désormais le chemin du total annoncé au solde vérifié : une barre par cause de l'écart, dans le même ordre qu'avant. Chaque cause est affichée par son effet sur le solde : un montant négatif le fait reculer, un montant positif le relève. La liste à puces qui donnait ces mêmes montants est remplacée par la cascade. Règle d'affichage : aucun montant, aucun calcul ne change.
+
 #### 15 décembre 2026
 
 <!--c:C-2026-12-15-01-->
