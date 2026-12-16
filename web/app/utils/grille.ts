@@ -213,12 +213,14 @@ export function lireGrille(D: any, AXE: any) {
     return s
   }
 
-  function ecart(c: any): Segment[] {
+  // « fiche » : sur la fiche d'un candidat, l'écart est une distance, affichée sans signe « + » au-dessus de la cascade, dont les postes
+  // portent le signe de leur effet (choix de l'auteur du 16/12/2026). La page de comparaison garde le texte de la page d'origine.
+  function ecart(c: any, fiche = false): Segment[] {
     const g = c.grille
     if (g.liste_a_part) return [SANS]
     const an = g.ca_tient.annonce
     if (an.ecart_md === null || an.ecart_md === undefined) return [{ nul: 'Sans objet : trop peu d\'annonces chiffrées' }]
-    const s: Segment[] = [md(c, 'ca_tient.annonce.ecart_md', 1, { s: true, u: 'Md€' }), ' entre ce qu\'il annonce et ce que nous avons pu vérifier']
+    const s: Segment[] = [md(c, 'ca_tient.annonce.ecart_md', 1, { s: !fiche, u: 'Md€' }), ' entre ce qu\'il annonce et ce que nous avons pu vérifier']
     if (an.postes.length) {
       s.push(' : ')
       an.postes.forEach((x: any, i: number) => {

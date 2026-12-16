@@ -104,7 +104,7 @@ const sections = [
             </div>
             <div v-for="l in lignes" :key="l[0]" class="ligne-detail">
               <dt><Libelle :t="l[0]"><Terme v-if="termeDeLigne(l[0])" :t="termeDeLigne(l[0])!" :titre="l[0]" /><InfoBulle v-else-if="regleDeLigne(l[0])" :titre="l[0]" :texte="regleDeLigne(l[0])" :libelle="'Règle de méthode : ' + l[0]" /></Libelle></dt>
-              <dd><Resultat :parts="l[1](c)" :sans-postes="l[1] === g.ecart && !!etapesCascade" /><CascadeEcart v-if="l[1] === g.ecart && etapesCascade" :etapes="etapesCascade" /></dd>
+              <dd><Resultat :parts="l[1] === g.ecart && etapesCascade ? g.ecart(c, true) : l[1](c)" :sans-postes="l[1] === g.ecart && !!etapesCascade" /><CascadeEcart v-if="l[1] === g.ecart && etapesCascade" :etapes="etapesCascade" /></dd>
             </div>
             <div v-if="ct.mesures_fragiles.length" class="ligne-detail">
               <dt><Libelle t="Mesures juridiquement fragiles"><InfoBulle titre="Mesures juridiquement fragiles" :texte="regleDeLigne('Mesures juridiquement fragiles')" libelle="Règle de méthode : mesures juridiquement fragiles" /></Libelle></dt>
