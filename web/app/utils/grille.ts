@@ -229,6 +229,24 @@ export function lireGrille(D: any, AXE: any) {
     return s
   }
 
+  // Cascade de l'écart : du total annoncé au solde vérifié, une étape par poste de l'écart, dans l'ordre de la liste.
+  // Aucun calcul nouveau : chaque nombre est celui de la liste, avec la même clé ; « de » et « a » ne servent qu'à placer les barres.
+  function cascade(c: any): { libelle: string, valeur: Segment, de: number, a: number, type: 'annonce' | 'poste' | 'verifie' }[] | null {
+    const g = c.grille
+    if (g.liste_a_part) return null
+    const an = g.ca_tient.annonce
+    if (an.ecart_md === null || an.ecart_md === undefined || !an.postes.length) return null
+    const E = [{ libelle: 'Ce que le programme annonce', valeur: md(c, 'ca_tient.annonce.solde_md', 1, { s: true, u: 'Md€' }), de: 0, a: an.solde_md as number, type: 'annonce' as const }]
+    let cours: number = an.solde_md
+    const etapes: ReturnType<typeof cascade> = [...E]
+    an.postes.forEach((x: any, i: number) => {
+      etapes!.push({ libelle: x.poste.charAt(0).toUpperCase() + x.poste.slice(1), valeur: md(c, 'ca_tient.annonce.postes.' + i + '.montant_md', 1, { s: true, u: 'Md€' }), de: cours, a: cours - x.montant_md, type: 'poste' })
+      cours -= x.montant_md
+    })
+    etapes!.push({ libelle: 'Ce que nous avons pu vérifier', valeur: md(c, 'ca_tient.solde_2032_md', 1, { s: true, u: 'Md€' }), de: 0, a: g.ca_tient.solde_2032_md, type: 'verifie' })
+    return etapes
+  }
+
   function strict(c: any): Segment[] {
     const g = c.grille
     if (g.liste_a_part) return [SANS]
@@ -395,6 +413,6 @@ export function lireGrille(D: any, AXE: any) {
   return {
     GM, CH, PT, CHEMIN, tous, grille, aPart, hors, comptes, sensAxe, AX, niveau, lignesNiveaux, ax, reserves,
     reponse, caTient, annonce, ecart, strict, avecFragiles, chiffresFiables, transparence, listeFragiles, choix,
-    phrase, reperes, barres, lignesFiche, echelle, toutesLignes, compteLignes, tuiles, formule
+    phrase, reperes, barres, lignesFiche, echelle, toutesLignes, compteLignes, tuiles, formule, cascade
   }
 }
