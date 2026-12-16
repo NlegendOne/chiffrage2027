@@ -12,7 +12,7 @@ import { executerBudget, executerPourMoi, texte } from './origine.mjs'
 import { sansInsecables, typo } from '../app/utils/typo.mjs'
 import { fmt, lire } from '../app/utils/format.ts'
 import { lireGrille, texteSegments } from '../app/utils/grille.ts'
-import { creerSimulateur, montant, NIVEAUX, noteRetires, PALIERS_TRANSMISSION, STATUT_MENAGES } from '../app/utils/simulateur.ts'
+import { creerSimulateur, montant, NIVEAUX, PALIERS_TRANSMISSION, STATUT_MENAGES } from '../app/utils/simulateur.ts'
 import { T_BUDGET, T_MENAGES, T_SITE } from '../app/utils/textes.ts'
 
 const web = fileURLToPath(new URL('..', import.meta.url))
@@ -183,7 +183,7 @@ for (const code of codes) {
 
 const ancienMenages = executerPourMoi(pageMenages, '')
 // Candidats retirés : absents du simulateur, nommés sous l'en-tête de la page.
-pareil('simulateur, candidats retirés', noteRetires(M.candidats), ancienMenages.apres('.def-fac') || '', 'note des candidats retirés')
+pareil('simulateur, candidats retirés', '', ancienMenages.apres('.def-fac') || '', 'aucune note des candidats retirés en tête du simulateur')
 // Le profil de transmission (C6) n'est plus un profil type : il se lit dans le bloc « Transmission », contrôlé plus bas.
 for (const ct of M.cas_types.filter(x => x.id !== 'C6')) {
   const html = ancienMenages.profil(ct.id)

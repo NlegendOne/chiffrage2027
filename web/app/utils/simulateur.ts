@@ -1,8 +1,7 @@
 // Logique d'affichage du simulateur « Et pour moi ? » : reprise, fonction par fonction, de la page d'origine
 // (gabarit et-pour-moi.html). Les montants viennent du moteur, inchangé ; ici, aucun calcul sur eux hors arrondi d'affichage.
 // Le script de contrôle compare ces sorties à celles de la page d'origine pour une série de situations.
-import { d10, dfr, dLong, eur10, fmt, grp, plage } from './format.ts'
-import { T_MENAGES } from './textes.ts'
+import { d10, dfr, eur10, fmt, grp, plage } from './format.ts'
 
 export interface Etat {
   situation: string, couple: boolean, enfants: number, moins3: boolean, y1: boolean, y2: boolean
@@ -16,13 +15,6 @@ export const NIVEAUX: Record<Niveau, string> = { P: 'Paramètres publiés', L: '
 export const NIV: Record<string, Niveau> = { 'paramètres publiés': 'P', 'hypothèse de lecture': 'L', 'illustration': 'I' }
 export const STATUT_MENAGES: Record<string, string> = {
   declare: 'Candidature déclarée', primaire: 'Candidature conditionnelle', potentiel: 'Candidature non confirmée', retire: 'Candidature retirée'
-}
-
-// Note des candidats retirés, sous l'en-tête de la page : nom et date de retrait lus dans les données (16/12/2026).
-export function noteRetires(candidats: any[]): string {
-  const r = candidats.filter(c => c.statut === 'retire').sort((a, b) => String(a.statut_date).localeCompare(String(b.statut_date)))
-  if (!r.length) return ''
-  return r.map(c => c.nom + ' (' + STATUT_MENAGES.retire!.toLowerCase() + ' le ' + dLong(c.statut_date) + ')').join(', ') + ' : ' + (r.length > 1 ? T_MENAGES.retires : T_MENAGES.retire)
 }
 export const SITUATIONS: [string, string][] = [
   ['salarie_non_cadre', 'Salarié non cadre'], ['salarie_cadre', 'Salarié cadre'], ['retraite', 'Retraité'], ['independant', 'Indépendant au réel']

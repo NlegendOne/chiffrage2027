@@ -704,7 +704,7 @@ def construire(sortie):
         corps = ('<header class="site-tete wrap"><p class="fil"><a href="/">Les candidats</a></p>'
                  '<h1>' + e(titre_h1) + '</h1>'
                  '<p class="chapo">' + e(c["parti"]) + ' · <span class="statut">' + e(statut) + '</span></p>'
-                 + (tete_verdicts(cid) if en_grille else '<p class="fil">État au ' + ETAT_AU_LONG + '.</p>') +
+                 + (tete_verdicts(cid) if en_grille else '' if groupe == "retire" else '<p class="fil">État au ' + ETAT_AU_LONG + '.</p>') +
                  '<ul class="acces"><li><a href="/le-budget/#fiches">Le budget : toutes les fiches</a></li>'
                  + ('<li><a href="/et-pour-moi/">Et pour moi ?</a></li>' if groupe != "retire" else "")
                  + '<li><a href="#detail">Le détail des calculs</a></li></ul></header>'
