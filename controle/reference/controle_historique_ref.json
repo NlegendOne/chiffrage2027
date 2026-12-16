@@ -6,6 +6,18 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 16/12/2026, suite | **David Lisnard, erreur corrigée.** Aucune source ne dit q",
+"nombres": [
+"40",
+"20",
+"40",
+"6,67",
+"243,1",
+"236,4"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 16/12/2026 | **Retrait de Marine Tondelier.** Les adhérents des Écologistes on",
 "nombres": []
 },
@@ -466,6 +478,14 @@
 "section": "### Résultats qui ont changé",
 "debut": "| Date | Candidat | Axe | Avant | Après | Correction |",
 "nombres": []
+},
+{
+"section": "### Résultats qui ont changé",
+"debut": "| 16 décembre 2026 | David Lisnard | « Et le déficit ? » | Creuse le déficit de ",
+"nombres": [
+"236,4",
+"243,1"
+]
 },
 {
 "section": "### Résultats qui ont changé",
@@ -2094,6 +2114,29 @@
 "section": "### Méthode, choix de calcul et présentation",
 "debut": "**Ce qui change dans la méthode.** Un « solde strict » est publié à côté du sold",
 "nombres": []
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Chez David Lisnard, la hausse de 20 % des salaires des enseignants es",
+"nombres": [
+"20",
+"6,67",
+"236,4",
+"243,1"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**David Lisnard : un motif inexact corrigé, la hausse des enseignants désormais ",
+"nombres": [
+"40",
+"40",
+"20",
+"40",
+"6,67",
+"243,1",
+"236,4"
+]
 },
 {
 "section": "### Erreurs corrigées et données mises à jour",

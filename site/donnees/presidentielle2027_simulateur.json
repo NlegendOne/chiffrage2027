@@ -6566,10 +6566,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -236.42,
-          "solde_2032_points": -7.83,
-          "solde_avec_fragiles_md": -233.63,
-          "solde_avec_fragiles_points": -7.74,
+          "solde_2032_md": -243.09,
+          "solde_2032_points": -8.05,
+          "solde_avec_fragiles_md": -240.3,
+          "solde_avec_fragiles_points": -7.96,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -6587,7 +6587,7 @@
             "solde_points": 0.16,
             "annonces_chiffrees": 14,
             "mention": null,
-            "ecart_md": 241.22,
+            "ecart_md": 247.89,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -6603,7 +6603,7 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 39.3
+                "montant_md": 45.97
               },
               {
                 "poste": "autres lectures de l'auteur",
@@ -6614,7 +6614,7 @@
             "annonce_globale": null,
             "bilan_candidat": null
           },
-          "solde_strict_md": -240.42,
+          "solde_strict_md": -247.09,
           "credite_au_seul_chiffre_md": 4.0
         },
         "il_dit_vrai": {
@@ -6755,7 +6755,7 @@
           "repere": "59 700 € par poste (calcul de l'auteur, méthode, § 2 : rémunération des salariés des administrations publiques en 2025, cotisations employeur comprises, divisée par leur emploi en équivalent temps plein, Insee, comptes nationaux ; même coût par poste pour tous les candidats) ; 450 000 postes = 26,87",
           "origine_comparaison": "calcul de l'auteur à partir de données officielles (Insee)",
           "annee_comparaison": "2025",
-          "traitement_solde_2032": "Le candidat annonce un objectif de 450 000 postes d'agents publics en moins « à la fin du quinquennat », pour « une économie de 30 milliards d'euros par an » (discours de Lyon du 13/12/2026, lu par sa transcription, qui écrit « 4500 postes » par erreur). Repère : 450 000 x 59 700 € par poste (méthode, § 2) = 26,87 Md€, le même coût par poste que pour tous les candidats. Nous comptons 26,87 Md€, le repère : le montant annoncé le dépasse de 3,13 Md€. Même traitement que la ligne des 400 000 départs non remplacés de Bruno Retailleau. Ces postes font partie de ses 200 Md€ d'économies, dont la part non détaillée est réduite d'autant. Historique : jusqu'au 14/12/2026, la ligne portait « 400 000 à 450 000 » agents en moins, sans montant du candidat (page de son mouvement du 27/11/2026), et l'auteur comptait 400 000 x 59 700 € = 23,88 Md€.",
+          "traitement_solde_2032": "Le candidat annonce un objectif de 450 000 postes d'agents publics en moins « à la fin du quinquennat », pour « une économie de 30 milliards d'euros par an » (discours de Lyon du 13/12/2026, lu par sa transcription, qui écrit « 4500 postes » par erreur). Repère : 450 000 x 59 700 € par poste (méthode, § 2) = 26,87 Md€, le même coût par poste que pour tous les candidats. Nous comptons 26,87 Md€, le repère : le montant annoncé le dépasse de 3,13 Md€. Même traitement que la ligne des 400 000 départs non remplacés de Bruno Retailleau. Ces postes font partie de ses 200 Md€ d'économies, dont la part non détaillée est réduite d'autant. Le candidat veut aussi des fonctionnaires « bien mieux payés » et décrit, pour la mairie de Cannes, un partage des économies de non-remplacement dont une moitié revient aux agents (discours de la Mutualité du 20/01/2026) ; il ne donne aucune part pour l'État : rien n'est déduit de ces 26,87 Md€. Historique : jusqu'au 14/12/2026, la ligne portait « 400 000 à 450 000 » agents en moins, sans montant du candidat (page de son mouvement du 27/11/2026), et l'auteur comptait 400 000 x 59 700 € = 23,88 Md€.",
           "fragile": false,
           "compte_pour_il_dit_vrai": true,
           "ecart_min_md": 3.135,
@@ -14168,6 +14168,13 @@
       "auteur": "Les Écologistes",
       "date": "2026-12-13",
       "url": "https://www.lesecologistes.fr/posts/548xK1CZVif6lgjPDXeTBP/les-ecologistes-approuvent-l-accord-de-coalition-avec-la-france-insoumise"
+    },
+    {
+      "id": "S525",
+      "titre": "Discours du meeting de Saint-Raphaël, 3 juillet 2026 : vidéo intégrale (clé d'usage des 200 Md€ d'économies : 60 %, 20 % et 20 % « pour moderniser l'État », vers 1 h 11 min 55)",
+      "auteur": "David Lisnard, meeting de Saint-Raphaël",
+      "date": "2026-07-03",
+      "url": "https://www.youtube.com/live/f3-ZBwDk9a8"
     }
   ]
 }

@@ -18,7 +18,7 @@ FAQ liées (12) : privatiser, où passe l'argent, État-performance, UE, dette, 
 
 ## FAQ (105 questions, liste dans faq_urls.txt ; « réponse en quelques lignes, citations datées et sourcées »)
 ### dette / le-programme-de-david-lisnard-est-il-chiffre (navigateur, en entier ; mis à jour le 16/10/2026)
-- « 200 milliards d'euros de baisse de la dépense publique documentés avec Nouvelle Énergie, soit environ sept points de PIB en fin de quinquennat, et vise 300 milliards » ; « en année pleine en fin de quinquennat » (La Gagne 29/08/2026 ; AFER 30/09/2026).
+- « 200 milliards d'euros de baisse de la dépense publique documentés avec Nouvelle Énergie, soit environ sept points de PIB en fin de quinquennat, et vise 300 milliards » ; « en année pleine en fin de quinquennat » (La Gagne 29/08/2026 ; AFER 29/09/2026).
 - Variations reconnues par le parti : 100 Md€ « sur le train de vie de l'État » (publication du 23/04/2026 : 20 pour désendetter, 20 aux entreprises, 60 aux Français) ; 200 documentés ; 300 visés.
 - Point de départ : dépense publique 57,5 % du PIB ; 7 points de moins ; écart de 12 points avec les Pays-Bas.
 - Mesures chiffrées une à une : 5 ans de résidence pour les allocations non contributives = 8 Md€/an ; alignement de la CSG des actifs sur les inactifs (9,2 % et 6,6 %, « de mémoire ») financé par la réduction d'un tiers puis de moitié des organismes jugés inutiles (pas de montant).
@@ -31,7 +31,7 @@ Trois gisements : ~1 200 agences et opérateurs créés en 25 ans (420 000 à 44
 ### dette / face-a-la-dette (16/10/2026)
 Pas de chiffre de déficit ni d'année cible (« the page gives no deficit figure and no target year »). 40 Md€ au désendettement ; intérêts > 50 Md€ (2024).
 ### dette / ou-passe-l-argent-public : agences « 83 milliards » (29/11/2025), 420 000 agents ; aucune économie chiffrée.
-### dette / reduire-le-nombre-de-fonctionnaires : « ne remplaçant plus l'ensemble des cinq cent mille départs annuels » (Saint-Raphaël 03/07/2026) ; 20 % « modernisation de l'État » finance la hausse de rémunération des agents de terrain (CONTRADICTION : la même part de 20 % va à la dette ailleurs).
+### dette / reduire-le-nombre-de-fonctionnaires : « ne remplaçant plus l'ensemble des cinq cent mille départs annuels » (Saint-Raphaël 03/07/2026) ; « moins de fonctionnaires, mais mieux payés », sans lien avec les 20 % de « modernisation de l'État » (corrigé le 16/12/2026 : la note disait à tort que ces 20 % finançaient la hausse de rémunération des agents ; copie de la page du 27/11/2026 relue).
 ### dette / reduire-les-depenses-publiques : dépense publique « sous 50 % du PIB en dix ans » contre 57 % ; « 200 milliards d'euros d'économies par an » (livre Ainsi va la France) ; 350 Md€ d'écart avec les Pays-Bas (12 points).
 Incohérences d'horizon : 200 Md€ « en fin de quinquennat » (FAQ chiffrage) contre « en dix ans » (livre, même FAQ) ; 7 points de PIB en 5 ans contre 57 % -> < 50 % en 10 ans.
 ### pouvoir d'achat et fiscalité (lus : 8 sur 15 au détail, les autres plus bas)

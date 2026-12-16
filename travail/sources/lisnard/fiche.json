@@ -45,7 +45,7 @@
    "montant": 40,
    "unite": "Md€/an",
    "source": "L11",
-   "precision": "enveloppe (20 %) ; la seconde formulation (Saint-Raphaël, 03/07/2026) finance des hausses de rémunération"
+   "precision": "enveloppe (20 %) ; dette (Mutualité, 20/01/2026) puis « moderniser l'État » (Saint-Raphaël, 03/07/2026) ; aucune source ne rattache des hausses de rémunération à cette enveloppe (corrigé le 16/12/2026)"
   },
   {
    "id": "A6",
@@ -180,7 +180,7 @@
  "incoherences": [
   "Horizon : 200 Md€ « en année pleine en fin de quinquennat » (FAQ chiffrage) contre « 200 milliards d'euros d'économies par an » et dépense « sous 50 % du PIB en dix ans » (livre, cité par la FAQ).",
   "Montant : 100 Md€ (publication du 23/04/2026), 200 « documentés », 300 « visés » ; « les 300 milliards visés ne sont pas encore établis ».",
-  "Les 40 derniers Md€ vont à la dette (FAQ) ou à « la modernisation de l'État », c'est-à-dire à des hausses de rémunération (Saint-Raphaël, 03/07/2026), alors que la règle interdit de financer des dépenses nouvelles.",
+  "Les 40 derniers Md€ vont à la dette (FAQ) ou à « la modernisation de l'État » (Saint-Raphaël, 03/07/2026 ; corrigé le 16/12/2026 : aucune source ne dit que cette part finance des hausses de rémunération), alors que la règle interdit de financer des dépenses nouvelles.",
   "Agences : 420 000, 440 000, 480 000 ou 500 000 agents ; 83 ou 100 Md€ de dépenses.",
   "« Cinq cent mille départs annuels » : ordre de grandeur des sorties toutes causes, pas des départs à la retraite (144 000 en 2025).",
   "Âge légal : 65 ans « impératif national urgent » (axe 2) contre « aucun âge chiffré » et refus de revenir sur la réforme de 2023 (FAQ retraites).",
@@ -384,7 +384,7 @@
     "nature": "coût",
     "montant_candidat": 40,
     "categorie": "lecture du candidat",
-    "traitement": "deux affectations dites par le candidat (dette dans la FAQ, hausses de rémunération à Saint-Raphaël) : la moins favorable, dépense de 40, est retenue ; 0 au bout favorable",
+    "traitement": "affectation dite deux fois par le candidat (dette le 20/01/2026, modernisation de l'État le 03/07/2026) : la version la plus récente, dépense de 40, est retenue ; 0 dans l'autre hypothèse (corrigé le 16/12/2026)",
     "retenu": -40,
     "favorable": 0,
     "defavorable": -40,
