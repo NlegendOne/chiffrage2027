@@ -883,7 +883,7 @@ def construire(sortie):
                "", "## Dates et versions", "",
                "- « État au » (" + ETAT_AU + ") : jour de la dernière source lue dont les données tiennent compte.",
                "- Dernière publication (" + DATE_SITE + ") : jour de la dernière publication datée.",
-               "- Chaque publication garde une copie à une adresse datée, jamais réécrite ensuite : " + DOMAINE + "/versions/AAAA-MM-JJ/ (celle du jour : " + DOMAINE + "/versions/" + DATE_SITE + "/). Les pages sans date dans l'adresse sont toujours la version à jour.",
+               "- Chaque publication garde une copie à une adresse datée, jamais réécrite ensuite : le chemin « /versions/ » suivi de la date au format AAAA-MM-JJ (celle du jour : " + DOMAINE + "/versions/" + DATE_SITE + "/). Les pages sans date dans l'adresse sont toujours la version à jour.",
                "- Un chiffre peut changer d'une publication à l'autre : chaque changement est daté et expliqué sur la page Corrections.",
                "", "## Données ouvertes", "",
                "- [Index des fichiers](" + DOMAINE + "/donnees/index.json) : tables (CSV), schéma, grille calculée et jeu publié (JSON), avec tailles et empreintes.",

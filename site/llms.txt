@@ -61,7 +61,7 @@ Chaque programme a deux soldes en 2032, affichés à égalité : « ce que le pr
 
 - « État au » (2026-12-16) : jour de la dernière source lue dont les données tiennent compte.
 - Dernière publication (2026-12-16) : jour de la dernière publication datée.
-- Chaque publication garde une copie à une adresse datée, jamais réécrite ensuite : https://chiffrage2027.fr/versions/AAAA-MM-JJ/ (celle du jour : https://chiffrage2027.fr/versions/2026-12-16/). Les pages sans date dans l'adresse sont toujours la version à jour.
+- Chaque publication garde une copie à une adresse datée, jamais réécrite ensuite : le chemin « /versions/ » suivi de la date au format AAAA-MM-JJ (celle du jour : https://chiffrage2027.fr/versions/2026-12-16/). Les pages sans date dans l'adresse sont toujours la version à jour.
 - Un chiffre peut changer d'une publication à l'autre : chaque changement est daté et expliqué sur la page Corrections.
 
 ## Données ouvertes

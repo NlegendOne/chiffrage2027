@@ -2,8 +2,8 @@
 """Données ouvertes du site : les tables de donnees/ et les deux sorties que les pages affichent, servies telles quelles à
 l'adresse stable /donnees/ (choix de l'auteur du 07/12/2026, appliqué le 08/12/2026 ; licence CC BY 4.0).
 
-Rien n'est calculé ni réécrit ici : chaque fichier servi est la copie d'un fichier du dépôt. Seuls l'index (index.json) et le
-mode d'emploi (LISEZ-MOI.md) sont générés, sans aucun résultat : noms de fichiers, descriptions du schéma, tailles, empreintes, dates.
+Rien n'est calculé ni réécrit ici : chaque fichier servi est la copie d'un fichier du dépôt. Seuls l'index (index.json), le
+mode d'emploi (LISEZ-MOI.md) et la page d'accueil du dossier (index.html, qui renvoie vers eux : l'adresse /donnees/ doit répondre) sont générés, sans aucun résultat : noms de fichiers, descriptions du schéma, tailles, empreintes, dates.
 
 Trois usages, appelés par chaine.sh hors de l'étape du site (generation/site/publier.py n'est pas modifié) :
   python3 generation/donnees_ouvertes.py                    contrôles seuls, aucune écriture
@@ -101,13 +101,36 @@ def construire():
           "| Fichier | Contenu |", "| --- | --- |"]
     md += ["| [%s](%s) | %s |" % (e["fichier"], e["fichier"], e["description"].replace("|", "\\|")) for e in entrees]
     fichiers["LISEZ-MOI.md"] = ("\n".join(md) + "\n").encode("utf-8")
+    # Page d'accueil du dossier : l'adresse /donnees/, donnée comme adresse stable, doit répondre (16/12/2026). Elle n'est pas
+    # dans l'index : ce n'est pas une donnée. Elle renvoie à la page « Données et code » et ne demande pas à être indexée.
+    fichiers["index.html"] = ("""<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="%(d)s/donnees-et-code/">
+<title>Données ouvertes · chiffrage2027.fr</title>
+<style>body{font:1rem/1.6 system-ui,sans-serif;max-width:40rem;margin:3rem auto;padding:0 1.25rem;color:#1f2a44}a{color:#1d4ed8}</style>
+</head>
+<body>
+<h1>Données ouvertes de chiffrage2027.fr</h1>
+<p>Les tables de données et les sorties calculées du site sont servies ici telles quelles, sous licence CC BY 4.0.</p>
+<ul>
+<li><a href="/donnees-et-code/">Données et code</a> : la présentation des données, du code et de la licence.</li>
+<li><a href="LISEZ-MOI.md">LISEZ-MOI.md</a> : la liste des fichiers et ce qu'il faut lire avant de les réutiliser.</li>
+<li><a href="index.json">index.json</a> : l'index complet (taille, empreinte, nombre de lignes).</li>
+</ul>
+</body>
+</html>
+""" % {"d": DOMAINE}).encode("utf-8")
     for nom, b in sorted(fichiers.items()):
         t = b.decode("utf-8")
         for motif in INTERDITS:
             m = re.search(motif, t)
             if m:
                 erreurs.append("adresse ou identifiant de session de l'assistant dans %s : %s" % (nom, t[max(0, m.start() - 30):m.end() + 20].replace("\n", " ")))
-    for nom in ("index.json", "LISEZ-MOI.md"):
+    for nom in ("index.json", "LISEZ-MOI.md", "index.html"):
         if "—" in fichiers[nom].decode("utf-8"):
             erreurs.append("tiret cadratin dans " + nom)
     if (index["etat_au"], index["derniere_publication"]) != (jeu["meta"]["date_recherche"], jeu["meta"]["date_mise_a_jour"]):
