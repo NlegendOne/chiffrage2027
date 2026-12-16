@@ -637,7 +637,7 @@ Solde 2032 vérifié sans les mesures fragiles, en Md€ et en points de PIB (ca
 
 ### Deux soldes : ce que le programme annonce, ce que nous avons pu vérifier
 
-« Annoncé » : le total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur, règle du 23/11/2026) ; les économies non détaillées et les mesures juridiquement fragiles y entrent, les mesures qu'il ne chiffre pas n'y entrent pas. L'écart entre l'annoncé et le vérifié se lit en cinq postes, en Md€ (un poste positif : l'annonce est plus favorable au solde que notre vérification). « Solde strict » : le solde vérifié sans les économies et recettes créditées au seul chiffre du candidat (annexe B, règle 2), publié hors de la grille.
+« Annoncé » : le total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur, règle du 23/11/2026) ; les économies non détaillées et les mesures juridiquement fragiles y entrent, les mesures qu'il ne chiffre pas n'y entrent pas. L'écart entre l'annoncé et le vérifié se lit en cinq postes, en Md€, chacun donné par son effet sur le solde : un poste négatif fait reculer le solde vérifié par rapport à l'annoncé, un poste positif le relève ; l'annoncé plus les cinq postes donne le vérifié. « Solde strict » : le solde vérifié sans les économies et recettes créditées au seul chiffre du candidat (annexe B, règle 2), publié hors de la grille.
 
 [[deux-soldes:annexe]]
 

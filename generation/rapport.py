@@ -202,13 +202,14 @@ def bloc_fiche(c, quoi, gr):
 def bloc_deux_soldes_essentiel(jeu):
     G = tri_deux_soldes(grille_candidats(jeu))
     chemin = jeu["meta"]["grille"]["ca_tient"]["chemin_md"]
+    # L'écart est une distance, donnée sans signe ; un poste est donné par son effet sur le solde, comme sur les fiches (choix de l'auteur du 16/12/2026).
     rows = ["| Candidat | Ce que le programme annonce (Md€, 2032) | Ce que nous avons pu vérifier (Md€, 2032) | Écart | Premier poste de l'écart |", "| --- | --- | --- | --- | --- |"]
     for c in G:
         ct = c["grille"]["ca_tient"]
         an = ct["annonce"]
         gros = max(an["postes"] or [{"poste": "", "montant_md": 0}], key=lambda x: abs(x["montant_md"]))
         rows.append(f"| {c['nom']} | {f1(an['solde_md']) if an['solde_md'] is not None else 'trop peu d' + chr(39) + 'annonces chiffrées'} | {f1(ct['solde_2032_md'])} | "
-                    f"{f1(an['ecart_md']) if an['ecart_md'] is not None else 'sans objet'} | {COURT.get(gros['poste'], '') + (' ' + f1(gros['montant_md']) if gros['poste'] else '')} |")
+                    f"{fmt(an['ecart_md'], 1) if an['ecart_md'] is not None else 'sans objet'} | {COURT.get(gros['poste'], '') + (' ' + f1(-gros['montant_md']) if gros['poste'] else '')} |")
     na = sum(1 for c in G if (c["grille"]["ca_tient"]["annonce"]["solde_md"] or -1e9) >= chemin)
     rows += ["", f"Sur leurs propres chiffres, {na} programme{'s' if na > 1 else ''} ramèneraient le déficit sous 3 % en 2032 (calcul de l'auteur : total des annonces chiffrées "
                  "de chaque candidat, au niveau de 2032, sans correction par un repère). Le détail de l'écart, poste par poste, est en annexe A."]
@@ -224,7 +225,7 @@ def bloc_deux_soldes_annexe(jeu):
         an = ct["annonce"]
         po = {x["poste"]: x["montant_md"] for x in an["postes"] or []}
         rows.append(f"| {c['nom']} | {f1(an['solde_md'])} | {an['annonces_chiffrees']} | " +
-                    " | ".join(f1(po.get(p, 0.0)) if an["ecart_md"] is not None else "sans objet" for p in GR.POSTES) +
+                    " | ".join(f1(-po[p] if po.get(p) else 0.0) if an["ecart_md"] is not None else "sans objet" for p in GR.POSTES) +
                     f" | {f1(ct['solde_2032_md'])} | {f1(ct['solde_strict_md'])} |")
     rows += ["", "", "**Bilans publiés dans les programmes.** Quand un programme publie lui-même un total en euros, il est donné ici, avec l'écart à notre total des annonces "
                  "et sa cause. Les autres programmes ne donnent qu'une cible en pourcentage du PIB, ou aucun total.", ""]

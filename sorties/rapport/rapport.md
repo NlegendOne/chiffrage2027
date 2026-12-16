@@ -43,17 +43,17 @@ Dans chaque case, les noms sont rangés par ordre alphabétique. Première ligne
 
 | Candidat | Ce que le programme annonce (Md€, 2032) | Ce que nous avons pu vérifier (Md€, 2032) | Écart | Premier poste de l'écart |
 | --- | --- | --- | --- | --- |
-| Gabriel Attal | +23,3 | -60,9 | +84,3 | non détaillé ou non crédité +53,8 |
-| Nicolas Dupont-Aignan | +104,0 | -96,1 | +200,1 | non détaillé ou non crédité +130,0 |
-| Raphaël Glucksmann | -46,0 | -89,8 | +43,8 | non chiffré par le candidat +43,8 |
-| Marine Le Pen | +105,3 | -88,7 | +193,9 | non détaillé ou non crédité +153,5 |
-| David Lisnard | +4,8 | -243,1 | +247,9 | non détaillé ou non crédité +137,0 |
-| Jean-Luc Mélenchon | +16,4 | -218,4 | +234,7 | non chiffré par le candidat +111,9 |
-| Édouard Philippe | +148,0 | -25,9 | +173,9 | non détaillé ou non crédité +170,0 |
-| Natacha Polony | +32,5 | -19,9 | +52,4 | non détaillé ou non crédité +35,0 |
-| Bruno Retailleau | +141,5 | +41,3 | +100,2 | non détaillé ou non crédité +65,1 |
-| Dominique de Villepin | +9,3 | -12,6 | +21,9 | non chiffré par le candidat +21,9 |
-| Éric Zemmour | +140,0 | -62,4 | +202,4 | non détaillé ou non crédité +163,0 |
+| Gabriel Attal | +23,3 | -60,9 | 84,3 | non détaillé ou non crédité -53,8 |
+| Nicolas Dupont-Aignan | +104,0 | -96,1 | 200,1 | non détaillé ou non crédité -130,0 |
+| Raphaël Glucksmann | -46,0 | -89,8 | 43,8 | non chiffré par le candidat -43,8 |
+| Marine Le Pen | +105,3 | -88,7 | 193,9 | non détaillé ou non crédité -153,5 |
+| David Lisnard | +4,8 | -243,1 | 247,9 | non détaillé ou non crédité -137,0 |
+| Jean-Luc Mélenchon | +16,4 | -218,4 | 234,7 | non chiffré par le candidat -111,9 |
+| Édouard Philippe | +148,0 | -25,9 | 173,9 | non détaillé ou non crédité -170,0 |
+| Natacha Polony | +32,5 | -19,9 | 52,4 | non détaillé ou non crédité -35,0 |
+| Bruno Retailleau | +141,5 | +41,3 | 100,2 | non détaillé ou non crédité -65,1 |
+| Dominique de Villepin | +9,3 | -12,6 | 21,9 | non chiffré par le candidat -21,9 |
+| Éric Zemmour | +140,0 | -62,4 | 202,4 | non détaillé ou non crédité -163,0 |
 
 Sur leurs propres chiffres, 5 programmes ramèneraient le déficit sous 3 % en 2032 (calcul de l'auteur : total des annonces chiffrées de chaque candidat, au niveau de 2032, sans correction par un repère). Le détail de l'écart, poste par poste, est en annexe A.
 
@@ -825,21 +825,21 @@ Solde 2032 vérifié sans les mesures fragiles, en Md€ et en points de PIB (ca
 
 ### Deux soldes : ce que le programme annonce, ce que nous avons pu vérifier
 
-« Annoncé » : le total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur, règle du 23/11/2026) ; les économies non détaillées et les mesures juridiquement fragiles y entrent, les mesures qu'il ne chiffre pas n'y entrent pas. L'écart entre l'annoncé et le vérifié se lit en cinq postes, en Md€ (un poste positif : l'annonce est plus favorable au solde que notre vérification). « Solde strict » : le solde vérifié sans les économies et recettes créditées au seul chiffre du candidat (annexe B, règle 2), publié hors de la grille.
+« Annoncé » : le total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur, règle du 23/11/2026) ; les économies non détaillées et les mesures juridiquement fragiles y entrent, les mesures qu'il ne chiffre pas n'y entrent pas. L'écart entre l'annoncé et le vérifié se lit en cinq postes, en Md€, chacun donné par son effet sur le solde : un poste négatif fait reculer le solde vérifié par rapport à l'annoncé, un poste positif le relève ; l'annoncé plus les cinq postes donne le vérifié. « Solde strict » : le solde vérifié sans les économies et recettes créditées au seul chiffre du candidat (annexe B, règle 2), publié hors de la grille.
 
 | Candidat | Annoncé | Annonces chiffrées | Non détaillé ou non crédité | Juridiquement fragile | Corrigé par un repère | Non chiffré par le candidat | Autres lectures | Vérifié | Solde strict |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Gabriel Attal | +23,3 | 9 | +53,8 | 0,0 | +26,7 | +3,8 | 0,0 | -60,9 | -70,9 |
-| Nicolas Dupont-Aignan | +104,0 | 70 | +130,0 | +36,0 | +21,0 | +6,0 | +7,1 | -96,1 | -96,1 |
-| Raphaël Glucksmann | -46,0 | 5 | 0,0 | 0,0 | 0,0 | +43,8 | 0,0 | -89,8 | -89,8 |
-| Marine Le Pen | +105,3 | 123 | +153,5 | +24,3 | +1,1 | 0,0 | +15,0 | -88,7 | -110,2 |
-| David Lisnard | +4,8 | 14 | +137,0 | +9,0 | +15,9 | +46,0 | +40,0 | -243,1 | -247,1 |
-| Jean-Luc Mélenchon | +16,4 | 34 | +48,5 | +15,0 | +59,4 | +111,9 | 0,0 | -218,4 | -218,4 |
-| Édouard Philippe | +148,0 | 5 | +170,0 | 0,0 | +12,3 | -7,1 | -1,3 | -25,9 | -25,9 |
-| Natacha Polony | +32,5 | 6 | +35,0 | 0,0 | 0,0 | +17,4 | 0,0 | -19,9 | -19,9 |
-| Bruno Retailleau | +141,5 | 41 | +65,1 | +4,5 | +17,8 | +3,8 | +9,0 | +41,3 | -26,0 |
-| Dominique de Villepin | +9,3 | 8 | 0,0 | 0,0 | 0,0 | +21,9 | 0,0 | -12,6 | -12,6 |
-| Éric Zemmour | +140,0 | 28 | +163,0 | +33,0 | +11,5 | -5,2 | 0,0 | -62,4 | -98,4 |
+| Gabriel Attal | +23,3 | 9 | -53,8 | 0,0 | -26,7 | -3,8 | 0,0 | -60,9 | -70,9 |
+| Nicolas Dupont-Aignan | +104,0 | 70 | -130,0 | -36,0 | -21,0 | -6,0 | -7,1 | -96,1 | -96,1 |
+| Raphaël Glucksmann | -46,0 | 5 | 0,0 | 0,0 | 0,0 | -43,8 | 0,0 | -89,8 | -89,8 |
+| Marine Le Pen | +105,3 | 123 | -153,5 | -24,3 | -1,1 | 0,0 | -15,0 | -88,7 | -110,2 |
+| David Lisnard | +4,8 | 14 | -137,0 | -9,0 | -15,9 | -46,0 | -40,0 | -243,1 | -247,1 |
+| Jean-Luc Mélenchon | +16,4 | 34 | -48,5 | -15,0 | -59,4 | -111,9 | 0,0 | -218,4 | -218,4 |
+| Édouard Philippe | +148,0 | 5 | -170,0 | 0,0 | -12,3 | +7,1 | +1,3 | -25,9 | -25,9 |
+| Natacha Polony | +32,5 | 6 | -35,0 | 0,0 | 0,0 | -17,4 | 0,0 | -19,9 | -19,9 |
+| Bruno Retailleau | +141,5 | 41 | -65,1 | -4,5 | -17,8 | -3,8 | -9,0 | +41,3 | -26,0 |
+| Dominique de Villepin | +9,3 | 8 | 0,0 | 0,0 | 0,0 | -21,9 | 0,0 | -12,6 | -12,6 |
+| Éric Zemmour | +140,0 | 28 | -163,0 | -33,0 | -11,5 | +5,2 | 0,0 | -62,4 | -98,4 |
 
 
 **Bilans publiés dans les programmes.** Quand un programme publie lui-même un total en euros, il est donné ici, avec l'écart à notre total des annonces et sa cause. Les autres programmes ne donnent qu'une cible en pourcentage du PIB, ou aucun total.
@@ -4079,6 +4079,12 @@ Les changements de résultat de la grille que les corrections ci-dessous décriv
 *En bref : Sur la page de comparaison, les causes de l'écart s'affichent comme sur les fiches, par leur effet sur le solde ; aucun résultat ne change.*
 
 **Page de comparaison : les causes de l'écart affichées comme sur les fiches (16 décembre 2026).** Dans la comparaison de deux programmes, la ligne « D'où vient l'écart » suit la convention des fiches : l'écart entre annoncé et vérifié est donné sans signe, et chaque cause par son effet sur le solde (un montant négatif le fait reculer, un montant positif le relève). Règle d'affichage : aucun montant, aucun calcul ne change.
+
+<!--c:C-2026-12-16-06-->
+
+*En bref : Dans le rapport, les causes de l'écart entre annoncé et vérifié sont données par leur effet sur le solde, comme sur les fiches ; aucun résultat ne change.*
+
+**Rapport : les causes de l'écart données par leur effet sur le solde (16 décembre 2026).** Les deux tableaux du rapport qui décomposent l'écart entre annoncé et vérifié suivent la convention des fiches : l'écart est donné sans signe, et chaque cause par son effet sur le solde (un montant négatif fait reculer le solde vérifié par rapport à l'annoncé). Dans le tableau des deux soldes, l'annoncé plus les cinq causes donne le vérifié. Règle d'affichage : aucun montant, aucun calcul ne change ; les données ouvertes gardent les causes avec le signe de l'écart.
 
 #### 15 décembre 2026
 
