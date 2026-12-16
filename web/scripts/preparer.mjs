@@ -230,7 +230,7 @@ const synthese = { meta: metaCommune, situation_depart: { precisions: jeu.situat
 synthese.sources = sourcesDe(synthese)
 
 function menagesCandidat(c) {
-  const r = garder(c, ['id', 'nom', 'parti', 'statut', 'date_version_programme', 'mention_programme', 'impact_cas_types', 'mesures_menages_non_chiffrables'])
+  const r = garder(c, ['id', 'nom', 'parti', 'statut', 'statut_date', 'date_version_programme', 'mention_programme', 'impact_cas_types', 'mesures_menages_non_chiffrables'])
   const g = c.grille
   r.grille = g ? { ...garder(g, ['liste_a_part', 'retire']), ...(g.ca_tient ? { ca_tient: garder(g.ca_tient, ['solde_2032_md', 'solde_avec_fragiles_md']) } : {}) } : null
   return r

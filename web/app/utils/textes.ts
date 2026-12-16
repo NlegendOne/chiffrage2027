@@ -64,6 +64,7 @@ export const T_MENAGES = poser({
   titre: 'Et pour moi ? Ce que les programmes changeraient pour votre foyer',
   lede: 'Le simulateur applique les mesures chiffrables de chaque programme aux barèmes 2026.',
   retire: 'absent du simulateur, sa fiche reste dans le rapport.',
+  retires: 'absents du simulateur, leurs fiches restent dans le rapport.',
   tri: { trier: 'Trier par gain, à ma demande', revenir: 'Revenir à l\'ordre tiré au hasard', parGain: 'par gain, sur le milieu de chaque fourchette, à votre demande', hasard: 'tiré au hasard à chaque visite' },
   conventions: ['Barèmes 2026', 'Calcul statique', 'En année pleine', 'Sans effet sur l\'emploi ni sur les prix'],
   deuxChiffres: {

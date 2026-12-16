@@ -6,9 +6,9 @@
 
 - [L'essentiel](#lessentiel) : la grille, ce que les programmes annoncent et ce que nous avons pu vérifier, six messages clés, qui a fait ce travail
 - [Glossaire](#glossaire)
-- [Fiches candidats](#fiches-candidats) : [Attal](#gabriel-attal-renaissance) · [Dupont-Aignan](#nicolas-dupont-aignan-debout-la-france) · [Glucksmann](#raphaël-glucksmann-place-publique) · [Le Pen](#marine-le-pen-rassemblement-national) · [Lisnard](#david-lisnard-nouvelle-énergie) · [Mélenchon](#jean-luc-mélenchon-la-france-insoumise) · [Philippe](#édouard-philippe-horizons) · [Polony](#natacha-polony-nous-sommes-la-france) · [Retailleau](#bruno-retailleau-les-républicains) · [Tondelier](#marine-tondelier-les-écologistes) · [Villepin](#dominique-de-villepin-la-france-humaniste) · [Zemmour](#éric-zemmour-reconquête)
+- [Fiches candidats](#fiches-candidats) : [Attal](#gabriel-attal-renaissance) · [Dupont-Aignan](#nicolas-dupont-aignan-debout-la-france) · [Glucksmann](#raphaël-glucksmann-place-publique) · [Le Pen](#marine-le-pen-rassemblement-national) · [Lisnard](#david-lisnard-nouvelle-énergie) · [Mélenchon](#jean-luc-mélenchon-la-france-insoumise) · [Philippe](#édouard-philippe-horizons) · [Polony](#natacha-polony-nous-sommes-la-france) · [Retailleau](#bruno-retailleau-les-républicains) · [Villepin](#dominique-de-villepin-la-france-humaniste) · [Zemmour](#éric-zemmour-reconquête)
   - Liste à part : [Riner](#teddy-riner-sans-étiquette) · [Roussel](#fabien-roussel-pcf)
-  - Hors du dossier : [Cazeneuve](#bernard-cazeneuve-la-convention) · [Ruffin](#françois-ruffin-debout-)
+  - Hors du dossier : [Cazeneuve](#bernard-cazeneuve-la-convention) · [Ruffin](#françois-ruffin-debout-) · [Tondelier](#marine-tondelier-les-écologistes)
 - [Fiches de contexte](#fiches-de-contexte) : [Qui est candidat](#qui-est-candidat) · [Convergences et ruptures](#ce-que-disent-les-candidats--stratégies-cibles-convergences-et-ruptures) · [D'où l'on part](#doù-lon-part) · [Et pour les ménages](#et-pour-les-ménages)
 - [Quand un programme se contredit](#quand-un-programme-se-contredit) : les incohérences relevées dans les documents des candidats
 - Annexes
@@ -25,9 +25,9 @@
 
 Ce que coûtent les programmes des candidats, ce qui en est vérifiable, et ce que cela change pour un ménage, avec les mêmes règles pour tous.
 
-État au 14 décembre 2026. Pages interactives : [Le budget](https://chiffrage2027.fr/le-budget/) · [Et pour moi ?](https://chiffrage2027.fr/et-pour-moi/).
+État au 16 décembre 2026. Pages interactives : [Le budget](https://chiffrage2027.fr/le-budget/) · [Et pour moi ?](https://chiffrage2027.fr/et-pour-moi/).
 
-Sur leurs propres chiffres, cinq programmes ramèneraient le déficit sous 3 % du PIB en 2032. Après vérification mesure par mesure, aucun ne le ramène : un seul le réduit et onze le creusent (calcul de l'auteur). Chez huit des douze programmes comparables, la plus grosse part de l'écart vient d'économies et de recettes annoncées sans le détail qui permettrait de les vérifier. Le résultat « Et le déficit ? » décrit ce qui est documenté à ce jour, pas l'effet certain d'un programme : un candidat qui publie le détail de ses économies voit son solde vérifié évoluer.
+Sur leurs propres chiffres, cinq programmes ramèneraient le déficit sous 3 % du PIB en 2032. Après vérification mesure par mesure, aucun ne le ramène : un seul le réduit et dix le creusent (calcul de l'auteur). Chez huit des onze programmes comparables, la plus grosse part de l'écart vient d'économies et de recettes annoncées sans le détail qui permettrait de les vérifier. Le résultat « Et le déficit ? » décrit ce qui est documenté à ce jour, pas l'effet certain d'un programme : un candidat qui publie le détail de ses économies voit son solde vérifié évoluer.
 
 ### La grille
 
@@ -35,7 +35,7 @@ Sur leurs propres chiffres, cinq programmes ramèneraient le déficit sous 3 % d
 | --- | --- | --- | --- | --- | --- |
 | **Ramène le déficit sous 3 %** |  |  |  |  |  |
 | **Réduit le déficit** |  |  | Retailleau |  |  |
-| **Creuse le déficit** |  | Le Pen, Tondelier, Zemmour | Attal, Lisnard, Mélenchon | Dupont-Aignan | Glucksmann, Philippe, Polony, Villepin |
+| **Creuse le déficit** |  | Le Pen, Zemmour | Attal, Lisnard, Mélenchon | Dupont-Aignan | Glucksmann, Philippe, Polony, Villepin |
 
 Dans chaque case, les noms sont rangés par ordre alphabétique. Première ligne vide : aucun programme ne ramène le déficit sous 3 %. Avec les mesures juridiquement fragiles, aucun programme ne change de ligne.
 
@@ -52,7 +52,6 @@ Dans chaque case, les noms sont rangés par ordre alphabétique. Première ligne
 | Édouard Philippe | +148,0 | -25,9 | +173,9 | non détaillé ou non crédité +170,0 |
 | Natacha Polony | +32,5 | -19,9 | +52,4 | non détaillé ou non crédité +35,0 |
 | Bruno Retailleau | +141,5 | +41,3 | +100,2 | non détaillé ou non crédité +65,1 |
-| Marine Tondelier | -24,2 | -38,9 | +14,7 | non chiffré par le candidat +12,1 |
 | Dominique de Villepin | +9,3 | -12,6 | +21,9 | non chiffré par le candidat +21,9 |
 | Éric Zemmour | +140,0 | -62,4 | +202,4 | non détaillé ou non crédité +163,0 |
 
@@ -63,10 +62,10 @@ Hors de la grille, sur la liste à part (signe du solde non établi) : Riner, Ro
 ### Six messages clés (analyse de l'auteur)
 
 1. **Un seul programme réduit le déficit de plus de la moitié du chemin vers 3 %, grâce à des économies comptées à son seul chiffre.** Bruno Retailleau fait 57 % du chemin vers 3 % (+41,3 Md€ en 2032). C'est aussi le seul plan qui remplit les sept critères de transparence. Mais 67,3 Md€ de ses économies sont précises sans être vérifiables : ni repère, ni chiffrage d'un tiers, ni calcul possible de notre côté. Sans elles, son solde tombe à -26,0 Md€ (message 3).
-2. **Onze programmes creusent le déficit**, de -12,6 Md€ (Villepin) à -236,4 Md€ (Lisnard). Deux raisons dominent. Des coûts annoncés sans financement sont comptés en entier. Des économies annoncées sans les mesures qui les portent ne sont pas créditées. Exemples : 128 des 200 Md€ de David Lisnard ; douze des dix-sept lignes d'économies de Gabriel Attal ; les 50 Md€ d'aides aux entreprises d'Édouard Philippe ; douze des vingt mesures du plan d'Éric Zemmour.
+2. **Dix programmes creusent le déficit**, de -12,6 Md€ (Villepin) à -236,4 Md€ (Lisnard). Deux raisons dominent. Des coûts annoncés sans financement sont comptés en entier. Des économies annoncées sans les mesures qui les portent ne sont pas créditées. Exemples : 128 des 200 Md€ de David Lisnard ; douze des dix-sept lignes d'économies de Gabriel Attal ; les 50 Md€ d'aides aux entreprises d'Édouard Philippe ; douze des vingt mesures du plan d'Éric Zemmour.
 3. **À côté du solde, un « solde strict » dit ce qui repose sur la parole du candidat.** Le solde crédite une économie précise au chiffre du candidat, même quand personne ne peut la vérifier. Le solde strict la retire. Il s'écarte du solde chez cinq candidats : Gabriel Attal (de -60,9 à -70,9 Md€), David Lisnard (de -236,4 à -240,4 Md€), Marine Le Pen (de -88,7 à -110,2 Md€), Bruno Retailleau (de +41,3 à -26,0 Md€) et Éric Zemmour (de -62,4 à -98,4 Md€). Il n'entre pas dans la grille : il dépend en partie des calculs que nous avons pu faire, et il y reviendra quand les programmes seront plus précis (annexe C).
 4. **La grille mesure ce qui est écrit, pas ce qui est promis.** En créditant les totaux non détaillés et les lignes floues, les programmes d'Édouard Philippe, de Bruno Retailleau et d'Éric Zemmour ramèneraient le déficit sous 3 %, et celui de Marine Le Pen ferait plus de la moitié du chemin. Celui de Natacha Polony réduirait le déficit au lieu de le creuser, sans faire la moitié du chemin. Celui de Gabriel Attal creuserait encore le déficit ; il ferait plus de la moitié du chemin si les trois étages de son tableau étaient lus comme des niveaux annuels. Ces résultats supposent que des économies sans contenu publié seront trouvées. Le programme de Dominique de Villepin cesserait de creuser le déficit si son budget de décarbonation se lisait comme un niveau annuel et non comme une hausse répétée chaque année. La taxe Zucman, juridiquement fragile, ne fait plus franchir aucun seuil.
-5. **« Chiffres fiables ? » tient parfois à une ligne, et à la façon de la lire.** Gabriel Attal chiffre la suppression de la CSG sur les salaires à « environ 40 Mds€ ». Si elle vaut pour tous les salariés jusqu'à 3 000 € bruts, lecture retenue, elle coûte 65,8 Md€ (calcul de l'auteur sur les recettes de 2024) et ses chiffres sont « enjolivés » (49,7 % des montants confrontés, juste sous le seuil de « très enjolivés ») ; si elle ne vaut que pour les salaires inférieurs à 3 000 € bruts, autre lecture de son texte, elle coûte 30,7 Md€ et ses chiffres seraient « fiables ». Ailleurs, « Chiffres fiables ? » reste sensible aux fourchettes : les chiffres de Marine Le Pen sont « plutôt fiables » au bas des nôtres (19,9 %) et « très enjolivés » dans l'autre hypothèse (55,5 %) ; ceux de Jean-Luc Mélenchon, « enjolivés » au bas (49,9 %), juste sous le seuil, deviennent « très enjolivés » au milieu (65 %) et avec chacun des deux choix de calcul publiés dans sa fiche ; ceux de Marine Tondelier et d'Éric Zemmour, « plutôt fiables » au bas (18,7 et 24,0 %), sont « enjolivés » au milieu (26 et 26 %) et dans l'autre hypothèse (34 et 28 %) ; ceux de Bruno Retailleau restent « enjolivés » d'un bout à l'autre (33,5 à 47,8 %) ; ceux de David Lisnard (29,0 %) sont juste au-dessus du seuil d'« enjolivés ». Quatre programmes comptent moins de trois montants confrontés : « trop peu de chiffres vérifiables » signale un programme peu chiffré, pas un programme exact.
+5. **« Chiffres fiables ? » tient parfois à une ligne, et à la façon de la lire.** Gabriel Attal chiffre la suppression de la CSG sur les salaires à « environ 40 Mds€ ». Si elle vaut pour tous les salariés jusqu'à 3 000 € bruts, lecture retenue, elle coûte 65,8 Md€ (calcul de l'auteur sur les recettes de 2024) et ses chiffres sont « enjolivés » (49,7 % des montants confrontés, juste sous le seuil de « très enjolivés ») ; si elle ne vaut que pour les salaires inférieurs à 3 000 € bruts, autre lecture de son texte, elle coûte 30,7 Md€ et ses chiffres seraient « fiables ». Ailleurs, « Chiffres fiables ? » reste sensible aux fourchettes : les chiffres de Marine Le Pen sont « plutôt fiables » au bas des nôtres (19,9 %) et « très enjolivés » dans l'autre hypothèse (55,5 %) ; ceux de Jean-Luc Mélenchon, « enjolivés » au bas (49,9 %), juste sous le seuil, deviennent « très enjolivés » au milieu (65 %) et avec chacun des deux choix de calcul publiés dans sa fiche ; ceux d'Éric Zemmour, « plutôt fiables » au bas (24,0 %), sont « enjolivés » au milieu (26 %) et dans l'autre hypothèse (28 %) ; ceux de Bruno Retailleau restent « enjolivés » d'un bout à l'autre (33,5 à 47,8 %) ; ceux de David Lisnard (29,0 %) sont juste au-dessus du seuil d'« enjolivés ». Quatre programmes comptent moins de trois montants confrontés : « trop peu de chiffres vérifiables » signale un programme peu chiffré, pas un programme exact.
 6. **Pour les ménages, un gain affiché n'arrive jamais entier.** Au SMIC, un salaire porté à 1 700 € net (Mélenchon) rapporte +1 134 € par an et non +2 377 € (calcul de l'auteur, sur le SMIC du 1er décembre 2026). La prime d'activité baisse et l'impôt apparaît. Et un programme qui creuse le déficit se paiera plus tard, par l'impôt, des économies ou la dette.
 
 Par sujet (retraites, impôts, effectifs publics, Europe) : [ce que les programmes ont en commun et ce qui les oppose](#ce-que-disent-les-candidats--stratégies-cibles-convergences-et-ruptures).
@@ -117,7 +116,7 @@ Les termes propres à ce rapport. Les pages interactives emploient les mêmes mo
 
 ## Fiches candidats
 
-Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les douze premières portent sur les programmes placés dans la grille ; les deux suivantes, sur la liste à part ; les deux dernières, sur des candidats hors du dossier. Chaque fiche renvoie à son détail en annexe A.
+Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les onze premières portent sur les programmes placés dans la grille ; les deux suivantes, sur la liste à part ; les trois dernières, sur des candidats hors du dossier. Chaque fiche renvoie à son détail en annexe A.
 
 ### Gabriel Attal (Renaissance)
 
@@ -380,31 +379,6 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 **Pour vérifier.** Les 14 lignes confrontées, le détail du solde et les 7 critères : [annexe A, Bruno Retailleau](#annexe-a--bruno-retailleau).
 
 
-### Marine Tondelier (Les Écologistes)
-
-*Candidate des Écologistes jusqu'au vote des adhérents du 10 au 13 décembre 2026, qui choisiront entre sa candidature et le ralliement à un autre candidat de gauche (S62). Programme analysé : « Pour une prospérité écologique » (208 p., 13 juillet 2026), lu en entier le 15/11/2026 ; le fichier lu est identique, page par page, au PDF public du site des Écologistes (S341, vérifié le 28/11/2026).*
-
-**En une phrase.** Après vérification, le programme creuse le déficit de 38,9 Md€ ; les montants vérifiés sont enjolivés de 18,7 % (34,0 % à l'autre bout de nos fourchettes).
-
-| Repère | Résultat (calcul de l'auteur) |
-| --- | --- |
-| Ce que le programme annonce | -24,2 Md€ en 2032 (total des 11 annonces chiffrées du candidat, calcul de l'auteur) |
-| Et le déficit ? | **Creuse le déficit de 38,9 Md€** en 2032 (-1,3 point de PIB). |
-| Avec les mesures juridiquement fragiles | **Creuse le déficit de 18,9 Md€** en 2032 |
-| Solde strict | Identique : aucune économie ni recette créditée au seul chiffre du candidat |
-| Chiffres fiables ? | **Plutôt fiables** : 18,7 % (2,53 Md€ d'écarts sur 13,5 Md€ confrontés, 5 montants) |
-| Transparence | 1 critère sur 7 |
-
-**Ce que dit le programme.** Aucun total, aucune cible de déficit. Deux enveloppes : 7 Md€ par an d'ici 2032 pour l'adaptation au changement climatique (p. 27) et 3 Md€ contre les violences sexistes et sexuelles (p. 133). Le reste : des paramètres sans coût (SMIC à 2 000 € brut, retour à 62 ans) et des recettes sans montant (taxe Zucman). Le 12 novembre 2026, elle a annoncé 250 000 à 350 000 créations de postes dans les services publics. Son livret « Pour un État-providence climatique » (24 novembre 2026) chiffre sept mesures : un congé climatique de cinq jours par an (1,5 Md€), financé par une cotisation des employeurs de 0,1 % (environ 1 Md€), la reconversion (0,5) et la continuité des revenus (0,75), les ordonnances vertes (0,7), un fonds de sécurité sociale alimentaire et un parc social d'un million de voitures électriques (0,35 par an pour l'État). Sources : son programme, la presse du 12 novembre et ce livret.
-
-**Ce que disent les repères.** Aucun tiers n'a chiffré le programme. Cinq montants du livret sont confrontés à un repère. Sa base de calcul des rénovations, 30 000 € d'aide de l'État par rénovation, donne 11,39 Md€ pour les 379 694 rénovations au-delà de celles de 2025, quand l'aide moyenne constatée par l'Anah (36 271 € en 2024) donne 13,77 : 2,38 Md€ de moins. Pour les ordonnances vertes, sa base de 400 € par naissance donne 0,258 Md€ ; le coût constaté à Strasbourg, rapporté aux naissances de 2025, 0,402. Le rendement de la cotisation (environ 1 Md€) est dans la fourchette de nos repères (0,74 à 1,11 Md€ selon la part des agents publics), le doublement du projet de transition professionnelle (0,5 Md€) dans celle de France compétences (490 M€ engagés en 2024), et le parc social de voitures (0,35 Md€) au chiffre du promoteur dont il vient. Le coût du congé climatique et la participation de l'État aux Maisons France Services n'ont aucun chiffre de comparaison.
-
-**Ce que nous en tirons (calcul de l'auteur).** Hors ses deux enveloppes et les sept mesures de son livret, la candidate ne chiffre pas ses mesures : l'auteur les chiffre une à une. Plus gros postes : prélèvements sociaux +43,7 Md€ ; retraites, minima, famille, logement, santé et chômage -37,5 ; créations de postes -20,9 (350 000 postes, le bout le moins favorable de sa fourchette ; 14,9 avec 250 000) ; titularisation des AESH -4,0. Les classes de 19 élèves sont comptées zéro : leurs postes sont compris dans les créations de postes, et avec les effectifs projetés pour 2032 par la DEPP, les classes actuelles du primaire suffisent. Son livret ajoute six coûts et une recette : congé climatique -1,5 Md€, continuité des revenus -0,75, ordonnances vertes -0,7, reconversion -0,5, parc social de voitures -0,35, sécurité sociale alimentaire -0,009, et la cotisation qui finance le congé, +0,74 (la part payée par les employeurs publics, interne aux comptes publics, n'est pas comptée). Non comptés : le plan climat d'environ 10 Md€ du contre-budget des députés, qui n'est pas le programme, et les mesures sans paramètre. Aucun choix de calcul ne changerait le résultat « Et le déficit ? » : en ne comptant que les 30 200 postes du programme de juillet, le solde serait de -19,8 Md€ ; avec les mesures juridiquement fragiles, dont la taxe Zucman, il serait de +0,2 Md€ (moins de la moitié du chemin vers 3 %).
-
-**À savoir.** Juridiquement fragile : la taxe Zucman (20 Md€ ; 18,26 dans l'autre hypothèse), exclue du solde (classement : choix daté, voir l'annexe C). Le solde repose sur les chiffrages de l'auteur. Le 15/11/2026, deux calculs indépendants trouvaient -2,9 et -21,3 Md€ ; rapprochés ligne par ligne, ils ont donné -14,1 Md€, solde publié le 16/11/2026. L'écart avec le solde actuel vient des créations de postes annoncées le 12/11/2026, de quatre mesures chiffrées depuis et de son livret du 24/11/2026 (détail en annexe A).
-
-**Pour vérifier.** Les 11 montants annoncés, les chiffrages de l'auteur, le détail du solde et les 7 critères : [annexe A, Marine Tondelier](#annexe-a--marine-tondelier).
-
 ### Dominique de Villepin (La France humaniste)
 
 *Candidat de La France humaniste, déclaré le 20 novembre 2026. Programme analysé : « Réussir à nouveau » (25 chapitres, publié le 20 novembre 2026, S329), lu le 23/11/2026 par un outil qui restitue un relevé du texte, deux fois, les lignes à montant étant relues sur la page. Il remplace les 20 propositions et la chronique d'août, qui sortent du calcul.*
@@ -564,6 +538,34 @@ François Ruffin a retiré sa candidature le 21 novembre 2026. Sa fiche est gard
 
 **Pour vérifier.** Les 10 lignes confrontées, le détail du solde et les 7 critères : [annexe A, François Ruffin](#annexe-a--françois-ruffin).
 
+Marine Tondelier a retiré sa candidature le 13 décembre 2026 : les adhérents des Écologistes ont approuvé l'accord de coalition avec La France insoumise autour de la candidature de Jean-Luc Mélenchon (S524). Sa fiche est gardée telle qu'elle était au 15 décembre 2026, hors de la grille et des pages.
+
+#### Marine Tondelier (Les Écologistes)
+
+*Ancienne candidate des Écologistes : candidature retirée le 13 décembre 2026, après l'approbation par les adhérents de l'accord de coalition avec La France insoumise (S524). Fiche gardée telle qu'elle était au 15 décembre 2026 : elle n'est plus mise à jour. Programme analysé : « Pour une prospérité écologique » (208 p., 13 juillet 2026), lu en entier le 15/11/2026 ; le fichier lu est identique, page par page, au PDF public du site des Écologistes (S341, vérifié le 28/11/2026).*
+
+**En une phrase.** Après vérification, le programme creuse le déficit de 38,9 Md€ ; les montants vérifiés sont enjolivés de 18,7 % (34,0 % à l'autre bout de nos fourchettes).
+
+| Repère | Résultat (calcul de l'auteur) |
+| --- | --- |
+| Ce que le programme annonce | -24,2 Md€ en 2032 (total des 11 annonces chiffrées du candidat, calcul de l'auteur) |
+| Et le déficit ? | **Creuse le déficit de 38,9 Md€** en 2032 (-1,3 point de PIB). |
+| Avec les mesures juridiquement fragiles | **Creuse le déficit de 18,9 Md€** en 2032 |
+| Solde strict | Identique : aucune économie ni recette créditée au seul chiffre du candidat |
+| Chiffres fiables ? | **Plutôt fiables** : 18,7 % (2,53 Md€ d'écarts sur 13,5 Md€ confrontés, 5 montants) |
+| Transparence | 1 critère sur 7 |
+
+**Ce que dit le programme.** Aucun total, aucune cible de déficit. Deux enveloppes : 7 Md€ par an d'ici 2032 pour l'adaptation au changement climatique (p. 27) et 3 Md€ contre les violences sexistes et sexuelles (p. 133). Le reste : des paramètres sans coût (SMIC à 2 000 € brut, retour à 62 ans) et des recettes sans montant (taxe Zucman). Le 12 novembre 2026, elle a annoncé 250 000 à 350 000 créations de postes dans les services publics. Son livret « Pour un État-providence climatique » (24 novembre 2026) chiffre sept mesures : un congé climatique de cinq jours par an (1,5 Md€), financé par une cotisation des employeurs de 0,1 % (environ 1 Md€), la reconversion (0,5) et la continuité des revenus (0,75), les ordonnances vertes (0,7), un fonds de sécurité sociale alimentaire et un parc social d'un million de voitures électriques (0,35 par an pour l'État). Sources : son programme, la presse du 12 novembre et ce livret.
+
+**Ce que disent les repères.** Aucun tiers n'a chiffré le programme. Cinq montants du livret sont confrontés à un repère. Sa base de calcul des rénovations, 30 000 € d'aide de l'État par rénovation, donne 11,39 Md€ pour les 379 694 rénovations au-delà de celles de 2025, quand l'aide moyenne constatée par l'Anah (36 271 € en 2024) donne 13,77 : 2,38 Md€ de moins. Pour les ordonnances vertes, sa base de 400 € par naissance donne 0,258 Md€ ; le coût constaté à Strasbourg, rapporté aux naissances de 2025, 0,402. Le rendement de la cotisation (environ 1 Md€) est dans la fourchette de nos repères (0,74 à 1,11 Md€ selon la part des agents publics), le doublement du projet de transition professionnelle (0,5 Md€) dans celle de France compétences (490 M€ engagés en 2024), et le parc social de voitures (0,35 Md€) au chiffre du promoteur dont il vient. Le coût du congé climatique et la participation de l'État aux Maisons France Services n'ont aucun chiffre de comparaison.
+
+**Ce que nous en tirons (calcul de l'auteur).** Hors ses deux enveloppes et les sept mesures de son livret, la candidate ne chiffre pas ses mesures : l'auteur les chiffre une à une. Plus gros postes : prélèvements sociaux +43,7 Md€ ; retraites, minima, famille, logement, santé et chômage -37,5 ; créations de postes -20,9 (350 000 postes, le bout le moins favorable de sa fourchette ; 14,9 avec 250 000) ; titularisation des AESH -4,0. Les classes de 19 élèves sont comptées zéro : leurs postes sont compris dans les créations de postes, et avec les effectifs projetés pour 2032 par la DEPP, les classes actuelles du primaire suffisent. Son livret ajoute six coûts et une recette : congé climatique -1,5 Md€, continuité des revenus -0,75, ordonnances vertes -0,7, reconversion -0,5, parc social de voitures -0,35, sécurité sociale alimentaire -0,009, et la cotisation qui finance le congé, +0,74 (la part payée par les employeurs publics, interne aux comptes publics, n'est pas comptée). Non comptés : le plan climat d'environ 10 Md€ du contre-budget des députés, qui n'est pas le programme, et les mesures sans paramètre. Aucun choix de calcul ne changerait le résultat « Et le déficit ? » : en ne comptant que les 30 200 postes du programme de juillet, le solde serait de -19,8 Md€ ; avec les mesures juridiquement fragiles, dont la taxe Zucman, il serait de +0,2 Md€ (moins de la moitié du chemin vers 3 %).
+
+**À savoir.** Juridiquement fragile : la taxe Zucman (20 Md€ ; 18,26 dans l'autre hypothèse), exclue du solde (classement : choix daté, voir l'annexe C). Le solde repose sur les chiffrages de l'auteur. Le 15/11/2026, deux calculs indépendants trouvaient -2,9 et -21,3 Md€ ; rapprochés ligne par ligne, ils ont donné -14,1 Md€, solde publié le 16/11/2026. L'écart avec le solde actuel vient des créations de postes annoncées le 12/11/2026, de quatre mesures chiffrées depuis et de son livret du 24/11/2026 (détail en annexe A).
+
+**Pour vérifier.** Les 11 montants annoncés, les chiffrages de l'auteur, le détail du solde et les 7 critères : [annexe A, Marine Tondelier](#annexe-a--marine-tondelier).
+
+
 
 ## Fiches de contexte
 
@@ -575,9 +577,9 @@ Le premier tour aura lieu le dimanche 18 avril 2027, le second le dimanche 2 mai
 
 | Où | Qui | Pourquoi |
 | --- | --- | --- |
-| Dans la grille (12) | Gabriel Attal, Nicolas Dupont-Aignan, Raphaël Glucksmann, Marine Le Pen, David Lisnard, Jean-Luc Mélenchon, Édouard Philippe, Natacha Polony, Bruno Retailleau, Marine Tondelier, Dominique de Villepin, Éric Zemmour | Au moins trois mesures chiffrées ou chiffrables |
+| Dans la grille (11) | Gabriel Attal, Nicolas Dupont-Aignan, Raphaël Glucksmann, Marine Le Pen, David Lisnard, Jean-Luc Mélenchon, Édouard Philippe, Natacha Polony, Bruno Retailleau, Dominique de Villepin, Éric Zemmour | Au moins trois mesures chiffrées ou chiffrables |
 | Liste à part (2) | Teddy Riner, Fabien Roussel | Signe du solde non établi : aucun programme chiffré publié au 28/11/2026 (Riner) ; aucun programme 2027 publié au 28/11/2026 (Roussel) |
-| Hors du dossier (2) | Bernard Cazeneuve, François Ruffin | Cazeneuve : aucun sondage d'intentions de vote ne l'a testé depuis le 10 septembre 2026 ; Ruffin : candidature retirée le 21 novembre 2026. Fiches gardées en fin de section, hors grille |
+| Hors du dossier (3) | Bernard Cazeneuve, François Ruffin, Marine Tondelier | Cazeneuve : aucun sondage d'intentions de vote ne l'a testé depuis le 10 septembre 2026 ; Ruffin : candidature retirée le 21 novembre 2026 ; Tondelier : candidature retirée le 13 décembre 2026. Fiches gardées en fin de section, hors grille |
 
 Depuis le 10 décembre 2026 (choix de l'auteur), le dossier analyse les candidats déclarés qui obtiennent au moins 2 % des suffrages exprimés dans au moins une hypothèse de premier tour d'un sondage publié dans les trois derniers mois, dont la notice est déposée à la Commission des sondages. Ce critère fait entrer Nicolas Dupont-Aignan (jusqu'à 3,5 %, Ifop, enquête des 27 au 30 novembre 2026, S490) et sortir Bernard Cazeneuve. Nathalie Arthaud, François Asselineau et Xavier Bertrand n'atteignent 2 % dans aucun sondage de la période ; une personne qui ne s'est pas déclarée n'est pas analysée. Le critère est vérifié chaque semaine.
 
@@ -585,7 +587,7 @@ Dominique de Villepin s'est déclaré le 20 novembre 2026 et a publié le même 
 
 **Ce qu'on ne sait pas encore.**
 
-- Les adhérents des Écologistes votent du 10 au 13 décembre 2026 : maintien de Marine Tondelier ou ralliement à un autre candidat de gauche ([Public Sénat](https://www.publicsenat.fr/actualites/politique/presidentielle-2027-les-ecologistes-reportent-lheure-du-choix-a-decembre-marine-tondelier-toujours-en-lice)).
+- Les adhérents des Écologistes ont approuvé le 13 décembre 2026, à 67 % des suffrages exprimés, l'accord de coalition avec La France insoumise autour de la candidature de Jean-Luc Mélenchon ([communiqué des Écologistes](https://www.lesecologistes.fr/posts/548xK1CZVif6lgjPDXeTBP/les-ecologistes-approuvent-l-accord-de-coalition-avec-la-france-insoumise)) : Marine Tondelier a retiré sa candidature. Le [texte de l'accord](https://www.lesecologistes.fr/document/5aaH2VyUySaU3GsMOg2Yvl/accord-coalition-v2.pdf) (13 pages) ne donne aucun chiffrage budgétaire.
 - La Cour de cassation « pourrait » se prononcer sur le pourvoi de Marine Le Pen « au plus tard début avril 2027 », selon son communiqué du 8 juillet 2026, qui précise que ce calendrier peut évoluer ([Public Sénat](https://www.publicsenat.fr/actualites/politique/condamnation-de-marine-le-pen-la-cour-de-cassation-pourrait-se-prononcer-au-plus-tard-debut-avril-2027)). Jordan Bardella, président du RN, fait campagne à ses côtés et serait son Premier ministre ([Public Sénat, 07/07/2026](https://www.publicsenat.fr/actualites/politique/presidentielle-marine-le-pen-est-candidate-et-se-pourvoit-en-cassation)).
 - Une primaire de la droite et du centre reste en débat, sans date : au dîner du 30 novembre 2026 autour de Gérard Larcher, Gabriel Attal, David Lisnard et Bruno Retailleau s'y sont dits favorables, Édouard Philippe opposé ([LCP, 01/12/2026](https://lcp.fr/actualites/presidentielle-pourquoi-rien-n-a-avance-sur-le-mode-de-selection-d-un-candidat-de-la)).
 - Éric Zemmour a repris à son compte, à Toulon le 21 novembre 2026, le plan chiffré de son parti ; refait entre le 7 et le 12 décembre 2026, ce plan détaille désormais les 280 Md€ en 20 mesures et 32 Md€ de dépenses nouvelles. Sources : [annexe A, Éric Zemmour](#annexe-a--éric-zemmour).
@@ -598,9 +600,9 @@ Ce que les programmes ont en commun et ce qui les oppose : [stratégies, cibles,
 
 ### Ce que disent les candidats : stratégies, cibles, convergences et ruptures
 
-- **Trois familles de stratégies budgétaires (ce que disent les candidats).** (1) Baisser la dépense pour baisser aussi les impôts : Bruno Retailleau (197 Md€ d'économies par an en 2032, dont 51 rendus en baisses d'impôts et de cotisations), David Lisnard (200 Md€ dont 160 rendus), Marine Le Pen (140 Md€ nets d'économies d'ici 2032 et 30 Md€ de baisses d'impôts), Gabriel Attal (150 Md€ sur le quinquennat, dont 98 cumulés sur 2029-2032), Édouard Philippe (« près de 150 milliards d'économies », 50 Md€ d'impôts de production en moins contre 50 Md€ d'aides), Éric Zemmour (280 Md€ par an, dont 140 pour le déficit et 140 pour des baisses d'impôts, discours de Toulon du 21/11/2026 ; 20 mesures dans le plan refait relevé le 12/12/2026), Nicolas Dupont-Aignan (100 Md€ d'économies et 40 Md€ de recettes nouvelles, dont 90 rendus en baisses d'impôts et en dépenses nouvelles). (2) Augmenter les prélèvements sur le capital et les hauts patrimoines pour financer de nouvelles dépenses : Jean-Luc Mélenchon (106,4 Md€ de recettes et 81,7 Md€ de dépenses en 2027), Raphaël Glucksmann (200 Md€ d'investissements publics sur le quinquennat), Marine Tondelier. (3) Refondre le système fiscal : Dominique de Villepin (suppression de toutes les niches, neuf grands impôts).
+- **Trois familles de stratégies budgétaires (ce que disent les candidats).** (1) Baisser la dépense pour baisser aussi les impôts : Bruno Retailleau (197 Md€ d'économies par an en 2032, dont 51 rendus en baisses d'impôts et de cotisations), David Lisnard (200 Md€ dont 160 rendus), Marine Le Pen (140 Md€ nets d'économies d'ici 2032 et 30 Md€ de baisses d'impôts), Gabriel Attal (150 Md€ sur le quinquennat, dont 98 cumulés sur 2029-2032), Édouard Philippe (« près de 150 milliards d'économies », 50 Md€ d'impôts de production en moins contre 50 Md€ d'aides), Éric Zemmour (280 Md€ par an, dont 140 pour le déficit et 140 pour des baisses d'impôts, discours de Toulon du 21/11/2026 ; 20 mesures dans le plan refait relevé le 12/12/2026), Nicolas Dupont-Aignan (100 Md€ d'économies et 40 Md€ de recettes nouvelles, dont 90 rendus en baisses d'impôts et en dépenses nouvelles). (2) Augmenter les prélèvements sur le capital et les hauts patrimoines pour financer de nouvelles dépenses : Jean-Luc Mélenchon (106,4 Md€ de recettes et 81,7 Md€ de dépenses en 2027), Raphaël Glucksmann (200 Md€ d'investissements publics sur le quinquennat). (3) Refondre le système fiscal : Dominique de Villepin (suppression de toutes les niches, neuf grands impôts).
 - **Cibles de déficit.** Sous 3 % en 2031 (Retailleau, Villepin), « avant 2032 » (Attal), en 2032 au plus tard (Le Pen, dossier du 6 octobre ; « en 2030 » selon la presse) ; sous 2,5 % en fin de quinquennat (Philippe) ; équilibre, voire excédent, à l'horizon 2032 (Zemmour) ; sous 3 % dès 2030 et 2,0 % en 2032 (Dupont-Aignan) ; sous 3 % d'ici 2032 (Polony). Aucun candidat ne vise 3 % en 2029, date promise à l'Union européenne. Toutes supposent de renégocier la trajectoire européenne en vigueur (analyse de l'auteur).
-- **Transparence.** Un seul plan remplit les sept critères (Bruno Retailleau, livret de 15 fiches publié le 12/10/2026) ; 10 programmes sur 14 remplissent le critère « plan chiffré publié en ligne » (un document publié en ligne par le candidat ou son parti, ou sur un site vers lequel l'un des deux renvoie, porte plus de la moitié des montants retenus ; le dossier du RN, hébergé par un tiers vers lequel ni la candidate ni le parti ne renvoient, ne le remplit pas) ; dans la grille, Marine Tondelier ne remplit qu'un critère, Raphaël Glucksmann deux ; les deux programmes de la liste à part n'en remplissent aucun.
+- **Transparence.** Un seul plan remplit les sept critères (Bruno Retailleau, livret de 15 fiches publié le 12/10/2026) ; 9 programmes sur 13 remplissent le critère « plan chiffré publié en ligne » (un document publié en ligne par le candidat ou son parti, ou sur un site vers lequel l'un des deux renvoie, porte plus de la moitié des montants retenus ; le dossier du RN, hébergé par un tiers vers lequel ni la candidate ni le parti ne renvoient, ne le remplit pas) ; dans la grille, Raphaël Glucksmann n'en remplit que deux ; les deux programmes de la liste à part n'en remplissent aucun.
 - **Convergences (ce que disent les candidats).** Huit candidats annoncent une baisse du déficit avec une cible chiffrée (Le Pen, Retailleau, Villepin, Attal, Philippe, Zemmour, Dupont-Aignan, Polony). Une majorité veut baisser les impôts de production (Philippe, Le Pen, Retailleau, Lisnard, Villepin, Dupont-Aignan). Plusieurs proposent un étage de capitalisation pour les retraites (Philippe, Le Pen, Retailleau, Lisnard, Zemmour) ou une règle d'or budgétaire (Le Pen, Philippe, Attal, Retailleau). Philippe et Retailleau proposent tous deux une aide familiale dès le premier enfant (350 € et 240 € par mois).
 - **Ruptures.** Âge de départ : 60 ou 62 ans (Mélenchon, Le Pen ; Glucksmann, 62 ans « comme base » ; Dupont-Aignan, 62 ans et 9 mois maintenus) contre 64 à 65 ans ou décote jusqu'à 65 ans (Philippe, Retailleau, Lisnard). Patrimoine : hausse forte (Mélenchon, Glucksmann, Villepin) contre refus de toute hausse d'impôt (Attal, Philippe, Lisnard). Effectifs publics : -400 000 non-remplacements (Retailleau), un sur trois, soit 250 000 postes (Philippe), -800 000 non-remplacements (plan relayé par Reconquête), -100 000 (Attal) contre recrutements (Mélenchon). Europe : sortie de l'Union (Dupont-Aignan), rupture avec les traités (Mélenchon), baisse de la contribution (Le Pen), « préférence nationale » (Le Pen, Zemmour) et priorité à la production française dans la commande publique (Polony) contre ancrage européen revendiqué (Glucksmann, Philippe, Attal). Transmission : hausse des droits de succession (Mélenchon, 20 Md€ la première année) contre baisse annoncée (Retailleau) ou donations facilitées (Philippe, plafonds doublés pendant trois ans).
 
@@ -783,12 +785,6 @@ Aucune incohérence retenue dans les documents lus.
   - « Conditionner l'accès des étrangers aux prestations sociales à cinq ans de séjour régulier et de travail en France » (S221, Le projet, mesure 01.10 (n° 10), « L'engagement »)
   - « Le versement des prestations de solidarité aux étrangers non européens sera subordonné à cinq ans de séjour régulier et d'activité professionnelle » (S419, p. 51, partie IV, volet B « La Charte de l'ordre républicain »)
 
-### Marine Tondelier
-
-- **Généraliser le dispositif des “ordonnances vertes” expérimenté à Strasbourg (proposition 10 ; annexe : « Généraliser les Ordonnances vertes »)** (deux montants). Le livret donne à la page 20 un coût de 700 M€ par an pour la généralisation des ordonnances vertes ; son tableau de la page 22 inscrit 360 M€ de dépenses pour cette généralisation et le fonds national de soutien à la sécurité sociale de l'alimentation réunis.
-  - « visant à généraliser le dispositif de l’ordonnance verte expérimenté à Strasbourg (coût estimé à 700 millions d’euros par an) » (S391, p. 20, section « Garantir à chacun·e l’accès à une alimentation saine »)
-  - « Alimentation | Généraliser les Ordonnances vertes Fonds national de soutien à la SSA | 360 » (S391, p. 22, annexe, tableau (image), ligne « Alimentation », colonne « Dépenses (M€) »)
-
 ### Dominique de Villepin
 
 - **Fonds France (actifs réunis)** (deux montants). Le programme du 20 novembre 2026 évalue les actifs du Fonds France « de l'ordre de 1 200 à 1 600 milliards » ; la synthèse économique toujours publiée sur son site, 1 200 à 1 500 Md€.
@@ -823,7 +819,6 @@ Solde 2032 vérifié sans les mesures fragiles, en Md€ et en points de PIB (ca
 | Édouard Philippe | -25,9 Md€ (-0,86 pt) | Creuse le déficit | aucune mesure fragile | trop peu de chiffres vérifiables (0 montant confronté) | 4/7 | totaux non détaillés crédités : ramène le déficit sous 3 % : le réduit de 102,3 Md€ ; lignes floues et totaux non détaillés crédités : ramène le déficit sous 3 % : le réduit de 102,3 Md€ |
 | Natacha Polony | -19,9 Md€ (-0,66 pt) | Creuse le déficit | aucune mesure fragile | trop peu de chiffres vérifiables (0 montant confronté) | 2/7 | lignes floues créditées au montant du candidat : réduit le déficit de 15,1 Md€, soit 21 % du chemin vers 3 % ; lignes floues et totaux non détaillés crédités : réduit le déficit de 15,1 Md€, soit 21 % du chemin vers 3 % |
 | Bruno Retailleau | +41,3 Md€ (+1,37 pt) | Réduit le déficit | Réduit le déficit de 44,9 Md€, soit 62 % du chemin vers 3 % | enjolivés (33,5 % : 22,54 Md€ sur 67,2, 14 montants) | 7/7 | lignes floues créditées au montant du candidat : ramène le déficit sous 3 % : le réduit de 98,1 Md€ ; lignes floues et totaux non détaillés crédités : ramène le déficit sous 3 % : le réduit de 98,1 Md€ ; écarts confrontés au milieu : réduit le déficit de 35,0 Md€, soit 48 % du chemin vers 3 % ; écarts confrontés au maximum : réduit le déficit de 28,6 Md€, soit 39 % du chemin vers 3 % |
-| Marine Tondelier | -38,9 Md€ (-1,29 pt) | Creuse le déficit | Creuse le déficit de 18,9 Md€ | plutôt fiables (18,7 % : 2,53 Md€ sur 13,5, 5 montants) | 1/7 | postes au programme de juillet seulement (30 200, 1,80) : creuse le déficit de 19,8 Md€ (avec les mesures fragiles : réduit le déficit de 0,2 Md€, soit moins de 1 % du chemin vers 3 %) |
 | Dominique de Villepin | -12,6 Md€ (-0,42 pt) | Creuse le déficit | aucune mesure fragile | trop peu de chiffres vérifiables (0 montant confronté) | 4/7 | budget de décarbonation lu comme un niveau annuel (4,5) : réduit le déficit de 5,5 Md€, soit 8 % du chemin vers 3 % |
 | Éric Zemmour | -62,4 Md€ (-2,07 pt) | Creuse le déficit | Creuse le déficit de 36,4 Md€ | plutôt fiables (24,0 % : 16,30 Md€ sur 68,0, 4 montants) | 5/7 | lignes floues créditées au montant du candidat : ramène le déficit sous 3 % : le réduit de 100,6 Md€ ; lignes floues et totaux non détaillés crédités : ramène le déficit sous 3 % : le réduit de 100,6 Md€ |
 
@@ -843,7 +838,6 @@ Solde 2032 vérifié sans les mesures fragiles, en Md€ et en points de PIB (ca
 | Édouard Philippe | +148,0 | 5 | +170,0 | 0,0 | +12,3 | -7,1 | -1,3 | -25,9 | -25,9 |
 | Natacha Polony | +32,5 | 6 | +35,0 | 0,0 | 0,0 | +17,4 | 0,0 | -19,9 | -19,9 |
 | Bruno Retailleau | +141,5 | 41 | +65,1 | +4,5 | +17,8 | +3,8 | +9,0 | +41,3 | -26,0 |
-| Marine Tondelier | -24,2 | 11 | 0,0 | 0,0 | +2,6 | +12,1 | 0,0 | -38,9 | -38,9 |
 | Dominique de Villepin | +9,3 | 8 | 0,0 | 0,0 | 0,0 | +21,9 | 0,0 | -12,6 | -12,6 |
 | Éric Zemmour | +140,0 | 28 | +163,0 | +33,0 | +11,5 | -5,2 | 0,0 | -62,4 | -98,4 |
 
@@ -2695,7 +2689,7 @@ Fiche courte : [Marine Tondelier (Les Écologistes)](#marine-tondelier-les-écol
 
 #### 1. Programme analysé et documents lus
 
-Statut : candidate des Écologistes jusqu'au vote des adhérents du 10 au 13 décembre 2026, qui choisiront entre sa candidature et le ralliement à un autre candidat de gauche ([LCP](https://lcp.fr/actualites/candidature-a-la-presidentielle-pas-de-choix-definitif-des-ecologistes-avant-la-mi)). Version analysée : programme « Pour une prospérité écologique » (PDF de 208 p., 66 chapitres, présenté le 13 juillet 2026), lu en entier le 15/11/2026 ; le fichier lu est identique, page par page, au [PDF public](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf) du site des Écologistes (même empreinte, vérifié le 28/11/2026). Contre-budget 2027 des députés écologistes ([AFP via Connaissance des énergies, 30/09/2026](https://www.connaissancedesenergies.org/afp/budget-les-ecologistes-veulent-taxer-les-superprofits-des-entreprises-petro-gazieres-260930)).
+Statut : ancienne candidate des Écologistes ; candidature retirée le 13 décembre 2026, après l'approbation par les adhérents de l'accord de coalition avec La France insoumise ([communiqué des Écologistes](https://www.lesecologistes.fr/posts/548xK1CZVif6lgjPDXeTBP/les-ecologistes-approuvent-l-accord-de-coalition-avec-la-france-insoumise)). Version analysée : programme « Pour une prospérité écologique » (PDF de 208 p., 66 chapitres, présenté le 13 juillet 2026), lu en entier le 15/11/2026 ; le fichier lu est identique, page par page, au [PDF public](https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf) du site des Écologistes (même empreinte, vérifié le 28/11/2026). Contre-budget 2027 des députés écologistes ([AFP via Connaissance des énergies, 30/09/2026](https://www.connaissancedesenergies.org/afp/budget-les-ecologistes-veulent-taxer-les-superprofits-des-entreprises-petro-gazieres-260930)).
 
 Le programme de juillet 2026 a été lu page par page, le 15/11/2026 ; il ne contient ni chiffrage d'ensemble, ni total, ni cible de déficit. Le plan de sortie de crise de septembre 2025 ([Public Sénat](https://www.publicsenat.fr/actualites/politique/les-ecologistes-presentent-leur-plan-de-sortie-de-crise-et-preparent-la-cohabitation)), qui en donnait un pour 2026, n'est pas repris. Le 12 novembre 2026, la candidate a annoncé 250 000 à 350 000 créations de postes dans les services publics (Radio France ; Public Sénat), connues par la presse. Son livret « Pour un État-providence climatique » (24 novembre 2026), 29 pages, a été lu le 06/12/2026 sur un PDF transmis à l'auteur, le site des Écologistes refusant les robots ; les propositions de loi qu'il reprend ont été lues sur le site de l'Assemblée nationale (n° 3128, congé climatique ; n° 258, ordonnance verte ; n° 3375, parc social de voitures).
 
@@ -2856,6 +2850,14 @@ Remarques de calcul :
 #### 8. Sources de cette fiche
 
 Aucune ligne de sources à part : chaque montant porte sa source à sa ligne, aux points 1 à 5. Documents lus : programme « Pour une prospérité écologique » (PDF public, S341), contre-budget 2027 des députés écologistes (S229), plan de sortie de crise de septembre 2025 (S228). Autres sources identifiées en bibliographie : S62 (vote des adhérents), S64 (déclaration de la candidate), S117 et S118 (taxe Zucman), S284 (SMIC).
+
+#### 9. Incohérence relevée dans ses documents
+
+Relevée le 7 décembre 2026 et publiée dans la section « Quand un programme se contredit » jusqu'au 15 décembre 2026 ; cette section ne couvre que les candidats de la grille.
+
+- **Généraliser le dispositif des “ordonnances vertes” expérimenté à Strasbourg (proposition 10 ; annexe : « Généraliser les Ordonnances vertes »)** (deux montants). Le livret donne à la page 20 un coût de 700 M€ par an pour la généralisation des ordonnances vertes ; son tableau de la page 22 inscrit 360 M€ de dépenses pour cette généralisation et le fonds national de soutien à la sécurité sociale de l'alimentation réunis.
+  - « visant à généraliser le dispositif de l’ordonnance verte expérimenté à Strasbourg (coût estimé à 700 millions d’euros par an) » (S391, p. 20, section « Garantir à chacun·e l’accès à une alimentation saine »)
+  - « Alimentation | Généraliser les Ordonnances vertes Fonds national de soutien à la SSA | 360 » (S391, p. 22, annexe, tableau (image), ligne « Alimentation », colonne « Dépenses (M€) »)
 
 ### Annexe A · Dominique de Villepin
 
@@ -3535,7 +3537,6 @@ Le gain d'un ménage ne dit rien de qui paiera ensuite. Ramené à un ménage (3
 | Édouard Philippe | -25,9 Md€ | -811 € | identique |
 | Natacha Polony | -19,9 Md€ | -624 € | identique |
 | Bruno Retailleau | +41,3 Md€ | +1 295 € | +1 407 € |
-| Marine Tondelier | -38,9 Md€ | -1 219 € | -593 € |
 | Dominique de Villepin | -12,6 Md€ | -393 € | identique |
 | Éric Zemmour | -62,4 Md€ | -1 954 € | -1 139 € |
 
@@ -3558,7 +3559,7 @@ Candidatures relevées le 14/11/2026. Groupes : (a) déclarés avec un programme
 | Raphaël Glucksmann | Place publique, investi par la primaire du PS | Vainqueur de la primaire « Choisir 2027 » (9 au 11 octobre 2026, 66,13 %) | (b) | Aucune |
 | Gabriel Attal | Renaissance | 22 mai 2026 | (c) | Propose une « grande primaire des démocrates » depuis le 28 octobre ([LCP](https://lcp.fr/actualites/grande-primaire-des-democrates-chez-philippe-et-retailleau-la-proposition-d-attal)) |
 | David Lisnard | Nouvelle Énergie | 31 mars 2026 (après avoir quitté LR) | (c) | Demande une primaire ouverte |
-| Marine Tondelier | Les Écologistes | Candidate du parti jusqu'au vote des adhérents du 10 au 13 décembre 2026 | (c) | Ralliement possible à un autre candidat de gauche ([Public Sénat](https://www.publicsenat.fr/actualites/politique/presidentielle-2027-les-ecologistes-reportent-lheure-du-choix-a-decembre-marine-tondelier-toujours-en-lice)) |
+| Marine Tondelier | Les Écologistes | Candidate du parti jusqu'au vote des adhérents du 10 au 13 décembre 2026 ; candidature retirée le 13 décembre 2026 ([communiqué des Écologistes](https://www.lesecologistes.fr/posts/548xK1CZVif6lgjPDXeTBP/les-ecologistes-approuvent-l-accord-de-coalition-avec-la-france-insoumise)) | retiré | Sans objet |
 | Nicolas Dupont-Aignan | Debout la France | 8 mars 2025 ([Sud Radio](https://www.sudradio.fr/la-biographie-et-le-cv-de-nicolas-dupont-aignan)) | (a) | Aucune |
 | Éric Zemmour | Reconquête | Annoncée le 17 septembre 2026 (BFMTV), officialisée le 10 novembre 2026 sur TF1 ([La Gazette France avec l'AFP](https://www.lagazettefrance.fr/article/eric-zemmour-annonce-sa-candidature-a-la-presidentielle)) | (b) | Aucune |
 | François Ruffin | Debout ! | Campagne lancée le 25 avril 2026 à Lyon ([Lyon Capitale](https://www.lyoncapitale.fr/?p=495954)) ; candidature retirée le 21 novembre 2026 | retiré | Sans objet |
@@ -3698,7 +3699,7 @@ Ces candidatures ont été relevées au 14/11/2026 ; Xavier Bertrand, Nathalie A
 | Novembre-décembre 2026 | Examen du budget 2027 au Sénat ; recours possible au 49.3 ou à une loi spéciale | Fixe le point de départ réel de 2027 |
 | Sans date (« bientôt », selon le candidat le 6 décembre 2026) | Programme complet de Raphaël Glucksmann | Programme au-delà du livret écologique : retraites, école, service civique ne sont connus que par la presse |
 | Décembre 2026 ou janvier 2027 | Réforme des retraites de David Lisnard | Trois points de cotisation vers la capitalisation, « besoin de 30 milliards » évoqué le 22 novembre : non compté à ce jour |
-| 10 au 13 décembre 2026 | Vote des adhérents Écologistes | Maintien ou retrait de Marine Tondelier |
+| 10 au 13 décembre 2026 | Vote des adhérents Écologistes | Fait : accord de coalition avec La France insoumise approuvé le 13 décembre 2026, candidature de Marine Tondelier retirée |
 | Sans date | Éventuelle primaire de la droite et du centre (pas d'accord au 30 novembre 2026) | Nombre de candidats du bloc central et de la droite |
 | Au plus tard début avril 2027 (communiqué de la Cour du 8 juillet 2026 ; calendrier susceptible d'évoluer) | Décision de la Cour de cassation sur le pourvoi de Marine Le Pen | Maintien ou non de sa candidature avant le premier tour |
 | Janvier 2027 (annoncé par la candidate le 11 décembre 2026) | Programme « intégralement chiffré » de Natacha Polony, avec sa trajectoire budgétaire | Ses documents ne donnent le coût que de deux dépenses ; sa fiche sera relue à la publication |
@@ -3711,10 +3712,11 @@ Ces candidatures ont été relevées au 14/11/2026 ; Xavier Bertrand, Nathalie A
 
 ## Annexe F. Historique des versions
 
-Le rapport a été publié puis révisé les 14, 15 et 16 novembre 2026, mis à jour les 24 et 27 novembre, puis corrigé les 28 et 29 novembre et le 5 décembre, mis à jour les 6, 7, 8, 9 et 10 décembre, corrigé le 11 décembre et mis à jour les 12, 14 et 15 décembre ; chaque ligne résume une étape, de la plus récente à la plus ancienne.
+Le rapport a été publié puis révisé les 14, 15 et 16 novembre 2026, mis à jour les 24 et 27 novembre, puis corrigé les 28 et 29 novembre et le 5 décembre, mis à jour les 6, 7, 8, 9 et 10 décembre, corrigé le 11 décembre et mis à jour les 12, 14, 15 et 16 décembre ; chaque ligne résume une étape, de la plus récente à la plus ancienne.
 
 | Date | Ce qui a changé |
 | --- | --- |
+| 16/12/2026 | **Retrait de Marine Tondelier.** Les adhérents des Écologistes ont approuvé le 13 décembre l'accord de coalition avec La France insoumise autour de la candidature de Jean-Luc Mélenchon ; Marine Tondelier a retiré sa candidature. Elle sort de la grille, des comparaisons et du simulateur ; sa fiche est gardée telle qu'elle était au 15 décembre, hors du dossier. Aucun résultat d'un autre candidat ne change. |
 | 15/12/2026 | **Simulateur « Et pour moi ? ».** L'effet de chaque programme sur le déficit public se lit dans un bloc à part, sous la liste des gains, et dans les deux sens ; la transmission d'un patrimoine n'est plus un profil type ; David Lisnard a sa carte dans le calcul de transmission. Aucun résultat ne change. |
 | 14/12/2026, suite | **Suite de la mise à jour du 14 décembre.** Natacha Polony quitte la liste à part et entre dans la grille, avec ses « 15 mesures pour changer la France » du 11 décembre, ses livres « Outre-mer » et « Handicap », ses autres propositions et son discours du 12 décembre. Deux dépenses qu'elle chiffre sont comptées (outre-mer, fret ferroviaire) ; quatre mesures sont chiffrées par l'auteur (professeurs, AESH, places d'accueil des jeunes enfants, internes) ; ses deux financements, sans liste ni taux, ne sont pas comptés. Solde vérifié : -19,9 Md€ ; trop peu de chiffres vérifiables. |
 | 14/12/2026 | **Mise à jour du 14 décembre.** Le plan de Sarah Knafo repris par Éric Zemmour, refait sur budget2027.fr, est analysé dans sa nouvelle version : 20 mesures pour 2032, 312 Md€ d'économies et 32 Md€ de dépenses nouvelles. Les mesures sans levier ne sont pas créditées, les dépenses nouvelles sont comptées en entier. Son solde vérifié passe de -17,2 à -62,4 Md€ ; ses chiffres deviennent « plutôt fiables ». La voiture électrique à 10 000 € de Gabriel Attal s'ajoute à ses mesures non chiffrées. |
@@ -3784,10 +3786,11 @@ Quand un candidat change un objectif, une mesure ou un chiffre, sa version la pl
 | David Lisnard | CSG des actifs | Alignement sur celle des inactifs, « 6,6 % » (site de son mouvement) | « De 9,2 % à 6,2 % », trois points (Lyon, 13/12/2026) | Lue comme comprise dans ses 120 Md€ de baisse des cotisations ; son coût propre est donné à côté. |
 | David Lisnard | Prestations non contributives des étrangers | « Fin » de ces prestations, 10 à 12 Md€, sans durée (liste du 20/01/2026) ; cinq ans de résidence, 8 Md€ (page de son mouvement, 27/11/2026) | Dix ans de résidence régulière, sans montant (Lyon, 13/12/2026) | La ligne reste lue sur la page, qui dit cinq ans et 8 Md€ ; ni montant ni repère trouvé pour dix ans. |
 | David Lisnard | Aide médicale de l'État | Transformée en aide médicale d'urgence, 1 Md€ d'économies (liste du 20/01/2026) | Remplacée par une aide d'urgence, 0,7 Md€ « réaffectés intégralement » aux déserts médicaux (FAQ de son mouvement) | La version de la FAQ est analysée : effet nul sur le solde. |
+| Marine Tondelier | Candidature | Candidate des Écologistes, candidature soumise au vote des adhérents du 10 au 13 décembre 2026 | Candidature retirée le 13 décembre 2026, après l'approbation de l'accord de coalition avec La France insoumise autour de la candidature de Jean-Luc Mélenchon (communiqué des Écologistes) | Elle sort de la grille et du simulateur ; sa fiche est gardée telle qu'elle était au 15 décembre 2026, hors du dossier |
 
 ## Corrections
 
-Cette section date chaque correction apportée au rapport après sa première publication. Dernière mise à jour : 15 décembre 2026 (données au 14 décembre 2026).
+Cette section date chaque correction apportée au rapport après sa première publication. Dernière mise à jour : 16 décembre 2026 (données au 16 décembre 2026).
 
 Les corrections sont rangées en trois rubriques, la plus récente d'abord dans chacune : annonces et programmes des candidats ; méthode, choix de calcul et présentation ; erreurs corrigées et données mises à jour. Le tableau qui ouvre la section reprend les résultats de la grille qui ont changé.
 
@@ -3799,6 +3802,8 @@ Les changements de résultat de la grille que les corrections ci-dessous décriv
 
 | Date | Candidat | Axe | Avant | Après | Correction |
 | --- | --- | --- | --- | --- | --- |
+| 16 décembre 2026 | Marine Tondelier | « Et le déficit ? » | Creuse le déficit de 38,9 Md€ | Hors du dossier : candidature retirée | « Marine Tondelier a retiré sa candidature (16 décembre 2026) » (annonces et programmes des candidats) |
+| 16 décembre 2026 | Marine Tondelier | « Chiffres fiables ? » | Plutôt fiables | Hors du dossier : candidature retirée | « Marine Tondelier a retiré sa candidature (16 décembre 2026) » (annonces et programmes des candidats) |
 | 14 décembre 2026 | David Lisnard | « Et le déficit ? » | Creuse le déficit de 245,6 Md€ | Creuse le déficit de 236,4 Md€ | « David Lisnard : sa liste d'économies du 20 janvier 2026 et son discours de Lyon du 13 décembre 2026 sont lus (14 décembre 2026) » (erreurs corrigées et données mises à jour) |
 | 14 décembre 2026 | Natacha Polony | « Et le déficit ? » | Liste à part : signe du solde non établi | Creuse le déficit de 19,9 Md€ | « Natacha Polony entre dans la grille (14 décembre 2026) » (annonces et programmes des candidats) |
 | 14 décembre 2026 | Éric Zemmour | « Et le déficit ? » | Creuse le déficit de 17,2 Md€ | Creuse le déficit de 62,4 Md€ | « Éric Zemmour : le plan refait de Sarah Knafo est analysé (14 décembre 2026) » (annonces et programmes des candidats) |
@@ -3813,6 +3818,14 @@ Les changements de résultat de la grille que les corrections ci-dessous décriv
 | 24 novembre 2026 | Marine Le Pen | « Chiffres fiables ? » | trop peu de chiffres vérifiables | B, plutôt fiables | « Ce qui change dans les résultats » (erreurs corrigées et données mises à jour) |
 
 ### Annonces et programmes des candidats
+
+#### 16 décembre 2026
+
+<!--c:C-2026-12-16-01-->
+
+*En bref : Marine Tondelier a retiré sa candidature le 13 décembre : elle sort de la grille et du simulateur, sa fiche est gardée telle qu'elle était, hors du dossier. Aucun autre résultat ne change.*
+
+**Marine Tondelier a retiré sa candidature (16 décembre 2026).** Le 13 décembre 2026, les adhérents des Écologistes ont approuvé à 67 % des suffrages exprimés l'accord de coalition conclu avec La France insoumise autour de la candidature de Jean-Luc Mélenchon (communiqué des Écologistes, S524) ; Marine Tondelier a retiré sa candidature le même jour. Elle sort de la grille, du graphique des soldes, des comparaisons et du simulateur. Sa fiche est gardée à son adresse, telle qu'elle était au 15 décembre 2026, parmi les fiches « Hors du dossier », comme celle de François Ruffin : elle n'est plus mise à jour. Le dossier compte désormais onze programmes dans la grille et deux sur la liste à part. Le texte de l'accord (13 pages, S523), lu en entier, ne donne aucun chiffrage budgétaire. Aucun résultat d'un autre candidat ne change. Au passage, un décompte de la fiche de contexte sur la transparence est corrigé : neuf programmes, et non dix, remplissent le critère « plan chiffré publié en ligne ».
 
 #### 14 décembre 2026
 
@@ -5434,6 +5447,8 @@ Les pages ont été consultées entre le 13 et le 15 novembre 2026, du 23 au 24 
 | S520 | [Discours de la Maison de la Mutualité, 20 janvier 2026 : vidéo intégrale, lue par sa transcription automatique](https://www.youtube.com/watch?v=NPLdqhuClvI) | David Lisnard ; lu le 14/12/2026 | 2026-01-20 |
 | S521 | [Liste d'économies projetée pendant le discours de la Mutualité du 20 janvier 2026 (capture d'écran de la vidéo, vers 1 h 26)](https://www.youtube.com/watch?v=NPLdqhuClvI) | David Lisnard ; lu le 14/12/2026 | 2026-01-20 |
 | S522 | [Proposition de loi n° 413 visant à supprimer les conseils économiques, sociaux et environnementaux régionaux : budgets cumulés des CESER, 50 à 60 M€](https://questions.assemblee-nationale.fr/dyn/17/textes/l17b0413_proposition-loi.pdf) | Assemblée nationale ; lu le 14/12/2026 | 2024-10-15 |
+| S523 | [Projet de protocole d'accord et accord de coalition entre La France insoumise et Les Écologistes pour les élections de 2027 (13 pages, sans chiffrage budgétaire)](https://www.lesecologistes.fr/document/5aaH2VyUySaU3GsMOg2Yvl/accord-coalition-v2.pdf) | Les Écologistes et La France insoumise ; lu le 16/12/2026 | 2026-11-30 |
+| S524 | [Communiqué « Les Écologistes approuvent l'accord de coalition avec La France insoumise »](https://www.lesecologistes.fr/posts/548xK1CZVif6lgjPDXeTBP/les-ecologistes-approuvent-l-accord-de-coalition-avec-la-france-insoumise) | Les Écologistes ; lu le 16/12/2026 | 2026-12-13 |
 
 ### Documents cités sans identifiant
 

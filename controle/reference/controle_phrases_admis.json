@@ -26,7 +26,8 @@
  },
  "tondelier": {
   "30,7": "valeur d'un point de RNB tirée des chiffres de l'OCDE (registre A-2026-12-05-30)",
-  "43,7": "somme recalculée par l'outil R86 sur six lignes de la grille (CSG +1 point, CSG sur le capital, cotisation vieillesse, cotisation au-delà du plafond, exonérations au-delà de 1,6 SMIC, heures supplémentaires) : « prélèvements sociaux » de la fiche courte"
+  "43,7": "somme recalculée par l'outil R86 sur six lignes de la grille (CSG +1 point, CSG sur le capital, cotisation vieillesse, cotisation au-delà du plafond, exonérations au-delà de 1,6 SMIC, heures supplémentaires) : « prélèvements sociaux » de la fiche courte",
+  "19,8": "fiche gelée au 15/12/2026 (candidature retirée le 13/12/2026) : valeur publiée le 15/12/2026, qui n'est plus recalculée (solde du choix de calcul « postes du programme de juillet »)"
  },
  "ruffin": {
   "19,2": "chiffre de source : Institut Montaigne, coût de la hausse du SMIC",
@@ -52,7 +53,8 @@
    "45,8": "variante publiée (R92) : repère des rénovations limité aux 550 000 logements privés, (59,355 - 15,33 + 10,285) / 118,6 ; contre-avis de A-2026-12-06-30, remarque A"
   },
   "tondelier": {
-   "14,4": "chiffre de source : Institut Montaigne (2024), 19,2 Md€ pour +14,39 % de SMIC, arrondi"
+   "14,4": "chiffre de source : Institut Montaigne (2024), 19,2 Md€ pour +14,39 % de SMIC, arrondi",
+   "34,0": "fiche gelée au 15/12/2026 (candidature retirée le 13/12/2026) : valeur publiée le 15/12/2026, qui n'est plus recalculée (taux de « Chiffres fiables ? » dans l'autre hypothèse)"
   },
   "ruffin": {
    "14,4": "chiffre de source : Institut Montaigne (2024), +14,39 % de SMIC, arrondi (fiche gelée)",

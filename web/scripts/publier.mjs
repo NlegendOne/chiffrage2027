@@ -90,7 +90,11 @@ writeFileSync(join(sortie, 'licences-tiers.txt'), 'Code tiers servi au navigateu
 const GARDES = ['versions', 'donnees']
 const courant = f => !GARDES.some(d => f.startsWith(d + '/')) && !f.startsWith('_nuxt/')
 const avant = fichiers(site).filter(courant)
-const disparues = avant.filter(f => !existsSync(join(sortie, f)))
+// Morceaux de page qui cessent d'exister avec leur contenu : ce ne sont pas des adresses du plan du site. À nommer un par un, avec la date et la raison.
+const MORCEAUX_RETIRES = [
+  '_contenu/marine-tondelier.mesures.html' // 16/12/2026 : candidature retirée, fiche figée en texte, sans liste des mesures une par une
+]
+const disparues = avant.filter(f => !existsSync(join(sortie, f)) && !MORCEAUX_RETIRES.includes(f))
 if (disparues.length) arret('contrôle 8 : adresses publiées qui disparaîtraient : ' + disparues.slice(0, 10).join(', '))
 for (const d of GARDES) if (existsSync(join(sortie, d))) arret('la sortie de Nuxt ne doit rien écrire sous ' + d + '/')
 for (const nom of existsSync(site) ? readdirSync(site) : []) if (!GARDES.includes(nom)) rmSync(join(site, nom), { recursive: true, force: true })

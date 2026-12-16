@@ -243,7 +243,7 @@ function eur10(v){ const r = Math.round(v / 10) * 10; return r === 0 ? "0" : (r 
 function dfr(iso){ const m = /^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(iso || ""); return m ? (m[3] ? m[3] + "/" + m[2] + "/" + m[1] : m[2] + "/" + m[1]) : (iso || ""); }
 function srcBtn(ids, label){ ids = (ids || []).filter(i => SRC[i]); ids.forEach(i => USED.add(i)); return ids.length ? '<button type="button" class="src" data-src="' + ids.join(" ") + '">' + esc(label || "Sources") + '</button>' : ""; }
 const LVL = {P: "Paramètres publiés", L: "Hypothèse de lecture", I: "Illustration"};
-const STATUT = {declare: "Candidature déclarée", primaire: "Candidature conditionnelle", potentiel: "Candidature non confirmée", retire: "Candidature retirée le 21 novembre 2026"};
+const STATUT = {declare: "Candidature déclarée", primaire: "Candidature conditionnelle", potentiel: "Candidature non confirmée", retire: "Candidature retirée"};
 
 /* ---------- état ---------- */
 const SIT = [["salarie_non_cadre", "Salarié non cadre"], ["salarie_cadre", "Salarié cadre"], ["retraite", "Retraité"], ["independant", "Indépendant au réel"]];

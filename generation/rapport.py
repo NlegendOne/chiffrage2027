@@ -485,7 +485,7 @@ def messages_cles(jeu, G):
     verifie((vr["attal"].get("autre_lecture") or {}).get("lettre") == "A", "Gabriel Attal « fiables » selon l'autre lecture")
     verifie(g("le-pen")["lettre"] == "B" and g("le-pen")["lettre_max"] == "D", "Marine Le Pen « plutôt fiable » au bas, « très enjolivée » à l'autre bout")
     verifie(g("melenchon")["lettre"] == "C" and 0.45 <= g("melenchon")["taux"] < 0.50 and g("melenchon")["lettre_milieu"] == "D", "Jean-Luc Mélenchon")
-    verifie(all((g(c)["lettre"], g(c)["lettre_milieu"], g(c)["lettre_max"]) == ("B", "C", "C") for c in ("tondelier", "zemmour")), "Marine Tondelier et Éric Zemmour")
+    verifie(all((g(c)["lettre"], g(c)["lettre_milieu"], g(c)["lettre_max"]) == ("B", "C", "C") for c in ("zemmour",)), "Éric Zemmour")
     verifie((g("retailleau")["lettre"], g("retailleau")["lettre_milieu"], g("retailleau")["lettre_max"]) == ("C", "C", "C"), "Bruno Retailleau « enjolivé » d'un bout à l'autre")
     verifie(g("lisnard")["lettre"] == "C" and 0.25 <= g("lisnard")["taux"] < 0.30, "David Lisnard juste au-dessus du seuil")
     # valeurs
@@ -624,7 +624,9 @@ def bloc_incoherences(jeu, tables):
             out.append(f"  - « {r['citation_a']} » ({r['source_a']}, {r['endroit_a']})")
             out.append(f"  - « {r['citation_b']} » ({r['source_b']}, {r['endroit_b']})")
         out.append("")
-    autres = set(I) - {c["id"] for c in grille_candidats(jeu)}
+    # Un candidat retiré garde ses lignes dans la table (fiche gelée) ; la section ne couvre que la grille (16/12/2026).
+    retires = {c["id"] for c in jeu["candidats"] if c["grille"].get("retire")}
+    autres = set(I) - {c["id"] for c in grille_candidats(jeu)} - retires
     if autres:
         raise ValueError(f"incohérences pour des candidats hors de la grille : {sorted(autres)}")
     return out

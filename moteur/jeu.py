@@ -152,6 +152,8 @@ def construire(tables=None, sorties_grille=None):
         o = {"id": cid, "nom": c["nom"], "parti": c["formation"], "statut": c["statut"],
              "date_version_programme": {"date": c["programme_date"], "libelle": c["programme_libelle"]}, "resume_neutre": c["resume_neutre"],
              "chiffres_cles": [{"libelle": x["libelle"], "valeur": x["valeur"], "source": x["source"]} for x in T["chiffres_cles"].get(cid, [])]}
+        if c["statut"] == "retire":   # date du retrait, lue par la note des candidats retirés du simulateur (16/12/2026)
+            o["statut_date"] = str(c["statut_date"])
         tot = {x["perimetre"]: x for x in T["totaux_annonces"].get(cid, [])}
         bud = {}
         for cle, per in PERIM:
