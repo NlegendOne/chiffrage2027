@@ -27,8 +27,36 @@ const pages = []
 })(sortie)
 const adresses = pages.filter(p => !p.startsWith('/_')).map(p => p === '/' ? p : p + '/').sort()
 const { date_generation: date } = JSON.parse(readFileSync(join(web, '.donnees', 'site.json'), 'utf8'))
+
+// Date de chaque adresse du plan : celle du dernier changement de son texte visible (16/12/2026), et non le jour de la publication.
+// Le code d'une page change à chaque construction (noms de fichiers à empreinte) sans qu'un mot change : on compare donc une
+// empreinte du texte de <main>, du titre et de la description. Texte inchangé : la date de l'ancien plan est gardée ; texte changé
+// ou adresse nouvelle : date de la publication. Les dates viennent de l'ancien plan, jamais de l'horloge : la chaîne rejouée sans
+// rien changer réécrit le même plan.
+const texteVisible = (html) => {
+  const principal = (html.match(/<main[\s\S]*<\/main>/) || [''])[0]
+  const titre = (html.match(/<title>([\s\S]*?)<\/title>/) || ['', ''])[1]
+  const description = (html.match(/<meta name="description" content="([^"]*)"/) || ['', ''])[1]
+  return (titre + ' | ' + description + ' | ' + principal.replace(/<(script|style|template)[\s\S]*?<\/\1>/g, ' ').replace(/<!--[\s\S]*?-->/g, ' ').replace(/<[^>]+>/g, ' '))
+    .replace(/&nbsp;|&#160;|\u00a0|\u202f/g, ' ').replace(/\s+/g, ' ').trim()
+}
+const ancienPlan = existsSync(join(site, 'sitemap.xml')) ? readFileSync(join(site, 'sitemap.xml'), 'utf8') : ''
+const anciennes = new Map([...ancienPlan.matchAll(/<loc>([^<]+)<\/loc><lastmod>([^<]+)<\/lastmod>/g)].map(m => [m[1], m[2]]))
+let gardees = 0
+const dates = new Map(adresses.map((a) => {
+  const fichier = a.slice(1) + 'index.html'
+  const avant = join(site, fichier), ancienne = anciennes.get(ORIGINE + a)
+  const meme = ancienne && existsSync(avant) && texteVisible(readFileSync(avant, 'utf8')) === texteVisible(readFileSync(join(sortie, fichier), 'utf8'))
+  if (meme) gardees++
+  return [a, meme ? ancienne : date]
+}))
+for (const [a, d] of dates) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) arret('plan du site : date illisible pour ' + a + ' : ' + d)
+  if (d > date) arret('plan du site : date postérieure à la publication pour ' + a + ' : ' + d + ' > ' + date)
+}
 writeFileSync(join(sortie, 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-  + adresses.map(a => '  <url><loc>' + ORIGINE + a + '</loc><lastmod>' + date + '</lastmod></url>\n').join('') + '</urlset>\n')
+  + adresses.map(a => '  <url><loc>' + ORIGINE + a + '</loc><lastmod>' + dates.get(a) + '</lastmod></url>\n').join('') + '</urlset>\n')
+console.log('publier : plan du site, ' + adresses.length + ' adresses, ' + gardees + ' dont le texte visible n\'a pas changé gardent leur date')
 
 // Heure du rendu remplacée par la date des données : deux générations des mêmes entrées donnent les mêmes fichiers.
 const rendu = Date.parse(date + 'T00:00:00Z')
