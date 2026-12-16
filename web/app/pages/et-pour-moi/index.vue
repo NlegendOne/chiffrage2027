@@ -10,7 +10,6 @@ const { pret, trier } = useOrdre()
 const chemin = useChemins()
 const ordre = computed(() => trier(sim.candidats).map((c: any) => c.id as string))
 const nm = D.meta.nombre_menages
-const retires = noteRetires(D.candidats as any[])
 
 const onglets: TabsItem[] = [
   { label: 'Profils types', icon: 'i-lucide-users', value: 'profils', slot: 'profils' },
@@ -72,7 +71,6 @@ const conjointA = computed(() => st.situation === 'retraite' ? 'une pension' : s
   <div>
     <EnteteSection repere="Le simulateur" icone="i-lucide-calculator" :titre="T_MENAGES.titre">
       <p>{{ T_MENAGES.lede }}</p>
-      <p v-if="retires" class="text-sm" data-retires>{{ retires }}</p>
       <template #apres>
         <ul class="flex flex-wrap gap-2" aria-label="Conventions du calcul">
           <li v-for="t in T_MENAGES.conventions" :key="t"><UBadge color="neutral" variant="outline" size="lg">{{ typo(t) }}</UBadge></li>

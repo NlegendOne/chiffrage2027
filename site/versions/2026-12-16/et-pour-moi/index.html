@@ -1256,7 +1256,6 @@ Object.keys(MES).forEach(id => Object.keys(MES[id]).forEach(k => srcBtn(MES[id][
 srcBtn(BSRC); srcBtn(["S160", "S87", "S100"].concat(TSRC.zemmour || [], TSRC.villepin || []));
 renderForm(); compute(); renderT();
 $("lireBody").innerHTML = legendTxt();
-(function(){ const r = D.candidats.filter(c => c.statut === "retire").sort((a, b) => String(a.statut_date).localeCompare(String(b.statut_date))), el = document.querySelector(".def-fac"); if (!r.length || !el) return; const p = document.createElement("p"); p.className = "small"; p.id = "retires"; p.textContent = r.map(c => c.nom + " (" + STATUT.retire.toLowerCase() + " le " + dateLongue(c.statut_date) + ")").join(", ") + " : " + (r.length > 1 ? "absents du simulateur, leurs fiches restent dans le rapport." : "absent du simulateur, sa fiche reste dans le rapport."); el.after(p); })();
 setMode(viaLien ? "situation" : "profil");
 $("srcList").innerHTML = Array.from(USED).sort((a, b) => parseInt(a.slice(1)) - parseInt(b.slice(1))).map(id => { const s = SRC[id], d = domaine(s.url); return '<p><strong>' + id + '</strong> · ' + esc(s.titre) + ' · ' + esc(s.auteur) + ' · ' + esc(dfr(s.date)) + ' · <a href="' + esc(s.url) + '">' + esc(d || "lien") + '</a></p>'; }).join("");
 pret = true;

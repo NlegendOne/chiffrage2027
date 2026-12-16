@@ -4057,6 +4057,14 @@ Les changements de résultat de la grille que les corrections ci-dessous décriv
 
 ### Méthode, choix de calcul et présentation
 
+#### 16 décembre 2026
+
+<!--c:C-2026-12-16-02-->
+
+*En bref : La mention « État au » quitte les fiches hors du dossier, et la phrase sur les candidats retirés quitte le haut du simulateur ; aucun résultat ne change.*
+
+**Fiches hors du dossier et simulateur : deux lignes retirées (16 décembre 2026).** La mention « État au » ne figure plus en tête des fiches gardées hors du dossier (Bernard Cazeneuve, François Ruffin, Marine Tondelier) : ces fiches ne sont plus mises à jour, et chacune dit à quelle date elle a été arrêtée. La phrase qui nommait, en tête du simulateur « Et pour moi ? », les candidats retirés est supprimée : leurs fiches restent dans le rapport et sur la page des candidats. Aucun texte d'analyse, aucun calcul ne change.
+
 #### 15 décembre 2026
 
 <!--c:C-2026-12-15-01-->
