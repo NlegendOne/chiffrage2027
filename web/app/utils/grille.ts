@@ -4,7 +4,7 @@
 // Le script de contrôle compare le texte de ces segments à celui de la page d'origine.
 import { fmt, lire, ptu } from './format.ts'
 
-export interface Nombre { n: number, d: number, s?: boolean, u?: string, k: string, calc?: string, src?: string[] }
+export interface Nombre { n: number, d: number, s?: boolean, u?: string, k: string, calc?: string, src?: string[], oppose?: boolean }
 export type Segment =
   | string
   | Nombre
@@ -213,12 +213,14 @@ export function lireGrille(D: any, AXE: any) {
     return s
   }
 
-  function ecart(c: any): Segment[] {
+  // « fiche » : sur la fiche d'un candidat, l'écart est une distance, affichée sans signe « + » au-dessus de la cascade, dont les postes
+  // portent le signe de leur effet (choix de l'auteur du 16/12/2026). La page de comparaison garde le texte de la page d'origine.
+  function ecart(c: any, fiche = false): Segment[] {
     const g = c.grille
     if (g.liste_a_part) return [SANS]
     const an = g.ca_tient.annonce
     if (an.ecart_md === null || an.ecart_md === undefined) return [{ nul: 'Sans objet : trop peu d\'annonces chiffrées' }]
-    const s: Segment[] = [md(c, 'ca_tient.annonce.ecart_md', 1, { s: true, u: 'Md€' }), ' entre ce qu\'il annonce et ce que nous avons pu vérifier']
+    const s: Segment[] = [md(c, 'ca_tient.annonce.ecart_md', 1, { s: !fiche, u: 'Md€' }), ' entre ce qu\'il annonce et ce que nous avons pu vérifier']
     if (an.postes.length) {
       s.push(' : ')
       an.postes.forEach((x: any, i: number) => {
@@ -227,6 +229,25 @@ export function lireGrille(D: any, AXE: any) {
       })
     }
     return s
+  }
+
+  // Cascade de l'écart : du total annoncé au solde vérifié, une étape par poste de l'écart, dans l'ordre de la liste.
+  // Aucun calcul nouveau : chaque nombre est celui du jeu, avec sa clé ; un poste s'affiche par son effet sur le solde, donc au signe opposé
+  // (choix de l'auteur du 16/12/2026) ; « de » et « a » ne servent qu'à placer les barres.
+  function cascade(c: any): { libelle: string, valeur: Segment, de: number, a: number, type: 'annonce' | 'poste' | 'verifie' }[] | null {
+    const g = c.grille
+    if (g.liste_a_part) return null
+    const an = g.ca_tient.annonce
+    if (an.ecart_md === null || an.ecart_md === undefined || !an.postes.length) return null
+    const E = [{ libelle: 'Ce que le programme annonce', valeur: md(c, 'ca_tient.annonce.solde_md', 1, { s: true, u: 'Md€' }), de: 0, a: an.solde_md as number, type: 'annonce' as const }]
+    let cours: number = an.solde_md
+    const etapes: ReturnType<typeof cascade> = [...E]
+    an.postes.forEach((x: any, i: number) => {
+      etapes!.push({ libelle: x.poste.charAt(0).toUpperCase() + x.poste.slice(1), valeur: md(c, 'ca_tient.annonce.postes.' + i + '.montant_md', 1, { s: true, u: 'Md€', oppose: true }), de: cours, a: cours - x.montant_md, type: 'poste' })
+      cours -= x.montant_md
+    })
+    etapes!.push({ libelle: 'Ce que nous avons pu vérifier', valeur: md(c, 'ca_tient.solde_2032_md', 1, { s: true, u: 'Md€' }), de: 0, a: g.ca_tient.solde_2032_md, type: 'verifie' })
+    return etapes
   }
 
   function strict(c: any): Segment[] {
@@ -395,6 +416,6 @@ export function lireGrille(D: any, AXE: any) {
   return {
     GM, CH, PT, CHEMIN, tous, grille, aPart, hors, comptes, sensAxe, AX, niveau, lignesNiveaux, ax, reserves,
     reponse, caTient, annonce, ecart, strict, avecFragiles, chiffresFiables, transparence, listeFragiles, choix,
-    phrase, reperes, barres, lignesFiche, echelle, toutesLignes, compteLignes, tuiles, formule
+    phrase, reperes, barres, lignesFiche, echelle, toutesLignes, compteLignes, tuiles, formule, cascade
   }
 }

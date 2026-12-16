@@ -2,7 +2,8 @@
 import type { Segment } from '~/utils/grille'
 
 // Une ligne de résultat : le mot (ou le libellé de « Et le déficit ? ») et le montant en tête, ce qui les précise en second niveau.
-const props = defineProps<{ parts: Segment[], fort?: boolean }>()
+// « sansPostes » : la liste des postes n'est pas répétée quand la cascade, placée au-dessus, les donne déjà.
+const props = defineProps<{ parts: Segment[], fort?: boolean, sansPostes?: boolean }>()
 const x = computed(() => teteEtSuite(props.parts))
 // Le libellé de « Et le déficit ? » dit déjà le montant (« Creuse le déficit de 69,8 Md€ ») : le solde signé ne se répète pas à côté.
 const valeur = computed(() => x.value.pastille && 'ax' in x.value.pastille ? undefined : x.value.valeur)
@@ -22,7 +23,7 @@ const reste = computed(() => x.value.suite.some(s => s !== ''))
       <span v-if="courte && reste" class="text-muted"><Segments :parts="x.suite" /></span>
     </p>
     <p v-if="!courte && reste" class="mt-1.5 max-w-xl text-sm leading-relaxed text-muted"><Segments :parts="x.suite" /></p>
-    <ul v-if="x.postes.length" class="mt-2 max-w-xl list-disc space-y-1 pl-5 text-sm leading-relaxed text-muted marker:text-dimmed">
+    <ul v-if="x.postes.length && !sansPostes" class="mt-2 max-w-xl list-disc space-y-1 pl-5 text-sm leading-relaxed text-muted marker:text-dimmed">
       <li v-for="(poste, i) in x.postes" :key="i"><Segments :parts="poste" /></li>
     </ul>
   </template>

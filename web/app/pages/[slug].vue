@@ -17,6 +17,7 @@ const nLignes = (c.lignes_verifiees || []).length
 const blocsAnnonce = dansGrille ? parBlocs(g.annonce(c)) : []
 const cle = dansGrille ? { annonce: teteEtSuite(blocsAnnonce[0]!), tient: teteEtSuite(g.caTient(c)), fiables: teteEtSuite(g.chiffresFiables(c)) } : null
 const lignes = g.lignesFiche.filter(l => ![g.annonce, g.caTient, g.chiffresFiables].includes(l[1]))
+const etapesCascade = dansGrille ? g.cascade(c) : null
 // L'annexe est repliée : un lien vers l'une de ses parties, d'ici ou d'une autre page, l'ouvre avant le défilement.
 const annexe = ref<HTMLDetailsElement>()
 function deplier() { if (annexe.value) annexe.value.open = true }
@@ -103,7 +104,7 @@ const sections = [
             </div>
             <div v-for="l in lignes" :key="l[0]" class="ligne-detail">
               <dt><Libelle :t="l[0]"><Terme v-if="termeDeLigne(l[0])" :t="termeDeLigne(l[0])!" :titre="l[0]" /><InfoBulle v-else-if="regleDeLigne(l[0])" :titre="l[0]" :texte="regleDeLigne(l[0])" :libelle="'Règle de méthode : ' + l[0]" /></Libelle></dt>
-              <dd><Resultat :parts="l[1](c)" /></dd>
+              <dd><Resultat :parts="l[1] === g.ecart && etapesCascade ? g.ecart(c, true) : l[1](c)" :sans-postes="l[1] === g.ecart && !!etapesCascade" /><CascadeEcart v-if="l[1] === g.ecart && etapesCascade" :etapes="etapesCascade" /></dd>
             </div>
             <div v-if="ct.mesures_fragiles.length" class="ligne-detail">
               <dt><Libelle t="Mesures juridiquement fragiles"><InfoBulle titre="Mesures juridiquement fragiles" :texte="regleDeLigne('Mesures juridiquement fragiles')" libelle="Règle de méthode : mesures juridiquement fragiles" /></Libelle></dt>
