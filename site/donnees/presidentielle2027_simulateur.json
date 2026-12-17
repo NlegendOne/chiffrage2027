@@ -1,6 +1,6 @@
 {
   "meta": {
-    "date_recherche": "2026-12-16",
+    "date_recherche": "2026-12-17",
     "version": "données du 12/12/2026 (méthode gelée le 15/11/2026 ; corrections du 29 novembre et du 5 décembre 2026 : dernières sources relues sur les documents, agrégateurs retirés, six cas laissés ouverts tranchés ; une erreur d'attribution corrigée et un repère introuvable retiré ; fiche de Gabriel Attal refaite sur sa brochure du 2 décembre 2026 ; précisions de méthode du 5 décembre 2026, dont un seuil de 3 % sous lequel un écart est tenu pour nul ; soldes modifiés pour Gabriel Attal, David Lisnard, Jean-Luc Mélenchon, Édouard Philippe, Bruno Retailleau, Marine Tondelier et Éric Zemmour ; une lettre modifiée, « Chiffres fiables ? » de Gabriel Attal, de D à C ; variantes de calcul et libellés de cinq verdicts corrigés le 6 décembre 2026, sans solde ni lettre modifiés ; précédente version publiée : données du 28/11/2026)",
     "perimetre": "Élection présidentielle française des 18 avril et 2 mai 2027. Depuis le 10/12/2026, le dossier analyse les candidats déclarés qui obtiennent au moins 2 % des suffrages exprimés dans au moins une hypothèse de premier tour d'un sondage d'intentions de vote publié dans les trois derniers mois, dont la notice est déposée à la Commission des sondages (méthode, § 1). Jusque-là, il analysait les candidats au-dessus de 3 % de moyenne des sondages et des candidats ajoutés par l'auteur (liste du 15/11/2026). Un candidat qui ne remplit plus le critère garde sa fiche, hors grille, avec son statut daté.",
     "reference_pib": {
@@ -3043,10 +3043,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -218.36,
-          "solde_2032_points": -7.23,
-          "solde_avec_fragiles_md": -203.36,
-          "solde_avec_fragiles_points": -6.73,
+          "solde_2032_md": -218.97,
+          "solde_2032_points": -7.25,
+          "solde_avec_fragiles_md": -203.97,
+          "solde_avec_fragiles_points": -6.75,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -3060,7 +3060,7 @@
             "solde_points": 0.54,
             "annonces_chiffrees": 34,
             "mention": null,
-            "ecart_md": 234.71,
+            "ecart_md": 235.32,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -3076,14 +3076,14 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 111.85
+                "montant_md": 112.45
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
             "annonce_globale": null,
             "bilan_candidat": null
           },
-          "solde_strict_md": -218.36,
+          "solde_strict_md": -218.97,
           "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
@@ -3177,7 +3177,10 @@
           "S416",
           "S425",
           "S504",
-          "S505"
+          "S505",
+          "S528",
+          "S527",
+          "S526"
         ]
       },
       "lignes_verifiees": [
@@ -14175,6 +14178,90 @@
       "auteur": "David Lisnard, meeting de Saint-Raphaël",
       "date": "2026-07-03",
       "url": "https://www.youtube.com/live/f3-ZBwDk9a8"
+    },
+    {
+      "id": "S526",
+      "titre": "Plan thématique « Sport » : « Passant à 4h d'EPS par semaine » ; Pass'Sport « porté à 200 € » et étendu, sans coût",
+      "auteur": "La France insoumise, site de campagne de Jean-Luc Mélenchon",
+      "date": "2026-12-13",
+      "url": "https://melenchon2027.fr/wp-content/uploads/2026/12/PLAN-THEMATIQUE-SPORT_WEB-1.pdf"
+    },
+    {
+      "id": "S527",
+      "titre": "Plan thématique « Laïcité » : abrogation du concordat d'Alsace-Moselle « dans ses dispositions concernant les cultes et le statut scolaire particulier » ; abrogation de la loi Carle",
+      "auteur": "La France insoumise, site de campagne de Jean-Luc Mélenchon",
+      "date": "2026-12-09",
+      "url": "https://melenchon2027.fr/wp-content/uploads/2026/12/PLAN_THEMATIQUE_LAICITE_Version-Web.pdf"
+    },
+    {
+      "id": "S528",
+      "titre": "L'Avenir en commun, partie 5, chapitre 1 : « Abroger le concordat d'Alsace-Moselle et les divers statuts spécifiques en vigueur dans les Outre-mer »",
+      "auteur": "La France insoumise, site de campagne de Jean-Luc Mélenchon",
+      "date": "2026-11-07",
+      "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1/"
+    },
+    {
+      "id": "S529",
+      "titre": "Repères et références statistiques 2026, chapitre 2, fiche 2.05 : classes du secteur public par niveau de formation à la rentrée 2025 (collège hors Segpa 100 994, Segpa 5 953, lycée professionnel 28 624, lycée général et technologique 41 102)",
+      "auteur": "DEPP",
+      "date": "2026",
+      "url": "https://www.education.gouv.fr/sites/default/files/document/2-les-etablissementspdf-519279.pdf"
+    },
+    {
+      "id": "S530",
+      "titre": "Repères et références statistiques 2026, chapitre 4, fiche 4.01 : élèves du collège public à la rentrée 2025 (sixième 621 221 ; sixième à troisième 2 507 473)",
+      "auteur": "DEPP",
+      "date": "2026",
+      "url": "https://www.education.gouv.fr/sites/default/files/document/4-les-eleves-du-second-degrepdf-521305.pdf"
+    },
+    {
+      "id": "S531",
+      "titre": "Arrêté du 16 juin 2017 modifiant l'arrêté du 19 mai 2015 (organisation des enseignements au collège) : EPS, 4 heures en sixième, 3 heures au cycle 4",
+      "auteur": "Ministère de l'Éducation nationale",
+      "date": "2017-06-22",
+      "url": "https://www.education.gouv.fr/bo/17/Hebdo22/MENE1717553A.htm"
+    },
+    {
+      "id": "S532",
+      "titre": "Arrêté du 9 novembre 2015 fixant les horaires des écoles maternelles et élémentaires : 24 heures par semaine, dont 3 heures d'EPS aux cycles 2 et 3",
+      "auteur": "Ministère de l'Éducation nationale",
+      "date": "2015-11-26",
+      "url": "https://www.education.gouv.fr/bo/15/Hebdo44/MENE1526553A.htm"
+    },
+    {
+      "id": "S533",
+      "titre": "Circulaire n° 2015-057 du 29 avril 2015 : service des professeurs d'EPS, 20 heures dont 3 heures d'association sportive",
+      "auteur": "Ministère de l'Éducation nationale",
+      "date": "2015-04-30",
+      "url": "https://www.education.gouv.fr/bo/15/Hebdo14/MENH1506031C.htm"
+    },
+    {
+      "id": "S534",
+      "titre": "Programmes et ressources en EPS, voie professionnelle : 75 h en seconde, 70 h en première et 66 h en terminale professionnelles par an",
+      "auteur": "Ministère de l'Éducation nationale, Éduscol",
+      "date": "2026-02",
+      "url": "https://eduscol.education.gouv.fr/5880/programmes-et-ressources-en-education-physique-et-sportive-eps-voie-professionnelle"
+    },
+    {
+      "id": "S535",
+      "titre": "Réponse à la question écrite n° 9490 (15e législature) : deux heures d'EPS de la seconde à la terminale, pour toutes les voies et séries (arrêtés du 16 juillet 2018)",
+      "auteur": "Assemblée nationale, réponse du ministre de l'Éducation nationale",
+      "date": "2018-11-06",
+      "url": "https://questions.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE9490.pdf"
+    },
+    {
+      "id": "S536",
+      "titre": "Rapport annuel de performances 2025, mission « Administration générale et territoriale de l'État », programme 216 : personnels des cultes, 1 125,58 ETPT réalisés et coût moyen chargé hors CAS Pensions de 32 335 € ; 1,16 M€ de frais d'administration versés aux cultes d'Alsace-Moselle",
+      "auteur": "Ministère de l'Intérieur, rapport annuel de performances",
+      "date": "2026",
+      "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1109796/file/Administration_generale_territoriale_Etat_AB.pdf"
+    },
+    {
+      "id": "S537",
+      "titre": "Réponse à la question écrite n° 3811 (15e législature) : régime des cultes d'Alsace-Moselle ; en Guyane, la rémunération du clergé catholique est à la charge de la collectivité territoriale",
+      "auteur": "Assemblée nationale, réponse du ministre de l'Intérieur",
+      "date": "2018-07-10",
+      "url": "https://questions.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE3811.pdf"
     }
   ]
 }

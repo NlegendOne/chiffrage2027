@@ -2533,10 +2533,10 @@
   },
   "melenchon": {
    "liste_a_part": false,
-   "solde_2032": -218.36,
-   "solde_2032_points": -7.23,
-   "solde_avec_fragiles": -203.36,
-   "solde_avec_fragiles_points": -6.73,
+   "solde_2032": -218.97,
+   "solde_2032_points": -7.25,
+   "solde_avec_fragiles": -203.97,
+   "solde_avec_fragiles_points": -6.75,
    "ca_tient": "D",
    "ca_tient_avec_fragiles": "D",
    "composantes": [
@@ -3508,6 +3508,40 @@
      "annonce_2032": -2.0,
      "mesure_type": null,
      "repere": null
+    },
+    {
+     "id": "M-eps",
+     "mesure_id": "melenchon.m-eps",
+     "libelle": "Quatre heures d'EPS par semaine tout au long de la scolarité",
+     "nature": "coût",
+     "montant_candidat": null,
+     "categorie": "chiffrage de l'auteur",
+     "traitement": "Le candidat écrit : « garantissant quatre heures hebdomadaires d'éducation physique et sportive (EPS) » tout au long de la scolarité (livre-programme, partie 4, chapitre 3), puis « Passant à 4h d'EPS par semaine » (plan thématique « Sport », 13 décembre 2026). Il ne chiffre pas la mesure : elle est chiffrée par l'auteur. À l'école, la semaine compte 24 heures fixes : une heure d'EPS de plus y est prise sur les autres enseignements, sans coût. Dans le second degré public, comme pour les classes de 19 élèves, avec les classes de la rentrée 2025 (DEPP, RERS 2026), il faut ajouter une heure par semaine de la cinquième à la troisième (la sixième a déjà quatre heures), Segpa comprises, deux heures au lycée général et technologique (deux heures aujourd'hui) et une heure au lycée professionnel (trois heures en terminale, deux heures et demie en seconde et en première). Cela fait 191 279 heures par semaine, soit 11 252 postes de professeur d'EPS à 17 heures d'enseignement, à 59 700 € le poste. Nous comptons 0,672 Md€ : notre incertitude profite au candidat. Autre hypothèse, une heure et demie de plus au lycée professionnel : 0,722 Md€ (calcul de l'auteur). Les équipements sportifs ne sont pas chiffrés. Historique : la mesure figurait dans le livre-programme lu le 6 décembre 2026 sans être chiffrée ; elle l'est depuis le 17 décembre 2026.",
+     "retenu": -0.672,
+     "favorable": -0.672,
+     "defavorable": -0.722,
+     "milieu": -0.672,
+     "fragile": false,
+     "annonce_2032": 0.0,
+     "mesure_type": "eps_horaires",
+     "repere": "r.eps_horaires"
+    },
+    {
+     "id": "M-concordat",
+     "mesure_id": "melenchon.m-concordat",
+     "libelle": "Abrogation du concordat d'Alsace-Moselle (régime des cultes)",
+     "nature": "économie",
+     "montant_candidat": null,
+     "categorie": "chiffrage de l'auteur",
+     "traitement": "Le candidat écrit : « Abroger le concordat d'Alsace-Moselle et les divers statuts spécifiques en vigueur dans les Outre-mer » (livre-programme, partie 5, chapitre 1), « dans ses dispositions concernant les cultes et le statut scolaire particulier » (plan thématique « Laïcité », 9 décembre 2026). Le plan dit que ce régime « coûte plus de 55 millions d'euros d'argent public par an », sans annoncer d'économie : elle est chiffrée par l'auteur. En 2025, l'État a rémunéré 1 125,58 personnels des cultes en équivalent temps plein, pour un coût moyen de 32 335 € hors cotisation au compte des pensions, et versé 1,16 M€ de frais d'administration aux cultes (rapport annuel de performances 2025, mission « Administration générale et territoriale de l'État »). Nous comptons 0,068 Md€ : ces emplois au coût d'un poste public (59 700 €), notre incertitude profitant au candidat, la cotisation de ces personnels au compte des pensions n'étant pas publiée. Autre hypothèse, au coût constaté de ces emplois, hors pensions : 0,038 Md€ (calcul de l'auteur). Ne sont pas comptés : les pensions déjà versées, le statut scolaire (les cours de religion ont lieu dans les heures d'enseignement) et la Guyane, où la collectivité territoriale rémunère le clergé catholique (montant non publié). Historique : la mesure figurait dans le livre-programme lu le 6 décembre 2026 sans être chiffrée ; elle l'est depuis le 17 décembre 2026.",
+     "retenu": 0.068,
+     "favorable": 0.068,
+     "defavorable": 0.038,
+     "milieu": 0.068,
+     "fragile": false,
+     "annonce_2032": 0.0,
+     "mesure_type": "concordat_abrogation",
+     "repere": "r.concordat_abrogation"
     }
    ],
    "il_dit_vrai": {
@@ -3625,81 +3659,81 @@
    "variantes": [
     {
      "variante": "floues créditées au montant du candidat",
-     "solde": -177.86,
+     "solde": -178.47,
      "lettre": "D",
-     "solde_avec_fragiles": -162.86,
+     "solde_avec_fragiles": -163.47,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "totaux non détaillés crédités",
-     "solde": -218.36,
+     "solde": -218.97,
      "lettre": "D",
-     "solde_avec_fragiles": -203.36,
+     "solde_avec_fragiles": -203.97,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
-     "solde": -218.36,
+     "solde": -218.97,
      "lettre": "D",
-     "solde_avec_fragiles": -203.36,
+     "solde_avec_fragiles": -203.97,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "floues et totaux non détaillés crédités",
-     "solde": -177.86,
+     "solde": -178.47,
      "lettre": "D",
-     "solde_avec_fragiles": -162.86,
+     "solde_avec_fragiles": -163.47,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "écarts confrontés au milieu",
-     "solde": -236.1,
+     "solde": -236.7,
      "lettre": "D",
-     "solde_avec_fragiles": -221.1,
+     "solde_avec_fragiles": -221.7,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "écarts confrontés au maximum",
-     "solde": -253.84,
+     "solde": -254.44,
      "lettre": "D",
-     "solde_avec_fragiles": -238.84,
+     "solde_avec_fragiles": -239.44,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "chiffrages de l'auteur à l'autre bout",
-     "solde": -290.84,
+     "solde": -291.53,
      "lettre": "D",
-     "solde_avec_fragiles": -275.84,
+     "solde_avec_fragiles": -276.53,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "Taxe Zucman comptée sans être classée fragile",
-     "solde": -203.36,
+     "solde": -203.97,
      "lettre": "D",
-     "solde_avec_fragiles": -203.36,
+     "solde_avec_fragiles": -203.97,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "Point d'indice gelé jusqu'en 2032 en l'absence de mesure (27,2)",
-     "solde": -245.55,
+     "solde": -246.16,
      "lettre": "D",
-     "solde_avec_fragiles": -230.55,
+     "solde_avec_fragiles": -231.16,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
@@ -3720,12 +3754,12 @@
     "solde_md": 16.35,
     "annonces_chiffrees": 34,
     "mention": null,
-    "ecart_md": 234.71,
+    "ecart_md": 235.32,
     "postes": {
      "économies et recettes non détaillées ou non créditées": 48.5,
      "mesures juridiquement fragiles": 15.0,
      "chiffres corrigés par un repère": 59.36,
-     "mesures que le candidat ne chiffre pas": 111.85,
+     "mesures que le candidat ne chiffre pas": 112.45,
      "autres lectures de l'auteur": 0.0
     },
     "dont_credite_au_seul_chiffre_du_candidat": 0
