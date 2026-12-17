@@ -65,7 +65,9 @@ function meta(html) {
   return {
     titre: decoder(entre(html, '<title>', '</title>', 'titre')),
     description: decoder(entre(html, '<meta name="description" content="', '">', 'description')),
-    titreCourt: decoder(entre(html, '<meta property="og:title" content="', '">', 'titre de partage'))
+    titreCourt: decoder(entre(html, '<meta property="og:title" content="', '">', 'titre de partage')),
+    // balisage schema.org écrit par le générateur dans l'en-tête de la page, repris tel quel (16/12/2026) ; absent sur la plupart des pages
+    ...(html.includes('<script type="application/ld+json">') ? { jsonld: entre(html, '<script type="application/ld+json">', '</script>', 'balisage schema.org') } : {})
   }
 }
 // Le rapport finit par un script qui ouvre la partie repliée visée par une ancre : PageTexte.vue le fait elle-même.
