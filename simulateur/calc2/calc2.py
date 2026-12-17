@@ -524,6 +524,9 @@ def _prix_ht(carburant):  # v1-v3 implied price, no longer used
 ACCISE_ELEC_T = 30.62
 ACCISE_ELEC_PART_ETAT = 5.3 / 10.3
 CONSO_ELEC_MOY = 144600000.0 / 35035000.0
+# lisnard, seconde lecture (§ 10) : chiffre du candidat, « 300 EUR d'économie
+# annuelle moyenne » (discours de Lyon du 13/12/2026, S518), EUR par an.
+LISNARD_ELEC_CANDIDAT = 300.0
 
 
 # dupont-aignan : TVA supprimée sur l'accise des carburants (S466), deux lectures
@@ -871,11 +874,12 @@ def simulate(inp):
     # lisnard (v6.1): pct(0.10), pct(0.16)
     lisnard = [eff(t_pct(persons, k)) for k in (0.10, 0.16)]
     # lisnard : suppression de la part de l'État dans l'accise sur
-    # l'électricité (§ 10, S518). Gain direct, le même pour tous les foyers :
-    # C x T x s x 1,2 (TVA). Une seule lecture ; la facture saisie n'y entre pas.
+    # l'électricité (§ 10, S518). Gain direct, le même pour tous les foyers,
+    # en deux lectures : calcul de l'auteur C x T x s x 1,2 (TVA), puis chiffre
+    # du candidat (300 EUR par an). La facture saisie n'y entre pas.
     g_lisnard_elec = (CONSO_ELEC_MOY * ACCISE_ELEC_T * ACCISE_ELEC_PART_ETAT
                       * 1.2)
-    lisnard_elec = [g_lisnard_elec]
+    lisnard_elec = [g_lisnard_elec, LISNARD_ELEC_CANDIDAT]
     # polony (17/12/2026) : + 250 EUR net par mois si brut <= 4 500 EUR, une
     # seule lecture (voir t_polony)
     polony = [eff(t_polony(persons))]
@@ -990,7 +994,8 @@ def simulate(inp):
     # roussel: SMIC 1500 + energy VAT readings (direct gains, additive)
     rous_tot = [rous_smic[0] + g for g in rous_tva]
 
-    # lisnard: salaire readings + accise sur l'électricité (direct gain, additive)
+    # lisnard: salaire readings + accise sur l'électricité (direct gain, additive),
+    # toutes les combinaisons des lectures des deux mesures
     lis_tot = [v + g for v in lisnard for g in lisnard_elec]
 
     # dupont-aignan: SMIC + quotient familial et AF dans le même foyer (un seul
