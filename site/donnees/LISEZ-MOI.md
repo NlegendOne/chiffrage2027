@@ -6,6 +6,8 @@ Licence : Creative Commons Attribution 4.0 International (CC BY 4.0), https://cr
 
 Citer : « chiffrage2027.fr, Nicolas Langlois d'Estaintot, données au 2026-12-17, CC BY 4.0 », avec un lien vers https://chiffrage2027.fr et l'indication des modifications éventuelles.
 
+Les mêmes fichiers sont référencés sur data.gouv.fr : https://www.data.gouv.fr/datasets/6b22b19bb9d482561688febd
+
 ## À lire avant de réutiliser
 
 - https://chiffrage2027.fr/llms.txt : comment lire les verdicts, les deux soldes et les dates.

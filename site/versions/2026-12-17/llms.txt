@@ -68,6 +68,7 @@ Chaque programme a deux soldes en 2032, affichés à égalité : « ce que le pr
 
 - [Index des fichiers](https://chiffrage2027.fr/donnees/index.json) : tables (CSV), schéma, grille calculée et jeu publié (JSON), avec tailles et empreintes.
 - [Mode d'emploi](https://chiffrage2027.fr/donnees/LISEZ-MOI.md)
+- [Fiche des données sur data.gouv.fr](https://www.data.gouv.fr/datasets/6b22b19bb9d482561688febd) : référencement public des mêmes fichiers.
 - Une cellule vide ou null veut dire « donnée introuvable », jamais zéro.
 
 ## Pour citer
