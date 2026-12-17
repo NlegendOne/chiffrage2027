@@ -239,6 +239,8 @@ function prefill(carburant, p) {
   p = p || P;
   return {litres: Math.round(p.carb_taxes / p.accise[carburant]), facture: Math.round(p.logt_htva * p.part_elec_gaz * 1.2)};
 }
+// Lisnard (registre A-2026-12-17-23) : part de l'État dans l'accise sur l'électricité, gain direct le même pour tous les foyers
+const LISNARD_ACCISE_ELEC = (144.6e6 / 35035000.0) * 30.62 * (5.3 / 10.3) * 1.2;
 const SAL = ["salarie_non_cadre", "salarie_cadre"];
 function _smic(f, seuil, smic_h) {
   // R61 : smic_h, SMIC horaire brut du candidat, déplace les seuils de la bonification pour tous les foyers (jamais sous le SMIC horaire actuel)
@@ -275,7 +277,7 @@ function mesures_scenarios(f, e, p) {
   }
   M["retailleau"] = {revenu_familial: rf, cotisations: [pct(500.0 / 12 / 2238.0)], ria: [g => variante(g, {ria: true}), g => variante(g, {ria: true, ria_socle: true})]};
   M["philippe"] = {ir_jeunes_parents: f.moins3 ? [["ir_red", 2500.0], ["ir_red", 3000.0]] : [["direct", 0.0]]};
-  M["lisnard"] = {salaire: [pct(0.10), pct(0.16)]};
+  M["lisnard"] = {salaire: [pct(0.10), pct(0.16)], accise_elec: [["direct", LISNARD_ACCISE_ELEC]]};
   M["villepin"] = {salaire: [pct(100.0 / 1501.94), pct(200.0 / 2797.0)]};
   // R36 (05/12/2026) : brochure du 02/12/2026, CSG supprimée jusqu'à 3 000 € bruts par mois, ou seulement sous 3 000 € bruts
   M["attal"] = {droit_au_brut: [g => SAL.indexOf(g.situation) >= 0 ? variante(g, {csg_plaf: [3000.0, "plafond"]}) : g,
