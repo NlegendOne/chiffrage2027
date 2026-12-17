@@ -25,7 +25,8 @@ MESURES = {  # libellé, niveau (P publiés, L lecture, I illustration), sources
                    "cotisations": ("Baisse des cotisations salariales : environ 500 € par an au salaire médian, appliquée en proportion du net", "L", ["https://www.avecretailleau.fr/api/media/file/Livret_Travail.pdf", "https://www.insee.fr/fr/statistiques/fichier/9087193/ip2132.pdf"]),
                    "ria": ("Revenu d'incitation à l'activité à la place de la prime d'activité : 550 € par mois moins 30 % du salaire, nul au-delà de 1 833 € ; autre lecture : 300 € en plus pour un conjoint sans revenu d'activité", "L", ["https://www.avecretailleau.fr/api/media/file/Livret_Travail.pdf"])},
     "philippe": {"ir_jeunes_parents": ("Réduction d'impôt « d'environ 3 000 € » pendant les trois premières années de l'enfant, exonération si l'impôt est inférieur (2 500 à 3 000 €)", "L", ["S87", "S190", "S191"])},
-    "lisnard": {"salaire": ("Hausse du salaire net de 10 % (250 € sur 2 500 €) à 16 % (« près de 400 euros »), par baisse des cotisations, appliquée en proportion du net", "L", ["S84"])},  # v6.9 : un seul salaire de référence publié, lecture (methode.md § 5), comme Attal et Retailleau
+    "lisnard": {"salaire": ("Hausse du salaire net de 10 % (250 € sur 2 500 €) à 16 % (« près de 400 euros »), par baisse des cotisations, appliquée en proportion du net", "L", ["S84"]),
+                "accise_elec": ("Part de l'État dans l'accise sur l'électricité supprimée, le même montant pour tous les foyers : calcul de l'auteur pour une consommation moyenne, ou 300 € par an, chiffre du candidat", "L", ["S518", "S548", "S549", "S356"])},  # v6.9 : un seul salaire de référence publié, lecture (methode.md § 5), comme Attal et Retailleau
     "villepin": {"salaire": ("Bascule des cotisations vers la CSG : plus de 100 € au SMIC, 200 € sur le salaire net moyen, à terme (dix ans)", "L", ["https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"])},
     "tondelier": {"smic": ("SMIC à 2 000 € brut (programme, p. 55)", "P", ["https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"]),
                   "abattement_pensions": ("Suppression de l'abattement de 10 % sur les pensions (programme, p. 66 à 68) ; au bord d'un plafond de CSG, quand aucun taux n'est stable, l'effet est donné aux deux taux", "P", ["https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"])},   # R30 : Votons remplacé par le PDF public
@@ -33,7 +34,7 @@ MESURES = {  # libellé, niveau (P publiés, L lecture, I illustration), sources
                       "tva_accise": ("TVA supprimée sur l'accise des carburants : 20 % de l'accise par litre (calcul de l'auteur) ou 13 centimes par litre (chiffre du candidat)", "P", ["S466"]),
                       "qf_af": ("Quotient familial « au niveau de 2012 » (plafond de 2 336 € par demi-part) ou à 3 000 € par demi-part (page « Famille »), et allocations familiales sans condition de ressources", "L", ["S466", "S471", "S491"])},
     # roussel : retiré le 28/11/2026 (23 h 47), aucun programme 2027 publié, non chiffré en attendant (synthese/arbitrages_r31.py)
-    # 16/11/2026 (soir) : mesure de niveau « illustration » plus chiffrée (méthode § 5) : listée avec les mesures non chiffrables
+    "polony": {"salaire": ("Salaire net + 250 € par mois jusqu'à 4 500 € brut, à brut inchangé, par une bascule de cotisations vers une CSG à assiette élargie (hausse de CSG non publiée, non chiffrée)", "P", ["S508"])},  # A-2026-12-17-21
 }
 BAREMES_SRC = ["S172", "S150", "S153", "S154", "S152", "S160", "S161", "S157"]
 

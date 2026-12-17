@@ -24,7 +24,6 @@ retailleau,1,Seuil « zéro cotisation » au-delà de 1 623 heures par an (les p
 retailleau,2,Bonus du troisième enfant (montant par famille non publié)
 lisnard,1,Désindexation des pensions au-dessus d'environ 2 000 € par mois (seuil exact non publié)
 lisnard,2,"CSG des actifs ramenée de 9,2 % à 6,2 % (discours de Lyon du 13/12/2026), comprise ou non dans la hausse du net"
-lisnard,3,"Suppression de la part de l'État dans l'accise sur l'électricité (300 € par an en moyenne selon le candidat, discours de Lyon du 13/12/2026)"
 zemmour,1,Prestations non contributives réservées aux citoyens français
 zemmour,2,RSA limité à trois ans pour les personnes en capacité de travailler
 zemmour,3,Suppression de l'IFI (composition du patrimoine immobilier non précisée dans le profil)
@@ -40,7 +39,6 @@ villepin,4,Prix « avantageux » de l'électricité (niveau non publié)
 villepin,5,"Prix du carburant encadré entre 1,75 et 2,50 € par litre (effet selon les cours)"
 villepin,6,"Bourses de 400 € par mois pour les 18-25 ans, remboursables (conditions non publiées)"
 villepin,7,Chèque fiscal associatif de 30 € par contribuable (à verser à une association)
-polony,1,Hausse du salaire net de 250 € par mois jusqu'à 4 500 € brut (barème du basculement vers la CSG non publié)
 cazeneuve,1,Rétablissement de la pénibilité ; durée de cotisation comme levier principal
 roussel,1,Aucun programme 2027 publié au 28/11/2026
 dupont-aignan,1,"Électricité à 11 c€/kWh et gaz 20 % moins cher, par un monopole public : le gain dépend du contrat et de la consommation, que le simulateur ne connaît pas ; le coût de la mesure n'est compté nulle part, EDF étant hors des administrations publiques"
@@ -53,3 +51,6 @@ dupont-aignan,7,Droits de mutation supprimés pour les primo-accédants (profils
 dupont-aignan,8,"Capital de 10 000 € pour chaque nouveau-né, bloqué jusqu'à la retraite (aucun revenu disponible)"
 dupont-aignan,9,AAH revalorisée de 100 € (profils sans AAH) ; PAJE au niveau de 2012 (prestation hors du simulateur)
 dupont-aignan,10,"Pensions et traitements réindexés sur l'inflation (calcul en euros constants : aucun effet, comme chez les autres candidats)"
+polony,1,Hausse de la CSG « à assiette élargie » qui finance la hausse des salaires (taux et assiette non publiés)
+polony,2,Désindexation des pensions de plus de 2 500 € par mois (ampleur non publiée)
+polony,3,Fiscalité des héritages de plusieurs millions d'euros (barème et seuil non publiés)

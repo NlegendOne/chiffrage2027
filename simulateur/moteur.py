@@ -327,6 +327,12 @@ def prefill(carburant, p=P):
             "facture": int(round(p["logt_htva"] * p["part_elec_gaz"] * 1.2))}
 
 
+# Lisnard (registre A-2026-12-17-23) : suppression de la part de l'État dans l'accise sur l'électricité, gain direct le même pour tous
+# les foyers = consommation moyenne d'un site résidentiel (CRE, T2 2026 : 144,6 TWh / 35 035 000 sites) x tarif des ménages du
+# 1er août 2026 (30,62 €/MWh) x part de l'État dans l'accise brute prévue en 2027 (5,3 / 10,3, PLF 2027) x 1,2 (TVA) ;
+# autre lecture, décision de Nicolas du 17/12/2026 : le chiffre du candidat, 300 € par an
+LISNARD_ACCISE_ELEC = (144.6e6 / 35035000.0) * 30.62 * (5.3 / 10.3) * 1.2
+
 # ---------------- mesures ----------------
 SAL = ("salarie_non_cadre", "salarie_cadre")
 
@@ -382,7 +388,7 @@ def mesures_scenarios(f, e, p=P):
     M["retailleau"] = {"revenu_familial": rf, "cotisations": [pct(500.0 / 12 / 2238.0)],
                        "ria": [lambda g: variante(g, ria=True), lambda g: variante(g, ria=True, ria_socle=True)]}
     M["philippe"] = {"ir_jeunes_parents": [("ir_red", 2500.0), ("ir_red", 3000.0)] if f["moins3"] else [("direct", 0.0)]}
-    M["lisnard"] = {"salaire": [pct(0.10), pct(0.16)]}
+    M["lisnard"] = {"salaire": [pct(0.10), pct(0.16)], "accise_elec": [("direct", LISNARD_ACCISE_ELEC), ("direct", 300.0)]}
     M["villepin"] = {"salaire": [pct(100.0 / 1501.94), pct(200.0 / 2797.0)]}  # programme du 20/11/2026, prop. 106 ; 2 797 € : Insee Première n° 2132
     # R36 (05/12/2026) : brochure du 02/12/2026, CSG supprimée jusqu'à 3 000 € bruts par mois (lecture retenue au budget), ou seulement sous 3 000 € bruts
     M["attal"] = {"droit_au_brut": [lambda g: variante(g, csg_plaf=(3000.0, "plafond")) if g["situation"] in SAL else g,
@@ -402,10 +408,15 @@ def mesures_scenarios(f, e, p=P):
     M["dupont-aignan"] = {"smic": [nda_smic],
                           "tva_accise": [("direct", e["tva_accise"]), ("direct", e["carb13"])],
                           "qf_af": [lambda g: variante(g, qf_plaf=2336.0, af_univ=True), lambda g: variante(g, qf_plaf=3000.0, af_univ=True)] if enf > 0 else [lambda g: g]}
-    if sal:
-        M["polony"] = {"salaire": [(lambda k: (lambda g: variante(g, dnet=[k * g["r1"], k * g["r2"]])))(k) for k in (0.2, 0.3)]}
-    else:
-        M["polony"] = {"salaire": [lambda g: g]}
+    # Polony (registre A-2026-12-17-21 ; S508, p. 4) : + 250 € nets par mois à brut inchangé pour chaque salarié dont le brut mensuel,
+    # déduit de son net, est d'au plus 4 500 € ; financement par la CSG élargie non chiffré pour les foyers (barème non publié)
+    def polony_sal(g):
+        if g["situation"] not in SAL:
+            return g
+        cadre = g["situation"] == "salarie_cadre"
+        d = [250.0 if r > 0 and round(sal_brut_de_net(r, cadre, p), 2) <= 4500.0 else 0.0 for r in (g["r1"], g["r2"])]
+        return variante(g, dnet=[g["dnet"][0] + d[0], g["dnet"][1] + d[1]])
+    M["polony"] = {"salaire": [polony_sal]}
     return M
 
 
