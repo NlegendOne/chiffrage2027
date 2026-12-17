@@ -710,6 +710,29 @@ def t_dupont_smic(persons):
     return out
 
 
+# polony (baremes_2026.md § 10, ligne du 17/12/2026 ; « 15 mesures pour changer
+# la France », 11/12/2026, S508, p. 4) : salaire net + 250 EUR par mois
+# « jusqu'à 4 500 EUR brut ». Salariés seulement, cadres ou non, chaque membre
+# d'un couple à part : si le brut mensuel B déduit du net saisi (§ 2) est
+# inférieur ou égal à 4 500 EUR, le net et le salaire imposable montent de
+# 250 EUR par mois, à brut inchangé (ni l'assiette S, ni la CSG, ni la CRDS ne
+# bougent). Au-dessus de 4 500 EUR brut : rien. Indépendants et retraités : rien.
+# Une seule lecture. La hausse de CSG qui finance la mesure n'est pas chiffrée.
+# Le brut est comparé au centime (la bissection rend le brut à 1e-9 près).
+POLONY_HAUSSE_NET = 250.0
+POLONY_LIMITE_BRUT = 4500.0
+
+
+def t_polony(persons):
+    out = _copy(persons)
+    for p in out:
+        if (p["kind"] == "sal"
+                and round(p["B"] * 100.0) <= round(POLONY_LIMITE_BRUT * 100.0)):
+            p["net_m"] += POLONY_HAUSSE_NET
+            p["imp_m"] += POLONY_HAUSSE_NET
+    return out
+
+
 def t_pct(persons, k):
     """Opérateur pct(k) (v6.1): each salarié's net and taxable monthly
     salary rise by k x his net monthly salary. No effect otherwise."""
@@ -837,8 +860,9 @@ def simulate(inp):
 
     # lisnard (v6.1): pct(0.10), pct(0.16)
     lisnard = [eff(t_pct(persons, k)) for k in (0.10, 0.16)]
-    polony = [eff(t_sal_add(persons, (lambda k: (lambda N: (k - 1.0) * N))(k)))
-              for k in (1.2, 1.3)]
+    # polony (17/12/2026) : + 250 EUR net par mois si brut <= 4 500 EUR, une
+    # seule lecture (voir t_polony)
+    polony = [eff(t_polony(persons))]
 
     # villepin (v6.1): pct(0.06), pct(100 / 1477.93)
     villepin = [eff(t_pct(persons, k)) for k in (100.0 / 1501.94, 200.0 / 2797.0)]
