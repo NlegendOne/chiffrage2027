@@ -8122,9 +8122,9 @@
   },
   "polony": {
    "liste_a_part": false,
-   "solde_2032": -19.93,
+   "solde_2032": -20.0,
    "solde_2032_points": -0.66,
-   "solde_avec_fragiles": -19.93,
+   "solde_avec_fragiles": -20.0,
    "solde_avec_fragiles_points": -0.66,
    "ca_tient": "D",
    "ca_tient_avec_fragiles": "D",
@@ -8256,10 +8256,10 @@
      "montant_candidat": null,
      "categorie": "calcul de l'auteur",
      "traitement": "A-2026-12-14-23, 47 et 48 : décision de Nicolas du 14/12/2026 (14 h 35 et 14 h 39) et contre-avis concordant sur A-47 ; flux constant de 4 000 admis par rentrée, de 2027 à 2031, cinq promotions ; 20 000 x 3 992,5 € = 0,080 (Cour des comptes, universités seules, plancher) ; haut 20 000 x 12 460 € = 0,249 ; départ en 2028 : 16 000 x 3 992,5 € = 0,064",
-     "retenu": -0.08,
-     "favorable": -0.08,
+     "retenu": -0.158,
+     "favorable": -0.158,
      "defavorable": -0.249,
-     "milieu": -0.08,
+     "milieu": -0.158,
      "fragile": false,
      "annonce_2032": 0.0,
      "mesure_type": "medecine_places",
@@ -8666,54 +8666,54 @@
    "variantes": [
     {
      "variante": "floues créditées au montant du candidat",
-     "solde": 15.07,
+     "solde": 15.0,
      "lettre": "C",
-     "solde_avec_fragiles": 15.07,
+     "solde_avec_fragiles": 15.0,
      "lettre_avec_fragiles": "C",
      "change_la_lettre": true,
      "change_la_lettre_avec_fragiles": true
     },
     {
      "variante": "totaux non détaillés crédités",
-     "solde": -19.93,
+     "solde": -20.0,
      "lettre": "D",
-     "solde_avec_fragiles": -19.93,
+     "solde_avec_fragiles": -20.0,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
-     "solde": -19.93,
+     "solde": -20.0,
      "lettre": "D",
-     "solde_avec_fragiles": -19.93,
+     "solde_avec_fragiles": -20.0,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "floues et totaux non détaillés crédités",
-     "solde": 15.07,
+     "solde": 15.0,
      "lettre": "C",
-     "solde_avec_fragiles": 15.07,
+     "solde_avec_fragiles": 15.0,
      "lettre_avec_fragiles": "C",
      "change_la_lettre": true,
      "change_la_lettre_avec_fragiles": true
     },
     {
      "variante": "écarts confrontés au milieu",
-     "solde": -19.93,
+     "solde": -20.0,
      "lettre": "D",
-     "solde_avec_fragiles": -19.93,
+     "solde_avec_fragiles": -20.0,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "écarts confrontés au maximum",
-     "solde": -19.93,
+     "solde": -20.0,
      "lettre": "D",
-     "solde_avec_fragiles": -19.93,
+     "solde_avec_fragiles": -20.0,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
@@ -8729,27 +8729,27 @@
     },
     {
      "variante": "Internes : cible de 2 500 € nets, gardes et astreintes comprises, internes seuls (aucun coût)",
-     "solde": -19.08,
+     "solde": -19.16,
      "lettre": "D",
-     "solde_avec_fragiles": -19.08,
+     "solde_avec_fragiles": -19.16,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "Professeurs : hausse de 20 % (6,67 Md€)",
-     "solde": -16.7,
+     "solde": -16.77,
      "lettre": "D",
-     "solde_avec_fragiles": -16.7,
+     "solde_avec_fragiles": -16.77,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "Fret ferroviaire : 2 Md€ sur le quinquennat (0,4 Md€ par an)",
-     "solde": -18.33,
+     "solde": -18.4,
      "lettre": "D",
-     "solde_avec_fragiles": -18.33,
+     "solde_avec_fragiles": -18.4,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
@@ -8774,12 +8774,12 @@
     "solde_md": 32.51,
     "annonces_chiffrees": 6,
     "mention": null,
-    "ecart_md": 52.44,
+    "ecart_md": 52.51,
     "postes": {
      "économies et recettes non détaillées ou non créditées": 35.0,
      "mesures juridiquement fragiles": 0.0,
      "chiffres corrigés par un repère": 0.0,
-     "mesures que le candidat ne chiffre pas": 17.43,
+     "mesures que le candidat ne chiffre pas": 17.51,
      "autres lectures de l'auteur": 0.0
     },
     "dont_credite_au_seul_chiffre_du_candidat": 0
