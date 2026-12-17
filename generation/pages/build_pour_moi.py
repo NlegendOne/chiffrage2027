@@ -33,7 +33,7 @@ MESURES = {  # libellé, niveau (P publiés, L lecture, I illustration), sources
                       "tva_accise": ("TVA supprimée sur l'accise des carburants : 20 % de l'accise par litre (calcul de l'auteur) ou 13 centimes par litre (chiffre du candidat)", "P", ["S466"]),
                       "qf_af": ("Quotient familial « au niveau de 2012 » (plafond de 2 336 € par demi-part) ou à 3 000 € par demi-part (page « Famille »), et allocations familiales sans condition de ressources", "L", ["S466", "S471", "S491"])},
     # roussel : retiré le 28/11/2026 (23 h 47), aucun programme 2027 publié, non chiffré en attendant (synthese/arbitrages_r31.py)
-    # 16/11/2026 (soir) : mesure de niveau « illustration » plus chiffrée (méthode § 5) : listée avec les mesures non chiffrables
+    "polony": {"salaire": ("Salaire net + 250 € par mois jusqu'à 4 500 € brut, à brut inchangé, par une bascule de cotisations vers une CSG à assiette élargie (hausse de CSG non publiée, non chiffrée)", "P", ["S508"])},  # A-2026-12-17-21
 }
 BAREMES_SRC = ["S172", "S150", "S153", "S154", "S152", "S160", "S161", "S157"]
 

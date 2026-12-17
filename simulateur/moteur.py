@@ -402,10 +402,15 @@ def mesures_scenarios(f, e, p=P):
     M["dupont-aignan"] = {"smic": [nda_smic],
                           "tva_accise": [("direct", e["tva_accise"]), ("direct", e["carb13"])],
                           "qf_af": [lambda g: variante(g, qf_plaf=2336.0, af_univ=True), lambda g: variante(g, qf_plaf=3000.0, af_univ=True)] if enf > 0 else [lambda g: g]}
-    if sal:
-        M["polony"] = {"salaire": [(lambda k: (lambda g: variante(g, dnet=[k * g["r1"], k * g["r2"]])))(k) for k in (0.2, 0.3)]}
-    else:
-        M["polony"] = {"salaire": [lambda g: g]}
+    # Polony (registre A-2026-12-17-21 ; S508, p. 4) : + 250 € nets par mois à brut inchangé pour chaque salarié dont le brut mensuel,
+    # déduit de son net, est d'au plus 4 500 € ; financement par la CSG élargie non chiffré pour les foyers (barème non publié)
+    def polony_sal(g):
+        if g["situation"] not in SAL:
+            return g
+        cadre = g["situation"] == "salarie_cadre"
+        d = [250.0 if r > 0 and round(sal_brut_de_net(r, cadre, p), 2) <= 4500.0 else 0.0 for r in (g["r1"], g["r2"])]
+        return variante(g, dnet=[g["dnet"][0] + d[0], g["dnet"][1] + d[1]])
+    M["polony"] = {"salaire": [polony_sal]}
     return M
 
 
