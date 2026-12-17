@@ -6690,7 +6690,8 @@
           "S506",
           "S518",
           "S520",
-          "S521"
+          "S521",
+          "S538"
         ]
       },
       "lignes_verifiees": [
@@ -14262,6 +14263,13 @@
       "auteur": "Assemblée nationale, réponse du ministre de l'Intérieur",
       "date": "2018-07-10",
       "url": "https://questions.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE3811.pdf"
+    },
+    {
+      "id": "S538",
+      "titre": "Effectifs salariés et masse salariale trimestriels du secteur privé, France entière x secteur NA88 (masse salariale brute de 2025 : somme des quatre trimestres, 740,0 Md€)",
+      "auteur": "Urssaf Caisse nationale, données ouvertes",
+      "date": "2026-11-27",
+      "url": "https://open.urssaf.fr/explore/dataset/effectifs-salaries-et-masse-salariale-du-secteur-prive-france-entiere-x-na88/"
     }
   ]
 }

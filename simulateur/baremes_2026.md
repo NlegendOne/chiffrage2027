@@ -10,8 +10,8 @@ Statut des sources : [O] source officielle (service-public.gouv.fr, caf.fr, impo
 
 | Paramètre | Valeur | Source |
 |---|---|---|
-| SMIC horaire brut | 12,31 € | [O] service-public F2300, arrêté du 22/05/2026 (S172) |
-| SMIC mensuel brut / net (35 h) | 1 867,02 € / 1 477,93 € | [O] idem |
+| SMIC horaire brut | 12,51 € au 1er décembre 2026 | [O] service-public A17008, décret n° 2026-1082 du 25/11/2026 (S338) ; jusqu'au 17/12/2026, ce texte affichait le SMIC du 1er juin 2026 (12,31 €, S172), alors que le calcul utilisait déjà celui du 1er décembre |
+| SMIC mensuel brut / net (35 h) | 1 897,35 € / 1 501,94 € | [O] idem |
 | Plafond mensuel / annuel de la Sécurité sociale (PSS / PASS) | 4 005 € / 48 060 € | [O] entreprendre.service-public F33351 (vérifié le 08/10/2026) |
 | Inflation retenue pour l'« année blanche » | 1,8 % | hypothèse de l'auteur (v4) |
 | Salaire net moyen du privé (2024) | 2 733 € par mois | [S] Insee via La finance pour tous (S171) |
@@ -35,7 +35,7 @@ net(B) = B − cotisations − 0,097 × S.
 
 Salaire imposable mensuel = N + (0,024 + 0,005) × S.
 
-Vérification : au SMIC, B = 1 867,02 donne N = 1 477,93 à 0,01 € près (non-cadre).
+Vérification : au SMIC, B = 1 897,35 donne N = 1 501,94 à 0,01 € près (non-cadre).
 
 ## 3. Retraités (entrée : pension **brute** mensuelle p par retraité ; âge : moins de 65 ans ou 65 ans et plus, identique pour les deux conjoints)
 
@@ -102,7 +102,7 @@ Enfants supposés de moins de 14 ans : ni majoration pour âge ni forfait.
 
 - Montant forfaitaire 638,28 € × coefficient : 1 (seul, sans enfant) ; couple 1,5 ; + 0,3 pour chacun des deux premiers enfants ; + 0,4 par enfant à partir du troisième. (Contrôle : 957,42 ; 1 148,90 ; 1 340,39 ; + 255,31.)
 - Revenus d'activité mensuels du foyer : salaires nets ; indépendants : revenu imposable / 12.
-- Bonification individuelle, pour chaque actif de revenu mensuel r : 0 si r ≤ 59 × SMIC horaire ; 240,63 € si r ≥ 138 × SMIC horaire ; linéaire entre les deux. Avec le SMIC horaire de 12,31 € : 726,29 € et 1 698,78 €. (Au 1er avril 2026, avec 12,02 € : 709,18 € et 1 658,76 €.)
+- Bonification individuelle, pour chaque actif de revenu mensuel r : 0 si r ≤ 59 × SMIC horaire ; 240,63 € si r ≥ 138 × SMIC horaire ; linéaire entre les deux. Avec le SMIC horaire de 12,51 € (1er décembre 2026) : 738,09 € et 1 726,38 €. (Au 1er juin 2026, avec 12,31 € : 726,29 € et 1 698,78 € ; au 1er avril 2026, avec 12,02 € : 709,18 € et 1 658,76 €.)
 - Ressources = revenus d'activité + allocations familiales (mensuelles). Pensions de retraite non concernées (pas de prime pour les retraités).
 - Prime = forfait + 59,85 % × revenus d'activité + bonifications − max(forfait, ressources) ; 0 si le résultat est inférieur à 15 €.
 - Hypothèse : pas de forfait logement (locataire sans aide au logement ou accédant à la propriété).
