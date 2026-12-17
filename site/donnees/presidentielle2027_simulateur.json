@@ -6413,48 +6413,48 @@
       "impact_cas_types": [
         {
           "cas_type": "C1",
-          "min": 1324,
-          "max": 2032,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Hausse du salaire net par baisse des cotisations : « 250 € nets par mois sur un revenu médian de 2 500 € », soit 10 % du net, et jusqu'à « près de 400 euros » selon les interventions (16 % à 2 500 €), appliqués en proportion du net (S84). Après prime d'activité et impôt. Total : +1 324 € à +2 032 € par an.",
+          "min": 1402,
+          "max": 2110,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Hausse du salaire net par baisse des cotisations : « 250 € nets par mois sur un revenu médian de 2 500 € », soit 10 % du net, et jusqu'à « près de 400 euros » selon les interventions (16 % à 2 500 €), appliqués en proportion du net (S84). Après prime d'activité et impôt : +1 324 € à +2 032 € par an. Part de l'État dans l'accise sur l'électricité supprimée (discours de Lyon du 13/12/2026, S518) : +78 € par an, calcul de l'auteur, le même pour tous les foyers, faute de consommation saisie : consommation moyenne d'un site résidentiel (CRE, 2e trimestre 2026, S548) au tarif des ménages du 1er août 2026 (30,62 €/MWh, S549), part de l'État prise égale à sa part dans l'accise brute prévue en 2027 (PLF 2027, S356), TVA comprise. Le candidat annonce « 300 € d'économie annuelle moyenne » : c'est plus que toute l'accise, part des collectivités comprise, payée par un site moyen ; sur l'ensemble des sites résidentiels, ce serait plus que toute la part de l'État dans l'accise, et plus que les « quasiment autant » de 2,5 Md€ qu'il annonce lui-même pour les Français (calcul de l'auteur). Total : +1 402 € à +2 110 € par an.",
           "source": "S84",
           "niveau_confiance": "hypothèse de lecture",
-          "niveau_confiance_detail": "Gain annoncé pour un seul salaire de référence (250 € à 2 500 € nets), appliqué aux autres salaires en proportion du net ; borne haute tirée de son chiffre de 400 €."
+          "niveau_confiance_detail": "Gain annoncé pour un seul salaire de référence (250 € à 2 500 € nets), appliqué aux autres salaires en proportion du net ; borne haute tirée de son chiffre de 400 €. Accise sur l'électricité : part de l'État dans le tarif des ménages supposée égale à sa part dans l'accise brute prévue en 2027 ; consommation moyenne d'un site résidentiel, résidences secondaires comprises, la même pour tous les foyers."
         },
         {
           "cas_type": "C2",
-          "min": 4599,
-          "max": 7358,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Hausse du salaire net par baisse des cotisations : « 250 € nets par mois sur un revenu médian de 2 500 € », soit 10 % du net, et jusqu'à « près de 400 euros » selon les interventions (16 % à 2 500 €), appliqués en proportion du net (S84). Après prime d'activité et impôt. Total : +4 599 € à +7 358 € par an.",
+          "min": 4677,
+          "max": 7436,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Hausse du salaire net par baisse des cotisations : « 250 € nets par mois sur un revenu médian de 2 500 € », soit 10 % du net, et jusqu'à « près de 400 euros » selon les interventions (16 % à 2 500 €), appliqués en proportion du net (S84). Après prime d'activité et impôt : +4 599 € à +7 358 € par an. Part de l'État dans l'accise sur l'électricité supprimée (discours de Lyon du 13/12/2026, S518) : +78 € par an, calcul de l'auteur, le même pour tous les foyers, faute de consommation saisie : consommation moyenne d'un site résidentiel (CRE, 2e trimestre 2026, S548) au tarif des ménages du 1er août 2026 (30,62 €/MWh, S549), part de l'État prise égale à sa part dans l'accise brute prévue en 2027 (PLF 2027, S356), TVA comprise. Le candidat annonce « 300 € d'économie annuelle moyenne » : c'est plus que toute l'accise, part des collectivités comprise, payée par un site moyen ; sur l'ensemble des sites résidentiels, ce serait plus que toute la part de l'État dans l'accise, et plus que les « quasiment autant » de 2,5 Md€ qu'il annonce lui-même pour les Français (calcul de l'auteur). Total : +4 677 € à +7 436 € par an.",
           "source": "S84",
           "niveau_confiance": "hypothèse de lecture",
-          "niveau_confiance_detail": "Gain annoncé pour un seul salaire de référence (250 € à 2 500 € nets), appliqué aux autres salaires en proportion du net ; borne haute tirée de son chiffre de 400 €."
+          "niveau_confiance_detail": "Gain annoncé pour un seul salaire de référence (250 € à 2 500 € nets), appliqué aux autres salaires en proportion du net ; borne haute tirée de son chiffre de 400 €. Accise sur l'électricité : part de l'État dans le tarif des ménages supposée égale à sa part dans l'accise brute prévue en 2027 ; consommation moyenne d'un site résidentiel, résidences secondaires comprises, la même pour tous les foyers."
         },
         {
           "cas_type": "C3",
-          "min": 4641,
-          "max": 7426,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Hausse du salaire net par baisse des cotisations : « 250 € nets par mois sur un revenu médian de 2 500 € », soit 10 % du net, et jusqu'à « près de 400 euros » selon les interventions (16 % à 2 500 €), appliqués en proportion du net (S84). Après prime d'activité et impôt. Total : +4 641 € à +7 426 € par an.",
+          "min": 4719,
+          "max": 7504,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Hausse du salaire net par baisse des cotisations : « 250 € nets par mois sur un revenu médian de 2 500 € », soit 10 % du net, et jusqu'à « près de 400 euros » selon les interventions (16 % à 2 500 €), appliqués en proportion du net (S84). Après prime d'activité et impôt : +4 641 € à +7 426 € par an. Part de l'État dans l'accise sur l'électricité supprimée (discours de Lyon du 13/12/2026, S518) : +78 € par an, calcul de l'auteur, le même pour tous les foyers, faute de consommation saisie : consommation moyenne d'un site résidentiel (CRE, 2e trimestre 2026, S548) au tarif des ménages du 1er août 2026 (30,62 €/MWh, S549), part de l'État prise égale à sa part dans l'accise brute prévue en 2027 (PLF 2027, S356), TVA comprise. Le candidat annonce « 300 € d'économie annuelle moyenne » : c'est plus que toute l'accise, part des collectivités comprise, payée par un site moyen ; sur l'ensemble des sites résidentiels, ce serait plus que toute la part de l'État dans l'accise, et plus que les « quasiment autant » de 2,5 Md€ qu'il annonce lui-même pour les Français (calcul de l'auteur). Total : +4 719 € à +7 504 € par an.",
           "source": "S84",
           "niveau_confiance": "hypothèse de lecture",
-          "niveau_confiance_detail": "Gain annoncé pour un seul salaire de référence (250 € à 2 500 € nets), appliqué aux autres salaires en proportion du net ; borne haute tirée de son chiffre de 400 €."
+          "niveau_confiance_detail": "Gain annoncé pour un seul salaire de référence (250 € à 2 500 € nets), appliqué aux autres salaires en proportion du net ; borne haute tirée de son chiffre de 400 €. Accise sur l'électricité : part de l'État dans le tarif des ménages supposée égale à sa part dans l'accise brute prévue en 2027 ; consommation moyenne d'un site résidentiel, résidences secondaires comprises, la même pour tous les foyers."
         },
         {
           "cas_type": "C4",
-          "min": null,
-          "max": null,
-          "hypotheses": "Désindexation des pensions au-dessus d'environ 2 000 € par mois : sans effet pour une pension de 1 600 €. Minimum vieillesse (1 000 ou 1 200 € selon les sources) : sans effet pour ce profil.",
-          "source": null,
-          "niveau_confiance": null,
-          "niveau_confiance_detail": null
+          "min": 78,
+          "max": 78,
+          "hypotheses": "Désindexation des pensions au-dessus d'environ 2 000 € par mois : sans effet pour une pension de 1 600 €. Minimum vieillesse (1 000 ou 1 200 € selon les sources) : sans effet pour ce profil. Part de l'État dans l'accise sur l'électricité supprimée (discours de Lyon du 13/12/2026, S518) : +78 € par an, calcul de l'auteur, le même pour tous les foyers, faute de consommation saisie : consommation moyenne d'un site résidentiel (CRE, 2e trimestre 2026, S548) au tarif des ménages du 1er août 2026 (30,62 €/MWh, S549), part de l'État prise égale à sa part dans l'accise brute prévue en 2027 (PLF 2027, S356), TVA comprise. Le candidat annonce « 300 € d'économie annuelle moyenne » : c'est plus que toute l'accise, part des collectivités comprise, payée par un site moyen ; sur l'ensemble des sites résidentiels, ce serait plus que toute la part de l'État dans l'accise, et plus que les « quasiment autant » de 2,5 Md€ qu'il annonce lui-même pour les Français (calcul de l'auteur). Total : +78 € par an.",
+          "source": "S518",
+          "niveau_confiance": "hypothèse de lecture",
+          "niveau_confiance_detail": "Part de l'État dans le tarif des ménages supposée égale à sa part dans l'accise brute prévue en 2027 ; consommation moyenne d'un site résidentiel, résidences secondaires comprises, la même pour tous les foyers."
         },
         {
           "cas_type": "C5",
-          "min": null,
-          "max": null,
-          "hypotheses": "Baisse des cotisations des salariés : effet sur un indépendant non précisé.",
-          "source": null,
-          "niveau_confiance": null,
-          "niveau_confiance_detail": null
+          "min": 78,
+          "max": 78,
+          "hypotheses": "Baisse des cotisations des salariés : effet sur un indépendant non précisé. Part de l'État dans l'accise sur l'électricité supprimée (discours de Lyon du 13/12/2026, S518) : +78 € par an, calcul de l'auteur, le même pour tous les foyers, faute de consommation saisie : consommation moyenne d'un site résidentiel (CRE, 2e trimestre 2026, S548) au tarif des ménages du 1er août 2026 (30,62 €/MWh, S549), part de l'État prise égale à sa part dans l'accise brute prévue en 2027 (PLF 2027, S356), TVA comprise. Le candidat annonce « 300 € d'économie annuelle moyenne » : c'est plus que toute l'accise, part des collectivités comprise, payée par un site moyen ; sur l'ensemble des sites résidentiels, ce serait plus que toute la part de l'État dans l'accise, et plus que les « quasiment autant » de 2,5 Md€ qu'il annonce lui-même pour les Français (calcul de l'auteur). Total : +78 € par an.",
+          "source": "S518",
+          "niveau_confiance": "hypothèse de lecture",
+          "niveau_confiance_detail": "Part de l'État dans le tarif des ménages supposée égale à sa part dans l'accise brute prévue en 2027 ; consommation moyenne d'un site résidentiel, résidences secondaires comprises, la même pour tous les foyers."
         },
         {
           "cas_type": "C6",
@@ -6560,12 +6560,24 @@
           "statut": "publié",
           "source": "S340",
           "note": "Suppression en ligne directe"
+        },
+        {
+          "mesure": "Part de l'État dans l'accise sur l'électricité",
+          "parametre": "accise_electricite_part_etat",
+          "valeur_proposee": 0,
+          "valeur_actuelle": null,
+          "unite": "€/MWh",
+          "assiette": "électricité consommée par les ménages",
+          "seuil": null,
+          "date_effet": null,
+          "statut": "publié, montant par foyer calculé par l'auteur",
+          "source": "S518",
+          "note": "Suppression annoncée (discours de Lyon du 13/12/2026). Calcul de l'auteur : consommation moyenne d'un site résidentiel (S548) × 30,62 €/MWh (S549) × part de l'État dans l'accise brute prévue en 2027 (S356) × 1,2 ; le même montant pour tous les foyers. Le candidat annonce « 300 € d'économie annuelle moyenne »."
         }
       ],
       "mesures_menages_non_chiffrables": [
         "Désindexation des pensions au-dessus d'environ 2 000 € par mois (seuil exact non publié)",
-        "CSG des actifs ramenée de 9,2 % à 6,2 % (discours de Lyon du 13/12/2026), comprise ou non dans la hausse du net",
-        "Suppression de la part de l'État dans l'accise sur l'électricité (300 € par an en moyenne selon le candidat, discours de Lyon du 13/12/2026)"
+        "CSG des actifs ramenée de 9,2 % à 6,2 % (discours de Lyon du 13/12/2026), comprise ou non dans la hausse du net"
       ],
       "grille": {
         "liste_a_part": false,
@@ -14342,6 +14354,20 @@
       "auteur": "Direction générale des collectivités locales",
       "date": "consulté le 2026-12-17",
       "url": "https://www.collectivites-locales.gouv.fr/gerer-les-finances-publiques-locales/fiscalite-locale/fiscalite-indirecte-locale/droits-de-mutation"
+    },
+    {
+      "id": "S548",
+      "titre": "Observatoire des marchés de détail de l'électricité et du gaz naturel, 2e trimestre 2026 (tableaux 1 et 2, p. 13) : 35 035 000 sites résidentiels d'électricité et 144,6 TWh de consommation annualisée au 30 juin 2026",
+      "auteur": "Commission de régulation de l'énergie",
+      "date": "2026-09-30",
+      "url": "https://www.cre.fr/fileadmin/Documents/Rapports_et_etudes/2026/Observatoire_T2_2026.pdf"
+    },
+    {
+      "id": "S549",
+      "titre": "Guide 2026 de la fiscalité des énergies : tarif de l'accise sur l'électricité des « ménages et assimilés » (30,85 €/MWh du 1er février au 31 juillet 2026, 30,62 €/MWh du 1er août 2026 au 31 janvier 2027, majoration des zones non interconnectées comprise)",
+      "auteur": "Ministère de la Transition écologique (DGEC)",
+      "date": "consulté le 2026-12-17",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Guide%202026%20sur%20fiscalit%C3%A9%20des%20%C3%A9nergies.pdf"
     }
   ]
 }
