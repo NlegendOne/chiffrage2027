@@ -114,11 +114,10 @@ def fiche_liste_a_part(fiche, cid, niv):
 DOMAINE = "https://chiffrage2027.fr"
 NOM = "Nicolas Langlois d'Estaintot"
 CONTACT = "contact@chiffrage2027.fr"
+DATAGOUV = "https://www.data.gouv.fr/datasets/6b22b19bb9d482561688febd"  # fiche data.gouv.fr des données, citée par son identifiant
 # Depuis la migration en tables (06/12/2026) : le site se génère depuis les sorties de la chaîne (sorties/), elles-mêmes générées
 # depuis les tables ; la date du site est celle des données (champ date_mise_a_jour du jeu). Aucune liste de versions ici.
 SORTIES = os.path.join(RACINE, "sorties")
-PROFIL_AUTEUR = ('<p><strong>Parcours.</strong> <a rel="me noopener" href="https://www.linkedin.com/in/nicolas-langlois-d-estaintot/">'
-                 'Profil LinkedIn de l\'auteur</a>.</p>')
 RAPPORT_MD = os.path.join(SORTIES, "rapport", "rapport.md")
 PAGES = os.path.join(SORTIES, "pages")
 JEU = os.path.join(SORTIES, "presidentielle2027_simulateur.json")
@@ -335,7 +334,7 @@ def lier_renvois(h, chemin):
     return "".join(morceaux)
 
 
-def page(chemin, titre, description, corps, courant=None, titre_court=None):
+def page(chemin, titre, description, corps, courant=None, titre_court=None, ld=None):
     corps = typo(lier_renvois(corps, chemin))
     return ('<!DOCTYPE html>\n<html lang="fr">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
@@ -350,6 +349,7 @@ def page(chemin, titre, description, corps, courant=None, titre_court=None):
             '<link rel="preload" href="/polices/archivo.woff2" as="font" type="font/woff2" crossorigin>\n'
             '<link rel="preload" href="/polices/libre-franklin.woff2" as="font" type="font/woff2" crossorigin>\n'
             '<link rel="stylesheet" href="/site.css">\n'
+            + ('<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>\n' if ld else '') +
             '</head>\n<body>\n<div class="p27" id="p27">\n'
             '<a class="skip" href="#contenu">Aller au contenu</a>\n'
             + nav(courant) + '\n<main id="contenu">\n' + corps + '\n</main>\n' + pied() + '\n</div>\n</body>\n</html>\n')
@@ -782,7 +782,9 @@ def construire(sortie):
     qui = vers_html(m_qui.group(1).strip())
     assert qui.startswith("<p><strong>L'auteur.</strong>") or qui.startswith("<p><strong>L’auteur.</strong>"), "le paragraphe « L'auteur » n'ouvre plus la section"
     fin_auteur = qui.index("</p>") + len("</p>")
-    qui = qui[:fin_auteur] + "\n" + PROFIL_AUTEUR + qui[fin_auteur:]
+    # liens de l'auteur (décisions de Nicolas du 16/12/2026, 23 h 20 à 23 h 24, et du 17/12/2026, 14 h 29 : dépôt public et fiche data.gouv.fr à côté de LinkedIn, sans destaintot.fr)
+    profil = open(os.path.join(GAB_SITE, "profil_auteur.html"), encoding="utf-8").read().strip()
+    qui = qui[:fin_auteur] + "\n" + profil + qui[fin_auteur:]
     assert qs.count("<!--qui-a-fait-ce-travail-->") == 1, "gabarit de « Qui sommes-nous » : marque de la section absente"
     ecrire("/qui-sommes-nous/", page("/qui-sommes-nous/", "Qui sommes-nous : chiffrage2027.fr",
                                      "L'auteur de chiffrage2027.fr, ses intérêts déclarés, le rôle de l'intelligence artificielle et les contrôles des chiffres.",
@@ -790,9 +792,41 @@ def construire(sortie):
 
     # ---- données et code
     dc = open(os.path.join(GAB_SITE, "donnees_et_code.html"), encoding="utf-8").read()
+    # balisage schema.org Dataset (décision de Nicolas du 16/12/2026, 23 h 20 à 23 h 24) : noms, adresses, identifiants, licence et date seulement,
+    # jamais un montant, un solde, un niveau ni un verdict ; contrôle bloquant ci-dessous
+    stables = [("donnees/LISEZ-MOI.md", "text/markdown"), ("donnees/index.json", "application/json"), ("donnees/tables/schema.json", "application/json"),
+               ("donnees/tables/candidats.csv", "text/csv"), ("donnees/tables/mesures.csv", "text/csv"), ("donnees/tables/reperes.csv", "text/csv"),
+               ("donnees/tables/sources.csv", "text/csv"), ("donnees/grille.json", "application/json")]
+    ld = {"@context": "https://schema.org", "@type": "Dataset",
+          "name": "Élection présidentielle 2027 : programmes des candidats, mesures, sources et chiffrage budgétaire",
+          "description": "Tables utilisées par chiffrage2027.fr : candidats, sources lues, mesures types, repères de chiffrage, mesures par candidat et grille calculée, "
+                         "selon une méthode commune à tous les candidats. Une cellule vide signifie « donnée introuvable », jamais zéro.",
+          "url": DOMAINE + "/donnees-et-code/", "sameAs": DATAGOUV, "inLanguage": "fr", "isAccessibleForFree": True,
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "creator": {"@type": "Person", "name": NOM, "url": DOMAINE + "/qui-sommes-nous/"},
+          "dateModified": DATE_SITE,
+          "distribution": [{"@type": "DataDownload", "contentUrl": DOMAINE + "/" + p, "encodingFormat": t} for p, t in stables]}
+    def _textes_ld(o, cle=None):
+        if isinstance(o, dict):
+            for k, v in o.items():
+                yield from _textes_ld(v, k)
+        elif isinstance(o, list):
+            for v in o:
+                yield from _textes_ld(v, cle)
+        elif isinstance(o, str):
+            yield cle, o
+    lu = json.loads(json.dumps(ld, ensure_ascii=False))
+    assert lu["@type"] == "Dataset" and len(lu["distribution"]) == 8, "balisage Dataset : type ou nombre de fichiers"
+    for cle, v in _textes_ld(lu):
+        if cle in ("@context", "url", "sameAs", "license", "contentUrl"):
+            assert v.startswith("https://"), "balisage Dataset : adresse attendue pour " + cle
+        elif cle == "dateModified":
+            assert re.fullmatch(r"\d{4}-\d{2}-\d{2}", v), "balisage Dataset : date attendue"
+        else:
+            assert not re.search(r"\d", v.replace("2027", "")), "balisage Dataset : chiffre hors dates et identifiants dans " + str(cle)
     ecrire("/donnees-et-code/", page("/donnees-et-code/", "Données et code : chiffrage2027.fr",
                                      "Les données, la méthode et le code de chiffrage2027.fr : licences, fichiers à télécharger, dépôt public et façon de citer.",
-                                     tete("Données et code", None) + '<div class="wrap prose">' + dc + "</div>"))
+                                     tete("Données et code", None) + '<div class="wrap prose">' + dc + "</div>", ld=ld))
 
     # ---- les deux pages interactives
     fiches = {cid: adresse[cid] for cid, *_ in CANDIDATS}
@@ -888,6 +922,7 @@ def construire(sortie):
                "", "## Données ouvertes", "",
                "- [Index des fichiers](" + DOMAINE + "/donnees/index.json) : tables (CSV), schéma, grille calculée et jeu publié (JSON), avec tailles et empreintes.",
                "- [Mode d'emploi](" + DOMAINE + "/donnees/LISEZ-MOI.md)",
+               "- [Fiche des données sur data.gouv.fr](" + DATAGOUV + ") : référencement public des mêmes fichiers.",
                "- Une cellule vide ou null veut dire « donnée introuvable », jamais zéro.",
                "", "## Pour citer", "",
                "- Citer un verdict mot pour mot, avec sa date (« État au ») et le lien vers la fiche du candidat. Ne pas le reformuler.",

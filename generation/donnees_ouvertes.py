@@ -19,6 +19,11 @@ RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMAINE = "https://chiffrage2027.fr"
 AUTEUR = "Nicolas Langlois d'Estaintot"
 DOSSIER = "donnees"   # adresse stable : /donnees/
+DATAGOUV = "https://www.data.gouv.fr/datasets/6b22b19bb9d482561688febd"  # fiche data.gouv.fr des données, citée par son identifiant
+# Adresses stables pointées par les fiches data.gouv.fr (17/12/2026) : elles ne se déplacent, ne se renomment ni ne disparaissent
+# sans le dire à Nicolas ; le LISEZ-MOI répond aussi à tables/LISEZ-MOI.md. Contrôle bloquant ci-dessous.
+STABLES = ["LISEZ-MOI.md", "index.json", "tables/schema.json", "tables/candidats.csv", "tables/mesures.csv", "tables/reperes.csv",
+           "tables/sources.csv", "grille.json", "tables/LISEZ-MOI.md"]
 SORTIES = [
     ("grille.json", "sorties/grille.json",
      "La grille calculée : pour chaque candidat, les deux soldes, les lettres (noms de calcul), les variantes de calcul et le détail ligne par ligne."),
@@ -89,6 +94,7 @@ def construire():
           "Les tables de données et les sorties calculées du site %s, servies telles quelles. État au %s ; dernière publication le %s." % (DOMAINE, etat_au, publie), "",
           "Licence : Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/deed.fr", "",
           "Citer : « %s », avec un lien vers %s et l'indication des modifications éventuelles." % (citer, DOMAINE), "",
+          "Les mêmes fichiers sont référencés sur data.gouv.fr : %s" % DATAGOUV, "",
           "## À lire avant de réutiliser", "",
           "- %s/llms.txt : comment lire les verdicts, les deux soldes et les dates." % DOMAINE,
           "- %s/methode/ : les règles de calcul et de lecture, les mêmes pour tous les candidats." % DOMAINE,
@@ -133,6 +139,9 @@ def construire():
     for nom in ("index.json", "LISEZ-MOI.md", "index.html"):
         if "—" in fichiers[nom].decode("utf-8"):
             erreurs.append("tiret cadratin dans " + nom)
+    manquants = [a for a in STABLES if a not in fichiers]
+    if manquants:
+        erreurs.append("adresses stables pointées par data.gouv.fr absentes : %s" % manquants)
     if (index["etat_au"], index["derniere_publication"]) != (jeu["meta"]["date_recherche"], jeu["meta"]["date_mise_a_jour"]):
         erreurs.append("dates de l'index différentes de celles du jeu publié")
     return fichiers, erreurs

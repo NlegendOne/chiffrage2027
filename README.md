@@ -70,7 +70,7 @@ Ce qu'il faut savoir avant de s'y fier :
 
 ## Données ouvertes
 
-Les tables de `donnees/`, leur schéma, la grille calculée et le jeu publié sont aussi servis tels quels par le site, à l'adresse stable https://chiffrage2027.fr/donnees/ (index : `index.json` ; mode d'emploi : `LISEZ-MOI.md`), sous licence CC BY 4.0. Le fichier https://chiffrage2027.fr/llms.txt explique aux outils d'IA comment lire et citer les verdicts. Script : `generation/donnees_ouvertes.py` ; contrôles : `controle/controle_llms.py`.
+Les tables de `donnees/`, leur schéma, la grille calculée et le jeu publié sont aussi servis tels quels par le site, à l'adresse stable https://chiffrage2027.fr/donnees/ (index : `index.json` ; mode d'emploi : `LISEZ-MOI.md`), sous licence CC BY 4.0. Les mêmes fichiers sont référencés sur data.gouv.fr : https://www.data.gouv.fr/datasets/6b22b19bb9d482561688febd. Le fichier https://chiffrage2027.fr/llms.txt explique aux outils d'IA comment lire et citer les verdicts. Script : `generation/donnees_ouvertes.py` ; contrôles : `controle/controle_llms.py`.
 
 ## Licences
 

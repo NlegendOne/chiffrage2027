@@ -40,7 +40,7 @@ export function useChemins() {
 export function pageSeo(nom: string) {
   const p = pages[nom as keyof typeof pages] as any
   useSeoMeta({ title: p.titre, description: p.description, ogTitle: p.titreCourt, ogDescription: p.description, ogUrl: DOMAINE + p.chemin })
-  useHead({ link: [{ rel: 'canonical', href: DOMAINE + p.chemin }] })
+  useHead({ link: [{ rel: 'canonical', href: DOMAINE + p.chemin }], script: p.jsonld ? [{ type: 'application/ld+json', innerHTML: p.jsonld }] : [] })
   return p
 }
 

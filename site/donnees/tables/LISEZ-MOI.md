@@ -2,7 +2,7 @@
 
 Les tables sont la source de vérité du dossier chiffrage2027.fr. Le rapport, les pages et le site en sont générés ; aucun chiffre n'est tapé à la main dans une sortie. Ce fichier décrit les tables et les règles de calcul que le moteur leur applique. Il ne contient aucun résultat.
 
-Licence : CC BY 4.0 (voir le README, « Comment citer »). Pour vérifier les tables : `python3 controle/tables.py` ; pour refaire tous les calculs et les comparer au second calcul : `sh chaine.sh --sans-site`, depuis la racine du dépôt. Les résultats calculés sont dans `sorties/` (`grille.json`, `presidentielle2027_simulateur.json`).
+Licence : CC BY 4.0 (voir le README, « Comment citer »). Ces fichiers sont aussi référencés sur data.gouv.fr : https://www.data.gouv.fr/datasets/6b22b19bb9d482561688febd. Pour vérifier les tables : `python3 controle/tables.py` ; pour refaire tous les calculs et les comparer au second calcul : `sh chaine.sh --sans-site`, depuis la racine du dépôt. Les résultats calculés sont dans `sorties/` (`grille.json`, `presidentielle2027_simulateur.json`).
 
 Ce qui manque encore dans les tables, à savoir avant de les réutiliser :
 - `sources` : type, candidat, date de lecture, mode de lecture et copie archivée ne sont remplis que pour une partie des lignes ; une cellule vide veut dire « non structuré à ce jour », pas « non lu ». Les copies archivées sont dans un dépôt privé (les documents restent à leurs auteurs) ; la colonne `empreinte` permet de vérifier un document retrouvé ailleurs.
