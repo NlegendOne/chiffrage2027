@@ -83,6 +83,8 @@ Chaque ligne reçoit trois valeurs signées : `retenu` (compté au solde), `favo
 9. Pour une ligne `confrontée` dont favorable et defavorable existent : `milieu` = (favorable + defavorable) / 2, arrondi à trois décimales, et `ecart_max_applique` = defavorable, calculés après les lectures de retenu, favorable et defavorable ; une lecture de `milieu` ou de `ecart_max_applique` les remplace. Pour les autres lignes, ces deux champs sont vides.
 10. `strict_sortie` = retenu si la règle est `non vérifiable précise`, si retenu > 0, si la ligne n'a pas de repère et si `poste_repere` est faux ; vide sinon. Une lecture le remplace.
 
+Repères de la mesure type `enseignants_revalorisation` (règle écrite le 17/12/2026, registre A-2026-12-17-24 ; aucun montant ne change) : une hausse que l'Institut Montaigne chiffre lui-même prend son chiffrage (+10 % : 3,3 Md€, S239 ; +20 % : 6,67 Md€, S238, primaire et secondaire, public et privé) ; une autre hausse se calcule par point, à 0,33 Md€, la plus favorable des deux valeurs par point que donnent ces chiffrages (0,33 et 0,3335 ; méthode, § 2, règle 6). L'autre hypothèse prend le supérieur, au prorata des 7,3 Md€ de +20 % (0,365 Md€ par point), quand le candidat ne dit pas si le supérieur est concerné (registre, A-2026-12-05-37).
+
 ## Règles de calcul d'un candidat (ceux dont `grille_statut` vaut `grille`)
 
 - Solde 2032 = somme des `retenu` des lignes non fragiles, arrondie à deux décimales. Solde avec les mesures fragiles = solde + somme des `retenu` des lignes fragiles, arrondi à deux décimales. En points de PIB : solde / `point_pib_md`, deux décimales.
