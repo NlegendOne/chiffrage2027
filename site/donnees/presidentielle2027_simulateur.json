@@ -8894,36 +8894,36 @@
       "impact_cas_types": [
         {
           "cas_type": "C1",
-          "min": null,
-          "max": null,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. La hausse annoncée de 20 à 30 % du salaire net n'est pas chiffrée : ses modalités ne sont pas publiées (S351).",
-          "source": "S351",
-          "niveau_confiance": "illustration",
-          "niveau_confiance_detail": "Modalités non publiées : mesure non chiffrée (règle du 16/11/2026 ; un ordre de grandeur était donné auparavant)."
+          "min": 2085,
+          "max": 2085,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Salaire net augmenté de 250 € par mois « jusqu'à 4 500 € brut » par une bascule de cotisations vers une CSG à assiette élargie (« 15 mesures », 11/12/2026, S508, p. 4), appliqué à brut inchangé : +3 000 € de net, -549 € de prime d'activité, -366 € d'impôt = +2 085 € par an. La hausse de CSG qui la finance n'a ni taux ni assiette publiés : elle n'est pas chiffrée (voir les effets non chiffrables). Calendrier non publié (basculement « progressif », p. 19).",
+          "source": "S508",
+          "niveau_confiance": "paramètres publiés",
+          "niveau_confiance_detail": "Paramètres publiés par la candidate appliqués aux barèmes 2026 ; hausse de CSG qui finance la mesure non publiée."
         },
         {
           "cas_type": "C2",
-          "min": null,
-          "max": null,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. La hausse annoncée de 20 à 30 % du salaire net n'est pas chiffrée : ses modalités ne sont pas publiées (S351).",
-          "source": "S351",
-          "niveau_confiance": "illustration",
-          "niveau_confiance_detail": "Modalités non publiées : mesure non chiffrée (règle du 16/11/2026 ; un ordre de grandeur était donné auparavant)."
+          "min": 5137,
+          "max": 5137,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Salaire net augmenté de 250 € par mois « jusqu'à 4 500 € brut » par une bascule de cotisations vers une CSG à assiette élargie (« 15 mesures », 11/12/2026, S508, p. 4), appliqué à brut inchangé : +6 000 € de net pour les deux salaires, -863 € d'impôt = +5 137 € par an. La hausse de CSG qui la finance n'a ni taux ni assiette publiés : elle n'est pas chiffrée (voir les effets non chiffrables). Calendrier non publié (basculement « progressif », p. 19).",
+          "source": "S508",
+          "niveau_confiance": "paramètres publiés",
+          "niveau_confiance_detail": "Paramètres publiés par la candidate appliqués aux barèmes 2026 ; hausse de CSG qui finance la mesure non publiée."
         },
         {
           "cas_type": "C3",
-          "min": null,
-          "max": null,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. La hausse annoncée de 20 à 30 % du salaire net n'est pas chiffrée : ses modalités ne sont pas publiées (S351).",
-          "source": "S351",
-          "niveau_confiance": "illustration",
-          "niveau_confiance_detail": "Modalités non publiées : mesure non chiffrée (règle du 16/11/2026 ; un ordre de grandeur était donné auparavant)."
+          "min": 0,
+          "max": 0,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Salaire net augmenté de 250 € par mois « jusqu'à 4 500 € brut » par une bascule de cotisations vers une CSG à assiette élargie (« 15 mesures », 11/12/2026, S508, p. 4), appliqué à brut inchangé : aucun effet, le salaire brut (6 667 € par mois) dépasse 4 500 €. La hausse de CSG qui la finance n'a ni taux ni assiette publiés : elle n'est pas chiffrée (voir les effets non chiffrables). Calendrier non publié (basculement « progressif », p. 19).",
+          "source": "S508",
+          "niveau_confiance": "paramètres publiés",
+          "niveau_confiance_detail": "Paramètres publiés par la candidate appliqués aux barèmes 2026 ; hausse de CSG qui finance la mesure non publiée."
         },
         {
           "cas_type": "C4",
           "min": null,
           "max": null,
-          "hypotheses": "Aucun effet chiffrable à partir des paramètres publiés au 14/11/2026.",
+          "hypotheses": "Désindexation des pensions de retraite « supérieures à 2 500 euros par mois » (« 15 mesures », 11/12/2026, S508, p. 19) : sans effet pour une pension de 1 600 €. Hausse de la CSG « à assiette élargie » qui finance la hausse des salaires : taux et assiette non publiés, effet sur les pensions non chiffrable.",
           "source": null,
           "niveau_confiance": null,
           "niveau_confiance_detail": null
@@ -8932,7 +8932,7 @@
           "cas_type": "C5",
           "min": null,
           "max": null,
-          "hypotheses": "Aucun effet chiffrable à partir des paramètres publiés au 14/11/2026.",
+          "hypotheses": "Hausse du salaire net réservée aux salariés. Hausse de la CSG « à assiette élargie » (« 15 mesures », 11/12/2026, S508) : taux et assiette non publiés, effet sur un indépendant non chiffrable.",
           "source": null,
           "niveau_confiance": null,
           "niveau_confiance_detail": null
@@ -8941,7 +8941,7 @@
           "cas_type": "C6",
           "min": null,
           "max": null,
-          "hypotheses": "Aucun effet chiffrable à partir des paramètres publiés au 14/11/2026.",
+          "hypotheses": "Réforme de la fiscalité « des héritages de plusieurs millions d'euros » (« 15 mesures », 11/12/2026, S508, p. 19) : barème et seuil non publiés, effet non chiffrable.",
           "source": null,
           "niveau_confiance": null,
           "niveau_confiance_detail": null
@@ -9001,24 +9001,23 @@
       ],
       "parametres_menages": [
         {
-          "mesure": "Hausse des salaires",
-          "parametre": "hausse_salaire_net",
-          "valeur_proposee": {
-            "min": 20,
-            "max": 30
-          },
+          "mesure": "Salaire net, par une bascule de cotisations vers une CSG à assiette élargie",
+          "parametre": "hausse_salaire_net_mensuel",
+          "valeur_proposee": 250,
           "valeur_actuelle": null,
-          "unite": "%",
-          "assiette": null,
-          "seuil": null,
+          "unite": "€ net par mois",
+          "assiette": "salaires",
+          "seuil": "4500",
           "date_effet": null,
-          "statut": "publié, modalités non publiées",
-          "source": "S351",
-          "note": null
+          "statut": "publié",
+          "source": "S508",
+          "note": "« J'augmenterai de 250 € le salaire net mensuel des Français jusqu'à 4 500 € brut » (p. 4). Brut inchangé ; seuil : 4 500 € de salaire brut mensuel ; hausse de CSG qui finance la mesure : barème non publié, non chiffrée pour les foyers."
         }
       ],
       "mesures_menages_non_chiffrables": [
-        "Hausse du salaire net de 250 € par mois jusqu'à 4 500 € brut (barème du basculement vers la CSG non publié)"
+        "Hausse de la CSG « à assiette élargie » qui finance la hausse des salaires (taux et assiette non publiés)",
+        "Désindexation des pensions de plus de 2 500 € par mois (ampleur non publiée)",
+        "Fiscalité des héritages de plusieurs millions d'euros (barème et seuil non publiés)"
       ],
       "grille": {
         "liste_a_part": false,

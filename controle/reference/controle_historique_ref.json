@@ -2257,6 +2257,30 @@
 },
 {
 "section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Polony : la hausse de 250 € nets par mois jusqu'à 4 500 € brut chiffr",
+"nombres": [
+"250",
+"4500"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Natacha Polony : la hausse de 250 € nets par mois chiffrée dans le simulateur ",
+"nombres": [
+"250",
+"250",
+"4500",
+"30",
+"250",
+"4500",
+"+2085",
+"+5137",
+"80000",
+"2500"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
 "debut": "*En bref : Chez David Lisnard, la hausse de 20 % des salaires des enseignants es",
 "nombres": [
 "20",

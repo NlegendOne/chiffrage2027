@@ -212,8 +212,8 @@
    "description": "Effet de chaque programme sur chaque cas-type : textes rédigés et façon de lire le montant dans les sorties du simulateur (min_calcul, max_calcul). Montants : sorties, jamais saisies. null = mesure non chiffrable.",
    "lignes": 96,
    "depot": "donnees/menages_effets.csv",
-   "octets": 41895,
-   "sha256": "d3823214b3f4575d7a3f5fdc24fb2a35158abeef578fb0b7249dec0f3d572f98",
+   "octets": 43569,
+   "sha256": "3f16d3fb2b55bf6fd9c713b996c337122bc20e6488b541acd98efb5e92511c7b",
    "adresse": "https://chiffrage2027.fr/donnees/tables/menages_effets.csv"
   },
   {
@@ -222,18 +222,18 @@
    "description": "Paramètres des mesures qui touchent les ménages, tels que les candidats les publient.",
    "lignes": 46,
    "depot": "donnees/menages_parametres.csv",
-   "octets": 9007,
-   "sha256": "605389d610ec617171360d9c502ade902946ba45ca2c7cda9b621beda3b50f5d",
+   "octets": 9301,
+   "sha256": "7b5b155c53185210aaf16e21a91a2df2404828da80986acef93b8602c72d7a7a",
    "adresse": "https://chiffrage2027.fr/donnees/tables/menages_parametres.csv"
   },
   {
    "fichier": "tables/menages_non_chiffrables.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Mesures annoncées pour les ménages, non chiffrables faute de paramètre publié.",
-   "lignes": 54,
+   "lignes": 56,
    "depot": "donnees/menages_non_chiffrables.csv",
-   "octets": 5652,
-   "sha256": "103d4a970ebaabc262daaefc16d5a527841381bb225de8b0d552c2a7b861e4eb",
+   "octets": 5835,
+   "sha256": "ffb41c3f377e142db9982c897fe967b0cb30f5eda387a0e95712ff3b274f29a8",
    "adresse": "https://chiffrage2027.fr/donnees/tables/menages_non_chiffrables.csv"
   },
   {
@@ -270,10 +270,10 @@
    "fichier": "tables/decisions.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Décisions et arbitrages datés (registre des arbitrages délégués ; les décisions de l'auteur sont au journal des décisions).",
-   "lignes": 249,
+   "lignes": 251,
    "depot": "donnees/decisions.csv",
-   "octets": 226746,
-   "sha256": "b6b8903e6ff87a0f5ac063663fe0c6e8b1e07daeb8a492a41dd6f7604a23bf5f",
+   "octets": 228818,
+   "sha256": "b96dad2006aa759381fa519fb3475decde83d61ccb3c20512a9c084eb20b3892",
    "adresse": "https://chiffrage2027.fr/donnees/tables/decisions.csv"
   },
   {
@@ -290,10 +290,10 @@
    "fichier": "tables/corrections.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Section « Corrections » du rapport et page /corrections/ (depuis le 07/12/2026 ; avant, dans la table historique). Une ligne par paragraphe, ligne de tableau ou point de liste d'une correction, dans l'ordre (ligne). date : jour de la correction ; rubrique : erreur (erreur, oubli ou texte inexact corrigé, données de contexte mises à jour), annonce (document ou annonce d'un candidat lu, candidatures), methode (règle, repère, choix de calcul, présentation). resume : une phrase « ce qui change pour le lecteur », sur la première ligne de la correction, obligatoire après le 07/12/2026. Table d'ajout : une ligne datée n'est jamais réécrite.",
-   "lignes": 318,
+   "lignes": 319,
    "depot": "donnees/corrections.csv",
-   "octets": 205791,
-   "sha256": "974d4457e45acde7b03dae7808def5cb9a60e4caeab300877367dcf1d75a85d6",
+   "octets": 207137,
+   "sha256": "13c38ce488baa2af846972552a2d2123586f1acac675ea81d15dc0b72c8d60ef",
    "adresse": "https://chiffrage2027.fr/donnees/tables/corrections.csv"
   },
   {
@@ -387,8 +387,8 @@
    "format": "JSON",
    "description": "Le jeu publié, celui que les pages « Le budget » et « Et pour moi ? » embarquent : candidats, mesures, budget, ménages, textes de méthode.",
    "depot": "sorties/presidentielle2027_simulateur.json",
-   "octets": 762035,
-   "sha256": "1f92066576107b745bffe87c0af91fd52ab0000ea050135b57286260dc809d55",
+   "octets": 764068,
+   "sha256": "bcd891bf0f84187380d6a6fe5e08e44f1618e6006bfeffc4f17192edbd102349",
    "adresse": "https://chiffrage2027.fr/donnees/presidentielle2027_simulateur.json"
   }
  ]
