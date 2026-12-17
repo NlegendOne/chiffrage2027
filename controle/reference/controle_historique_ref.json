@@ -6,6 +6,20 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 17/12/2026, après-midi | **Données publiques, et part de l'État dans les impôt",
+"nombres": [
+"241,9",
+"243,1",
+"221,2",
+"219,0",
+"88,9",
+"88,7",
+"12,8",
+"12,6"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 17/12/2026, suite | **Jean-Luc Mélenchon, deux mesures chiffrées.** Son site r",
 "nombres": [
 "0,672",
@@ -492,6 +506,11 @@
 {
 "section": "### Résultats qui ont changé",
 "debut": "| Date | Candidat | Axe | Avant | Après | Correction |",
+"nombres": []
+},
+{
+"section": "### Résultats qui ont changé",
+"debut": "| 17 décembre 2026 | Jean-Luc Mélenchon | « Chiffres fiables ? » | Enjolivés | T",
 "nombres": []
 },
 {
@@ -1223,6 +1242,21 @@
 "debut": "**Ligne ajoutée.** Éric Zemmour annonce la suppression des « principaux impôts d",
 "nombres": [
 "16"
+]
+},
+{
+"section": "### Méthode, choix de calcul et présentation",
+"debut": "*En bref : Quand un impôt local est supprimé, les frais que l'État prélève en su",
+"nombres": []
+},
+{
+"section": "### Méthode, choix de calcul et présentation",
+"debut": "**Suppression d'un impôt local : la part de l'État comptée pour tous (17 décembr",
+"nombres": [
+"8,632",
+"8,381",
+"13,996",
+"13,745"
 ]
 },
 {
@@ -2197,6 +2231,28 @@
 "nombres": [
 "22,2",
 "12,51"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Lisnard : droits de mutation comptés 14,464 Md€ sur les données de 20",
+"nombres": [
+"14,464",
+"15,7",
+"42,19",
+"40"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Droits de mutation de David Lisnard et revalorisation des prestations de Jean-",
+"nombres": [
+"15,7",
+"14,464",
+"10",
+"8",
+"40",
+"42,19"
 ]
 },
 {

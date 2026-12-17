@@ -887,10 +887,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -88.67,
+          "solde_2032_md": -88.92,
           "solde_2032_points": -2.94,
-          "solde_avec_fragiles_md": -75.55,
-          "solde_avec_fragiles_points": -2.5,
+          "solde_avec_fragiles_md": -75.8,
+          "solde_avec_fragiles_points": -2.51,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -925,16 +925,16 @@
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "floues créditées au montant du candidat",
-              "solde_md": 35.15,
+              "solde_md": 34.9,
               "lettre": "C",
-              "solde_avec_fragiles_md": 48.27,
+              "solde_avec_fragiles_md": 48.02,
               "lettre_avec_fragiles": "B"
             },
             {
               "variante": "floues et totaux non détaillés crédités",
-              "solde_md": 38.75,
+              "solde_md": 38.5,
               "lettre": "B",
-              "solde_avec_fragiles_md": 51.87,
+              "solde_avec_fragiles_md": 51.62,
               "lettre_avec_fragiles": "B"
             }
           ],
@@ -943,7 +943,7 @@
             "solde_points": 3.49,
             "annonces_chiffrees": 123,
             "mention": null,
-            "ecart_md": 193.94,
+            "ecart_md": 194.19,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -955,7 +955,7 @@
               },
               {
                 "poste": "chiffres corrigés par un repère",
-                "montant_md": 1.14
+                "montant_md": 1.39
               },
               {
                 "poste": "autres lectures de l'auteur",
@@ -972,7 +972,7 @@
               "pourquoi": "les retraites du dossier d'octobre (+5,5 net) sont remplacées par le projet du 17/11/2026 (-10,1), les 12 Md€ par an réaffectés au fonds de capitalisation sortent des comptes publics (-12), la suppression des intercommunalités et des métropoles (1,25) a été abandonnée le 24/11/2026 et la baisse de l'impôt sur les sociétés des TPE et PME annoncée le 25/11/2026 coûte 6,2"
             }
           },
-          "solde_strict_md": -110.21,
+          "solde_strict_md": -110.46,
           "credite_au_seul_chiffre_md": 21.54
         },
         "il_dit_vrai": {
@@ -981,9 +981,9 @@
           "lignes_confrontees": 22,
           "mention": null,
           "montant_confronte_md": 97.48,
-          "ecarts_md": 19.376,
-          "taux": 0.19877,
-          "calcul": "19,376 ÷ 97,48 = 19,9 %"
+          "ecarts_md": 19.627,
+          "taux": 0.20134,
+          "calcul": "19,627 ÷ 97,48 = 20,1 %"
         },
         "transparence": {
           "oui": 5,
@@ -1044,7 +1044,8 @@
           "S421",
           "S422",
           "S423",
-          "S424"
+          "S424",
+          "S544"
         ]
       },
       "lignes_verifiees": [
@@ -1397,16 +1398,16 @@
           "chiffre_candidat_md": 8.1,
           "categorie": "sous-estimé",
           "verdict": "sous-estimé",
-          "repere": "Produit de la CFE : 8 381 M€ en 2025, après 8 031 M€ en 2024 (DGCL, note d'analyse du REI 2025, mai 2026). Le dossier annonce 8,1 Md€ : il manque 0,281 Md€, soit 3,5 % du montant, au-dessus du seuil de 3 %.",
-          "origine_comparaison": "donnée officielle (DGCL, note d'analyse du REI 2025)",
+          "repere": "Produit de la CFE : 8 381 M€ en 2025, après 8 031 M€ en 2024 (DGCL, note d'analyse du REI 2025, mai 2026), plus les frais de gestion que l'État perçoit en sus, 3 % (BOFiP) : 8,632 Md€. Le dossier annonce 8,1 Md€ : il manque 0,532 Md€, soit 6,6 % du montant, au-dessus du seuil de 3 %.",
+          "origine_comparaison": "calcul de l'auteur à partir de données officielles (DGCL, note d'analyse du REI 2025 ; BOFiP)",
           "annee_comparaison": "2025",
-          "traitement_solde_2032": "Le dossier annonce un coût de 8,1 Md€. Nous comptons 8,381 Md€, le produit de la CFE en 2025 (DGCL, note d'analyse du REI 2025, mai 2026). L'écart, 0,281 Md€, fait 3,5 % du montant annoncé, au-dessus du seuil de 3 % : le coût est sous-estimé. Le produit était de 8,031 Md€ en 2024 ; la hausse vient des bases. Ligne confrontée depuis le 07/12/2026.",
+          "traitement_solde_2032": "Le dossier annonce un coût de 8,1 Md€. Nous comptons 8,632 Md€ : le produit de la CFE en 2025, 8,381 Md€ (DGCL, note d'analyse du REI 2025, mai 2026), et les frais de gestion que l'État perçoit en sus, 3 % (BOFiP), une perte comptée pour toute suppression d'un impôt local (méthode, § 2 ; calcul de l'auteur). L'écart, 0,532 Md€, fait 6,6 % du montant annoncé, au-dessus du seuil de 3 % : le coût est sous-estimé. Le produit était de 8,031 Md€ en 2024 ; la hausse vient des bases. Ligne confrontée depuis le 07/12/2026. Historique : jusqu'au 17/12/2026, les frais de gestion de l'État n'étaient pas comptés (8,381 Md€, écart de 0,281 Md€).",
           "fragile": false,
           "compte_pour_il_dit_vrai": true,
-          "ecart_min_md": 0.281,
-          "ecart_max_md": 0.281,
-          "repere_min_md": 8.381,
-          "repere_max_md": 8.381
+          "ecart_min_md": 0.532,
+          "ecart_max_md": 0.532,
+          "repere_min_md": 8.632,
+          "repere_max_md": 8.632
         },
         {
           "id": "RN24-09",
@@ -3043,10 +3044,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -218.97,
-          "solde_2032_points": -7.25,
-          "solde_avec_fragiles_md": -203.97,
-          "solde_avec_fragiles_points": -6.75,
+          "solde_2032_md": -221.16,
+          "solde_2032_points": -7.32,
+          "solde_avec_fragiles_md": -206.16,
+          "solde_avec_fragiles_points": -6.83,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -3060,7 +3061,7 @@
             "solde_points": 0.54,
             "annonces_chiffrees": 34,
             "mention": null,
-            "ecart_md": 235.32,
+            "ecart_md": 237.51,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -3072,7 +3073,7 @@
               },
               {
                 "poste": "chiffres corrigés par un repère",
-                "montant_md": 59.36
+                "montant_md": 61.55
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
@@ -3083,18 +3084,18 @@
             "annonce_globale": null,
             "bilan_candidat": null
           },
-          "solde_strict_md": -218.97,
+          "solde_strict_md": -221.16,
           "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
-          "lettre": "C",
+          "lettre": "D",
           "rien_a_verifier": false,
           "lignes_confrontees": 16,
           "mention": null,
           "montant_confronte_md": 119.0,
-          "ecarts_md": 59.361,
-          "taux": 0.49883,
-          "calcul": "59,361 ÷ 119,0 = 49,9 %"
+          "ecarts_md": 61.551,
+          "taux": 0.51724,
+          "calcul": "61,551 ÷ 119,0 = 51,7 %"
         },
         "transparence": {
           "oui": 4,
@@ -3180,7 +3181,9 @@
           "S505",
           "S528",
           "S527",
-          "S526"
+          "S526",
+          "S545",
+          "S546"
         ]
       },
       "lignes_verifiees": [
@@ -3352,17 +3355,17 @@
           "nature": "coût",
           "chiffre_candidat_md": 8.0,
           "categorie": "sous-estimé",
-          "verdict": "sous-estimé d'au moins 32 Md€",
-          "repere": "Le document LFI (octobre 2026) annonce pensions, allocations familiales et APL « rehaussées de 10 % » pour 8 Md€. Deux chiffres du candidat pour une même mesure : le moins favorable au solde (méthode, § 2). 10 % des quelque 400 Md€ de dépenses de retraite de 2024 (iFRAP, S139) font 40 Md€, allocations familiales et APL en plus (calcul de l'auteur) ; l'imprécision du candidat ne le protège pas.",
-          "origine_comparaison": "calcul de l'auteur à partir d'une donnée de l'iFRAP (S139)",
-          "annee_comparaison": "2024",
-          "traitement_solde_2032": "Le candidat annonce un coût de 8 Md€. Nous comptons 40 Md€, lecture littérale de pensions et prestations « rehaussées de 10 % », chiffrée par l'auteur (10 % des 400 Md€ de pensions, S139) : entre les deux lectures du programme, c'est la moins favorable au solde (méthode, § 2). L'Avenir en commun ne cite que les APL à +10 %.",
+          "verdict": "sous-estimé d'au moins 34,19 Md€",
+          "repere": "Le document de LFI (automne 2026) annonce pensions, allocations familiales et APL « rehaussées de 10 % » pour 8 Md€. Lecture littérale, la moins favorable au solde (méthode, § 2) : 10 % des pensions de retraite (401 Md€ en 2025, COR), des allocations familiales (13,8 Md€ en 2024, DREES) et de l'APL (7,1 Md€ en 2024, DREES) font 42,19 Md€ ; 43,07 Md€ avec l'ALS et l'ALF (calcul de l'auteur) ; l'imprécision du candidat ne le protège pas.",
+          "origine_comparaison": "calcul de l'auteur à partir de données officielles (COR ; DREES)",
+          "annee_comparaison": "2024 et 2025",
+          "traitement_solde_2032": "Le candidat écrit : « nous indexerons toutes les pensions, allocations familiales et APL, qui seront rehaussées de 10 % (8 milliards d'euros) » (document de LFI, automne 2026) ; L'Avenir en commun ne cite que les APL à +10 %. Entre les deux lectures, nous retenons la lecture littérale, la moins favorable au solde (méthode, § 2) : 10 % des pensions de retraite de base et complémentaire, droits directs et dérivés (401 Md€ en 2025, COR), des allocations familiales (13,8 Md€ en 2024, DREES) et de l'aide personnalisée au logement (7,1 Md€ en 2024, DREES). Nous comptons 42,19 Md€ (calcul de l'auteur), l'APL étant lue au sens strict du sigle. Autre hypothèse : 43,07 Md€ avec les deux autres aides au logement, l'ALS et l'ALF (5,5 et 3,3 Md€ en 2024, DREES). Les pensions d'invalidité ne sont pas comptées. Historique : jusqu'au 17/12/2026, nous comptions 40 Md€, 10 % des « quelque 400 Md€ » de dépenses de retraite de 2024 selon l'iFRAP, sans les allocations familiales ni l'APL.",
           "fragile": false,
           "compte_pour_il_dit_vrai": true,
-          "ecart_min_md": 32.0,
-          "ecart_max_md": 32.0,
-          "repere_min_md": null,
-          "repere_max_md": null
+          "ecart_min_md": 34.19,
+          "ecart_max_md": 35.07,
+          "repere_min_md": 42.19,
+          "repere_max_md": 43.07
         },
         {
           "id": "D-chomage",
@@ -6569,10 +6572,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -243.09,
-          "solde_2032_points": -8.05,
-          "solde_avec_fragiles_md": -240.3,
-          "solde_avec_fragiles_points": -7.96,
+          "solde_2032_md": -241.86,
+          "solde_2032_points": -8.01,
+          "solde_avec_fragiles_md": -239.07,
+          "solde_avec_fragiles_points": -7.92,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -6590,7 +6593,7 @@
             "solde_points": 0.16,
             "annonces_chiffrees": 14,
             "mention": null,
-            "ecart_md": 247.89,
+            "ecart_md": 246.66,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -6606,7 +6609,7 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 45.97
+                "montant_md": 44.73
               },
               {
                 "poste": "autres lectures de l'auteur",
@@ -6617,7 +6620,7 @@
             "annonce_globale": null,
             "bilan_candidat": null
           },
-          "solde_strict_md": -247.09,
+          "solde_strict_md": -245.86,
           "credite_au_seul_chiffre_md": 4.0
         },
         "il_dit_vrai": {
@@ -6691,7 +6694,13 @@
           "S518",
           "S520",
           "S521",
-          "S538"
+          "S538",
+          "S539",
+          "S540",
+          "S541",
+          "S542",
+          "S543",
+          "S547"
         ]
       },
       "lignes_verifiees": [
@@ -8627,18 +8636,18 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -12.55,
+          "solde_2032_md": -12.8,
           "solde_2032_points": -0.42,
-          "solde_avec_fragiles_md": -12.55,
+          "solde_avec_fragiles_md": -12.8,
           "solde_avec_fragiles_points": -0.42,
           "part_du_chemin": null,
           "mesures_fragiles": [],
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "Budget de décarbonation lu comme un niveau annuel (4,5)",
-              "solde_md": 5.45,
+              "solde_md": 5.2,
               "lettre": "C",
-              "solde_avec_fragiles_md": 5.45,
+              "solde_avec_fragiles_md": 5.2,
               "lettre_avec_fragiles": "C"
             }
           ],
@@ -8647,18 +8656,18 @@
             "solde_points": 0.31,
             "annonces_chiffrees": 8,
             "mention": null,
-            "ecart_md": 21.88,
+            "ecart_md": 22.13,
             "postes": [
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 21.87
+                "montant_md": 22.13
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
             "annonce_globale": null,
             "bilan_candidat": null
           },
-          "solde_strict_md": -12.55,
+          "solde_strict_md": -12.8,
           "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
@@ -8721,7 +8730,8 @@
           "S196",
           "S232",
           "S373",
-          "S402"
+          "S402",
+          "S544"
         ]
       },
       "lignes_verifiees": [
@@ -14270,6 +14280,69 @@
       "auteur": "Urssaf Caisse nationale, données ouvertes",
       "date": "2026-11-27",
       "url": "https://open.urssaf.fr/explore/dataset/effectifs-salaries-et-masse-salariale-du-secteur-prive-france-entiere-x-na88/"
+    },
+    {
+      "id": "S539",
+      "titre": "Droits de mutations à titre onéreux d'immeubles par collectivité attributaire, janvier 2019 à septembre 2026 (2024 : 14,225 Md€ de taxes locales, dont 11,197 Md€ de droit départemental)",
+      "auteur": "DGFiP, données ouvertes (data.economie.gouv.fr)",
+      "date": "2026-10-20",
+      "url": "https://data.economie.gouv.fr/explore/dataset/dmto_attrib/"
+    },
+    {
+      "id": "S540",
+      "titre": "Réponse à la question écrite n° 4482 : droits de mutation de 2023, 13,0 Md€ pour les départements et 2,7 Md€ pour les communes hors péréquation",
+      "auteur": "Assemblée nationale, réponse du ministre chargé des Comptes publics",
+      "date": "2025-06-03",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE4482.pdf"
+    },
+    {
+      "id": "S541",
+      "titre": "Réponse à la question écrite n° 2756 : hausse temporaire du taux départemental des droits de mutation jusqu'à 5 %, du 1er avril 2025 au 31 mars 2028, primo-accédants exclus (loi n° 2025-127, art. 116)",
+      "auteur": "Assemblée nationale, réponse du ministre chargé des Comptes publics",
+      "date": "2025-06-03",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE2756.pdf"
+    },
+    {
+      "id": "S542",
+      "titre": "Réponse à la question écrite n° 24033 : prélèvement de l'État de 2,37 % assis sur le droit départemental des droits de mutation",
+      "auteur": "Assemblée nationale, réponse du ministre chargé du Budget",
+      "date": "2013-11-19",
+      "url": "https://www.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE24033.pdf"
+    },
+    {
+      "id": "S543",
+      "titre": "BOI-ENR-DMTOI, régime de droit commun : prélèvement de l'État « 2,37 % ou 2,14 % » du droit départemental, calculé en sus (CGI, art. 1647-V)",
+      "auteur": "BOFiP-Impôts",
+      "date": "2012-09-12",
+      "url": "https://bofip.impots.gouv.fr/node/5639"
+    },
+    {
+      "id": "S544",
+      "titre": "BOI-IF-AUT-40-20211220 : frais de gestion perçus par l'État sur la cotisation foncière des entreprises, 3 % (2 % de dégrèvement et non-valeurs, 1 % d'assiette et de recouvrement ; CGI, art. 1641)",
+      "auteur": "BOFiP-Impôts",
+      "date": "2021-12-20",
+      "url": "https://bofip.impots.gouv.fr/export/pdf/322616"
+    },
+    {
+      "id": "S545",
+      "titre": "Rapport annuel de juin 2026, partie 2, chapitre 1 : en 2025, 401 Md€ de prestations de retraite de base et complémentaire (hors Aspa), dont 361 Md€ de droits directs et 39 Md€ de droits dérivés",
+      "auteur": "Conseil d'orientation des retraites",
+      "date": "2026-06",
+      "url": "https://www.cor-retraites.fr/sites/default/files/2026-06/RA_Part2_Chap1.pdf"
+    },
+    {
+      "id": "S546",
+      "titre": "La protection sociale en France et en Europe en 2024, fiche 10 : le risque logement (tableau 1 ; APL 7,1 Md€, ALS 5,5 Md€, ALF 3,3 Md€ en 2024)",
+      "auteur": "DREES",
+      "date": "2026-05",
+      "url": "https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-05/CPS2025%20-%20Fiche%2010%20-%20Le%20risque%20logement.pdf"
+    },
+    {
+      "id": "S547",
+      "titre": "Page « Droits de mutation » (page non datée) : composition des droits, fonds de péréquation départemental des communes de moins de 5 000 habitants, calendrier de la hausse temporaire",
+      "auteur": "Direction générale des collectivités locales",
+      "date": "consulté le 2026-12-17",
+      "url": "https://www.collectivites-locales.gouv.fr/gerer-les-finances-publiques-locales/fiscalite-locale/fiscalite-indirecte-locale/droits-de-mutation"
     }
   ]
 }

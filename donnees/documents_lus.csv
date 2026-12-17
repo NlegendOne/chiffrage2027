@@ -9,6 +9,7 @@ le-pen,7,S421
 le-pen,8,S422
 le-pen,9,S423
 le-pen,10,S424
+le-pen,11,S544
 melenchon,1,S83
 melenchon,2,S210
 melenchon,3,S219
@@ -78,6 +79,12 @@ lisnard,9,S518
 lisnard,10,S520
 lisnard,11,S521
 lisnard,12,S538
+lisnard,13,S539
+lisnard,14,S540
+lisnard,15,S541
+lisnard,16,S542
+lisnard,17,S543
+lisnard,18,S547
 zemmour,1,S198
 zemmour,2,S227
 zemmour,3,S88
@@ -110,6 +117,7 @@ villepin,2,S196
 villepin,3,S232
 villepin,4,S373
 villepin,5,S402
+villepin,6,S544
 cazeneuve,1,S92
 cazeneuve,2,S233
 cazeneuve,3,S234
@@ -144,3 +152,5 @@ polony,9,S70
 melenchon,30,S528
 melenchon,31,S527
 melenchon,32,S526
+melenchon,33,S545
+melenchon,34,S546
