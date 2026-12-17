@@ -516,6 +516,16 @@ def _prix_ht(carburant):  # v1-v3 implied price, no longer used
     return 1409.0 / _l0(carburant)
 
 
+# Accise sur l'électricité (baremes_2026.md § 9), sans arrondi :
+#   T : tarif « ménages et assimilés », EUR/MWh (1er août 2026 - 31 janvier 2027) ;
+#   s : part de l'État dans l'accise brute (PLF 2027 : 5,3 Md€ sur 10,3 Md€) ;
+#   C : consommation moyenne d'un site résidentiel, MWh par an
+#       (144,6 TWh / 35 035 000 sites).
+ACCISE_ELEC_T = 30.62
+ACCISE_ELEC_PART_ETAT = 5.3 / 10.3
+CONSO_ELEC_MOY = 144600000.0 / 35035000.0
+
+
 # dupont-aignan : TVA supprimée sur l'accise des carburants (S466), deux lectures
 DA_TVA_SUR_ACCISE = 0.20   # (a) part de l'accise du carburant, par litre
 DA_TVA_PAR_LITRE = 0.13    # (b) EUR par litre (« 13 centimes »)
@@ -860,6 +870,12 @@ def simulate(inp):
 
     # lisnard (v6.1): pct(0.10), pct(0.16)
     lisnard = [eff(t_pct(persons, k)) for k in (0.10, 0.16)]
+    # lisnard : suppression de la part de l'État dans l'accise sur
+    # l'électricité (§ 10, S518). Gain direct, le même pour tous les foyers :
+    # C x T x s x 1,2 (TVA). Une seule lecture ; la facture saisie n'y entre pas.
+    g_lisnard_elec = (CONSO_ELEC_MOY * ACCISE_ELEC_T * ACCISE_ELEC_PART_ETAT
+                      * 1.2)
+    lisnard_elec = [g_lisnard_elec]
     # polony (17/12/2026) : + 250 EUR net par mois si brut <= 4 500 EUR, une
     # seule lecture (voir t_polony)
     polony = [eff(t_polony(persons))]
@@ -921,7 +937,8 @@ def simulate(inp):
                        "cotisations": _mm(retailleau_cot),
                        "ria": _mm(retailleau_ria)},
         "philippe": {"ir_jeunes_parents": _mm(philippe)},
-        "lisnard": {"salaire": _mm(lisnard)},
+        "lisnard": {"salaire": _mm(lisnard),
+                    "accise_elec": _mm(lisnard_elec)},
         "polony": {"salaire": _mm(polony)},
         "villepin": {"salaire": _mm(villepin)},
         "tondelier": {"smic": _mm(tond_smic),
@@ -973,6 +990,9 @@ def simulate(inp):
     # roussel: SMIC 1500 + energy VAT readings (direct gains, additive)
     rous_tot = [rous_smic[0] + g for g in rous_tva]
 
+    # lisnard: salaire readings + accise sur l'électricité (direct gain, additive)
+    lis_tot = [v + g for v in lisnard for g in lisnard_elec]
+
     # dupont-aignan: SMIC + quotient familial et AF dans le même foyer (un seul
     # calcul du revenu disponible), plus le gain direct de la TVA sur l'accise ;
     # toutes les combinaisons des lectures de qf_af et de tva_accise.
@@ -988,7 +1008,7 @@ def simulate(inp):
         "attal": attal_tot,
         "retailleau": _mm(ret_tot),
         "philippe": _mm(philippe),
-        "lisnard": _mm(lisnard),
+        "lisnard": _mm(lis_tot),
         "polony": _mm(polony),
         "villepin": _mm(villepin),
         "tondelier": _mm(tond_tot),
