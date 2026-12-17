@@ -72,8 +72,8 @@
    "description": "Une ligne par mesure d'un candidat (ligne de la grille). regle : règle de la méthode appliquée ; sens : effet sur le solde public.",
    "lignes": 556,
    "depot": "donnees/mesures.csv",
-   "octets": 563862,
-   "sha256": "98218d5a20dd0f3808355f8b62587bb816b10afda247af6ffa3f60cac3438b72",
+   "octets": 564091,
+   "sha256": "f8acf14021cb40bcad2a8883e559cd59d164235af0695bc2db41f4ae37718d54",
    "adresse": "https://chiffrage2027.fr/donnees/tables/mesures.csv"
   },
   {
@@ -270,10 +270,10 @@
    "fichier": "tables/decisions.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Décisions et arbitrages datés (registre des arbitrages délégués ; les décisions de l'auteur sont au journal des décisions).",
-   "lignes": 252,
+   "lignes": 253,
    "depot": "donnees/decisions.csv",
-   "octets": 229140,
-   "sha256": "51beb288b60caf087130013b19b5a945c6086f3758a0a114631e73a1a7873ce1",
+   "octets": 229831,
+   "sha256": "10d72087944da4338605c6a764db40504c6414707c8eb32a71839d9f19510ba3",
    "adresse": "https://chiffrage2027.fr/donnees/tables/decisions.csv"
   },
   {
@@ -360,8 +360,8 @@
    "format": "Markdown",
    "description": "Mode d'emploi des tables et règles de calcul.",
    "depot": "donnees/LISEZ-MOI.md",
-   "octets": 14588,
-   "sha256": "886fa70a5a21ee594cbf624c72b2e5e55f8073aecda7c00594989548b6100416",
+   "octets": 15260,
+   "sha256": "0acfd832faabcefc3e40dd38b0acd10c35b10186c94723870b4a57fbea96d854",
    "adresse": "https://chiffrage2027.fr/donnees/tables/LISEZ-MOI.md"
   },
   {
