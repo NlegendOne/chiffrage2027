@@ -329,7 +329,8 @@ def prefill(carburant, p=P):
 
 # Lisnard (registre A-2026-12-17-23) : suppression de la part de l'État dans l'accise sur l'électricité, gain direct le même pour tous
 # les foyers = consommation moyenne d'un site résidentiel (CRE, T2 2026 : 144,6 TWh / 35 035 000 sites) x tarif des ménages du
-# 1er août 2026 (30,62 €/MWh) x part de l'État dans l'accise brute prévue en 2027 (5,3 / 10,3, PLF 2027) x 1,2 (TVA)
+# 1er août 2026 (30,62 €/MWh) x part de l'État dans l'accise brute prévue en 2027 (5,3 / 10,3, PLF 2027) x 1,2 (TVA) ;
+# autre lecture, décision de Nicolas du 17/12/2026 : le chiffre du candidat, 300 € par an
 LISNARD_ACCISE_ELEC = (144.6e6 / 35035000.0) * 30.62 * (5.3 / 10.3) * 1.2
 
 # ---------------- mesures ----------------
@@ -387,7 +388,7 @@ def mesures_scenarios(f, e, p=P):
     M["retailleau"] = {"revenu_familial": rf, "cotisations": [pct(500.0 / 12 / 2238.0)],
                        "ria": [lambda g: variante(g, ria=True), lambda g: variante(g, ria=True, ria_socle=True)]}
     M["philippe"] = {"ir_jeunes_parents": [("ir_red", 2500.0), ("ir_red", 3000.0)] if f["moins3"] else [("direct", 0.0)]}
-    M["lisnard"] = {"salaire": [pct(0.10), pct(0.16)], "accise_elec": [("direct", LISNARD_ACCISE_ELEC)]}
+    M["lisnard"] = {"salaire": [pct(0.10), pct(0.16)], "accise_elec": [("direct", LISNARD_ACCISE_ELEC), ("direct", 300.0)]}
     M["villepin"] = {"salaire": [pct(100.0 / 1501.94), pct(200.0 / 2797.0)]}  # programme du 20/11/2026, prop. 106 ; 2 797 € : Insee Première n° 2132
     # R36 (05/12/2026) : brochure du 02/12/2026, CSG supprimée jusqu'à 3 000 € bruts par mois (lecture retenue au budget), ou seulement sous 3 000 € bruts
     M["attal"] = {"droit_au_brut": [lambda g: variante(g, csg_plaf=(3000.0, "plafond")) if g["situation"] in SAL else g,
