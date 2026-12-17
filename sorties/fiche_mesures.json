@@ -3602,6 +3602,44 @@
     "phare": false,
     "hors_annonce": false,
     "hors_mesure": false
+   },
+   {
+    "id": "M-eps",
+    "rang": 56,
+    "theme": null,
+    "libelle": "Quatre heures d'EPS par semaine tout au long de la scolarité",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -0.672,
+    "compte": "-0,67",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le candidat écrit : « garantissant quatre heures hebdomadaires d'éducation physique et sportive (EPS) » tout au long de la scolarité (livre-programme, partie 4, chapitre 3), puis « Passant à 4h d'EPS par semaine » (plan thématique « Sport », 13 décembre 2026). Il ne chiffre pas la mesure : elle est chiffrée par l'auteur. À l'école, la semaine compte 24 heures fixes : une heure d'EPS de plus y est prise sur les autres enseignements, sans coût. Dans le second degré public, comme pour les classes de 19 élèves, avec les classes de la rentrée 2025 (DEPP, RERS 2026), il faut ajouter une heure par semaine de la cinquième à la troisième (la sixième a déjà quatre heures), Segpa comprises, deux heures au lycée général et technologique (deux heures aujourd'hui) et une heure au lycée professionnel (trois heures en terminale, deux heures et demie en seconde et en première). Cela fait 191 279 heures par semaine, soit 11 252 postes de professeur d'EPS à 17 heures d'enseignement, à 59 700 € le poste. Nous comptons 0,672 Md€ : notre incertitude profite au candidat. Autre hypothèse, une heure et demie de plus au lycée professionnel : 0,722 Md€ (calcul de l'auteur). Les équipements sportifs ne sont pas chiffrés. Historique : la mesure figurait dans le livre-programme lu le 6 décembre 2026 sans être chiffrée ; elle l'est depuis le 17 décembre 2026."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "M-concordat",
+    "rang": 57,
+    "theme": null,
+    "libelle": "Abrogation du concordat d'Alsace-Moselle (régime des cultes)",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0.068,
+    "compte": "+0,07",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le candidat écrit : « Abroger le concordat d'Alsace-Moselle et les divers statuts spécifiques en vigueur dans les Outre-mer » (livre-programme, partie 5, chapitre 1), « dans ses dispositions concernant les cultes et le statut scolaire particulier » (plan thématique « Laïcité », 9 décembre 2026). Le plan dit que ce régime « coûte plus de 55 millions d'euros d'argent public par an », sans annoncer d'économie : elle est chiffrée par l'auteur. En 2025, l'État a rémunéré 1 125,58 personnels des cultes en équivalent temps plein, pour un coût moyen de 32 335 € hors cotisation au compte des pensions, et versé 1,16 M€ de frais d'administration aux cultes (rapport annuel de performances 2025, mission « Administration générale et territoriale de l'État »). Nous comptons 0,068 Md€ : ces emplois au coût d'un poste public (59 700 €), notre incertitude profitant au candidat, la cotisation de ces personnels au compte des pensions n'étant pas publiée. Autre hypothèse, au coût constaté de ces emplois, hors pensions : 0,038 Md€ (calcul de l'auteur). Ne sont pas comptés : les pensions déjà versées, le statut scolaire (les cours de religion ont lieu dans les heures d'enseignement) et la Guyane, où la collectivité territoriale rémunère le clergé catholique (montant non publié). Historique : la mesure figurait dans le livre-programme lu le 6 décembre 2026 sans être chiffrée ; elle l'est depuis le 17 décembre 2026."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
    }
   ],
   "glucksmann": [
