@@ -212,8 +212,8 @@
    "description": "Effet de chaque programme sur chaque cas-type : textes rédigés et façon de lire le montant dans les sorties du simulateur (min_calcul, max_calcul). Montants : sorties, jamais saisies. null = mesure non chiffrable.",
    "lignes": 96,
    "depot": "donnees/menages_effets.csv",
-   "octets": 49105,
-   "sha256": "9503259d1292d7b2edca530e40d759ec725797e26a4a28bc668cbe060d357801",
+   "octets": 49669,
+   "sha256": "32efa2e3ab9a3ef1c9b35b56a353295bee4b5238c5c49271f08f9f84e9586d59",
    "adresse": "https://chiffrage2027.fr/donnees/tables/menages_effets.csv"
   },
   {
@@ -222,8 +222,8 @@
    "description": "Paramètres des mesures qui touchent les ménages, tels que les candidats les publient.",
    "lignes": 47,
    "depot": "donnees/menages_parametres.csv",
-   "octets": 9829,
-   "sha256": "a86a56c225e42cbc9e5eae4a0ef58f3fce0d683b957fca74baf99c4a855f0d25",
+   "octets": 9849,
+   "sha256": "76163ca4de6978f43262b6c72436ebdc382d1c7a30f3e22e469983db39128e7d",
    "adresse": "https://chiffrage2027.fr/donnees/tables/menages_parametres.csv"
   },
   {
@@ -292,8 +292,8 @@
    "description": "Section « Corrections » du rapport et page /corrections/ (depuis le 07/12/2026 ; avant, dans la table historique). Une ligne par paragraphe, ligne de tableau ou point de liste d'une correction, dans l'ordre (ligne). date : jour de la correction ; rubrique : erreur (erreur, oubli ou texte inexact corrigé, données de contexte mises à jour), annonce (document ou annonce d'un candidat lu, candidatures), methode (règle, repère, choix de calcul, présentation). resume : une phrase « ce qui change pour le lecteur », sur la première ligne de la correction, obligatoire après le 07/12/2026. Table d'ajout : une ligne datée n'est jamais réécrite.",
    "lignes": 320,
    "depot": "donnees/corrections.csv",
-   "octets": 208610,
-   "sha256": "5aec651358b63e2702c7d9e54deb14382455e21bb714bb15273a3618616f72ef",
+   "octets": 208639,
+   "sha256": "aeb9b610680c746e57889b47f58e6cc5d0e2a2c18ed7483baffb18a9beae02fb",
    "adresse": "https://chiffrage2027.fr/donnees/tables/corrections.csv"
   },
   {
@@ -387,8 +387,8 @@
    "format": "JSON",
    "description": "Le jeu publié, celui que les pages « Le budget » et « Et pour moi ? » embarquent : candidats, mesures, budget, ménages, textes de méthode.",
    "depot": "sorties/presidentielle2027_simulateur.json",
-   "octets": 771214,
-   "sha256": "66c856ff36868008e96fcfd972eebd8b22ab976836a9e0bec3a75732dfb13c70",
+   "octets": 771800,
+   "sha256": "46fb2e3acda186bfa4a0a1f85852197160eebd88c9250b9561a2b4f454527a34",
    "adresse": "https://chiffrage2027.fr/donnees/presidentielle2027_simulateur.json"
   }
  ]
