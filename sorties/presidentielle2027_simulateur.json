@@ -9036,25 +9036,25 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -19.93,
+          "solde_2032_md": -20.0,
           "solde_2032_points": -0.66,
-          "solde_avec_fragiles_md": -19.93,
+          "solde_avec_fragiles_md": -20.0,
           "solde_avec_fragiles_points": -0.66,
           "part_du_chemin": null,
           "mesures_fragiles": [],
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "floues créditées au montant du candidat",
-              "solde_md": 15.07,
+              "solde_md": 15.0,
               "lettre": "C",
-              "solde_avec_fragiles_md": 15.07,
+              "solde_avec_fragiles_md": 15.0,
               "lettre_avec_fragiles": "C"
             },
             {
               "variante": "floues et totaux non détaillés crédités",
-              "solde_md": 15.07,
+              "solde_md": 15.0,
               "lettre": "C",
-              "solde_avec_fragiles_md": 15.07,
+              "solde_avec_fragiles_md": 15.0,
               "lettre_avec_fragiles": "C"
             }
           ],
@@ -9063,7 +9063,7 @@
             "solde_points": 1.08,
             "annonces_chiffrees": 6,
             "mention": null,
-            "ecart_md": 52.44,
+            "ecart_md": 52.51,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -9071,14 +9071,14 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 17.43
+                "montant_md": 17.51
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
             "annonce_globale": null,
             "bilan_candidat": null
           },
-          "solde_strict_md": -19.93,
+          "solde_strict_md": -20.0,
           "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
@@ -14368,6 +14368,13 @@
       "auteur": "Ministère de la Transition écologique (DGEC)",
       "date": "consulté le 2026-12-17",
       "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Guide%202026%20sur%20fiscalit%C3%A9%20des%20%C3%A9nergies.pdf"
+    },
+    {
+      "id": "S550",
+      "titre": "Circulaire n° DGOS/FIP1/2026/59 du 28 mai 2026 relative à la première phase de délégation des crédits de dotations aux établissements de santé pour 2026 ; annexe « Financement des études médicales », coût de référence 2026 des étudiants de deuxième cycle (p. 61 du fichier)",
+      "auteur": "Ministère de la Santé (DGOS)",
+      "date": "2026-05-28",
+      "url": "https://www.fhf.fr/sites/default/files/2026-06/SFHH2610212C.pdf"
     }
   ]
 }
