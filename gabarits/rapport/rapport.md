@@ -2844,6 +2844,7 @@ Les pages ont été consultées entre le 13 et le 15 novembre 2026, du 23 au 24 
 | S535 | [Réponse à la question écrite n° 9490 : deux heures d'EPS de la seconde à la terminale](https://questions.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE9490.pdf) | Ministre de l'Éducation nationale ; lu le 17/12/2026 | 2018-11-06 |
 | S536 | [Rapport annuel de performances 2025, mission « Administration générale et territoriale de l'État » : personnels des cultes et frais d'administration des cultes](https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1109796/file/Administration_generale_territoriale_Etat_AB.pdf) | Ministère de l'Intérieur ; lu le 17/12/2026 | 2026 |
 | S537 | [Réponse à la question écrite n° 3811 : régime des cultes d'Alsace-Moselle et de Guyane](https://questions.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE3811.pdf) | Ministre de l'Intérieur ; lu le 17/12/2026 | 2018-07-10 |
+| S538 | [Effectifs salariés et masse salariale trimestriels du secteur privé, France entière (données ouvertes)](https://open.urssaf.fr/explore/dataset/effectifs-salaries-et-masse-salariale-du-secteur-prive-france-entiere-x-na88/) | Urssaf Caisse nationale ; lu le 17/12/2026 | 2026-11-27 |
 
 ### Documents cités sans identifiant
 
