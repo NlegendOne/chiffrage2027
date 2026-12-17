@@ -782,7 +782,7 @@ def construire(sortie):
     qui = vers_html(m_qui.group(1).strip())
     assert qui.startswith("<p><strong>L'auteur.</strong>") or qui.startswith("<p><strong>L’auteur.</strong>"), "le paragraphe « L'auteur » n'ouvre plus la section"
     fin_auteur = qui.index("</p>") + len("</p>")
-    # liens de l'auteur (décision de Nicolas du 16/12/2026, 23 h 20 à 23 h 24 : destaintot.fr, dépôt public et fiche data.gouv.fr à côté de LinkedIn)
+    # liens de l'auteur (décisions de Nicolas du 16/12/2026, 23 h 20 à 23 h 24, et du 17/12/2026, 14 h 29 : dépôt public et fiche data.gouv.fr à côté de LinkedIn, sans destaintot.fr)
     profil = open(os.path.join(GAB_SITE, "profil_auteur.html"), encoding="utf-8").read().strip()
     qui = qui[:fin_auteur] + "\n" + profil + qui[fin_auteur:]
     assert qs.count("<!--qui-a-fait-ce-travail-->") == 1, "gabarit de « Qui sommes-nous » : marque de la section absente"
