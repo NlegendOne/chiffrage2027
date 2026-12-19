@@ -1,6 +1,6 @@
 {
  "meta": {
-  "date": "2026-12-17",
+  "date": "2026-12-19",
   "pib_point_md": 30.2,
   "reference_md": 72.48
  },
@@ -8788,7 +8788,7 @@
   "cazeneuve": {
    "liste_a_part": false,
    "retire": true,
-   "raison": "aucun sondage d'intentions de vote ne l'a testé depuis le 10 septembre 2026 (critère du dossier du 10 décembre 2026)"
+   "raison": "aucun sondage d'intentions de vote ne l'a testé depuis le 10 septembre 2026 (critère du dossier du 10 décembre 2026) ; le 18/12/2026, soutien annoncé à la candidature de Raphaël Glucksmann (LCP), candidature tenue pour retirée à cette date"
   },
   "roussel": {
    "liste_a_part": true,
