@@ -35,3 +35,10 @@ Aucune : tous les sites se sont lus par requête directe. Restent non regardées
 
 - La veille hebdomadaire a fini après la mise à jour : son relevé est versé dans `veille/2026-12-19.md` à la place du relevé de secours. Sites de Roussel et de Riner ajoutés à la liste. Cas A-2026-12-19-16 à 22 au registre : Roussel en lot à part (Plan Climat chiffré, place à décider) ; statut de Cazeneuve laissé à Nicolas ; critère des 2 % rempli pour Polony et Riner sur trois mois ; Retailleau (400 000 postes, aide sociale à l'enfance) joint au lot Lisnard et Retailleau ; accise de Lisnard déjà comptée à 5 Md€ ; Villepin et Dupont-Aignan sans changement aujourd'hui. Aucune donnée de la grille ne change.
 - Copie du programme PDF de Gabriel Attal retirée du dépôt privé et de l'index : le `robots.txt` de doc.attal.app interdit les robots d'Anthropic (accord de Nicolas). Elle sera lue sur une copie qu'il fournit.
+
+### Suite, 15 h 20 (horloge du système), branche `veille-2026-12-19-complement`
+
+- Fusion de `maj-auto-2026-12-19` à 15 h 14 sur l'accord de Nicolas, vérifiée en ligne par requête directe (Corrections, fiche de Bernard Cazeneuve, rapport, en bref, adresse datée, données ouvertes).
+- Veille complétée (15 h 11, horaires corrigés à 15 h 13) reversée. La veille de 9 h 22 a tourné à l'heure, arrêtée à 9 h 29 par une limite d'usage, reprise à 14 h 02 : la remarque « à vérifier » de ce relevé est dépassée.
+- Éléments nouveaux (A-2026-12-19-25 à 28) : aucun n'est compté. Plan pour l'eau de LFI en Guadeloupe compris dans le plan Outre-mer déjà compté ; montants Outre-mer du RN : les 3 Md€ déjà comptés, le reste à une source ; capitalisation selon Hervé Novelli et 40 Md€ de Retailleau : une source, gardés pour le lot Lisnard et Retailleau.
+- Erreur de texte corrigée (A-2026-12-19-24, C-2026-12-19-02) : le budget 2027 était encore dit « non voté » ; il est adopté depuis le 18/12/2026. Avis du HCFP n° 2026-7 lu et cité. Aucun résultat ne change.
