@@ -77,7 +77,7 @@
         "Même mesure, même repère : contribution de 2 % sur les dividendes à 6,01 Md€ pour tous.",
         "Chaque verdict porte l'origine et l'année de son chiffre de comparaison."
       ],
-      "liste_a_part": "Programmes dont on ne peut établir le signe du solde : moins de trois mesures chiffrées ou chiffrables (règle du 15/11/2026, après-midi), ou aucun programme chiffré : Riner ; aucun programme 2027 publié : Roussel (décision du 28/11/2026).",
+      "liste_a_part": "Programmes dont on ne peut établir le signe du solde : moins de trois mesures chiffrées ou chiffrables (règle du 15/11/2026, après-midi), ou aucun programme chiffré : Riner.",
       "transparence": "Sept critères en oui ou non, chacun justifié, donnés à côté de la grille ; ils ne changent pas les résultats de la grille. Plan chiffré publié : oui si le document porte plus de la moitié des montants retenus et s'il est publié en ligne par le candidat ou son parti, ou sur un site vers lequel l'un des deux renvoie (règle confirmée le 15/11/2026, condition de publication précisée le 28/11/2026).",
       "decisions": "Choix du 15/11/2026, arbitrés après la présentation des résultats et publiés avec leur date ; décisions prises après la relecture indépendante des verdicts du 15/11/2026, datées dans le rapport (annexe C)."
     },
@@ -9446,19 +9446,29 @@
       "parti": "PCF",
       "statut": "declare",
       "date_version_programme": {
-        "date": null,
-        "libelle": "Aucun programme 2027 publié au 28/11/2026 ; document de campagne partiel : Plan Jeunesse 2027-2032 (octobre 2026). Le livre-programme de 2022, lu jusqu'au 28/11/2026, n'est plus compté."
+        "date": "2026-12-14",
+        "libelle": "Site de campagne (19 pages de propositions, index du 30/11/2026), Plan Jeunesse 2027-2032 (06/10/2026), lettres et tracts, et Plan Climat « Empreinte 2050 » (résumé du 14/12/2026, document du PCF présenté par le candidat), lus en entier le 19/12/2026 et relevés deux fois. Aucun coût d'ensemble ni cible de déficit."
       },
-      "resume_neutre": "Candidature validée par les adhérents du PCF le 06/09/2026. Aucun programme 2027 publié au 28/11/2026 : le site de campagne n'en publie pas. Document de campagne partiel : Plan Jeunesse 2027-2032 (90 000 enseignants ; volet scolaire de 8,5 Md€ par an une fois déployé, financé selon le document par 3,5 Md€ pris au budget de la défense et 5 Md€ repris sur les aides publiques aux entreprises). Le livre-programme de 2022, lu jusqu'au 28/11/2026 avec des résultats indicatifs, n'est plus compté : le programme est sur la liste à part en attendant un programme 2027.",
+      "resume_neutre": "Candidat du PCF, candidature validée par les adhérents le 06/09/2026. Il propose le SMIC à 2 200 € brut, une hausse de 30 % du point d'indice, la retraite à 60 ans à taux plein, le remboursement des soins à 100 %, 90 000 enseignants et 500 000 emplois publics, la nationalisation de sept grandes entreprises (BNP Paribas, Société Générale, AXA, EDF, Engie, TotalEnergies, Eiffage) payée en obligations d'État, et un pôle public bancaire. Son Plan Climat finance 73 Md€ de dépenses courantes par 144 Md€ de recettes nouvelles : fin de toutes les exonérations de cotisations (64 Md€), réduction d'un tiers des niches fiscales (20) et lutte contre la fraude (60, « à terme »). Aucun coût d'ensemble du programme ni cible de déficit.",
       "chiffres_cles": [
         {
-          "libelle": "Enseignants recrutés (Plan Jeunesse 2027-2032)",
-          "valeur": "90 000 en cinq ans",
-          "source": "S344"
+          "libelle": "Dépenses courantes du Plan Climat (« circuit 3 »)",
+          "valeur": "73 Md€ par an",
+          "source": "S560"
         },
         {
-          "libelle": "Volet scolaire du Plan Jeunesse, une fois déployé",
-          "valeur": "8,5 Md€ par an",
+          "libelle": "Recettes nouvelles du Plan Climat",
+          "valeur": "144 Md€ par an, dont 64 de fin des exonérations de cotisations",
+          "source": "S560"
+        },
+        {
+          "libelle": "Nationalisations",
+          "valeur": "environ 189 Md€, payés en obligations d'État à 15 ans",
+          "source": "S560"
+        },
+        {
+          "libelle": "Enseignants recrutés",
+          "valeur": "90 000 en cinq ans",
           "source": "S344"
         }
       ],
@@ -9480,16 +9490,87 @@
           "sources": []
         }
       },
+      "notes_budget": "Les montants et les paramètres viennent du site de campagne, du Plan Jeunesse 2027-2032, des lettres et des tracts publiés par la campagne, de ses comptes rendus et du Plan Climat « Empreinte 2050 » (résumé du 14/12/2026), document du PCF présenté par le candidat. Quand une mesure change d'un document à l'autre, le plus récent est seul analysé. Le candidat ne donne aucun total d'ensemble ; le Plan Climat chiffre ses dépenses courantes (73 Md€) et ses recettes (144 Md€).",
       "trajectoire": [],
       "mesures": [
         {
-          "theme": "Retraites",
-          "intitule": "Retraite à 60 ans avec 40 annuités",
+          "theme": "Travail et salaires",
+          "intitule": "SMIC à 2 200 € brut par mois ; échelle mobile des salaires",
           "cout_annonce": null,
           "origine_chiffrage": "aucun",
           "sources": [
-            "S353"
+            "S559"
           ]
+        },
+        {
+          "theme": "Dépenses de l'État",
+          "intitule": "Point d'indice des fonctionnaires augmenté de 30 % ; 500 000 emplois publics",
+          "cout_annonce": 25,
+          "origine_chiffrage": "candidat",
+          "sources": [
+            "S561",
+            "S560"
+          ],
+          "unite": "Md€"
+        },
+        {
+          "theme": "Retraites",
+          "intitule": "Abrogation de la réforme de 2023 et retraite à 60 ans à taux plein",
+          "cout_annonce": null,
+          "origine_chiffrage": "aucun",
+          "sources": [
+            "S559"
+          ]
+        },
+        {
+          "theme": "Protection sociale",
+          "intitule": "Soins prescrits remboursés à 100 % par la Sécurité sociale",
+          "cout_annonce": null,
+          "origine_chiffrage": "aucun",
+          "sources": [
+            "S559"
+          ]
+        },
+        {
+          "theme": "Éducation",
+          "intitule": "90 000 enseignants en cinq ans, financés par 3,5 Md€ pris au budget de la défense",
+          "cout_annonce": 3.5,
+          "origine_chiffrage": "candidat",
+          "sources": [
+            "S344"
+          ],
+          "unite": "Md€"
+        },
+        {
+          "theme": "Fiscalité des entreprises",
+          "intitule": "Fin de toutes les exonérations de cotisations sociales",
+          "cout_annonce": -64,
+          "origine_chiffrage": "candidat",
+          "sources": [
+            "S560"
+          ],
+          "unite": "Md€"
+        },
+        {
+          "theme": "Transition écologique et énergie",
+          "intitule": "Nationalisation de sept grandes entreprises payée en obligations d'État ; pôle public bancaire ; TVA à 5,5 % sur le gaz et l'électricité",
+          "cout_annonce": null,
+          "origine_chiffrage": "aucun",
+          "sources": [
+            "S560",
+            "S563"
+          ]
+        },
+        {
+          "theme": "Logement et immobilier",
+          "intitule": "Budget de l'Anah porté à 30 Md€ par an ; 15 Md€ par an d'aides à la construction",
+          "cout_annonce": 15,
+          "origine_chiffrage": "candidat",
+          "sources": [
+            "S560",
+            "S559"
+          ],
+          "unite": "Md€"
         }
       ],
       "impact_cas_types": [
@@ -9497,7 +9578,7 @@
           "cas_type": "C1",
           "min": null,
           "max": null,
-          "hypotheses": "Aucun programme 2027 publié au 28/11/2026 : non chiffré en attendant ; le livre-programme de 2022 n'est plus compté.",
+          "hypotheses": "Programme entré dans la grille le 19/12/2026 : effets sur les ménages pas encore calculés à cette date (SMIC à 2 200 € brut, pensions, TVA sur l'énergie).",
           "source": null,
           "niveau_confiance": null,
           "niveau_confiance_detail": null
@@ -9506,7 +9587,7 @@
           "cas_type": "C2",
           "min": null,
           "max": null,
-          "hypotheses": "Aucun programme 2027 publié au 28/11/2026 : non chiffré en attendant ; le livre-programme de 2022 n'est plus compté.",
+          "hypotheses": "Programme entré dans la grille le 19/12/2026 : effets sur les ménages pas encore calculés à cette date (SMIC à 2 200 € brut, pensions, TVA sur l'énergie).",
           "source": null,
           "niveau_confiance": null,
           "niveau_confiance_detail": null
@@ -9515,7 +9596,7 @@
           "cas_type": "C3",
           "min": null,
           "max": null,
-          "hypotheses": "Aucun programme 2027 publié au 28/11/2026 : non chiffré en attendant ; le livre-programme de 2022 n'est plus compté.",
+          "hypotheses": "Programme entré dans la grille le 19/12/2026 : effets sur les ménages pas encore calculés à cette date (SMIC à 2 200 € brut, pensions, TVA sur l'énergie).",
           "source": null,
           "niveau_confiance": null,
           "niveau_confiance_detail": null
@@ -9524,7 +9605,7 @@
           "cas_type": "C4",
           "min": null,
           "max": null,
-          "hypotheses": "Aucun programme 2027 publié au 28/11/2026 : non chiffré en attendant ; le livre-programme de 2022 n'est plus compté.",
+          "hypotheses": "Programme entré dans la grille le 19/12/2026 : effets sur les ménages pas encore calculés à cette date (SMIC à 2 200 € brut, pensions, TVA sur l'énergie).",
           "source": null,
           "niveau_confiance": null,
           "niveau_confiance_detail": null
@@ -9533,7 +9614,7 @@
           "cas_type": "C5",
           "min": null,
           "max": null,
-          "hypotheses": "Aucun programme 2027 publié au 28/11/2026 : non chiffré en attendant ; le livre-programme de 2022 n'est plus compté.",
+          "hypotheses": "Programme entré dans la grille le 19/12/2026 : effets sur les ménages pas encore calculés à cette date (SMIC à 2 200 € brut, pensions, TVA sur l'énergie).",
           "source": null,
           "niveau_confiance": null,
           "niveau_confiance_detail": null
@@ -9542,7 +9623,7 @@
           "cas_type": "C6",
           "min": null,
           "max": null,
-          "hypotheses": "Aucun effet chiffrable à partir des paramètres publiés au 14/11/2026.",
+          "hypotheses": "Programme entré dans la grille le 19/12/2026 : effets sur les ménages pas encore calculés à cette date (SMIC à 2 200 € brut, pensions, TVA sur l'énergie).",
           "source": null,
           "niveau_confiance": null,
           "niveau_confiance_detail": null
@@ -9602,60 +9683,264 @@
       ],
       "parametres_menages": [],
       "mesures_menages_non_chiffrables": [
-        "Aucun programme 2027 publié au 28/11/2026"
+        "Effets sur les ménages pas encore calculés : programme entré dans la grille le 19/12/2026"
       ],
-      "mention_programme": "Aucun programme 2027 publié au 28/11/2026 : non chiffré en attendant ; le livre-programme de 2022 n'est plus compté.",
       "grille": {
-        "liste_a_part": true,
-        "motif": "aucun programme 2027 publié au 28/11/2026 : seul un document de campagne partiel (Plan Jeunesse 2027-2032, octobre 2026), qui ne permet pas d'établir le signe du solde ; le livre-programme de 2022, lu jusqu'au 28/11/2026 avec des résultats indicatifs, n'est plus compté (décision du 28/11/2026, 23 h 47 : non chiffrable en attendant un programme 2027)",
+        "liste_a_part": false,
+        "ca_tient": {
+          "lettre": "D",
+          "lettre_avec_fragiles": "D",
+          "solde_2032_md": -188.48,
+          "solde_2032_points": -6.24,
+          "solde_avec_fragiles_md": -188.48,
+          "solde_avec_fragiles_points": -6.24,
+          "part_du_chemin": null,
+          "mesures_fragiles": [],
+          "variantes_qui_changent_la_lettre": [],
+          "annonce": {
+            "solde_md": 72.6,
+            "solde_points": 2.4,
+            "annonces_chiffrees": 14,
+            "mention": null,
+            "ecart_md": 261.08,
+            "postes": [
+              {
+                "poste": "économies et recettes non détaillées ou non créditées",
+                "montant_md": 97.6
+              },
+              {
+                "poste": "chiffres corrigés par un repère",
+                "montant_md": 9.31
+              },
+              {
+                "poste": "mesures que le candidat ne chiffre pas",
+                "montant_md": 154.18
+              }
+            ],
+            "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
+            "annonce_globale": null,
+            "bilan_candidat": {
+              "montant_md": 71.0,
+              "texte": "« un excédent d'environ 71 Md€ à allouer aux autres grandes priorités sociales et économiques du pays » : 144 Md€ de recettes moins 73 Md€ de dépenses courantes, pour le seul « circuit 3 » du Plan Climat (pas un solde du programme)",
+              "source": "S560",
+              "ecart_md": 1.6,
+              "pourquoi": "le bilan ne porte que sur le « circuit 3 » ; ses autres montants s'y ajoutent : profits des entreprises nationalisées (+17,6), aides à la construction (-15), police (-1) ; les 90 000 enseignants et les 3,5 Md€ pris à la défense s'annulent ; la recette de la fraude n'arrive selon lui qu'« au bout d'une dizaine d'années »"
+            }
+          },
+          "solde_strict_md": -191.98,
+          "credite_au_seul_chiffre_md": 3.5
+        },
+        "il_dit_vrai": {
+          "lettre": "A",
+          "rien_a_verifier": false,
+          "lignes_confrontees": 4,
+          "mention": null,
+          "montant_confronte_md": 93.5,
+          "ecarts_md": 9.305,
+          "taux": 0.09952,
+          "calcul": "9,305 ÷ 93,5 = 10,0 %"
+        },
         "transparence": {
-          "oui": 0,
+          "oui": 1,
           "sur": 7,
           "criteres": [
             {
               "critere": "Plan chiffré publié en ligne",
               "oui": false,
-              "justification": "Aucun programme 2027 publié au 28/11/2026 (site de campagne vérifié ; page « programme » du site du PCF introuvable) ; un document de campagne partiel seulement (Plan Jeunesse 2027-2032). Règle appliquée (méthode, § 1, précision du 28/11/2026) : oui si le document porte plus de la moitié des montants retenus et s'il est publié en ligne par le candidat ou son parti, ou sur un site vers lequel l'un des deux renvoie"
+              "justification": "Aucun document unique ne chiffre le programme. Le Plan Climat (résumé du 14/12/2026, document du PCF lié depuis le site) porte les montants du « circuit 3 » (73 Md€ de dépenses, 144 Md€ de recettes) et des nationalisations, mais pas le SMIC, le point d'indice, les retraites, la santé ni l'école, soit moins de la moitié des montants retenus ici."
             },
             {
               "critere": "Total en euros",
               "oui": false,
-              "justification": "Aucun total d'ensemble pour 2027 (le Plan Jeunesse chiffre son seul volet scolaire, 8,5 Md€ par an)"
+              "justification": "Aucun total du programme ; le Plan Climat totalise seulement son « circuit 3 » (73 Md€ de dépenses courantes, 144 Md€ de recettes, « un excédent d'environ 71 Md€ ») et le volet scolaire du Plan Jeunesse (8,5 Md€ par an)."
             },
             {
               "critere": "Total détaillé à plus de moitié",
               "oui": false,
-              "justification": "Pas de total"
+              "justification": "Pas de total d'ensemble."
             },
             {
               "critere": "Horizon précisé",
-              "oui": false,
-              "justification": "Aucun programme 2027"
+              "oui": true,
+              "justification": "Plan Jeunesse 2027-2032 : coût des enseignants année par année jusqu'en 2032 (p. 11) ; Plan Climat : montants annuels « à plein régime » et échéancier des obligations de 2027 à 2041 (p. 19 et 21)."
             },
             {
               "critere": "Hypothèse de croissance publiée",
               "oui": false,
-              "justification": "Aucune pour 2027"
+              "justification": "Aucune."
             },
             {
               "critere": "Sources ou méthode indiquées",
               "oui": false,
-              "justification": "Aucune pour 2027"
+              "justification": "Méthode donnée pour quelques lignes seulement : coût par enseignant d'après le PLF 2024 (Plan Jeunesse, p. 11), prix des nationalisations à partir du cours de bourse décoté et des fonds propres, taux de 3 % (Plan Climat, p. 18 et 19) ; aucune pour les autres montants."
             },
             {
               "critere": "Cible chiffrée de solde ou de déficit",
               "oui": false,
-              "justification": "Aucune"
+              "justification": "Aucune."
             }
           ]
         },
+        "remarques": [
+          "Documents lus le 19/12/2026 et relevés deux fois, la seconde sans voir la première ; aucun écart de montant entre les deux relevés. Le Plan Climat « Empreinte 2050 » est un document du PCF, de son mouvement de jeunesse et d'une revue, présenté par le candidat le 14/12/2026 et lié depuis son site : il est lu comme un document du candidat. Sa version intégrale, à laquelle le résumé renvoie, n'a pas été trouvée.",
+          "Plusieurs mesures changent d'un document à l'autre : le bâti scolaire (5 Md€ par an de prêts dans le Plan Jeunesse, Fonds vert à 10 Md€ par an dans le Plan Climat), la rénovation des logements (5 Md€ de plus par an, ou 5 + 5 Md€, à l'oral ; Anah à 30 Md€ par an dans le Plan Climat), les réacteurs (20 EPR2 et 12 petits réacteurs, ou 20 réacteurs), TotalEnergies (nationalisation, ou entrée au capital). Le document le plus récent est seul analysé. Le budget de la défense est à la fois « gelé » et diminué de 3,5 Md€ pour l'école : les deux sont compatibles.",
+          "Mesures non chiffrées (rien n'est compté, ce ne sont pas des coûts nuls) : retraite à 60 ans au-delà du retour à 62 ans (chiffrage non trouvé à ce jour), revalorisation « immédiate » des pensions, statut des AESH, 32 heures de cours, médecins scolaires, allocation d'autonomie étudiante, carburant à 1,60 €, cotisation des revenus financiers et contribution des grandes fortunes, coût du taux zéro du fonds de 500 Md€, et plusieurs promesses sans montant (audiovisuel public, communes, ministères, assurance, autoroutes).",
+          "Mesures sans effet budgétaire chiffrable, citées sans ligne : égalité salariale entre femmes et hommes en un an, 60 % de la commande publique aux entreprises françaises, aides publiques conditionnées à l'emploi et à l'écologie, suppression de Parcoursup et de MonMaster, congé payé en cas de chaleur extrême, retour de l'eau en régie publique, service public vétérinaire, production d'un million de véhicules électriques en France."
+        ],
         "documents_lus": [
-          "S353",
-          "S235",
+          "S560",
+          "S559",
+          "S344",
+          "S561",
+          "S564",
+          "S565",
+          "S562",
+          "S563",
+          "S566",
+          "S567",
+          "S568",
+          "S569",
           "S202"
         ]
       },
-      "lignes_verifiees": []
+      "lignes_verifiees": [
+        {
+          "id": "FR-EMPLOIS",
+          "mesure": "500 000 emplois publics",
+          "nature": "coût",
+          "chiffre_candidat_md": 25.0,
+          "categorie": "sous-estimé",
+          "verdict": "sous-estimé",
+          "repere": "59 700 € par poste (calcul de l'auteur, méthode, § 2 : rémunération des salariés des administrations publiques en 2025, cotisations employeur comprises, divisée par leur emploi en équivalent temps plein, Insee, comptes nationaux ; même coût par poste pour tous les candidats) ; 500 000 postes = 29,85 Md€",
+          "origine_comparaison": "calcul de l'auteur à partir de données officielles (Insee)",
+          "annee_comparaison": "2025",
+          "traitement_solde_2032": "Le Plan Climat présenté par le candidat compte « 500 000 emplois publics » pour 25 Md€ par an « à plein régime » (graphique p. 21), parmi les dépenses courantes de son « circuit 3 ». Repère : 500 000 x 59 700 € par poste (méthode, § 2) = 29,85 Md€, le même coût par poste que pour tous les candidats. Nous comptons 29,85 Md€, le repère : le coût annoncé est sous-estimé de 4,85 Md€. Les emplois nommés ailleurs sans coût propre (100 000 à l'hôpital, 30 000 personnels de recherche, 2 000 agents forestiers, 21 000 sapeurs-pompiers, 153 000 en tout) sont lus comme compris dans ces 500 000, pour ne rien compter deux fois. Autre hypothèse : les compter en plus, 9,13 Md€ (153 000 x 59 700 €). Les 90 000 enseignants et les 60 000 policiers, que le candidat chiffre à part, ont leur propre ligne.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": true,
+          "ecart_min_md": 4.85,
+          "ecart_max_md": 4.85,
+          "repere_min_md": 29.85,
+          "repere_max_md": 29.85
+        },
+        {
+          "id": "FR-ENS",
+          "mesure": "90 000 enseignants en cinq ans",
+          "nature": "coût",
+          "chiffre_candidat_md": 3.5,
+          "categorie": "sous-estimé",
+          "verdict": "sous-estimé",
+          "repere": "59 700 € par poste (calcul de l'auteur, méthode, § 2 : rémunération des salariés des administrations publiques en 2025, cotisations employeur comprises, divisée par leur emploi en équivalent temps plein, Insee, comptes nationaux ; même coût par poste pour tous les candidats) ; 90 000 postes = 5,37 Md€",
+          "origine_comparaison": "calcul de l'auteur à partir de données officielles (Insee)",
+          "annee_comparaison": "2025",
+          "traitement_solde_2032": "Le candidat annonce 90 000 postes d'enseignants, 18 000 par an de 2027 à 2031, pour un coût de 3,5 Md€ en 2032 « en année pleine », à 38 700 € par poste « charges comprises, hors CAS Pensions » (Plan Jeunesse, p. 11). Repère : 90 000 x 59 700 € par poste (méthode, § 2, cotisations de retraite comprises) = 5,37 Md€, le même coût par poste que pour tous les candidats. Nous comptons 5,37 Md€, le repère : le coût annoncé est sous-estimé de 1,87 Md€, pour l'essentiel parce qu'il laisse de côté les cotisations de retraite de l'État employeur. Le financement, 3,5 Md€ pris au budget de la défense, est compté sur la ligne suivante.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": true,
+          "ecart_min_md": 1.873,
+          "ecart_max_md": 1.873,
+          "repere_min_md": 5.373,
+          "repere_max_md": 5.373
+        },
+        {
+          "id": "FR-POLICE",
+          "mesure": "60 000 policiers, gendarmes et douaniers de proximité",
+          "nature": "coût",
+          "chiffre_candidat_md": 1.0,
+          "categorie": "sous-estimé",
+          "verdict": "sous-estimé",
+          "repere": "59 700 € par poste (calcul de l'auteur, méthode, § 2 : rémunération des salariés des administrations publiques en 2025, cotisations employeur comprises, divisée par leur emploi en équivalent temps plein, Insee, comptes nationaux ; même coût par poste pour tous les candidats) ; 60 000 postes = 3,58 Md€",
+          "origine_comparaison": "calcul de l'auteur à partir de données officielles (Insee)",
+          "annee_comparaison": "2025",
+          "traitement_solde_2032": "Selon le compte rendu publié par sa campagne, le candidat a proposé « de créer 60 000 postes de policiers, gendarmes et douaniers de proximité, un plan qu'il évalue à un milliard d'euros » (grand oral de franceinfo, 12/11/2026) ; la page de la proposition ne donne ni nombre ni montant. Repère : 60 000 x 59 700 € par poste (méthode, § 2) = 3,58 Md€, le même coût par poste que pour tous les candidats. Nous comptons 3,58 Md€, le repère : le montant annoncé, lu comme annuel, est sous-estimé de 2,58 Md€. Autre hypothèse : aucune, le compte rendu ne donnant pas de période.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": true,
+          "ecart_min_md": 2.582,
+          "ecart_max_md": 2.582,
+          "repere_min_md": 3.582,
+          "repere_max_md": 3.582
+        },
+        {
+          "id": "FR-EXO",
+          "mesure": "Fin de toutes les exonérations de cotisations sociales",
+          "nature": "recette",
+          "chiffre_candidat_md": 64.0,
+          "categorie": "surestimé",
+          "verdict": "surestimé possible",
+          "repere": "Allègements généraux de 2026 : 57,4 Md€ (avis n° 3339 de l'Assemblée nationale sur le PLFSS 2027) ; ensemble des exonérations : 71,5 Md€ (annexe 4 du PLFSS 2026, avant les mesures de cette loi)",
+          "origine_comparaison": "donnée officielle (Assemblée nationale ; annexe 4 du PLFSS 2026)",
+          "annee_comparaison": "2026",
+          "traitement_solde_2032": "Le Plan Climat propose de « mettre fin à ces exonérations, de manière totale pour les cotisations sociales », ce qui « nous ramènera à la situation de 1992 » et apportera « 64 Md€ par an » (p. 20). Repère : 57,4 Md€ pour les allègements généraux de 2026 (avis n° 3339 de la commission des finances de l'Assemblée nationale sur le PLFSS 2027), 71,5 Md€ pour l'ensemble des exonérations (annexe 4 du PLFSS 2026, avant les mesures de cette loi, donc plus haut que leur montant de 2026 : un choix favorable au candidat). Les 64 Md€ sont dans cette fourchette : nous les comptons, sans écart. Autre hypothèse : 57,4 Md€, les seuls allègements généraux (écart de 6,6 Md€). Le calcul est statique : il ne compte pas les emplois que la hausse du coût du travail pourrait supprimer (méthode, § 2), ni la hausse de cette recette avec celle du SMIC.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": true,
+          "ecart_min_md": 0.0,
+          "ecart_max_md": 6.6,
+          "repere_min_md": 57.4,
+          "repere_max_md": 71.5
+        },
+        {
+          "id": "FR-DEFENSE",
+          "mesure": "3,5 Md€ pris au budget de la défense pour l'école",
+          "nature": "économie",
+          "chiffre_candidat_md": 3.5,
+          "categorie": "non vérifiable",
+          "verdict": "non vérifiable",
+          "repere": "Redéploiement précis : aucun chiffre de comparaison nécessaire.",
+          "origine_comparaison": "aucun chiffre de comparaison",
+          "annee_comparaison": null,
+          "traitement_solde_2032": "Le candidat finance les 90 000 enseignants par un redéploiement : « 3,5 Md€ passent du budget de la défense à celui de l'école, une fois les 90 000 postes pourvus » (Plan Jeunesse, p. 11). Le levier est précis : nous comptons 3,5 Md€ d'économie, le chiffre du candidat. Il propose aussi de « geler les budgets militaires » (ligne neutre plus bas) ; aucun de ses documents ne prévoit de hausse de ce budget. Autre hypothèse, celle du solde strict : rien.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": false,
+          "repere_min_md": null,
+          "repere_max_md": null
+        },
+        {
+          "id": "FR-NICHES",
+          "mesure": "Réduction d'un tiers des exonérations fiscales",
+          "nature": "recette",
+          "chiffre_candidat_md": 20.0,
+          "categorie": "non vérifiable",
+          "verdict": "non vérifiable",
+          "repere": "Aucune niche n'est nommée.",
+          "origine_comparaison": "aucun chiffre de comparaison",
+          "annee_comparaison": null,
+          "traitement_solde_2032": "Le Plan Climat compte 20 Md€ de recettes par la « réduction d'un tiers des exonérations fiscales » (graphique p. 21), sans nommer les niches supprimées. Rien n'est compté : sans liste, le montant ne peut pas être vérifié. Autre hypothèse, la plus favorable au candidat : les 20 Md€ annoncés.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": false,
+          "repere_min_md": null,
+          "repere_max_md": null
+        },
+        {
+          "id": "FR-FRAUDE",
+          "mesure": "Lutte contre la fraude, « à terme »",
+          "nature": "recette",
+          "chiffre_candidat_md": 60.0,
+          "categorie": "non vérifiable",
+          "verdict": "non vérifiable",
+          "repere": "Aucun repère : la mesure n'a pas d'instrument.",
+          "origine_comparaison": "aucun chiffre de comparaison",
+          "annee_comparaison": null,
+          "traitement_solde_2032": "Le Plan Climat compte 60 Md€ de recettes par la « lutte contre la fraude (à terme) », en précisant que « la fraude n'est recouvrée qu'au bout d'une dizaine d'années » (graphique p. 21). Rien n'est compté : aucun moyen de contrôle n'est décrit, la mesure ne peut donc pas être chiffrée, et le document lui-même place la recette au-delà de 2032. Autre hypothèse, la plus favorable au candidat : les 60 Md€ annoncés.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": false,
+          "repere_min_md": null,
+          "repere_max_md": null
+        },
+        {
+          "id": "FR-PROFITS",
+          "mesure": "Profits des entreprises nationalisées",
+          "nature": "recette",
+          "chiffre_candidat_md": 17.6,
+          "categorie": "non vérifiable",
+          "verdict": "non vérifiable",
+          "repere": "Aucune donnée officielle des dividendes nets que l'État toucherait.",
+          "origine_comparaison": "aucun chiffre de comparaison",
+          "annee_comparaison": null,
+          "traitement_solde_2032": "Le Plan Climat compte « 17,6 Md€ par an » de « profits industriels socialisés » (dividendes et rachats d'actions de 2025 des seules entreprises industrielles) pour rembourser les obligations (graphique p. 19). Rien n'est compté : ces profits dépendent des résultats futurs des entreprises et des choix de l'État actionnaire, et l'État touche déjà une partie des dividendes d'EDF et d'Engie, sans donnée officielle pour isoler le gain net. Autre hypothèse, la plus favorable au candidat : les 17,6 Md€ annoncés.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": false,
+          "repere_min_md": null,
+          "repere_max_md": null
+        }
+      ]
     },
     {
       "id": "riner",
@@ -14447,6 +14732,118 @@
       "auteur": "Bruno Retailleau, site de campagne",
       "date": "2026-12-15",
       "url": "https://www.avecretailleau.fr/projet/mesure/concentrer-le-primaire-et-le-college-sur-les-savoirs"
+    },
+    {
+      "id": "S559",
+      "titre": "« Nos propositions » : index des propositions du candidat (page modifiée le 30 novembre 2026)",
+      "auteur": "Fabien Roussel, site de campagne",
+      "date": "2026-11-30",
+      "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+    },
+    {
+      "id": "S560",
+      "titre": "Plan Climat « Empreinte 2050 », résumé du document complet (24 p., 14 décembre 2026), présenté par le candidat le 14/12/2026 et lié depuis son site",
+      "auteur": "PCF, Mouvement jeunes communistes de France et revue Progressistes",
+      "date": "2026-12-14",
+      "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf"
+    },
+    {
+      "id": "S561",
+      "titre": "Tract « Services publics » (2 p., 17 septembre 2026), publié sur le site de campagne",
+      "auteur": "PCF, campagne de Fabien Roussel",
+      "date": "2026-09-17",
+      "url": "https://www.fabienroussel2027.fr/document/5zX77RBy3IXgDnzyrUW9Dy/tract-service-public.pdf"
+    },
+    {
+      "id": "S562",
+      "titre": "Compte rendu de la campagne : propositions pour les services publics au grand oral de franceinfo (12 novembre 2026)",
+      "auteur": "Fabien Roussel, site de campagne",
+      "date": "2026-11-12",
+      "url": "https://www.fabienroussel2027.fr/posts/5tHR4qvXwIusYzXgz6LCJs/fabien-roussel-a-presente-ses-propositions-pour-les-services-publics-au-grand-oral"
+    },
+    {
+      "id": "S563",
+      "titre": "Compte rendu de la campagne : matinale de BFMTV et RMC (7 décembre 2026)",
+      "auteur": "Fabien Roussel, site de campagne",
+      "date": "2026-12-07",
+      "url": "https://www.fabienroussel2027.fr/posts/4JnQjJgJZkg0O1LGocTFKi/invite-dans-la-matinale-de-bfmtv-et-rmc-fabien-roussel-a-defendu-les-salaires-et"
+    },
+    {
+      "id": "S564",
+      "titre": "Tract « Pompiers » (2 p.), publié sur le site de campagne",
+      "auteur": "PCF, campagne de Fabien Roussel",
+      "date": "2026-09",
+      "url": "https://www.fabienroussel2027.fr/document/1fdarS3g7t7h36N4uaN7X8/tract-pompier.pdf"
+    },
+    {
+      "id": "S565",
+      "titre": "Lettre du candidat aux retraités (2 p.)",
+      "auteur": "Fabien Roussel, site de campagne",
+      "date": "2026-11",
+      "url": "https://www.fabienroussel2027.fr/document/3tqZPUco6OtULaE6SkOfFl/2026-lettre-retraite.pdf"
+    },
+    {
+      "id": "S566",
+      "titre": "Compte rendu de la campagne : grand oral de la FNAIM (8 décembre 2026)",
+      "auteur": "Fabien Roussel, site de campagne",
+      "date": "2026-12-08",
+      "url": "https://www.fabienroussel2027.fr/posts/7dySoYRRdmbof82HLam3LJ/au-grand-oral-de-la-fnaim-fabien-roussel-s-est-engage-a-construire-deux-millions"
+    },
+    {
+      "id": "S567",
+      "titre": "Compte rendu de la campagne : grand oral de la Fédération française du bâtiment (19 novembre 2026)",
+      "auteur": "Fabien Roussel, site de campagne",
+      "date": "2026-11-19",
+      "url": "https://www.fabienroussel2027.fr/posts/6p4sKyxiYwKMuaV1J52U8l/nos-propositions-pour-le-logement-au-grand-oral-de-la-federation-francaise-du-ba"
+    },
+    {
+      "id": "S568",
+      "titre": "Compte rendu de la campagne : réunion publique d'Échirolles (15 décembre 2026)",
+      "auteur": "Fabien Roussel, site de campagne",
+      "date": "2026-12-15",
+      "url": "https://www.fabienroussel2027.fr/posts/5ZizB0ZFNmO6DJKtM9X0kg/a-echirolles-fabien-roussel-a-repondu-pendant-pres-de-deux-heures-aux-questions-"
+    },
+    {
+      "id": "S569",
+      "titre": "Compte rendu de la campagne : présentation du Plan Climat au siège du PCF (14 décembre 2026)",
+      "auteur": "Fabien Roussel, site de campagne",
+      "date": "2026-12-14",
+      "url": "https://www.fabienroussel2027.fr/posts/6AwVIiXVdx385n9Dzcybjp/au-siege-du-pcf-fabien-roussel-a-presente-ses-propositions-pour-l-energie-et-le-"
+    },
+    {
+      "id": "S570",
+      "titre": "Avis n° 3339 sur le projet de loi de financement de la sécurité sociale pour 2027 (14 octobre 2026) : allègements généraux de 65 Md€ en 2025, 57,4 Md€ en 2026, 52 Md€ en 2027",
+      "auteur": "Assemblée nationale, commission des finances (N. Tryzna)",
+      "date": "2026-10-14",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_fin/l17b3339_rapport-avis.pdf"
+    },
+    {
+      "id": "S571",
+      "titre": "Compte rendu de la première séance du lundi 2 novembre 2026 (PLF 2027) : TVA à 5,5 % sur l'électricité, 5 à 5,5 Md€ (auteur d'un amendement) ; carburants et fioul, 9 Md€, gaz, 4 Md€ (rapporteur général)",
+      "auteur": "Assemblée nationale",
+      "date": "2026-11-02",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-lundi-02-novembre-2026"
+    },
+    {
+      "id": "S572",
+      "titre": "Électricité, gaz, carburant : baisser la TVA à 5,5 % comme le promet le RN, combien ça coûte ? (2024 ; ministre de l'Économie : 4,5 Md€ pour l'électricité, 2,3 pour le gaz, 10 pour l'essence)",
+      "auteur": "Moneyvox",
+      "date": "2024-06",
+      "url": "https://www.moneyvox.fr/votre-argent/actualites/98274/electricite-gaz-carburant-baisser-la-tva-a-5,5-comme-le-promet-le-rn-combien-ca-coute"
+    },
+    {
+      "id": "S573",
+      "titre": "MaPrimeRénov' : l'Agence nationale de l'habitat acte le coup de rabot de 351 millions d'euros (budget de distribution ramené de 4,38 à 4,01 Md€)",
+      "auteur": "LCP, avec l'AFP",
+      "date": "2026-10-15",
+      "url": "https://lcp.fr/actualites/maprimerenov-l-agence-nationale-de-l-habitat-acte-le-coup-de-rabot-de-351-millions-d"
+    },
+    {
+      "id": "S574",
+      "titre": "Dossier de presse « Le fonds vert, 3 ans d'action au bénéfice des habitants et des territoires » (juin 2026) : 3 576 projets de rénovation de bâtiments scolaires financés pour 932 M€ en trois ans",
+      "auteur": "Ministère de la Transition écologique",
+      "date": "2026-06-19",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/2026.06.19_MB_FG_DP_Fonds%20vert_Web.pdf"
     }
   ]
 }
