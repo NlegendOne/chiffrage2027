@@ -5671,7 +5671,9 @@
           "S411",
           "S412",
           "S419",
-          "S420"
+          "S420",
+          "S575",
+          "S576"
         ]
       },
       "lignes_verifiees": [
@@ -5685,7 +5687,7 @@
           "repere": "59 700 € par poste (calcul de l'auteur, méthode, § 2 : rémunération des salariés des administrations publiques en 2025, cotisations employeur comprises, divisée par leur emploi en équivalent temps plein, Insee, comptes nationaux ; même coût par poste pour tous les candidats) ; 400 000 postes = 23,88 Md€ (règle de proportion). Le candidat compte 62 000 € par poste.",
           "origine_comparaison": "calcul de l'auteur à partir de données officielles (Insee)",
           "annee_comparaison": "2025",
-          "traitement_solde_2032": "Le candidat annonce 25 Md€. Nous comptons 23,88 Md€, le repère (écart de 1,12 Md€).",
+          "traitement_solde_2032": "Le candidat annonce 25 Md€ pour 400 000 départs à la retraite non remplacés. Nous comptons 23,88 Md€, le repère (écart de 1,12 Md€). Dans un entretien à Acteurs publics (16/12/2026), il précise que ces 400 000 postes « concernent les trois fonctions publiques » et qu'il ne procédera « à aucun licenciement » ; ses leviers sont l'intelligence artificielle (« 150 000 ne seront pas remplacés au moment des départs à la retraite, et 150 000 seront rendus au terrain »), la suppression ou la fusion d'agences et d'opérateurs, et un temps de travail porté de 1 607 à 1 623 heures par an, heures « payées », avec les cotisations sociales des heures supplémentaires annulées au-delà. Ces heures payées et cette exonération n'ont pas de paramètre de coût publié : elles ne sont pas chiffrées, ce n'est pas un coût nul.",
           "fragile": false,
           "compte_pour_il_dit_vrai": true,
           "ecart_min_md": 1.12,
@@ -14844,6 +14846,20 @@
       "auteur": "Ministère de la Transition écologique",
       "date": "2026-06-19",
       "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/2026.06.19_MB_FG_DP_Fonds%20vert_Web.pdf"
+    },
+    {
+      "id": "S575",
+      "titre": "Entretien de Bruno Retailleau : « Je veux supprimer 400 000 postes dans la fonction publique, sans aucun licenciement » (16 décembre 2026)",
+      "auteur": "Acteurs publics (P. Idczak, P. Laberrondo, M. Malaterre)",
+      "date": "2026-12-16",
+      "url": "https://acteurspublics.fr/articles/bruno-retailleau-je-veux-supprimer-400-000-postes-dans-la-fonction-publique-sans-aucun-licenciement/"
+    },
+    {
+      "id": "S576",
+      "titre": "Entretien de Bruno Retailleau : « Le candidat dont je me sens le plus proche » (13 décembre 2026)",
+      "auteur": "Le JDD (G. Antoine, A. André)",
+      "date": "2026-12-13",
+      "url": "https://www.lejdd.fr/politique/bruno-retailleau-a-propos-de-david-lisnard-le-candidat-dont-je-me-sens-le-plus-proche-191220"
     }
   ]
 }
