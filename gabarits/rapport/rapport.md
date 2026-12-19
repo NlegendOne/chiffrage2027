@@ -6,8 +6,8 @@
 
 - [L'essentiel](#lessentiel) : la grille, ce que les programmes annoncent et ce que nous avons pu vérifier, six messages clés, qui a fait ce travail
 - [Glossaire](#glossaire)
-- [Fiches candidats](#fiches-candidats) : [Attal](#gabriel-attal-renaissance) · [Dupont-Aignan](#nicolas-dupont-aignan-debout-la-france) · [Glucksmann](#raphaël-glucksmann-place-publique) · [Le Pen](#marine-le-pen-rassemblement-national) · [Lisnard](#david-lisnard-nouvelle-énergie) · [Mélenchon](#jean-luc-mélenchon-la-france-insoumise) · [Philippe](#édouard-philippe-horizons) · [Polony](#natacha-polony-nous-sommes-la-france) · [Retailleau](#bruno-retailleau-les-républicains) · [Villepin](#dominique-de-villepin-la-france-humaniste) · [Zemmour](#éric-zemmour-reconquête)
-  - Liste à part : [Riner](#teddy-riner-sans-étiquette) · [Roussel](#fabien-roussel-pcf)
+- [Fiches candidats](#fiches-candidats) : [Attal](#gabriel-attal-renaissance) · [Dupont-Aignan](#nicolas-dupont-aignan-debout-la-france) · [Glucksmann](#raphaël-glucksmann-place-publique) · [Le Pen](#marine-le-pen-rassemblement-national) · [Lisnard](#david-lisnard-nouvelle-énergie) · [Mélenchon](#jean-luc-mélenchon-la-france-insoumise) · [Philippe](#édouard-philippe-horizons) · [Polony](#natacha-polony-nous-sommes-la-france) · [Retailleau](#bruno-retailleau-les-républicains) · [Roussel](#fabien-roussel-pcf) · [Villepin](#dominique-de-villepin-la-france-humaniste) · [Zemmour](#éric-zemmour-reconquête)
+  - Liste à part : [Riner](#teddy-riner-sans-étiquette)
   - Hors du dossier : [Cazeneuve](#bernard-cazeneuve-la-convention) · [Ruffin](#françois-ruffin-debout-) · [Tondelier](#marine-tondelier-les-écologistes)
 - [Fiches de contexte](#fiches-de-contexte) : [Qui est candidat](#qui-est-candidat) · [Convergences et ruptures](#ce-que-disent-les-candidats--stratégies-cibles-convergences-et-ruptures) · [D'où l'on part](#doù-lon-part) · [Et pour les ménages](#et-pour-les-ménages)
 - [Quand un programme se contredit](#quand-un-programme-se-contredit) : les incohérences relevées dans les documents des candidats
@@ -35,7 +35,7 @@ Ce que coûtent les programmes des candidats, ce qui en est vérifiable, et ce q
 | --- | --- | --- | --- | --- | --- |
 | **Ramène le déficit sous 3 %** |  |  |  |  |  |
 | **Réduit le déficit** |  |  | Retailleau |  |  |
-| **Creuse le déficit** |  | Le Pen, Zemmour | Attal, Lisnard | Dupont-Aignan, Mélenchon | Glucksmann, Philippe, Polony, Villepin |
+| **Creuse le déficit** | Roussel | Le Pen, Zemmour | Attal, Lisnard | Dupont-Aignan, Mélenchon | Glucksmann, Philippe, Polony, Villepin |
 
 Dans chaque case, les noms sont rangés par ordre alphabétique. Première ligne vide : aucun programme ne ramène le déficit sous 3 %. Avec les mesures juridiquement fragiles, aucun programme ne change de ligne.
 
@@ -43,7 +43,7 @@ Dans chaque case, les noms sont rangés par ordre alphabétique. Première ligne
 
 [[deux-soldes:essentiel]]
 
-Hors de la grille, sur la liste à part (signe du solde non établi) : Riner, Roussel (aucun programme 2027 publié au 28/11/2026). Natacha Polony en sort le 14 décembre 2026 : ses « 15 mesures pour changer la France », publiées le 11 décembre, et les autres documents de son site contiennent sept mesures chiffrables, et elle entre dans la grille. Depuis le 10 décembre 2026, le dossier analyse les candidats déclarés qui obtiennent au moins 2 % des intentions de vote dans une hypothèse d'un sondage des trois derniers mois (choix de l'auteur du 10/12/2026, annexe B). Nicolas Dupont-Aignan y entre, avec le plan de financement de Debout la France du 16 novembre 2026. Bernard Cazeneuve, qu'aucun sondage de la période n'a testé, en sort. Sa fiche reste en fin de section, comme celle de François Ruffin, qui a retiré sa candidature le 21 novembre 2026. Dominique de Villepin, déclaré le 20 novembre, figure dans la grille avec son programme « Réussir à nouveau ».
+Hors de la grille, sur la liste à part (signe du solde non établi) : Riner. Fabien Roussel en sort le 19 décembre 2026 : les propositions de son site, son Plan Jeunesse et le Plan Climat présenté le 14 décembre contiennent plus de trois mesures chiffrées ou chiffrables, et il entre dans la grille. Natacha Polony en est sortie le 14 décembre 2026 : ses « 15 mesures pour changer la France », publiées le 11 décembre, et les autres documents de son site contiennent sept mesures chiffrables, et elle entre dans la grille. Depuis le 10 décembre 2026, le dossier analyse les candidats déclarés qui obtiennent au moins 2 % des intentions de vote dans une hypothèse d'un sondage des trois derniers mois (choix de l'auteur du 10/12/2026, annexe B). Nicolas Dupont-Aignan y entre, avec le plan de financement de Debout la France du 16 novembre 2026. Bernard Cazeneuve, qu'aucun sondage de la période n'a testé, en sort. Sa fiche reste en fin de section, comme celle de François Ruffin, qui a retiré sa candidature le 21 novembre 2026. Dominique de Villepin, déclaré le 20 novembre, figure dans la grille avec son programme « Réussir à nouveau ».
 
 ### Six messages clés (analyse de l'auteur)
 
@@ -51,7 +51,7 @@ Hors de la grille, sur la liste à part (signe du solde non établi) : Riner, Ro
 2. **{{compte:creusent:maj}} programmes creusent le déficit**, de {{creuse:min}} à {{creuse:max}}. Deux raisons dominent. Des coûts annoncés sans financement sont comptés en entier. Des économies annoncées sans les mesures qui les portent ne sont pas créditées. Exemples : 128 des 200 Md€ de David Lisnard ; douze des dix-sept lignes d'économies de Gabriel Attal ; les 50 Md€ d'aides aux entreprises d'Édouard Philippe ; douze des vingt mesures du plan d'Éric Zemmour.
 3. **À côté du solde, un « solde strict » dit ce qui repose sur la parole du candidat.** Le solde crédite une économie précise au chiffre du candidat, même quand personne ne peut la vérifier. Le solde strict la retire. Il s'écarte du solde chez {{compte:strict}} candidats : {{liste:strict}}. Il n'entre pas dans la grille : il dépend en partie des calculs que nous avons pu faire, et il y reviendra quand les programmes seront plus précis (annexe C).
 4. **La grille mesure ce qui est écrit, pas ce qui est promis.** En créditant les totaux non détaillés et les lignes floues, les programmes d'Édouard Philippe, de Bruno Retailleau et d'Éric Zemmour ramèneraient le déficit sous 3 %, et celui de Marine Le Pen ferait plus de la moitié du chemin. Celui de Natacha Polony réduirait le déficit au lieu de le creuser, sans faire la moitié du chemin. Celui de Gabriel Attal creuserait encore le déficit ; il ferait plus de la moitié du chemin si les trois étages de son tableau étaient lus comme des niveaux annuels. Ces résultats supposent que des économies sans contenu publié seront trouvées. Le programme de Dominique de Villepin cesserait de creuser le déficit si son budget de décarbonation se lisait comme un niveau annuel et non comme une hausse répétée chaque année. La taxe Zucman, juridiquement fragile, ne fait plus franchir aucun seuil.
-5. **« Chiffres fiables ? » tient parfois à une ligne, et à la façon de la lire.** Gabriel Attal chiffre la suppression de la CSG sur les salaires à « environ 40 Mds€ ». Si elle vaut pour tous les salariés jusqu'à 3 000 € bruts, lecture retenue, elle coûte 65,8 Md€ (calcul de l'auteur sur les recettes de 2024) et ses chiffres sont « enjolivés » ({{g:attal:il_dit_vrai.taux:p1}} % des montants confrontés, juste sous le seuil de « très enjolivés ») ; si elle ne vaut que pour les salaires inférieurs à 3 000 € bruts, autre lecture de son texte, elle coûte {{j:attal:il_dit_vrai.autre_lecture.cout_md:1}} Md€ et ses chiffres seraient « fiables ». Ailleurs, « Chiffres fiables ? » reste sensible aux fourchettes : les chiffres de Marine Le Pen sont « plutôt fiables » au bas des nôtres ({{g:le-pen:il_dit_vrai.taux:p1}} %) et « très enjolivés » dans l'autre hypothèse ({{g:le-pen:il_dit_vrai.taux_max:p1}} %) ; ceux de Jean-Luc Mélenchon sont « très enjolivés » d'un bout à l'autre, juste au-dessus du seuil au bas ({{g:melenchon:il_dit_vrai.taux:p1}} %) ; ceux d'Éric Zemmour, « plutôt fiables » au bas ({{g:zemmour:il_dit_vrai.taux:p1}} %), sont « enjolivés » au milieu ({{g:zemmour:il_dit_vrai.taux_milieu:p0}} %) et dans l'autre hypothèse ({{g:zemmour:il_dit_vrai.taux_max:p0}} %) ; ceux de Bruno Retailleau restent « enjolivés » d'un bout à l'autre ({{g:retailleau:il_dit_vrai.taux:p1}} à {{g:retailleau:il_dit_vrai.taux_max:p1}} %) ; ceux de David Lisnard ({{g:lisnard:il_dit_vrai.taux:p1}} %) sont juste au-dessus du seuil d'« enjolivés ». {{compte:rien:maj}} programmes comptent moins de trois montants confrontés : « trop peu de chiffres vérifiables » signale un programme peu chiffré, pas un programme exact.
+5. **« Chiffres fiables ? » tient parfois à une ligne, et à la façon de la lire.** Gabriel Attal chiffre la suppression de la CSG sur les salaires à « environ 40 Mds€ ». Si elle vaut pour tous les salariés jusqu'à 3 000 € bruts, lecture retenue, elle coûte 65,8 Md€ (calcul de l'auteur sur les recettes de 2024) et ses chiffres sont « enjolivés » ({{g:attal:il_dit_vrai.taux:p1}} % des montants confrontés, juste sous le seuil de « très enjolivés ») ; si elle ne vaut que pour les salaires inférieurs à 3 000 € bruts, autre lecture de son texte, elle coûte {{j:attal:il_dit_vrai.autre_lecture.cout_md:1}} Md€ et ses chiffres seraient « fiables ». Ailleurs, « Chiffres fiables ? » reste sensible aux fourchettes : les chiffres de Marine Le Pen sont « plutôt fiables » au bas des nôtres ({{g:le-pen:il_dit_vrai.taux:p1}} %) et « très enjolivés » dans l'autre hypothèse ({{g:le-pen:il_dit_vrai.taux_max:p1}} %) ; ceux de Jean-Luc Mélenchon sont « très enjolivés » d'un bout à l'autre, juste au-dessus du seuil au bas ({{g:melenchon:il_dit_vrai.taux:p1}} %) ; ceux d'Éric Zemmour, « plutôt fiables » au bas ({{g:zemmour:il_dit_vrai.taux:p1}} %), sont « enjolivés » au milieu ({{g:zemmour:il_dit_vrai.taux_milieu:p0}} %) et dans l'autre hypothèse ({{g:zemmour:il_dit_vrai.taux_max:p0}} %) ; ceux de Bruno Retailleau restent « enjolivés » d'un bout à l'autre ({{g:retailleau:il_dit_vrai.taux:p1}} à {{g:retailleau:il_dit_vrai.taux_max:p1}} %) ; ceux de David Lisnard ({{g:lisnard:il_dit_vrai.taux:p1}} %) sont juste au-dessus du seuil d'« enjolivés » ; ceux de Fabien Roussel sont « fiables » de justesse ({{g:roussel:il_dit_vrai.taux:p2}} %, juste sous le seuil de 10 %) et « plutôt fiables » dans l'autre hypothèse ({{g:roussel:il_dit_vrai.taux_max:p1}} %). {{compte:rien:maj}} programmes comptent moins de trois montants confrontés : « trop peu de chiffres vérifiables » signale un programme peu chiffré, pas un programme exact.
 6. **Pour les ménages, un gain affiché n'arrive jamais entier.** Au SMIC, un salaire porté à 1 700 € net (Mélenchon) rapporte {{cas:melenchon:C1}} € par an et non +2 377 € (calcul de l'auteur, sur le SMIC du 1er décembre 2026). La prime d'activité baisse et l'impôt apparaît. Et un programme qui creuse le déficit se paiera plus tard, par l'impôt, des économies ou la dette.
 
 Par sujet (retraites, impôts, effectifs publics, Europe) : [ce que les programmes ont en commun et ce qui les oppose](#ce-que-disent-les-candidats--stratégies-cibles-convergences-et-ruptures).
@@ -347,6 +347,29 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 **Pour vérifier.** Les 14 lignes confrontées, le détail du solde et les 7 critères : [annexe A, Bruno Retailleau](#annexe-a--bruno-retailleau).
 
 
+### Fabien Roussel (PCF)
+
+*Candidat du PCF, désigné par 72 % des adhérents le 6 septembre 2026 (S202). Programme analysé : propositions de son site de campagne (S559), Plan Jeunesse 2027-2032 (6 octobre 2026, S344), lettres, tracts et comptes rendus de la campagne, et Plan Climat « Empreinte 2050 » (résumé du 14 décembre 2026, S560), document du PCF présenté par le candidat, lus en entier le 19/12/2026 et relevés deux fois. Sur la liste à part du 28 novembre au 19 décembre 2026, faute de programme 2027.*
+
+[[fiche:roussel:phrase]]
+
+| Repère | Résultat (calcul de l'auteur) |
+| --- | --- |
+[[fiche:roussel:ca_tient]]
+[[fiche:roussel:fragiles]]
+[[fiche:roussel:fiables]]
+[[fiche:roussel:transparence]]
+
+**Ce que dit le programme.** Aucun coût d'ensemble ni cible de déficit. Le Plan Climat chiffre 73 Md€ par an de dépenses courantes « à plein régime » : gratuité des transports publics et baisse des billets (10), prime auto-social (5), 500 000 emplois publics (25), fonds national pour l'emploi et la formation (13), fonds international pour le climat (20). Il les finance par 144 Md€ de recettes nouvelles : fin de toutes les exonérations de cotisations sociales (64), réduction d'un tiers des niches fiscales (20), lutte contre la fraude (60, « à terme »), soit « un excédent d'environ 71 Md€ ». Il fait racheter sept grandes entreprises (BNP Paribas, Société Générale, AXA, EDF, Engie, TotalEnergies, Eiffage) pour environ 189 Md€, payés en obligations d'État remboursées par leurs profits, et prêter jusqu'à 95,5 Md€ par an par un pôle public bancaire. Le Plan Jeunesse chiffre 90 000 enseignants (3,5 Md€ en 2032), financés par 3,5 Md€ pris au budget de la défense. Le site promet 15 Md€ par an d'aides à la construction de logements et, sans coût, le SMIC à 2 200 € brut, la retraite à 60 ans à taux plein, les soins remboursés à 100 %, 300 000 places dans le supérieur et une baisse de la TVA sur l'énergie ; un tract de la campagne relève le point d'indice de 30 %. Hypothèse de croissance : non trouvée.
+
+**Ce que disent les repères.** Quatre montants confrontés. Les 500 000 emplois publics coûtent 29,85 Md€ au coût commun par poste (59 700 €), pour 25 annoncés. Les 90 000 enseignants coûtent 5,37 Md€, pour 3,5 : le candidat compte un poste sans les cotisations de retraite. Les 60 000 policiers, gendarmes et douaniers coûtent 3,58 Md€, pour « un milliard d'euros ». La fin des exonérations de cotisations rapporte 57,4 à 71,5 Md€ (allègements généraux de 2026 ; ensemble des exonérations) : les 64 Md€ annoncés sont dans la fourchette. Les mesures que le candidat ne chiffre pas se chiffrent sur des repères publics : point d'indice relevé de 30 % (60 Md€, à 2 Md€ par point, le repère commun), SMIC (17,18 Md€), soins à 100 % (18,8 Md€, le même repère que pour Jean-Luc Mélenchon), retour à 62 ans (8,2 Md€) puis à 60 ans (27 Md€, Institut Montaigne), budget de l'Anah porté à 30 Md€ (25,99 Md€ de plus qu'en 2026), part du Fonds vert pour les écoles portée à 10 Md€ (9,69 Md€ de plus), TVA à 5,5 % sur le gaz et l'électricité (6,8 Md€), 300 000 places dans le supérieur (3,74 Md€), intérêts des obligations des nationalisations (3,78 Md€ en 2032, sur son échéancier).
+
+**Ce que nous en tirons (calcul de l'auteur).** Les coûts comptés les plus lourds sont le point d'indice (60 Md€), les emplois publics (29,85), le retour à 60 ans (27), l'Anah (25,99), le fonds international pour le climat (20) et les soins à 100 % (18,8). Deux recettes sont créditées : la fin des exonérations de cotisations (64 Md€, un calcul statique, sans effet sur l'emploi) et les 3,5 Md€ pris à la défense. Ne sont pas comptés : 20 Md€ de niches fiscales, dont aucune n'est nommée ; 60 Md€ de fraude, sans moyen de contrôle, que le document attend lui-même « au bout d'une dizaine d'années » ; 17,6 Md€ de profits des entreprises nationalisées. Les nationalisations et les prêts du pôle public bancaire sont des opérations financières : ils pèsent sur la dette, pas sur le déficit ; seuls les intérêts des obligations sont comptés. Non chiffrés faute de paramètre : la revalorisation des pensions, le statut des AESH, l'allocation d'autonomie étudiante, le carburant à 1,60 € le litre.
+
+**À savoir.** Aucune mesure n'est classée juridiquement fragile. Aucun choix de calcul ne change le sens du solde : même en créditant les niches et la fraude au montant annoncé, le programme creuserait le déficit (annexe A). « Chiffres fiables ? » tient de peu : {{g:roussel:il_dit_vrai.taux:p2}} % des montants confrontés au bas de nos fourchettes, juste sous le seuil de 10 %, et {{g:roussel:il_dit_vrai.taux_max:p1}} % dans l'autre hypothèse. Le Plan Climat est un document du PCF, de son mouvement de jeunesse et d'une revue, que le candidat a présenté et que son site relaie ; sa version intégrale n'a pas été trouvée. Plusieurs mesures changent d'un document à l'autre (bâti scolaire, rénovation des logements) : le plus récent est seul analysé.
+
+**Pour vérifier.** Le détail du solde, les mesures non chiffrées et les 7 critères : [annexe A, Fabien Roussel](#annexe-a--fabien-roussel).
+
 ### Dominique de Villepin (La France humaniste)
 
 *Candidat de La France humaniste, déclaré le 20 novembre 2026. Programme analysé : « Réussir à nouveau » (25 chapitres, publié le 20 novembre 2026, S329), lu le 23/11/2026 par un outil qui restitue un relevé du texte, deux fois, les lignes à montant étant relues sur la page. Il remplace les 20 propositions et la chronique d'août, qui sortent du calcul.*
@@ -420,29 +443,6 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 **À savoir.** Mesures juridiquement fragiles : sans objet, aucune mesure chiffrée. Transparence : aucun des 7 critères, faute de document.
 
 **Pour vérifier.** La fiche détaillée : [annexe A, Teddy Riner](#annexe-a--teddy-riner).
-
-### Fabien Roussel (PCF)
-
-*Candidat du PCF, désigné par 72 % des adhérents le 6 septembre 2026 (S202). Programme analysé : aucun programme 2027 publié au 28/11/2026 ; document de campagne partiel : Plan Jeunesse 2027-2032 (octobre 2026, S344), lu le 28/11/2026. Jusqu'au 28/11/2026, le rapport lisait son livre-programme de 2022, avec des résultats indicatifs ; il n'est plus compté.*
-
-**En une phrase.** Liste à part : aucun programme 2027 publié au 28/11/2026.
-
-| Repère | Résultat (calcul de l'auteur) |
-| --- | --- |
-| Et le déficit ? | Sans objet : liste à part (signe du solde non établi) |
-| Avec les mesures juridiquement fragiles | Sans objet : liste à part (signe du solde non établi) |
-| Chiffres fiables ? | Sans objet : liste à part (signe du solde non établi) |
-| Transparence | 0 critère sur 7 |
-
-**Ce que dit le programme.** Pas de programme 2027 : son site de campagne n'en publie pas, et la page « programme » du site du PCF est introuvable (vérifié le 28/11/2026). Son Plan Jeunesse 2027-2032 prévoit 90 000 enseignants recrutés en cinq ans et chiffre son volet scolaire à 8,5 Md€ par an une fois déployé, financé par 3,5 Md€ pris au budget de la défense et 5 Md€ repris sur les aides publiques aux entreprises (S344, p. 10 et 11). Total, horizon, cible de déficit et hypothèse de croissance : non trouvé.
-
-**Ce que disent les repères.** Aucun montant confronté : aucun programme 2027 publié.
-
-**Ce que nous en tirons (calcul de l'auteur).** Solde non calculé : le candidat figure sur la liste à part, faute de programme 2027 (choix de l'auteur du 28/11/2026). Le Plan Jeunesse ne porte que sur l'école et la jeunesse : il ne permet pas d'établir le signe du solde d'un programme. Choix de calcul qui changerait le résultat : sans objet.
-
-**À savoir.** Le livre-programme de 2022 a été lu en entier et chiffré avec la même grille que les autres programmes jusqu'au 28/11/2026 (résultats indicatifs, section « Corrections »). Ses annonces orales de 2026 (franceinfo, 12/11/2026) n'ont qu'une source de presse.
-
-**Pour vérifier.** Les documents lus et les 7 critères : [annexe A, Fabien Roussel](#annexe-a--fabien-roussel).
 
 ### Hors du dossier
 
@@ -541,13 +541,13 @@ Le premier tour aura lieu le dimanche 18 avril 2027, le second le dimanche 2 mai
 
 | Où | Qui | Pourquoi |
 | --- | --- | --- |
-| Dans la grille (11) | Gabriel Attal, Nicolas Dupont-Aignan, Raphaël Glucksmann, Marine Le Pen, David Lisnard, Jean-Luc Mélenchon, Édouard Philippe, Natacha Polony, Bruno Retailleau, Dominique de Villepin, Éric Zemmour | Au moins trois mesures chiffrées ou chiffrables |
-| Liste à part (2) | Teddy Riner, Fabien Roussel | Signe du solde non établi : aucun programme chiffré publié au 28/11/2026 (Riner) ; aucun programme 2027 publié au 28/11/2026 (Roussel) |
+| Dans la grille (12) | Gabriel Attal, Nicolas Dupont-Aignan, Raphaël Glucksmann, Marine Le Pen, David Lisnard, Jean-Luc Mélenchon, Édouard Philippe, Natacha Polony, Bruno Retailleau, Fabien Roussel, Dominique de Villepin, Éric Zemmour | Au moins trois mesures chiffrées ou chiffrables |
+| Liste à part (1) | Teddy Riner | Signe du solde non établi : aucun programme chiffré publié au 28/11/2026 |
 | Hors du dossier (3) | Bernard Cazeneuve, François Ruffin, Marine Tondelier | Cazeneuve : aucun sondage d'intentions de vote ne l'a testé depuis le 10 septembre 2026, puis soutien à Raphaël Glucksmann le 18 décembre 2026 ; Ruffin : candidature retirée le 21 novembre 2026 ; Tondelier : candidature retirée le 13 décembre 2026. Fiches gardées en fin de section, hors grille |
 
 Depuis le 10 décembre 2026 (choix de l'auteur), le dossier analyse les candidats déclarés qui obtiennent au moins 2 % des suffrages exprimés dans au moins une hypothèse de premier tour d'un sondage publié dans les trois derniers mois, dont la notice est déposée à la Commission des sondages. Ce critère fait entrer Nicolas Dupont-Aignan (jusqu'à 3,5 %, Ifop, enquête des 27 au 30 novembre 2026, S490) et sortir Bernard Cazeneuve. Nathalie Arthaud, François Asselineau et Xavier Bertrand n'atteignent 2 % dans aucun sondage de la période ; une personne qui ne s'est pas déclarée n'est pas analysée. Le critère est vérifié chaque semaine.
 
-Dominique de Villepin s'est déclaré le 20 novembre 2026 et a publié le même jour son programme « Réussir à nouveau ». Natacha Polony a publié le 11 décembre 2026 ses « 15 mesures pour changer la France » : avec les autres documents de son site, sept mesures sont chiffrables, et elle passe de la liste à part à la grille le 14 décembre 2026. Fabien Roussel n'a publié aucun programme 2027 : il est sur la liste à part depuis le 28/11/2026 ; son programme de 2022, lu jusque-là avec des résultats indicatifs, n'est plus compté.
+Dominique de Villepin s'est déclaré le 20 novembre 2026 et a publié le même jour son programme « Réussir à nouveau ». Natacha Polony a publié le 11 décembre 2026 ses « 15 mesures pour changer la France » : avec les autres documents de son site, sept mesures sont chiffrables, et elle passe de la liste à part à la grille le 14 décembre 2026. Fabien Roussel, sur la liste à part du 28 novembre au 19 décembre 2026 faute de programme 2027, entre dans la grille le 19 décembre avec les propositions de son site, son Plan Jeunesse 2027-2032 et le Plan Climat « Empreinte 2050 » présenté le 14 décembre ; son programme de 2022, lu jusqu'au 28/11/2026 avec des résultats indicatifs, n'est plus compté.
 
 **Ce qu'on ne sait pas encore.**
 
@@ -1366,6 +1366,80 @@ Source de l'inventaire du point 2 : [Public Sénat, 12/10/2026](https://www.publ
 
 Documents du candidat : livret « Rétablir l'ordre dans les comptes publics » (S217), projet du site de campagne (S221), livrets « Travail gagnant » (S203) et Famille (S204), brochure « Le travail gagnant » (S90), page sur la politique familiale (S91). Les autres sources sont citées à leur ligne, aux points 1 à 6.
 
+### Annexe A · Fabien Roussel
+
+Fiche courte : [Fabien Roussel (PCF)](#fabien-roussel-pcf).
+
+#### 1. Programme analysé et documents lus
+
+Statut : candidat du PCF, désigné par 72 % des adhérents le 6 septembre 2026 ([LCP](https://lcp.fr/actualites/fabien-roussel-officiellement-candidat-du-pcf-a-l-election-presidentielle-de-2027-441389), S202). Il remplit le critère du dossier (vérifié le 10/12/2026). Dans la grille depuis le 19 décembre 2026 ; du 28 novembre au 19 décembre 2026, sur la liste à part, faute de programme 2027 (choix de l'auteur du 28/11/2026, levé le 19/12/2026).
+
+Documents lus le 19/12/2026, en entier, et relevés deux fois, la seconde sans voir la première (aucun écart de montant) : le [site de campagne](https://www.fabienroussel2027.fr/), par son plan : l'index [« Nos propositions »](https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions) (page modifiée le 30/11/2026, S559) et les 19 pages de propositions auxquelles il renvoie, 24 comptes rendus de la campagne (19/11 au 19/12/2026, dont S562, S563 et S566 à S569), les lettres aux retraités (S565), aux PME, aux maires et aux électeurs du RN, et les tracts « Services publics » (S561), « Pompiers » (S564) et « Plan Climat » ; le [Plan Jeunesse 2027-2032](https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf) (6 octobre 2026, 12 p., S344), écrit à la première personne du candidat ; le [Plan Climat « Empreinte 2050 »](https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf), résumé du document complet (24 p., 14 décembre 2026, S560), document du PCF, du Mouvement jeunes communistes de France et de la revue Progressistes, présenté par le candidat le 14/12/2026 et lié depuis le compte rendu de cette présentation (S569). Ses graphiques sont lus par leurs titres, leurs légendes et leurs valeurs écrites.
+
+Limites : la « version intégrale » du Plan Climat, à laquelle le résumé renvoie, n'a pas été trouvée sur le site ; les comptes rendus de la campagne, rédigés à la troisième personne, rapportent des propos oraux (méthode, § 4) ; les vidéos ne sont pas regardées ; agendas, formulaires et affiches sont laissés de côté.
+
+Jusqu'au 28 novembre 2026, la version analysée était le livre-programme de 2022 « La France des Jours heureux », lu en entier, avec des résultats indicatifs ; il n'est plus compté.
+
+#### 2. Ce que dit le programme
+
+**Philosophie.** Dans ses termes : « Je propose à la France de faire ce qu'elle réussit quand elle se donne un cap : planifier » (Plan Jeunesse, avant-propos). Reformulation neutre : hausse des salaires et des pensions, services publics étendus par l'emploi public, entreprises stratégiques et banques nationalisées, crédit public pour la transition, dépenses courantes financées par la fin des exonérations de cotisations et des niches fiscales.
+
+**Inventaire des mesures.**
+
+| Thème | Mesures | Montant ou paramètre annoncé | Documents |
+| --- | --- | --- | --- |
+| Salaires et retraites | SMIC à 2 200 € brut ; échelle mobile des salaires ; point d'indice des fonctionnaires relevé de 30 % ; abrogation de la réforme de 2023 et retraite à 60 ans à taux plein ; pensions indexées sur les prix, revalorisées « immédiatement » en commençant par les plus modestes | Aucun coût | site (S559) ; tract « Services publics » (S561) ; lettre aux retraités (S565) |
+| Emploi public et services publics | 500 000 emplois publics ; 90 000 enseignants en cinq ans ; 60 000 policiers, gendarmes et douaniers de proximité ; 100 000 emplois à l'hôpital ; 30 000 personnels de recherche ; 2 000 agents forestiers ; 21 000 sapeurs-pompiers ; soins prescrits remboursés à 100 % | 25 Md€ par an pour les 500 000 emplois ; 3,5 Md€ en 2032 pour les enseignants, à 38 700 € par poste ; « un milliard d'euros » pour les policiers (oral) | Plan Climat (S560) ; Plan Jeunesse (S344) ; site ; compte rendu du 12/11/2026 (S562) ; tract « Pompiers » (S564) |
+| École et jeunesse | 5 Md€ d'urgence pour les lycées en 2027 ; rénovation du bâti scolaire ; 300 000 places dans le supérieur ; 32 heures de cours ; un médecin scolaire pour 3 000 élèves du secondaire ; statut des AESH ; suppression de Parcoursup ; allocation d'autonomie étudiante | 5 Md€ une fois ; Fonds vert « à 10 Mds d'€ par an » pour les écoles (Plan Climat), après 5 Md€ par an de prêts à taux zéro (Plan Jeunesse) | Plan Jeunesse ; Plan Climat ; site ; compte rendu du 15/12/2026 (S568) |
+| Plan Climat, « circuit 3 » | Gratuité des transports publics et baisse des billets ; prime auto-social ; fonds national pour l'emploi et la formation ; fonds international pour le climat | 10, 5, 13 et 20 Md€ par an ; avec les emplois publics, 73 Md€ | Plan Climat, p. 20 et 21 |
+| Recettes | Fin de toutes les exonérations de cotisations sociales ; réduction d'un tiers des niches fiscales ; lutte contre la fraude ; cotisation des revenus financiers ; contribution des grandes fortunes | 64, 20 et 60 Md€ par an (la fraude « à terme ») ; les autres sans montant | Plan Climat, p. 20 et 21 ; lettre aux retraités ; tract « Services publics » |
+| Logement et énergie | Deux millions de logements en cinq ans ; Anah « progressivement portée à 30 Mds d'€ par an » ; aides contre le retrait-gonflement des argiles ; TVA de 20 % à 5,5 % sur le gaz et l'électricité ; carburant plafonné à 1,60 € ; 20 EPR2 et 12 petits réacteurs | 15 Md€ par an d'aides à la construction ; 30 Md€ par an pour l'Anah, dont 1 Md€ pour les argiles | site ; Plan Climat, p. 13 et 15 ; compte rendu du 07/12/2026 (S563) |
+| Nationalisations et crédit | BNP Paribas, Société Générale, AXA, EDF, Engie, TotalEnergies et Eiffage nationalisés ; pôle public bancaire ; fonds public pour l'industrie | Environ 189 Md€ payés en obligations d'État à 15 ans à 3 % ; 17,6 Md€ par an de profits ; 58,5 à 95,5 Md€ de crédit par an ; 13 Md€ de bonifications ; 500 Md€ sur cinq ans | Plan Climat, p. 18 à 21 ; site ; compte rendu du 14/12/2026 (S569) |
+| Défense et international | Gel des budgets militaires, dont 3,5 Md€ passent à l'école ; sortie de l'OTAN | 3,5 Md€ | site ; Plan Jeunesse, p. 11 |
+
+**Origine des chiffres.** Candidat et document du PCF qu'il présente : tous les montants. Le Plan Jeunesse donne son coût par enseignant (moyenne des coûts d'entrée du premier et du second degré, « charges comprises, hors CAS Pensions », d'après le PLF 2024) ; le Plan Climat donne la méthode du prix des nationalisations (cours de bourse décoté et fonds propres) et le taux de 3 % des obligations. Aucune évaluation par un tiers n'est citée.
+
+**Bilan : ce qu'il annonce.** Aucun total du programme. Pour le seul « circuit 3 », le Plan Climat écrit que ses recettes « engrangeront 144 Md€ de recettes nouvelles, ce qui dégagera donc un excédent d'environ 71 Md€ à allouer aux autres grandes priorités sociales et économiques du pays » (p. 20). Les nationalisations « s'autofinanceront » (p. 19). Le volet scolaire du Plan Jeunesse « coûte 8,5 Md€ par an une fois pleinement déployé » et est dit financé (p. 11). Cible de déficit : aucune.
+
+**Hypothèses macroéconomiques.** Non trouvé.
+
+**Trajectoire.** Non trouvé.
+
+#### 3. Analyse de l'auteur : faisabilité, risques, angles morts
+
+**Faisabilité.** La fin de toutes les exonérations de cotisations relève le coût du travail au niveau du SMIC, que le programme relève aussi de 15,95 % : l'effet sur l'emploi n'est pas compté (calcul statique, méthode, § 2). Les nationalisations supposent l'accord ou l'indemnisation des actionnaires étrangers et une loi ; leur prix dépend du cours au jour de l'opération.
+
+**Risques.** Les recettes non créditées (80 Md€ de niches et de fraude) dépassent l'excédent que le document annonce (71 Md€). Le schéma du Plan Climat montre 60 Md€ de dépenses courantes et 13 Md€ de bonifications, soit les 73 Md€ du « circuit 3 » : les bonifications sont lues comme le fonds national pour l'emploi et la formation, compté une fois. Le budget de la défense est à la fois « gelé » et diminué de 3,5 Md€ pour l'école ; les deux sont compatibles.
+
+**Angles morts.** Durée de cotisation de la retraite à 60 ans ; taux de la revalorisation des pensions ; statut et nombre des AESH ; montant de l'allocation d'autonomie ; part du coût du carburant à 1,60 € payée par l'État ; prêteur et coût du taux zéro du fonds de 500 Md€ ; calendrier des nationalisations ; classement des banques nationalisées, qui pourraient entrer dans les administrations publiques.
+
+[[annexe-a:roussel:4]]
+#### 5. Mesures que le candidat ne chiffre pas
+
+Notre chiffrage, à la valeur la plus favorable que permettent les sources (autre hypothèse entre parenthèses) :
+
+- Point d'indice des fonctionnaires relevé de 30 % : coût de 60 Md€ (72) ; repère commun du point d'indice, 2 Md€ par point (Institut Montaigne, 2024) et 2,4 Md€ par point (Bercy, 2026), appliqué à 30 points, calcul de l'auteur.
+- SMIC à 2 200 € brut : coût de 17,18 Md€ (23,79) ; même règle de proportion que pour Marine Tondelier, Raphaël Glucksmann et Jean-Luc Mélenchon (Institut Montaigne, 2024 : 19,2 Md€ pour +14,39 %), depuis le SMIC du 1er décembre 2026, sans les salaires publics, déjà relevés par le point d'indice ; l'autre hypothèse part du SMIC de juin 2026 cité par le candidat, salaires publics compris.
+- Échelle mobile des salaires : coût nul en euros constants (32,14 Md€ si l'on mesure l'écart à un point d'indice gelé jusqu'en 2032), même méthode que pour Jean-Luc Mélenchon ; sans effet budgétaire direct pour les salaires privés.
+- Soins prescrits remboursés à 100 % : coût de 18,8 Md€ (22,5) ; même repère que le « 100 % Sécu » de Jean-Luc Mélenchon (Haut Conseil pour l'avenir de l'assurance maladie, 2022).
+- Abrogation de la réforme des retraites de 2023 : coût de 8,2 Md€ (14,1) ; même repère que pour Marine Tondelier, Raphaël Glucksmann et Jean-Luc Mélenchon (Institut Montaigne, 2024). Le passage de 62 à 60 ans à taux plein : coût de 27 Md€, le retour sur les mesures d'âge de la réforme de 2010 chiffré par l'Institut Montaigne (2024, à horizon 2027, S236) ; pas d'autre hypothèse publiée pour cette composante.
+- Budget de l'Anah porté à 30 Md€ par an : coût de 25,99 Md€, l'écart avec son budget de distribution de 2026 (4,01 Md€, LCP et AFP, S573), calcul de l'auteur ; les aides contre le retrait-gonflement des argiles (1 Md€) sont comprises.
+- Part du Fonds vert pour la rénovation des écoles portée à 10 Md€ par an : coût de 9,69 Md€ (10), l'écart avec la part actuelle (932 M€ en trois ans de 2023 à 2025, ministère de la Transition écologique, S574), calcul de l'auteur.
+- TVA de 20 % à 5,5 % sur le gaz et l'électricité : coût de 6,8 Md€ (9,5) ; chiffrages de l'administration : ministre de l'Économie en 2024 (4,5 Md€ pour l'électricité, 2,3 pour le gaz, S572), séance de l'Assemblée nationale du 02/11/2026 (5 à 5,5 Md€ et 4 Md€, S571).
+- 300 000 places dans le supérieur public : coût de 3,74 Md€, à la dépense moyenne par étudiant à l'université (Insee, 2024), comme pour Jean-Luc Mélenchon.
+- Intérêts des obligations des nationalisations : coût de 3,78 Md€ en 2032 (5,67), calcul de l'auteur sur l'échéancier du candidat : 3 % de ce qui reste dû au début de 2032, le principal étant remboursé par quinzièmes (l'autre hypothèse, un remboursement à l'échéance).
+- 100 000 emplois à l'hôpital, 30 000 personnels de recherche, 2 000 agents forestiers, 21 000 sapeurs-pompiers : lus comme compris dans les 500 000 emplois publics, pour ne rien compter deux fois (9,13 Md€ de plus s'ils s'y ajoutent).
+
+Dépenses que le candidat chiffre, comptées en entier : gratuité des transports et baisse des billets (10 Md€ par an), prime auto-social (5), fonds national pour l'emploi et la formation (13), fonds international pour le climat (20), aides à la construction de logements (15). Versés une fois, comptés zéro en 2032 : les 5 Md€ d'urgence pour les lycées. Opérations financières, rien n'est compté : le rachat des sept entreprises, les prêts du pôle public bancaire, les nouveaux réacteurs ; le coût du taux zéro du fonds de 500 Md€ n'a pas été trouvé.
+
+Non chiffrées, paramètres manquants, comptées 0 : revalorisation « immédiate » des pensions, statut et embauche des AESH, 32 heures de cours, bac professionnel en quatre ans, un médecin scolaire pour 3 000 élèves, allocation d'autonomie étudiante, carburant à 1,60 € et taxes sur l'essence réduites, cotisation des revenus financiers, contribution des grandes fortunes, audiovisuel public, communes, ministères des Seniors et du Tourisme, pôle public de l'assurance, relocalisation hors des zones inondables, autoroutes publiques, véhicule électrique à moins de 10 000 €. Neutres : pensions indexées et abattement de 10 % maintenu (le droit de 2026), gel des budgets militaires. Sans effet budgétaire chiffrable, citées sans ligne : égalité salariale en un an, 60 % de la commande publique aux entreprises françaises, aides conditionnées, suppression de Parcoursup et de MonMaster, congé en cas de chaleur extrême, eau en régie publique, service public vétérinaire, production d'un million de véhicules électriques.
+
+[[annexe-a:roussel:6]]
+[[annexe-a:roussel:7]]
+#### 8. Sources de cette fiche
+
+Sources : [index des propositions](https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions) (S559) ; [Plan Climat « Empreinte 2050 »](https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf) (S560) ; [Plan Jeunesse 2027-2032](https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf) (S344) ; tracts « Services publics » (S561) et « Pompiers » (S564) ; lettre aux retraités (S565) ; comptes rendus de la campagne (S562, S563, S566 à S569) ; [LCP](https://lcp.fr/actualites/fabien-roussel-officiellement-candidat-du-pcf-a-l-election-presidentielle-de-2027-441389) (S202) ; repères : avis n° 3339 de l'Assemblée nationale (S570), annexe 4 du PLFSS 2026 (S373), séance de l'Assemblée nationale du 02/11/2026 (S571), Moneyvox (S572), LCP (S573), ministère de la Transition écologique (S574) ; repères communs cités ligne par ligne en sections 5 et 6.
+
 ### Annexe A · François Ruffin
 
 Fiche courte : [François Ruffin (Debout !)](#françois-ruffin-debout-).
@@ -1837,60 +1911,6 @@ Sans objet : aucun montant publié. Choix de calcul qui changeraient le résulta
 
 La source de cette fiche est citée dans le texte, à la section 1 (LCP).
 
-### Annexe A · Fabien Roussel
-
-Fiche courte : [Fabien Roussel (PCF)](#fabien-roussel-pcf).
-
-#### 1. Programme analysé et documents lus
-
-Statut : candidat du PCF, désigné par 72 % des adhérents le 6 septembre 2026 ([LCP](https://lcp.fr/actualites/fabien-roussel-officiellement-candidat-du-pcf-a-l-election-presidentielle-de-2027-441389)). Version analysée : aucun programme 2027 publié au 28/11/2026 ; son [site de campagne](https://www.fabienroussel2027.fr/) n'en publie pas, et la page « programme » du site du PCF est introuvable (vérifié au navigateur le 28/11/2026). Document de campagne lu : [Plan Jeunesse 2027-2032](https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf) (12 p., octobre 2026), lu le 28/11/2026. Annonce orale : [franceinfo, 12/11/2026](https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html), lu le 28/11/2026, une seule source de presse. Les cahiers thématiques du PCF (décembre 2025 à mai 2026) sont antérieurs à la candidature : contexte (méthode, § 4). Jusqu'au 28/11/2026, la version analysée était le livre-programme de 2022 « La France des Jours heureux », lu en entier, avec des résultats indicatifs ; il n'est plus compté (choix de l'auteur du 28/11/2026).
-
-#### 2. Ce que dit le programme
-
-**Mesures (Plan Jeunesse 2027-2032).** 5 Md€ d'urgence pour les lycées ; 5 Md€ par an pendant cinq ans de prêts à taux zéro pour la rénovation du bâti scolaire ; 90 000 enseignants en cinq ans, 3,5 Md€ en 2032 selon le document (38 700 € par poste) ; volet scolaire de 8,5 Md€ par an une fois déployé, financé par 3,5 Md€ pris au budget de la défense et 5 Md€ repris sur les aides publiques aux entreprises.
-
-**Annonces orales (franceinfo, 12/11/2026).** 500 000 postes de fonctionnaires ; point d'indice relevé de 10 % « tout de suite » et de 20 à 30 % en cinq ans ; 60 000 policiers, gendarmes et douaniers de proximité, un plan de sécurité évalué à un milliard d'euros ; 80 Md€ de recettes supplémentaires par an. Une seule source de presse : elles ne fondent aucune ligne (méthode, § 4).
-
-**Ce qu'il annonce.** Total, horizon, cible de déficit et hypothèse de croissance pour 2027 : non trouvé.
-
-#### 3. Analyse de l'auteur : faisabilité, risques, angles morts
-
-**Faisabilité.** Sans objet tant qu'aucun programme n'est publié.
-
-**Risques et angles morts.** Financement d'ensemble et objectif de déficit : non publiés.
-
-#### 4. Lignes vérifiées
-
-Aucun montant à confronter.
-
-#### 5. Mesures que le candidat ne chiffre pas
-
-Sans programme 2027, aucune mesure n'est chiffrée par l'auteur. Le Plan Jeunesse donne ses propres coûts, qui ne couvrent qu'un volet du programme.
-
-#### 6. Solde 2032 après vérification
-
-**Solde après vérification en 2032 : non calculé ; le candidat figure sur la liste à part, faute de programme 2027.**
-
-Choix de calcul qui changeraient le résultat : sans objet (liste à part).
-
-#### 7. Transparence : les 7 critères
-
-0 critère sur 7, sur ce qui est publié pour 2027.
-
-| Critère | Oui ou non | Justification |
-| --- | --- | --- |
-| Plan chiffré publié en ligne | Non | Aucun programme 2027 publié au 28/11/2026 (site de campagne vérifié ; page « programme » du site du PCF introuvable) ; un document de campagne partiel seulement (Plan Jeunesse 2027-2032). Règle appliquée (méthode, § 1, précision du 28/11/2026) : oui si le document porte plus de la moitié des montants retenus et s'il est publié en ligne par le candidat ou son parti, ou sur un site vers lequel l'un des deux renvoie |
-| Total en euros | Non | Aucun total d'ensemble pour 2027 (le Plan Jeunesse chiffre son seul volet scolaire, 8,5 Md€ par an) |
-| Total détaillé à plus de moitié | Non | Pas de total |
-| Horizon précisé | Non | Aucun programme 2027 |
-| Hypothèse de croissance publiée | Non | Aucune pour 2027 |
-| Sources ou méthode indiquées | Non | Aucune pour 2027 |
-| Cible chiffrée de solde ou de déficit | Non | Aucune |
-
-#### 8. Sources de cette fiche
-
-Les sources de cette fiche sont citées dans le texte, à la section 1 (LCP, site de campagne, Plan Jeunesse 2027-2032, franceinfo).
-
 ## Annexe B. Méthode
 
 Méthode gelée le 15/11/2026, la même pour tous les candidats. Les choix faits en connaissant leur effet sont datés dans « Annexe C. Limites et choix faits en connaissant leur effet ».
@@ -2110,7 +2130,7 @@ Exonération d'impôt sur le revenu des moins de 30 ans (Le Pen) : les cas-types
 - **Polony.** « J'augmenterai de 250 € le salaire net mensuel des Français jusqu'à 4 500 € brut » (S508) : calcul de l'auteur, 250 € nets de plus par mois pour chaque salarié dont le salaire brut mensuel ne dépasse pas 4 500 €, à brut inchangé (choix de l'auteur du 17/12/2026 ; jusque-là, la mesure n'était pas chiffrée). La hausse de la CSG « à assiette élargie » qui la finance n'a ni taux ni assiette publiés : elle n'est pas chiffrée pour les foyers.
 - **Attal.** « Jusqu'à 270 € d'augmentation nette par mois pour tous les salariés, en supprimant la CSG sur les revenus d'activité » (droit au brut, S355) : calcul de l'auteur, CSG de 9,2 % sur 98,25 % du salaire brut supprimée jusqu'à 3 000 € bruts par mois ; autre lecture de son texte, seulement pour les salaires inférieurs à 3 000 € bruts ; à 2 200 € nets, le calcul donne 251 € par mois avant impôt, contre 270 € annoncés ; financement annoncé : « aucune hausse d'impôts », sans détail.
 - **Villepin.** Bascule des cotisations vers la CSG « sur une période de dix ans » (proposition 106) : effet à terme, au-delà de 2032.
-- **Roussel.** Aucun programme 2027 publié au 28/11/2026 : non chiffré (le livre-programme de 2022 n'est plus compté).
+- **Roussel.** Programme entré dans la grille le 19/12/2026 : effets sur les ménages pas encore calculés à cette date (SMIC à 2 200 € brut, pensions, TVA sur l'énergie).
 
 ### Épargne et patrimoine
 
@@ -2195,7 +2215,7 @@ Avant le 10 décembre 2026 (liste du 15/11/2026) :
 - Ajoutés par l'auteur, parce qu'ils étaient cités dans les sondages ou pressentis : Villepin, Polony, Cazeneuve, tous déclarés depuis ; Ruffin jusqu'à son retrait du 21 novembre 2026.
 - Teddy Riner (4 % dans une seule enquête) n'a publié aucune mesure : liste à part (signe du solde non établi).
 
-Fabien Roussel a aussi une fiche : sans programme 2027 publié, il est sur la liste à part depuis le 28/11/2026.
+Fabien Roussel remplit le critère du dossier (vérifié le 10/12/2026) ; sur la liste à part du 28/11 au 19/12/2026, faute de programme 2027, il est dans la grille depuis le 19/12/2026.
 
 ### Situation budgétaire de départ
 
@@ -2274,7 +2294,7 @@ Chaque site de campagne ou de parti a été consulté directement les 14 et 15/1
 | Dupont-Aignan | [Programme et plan de financement économique](https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf) du 16/11/2026 (20 p.), lu en entier le 10/12/2026 ; [projet en ligne](https://www.debout-la-france.fr/projet/economie-travail/), 32 pages modifiées du 05/02/2024 au 04/12/2026 | 100 Md€ d'économies et 40 Md€ de recettes nouvelles pour 90 Md€ de baisses d'impôts et de dépenses nouvelles, plus 50 Md€ attendus de la reprise ; déficit de 2,0 % du PIB en 2032 |
 | Cazeneuve | [« Tenir la promesse de la France », lettre aux Françaises et aux Français](https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf) du 15/07/2026 (86 p.), lue en entier, et [synthèse des mesures](https://assets.nationbuilder.com/laconvention/pages/2513/attachments/original/1784135398/Synthese_mesuresVfinale.pdf), le 15/11/2026 | Mesures sans chiffrage global ni trajectoire de déficit ; aucun montant budgétaire |
 | Ruffin | [Plan de redressement](https://nouspresident.fr/plan-de-redressement/) du 21 octobre 2026 (PDF de 60 pages, lu en entier) et [programme du site de campagne](https://nouspresident.fr/notre-programme/), consultés le 15/11/2026 | 48 à 62 Md€ d'économies et de recettes en 2027, une source par ligne en annexe ; cible de déficit : aucune |
-| Roussel | Aucun programme 2027 publié ([site de campagne](https://www.fabienroussel2027.fr/), vérifié le 28/11/2026) ; [Plan Jeunesse 2027-2032](https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf) (octobre 2026), lu le 28/11/2026 ; livre-programme de 2022, lu en entier le 15/11/2026, plus compté depuis le 28/11/2026 | Liste à part en attendant un programme 2027 |
+| Roussel | [Propositions du site de campagne](https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions) (index du 30/11/2026), [Plan Jeunesse 2027-2032](https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf) (06/10/2026), lettres, tracts et comptes rendus de la campagne, et [Plan Climat « Empreinte 2050 »](https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf) (résumé du 14/12/2026, document du PCF présenté par le candidat), lus en entier le 19/12/2026 ; livre-programme de 2022, lu en entier le 15/11/2026, plus compté depuis le 28/11/2026 | Aucun coût d'ensemble ni cible de déficit ; « circuit 3 » du Plan Climat : 73 Md€ de dépenses courantes et 144 Md€ de recettes nouvelles par an, « un excédent d'environ 71 Md€ » ; nationalisations d'environ 189 Md€ payées en obligations d'État |
 | Polony | [« 15 mesures pour changer la France »](https://www.npolony.fr/projet/mesures/programme-mesures.pdf) du 11/12/2026 (20 p.), lu en entier le 12/12/2026 ; livres « Outre-mer » et « Handicap », autres propositions du site et discours du 12/12/2026, lus le 14/12/2026 ; avant eux, déclaration de candidature, connue par [LCP](https://lcp.fr/actualites/oui-je-suis-candidate-a-l-election-presidentielle-annonce-natacha-polony-443808) (14/10/2026) | 30 Md€ d'économies sur les niches fiscales et 5 Md€ de recettes sur les très hauts patrimoines et les héritages ; déficit sous 3 % du PIB d'ici 2032 ; deux dépenses chiffrées (495 M€ par an pour l'outre-mer, au moins 2 Md€ pour le fret ferroviaire) ; programme « intégralement chiffré » annoncé pour janvier 2027 |
 | Riner | Aucun document | Aucun programme chiffré publié au 15/11/2026 |
 | Knafo (non candidate) | budget2027.fr ; livre « Le Casse du siècle », non lu directement (chiffres connus par une tribune d'Économie Matin, S103) | 140 Md€ d'économies en 24 mesures ; 103,5 Md€ de baisses d'impôts chiffrées dans le livre |
@@ -2866,6 +2886,22 @@ Les pages ont été consultées entre le 13 et le 15 novembre 2026, du 23 au 24 
 | S556 | [Dossier de presse « Protéger nos enfants »](https://www.avecretailleau.fr/api/media/file/BR%20Dossier%20presse%20Proteger%20nos%20enfants.pdf) | Bruno Retailleau ; lu le 19/12/2026 | 2026-12-15 |
 | S557 | [À Lyon, le souffle de l'espoir : compte rendu du meeting du 13 décembre 2026](https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/) | Nouvelle Énergie (David Lisnard) ; lu le 19/12/2026 | 2026-12-18 |
 | S558 | [Concentrer le primaire et le collège sur les savoirs (mesure 15)](https://www.avecretailleau.fr/projet/mesure/concentrer-le-primaire-et-le-college-sur-les-savoirs) | Bruno Retailleau ; lu le 19/12/2026 | 2026-12-15 |
+| S559 | [« Nos propositions » : index des propositions du candidat (page modifiée le 30 novembre 2026)](https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions) | Fabien Roussel, site de campagne ; lu le 19/12/2026 | 2026-11-30 |
+| S560 | [Plan Climat « Empreinte 2050 », résumé du document complet (24 p., 14 décembre 2026), présenté par le candidat le 14/12/2026 et lié depuis son site](https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf) | PCF, Mouvement jeunes communistes de France et revue Progressistes ; lu le 19/12/2026 | 2026-12-14 |
+| S561 | [Tract « Services publics » (2 p., 17 septembre 2026), publié sur le site de campagne](https://www.fabienroussel2027.fr/document/5zX77RBy3IXgDnzyrUW9Dy/tract-service-public.pdf) | PCF, campagne de Fabien Roussel ; lu le 19/12/2026 | 2026-09-17 |
+| S562 | [Compte rendu de la campagne : propositions pour les services publics au grand oral de franceinfo (12 novembre 2026)](https://www.fabienroussel2027.fr/posts/5tHR4qvXwIusYzXgz6LCJs/fabien-roussel-a-presente-ses-propositions-pour-les-services-publics-au-grand-oral) | Fabien Roussel, site de campagne ; lu le 19/12/2026 | 2026-11-12 |
+| S563 | [Compte rendu de la campagne : matinale de BFMTV et RMC (7 décembre 2026)](https://www.fabienroussel2027.fr/posts/4JnQjJgJZkg0O1LGocTFKi/invite-dans-la-matinale-de-bfmtv-et-rmc-fabien-roussel-a-defendu-les-salaires-et) | Fabien Roussel, site de campagne ; lu le 19/12/2026 | 2026-12-07 |
+| S564 | [Tract « Pompiers » (2 p.), publié sur le site de campagne](https://www.fabienroussel2027.fr/document/1fdarS3g7t7h36N4uaN7X8/tract-pompier.pdf) | PCF, campagne de Fabien Roussel ; lu le 19/12/2026 | 2026-09 |
+| S565 | [Lettre du candidat aux retraités (2 p.)](https://www.fabienroussel2027.fr/document/3tqZPUco6OtULaE6SkOfFl/2026-lettre-retraite.pdf) | Fabien Roussel, site de campagne ; lu le 19/12/2026 | 2026-11 |
+| S566 | [Compte rendu de la campagne : grand oral de la FNAIM (8 décembre 2026)](https://www.fabienroussel2027.fr/posts/7dySoYRRdmbof82HLam3LJ/au-grand-oral-de-la-fnaim-fabien-roussel-s-est-engage-a-construire-deux-millions) | Fabien Roussel, site de campagne ; lu le 19/12/2026 | 2026-12-08 |
+| S567 | [Compte rendu de la campagne : grand oral de la Fédération française du bâtiment (19 novembre 2026)](https://www.fabienroussel2027.fr/posts/6p4sKyxiYwKMuaV1J52U8l/nos-propositions-pour-le-logement-au-grand-oral-de-la-federation-francaise-du-ba) | Fabien Roussel, site de campagne ; lu le 19/12/2026 | 2026-11-19 |
+| S568 | [Compte rendu de la campagne : réunion publique d'Échirolles (15 décembre 2026)](https://www.fabienroussel2027.fr/posts/5ZizB0ZFNmO6DJKtM9X0kg/a-echirolles-fabien-roussel-a-repondu-pendant-pres-de-deux-heures-aux-questions-) | Fabien Roussel, site de campagne ; lu le 19/12/2026 | 2026-12-15 |
+| S569 | [Compte rendu de la campagne : présentation du Plan Climat au siège du PCF (14 décembre 2026)](https://www.fabienroussel2027.fr/posts/6AwVIiXVdx385n9Dzcybjp/au-siege-du-pcf-fabien-roussel-a-presente-ses-propositions-pour-l-energie-et-le-) | Fabien Roussel, site de campagne ; lu le 19/12/2026 | 2026-12-14 |
+| S570 | [Avis n° 3339 sur le projet de loi de financement de la sécurité sociale pour 2027 (14 octobre 2026) : allègements généraux de 65 Md€ en 2025, 57,4 Md€ en 2026, 52 Md€ en 2027](https://www.assemblee-nationale.fr/dyn/17/rapports/cion_fin/l17b3339_rapport-avis.pdf) | Assemblée nationale, commission des finances (N. Tryzna) ; lu le 19/12/2026 | 2026-10-14 |
+| S571 | [Compte rendu de la première séance du lundi 2 novembre 2026 (PLF 2027) : TVA à 5,5 % sur l'électricité, 5 à 5,5 Md€ (auteur d'un amendement) ; carburants et fioul, 9 Md€, gaz, 4 Md€ (rapporteur général)](https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-lundi-02-novembre-2026) | Assemblée nationale ; lu le 19/12/2026 | 2026-11-02 |
+| S572 | [Électricité, gaz, carburant : baisser la TVA à 5,5 % comme le promet le RN, combien ça coûte ? (2024 ; ministre de l'Économie : 4,5 Md€ pour l'électricité, 2,3 pour le gaz, 10 pour l'essence)](https://www.moneyvox.fr/votre-argent/actualites/98274/electricite-gaz-carburant-baisser-la-tva-a-5,5-comme-le-promet-le-rn-combien-ca-coute) | Moneyvox ; lu le 19/12/2026 | 2024-06 |
+| S573 | [MaPrimeRénov' : l'Agence nationale de l'habitat acte le coup de rabot de 351 millions d'euros (budget de distribution ramené de 4,38 à 4,01 Md€)](https://lcp.fr/actualites/maprimerenov-l-agence-nationale-de-l-habitat-acte-le-coup-de-rabot-de-351-millions-d) | LCP, avec l'AFP ; lu le 19/12/2026 | 2026-10-15 |
+| S574 | [Dossier de presse « Le fonds vert, 3 ans d'action au bénéfice des habitants et des territoires » (juin 2026) : 3 576 projets de rénovation de bâtiments scolaires financés pour 932 M€ en trois ans](https://www.ecologie.gouv.fr/sites/default/files/documents/2026.06.19_MB_FG_DP_Fonds%20vert_Web.pdf) | Ministère de la Transition écologique ; lu le 19/12/2026 | 2026-06-19 |
 
 ### Documents cités sans identifiant
 

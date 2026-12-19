@@ -3943,6 +3943,408 @@
     }
    ]
   },
+  "roussel": {
+   "solde_2032": -215.48,
+   "solde_2032_points": -7.14,
+   "solde_avec_fragiles": -215.48,
+   "solde_avec_fragiles_points": -7.14,
+   "ca_tient": "D",
+   "ca_tient_avec_fragiles": "D",
+   "lignes": {
+    "FR-SMIC": {
+     "retenu": -17.18,
+     "favorable": -17.18,
+     "defavorable": -23.79,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-INDICE": {
+     "retenu": -60.0,
+     "favorable": -60.0,
+     "defavorable": -72.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-ECHELLE": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": -32.14,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-EMPLOIS": {
+     "retenu": -29.85,
+     "favorable": -29.85,
+     "defavorable": -29.85,
+     "ecart_min": 4.85,
+     "ecart_max": 4.85
+    },
+    "FR-ENS": {
+     "retenu": -5.373,
+     "favorable": -5.373,
+     "defavorable": -5.373,
+     "ecart_min": 1.873,
+     "ecart_max": 1.873
+    },
+    "FR-DEFENSE": {
+     "retenu": 3.5,
+     "favorable": 3.5,
+     "defavorable": 3.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-POLICE": {
+     "retenu": -3.582,
+     "favorable": -3.582,
+     "defavorable": -3.582,
+     "ecart_min": 2.582,
+     "ecart_max": 2.582
+    },
+    "FR-HOPITAL": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-RECHERCHE": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-FORET": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-POMPIERS": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-TRANSPORTS": {
+     "retenu": -10.0,
+     "favorable": -10.0,
+     "defavorable": -10.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-PRIME": {
+     "retenu": -5.0,
+     "favorable": -5.0,
+     "defavorable": -5.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-FONDS-EMPLOI": {
+     "retenu": -13.0,
+     "favorable": -13.0,
+     "defavorable": -13.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-FONDS-CLIMAT": {
+     "retenu": -20.0,
+     "favorable": -20.0,
+     "defavorable": -20.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-EXO": {
+     "retenu": 64.0,
+     "favorable": 64.0,
+     "defavorable": 57.4,
+     "ecart_min": 0.0,
+     "ecart_max": 6.6
+    },
+    "FR-NICHES": {
+     "retenu": 0.0,
+     "favorable": 20.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-FRAUDE": {
+     "retenu": 0.0,
+     "favorable": 60.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-CAPITAL": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-SOINS": {
+     "retenu": -18.8,
+     "favorable": -18.8,
+     "defavorable": -22.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-ABROG": {
+     "retenu": -8.2,
+     "favorable": -8.2,
+     "defavorable": -14.1,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-60ANS": {
+     "retenu": -27.0,
+     "favorable": -27.0,
+     "defavorable": -27.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-PENSIONS": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-REVAL": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-UNIV": {
+     "retenu": -3.738,
+     "favorable": -3.738,
+     "defavorable": -3.738,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-LYCEES": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-ECOLES": {
+     "retenu": -9.689,
+     "favorable": -9.689,
+     "defavorable": -10.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-AESH": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-ECOLE-AUTRES": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-AUTONOMIE": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-LOGEMENT": {
+     "retenu": -15.0,
+     "favorable": -15.0,
+     "defavorable": -15.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-ANAH": {
+     "retenu": -25.99,
+     "favorable": -25.99,
+     "defavorable": -25.99,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-ARGILES": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-TVA": {
+     "retenu": -6.8,
+     "favorable": -6.8,
+     "defavorable": -9.5,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-CARBURANT": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-NATIONAL": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-INTERETS": {
+     "retenu": -3.78,
+     "favorable": -3.78,
+     "defavorable": -5.67,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-PROFITS": {
+     "retenu": 0.0,
+     "favorable": 17.6,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-BONIF": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-POLE": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-FONDS500": {
+     "retenu": null,
+     "favorable": null,
+     "defavorable": null,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-EPR": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-DEFENSE-GEL": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "FR-AUTRES": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    }
+   },
+   "il_dit_vrai": {
+    "lignes_confrontees": 4,
+    "lettre": "A",
+    "montant_confronte": 93.5,
+    "ecarts_min": 9.305,
+    "ecarts_milieu": 12.605,
+    "ecarts_max": 15.905,
+    "taux": 0.09952,
+    "taux_milieu": 0.13481,
+    "taux_max": 0.17011,
+    "lettre_milieu": "B",
+    "lettre_max": "B"
+   },
+   "solde_annonce": {
+    "solde_md": 72.6,
+    "annonces_chiffrees": 14,
+    "ecart_md": 288.08,
+    "postes": {
+     "économies et recettes non détaillées ou non créditées": 97.6,
+     "mesures juridiquement fragiles": 0.0,
+     "chiffres corrigés par un repère": 9.31,
+     "mesures que le candidat ne chiffre pas": 181.18,
+     "autres lectures de l'auteur": 0.0
+    }
+   },
+   "solde_strict": -218.98,
+   "variantes": [
+    {
+     "variante": "floues créditées au montant du candidat",
+     "solde": -117.88,
+     "lettre": "D",
+     "solde_avec_fragiles": -117.88,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "totaux non détaillés crédités",
+     "solde": -215.48,
+     "lettre": "D",
+     "solde_avec_fragiles": -215.48,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
+     "solde": -218.98,
+     "lettre": "D",
+     "solde_avec_fragiles": -218.98,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "floues et totaux non détaillés crédités",
+     "solde": -117.88,
+     "lettre": "D",
+     "solde_avec_fragiles": -117.88,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "écarts confrontés au milieu",
+     "solde": -218.78,
+     "lettre": "D",
+     "solde_avec_fragiles": -218.78,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "écarts confrontés au maximum",
+     "solde": -222.08,
+     "lettre": "D",
+     "solde_avec_fragiles": -222.08,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "chiffrages de l'auteur à l'autre bout",
+     "solde": -278.03,
+     "lettre": "D",
+     "solde_avec_fragiles": -278.03,
+     "lettre_avec_fragiles": "D"
+    },
+    {
+     "variante": "Emplois nommés hors des 500 000 (hôpital, recherche, forêt, pompiers : 153 000 postes) comptés en plus (9,13 Md€)",
+     "solde": -224.62,
+     "lettre": "D",
+     "solde_avec_fragiles": -224.62,
+     "lettre_avec_fragiles": "D"
+    }
+   ]
+  },
   "dupont-aignan": {
    "solde_2032": -96.1,
    "solde_2032_points": -3.18,

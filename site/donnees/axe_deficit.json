@@ -445,6 +445,27 @@
     }
    ]
   },
+  "roussel": {
+   "niveau": "creuse",
+   "mot": "Creuse le déficit",
+   "montant_md": 215.5,
+   "montant_texte": "215,5 Md€",
+   "part_du_chemin_pct": null,
+   "part_du_chemin_texte": null,
+   "libelle": "Creuse le déficit de 215,5 Md€",
+   "libelle_court": "creuse de 215,5 Md€",
+   "libelle_en_phrase": "creuse le déficit de 215,5 Md€",
+   "solde_md": -215.48,
+   "lettre_de_calcul": "D",
+   "reserves": [],
+   "avec_fragiles": {
+    "niveau": "creuse",
+    "libelle": "Creuse le déficit de 215,5 Md€",
+    "libelle_en_phrase": "creuse le déficit de 215,5 Md€",
+    "solde_md": -215.48
+   },
+   "choix": []
+  },
   "dupont-aignan": {
    "niveau": "creuse",
    "mot": "Creuse le déficit",

@@ -133,7 +133,14 @@ cazeneuve,2,Fiscalité du capital,Contribution des très grandes fortunes,,aucun
 cazeneuve,3,Retraites,Rétablissement de la pénibilité ; durée de cotisation comme levier principal,,aucun,S71 ; S92,,,,
 cazeneuve,4,Jeunesse,Aide supplémentaire d'au moins 2 000 € pour chaque étudiant boursier durant ses deux premières années,,aucun,S92,,,,
 cazeneuve,5,Jeunesse,Avance jeunesse de 3 000 € sous conditions de ressources (18-24 ans sans diplôme ni emploi),,aucun,S92,,,,
-roussel,1,Retraites,Retraite à 60 ans avec 40 annuités,,aucun,S353,,,,
+roussel,1,Travail et salaires,SMIC à 2 200 € brut par mois ; échelle mobile des salaires,,aucun,S559,,,,
+roussel,2,Dépenses de l'État,Point d'indice des fonctionnaires augmenté de 30 % ; 500 000 emplois publics,25,candidat,S561 ; S560,,Md€,,unite
+roussel,3,Retraites,Abrogation de la réforme de 2023 et retraite à 60 ans à taux plein,,aucun,S559,,,,
+roussel,4,Protection sociale,Soins prescrits remboursés à 100 % par la Sécurité sociale,,aucun,S559,,,,
+roussel,5,Éducation,"90 000 enseignants en cinq ans, financés par 3,5 Md€ pris au budget de la défense",3.5,candidat,S344,,Md€,,unite
+roussel,6,Fiscalité des entreprises,Fin de toutes les exonérations de cotisations sociales,-64,candidat,S560,,Md€,,unite
+roussel,7,Transition écologique et énergie,"Nationalisation de sept grandes entreprises payée en obligations d'État ; pôle public bancaire ; TVA à 5,5 % sur le gaz et l'électricité",,aucun,S560 ; S563,,,,
+roussel,8,Logement et immobilier,Budget de l'Anah porté à 30 Md€ par an ; 15 Md€ par an d'aides à la construction,15,candidat,S560 ; S559,,Md€,,unite
 dupont-aignan,1,Union européenne,Sortie de l'Union européenne : fin de la contribution nette,-15,candidat,S466,2032,Md€,"10 ou 10,7 Md€ sur d'autres pages",unite
 dupont-aignan,2,Dépenses de l'État,Agences de l'État supprimées progressivement,-20,candidat,S466,3 ans,Md€,,horizon ; unite
 dupont-aignan,3,Protection sociale,Lutte contre les fraudes à la sécurité sociale,-20,candidat,S466,,Md€,,unite

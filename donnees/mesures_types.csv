@@ -152,3 +152,7 @@ accise_electricite_part_etat,Suppression de la part de l'État dans l'accise sur
 cese_ceser_suppression,Suppression du CESE et des CESER,institutions,économie,
 eps_horaires,Quatre heures d'EPS par semaine,"éducation, recherche et jeunesse",dépense,heures hebdomadaires
 concordat_abrogation,Abrogation du régime des cultes d'Alsace-Moselle,"État, agences et collectivités",économie,
+exonerations_cotisations_suppression,Suppression de toutes les exonérations de cotisations sociales,cotisations et CSG,recette,part des exonérations supprimée
+anah_hausse,Budget de l'Anah relevé,logement et énergie,dépense,budget visé
+fonds_vert_ecoles,Part du Fonds vert pour la rénovation des écoles relevée,"éducation, recherche et jeunesse",dépense,montant annuel visé
+nationalisations_interets,Intérêts des obligations émises pour payer des nationalisations,investissement et industrie,dépense,"montant, taux et échéancier des obligations"

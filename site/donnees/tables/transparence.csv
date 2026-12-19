@@ -83,13 +83,13 @@ cazeneuve,4,Horizon précisé,non,"« Plan sur dix ans » pour l'industrie et le
 cazeneuve,5,Hypothèse de croissance publiée,non,Aucune,,
 cazeneuve,6,Sources ou méthode indiquées,non,"« Plus de cent cinquante experts », sans méthode ni chiffrage publiés",,
 cazeneuve,7,Cible chiffrée de solde ou de déficit,non,"« Vérité budgétaire et maîtrise de la dette », sans cible",,
-roussel,1,Plan chiffré publié en ligne,non,"Aucun programme 2027 publié au 28/11/2026 (site de campagne vérifié ; page « programme » du site du PCF introuvable) ; un document de campagne partiel seulement (Plan Jeunesse 2027-2032). Règle appliquée (méthode, § 1, précision du 28/11/2026) : oui si le document porte plus de la moitié des montants retenus et s'il est publié en ligne par le candidat ou son parti, ou sur un site vers lequel l'un des deux renvoie",,
-roussel,2,Total en euros,non,"Aucun total d'ensemble pour 2027 (le Plan Jeunesse chiffre son seul volet scolaire, 8,5 Md€ par an)",,
-roussel,3,Total détaillé à plus de moitié,non,Pas de total,,
-roussel,4,Horizon précisé,non,Aucun programme 2027,,
-roussel,5,Hypothèse de croissance publiée,non,Aucune pour 2027,,
-roussel,6,Sources ou méthode indiquées,non,Aucune pour 2027,,
-roussel,7,Cible chiffrée de solde ou de déficit,non,Aucune,,
+roussel,1,Plan chiffré publié en ligne,non,"Aucun document unique ne chiffre le programme. Le Plan Climat (résumé du 14/12/2026, document du PCF lié depuis le site) porte les montants du « circuit 3 » (73 Md€ de dépenses, 144 Md€ de recettes) et des nationalisations, mais pas le SMIC, le point d'indice, les retraites, la santé ni l'école, soit moins de la moitié des montants retenus ici.",S560,2026-12-19
+roussel,2,Total en euros,non,"Aucun total du programme ; le Plan Climat totalise seulement son « circuit 3 » (73 Md€ de dépenses courantes, 144 Md€ de recettes, « un excédent d'environ 71 Md€ ») et le volet scolaire du Plan Jeunesse (8,5 Md€ par an).",S560,2026-12-19
+roussel,3,Total détaillé à plus de moitié,non,Pas de total d'ensemble.,S560,2026-12-19
+roussel,4,Horizon précisé,oui,Plan Jeunesse 2027-2032 : coût des enseignants année par année jusqu'en 2032 (p. 11) ; Plan Climat : montants annuels « à plein régime » et échéancier des obligations de 2027 à 2041 (p. 19 et 21).,S344,2026-12-19
+roussel,5,Hypothèse de croissance publiée,non,Aucune.,S560,2026-12-19
+roussel,6,Sources ou méthode indiquées,non,"Méthode donnée pour quelques lignes seulement : coût par enseignant d'après le PLF 2024 (Plan Jeunesse, p. 11), prix des nationalisations à partir du cours de bourse décoté et des fonds propres, taux de 3 % (Plan Climat, p. 18 et 19) ; aucune pour les autres montants.",S560,2026-12-19
+roussel,7,Cible chiffrée de solde ou de déficit,non,Aucune.,S560,2026-12-19
 riner,1,Plan chiffré publié en ligne,non,Aucun programme chiffré publié au 28/11/2026,,
 riner,2,Total en euros,non,Aucun,,
 riner,3,Total détaillé à plus de moitié,non,Pas de total,,
