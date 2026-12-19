@@ -4953,10 +4953,10 @@
   },
   "retailleau": {
    "liste_a_part": false,
-   "solde_2032": 41.34,
-   "solde_2032_points": 1.37,
-   "solde_avec_fragiles": 44.94,
-   "solde_avec_fragiles_points": 1.49,
+   "solde_2032": 39.55,
+   "solde_2032_points": 1.31,
+   "solde_avec_fragiles": 43.15,
+   "solde_avec_fragiles_points": 1.43,
    "ca_tient": "B",
    "ca_tient_avec_fragiles": "B",
    "composantes": [
@@ -5747,6 +5747,23 @@
      "annonce_2032": 0.0,
      "mesure_type": "enseignants_revalorisation",
      "repere": "r.enseignants_revalorisation.3"
+    },
+    {
+     "id": "R-ase",
+     "mesure_id": "retailleau.r-ase",
+     "libelle": "Aide sociale à l'enfance : 30 000 postes vacants pourvus (hausse de 20 % des salaires non chiffrée)",
+     "nature": "coût",
+     "montant_candidat": null,
+     "categorie": "calcul de l'auteur",
+     "traitement": "Le candidat écrit que l'aide sociale à l'enfance « reste aux départements, dans un cadre national plus clair, fixé par la loi », avec « 30 000 postes vacants pourvus, salaires relevés de 20 % » et des pénalités pour les départements qui ne le respectent pas (dossier de presse « Protéger nos enfants », 15/12/2026, p. 7, S556). C'est une obligation fixée par la loi : son coût compte dans le solde des administrations publiques, départements compris (méthode, § 2). Le candidat ne la chiffre pas. Nous comptons les 30 000 postes, nombre donné par le candidat : 30 000 x 59 700 € = 1,79 Md€, même coût par poste que pour les autres candidats ; une partie de ces emplois relève d'associations financées par les départements, le coût commun s'y applique par convention. La hausse de 20 % des salaires n'est pas comptée : la masse salariale des personnels de l'aide sociale à l'enfance n'a pas été trouvée dans une source officielle ; ce n'est pas un coût nul. Pas d'autre hypothèse.",
+     "retenu": -1.791,
+     "favorable": -1.791,
+     "defavorable": -1.791,
+     "milieu": -1.791,
+     "fragile": false,
+     "annonce_2032": 0.0,
+     "mesure_type": "postes_publics",
+     "repere": "r.postes_publics"
     }
    ],
    "il_dit_vrai": {
@@ -5852,108 +5869,108 @@
    "variantes": [
     {
      "variante": "floues créditées au montant du candidat",
-     "solde": 98.14,
+     "solde": 96.35,
      "lettre": "A",
-     "solde_avec_fragiles": 101.74,
+     "solde_avec_fragiles": 99.95,
      "lettre_avec_fragiles": "A",
      "change_la_lettre": true,
      "change_la_lettre_avec_fragiles": true
     },
     {
      "variante": "totaux non détaillés crédités",
-     "solde": 41.34,
+     "solde": 39.55,
      "lettre": "B",
-     "solde_avec_fragiles": 44.94,
+     "solde_avec_fragiles": 43.15,
      "lettre_avec_fragiles": "B",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
-     "solde": -25.96,
+     "solde": -27.75,
      "lettre": "D",
-     "solde_avec_fragiles": -22.36,
+     "solde_avec_fragiles": -24.15,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": true,
      "change_la_lettre_avec_fragiles": true
     },
     {
      "variante": "floues et totaux non détaillés crédités",
-     "solde": 98.14,
+     "solde": 96.35,
      "lettre": "A",
-     "solde_avec_fragiles": 101.74,
+     "solde_avec_fragiles": 99.95,
      "lettre_avec_fragiles": "A",
      "change_la_lettre": true,
      "change_la_lettre_avec_fragiles": true
     },
     {
      "variante": "écarts confrontés au milieu",
-     "solde": 34.97,
+     "solde": 33.18,
      "lettre": "C",
-     "solde_avec_fragiles": 38.02,
-     "lettre_avec_fragiles": "B",
+     "solde_avec_fragiles": 36.23,
+     "lettre_avec_fragiles": "C",
      "change_la_lettre": true,
-     "change_la_lettre_avec_fragiles": false
+     "change_la_lettre_avec_fragiles": true
     },
     {
      "variante": "écarts confrontés au maximum",
-     "solde": 28.61,
+     "solde": 26.81,
      "lettre": "C",
-     "solde_avec_fragiles": 31.11,
+     "solde_avec_fragiles": 29.31,
      "lettre_avec_fragiles": "C",
      "change_la_lettre": true,
      "change_la_lettre_avec_fragiles": true
     },
     {
      "variante": "chiffrages de l'auteur à l'autre bout",
-     "solde": 37.85,
-     "lettre": "B",
-     "solde_avec_fragiles": 41.45,
+     "solde": 36.06,
+     "lettre": "C",
+     "solde_avec_fragiles": 39.66,
      "lettre_avec_fragiles": "B",
-     "change_la_lettre": false,
+     "change_la_lettre": true,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "Âge de départ à 12 (livret)",
-     "solde": 44.34,
+     "solde": 42.55,
      "lettre": "B",
-     "solde_avec_fragiles": 47.94,
+     "solde_avec_fragiles": 46.15,
      "lettre_avec_fragiles": "B",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "CVAE au coût annoncé (4,3)",
-     "solde": 37.04,
-     "lettre": "B",
-     "solde_avec_fragiles": 40.64,
+     "solde": 35.25,
+     "lettre": "C",
+     "solde_avec_fragiles": 38.85,
      "lettre_avec_fragiles": "B",
-     "change_la_lettre": false,
+     "change_la_lettre": true,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "Seuil zéro cotisation autofinancé (0)",
-     "solde": 45.64,
+     "solde": 43.85,
      "lettre": "B",
-     "solde_avec_fragiles": 49.24,
+     "solde_avec_fragiles": 47.45,
      "lettre_avec_fragiles": "B",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "9 000 € par logement non comptés (fiche)",
-     "solde": 43.72,
+     "solde": 41.93,
      "lettre": "B",
-     "solde_avec_fragiles": 47.32,
+     "solde_avec_fragiles": 45.53,
      "lettre_avec_fragiles": "B",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "Retour mécanique d'impôt sur les sociétés crédité (3,75)",
-     "solde": 45.09,
+     "solde": 43.3,
      "lettre": "B",
-     "solde_avec_fragiles": 48.69,
+     "solde_avec_fragiles": 46.9,
      "lettre_avec_fragiles": "B",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
@@ -5972,12 +5989,12 @@
     "solde_md": 141.54,
     "annonces_chiffrees": 41,
     "mention": null,
-    "ecart_md": 100.2,
+    "ecart_md": 101.99,
     "postes": {
      "économies et recettes non détaillées ou non créditées": 65.1,
      "mesures juridiquement fragiles": 4.5,
      "chiffres corrigés par un repère": 17.76,
-     "mesures que le candidat ne chiffre pas": 3.84,
+     "mesures que le candidat ne chiffre pas": 5.63,
      "autres lectures de l'auteur": 9.0
     },
     "dont_credite_au_seul_chiffre_du_candidat": 67.3
@@ -5985,10 +6002,10 @@
   },
   "lisnard": {
    "liste_a_part": false,
-   "solde_2032": -241.86,
-   "solde_2032_points": -8.01,
-   "solde_avec_fragiles": -239.07,
-   "solde_avec_fragiles_points": -7.92,
+   "solde_2032": -242.86,
+   "solde_2032_points": -8.04,
+   "solde_avec_fragiles": -240.07,
+   "solde_avec_fragiles_points": -7.95,
    "ca_tient": "D",
    "ca_tient_avec_fragiles": "D",
    "composantes": [
@@ -6458,6 +6475,23 @@
      "mesure_type": "cese_ceser_suppression",
      "repere": "r.cese_ceser_suppression",
      "ecart_max_applique": 0.084
+    },
+    {
+     "id": "L-ime",
+     "mesure_id": "lisnard.l-ime",
+     "libelle": "Plan pour 20 000 enfants supplémentaires en structures spécialisées : « environ un milliard d'euros »",
+     "nature": "coût",
+     "montant_candidat": 1.0,
+     "categorie": "coût du candidat",
+     "traitement": "Le candidat annonce « un plan permettant de prendre en charge 20 000 enfants supplémentaires sur le quinquennat » dans des structures spécialisées, et ajoute : « Lorsque les économies liées à la démographie scolaire seront arrivées à plein régime, je propose d'y consacrer environ un milliard d'euros » (entretien à Valeurs actuelles, repris en entier par son mouvement le 18/12/2026, S555). Il n'existe aucun repère. Nous lisons ce milliard comme un montant annuel, atteint en fin de mandat (choix de l'auteur du 19/12/2026), et nous comptons 1,0 Md€ en entier : c'est un coût annoncé, et la baisse du nombre d'élèves qui doit le financer n'est pas créditée, pour tous les candidats (méthode, § 2). Autre hypothèse : un milliard en tout sur le quinquennat, soit 0,2 Md€ par an.",
+     "retenu": -1.0,
+     "favorable": -1.0,
+     "defavorable": -1.0,
+     "milieu": -1.0,
+     "fragile": false,
+     "annonce_2032": -1.0,
+     "mesure_type": null,
+     "repere": null
     }
    ],
    "il_dit_vrai": {
@@ -6533,81 +6567,81 @@
    "variantes": [
     {
      "variante": "floues créditées au montant du candidat",
-     "solde": -241.86,
+     "solde": -242.86,
      "lettre": "D",
-     "solde_avec_fragiles": -239.07,
+     "solde_avec_fragiles": -240.07,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "totaux non détaillés crédités",
-     "solde": -104.86,
+     "solde": -105.86,
      "lettre": "D",
-     "solde_avec_fragiles": -102.07,
+     "solde_avec_fragiles": -103.07,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
-     "solde": -245.86,
+     "solde": -246.86,
      "lettre": "D",
-     "solde_avec_fragiles": -243.07,
+     "solde_avec_fragiles": -244.07,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "floues et totaux non détaillés crédités",
-     "solde": -104.86,
+     "solde": -105.86,
      "lettre": "D",
-     "solde_avec_fragiles": -102.07,
+     "solde_avec_fragiles": -103.07,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "écarts confrontés au milieu",
-     "solde": -243.46,
+     "solde": -244.46,
      "lettre": "D",
-     "solde_avec_fragiles": -241.22,
+     "solde_avec_fragiles": -242.22,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "écarts confrontés au maximum",
-     "solde": -245.07,
+     "solde": -246.07,
      "lettre": "D",
-     "solde_avec_fragiles": -243.38,
+     "solde_avec_fragiles": -244.38,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "chiffrages de l'auteur à l'autre bout",
-     "solde": -243.82,
+     "solde": -244.82,
      "lettre": "D",
-     "solde_avec_fragiles": -241.02,
+     "solde_avec_fragiles": -242.02,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "40 Md€ affectés à la dette (FAQ)",
-     "solde": -201.86,
+     "solde": -202.86,
      "lettre": "D",
-     "solde_avec_fragiles": -199.07,
+     "solde_avec_fragiles": -200.07,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "Baisse de trois points de CSG comptée en plus des 120 Md€ de baisse des cotisations (34,92 Md€)",
-     "solde": -276.78,
+     "solde": -277.78,
      "lettre": "D",
-     "solde_avec_fragiles": -273.99,
+     "solde_avec_fragiles": -274.99,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
@@ -6619,11 +6653,12 @@
     "doublement des procureurs chiffré par l'auteur ; les autres magistrats restent non chiffrés.",
     "Entretien au Figaro Magazine du 26/11/2026 (sécurité, justice, immigration) : aucun montant budgétaire nouveau. Mesures nouvelles sans montant, non chiffrées : réseau d'établissements disciplinaires pour jeunes délinquants, revalorisation financière des enquêteurs, fin de la carte scolaire « au moins en milieu urbain », titres de séjour légaux « en dessous de 100 000 par an ». Économie annoncée sans montant, non créditée : détenus dangereux accueillis dans les prisons de pays partenaires contre « un accord financier inférieur à 130 euros par place ». Les « 30 000 places de prison » qui « manquent » sont un constat : l'engagement compté reste celui de son site, vingt mille places.",
     "Capitalisation des retraites : comptée depuis le 06/12/2026, un point de PIB par an (30,2 Md€), le plus élevé de ses deux chiffres du 22/11/2026 ; trois points de cotisation, environ 22,2 Md€, dans l'autre hypothèse. Les pistes de financement de la transition (désindexation des pensions au-dessus d'au moins 2 000 € et abattement de 10 % « certaines années ») n'ont pas de durée : non créditées.",
-    "Nouveaux réacteurs nucléaires (EPR2) : six EPR (site du candidat, page écologie). Hors du solde, pour tous les programmes : le financement prévu est un prêt de l'État à EDF, qui pèse sur la dette et non sur le déficit que mesure la grille ; le coût pour l'État de la bonification de ce prêt, qui toucherait le déficit, n'est chiffré par aucune source lue (non trouvé) ; le contrat de prix garanti ne joue qu'après la mise en service, visée en 2038 pour le premier réacteur (EDF, 18 décembre 2025). La Commission européenne examine ces aides depuis le 31 mars 2026. Non vérifié : le traitement, en comptabilité nationale, d'un prêt public dont le remboursement serait jugé incertain."
+    "Nouveaux réacteurs nucléaires (EPR2) : six EPR (site du candidat, page écologie). Hors du solde, pour tous les programmes : le financement prévu est un prêt de l'État à EDF, qui pèse sur la dette et non sur le déficit que mesure la grille ; le coût pour l'État de la bonification de ce prêt, qui toucherait le déficit, n'est chiffré par aucune source lue (non trouvé) ; le contrat de prix garanti ne joue qu'après la mise en service, visée en 2038 pour le premier réacteur (EDF, 18 décembre 2025). La Commission européenne examine ces aides depuis le 31 mars 2026. Non vérifié : le traitement, en comptabilité nationale, d'un prêt public dont le remboursement serait jugé incertain.",
+    "Défense : le compte rendu du meeting de Lyon publié par son mouvement le 18/12/2026 écrit qu'il veut « porter l'effort de défense à 3 % du PIB en trois ans » ; la transcription du discours du 13/12/2026 n'en dit rien. Rien n'est compté sur ce seul compte rendu, tant que le candidat ne le dit pas lui-même (choix de l'auteur du 19/12/2026)."
    ],
    "solde_annonce": {
-    "solde_md": 4.8,
-    "annonces_chiffrees": 14,
+    "solde_md": 3.8,
+    "annonces_chiffrees": 15,
     "mention": null,
     "ecart_md": 246.66,
     "postes": {

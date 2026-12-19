@@ -1,10 +1,10 @@
 # chiffrage2027.fr : données ouvertes
 
-Les tables de données et les sorties calculées du site https://chiffrage2027.fr, servies telles quelles. État au 2026-12-17 ; dernière publication le 2026-12-19.
+Les tables de données et les sorties calculées du site https://chiffrage2027.fr, servies telles quelles. État au 2026-12-19 ; dernière publication le 2026-12-19.
 
 Licence : Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/deed.fr
 
-Citer : « chiffrage2027.fr, Nicolas Langlois d'Estaintot, données au 2026-12-17, CC BY 4.0 », avec un lien vers https://chiffrage2027.fr et l'indication des modifications éventuelles.
+Citer : « chiffrage2027.fr, Nicolas Langlois d'Estaintot, données au 2026-12-19, CC BY 4.0 », avec un lien vers https://chiffrage2027.fr et l'indication des modifications éventuelles.
 
 Les mêmes fichiers sont référencés sur data.gouv.fr : https://www.data.gouv.fr/datasets/6b22b19bb9d482561688febd
 
