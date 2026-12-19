@@ -270,10 +270,10 @@
    "fichier": "tables/decisions.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Décisions et arbitrages datés (registre des arbitrages délégués ; les décisions de l'auteur sont au journal des décisions).",
-   "lignes": 254,
+   "lignes": 269,
    "depot": "donnees/decisions.csv",
-   "octets": 230562,
-   "sha256": "ba186cb957dbf9b448942a386c3dcb6994b90b143bfb577af0f85b1003199d5d",
+   "octets": 237859,
+   "sha256": "7cf3d8eeacfe5967bf01effeb81351241aa3bbea10ee820b4d2b8f6b492ddf86",
    "adresse": "https://chiffrage2027.fr/donnees/tables/decisions.csv"
   },
   {
