@@ -77,7 +77,7 @@
         "Même mesure, même repère : contribution de 2 % sur les dividendes à 6,01 Md€ pour tous.",
         "Chaque verdict porte l'origine et l'année de son chiffre de comparaison."
       ],
-      "liste_a_part": "Programmes dont on ne peut établir le signe du solde : moins de trois mesures chiffrées ou chiffrables (règle du 15/11/2026, après-midi), ou aucun programme chiffré : Cazeneuve, Riner ; aucun programme 2027 publié : Roussel (décision du 28/11/2026).",
+      "liste_a_part": "Programmes dont on ne peut établir le signe du solde : moins de trois mesures chiffrées ou chiffrables (règle du 15/11/2026, après-midi), ou aucun programme chiffré : Riner ; aucun programme 2027 publié : Roussel (décision du 28/11/2026).",
       "transparence": "Sept critères en oui ou non, chacun justifié, donnés à côté de la grille ; ils ne changent pas les résultats de la grille. Plan chiffré publié : oui si le document porte plus de la moitié des montants retenus et s'il est publié en ligne par le candidat ou son parti, ou sur un site vers lequel l'un des deux renvoie (règle confirmée le 15/11/2026, condition de publication précisée le 28/11/2026).",
       "decisions": "Choix du 15/11/2026, arbitrés après la présentation des résultats et publiés avec leur date ; décisions prises après la relecture indépendante des verdicts du 15/11/2026, datées dans le rapport (annexe C)."
     },
@@ -184,7 +184,7 @@
       "S326",
       "S327"
     ],
-    "date_mise_a_jour": "2026-12-17",
+    "date_mise_a_jour": "2026-12-19",
     "sources_lot_correctif_r32": [
       "S345",
       "S346",
@@ -9185,12 +9185,12 @@
       "id": "cazeneuve",
       "nom": "Bernard Cazeneuve",
       "parti": "La Convention",
-      "statut": "declare",
+      "statut": "retire",
       "date_version_programme": {
         "date": "2026-07-15",
         "libelle": "Lettre « Tenir la promesse de la France » du 15/07/2026 (86 p., dont 30 propositions), lue en entier, et synthèse des mesures (sans date), le 15/11/2026."
       },
-      "resume_neutre": "Candidat de La Convention, candidature annoncée mi-juillet 2026. Propose de baisser les impôts de production en réduisant les aides fiscales, de faire contribuer les très grandes fortunes et de rétablir les critères de pénibilité. Aides aux jeunes : au moins 2 000 € de plus par étudiant boursier et une avance jeunesse de 3 000 €. Aucun montant budgétaire, total ni cible de déficit.",
+      "resume_neutre": "Candidat de La Convention, candidature annoncée mi-juillet 2026 ; le 18 décembre 2026, il a annoncé son soutien à la candidature de Raphaël Glucksmann. Propose de baisser les impôts de production en réduisant les aides fiscales, de faire contribuer les très grandes fortunes et de rétablir les critères de pénibilité. Aides aux jeunes : au moins 2 000 € de plus par étudiant boursier et une avance jeunesse de 3 000 €. Aucun montant budgétaire, total ni cible de déficit.",
       "chiffres_cles": [
         {
           "libelle": "Aide par étudiant boursier",
@@ -9203,6 +9203,7 @@
           "source": "S92"
         }
       ],
+      "statut_date": "2026-12-18",
       "budget": {
         "depenses_nouvelles": {
           "annonce": null,
@@ -9414,7 +9415,7 @@
       "grille": {
         "liste_a_part": null,
         "retire": true,
-        "motif": "aucun sondage d'intentions de vote ne l'a testé depuis le 10 septembre 2026 (critère du dossier du 10 décembre 2026)",
+        "motif": "aucun sondage d'intentions de vote ne l'a testé depuis le 10 septembre 2026 (critère du dossier du 10 décembre 2026) ; le 18/12/2026, soutien annoncé à la candidature de Raphaël Glucksmann (LCP), candidature tenue pour retirée à cette date",
         "documents_lus": [
           "S92",
           "S233",
@@ -14375,6 +14376,13 @@
       "auteur": "Ministère de la Santé (DGOS)",
       "date": "2026-05-28",
       "url": "https://www.fhf.fr/sites/default/files/2026-06/SFHH2610212C.pdf"
+    },
+    {
+      "id": "S551",
+      "titre": "« Présidentielle 2027 : Bernard Cazeneuve officialise son soutien à la candidature de Raphaël Glucksmann » (18 décembre 2026) : conférence de presse commune à Paris",
+      "auteur": "LCP",
+      "date": "2026-12-18",
+      "url": "https://lcp.fr/actualites/presidentielle-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de-raphael"
     }
   ]
 }

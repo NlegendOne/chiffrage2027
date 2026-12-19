@@ -35,7 +35,7 @@ Sur cette page : [Les 10 choses à retenir](#les-10-choses-à-retenir) · [La gr
 | Dominique de Villepin | +9,3 Md€ | Creuse le déficit de 12,8 Md€ | trop peu de chiffres vérifiables | Selon le calcul de l'auteur, le programme creuse le déficit de 12,8 Md€ ; trop peu de montants confrontés à un repère pour juger de leur fiabilité. |
 | Éric Zemmour | +140,0 Md€ | Creuse le déficit de 62,4 Md€ | plutôt fiables | Après vérification, le programme creuse le déficit de 62,4 Md€ ; les montants vérifiés sont enjolivés de 24,0 %. |
 
-Hors de la grille : Bernard Cazeneuve (une seule mesure chiffrable), Teddy Riner (aucun programme chiffré publié), Fabien Roussel (aucun programme 2027 publié ; son programme de 2022 n'est plus compté). François Ruffin a retiré sa candidature le 21 novembre 2026. Dominique de Villepin est candidat depuis le 20 novembre.
+Hors de la grille, sur la liste à part : Teddy Riner (aucun programme chiffré publié), Fabien Roussel (aucun programme 2027 publié ; son programme de 2022 n'est plus compté). Hors du dossier : Bernard Cazeneuve (aucun sondage ne l'a testé depuis le 10 septembre 2026 ; il a annoncé son soutien à Raphaël Glucksmann le 18 décembre 2026), François Ruffin (candidature retirée le 21 novembre 2026), Marine Tondelier (candidature retirée le 13 décembre 2026). Dominique de Villepin est candidat depuis le 20 novembre.
 
 ## Ce que la grille ne dit pas
 
