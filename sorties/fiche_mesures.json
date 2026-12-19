@@ -8212,13 +8212,13 @@
     "libelle": "Retraite à 60 ans à taux plein (au-delà du retour à 62 ans)",
     "annonce_md": null,
     "annonce": "non chiffré",
-    "compte_md": null,
-    "compte": "0,0",
+    "compte_md": -27.0,
+    "compte": "-27,0",
     "fragile": false,
-    "facon": "non",
+    "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le passage de 62 à 60 ans à taux plein, sans durée de cotisation précisée, n'a pas de chiffrage trouvé à ce jour : rien n'est compté. Ce n'est pas un coût nul. Le chiffrage de la retraite à 60 ans pour 40 annuités publié pour Jean-Luc Mélenchon porte sur un ensemble plus large (pensions au SMIC, trimestres de RSA, minimum vieillesse) et ne lui est pas appliqué."
+     "Pour le passage de 62 à 60 ans « à taux plein », le candidat ne donne ni durée de cotisation ni coût. Repère : l'Institut Montaigne chiffre le retour sur les mesures d'âge de la réforme de 2010 (âge légal ramené de 62 à 60 ans, âge du taux plein, durée d'assurance) à 27 Md€ à horizon 2027 (chiffrage du programme du Nouveau Front populaire, 2024, d'après la DREES), à côté des 8,2 Md€ de la réforme de 2023, comptés sur la ligne précédente. Nous comptons 27 Md€ en 2032, l'horizon 2027 étant compté en 2032 au profit du candidat, comme pour le repère de 2023. L'institut ne publie pas d'autre hypothèse pour cette composante : sa marge de 15 % porte sur l'ensemble du programme de retraites qu'il chiffre (58 Md€, avec les pensions au SMIC, les trimestres de RSA et le minimum vieillesse, que le candidat ne reprend pas). Un taux plein à 60 ans sans condition de durée pourrait coûter plus : aucun chiffrage trouvé."
     ],
     "phare": false,
     "hors_annonce": false,

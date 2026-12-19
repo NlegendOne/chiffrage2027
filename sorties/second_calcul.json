@@ -3944,10 +3944,10 @@
    ]
   },
   "roussel": {
-   "solde_2032": -188.48,
-   "solde_2032_points": -6.24,
-   "solde_avec_fragiles": -188.48,
-   "solde_avec_fragiles_points": -6.24,
+   "solde_2032": -215.48,
+   "solde_2032_points": -7.14,
+   "solde_avec_fragiles": -215.48,
+   "solde_avec_fragiles_points": -7.14,
    "ca_tient": "D",
    "ca_tient_avec_fragiles": "D",
    "lignes": {
@@ -4099,9 +4099,9 @@
      "ecart_max": null
     },
     "FR-60ANS": {
-     "retenu": null,
-     "favorable": null,
-     "defavorable": null,
+     "retenu": -27.0,
+     "favorable": -27.0,
+     "defavorable": -27.0,
      "ecart_min": null,
      "ecart_max": null
     },
@@ -4276,71 +4276,71 @@
    "solde_annonce": {
     "solde_md": 72.6,
     "annonces_chiffrees": 14,
-    "ecart_md": 261.08,
+    "ecart_md": 288.08,
     "postes": {
      "économies et recettes non détaillées ou non créditées": 97.6,
      "mesures juridiquement fragiles": 0.0,
      "chiffres corrigés par un repère": 9.31,
-     "mesures que le candidat ne chiffre pas": 154.18,
+     "mesures que le candidat ne chiffre pas": 181.18,
      "autres lectures de l'auteur": 0.0
     }
    },
-   "solde_strict": -191.98,
+   "solde_strict": -218.98,
    "variantes": [
     {
      "variante": "floues créditées au montant du candidat",
-     "solde": -90.88,
+     "solde": -117.88,
      "lettre": "D",
-     "solde_avec_fragiles": -90.88,
+     "solde_avec_fragiles": -117.88,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "totaux non détaillés crédités",
-     "solde": -188.48,
+     "solde": -215.48,
      "lettre": "D",
-     "solde_avec_fragiles": -188.48,
+     "solde_avec_fragiles": -215.48,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
-     "solde": -191.98,
+     "solde": -218.98,
      "lettre": "D",
-     "solde_avec_fragiles": -191.98,
+     "solde_avec_fragiles": -218.98,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "floues et totaux non détaillés crédités",
-     "solde": -90.88,
+     "solde": -117.88,
      "lettre": "D",
-     "solde_avec_fragiles": -90.88,
+     "solde_avec_fragiles": -117.88,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "écarts confrontés au milieu",
-     "solde": -191.78,
+     "solde": -218.78,
      "lettre": "D",
-     "solde_avec_fragiles": -191.78,
+     "solde_avec_fragiles": -218.78,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "écarts confrontés au maximum",
-     "solde": -195.08,
+     "solde": -222.08,
      "lettre": "D",
-     "solde_avec_fragiles": -195.08,
+     "solde_avec_fragiles": -222.08,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "chiffrages de l'auteur à l'autre bout",
-     "solde": -251.03,
+     "solde": -278.03,
      "lettre": "D",
-     "solde_avec_fragiles": -251.03,
+     "solde_avec_fragiles": -278.03,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "Emplois nommés hors des 500 000 (hôpital, recherche, forêt, pompiers : 153 000 postes) comptés en plus (9,13 Md€)",
-     "solde": -197.62,
+     "solde": -224.62,
      "lettre": "D",
-     "solde_avec_fragiles": -197.62,
+     "solde_avec_fragiles": -224.62,
      "lettre_avec_fragiles": "D"
     }
    ]

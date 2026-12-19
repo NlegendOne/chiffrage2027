@@ -174,6 +174,11 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 
 - `le-pen.rn24-14` (retour mécanique non crédité) : Compétitivité : Retour d'IS lié à la baisse des impôts de production
 
+## retraites_60_ans : 2 repères
+
+- `r.retraites_60_ans` (Retraite à 60 ans à taux plein pour 40 annuités, pensions d'une carrière complète au SMIC, trimestres RSA, minimum vieillesse au seuil de pauvreté) : melenchon.t-retraite-a-6
+- `r.retraites_60_ans.2` (Retour sur les mesures d'âge de la réforme de 2010 (âge légal de 62 à 60 ans, âge du taux plein, durée d'assurance)) : roussel.fr-60ans
+
 ## retraites_capitalisation : lignes sans repère alors que la mesure type en a un
 
 - `lisnard.l-capi` (coût du candidat) : Retraites : part des cotisations versée sur des comptes individuels de capitalisation

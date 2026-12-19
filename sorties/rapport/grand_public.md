@@ -32,7 +32,7 @@ Sur cette page : [Les 10 choses à retenir](#les-10-choses-à-retenir) · [La gr
 | Édouard Philippe | +148,0 Md€ | Creuse le déficit de 25,9 Md€ | trop peu de chiffres vérifiables | Selon le calcul de l'auteur, le programme creuse le déficit de 25,9 Md€ ; trop peu de montants confrontés à un repère pour juger de leur fiabilité. |
 | Natacha Polony | +32,5 Md€ | Creuse le déficit de 20,0 Md€ | trop peu de chiffres vérifiables | Selon le calcul de l'auteur, le programme creuse le déficit de 20,0 Md€ ; trop peu de montants confrontés à un repère pour juger de leur fiabilité. |
 | Bruno Retailleau | +141,5 Md€ | Réduit le déficit de 39,6 Md€, soit 55 % du chemin vers 3 % | enjolivés | Après vérification, le programme réduit le déficit de 39,6 Md€, soit 55 % du chemin vers 3 % ; les montants vérifiés sont enjolivés de 33,5 %. |
-| Fabien Roussel | +72,6 Md€ | Creuse le déficit de 188,5 Md€ | fiables | Après vérification, le programme creuse le déficit de 188,5 Md€ ; les montants vérifiés sont enjolivés de 10,0 %. |
+| Fabien Roussel | +72,6 Md€ | Creuse le déficit de 215,5 Md€ | fiables | Après vérification, le programme creuse le déficit de 215,5 Md€ ; les montants vérifiés sont enjolivés de 10,0 %. |
 | Dominique de Villepin | +9,3 Md€ | Creuse le déficit de 12,8 Md€ | trop peu de chiffres vérifiables | Selon le calcul de l'auteur, le programme creuse le déficit de 12,8 Md€ ; trop peu de montants confrontés à un repère pour juger de leur fiabilité. |
 | Éric Zemmour | +140,0 Md€ | Creuse le déficit de 62,4 Md€ | plutôt fiables | Après vérification, le programme creuse le déficit de 62,4 Md€ ; les montants vérifiés sont enjolivés de 24,0 %. |
 
