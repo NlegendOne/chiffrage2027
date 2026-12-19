@@ -131,11 +131,13 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 - `r.location_sociale_vehicules.1` (1 million) : tondelier.t-leasing
 - `r.location_sociale_vehicules.2` (1,4 million) : melenchon.m-location
 
-## point_indice : 3 repères
+## point_indice : 5 repères
 
 - `r.point_indice.1` (indexation sur l'inflation) : tondelier.t-indice, villepin.v-indice, dupont-aignan.nda-i1
 - `r.point_indice.2` (+10 %) : melenchon.d-indice
 - `r.point_indice.3` (indexation sur l'inflation, point déjà relevé de 10 %) : melenchon.m-indexation
+- `r.point_indice.4` (+30 %) : roussel.fr-indice
+- `r.point_indice.5` (indexation sur l'inflation, point déjà relevé de 30 %) : roussel.fr-echelle
 
 ## politique_ville : 2 repères
 
@@ -182,11 +184,12 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 - `retailleau.f6-1` (non vérifiable précise) : Retraites : mesures d'âge (63 ans, taux plein à 65 ans)
 - `zemmour.z-retraites` (non vérifiable floue) : Retraites : 64 ans, puis 65 ans à partir de 2032 ; passage progressif à la capitalisation pour les personnes n
 
-## smic_hausse : 3 repères
+## smic_hausse : 4 repères
 
 - `r.smic_hausse.1` (2 000 € brut) : tondelier.t-smic
 - `r.smic_hausse.2` (1 700 € net) : melenchon.t-smic-a-1-700
 - `r.smic_hausse.3` (2 040,65 € brut) : glucksmann.g-smic
+- `r.smic_hausse.4` (2 200 € brut) : roussel.fr-smic
 
 ## subventions_associations_baisse : lignes sans repère alors que la mesure type en a un
 
@@ -220,4 +223,14 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 ## ttf : lignes sans repère alors que la mesure type en a un
 
 - `melenchon.r-ttf` (non vérifiable floue) : Taxe sur les transactions financières
+
+## tva_energie_baisse : 2 repères
+
+- `r.tva_energie_baisse` (Pouvoir d'achat : Baisse de la TVA sur les énergies (gaz, électricité, carburants, bois, fioul)) : le-pen.rn24-49
+- `r.tva_energie_baisse.2` (TVA de 20 % à 5,5 % sur l'électricité et le gaz) : roussel.fr-tva
+
+## universite_places : 2 repères
+
+- `r.universite_places` (Université : 250 000 places, à la dépense moyenne par étudiant à l'université (tous financeurs, apprentissage compris)) : melenchon.d-univ
+- `r.universite_places.2` (Université : 300 000 places, à la dépense moyenne par étudiant à l'université (tous financeurs, apprentissage compris)) : roussel.fr-univ
 

@@ -10,10 +10,10 @@ Sur cette page : [Les 10 choses à retenir](#les-10-choses-à-retenir) · [La gr
 2. Chaque année, l'État, la Sécu et les collectivités dépensent plus qu'ils ne gagnent : l'écart atteint 5,4 % de la richesse produite en 2026.
 3. La dette publique équivaut à 119 % de cette richesse. Ses intérêts coûteraient 91 milliards d'euros en 2027.
 4. La France a promis à l'Europe de repasser sous 3 % de déficit en 2029. Aucun candidat ne vise cette date.
-5. Sur leurs propres chiffres, cinq programmes ramèneraient le déficit sous 3 % en 2032. Nous avons vérifié les programmes mesure par mesure, avec les mêmes règles pour tous : après vérification, aucun ne le ramène.
-6. Un seul programme réduit nettement le déficit : celui de Bruno Retailleau, qui fait 55 % du chemin. Les dix autres le creusent.
+5. Sur leurs propres chiffres, six programmes ramèneraient le déficit sous 3 % en 2032. Nous avons vérifié les programmes mesure par mesure, avec les mêmes règles pour tous : après vérification, aucun ne le ramène.
+6. Un seul programme réduit nettement le déficit : celui de Bruno Retailleau, qui fait 55 % du chemin. Les onze autres le creusent.
 7. La raison principale de l'écart : beaucoup de candidats annoncent des dizaines de milliards d'économies sans dire lesquelles. Nous ne comptons que ce qui est écrit. Un candidat qui publie le détail de ses économies verra son résultat évoluer.
-8. Les chiffres annoncés sont souvent enjolivés : sur ce que nous avons pu vérifier, de 20,1 % (Marine Le Pen) à 67,0 % (Nicolas Dupont-Aignan), avec les estimations les plus favorables aux candidats. Quatre programmes donnent trop peu de chiffres pour être vérifiés.
+8. Les chiffres annoncés sont souvent enjolivés : sur ce que nous avons pu vérifier, de 10,0 % (Fabien Roussel) à 67,0 % (Nicolas Dupont-Aignan), avec les estimations les plus favorables aux candidats. Quatre programmes donnent trop peu de chiffres pour être vérifiés.
 9. Les retraites divisent le plus : retour à 60 ou 62 ans pour les uns, 64 ou 65 ans pour les autres.
 10. Pour votre budget, un gain affiché n'arrive jamais entier. Au SMIC, une hausse à 1 700 € net rapporterait +1 134 € par an et non +2 377 €, car la prime d'activité baisse et l'impôt apparaît. Et un programme qui creuse le déficit se paiera plus tard, par l'impôt, des économies ou la dette.
 
@@ -32,10 +32,11 @@ Sur cette page : [Les 10 choses à retenir](#les-10-choses-à-retenir) · [La gr
 | Édouard Philippe | +148,0 Md€ | Creuse le déficit de 25,9 Md€ | trop peu de chiffres vérifiables | Selon le calcul de l'auteur, le programme creuse le déficit de 25,9 Md€ ; trop peu de montants confrontés à un repère pour juger de leur fiabilité. |
 | Natacha Polony | +32,5 Md€ | Creuse le déficit de 20,0 Md€ | trop peu de chiffres vérifiables | Selon le calcul de l'auteur, le programme creuse le déficit de 20,0 Md€ ; trop peu de montants confrontés à un repère pour juger de leur fiabilité. |
 | Bruno Retailleau | +141,5 Md€ | Réduit le déficit de 39,6 Md€, soit 55 % du chemin vers 3 % | enjolivés | Après vérification, le programme réduit le déficit de 39,6 Md€, soit 55 % du chemin vers 3 % ; les montants vérifiés sont enjolivés de 33,5 %. |
+| Fabien Roussel | +72,6 Md€ | Creuse le déficit de 188,5 Md€ | fiables | Après vérification, le programme creuse le déficit de 188,5 Md€ ; les montants vérifiés sont enjolivés de 10,0 %. |
 | Dominique de Villepin | +9,3 Md€ | Creuse le déficit de 12,8 Md€ | trop peu de chiffres vérifiables | Selon le calcul de l'auteur, le programme creuse le déficit de 12,8 Md€ ; trop peu de montants confrontés à un repère pour juger de leur fiabilité. |
 | Éric Zemmour | +140,0 Md€ | Creuse le déficit de 62,4 Md€ | plutôt fiables | Après vérification, le programme creuse le déficit de 62,4 Md€ ; les montants vérifiés sont enjolivés de 24,0 %. |
 
-Hors de la grille, sur la liste à part : Teddy Riner (aucun programme chiffré publié), Fabien Roussel (aucun programme 2027 publié ; son programme de 2022 n'est plus compté). Hors du dossier : Bernard Cazeneuve (aucun sondage ne l'a testé depuis le 10 septembre 2026 ; il a annoncé son soutien à Raphaël Glucksmann le 18 décembre 2026), François Ruffin (candidature retirée le 21 novembre 2026), Marine Tondelier (candidature retirée le 13 décembre 2026). Dominique de Villepin est candidat depuis le 20 novembre.
+Hors de la grille, sur la liste à part : Teddy Riner (aucun programme chiffré publié). Fabien Roussel, sur la liste à part jusqu'au 19 décembre 2026, entre dans la grille avec les propositions de son site, son Plan Jeunesse et le Plan Climat présenté le 14 décembre. Hors du dossier : Bernard Cazeneuve (aucun sondage ne l'a testé depuis le 10 septembre 2026 ; il a annoncé son soutien à Raphaël Glucksmann le 18 décembre 2026), François Ruffin (candidature retirée le 21 novembre 2026), Marine Tondelier (candidature retirée le 13 décembre 2026). Dominique de Villepin est candidat depuis le 20 novembre.
 
 ## Ce que la grille ne dit pas
 

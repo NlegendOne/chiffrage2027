@@ -7877,6 +7877,734 @@
     "hors_mesure": false
    }
   ],
+  "roussel": [
+   {
+    "id": "FR-SMIC",
+    "rang": 0,
+    "theme": null,
+    "libelle": "SMIC à 2 200 € brut par mois",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -17.18,
+    "compte": "-17,2",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le candidat propose de porter le SMIC à 2 200 € brut par mois, « contre 1 867 € depuis le 1er juin 2026 », sans chiffrer son coût pour les finances publiques (page de la proposition). Repère : même règle de proportion que pour Marine Tondelier, Raphaël Glucksmann et Jean-Luc Mélenchon, à partir du chiffrage de l'Institut Montaigne (2024 : 19,2 Md€ pour une hausse de 14,39 %, dont 3,7 Md€ de salaires publics). Le SMIC vaut 1 897,35 € brut depuis le 1er décembre 2026 : la hausse est de 15,95 %. Nous comptons 17,18 Md€ (15,5 x 15,95 / 14,39), sans les salaires publics, déjà relevés par la hausse de 30 % du point d'indice, comptée à part. Autre hypothèse : 23,79 Md€, depuis le SMIC de juin 2026 cité par le candidat (+17,83 %), salaires publics compris (calcul de l'auteur)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-INDICE",
+    "rang": 1,
+    "theme": null,
+    "libelle": "Point d'indice des fonctionnaires augmenté de 30 %",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -60.0,
+    "compte": "-60,0",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "La campagne publie un tract qui propose d'« augmenter de 30 % le point d'indice des fonctionnaires, revaloriser les grilles » (tract « Services publics », 17/09/2026) ; le Plan Jeunesse du candidat (06/10/2026) annonce pour les enseignants le « dégel du point d'indice, rattrapage salariale et revalorisation des grilles », sans taux. Aucun coût n'est donné. Repère commun du point d'indice : 2 Md€ par point (Institut Montaigne, 2024) et 2,4 Md€ par point (Bercy, 2026). Nous comptons 60 Md€ (30 x 2), la hausse supposée en vigueur en 2032 ; autre hypothèse : 72 Md€ (30 x 2,4). L'application du repère à 30 points est un calcul de l'auteur. La revalorisation des grilles, sans paramètre, n'est pas comptée en plus."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-ECHELLE",
+    "rang": 2,
+    "theme": null,
+    "libelle": "Échelle mobile des salaires : salaires publics indexés sur les prix",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -0.0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le candidat propose de « rétablir l'échelle mobile des salaires » : les salaires augmenteraient « automatiquement au rythme de la hausse des prix » (page de la proposition). Pour les salaires publics, nous comptons un coût nul : les montants sont en euros constants de 2026, convention appliquée à tous, comme pour Jean-Luc Mélenchon. Autre hypothèse : l'écart avec un point d'indice gelé jusqu'en 2032, 32,14 Md€ (2,4 Md€ par point, Bercy, x 1,30 pour un point déjà relevé de 30 %, x 10,3 % d'inflation cumulée de 2027 à 2032 d'après la Banque de France, prolongée ; calcul de l'auteur). Pour les salaires privés, la mesure n'a pas d'effet budgétaire direct."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-EMPLOIS",
+    "rang": 3,
+    "theme": null,
+    "libelle": "500 000 emplois publics",
+    "annonce_md": -25.0,
+    "annonce": "-25,0",
+    "compte_md": -29.85,
+    "compte": "-29,9",
+    "fragile": false,
+    "facon": "confrontee",
+    "verdict": "Sous-estimé",
+    "detail": [
+     "59 700 € par poste (calcul de l'auteur, méthode, § 2 : rémunération des salariés des administrations publiques en 2025, cotisations employeur comprises, divisée par leur emploi en équivalent temps plein, Insee, comptes nationaux ; même coût par poste pour tous les candidats) ; 500 000 postes = 29,85 Md€ Origine : calcul de l'auteur à partir de données officielles (Insee), 2025.",
+     "Dans le solde de 2032 : Le Plan Climat présenté par le candidat compte « 500 000 emplois publics » pour 25 Md€ par an « à plein régime » (graphique p. 21), parmi les dépenses courantes de son « circuit 3 ». Repère : 500 000 x 59 700 € par poste (méthode, § 2) = 29,85 Md€, le même coût par poste que pour tous les candidats. Nous comptons 29,85 Md€, le repère : le coût annoncé est sous-estimé de 4,85 Md€. Les emplois nommés ailleurs sans coût propre (100 000 à l'hôpital, 30 000 personnels de recherche, 2 000 agents forestiers, 21 000 sapeurs-pompiers, 153 000 en tout) sont lus comme compris dans ces 500 000, pour ne rien compter deux fois. Autre hypothèse : les compter en plus, 9,13 Md€ (153 000 x 59 700 €). Les 90 000 enseignants et les 60 000 policiers, que le candidat chiffre à part, ont leur propre ligne."
+    ],
+    "phare": true,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-ENS",
+    "rang": 4,
+    "theme": null,
+    "libelle": "90 000 enseignants en cinq ans",
+    "annonce_md": -3.5,
+    "annonce": "-3,5",
+    "compte_md": -5.373,
+    "compte": "-5,4",
+    "fragile": false,
+    "facon": "confrontee",
+    "verdict": "Sous-estimé",
+    "detail": [
+     "59 700 € par poste (calcul de l'auteur, méthode, § 2 : rémunération des salariés des administrations publiques en 2025, cotisations employeur comprises, divisée par leur emploi en équivalent temps plein, Insee, comptes nationaux ; même coût par poste pour tous les candidats) ; 90 000 postes = 5,37 Md€ Origine : calcul de l'auteur à partir de données officielles (Insee), 2025.",
+     "Dans le solde de 2032 : Le candidat annonce 90 000 postes d'enseignants, 18 000 par an de 2027 à 2031, pour un coût de 3,5 Md€ en 2032 « en année pleine », à 38 700 € par poste « charges comprises, hors CAS Pensions » (Plan Jeunesse, p. 11). Repère : 90 000 x 59 700 € par poste (méthode, § 2, cotisations de retraite comprises) = 5,37 Md€, le même coût par poste que pour tous les candidats. Nous comptons 5,37 Md€, le repère : le coût annoncé est sous-estimé de 1,87 Md€, pour l'essentiel parce qu'il laisse de côté les cotisations de retraite de l'État employeur. Le financement, 3,5 Md€ pris au budget de la défense, est compté sur la ligne suivante."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-DEFENSE",
+    "rang": 5,
+    "theme": null,
+    "libelle": "3,5 Md€ pris au budget de la défense pour l'école",
+    "annonce_md": 3.5,
+    "annonce": "+3,5",
+    "compte_md": 3.5,
+    "compte": "+3,5",
+    "fragile": false,
+    "facon": "creditee",
+    "verdict": null,
+    "detail": [
+     "Le candidat finance les 90 000 enseignants par un redéploiement : « 3,5 Md€ passent du budget de la défense à celui de l'école, une fois les 90 000 postes pourvus » (Plan Jeunesse, p. 11). Le levier est précis : nous comptons 3,5 Md€ d'économie, le chiffre du candidat. Il propose aussi de « geler les budgets militaires » (ligne neutre plus bas) ; aucun de ses documents ne prévoit de hausse de ce budget. Autre hypothèse, celle du solde strict : rien."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-POLICE",
+    "rang": 6,
+    "theme": null,
+    "libelle": "60 000 policiers, gendarmes et douaniers de proximité",
+    "annonce_md": -1.0,
+    "annonce": "-1,0",
+    "compte_md": -3.582,
+    "compte": "-3,6",
+    "fragile": false,
+    "facon": "confrontee",
+    "verdict": "Sous-estimé",
+    "detail": [
+     "59 700 € par poste (calcul de l'auteur, méthode, § 2 : rémunération des salariés des administrations publiques en 2025, cotisations employeur comprises, divisée par leur emploi en équivalent temps plein, Insee, comptes nationaux ; même coût par poste pour tous les candidats) ; 60 000 postes = 3,58 Md€ Origine : calcul de l'auteur à partir de données officielles (Insee), 2025.",
+     "Dans le solde de 2032 : Selon le compte rendu publié par sa campagne, le candidat a proposé « de créer 60 000 postes de policiers, gendarmes et douaniers de proximité, un plan qu'il évalue à un milliard d'euros » (grand oral de franceinfo, 12/11/2026) ; la page de la proposition ne donne ni nombre ni montant. Repère : 60 000 x 59 700 € par poste (méthode, § 2) = 3,58 Md€, le même coût par poste que pour tous les candidats. Nous comptons 3,58 Md€, le repère : le montant annoncé, lu comme annuel, est sous-estimé de 2,58 Md€. Autre hypothèse : aucune, le compte rendu ne donnant pas de période."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-TRANSPORTS",
+    "rang": 11,
+    "theme": null,
+    "libelle": "Gratuité des transports publics et baisse des billets",
+    "annonce_md": -10.0,
+    "annonce": "-10,0",
+    "compte_md": -10.0,
+    "compte": "-10,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Le Plan Climat présenté par le candidat compte 10 Md€ par an « à plein régime » pour cette mesure (graphique p. 21), parmi les 73 Md€ de dépenses courantes de son « circuit 3 ». C'est une enveloppe : nous comptons 10 Md€, le montant du candidat."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-PRIME",
+    "rang": 12,
+    "theme": null,
+    "libelle": "Prime auto-social",
+    "annonce_md": -5.0,
+    "annonce": "-5,0",
+    "compte_md": -5.0,
+    "compte": "-5,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Le Plan Climat présenté par le candidat compte 5 Md€ par an « à plein régime » pour cette mesure (graphique p. 21), parmi les 73 Md€ de dépenses courantes de son « circuit 3 ». C'est une enveloppe : nous comptons 5 Md€, le montant du candidat."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-FONDS-EMPLOI",
+    "rang": 13,
+    "theme": null,
+    "libelle": "Fonds national pour l'emploi et la formation, versé en bonifications au pôle public bancaire",
+    "annonce_md": -13.0,
+    "annonce": "-13,0",
+    "compte_md": -13.0,
+    "compte": "-13,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Le Plan Climat présenté par le candidat compte 13 Md€ par an « à plein régime » pour cette mesure (graphique p. 21), parmi les 73 Md€ de dépenses courantes de son « circuit 3 ». C'est une enveloppe : nous comptons 13 Md€, le montant du candidat. Le schéma du même document montre ces 13 Md€ versés par l'État en « bonifications » au pôle public bancaire : c'est le même montant, compté une fois."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-FONDS-CLIMAT",
+    "rang": 14,
+    "theme": null,
+    "libelle": "Fonds international pour le climat",
+    "annonce_md": -20.0,
+    "annonce": "-20,0",
+    "compte_md": -20.0,
+    "compte": "-20,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Le Plan Climat présenté par le candidat compte 20 Md€ par an « à plein régime » pour cette mesure (graphique p. 21), parmi les 73 Md€ de dépenses courantes de son « circuit 3 ». C'est une enveloppe : nous comptons 20 Md€, le montant du candidat."
+    ],
+    "phare": true,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-EXO",
+    "rang": 15,
+    "theme": null,
+    "libelle": "Fin de toutes les exonérations de cotisations sociales, « retour à la situation de 1992 »",
+    "annonce_md": 64.0,
+    "annonce": "+64,0",
+    "compte_md": 64.0,
+    "compte": "+64,0",
+    "fragile": false,
+    "facon": "confrontee",
+    "verdict": "Surestimé possible",
+    "detail": [
+     "Allègements généraux de 2026 : 57,4 Md€ (avis n° 3339 de l'Assemblée nationale sur le PLFSS 2027) ; ensemble des exonérations : 71,5 Md€ (annexe 4 du PLFSS 2026, avant les mesures de cette loi) Origine : donnée officielle (Assemblée nationale ; annexe 4 du PLFSS 2026), 2026.",
+     "Dans le solde de 2032 : Le Plan Climat propose de « mettre fin à ces exonérations, de manière totale pour les cotisations sociales », ce qui « nous ramènera à la situation de 1992 » et apportera « 64 Md€ par an » (p. 20). Repère : 57,4 Md€ pour les allègements généraux de 2026 (avis n° 3339 de la commission des finances de l'Assemblée nationale sur le PLFSS 2027), 71,5 Md€ pour l'ensemble des exonérations (annexe 4 du PLFSS 2026, avant les mesures de cette loi, donc plus haut que leur montant de 2026 : un choix favorable au candidat). Les 64 Md€ sont dans cette fourchette : nous les comptons, sans écart. Autre hypothèse : 57,4 Md€, les seuls allègements généraux (écart de 6,6 Md€). Le calcul est statique : il ne compte pas les emplois que la hausse du coût du travail pourrait supprimer (méthode, § 2), ni la hausse de cette recette avec celle du SMIC."
+    ],
+    "phare": true,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-NICHES",
+    "rang": 16,
+    "theme": null,
+    "libelle": "Réduction d'un tiers des exonérations fiscales",
+    "annonce_md": 20.0,
+    "annonce": "+20,0",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "non",
+    "verdict": null,
+    "detail": [
+     "Le Plan Climat compte 20 Md€ de recettes par la « réduction d'un tiers des exonérations fiscales » (graphique p. 21), sans nommer les niches supprimées. Rien n'est compté : sans liste, le montant ne peut pas être vérifié. Autre hypothèse, la plus favorable au candidat : les 20 Md€ annoncés."
+    ],
+    "phare": true,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-FRAUDE",
+    "rang": 17,
+    "theme": null,
+    "libelle": "Lutte contre la fraude, « à terme »",
+    "annonce_md": 60.0,
+    "annonce": "+60,0",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "non",
+    "verdict": null,
+    "detail": [
+     "Le Plan Climat compte 60 Md€ de recettes par la « lutte contre la fraude (à terme) », en précisant que « la fraude n'est recouvrée qu'au bout d'une dizaine d'années » (graphique p. 21). Rien n'est compté : aucun moyen de contrôle n'est décrit, la mesure ne peut donc pas être chiffrée, et le document lui-même place la recette au-delà de 2032. Autre hypothèse, la plus favorable au candidat : les 60 Md€ annoncés."
+    ],
+    "phare": true,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-CAPITAL",
+    "rang": 18,
+    "theme": null,
+    "libelle": "Cotisation des revenus financiers « égale à celle des salaires » et contribution des grandes fortunes",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Le candidat veut faire cotiser les revenus financiers au même taux que les salaires et « mettre à contribution les grandes fortunes » (lettre aux retraités ; tract « Services publics »), sans taux, sans assiette ni montant. Rien n'est compté : la mesure n'est pas chiffrable. Ce n'est pas une recette nulle."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-SOINS",
+    "rang": 19,
+    "theme": null,
+    "libelle": "Soins prescrits remboursés à 100 % par la Sécurité sociale",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -18.8,
+    "compte": "-18,8",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le candidat propose que la Sécurité sociale « prenne en charge 100 % des soins prescrits », financée par les cotisations, sans taux ni montant (page de la proposition). Même mesure, même repère que le « 100 % Sécu » de Jean-Luc Mélenchon : Haut Conseil pour l'avenir de l'assurance maladie (janvier 2022), 18,8 Md€ de coût pour l'assurance maladie obligatoire, à comportements inchangés. Nous comptons 18,8 Md€ ; autre hypothèse : 22,5 Md€, pertes de recettes comprises (même rapport). Le financement par des cotisations non précisées n'est pas crédité."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-ABROG",
+    "rang": 20,
+    "theme": null,
+    "libelle": "Abrogation de la réforme des retraites de 2023, retour à 62 ans",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -8.2,
+    "compte": "-8,2",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le candidat demande « l'abrogation totale de la réforme de 2023, qui a reporté l'âge légal à 64 ans, et le retour de la retraite à 60 ans à taux plein » (page de la proposition), sans durée de cotisation ni coût. Le retour à 62 ans a le même repère que chez Marine Tondelier, Raphaël Glucksmann et Jean-Luc Mélenchon : 8,2 Md€ (Institut Montaigne, 2024, niveau 2027). Nous comptons 8,2 Md€ ; autre hypothèse : 14,1 Md€ en 2030 (Institut Montaigne, d'après l'étude d'impact du gouvernement, précision donnée à l'AFP). Le passage de 62 à 60 ans est sur la ligne suivante."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-60ANS",
+    "rang": 21,
+    "theme": null,
+    "libelle": "Retraite à 60 ans à taux plein (au-delà du retour à 62 ans)",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": null,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "non",
+    "verdict": null,
+    "detail": [
+     "Le passage de 62 à 60 ans à taux plein, sans durée de cotisation précisée, n'a pas de chiffrage trouvé à ce jour : rien n'est compté. Ce n'est pas un coût nul. Le chiffrage de la retraite à 60 ans pour 40 annuités publié pour Jean-Luc Mélenchon porte sur un ensemble plus large (pensions au SMIC, trimestres de RSA, minimum vieillesse) et ne lui est pas appliqué."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-PENSIONS",
+    "rang": 22,
+    "theme": null,
+    "libelle": "Pensions indexées sur les prix, refus de leur gel et maintien de l'abattement de 10 %",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Le candidat refuse tout gel des pensions, demande qu'elles suivent les prix et refuse la suppression de l'abattement de 10 % des retraités. C'est le droit en vigueur, qui sert de référence à tous les candidats : rien n'est compté."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": true
+   },
+   {
+    "id": "FR-REVAL",
+    "rang": 23,
+    "theme": null,
+    "libelle": "Revalorisation « immédiate » des pensions, en commençant par les plus modestes",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Le candidat promet « une revalorisation immédiate des pensions, en commençant par les plus modestes » (lettre aux retraités), sans taux ni montant. Rien n'est compté : la mesure n'est pas chiffrable. Ce n'est pas un coût nul."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-UNIV",
+    "rang": 24,
+    "theme": null,
+    "libelle": "300 000 places dans le supérieur public",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -3.738,
+    "compte": "-3,7",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le candidat propose « d'ouvrir 300 000 places supplémentaires dans l'enseignement supérieur public », sans coût. Repère : dépense moyenne par étudiant à l'université, 12 460 € en 2024 (Insee, d'après le compte de l'éducation), la même que pour les 250 000 places de Jean-Luc Mélenchon. Nous comptons 3,74 Md€ (300 000 x 12 460 €, calcul de l'auteur)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-LYCEES",
+    "rang": 25,
+    "theme": null,
+    "libelle": "5 Md€ pour les lycées, par une loi de finances rectificative en 2027",
+    "annonce_md": 0.0,
+    "annonce": "0,0",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Le candidat propose qu'une loi de finances rectificative « ouvre immédiatement 5 milliards d'euros pour les lycées » en 2027 (Plan Jeunesse, p. 5). C'est une dépense ponctuelle : rien n'est compté en 2032 (méthode, § 2, règle 1)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-ECOLES",
+    "rang": 26,
+    "theme": null,
+    "libelle": "Part du Fonds vert pour la rénovation des écoles, collèges et lycées portée à 10 Md€ par an",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -9.689,
+    "compte": "-9,7",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le Plan Climat propose de rénover le bâti scolaire « grâce à une hausse de la part dédiée du Fond Vert à 10 Mds d'€ par an » (p. 13). C'est un niveau visé : la dépense nouvelle est l'écart avec la part actuelle. Le Fonds vert a financé 3 576 projets de rénovation de bâtiments scolaires pour 932 M€ en trois ans, de 2023 à 2025 (ministère de la Transition écologique, juin 2026), soit 0,31 Md€ par an. Nous comptons 9,69 Md€ (10 - 0,31, calcul de l'auteur) ; autre hypothèse : 10 Md€, si cette part n'est pas reconduite. Historique : le Plan Jeunesse du 06/10/2026 prévoyait 5 Md€ par an de prêts à taux zéro aux régions et aux départements, financés par « 5 Md€ sur les 211 Md€ d'aides publiques aux entreprises » ; le Plan Climat, plus récent, est seul analysé (méthode, § 2, règle 7)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-AESH",
+    "rang": 27,
+    "theme": null,
+    "libelle": "Un statut et un plan d'embauche pour les AESH",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Le candidat promet « un statut pour les AESH et un plan d'embauche » et un accompagnant « dès le jour de la rentrée » pour chaque élève qui en a besoin (Plan Jeunesse, p. 7), sans préciser le statut ni le nombre de postes. Rien n'est compté : la mesure n'est pas chiffrable. Ce n'est pas un coût nul."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-ECOLE-AUTRES",
+    "rang": 28,
+    "theme": null,
+    "libelle": "32 heures de cours par semaine, bac professionnel en quatre ans, un médecin scolaire pour 3 000 élèves du secondaire",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Le Plan Jeunesse prévoit 32 heures de cours par semaine, un bac professionnel en quatre ans et un médecin scolaire pour 3 000 élèves du secondaire, contre un pour 13 000 selon le document, sans coût. Rien n'est compté : les heures et les postes nécessaires ne sont pas donnés, et le nombre de médecins scolaires en poste n'a pas été trouvé dans une source écrite récente. Ce n'est pas un coût nul."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-AUTONOMIE",
+    "rang": 29,
+    "theme": null,
+    "libelle": "Allocation d'autonomie pour les étudiants",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Selon le compte rendu publié par sa campagne, le candidat a promis « une allocation d'autonomie pour les étudiants » (Échirolles, 15/12/2026), sans montant ni conditions. Rien n'est compté : la mesure n'est pas chiffrable. Ce n'est pas un coût nul."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-LOGEMENT",
+    "rang": 30,
+    "theme": null,
+    "libelle": "15 Md€ par an d'aides de l'État à la construction de logements",
+    "annonce_md": -15.0,
+    "annonce": "-15,0",
+    "compte_md": -15.0,
+    "compte": "-15,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Le candidat annonce « le retour de 15 milliards d'euros par an d'aides de l'État à la construction » pour produire deux millions de logements en cinq ans (index des propositions). C'est une enveloppe : nous comptons 15 Md€ par an, le montant du candidat."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-ANAH",
+    "rang": 31,
+    "theme": null,
+    "libelle": "Budget de l'Anah « progressivement porté à 30 Mds d'€ par an »",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -25.99,
+    "compte": "-26,0",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le Plan Climat prévoit la rénovation des logements « grâce à une grande ANAH dont le budget sera progressivement porté à 30 Mds d'€ par an » (p. 13). C'est un niveau visé : la dépense nouvelle est l'écart avec le budget actuel de l'agence, 4,01 Md€ de budget de distribution en 2026 (délibération de son conseil d'administration, relayée par LCP et l'AFP). Nous comptons 25,99 Md€ (30 - 4,01, calcul de l'auteur), le niveau supposé atteint en 2032. Les aides au retrait-gonflement des argiles, « portées à 1 Mds d'€ par an au sein de la grande ANAH » (p. 15), sont comprises. Historique : en novembre et décembre, le candidat avait annoncé à l'oral « 5 milliards d'euros de plus par an pour la rénovation » (compte rendu du grand oral de la FNAIM, 08/12/2026), et 5 Md€ aux collectivités et 5 aux bailleurs sociaux (compte rendu du grand oral de la Fédération française du bâtiment, 19/11/2026) ; le Plan Climat, plus récent et écrit, est seul analysé (méthode, § 2, règle 7)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-TVA",
+    "rang": 33,
+    "theme": null,
+    "libelle": "TVA sur le gaz et l'électricité ramenée de 20 % à 5,5 %",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -6.8,
+    "compte": "-6,8",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Selon le compte rendu publié par sa campagne, le candidat a proposé « de ramener la TVA sur le gaz et l'électricité de 20 % à 5,5 % » (matinale de BFMTV et RMC, 07/12/2026) ; la page de la proposition dit « baisser la TVA sur l'énergie », sans taux. Repère : 4,5 Md€ pour l'électricité et 2,3 pour le gaz selon le ministre de l'Économie (2024, rapporté par Moneyvox), soit 6,8 Md€ ; 5 à 5,5 Md€ pour l'électricité (auteur d'un amendement) et 4 Md€ pour le gaz (rapporteur général), à l'Assemblée nationale le 02/11/2026, soit 9,5 Md€. Nous comptons 6,8 Md€ ; autre hypothèse : 9,5 Md€. Les taxes sur l'essence, que le candidat veut « réduire » sans taux, ne sont pas comptées (ligne suivante)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-CARBURANT",
+    "rang": 34,
+    "theme": null,
+    "libelle": "Carburant plafonné à 1,60 € le litre, taxes sur l'essence réduites",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Le candidat propose de plafonner le gazole et le sans-plomb à 1,60 € le litre et de « réduire les taxes sur l'essence », sans dire qui paierait l'écart ni de combien les taxes baisseraient. Rien n'est compté : la mesure n'est pas chiffrable. Ce n'est pas un coût nul."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-NATIONAL",
+    "rang": 35,
+    "theme": null,
+    "libelle": "Nationalisation de BNP Paribas, Société Générale, AXA, EDF, Engie, TotalEnergies et Eiffage, payée en obligations d'État",
+    "annonce_md": 0.0,
+    "annonce": "0,0",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Le Plan Climat chiffre le rachat de sept entreprises « aux alentours de 189 Md€ », payés aux actionnaires en « obligations d'État à 15 ans » (p. 18). L'achat d'actions est une opération financière : il pèse sur la dette, pas sur le déficit, et son remboursement non plus. Les intérêts de ces obligations sont une dépense, comptée sur la ligne suivante. Limites : l'État détient déjà EDF et une part d'Engie, et touche déjà des dividendes ; une banque nationalisée pourrait être classée parmi les administrations publiques, ce que ce calcul ne suppose pas."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": true
+   },
+   {
+    "id": "FR-INTERETS",
+    "rang": 36,
+    "theme": null,
+    "libelle": "Intérêts des obligations émises pour les nationalisations",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -3.78,
+    "compte": "-3,8",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le Plan Climat rembourse les 189 Md€ d'obligations « sur 15 ans à 3 % », avec « 45,4 Md€ d'intérêts au total » (graphique p. 19) : chaque année, un quinzième du principal (12,6 Md€) et les intérêts de ce qui reste dû. Le candidat ne compte pas ces intérêts à part. En 2032, sixième année, il reste 126 Md€ à rembourser : nous comptons 3,78 Md€ d'intérêts (3 % x 126, calcul de l'auteur sur ses paramètres). Autre hypothèse : 5,67 Md€ (3 % x 189), si les obligations ne sont remboursées qu'à leur échéance."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-PROFITS",
+    "rang": 37,
+    "theme": null,
+    "libelle": "Profits des entreprises nationalisées affectés au remboursement des obligations",
+    "annonce_md": 17.6,
+    "annonce": "+17,6",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "non",
+    "verdict": null,
+    "detail": [
+     "Le Plan Climat compte « 17,6 Md€ par an » de « profits industriels socialisés » (dividendes et rachats d'actions de 2025 des seules entreprises industrielles) pour rembourser les obligations (graphique p. 19). Rien n'est compté : ces profits dépendent des résultats futurs des entreprises et des choix de l'État actionnaire, et l'État touche déjà une partie des dividendes d'EDF et d'Engie, sans donnée officielle pour isoler le gain net. Autre hypothèse, la plus favorable au candidat : les 17,6 Md€ annoncés."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-POLE",
+    "rang": 39,
+    "theme": null,
+    "libelle": "Pôle public bancaire : 58,5 à 95,5 Md€ de crédit par an",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Le Plan Climat fait prêter par un pôle public bancaire 58,5 Md€ en 2027 et jusqu'à 95,5 Md€ en 2041, pour la rénovation, le système électrique, la mobilité et l'éducation (graphique p. 19). Un prêt est une opération financière, et le pôle bancaire ne fait pas partie des administrations publiques : rien n'est compté au déficit. Les bonifications que l'État lui verse sont comptées avec le fonds national pour l'emploi et la formation."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": true
+   },
+   {
+    "id": "FR-FONDS500",
+    "rang": 40,
+    "theme": null,
+    "libelle": "Fonds public de 500 Md€ sur cinq ans, en prêts à taux zéro, pour l'industrie et la transition",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": null,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "non",
+    "verdict": null,
+    "detail": [
+     "Le candidat annonce « un fonds public de 500 milliards d'euros sur cinq ans, alimenté par des prêts à taux zéro » (page de la proposition), présenté le 14/12/2026 comme un « plan de relance de 500 milliards d'euros sur cinq ans ». Les prêts sont une opération financière ; le coût du taux zéro, qui dépend du prêteur, non désigné, n'a pas été trouvé : rien n'est compté. Ce n'est pas un coût nul."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-EPR",
+    "rang": 41,
+    "theme": null,
+    "libelle": "Nouveaux réacteurs nucléaires (20 EPR2 et 12 petits réacteurs d'ici 2050), « financée par l'État »",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Le candidat veut construire 20 EPR2 et 12 petits réacteurs d'ici 2050, une transition « organisée et financée par l'État ». Comme pour tous les candidats, ces investissements, financés par le crédit, pèsent sur la dette et non sur le déficit mesuré ici : rien n'est compté."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": true
+   },
+   {
+    "id": "FR-DEFENSE-GEL",
+    "rang": 42,
+    "theme": null,
+    "libelle": "Gel des budgets militaires ; sortie de l'OTAN",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Le candidat propose de « geler les budgets militaires » et de sortir de l'OTAN. Un gel laisse la dépense à son niveau de 2026, la référence de tous les candidats : rien n'est compté. Le prélèvement de 3,5 Md€ sur ce budget pour l'école est compté sur sa ligne."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": true
+   },
+   {
+    "id": "FR-AUTRES",
+    "rang": 43,
+    "theme": null,
+    "libelle": "Audiovisuel public, communes, ministères des Seniors et du Tourisme, assurance climatique publique, relocalisation hors des zones inondables, autoroutes publiques et péages en baisse, véhicule électrique à moins de 10 000 €",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Le candidat promet aussi un financement « plus important et garanti » de l'audiovisuel public, un « choc d'investissement » pour les communes, des ministères des Seniors et du Tourisme, un pôle public de l'assurance, la relocalisation « entièrement prise en charge par l'État » des logements situés en zone inondable, la gestion publique des autoroutes à la fin des concessions avec des péages en forte baisse, et un véhicule électrique produit en France à moins de 10 000 €. Aucune de ces mesures n'a de montant ni de paramètre suffisant : rien n'est compté. Ce ne sont pas des coûts nuls."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   }
+  ],
   "dupont-aignan": [
    {
     "id": "NDA-E1",
