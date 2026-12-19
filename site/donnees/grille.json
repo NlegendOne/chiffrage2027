@@ -8827,10 +8827,10 @@
   },
   "roussel": {
    "liste_a_part": false,
-   "solde_2032": -188.48,
-   "solde_2032_points": -6.24,
-   "solde_avec_fragiles": -188.48,
-   "solde_avec_fragiles_points": -6.24,
+   "solde_2032": -215.48,
+   "solde_2032_points": -7.14,
+   "solde_avec_fragiles": -215.48,
+   "solde_avec_fragiles_points": -7.14,
    "ca_tient": "D",
    "ca_tient_avec_fragiles": "D",
    "composantes": [
@@ -9134,16 +9134,16 @@
      "libelle": "Retraite à 60 ans à taux plein (au-delà du retour à 62 ans)",
      "nature": "coût",
      "montant_candidat": null,
-     "categorie": "non trouvé",
-     "traitement": "A-2026-12-19-57 et 61, niveau 1 : la composante publiée par l'Institut Montaigne se lit sur une page refusée aux robots, demandée à Nicolas ; en attendant, non trouvé",
-     "retenu": null,
-     "favorable": null,
-     "defavorable": null,
-     "milieu": null,
+     "categorie": "chiffrage de l'auteur",
+     "traitement": "A-2026-12-19-57, 61 et 64 : composante de la réforme de 2010 publiée par l'Institut Montaigne (27 Md€ à horizon 2027, S236, copie imprimée par Nicolas) ; pas d'autre hypothèse publiée pour cette composante",
+     "retenu": -27.0,
+     "favorable": -27.0,
+     "defavorable": -27.0,
+     "milieu": -27.0,
      "fragile": false,
      "annonce_2032": 0.0,
      "mesure_type": "retraites_60_ans",
-     "repere": null
+     "repere": "r.retraites_60_ans.2"
     },
     {
      "id": "FR-PENSIONS",
@@ -9529,72 +9529,72 @@
    "variantes": [
     {
      "variante": "floues créditées au montant du candidat",
-     "solde": -90.88,
+     "solde": -117.88,
      "lettre": "D",
-     "solde_avec_fragiles": -90.88,
+     "solde_avec_fragiles": -117.88,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "totaux non détaillés crédités",
-     "solde": -188.48,
+     "solde": -215.48,
      "lettre": "D",
-     "solde_avec_fragiles": -188.48,
+     "solde_avec_fragiles": -215.48,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
-     "solde": -191.98,
+     "solde": -218.98,
      "lettre": "D",
-     "solde_avec_fragiles": -191.98,
+     "solde_avec_fragiles": -218.98,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "floues et totaux non détaillés crédités",
-     "solde": -90.88,
+     "solde": -117.88,
      "lettre": "D",
-     "solde_avec_fragiles": -90.88,
+     "solde_avec_fragiles": -117.88,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "écarts confrontés au milieu",
-     "solde": -191.78,
+     "solde": -218.78,
      "lettre": "D",
-     "solde_avec_fragiles": -191.78,
+     "solde_avec_fragiles": -218.78,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "écarts confrontés au maximum",
-     "solde": -195.08,
+     "solde": -222.08,
      "lettre": "D",
-     "solde_avec_fragiles": -195.08,
+     "solde_avec_fragiles": -222.08,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "chiffrages de l'auteur à l'autre bout",
-     "solde": -251.03,
+     "solde": -278.03,
      "lettre": "D",
-     "solde_avec_fragiles": -251.03,
+     "solde_avec_fragiles": -278.03,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "Emplois nommés hors des 500 000 (hôpital, recherche, forêt, pompiers : 153 000 postes) comptés en plus (9,13 Md€)",
-     "solde": -197.62,
+     "solde": -224.62,
      "lettre": "D",
-     "solde_avec_fragiles": -197.62,
+     "solde_avec_fragiles": -224.62,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
@@ -9603,19 +9603,19 @@
    "remarques": [
     "Documents lus le 19/12/2026 et relevés deux fois, la seconde sans voir la première ; aucun écart de montant entre les deux relevés. Le Plan Climat « Empreinte 2050 » est un document du PCF, de son mouvement de jeunesse et d'une revue, présenté par le candidat le 14/12/2026 et lié depuis son site : il est lu comme un document du candidat. Sa version intégrale, à laquelle le résumé renvoie, n'a pas été trouvée.",
     "Plusieurs mesures changent d'un document à l'autre : le bâti scolaire (5 Md€ par an de prêts dans le Plan Jeunesse, Fonds vert à 10 Md€ par an dans le Plan Climat), la rénovation des logements (5 Md€ de plus par an, ou 5 + 5 Md€, à l'oral ; Anah à 30 Md€ par an dans le Plan Climat), les réacteurs (20 EPR2 et 12 petits réacteurs, ou 20 réacteurs), TotalEnergies (nationalisation, ou entrée au capital). Le document le plus récent est seul analysé. Le budget de la défense est à la fois « gelé » et diminué de 3,5 Md€ pour l'école : les deux sont compatibles.",
-    "Mesures non chiffrées (rien n'est compté, ce ne sont pas des coûts nuls) : retraite à 60 ans au-delà du retour à 62 ans (chiffrage non trouvé à ce jour), revalorisation « immédiate » des pensions, statut des AESH, 32 heures de cours, médecins scolaires, allocation d'autonomie étudiante, carburant à 1,60 €, cotisation des revenus financiers et contribution des grandes fortunes, coût du taux zéro du fonds de 500 Md€, et plusieurs promesses sans montant (audiovisuel public, communes, ministères, assurance, autoroutes).",
+    "Mesures non chiffrées (rien n'est compté, ce ne sont pas des coûts nuls) : revalorisation « immédiate » des pensions, statut des AESH, 32 heures de cours, médecins scolaires, allocation d'autonomie étudiante, carburant à 1,60 €, cotisation des revenus financiers et contribution des grandes fortunes, coût du taux zéro du fonds de 500 Md€, et plusieurs promesses sans montant (audiovisuel public, communes, ministères, assurance, autoroutes).",
     "Mesures sans effet budgétaire chiffrable, citées sans ligne : égalité salariale entre femmes et hommes en un an, 60 % de la commande publique aux entreprises françaises, aides publiques conditionnées à l'emploi et à l'écologie, suppression de Parcoursup et de MonMaster, congé payé en cas de chaleur extrême, retour de l'eau en régie publique, service public vétérinaire, production d'un million de véhicules électriques en France."
    ],
    "solde_annonce": {
     "solde_md": 72.6,
     "annonces_chiffrees": 14,
     "mention": null,
-    "ecart_md": 261.08,
+    "ecart_md": 288.08,
     "postes": {
      "économies et recettes non détaillées ou non créditées": 97.6,
      "mesures juridiquement fragiles": 0.0,
      "chiffres corrigés par un repère": 9.31,
-     "mesures que le candidat ne chiffre pas": 154.18,
+     "mesures que le candidat ne chiffre pas": 181.18,
      "autres lectures de l'auteur": 0.0
     },
     "dont_credite_au_seul_chiffre_du_candidat": 3.5

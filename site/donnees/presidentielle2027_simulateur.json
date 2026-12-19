@@ -9690,10 +9690,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -188.48,
-          "solde_2032_points": -6.24,
-          "solde_avec_fragiles_md": -188.48,
-          "solde_avec_fragiles_points": -6.24,
+          "solde_2032_md": -215.48,
+          "solde_2032_points": -7.14,
+          "solde_avec_fragiles_md": -215.48,
+          "solde_avec_fragiles_points": -7.14,
           "part_du_chemin": null,
           "mesures_fragiles": [],
           "variantes_qui_changent_la_lettre": [],
@@ -9702,7 +9702,7 @@
             "solde_points": 2.4,
             "annonces_chiffrees": 14,
             "mention": null,
-            "ecart_md": 261.08,
+            "ecart_md": 288.08,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -9714,7 +9714,7 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 154.18
+                "montant_md": 181.18
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
@@ -9727,7 +9727,7 @@
               "pourquoi": "le bilan ne porte que sur le « circuit 3 » ; ses autres montants s'y ajoutent : profits des entreprises nationalisées (+17,6), aides à la construction (-15), police (-1) ; les 90 000 enseignants et les 3,5 Md€ pris à la défense s'annulent ; la recette de la fraude n'arrive selon lui qu'« au bout d'une dizaine d'années »"
             }
           },
-          "solde_strict_md": -191.98,
+          "solde_strict_md": -218.98,
           "credite_au_seul_chiffre_md": 3.5
         },
         "il_dit_vrai": {
@@ -9784,7 +9784,7 @@
         "remarques": [
           "Documents lus le 19/12/2026 et relevés deux fois, la seconde sans voir la première ; aucun écart de montant entre les deux relevés. Le Plan Climat « Empreinte 2050 » est un document du PCF, de son mouvement de jeunesse et d'une revue, présenté par le candidat le 14/12/2026 et lié depuis son site : il est lu comme un document du candidat. Sa version intégrale, à laquelle le résumé renvoie, n'a pas été trouvée.",
           "Plusieurs mesures changent d'un document à l'autre : le bâti scolaire (5 Md€ par an de prêts dans le Plan Jeunesse, Fonds vert à 10 Md€ par an dans le Plan Climat), la rénovation des logements (5 Md€ de plus par an, ou 5 + 5 Md€, à l'oral ; Anah à 30 Md€ par an dans le Plan Climat), les réacteurs (20 EPR2 et 12 petits réacteurs, ou 20 réacteurs), TotalEnergies (nationalisation, ou entrée au capital). Le document le plus récent est seul analysé. Le budget de la défense est à la fois « gelé » et diminué de 3,5 Md€ pour l'école : les deux sont compatibles.",
-          "Mesures non chiffrées (rien n'est compté, ce ne sont pas des coûts nuls) : retraite à 60 ans au-delà du retour à 62 ans (chiffrage non trouvé à ce jour), revalorisation « immédiate » des pensions, statut des AESH, 32 heures de cours, médecins scolaires, allocation d'autonomie étudiante, carburant à 1,60 €, cotisation des revenus financiers et contribution des grandes fortunes, coût du taux zéro du fonds de 500 Md€, et plusieurs promesses sans montant (audiovisuel public, communes, ministères, assurance, autoroutes).",
+          "Mesures non chiffrées (rien n'est compté, ce ne sont pas des coûts nuls) : revalorisation « immédiate » des pensions, statut des AESH, 32 heures de cours, médecins scolaires, allocation d'autonomie étudiante, carburant à 1,60 €, cotisation des revenus financiers et contribution des grandes fortunes, coût du taux zéro du fonds de 500 Md€, et plusieurs promesses sans montant (audiovisuel public, communes, ministères, assurance, autoroutes).",
           "Mesures sans effet budgétaire chiffrable, citées sans ligne : égalité salariale entre femmes et hommes en un an, 60 % de la commande publique aux entreprises françaises, aides publiques conditionnées à l'emploi et à l'écologie, suppression de Parcoursup et de MonMaster, congé payé en cas de chaleur extrême, retour de l'eau en régie publique, service public vétérinaire, production d'un million de véhicules électriques en France."
         ],
         "documents_lus": [
