@@ -448,11 +448,11 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 Deux fiches sont gardées à leur adresse, hors de la grille et des pages interactives.
 
-Bernard Cazeneuve ne remplit plus, au 10 décembre 2026, le critère du dossier : aucun sondage d'intentions de vote publié depuis le 10 septembre 2026 ne l'a testé (choix de l'auteur du 10/12/2026, annexe B). Sa fiche est gardée telle qu'elle était à cette date ; il y reviendra s'il remplit de nouveau le critère.
+Bernard Cazeneuve ne remplit plus, au 10 décembre 2026, le critère du dossier : aucun sondage d'intentions de vote publié depuis le 10 septembre 2026 ne l'a testé (choix de l'auteur du 10/12/2026, annexe B). Le 18 décembre 2026, il a annoncé son soutien à la candidature de Raphaël Glucksmann, lors d'une conférence de presse commune (LCP, S551) : sa candidature est tenue pour retirée à cette date (choix de l'auteur du 19/12/2026). Sa fiche est gardée telle qu'elle était au 10 décembre 2026.
 
 #### Bernard Cazeneuve (La Convention)
 
-*Candidat de La Convention, candidature annoncée mi-juillet 2026 (Le Parisien) ; hors du dossier depuis le 10 décembre 2026, aucun sondage d'intentions de vote ne l'ayant testé depuis le 10 septembre 2026. Programme analysé : lettre « Tenir la promesse de la France » (15 juillet 2026, 86 p., S92), lue en entier, et synthèse des mesures (sans date, S233), le 15/11/2026.*
+*Candidat de La Convention, candidature annoncée mi-juillet 2026 (Le Parisien) ; hors du dossier depuis le 10 décembre 2026, aucun sondage d'intentions de vote ne l'ayant testé depuis le 10 septembre 2026 ; soutien à la candidature de Raphaël Glucksmann annoncé le 18 décembre 2026. Programme analysé : lettre « Tenir la promesse de la France » (15 juillet 2026, 86 p., S92), lue en entier, et synthèse des mesures (sans date, S233), le 15/11/2026.*
 
 **En une phrase.** Hors du dossier depuis le 10 décembre 2026. Jusque-là sur la liste à part : une seule mesure chiffrable, l'aide d'au moins 2 000 € par étudiant boursier ; le signe du solde n'est pas établi.
 
@@ -543,7 +543,7 @@ Le premier tour aura lieu le dimanche 18 avril 2027, le second le dimanche 2 mai
 | --- | --- | --- |
 | Dans la grille (11) | Gabriel Attal, Nicolas Dupont-Aignan, Raphaël Glucksmann, Marine Le Pen, David Lisnard, Jean-Luc Mélenchon, Édouard Philippe, Natacha Polony, Bruno Retailleau, Dominique de Villepin, Éric Zemmour | Au moins trois mesures chiffrées ou chiffrables |
 | Liste à part (2) | Teddy Riner, Fabien Roussel | Signe du solde non établi : aucun programme chiffré publié au 28/11/2026 (Riner) ; aucun programme 2027 publié au 28/11/2026 (Roussel) |
-| Hors du dossier (3) | Bernard Cazeneuve, François Ruffin, Marine Tondelier | Cazeneuve : aucun sondage d'intentions de vote ne l'a testé depuis le 10 septembre 2026 ; Ruffin : candidature retirée le 21 novembre 2026 ; Tondelier : candidature retirée le 13 décembre 2026. Fiches gardées en fin de section, hors grille |
+| Hors du dossier (3) | Bernard Cazeneuve, François Ruffin, Marine Tondelier | Cazeneuve : aucun sondage d'intentions de vote ne l'a testé depuis le 10 septembre 2026, puis soutien à Raphaël Glucksmann le 18 décembre 2026 ; Ruffin : candidature retirée le 21 novembre 2026 ; Tondelier : candidature retirée le 13 décembre 2026. Fiches gardées en fin de section, hors grille |
 
 Depuis le 10 décembre 2026 (choix de l'auteur), le dossier analyse les candidats déclarés qui obtiennent au moins 2 % des suffrages exprimés dans au moins une hypothèse de premier tour d'un sondage publié dans les trois derniers mois, dont la notice est déposée à la Commission des sondages. Ce critère fait entrer Nicolas Dupont-Aignan (jusqu'à 3,5 %, Ifop, enquête des 27 au 30 novembre 2026, S490) et sortir Bernard Cazeneuve. Nathalie Arthaud, François Asselineau et Xavier Bertrand n'atteignent 2 % dans aucun sondage de la période ; une personne qui ne s'est pas déclarée n'est pas analysée. Le critère est vérifié chaque semaine.
 
@@ -2162,7 +2162,7 @@ Candidatures relevées le 14/11/2026. Groupes : (a) déclarés avec un programme
 | Éric Zemmour | Reconquête | Annoncée le 17 septembre 2026 (BFMTV), officialisée le 10 novembre 2026 sur TF1 ([La Gazette France avec l'AFP](https://www.lagazettefrance.fr/article/eric-zemmour-annonce-sa-candidature-a-la-presidentielle)) | (b) | Aucune |
 | François Ruffin | Debout ! | Campagne lancée le 25 avril 2026 à Lyon ([Lyon Capitale](https://www.lyoncapitale.fr/?p=495954)) ; candidature retirée le 21 novembre 2026 | retiré | Sans objet |
 | Natacha Polony | Mouvement « Nous sommes la France » | 14 octobre 2026 (France Inter) | (b) | Aucune |
-| Bernard Cazeneuve | La Convention | Mi-juillet 2026 (Le Parisien) ; hors du dossier depuis le 10 décembre 2026 | (b) | Aucune |
+| Bernard Cazeneuve | La Convention | Mi-juillet 2026 (Le Parisien) ; hors du dossier depuis le 10 décembre 2026 ; soutien à la candidature de Raphaël Glucksmann annoncé le 18 décembre 2026, candidature tenue pour retirée ([LCP](https://lcp.fr/actualites/presidentielle-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de-raphael)) | retiré | Sans objet |
 | Fabien Roussel | PCF | 6 septembre 2026 | (b) | Aucune |
 | Xavier Bertrand | Mouvement Nous France ; président LR des Hauts-de-France selon l'AFP, candidature indépendante annoncée ([LCP, 03/08/2026](https://lcp.fr/actualites/presidentielle-xavier-bertrand-indique-tester-ses-idees-et-envisager-de-concourir-en)) | A dit le 27 août 2026 qu'il serait candidat ; déclaration officielle annoncée pour la fin de l'année ([LCP](https://lcp.fr/actualites/2027-figure-de-la-droite-xavier-bertrand-confirme-qu-il-sera-candidat-a-l-election)) | (b), sans programme | Refuse une primaire |
 | Teddy Riner | Sans étiquette | 9 novembre 2026 | (b), sans programme | Aucune |
@@ -2314,7 +2314,7 @@ Ces candidatures ont été relevées au 14/11/2026 ; Xavier Bertrand, Nathalie A
 [[historique:annonces_modifiees]]
 ## Corrections
 
-Cette section date chaque correction apportée au rapport après sa première publication. Dernière mise à jour : 17 décembre 2026 (données au 17 décembre 2026).
+Cette section date chaque correction apportée au rapport après sa première publication. Dernière mise à jour : 19 décembre 2026 (données au 17 décembre 2026).
 
 Les corrections sont rangées en trois rubriques, la plus récente d'abord dans chacune : annonces et programmes des candidats ; méthode, choix de calcul et présentation ; erreurs corrigées et données mises à jour. Le tableau qui ouvre la section reprend les résultats de la grille qui ont changé.
 
@@ -2858,6 +2858,7 @@ Les pages ont été consultées entre le 13 et le 15 novembre 2026, du 23 au 24 
 | S548 | [Observatoire des marchés de détail de l'électricité et du gaz naturel, 2e trimestre 2026 (tableaux 1 et 2)](https://www.cre.fr/fileadmin/Documents/Rapports_et_etudes/2026/Observatoire_T2_2026.pdf) | Commission de régulation de l'énergie ; lu le 17/12/2026 | 2026-09-30 |
 | S549 | [Guide 2026 de la fiscalité des énergies : tarifs de l'accise sur l'électricité](https://www.ecologie.gouv.fr/sites/default/files/documents/Guide%202026%20sur%20fiscalit%C3%A9%20des%20%C3%A9nergies.pdf) | Ministère de la Transition écologique ; extrait relu le 17/12/2026 | consulté le 2026-12-17 |
 | S550 | [Circulaire n° DGOS/FIP1/2026/59 du 28 mai 2026 : financement des études médicales, coût de référence 2026](https://www.fhf.fr/sites/default/files/2026-06/SFHH2610212C.pdf) | Ministère de la Santé (DGOS) ; lu le 17/12/2026 | 2026-05-28 |
+| S551 | [Présidentielle 2027 : Bernard Cazeneuve officialise son soutien à la candidature de Raphaël Glucksmann](https://lcp.fr/actualites/presidentielle-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de-raphael) | LCP ; lu le 19/12/2026 | 2026-12-18 |
 
 ### Documents cités sans identifiant
 
