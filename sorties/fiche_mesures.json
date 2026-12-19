@@ -5377,7 +5377,26 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat ne chiffre pas la mesure. Nous comptons le bas de sa fourchette : 898 400 enseignants (Institut Montaigne, 2022, effectifs de 2020) x 135 € x 12 = 1,46 Md€. Autre hypothèse, à 300 € : 3,23 Md€."
+     "Le candidat ne chiffre pas la mesure. Il la dit financée par la baisse du nombre d'élèves : « à taux d'encadrement constant, ce recul libère plus de 3 milliards d'euros par an en fin de quinquennat », ces moyens allant « jusqu'au dernier euro » aux rémunérations (mesure 15 de son site, S558). Une baisse d'effectifs ne donne pas d'économie dans nos calculs, pour tous les candidats : ce financement n'est pas crédité. Nous comptons le bas de sa fourchette : 898 400 enseignants (Institut Montaigne, 2022, effectifs de 2020) x 135 € x 12 = 1,46 Md€. Autre hypothèse, à 300 € : 3,23 Md€. Historique : jusqu'au 19/12/2026, le texte ne citait pas ce financement."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "R-ase",
+    "rang": 45,
+    "theme": null,
+    "libelle": "Aide sociale à l'enfance : 30 000 postes vacants pourvus (hausse de 20 % des salaires non chiffrée)",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -1.791,
+    "compte": "-1,8",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le candidat écrit que l'aide sociale à l'enfance « reste aux départements, dans un cadre national plus clair, fixé par la loi », avec « 30 000 postes vacants pourvus, salaires relevés de 20 % » et des pénalités pour les départements qui ne le respectent pas (dossier de presse « Protéger nos enfants », 15/12/2026, p. 7, S556). C'est une obligation fixée par la loi : son coût compte dans le solde des administrations publiques, départements compris (méthode, § 2). Le candidat ne la chiffre pas. Nous comptons les 30 000 postes, nombre donné par le candidat : 30 000 x 59 700 € = 1,79 Md€, même coût par poste que pour les autres candidats ; une partie de ces emplois relève d'associations financées par les départements, le coût commun s'y applique par convention. La hausse de 20 % des salaires n'est pas comptée : la masse salariale des personnels de l'aide sociale à l'enfance n'a pas été trouvée dans une source officielle ; ce n'est pas un coût nul. Pas d'autre hypothèse."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -5515,7 +5534,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Mesure précise (hausse de 20 % des rémunérations enseignantes, sur cinq ans), que le candidat ne chiffre pas et dont il ne dit pas le financement. Chiffrage d'un tiers (Institut Montaigne, 2022) : 6,67 Md€ pour +20 % à tous les enseignants en activité du primaire et du secondaire. Nous comptons 6,67 Md€. Autre hypothèse : 7,3 Md€, supérieur compris. Même repère que pour Édouard Philippe. Historique : jusqu'au 16/12/2026, rien n'était compté, la hausse étant lue comme comprise dans les 40 Md€ de « modernisation » ; aucune source ne dit que ces 40 Md€ financent des hausses de rémunération. Jusqu'au 6 décembre 2026, 5,1 Md€, estimation faite pour une hausse concentrée sur les débuts et milieux de carrière, que le candidat n'annonce pas."
+     "Mesure précise (hausse de 20 % des rémunérations enseignantes, sur cinq ans), que le candidat ne chiffre pas. Il la dit financée en partie par la baisse du nombre d'élèves : « 6 milliards d'euros d'économies attendues de la baisse démographique, à encadrement constant », dont « au moins deux milliards au reste de la réforme, notamment aux rémunérations » (entretien à Valeurs actuelles, repris par son mouvement le 18/12/2026, S555). Une baisse d'effectifs ne donne pas d'économie dans nos calculs, pour tous les candidats : ce financement n'est pas crédité, et la hausse est comptée en entier. Chiffrage d'un tiers (Institut Montaigne, 2022) : 6,67 Md€ pour +20 % à tous les enseignants en activité du primaire et du secondaire. Nous comptons 6,67 Md€. Autre hypothèse : 7,3 Md€, supérieur compris. Même repère que pour Édouard Philippe. Historique : jusqu'au 19/12/2026, le texte disait que le candidat ne donnait pas le financement ; jusqu'au 16/12/2026, rien n'était compté, la hausse étant lue comme comprise dans les 40 Md€ de « modernisation » ; aucune source ne dit que ces 40 Md€ financent des hausses de rémunération. Jusqu'au 6 décembre 2026, 5,1 Md€, estimation faite pour une hausse concentrée sur les débuts et milieux de carrière, que le candidat n'annonce pas."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -5572,7 +5591,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat annonce 20 000 places. Nous comptons leur fonctionnement : 20 000 x 365 x 129,33 € (ministère de la Justice, coût moyen de 2024) = 0,94 Md€. Pas d'autre hypothèse. Le candidat ne dit pas si ce nombre comprend les programmes déjà engagés (programme de 2018 porté à 18 000 places nettes par la loi de 2023, dont 5 531 créées fin octobre 2025, et plan de 3 000 places modulaires de 2025 : S459 à S461) : les places sont lues comme s'y ajoutant et comptées en entier ; le recouvrement n'est pas établi et n'est pas déduit, faute du nombre de places que ces programmes ouvriront d'ici 2032 (non trouvé ; choix de l'auteur du 7 décembre 2026)."
+     "Le candidat annonce 20 000 places. Nous comptons leur fonctionnement : 20 000 x 365 x 129,33 € (ministère de la Justice, coût moyen de 2024) = 0,94 Md€. Le compte rendu du meeting de Lyon publié par son mouvement le 18/12/2026 écrit « 20 000 à 30 000 places » (S557) ; dans la transcription du discours du 13/12/2026, il dit « ces 20000 places » : nous gardons ses mots (choix de l'auteur du 19/12/2026). Pas d'autre hypothèse. Le candidat ne dit pas si ce nombre comprend les programmes déjà engagés (programme de 2018 porté à 18 000 places nettes par la loi de 2023, dont 5 531 créées fin octobre 2025, et plan de 3 000 places modulaires de 2025 : S459 à S461) : les places sont lues comme s'y ajoutant et comptées en entier ; le recouvrement n'est pas établi et n'est pas déduit, faute du nombre de places que ces programmes ouvriront d'ici 2032 (non trouvé ; choix de l'auteur du 7 décembre 2026)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -5922,6 +5941,25 @@
     "detail": [
      "CESE : 34 M€ de crédits de paiement au PLF 2027 (Sénat). CESER : 50 à 60 M€ de budgets cumulés, ordre de grandeur de l'exposé des motifs d'une proposition de loi (Assemblée nationale, 2024) ; aucune donnée officielle consolidée trouvée. Écart : de 0,906 à 0,916 Md€. Origine : donnée officielle (Sénat, PLF 2027) ; ordre de grandeur d'une proposition de loi (Assemblée nationale), 2024 et 2027.",
      "Dans le solde de 2032 : Le candidat annonce 1 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Repère : le budget du CESE, 34 M€ de crédits de paiement au PLF 2027 (Sénat), et les budgets cumulés des CESER, 50 à 60 M€ selon l'exposé des motifs d'une proposition de loi qui demande leur suppression (Assemblée nationale, 2024 ; aucune donnée officielle consolidée trouvée), soit 0,084 à 0,094 Md€. Nous comptons 0,094 Md€, avec le plus petit écart de nos fourchettes (0,906 Md€), mais seulement dans le solde avec les mesures juridiquement fragiles : le CESE est institué par la Constitution (art. 69 à 71), comme pour Nicolas Dupont-Aignan. Autre hypothèse : 0,084 Md€ (écart de 0,916 Md€). Le montant reste confronté pour « Chiffres fiables ? ». Historique : ligne entrée le 14/12/2026 ; jusque-là, cette économie était comprise dans le total non détaillé."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "L-ime",
+    "rang": 29,
+    "theme": null,
+    "libelle": "Plan pour 20 000 enfants supplémentaires en structures spécialisées : « environ un milliard d'euros »",
+    "annonce_md": -1.0,
+    "annonce": "-1,0",
+    "compte_md": -1.0,
+    "compte": "-1,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Le candidat annonce « un plan permettant de prendre en charge 20 000 enfants supplémentaires sur le quinquennat » dans des structures spécialisées, et ajoute : « Lorsque les économies liées à la démographie scolaire seront arrivées à plein régime, je propose d'y consacrer environ un milliard d'euros » (entretien à Valeurs actuelles, repris en entier par son mouvement le 18/12/2026, S555). Il n'existe aucun repère. Nous lisons ce milliard comme un montant annuel, atteint en fin de mandat (choix de l'auteur du 19/12/2026), et nous comptons 1,0 Md€ en entier : c'est un coût annoncé, et la baisse du nombre d'élèves qui doit le financer n'est pas créditée, pour tous les candidats (méthode, § 2). Autre hypothèse : un milliard en tout sur le quinquennat, soit 0,2 Md€ par an."
     ],
     "phare": false,
     "hors_annonce": false,

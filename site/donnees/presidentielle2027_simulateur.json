@@ -1,6 +1,6 @@
 {
   "meta": {
-    "date_recherche": "2026-12-17",
+    "date_recherche": "2026-12-19",
     "version": "données du 12/12/2026 (méthode gelée le 15/11/2026 ; corrections du 29 novembre et du 5 décembre 2026 : dernières sources relues sur les documents, agrégateurs retirés, six cas laissés ouverts tranchés ; une erreur d'attribution corrigée et un repère introuvable retiré ; fiche de Gabriel Attal refaite sur sa brochure du 2 décembre 2026 ; précisions de méthode du 5 décembre 2026, dont un seuil de 3 % sous lequel un écart est tenu pour nul ; soldes modifiés pour Gabriel Attal, David Lisnard, Jean-Luc Mélenchon, Édouard Philippe, Bruno Retailleau, Marine Tondelier et Éric Zemmour ; une lettre modifiée, « Chiffres fiables ? » de Gabriel Attal, de D à C ; variantes de calcul et libellés de cinq verdicts corrigés le 6 décembre 2026, sans solde ni lettre modifiés ; précédente version publiée : données du 28/11/2026)",
     "perimetre": "Élection présidentielle française des 18 avril et 2 mai 2027. Depuis le 10/12/2026, le dossier analyse les candidats déclarés qui obtiennent au moins 2 % des suffrages exprimés dans au moins une hypothèse de premier tour d'un sondage d'intentions de vote publié dans les trois derniers mois, dont la notice est déposée à la Commission des sondages (méthode, § 1). Jusque-là, il analysait les candidats au-dessus de 3 % de moyenne des sondages et des candidats ajoutés par l'auteur (liste du 15/11/2026). Un candidat qui ne remplit plus le critère garde sa fiche, hors grille, avec son statut daté.",
     "reference_pib": {
@@ -5490,11 +5490,11 @@
         "ca_tient": {
           "lettre": "B",
           "lettre_avec_fragiles": "B",
-          "solde_2032_md": 41.34,
-          "solde_2032_points": 1.37,
-          "solde_avec_fragiles_md": 44.94,
-          "solde_avec_fragiles_points": 1.49,
-          "part_du_chemin": 0.57,
+          "solde_2032_md": 39.55,
+          "solde_2032_points": 1.31,
+          "solde_avec_fragiles_md": 43.15,
+          "solde_avec_fragiles_points": 1.43,
+          "part_du_chemin": 0.546,
           "mesures_fragiles": [
             {
               "mesure": "Cinq ans de séjour pour les prestations (conditionnés au référendum)",
@@ -5508,38 +5508,52 @@
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "floues créditées au montant du candidat",
-              "solde_md": 98.14,
+              "solde_md": 96.35,
               "lettre": "A",
-              "solde_avec_fragiles_md": 101.74,
+              "solde_avec_fragiles_md": 99.95,
               "lettre_avec_fragiles": "A"
             },
             {
               "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
-              "solde_md": -25.96,
+              "solde_md": -27.75,
               "lettre": "D",
-              "solde_avec_fragiles_md": -22.36,
+              "solde_avec_fragiles_md": -24.15,
               "lettre_avec_fragiles": "D"
             },
             {
               "variante": "floues et totaux non détaillés crédités",
-              "solde_md": 98.14,
+              "solde_md": 96.35,
               "lettre": "A",
-              "solde_avec_fragiles_md": 101.74,
+              "solde_avec_fragiles_md": 99.95,
               "lettre_avec_fragiles": "A"
             },
             {
               "variante": "écarts confrontés au milieu",
-              "solde_md": 34.97,
+              "solde_md": 33.18,
               "lettre": "C",
-              "solde_avec_fragiles_md": 38.02,
-              "lettre_avec_fragiles": "B"
+              "solde_avec_fragiles_md": 36.23,
+              "lettre_avec_fragiles": "C"
             },
             {
               "variante": "écarts confrontés au maximum",
-              "solde_md": 28.61,
+              "solde_md": 26.81,
               "lettre": "C",
-              "solde_avec_fragiles_md": 31.11,
+              "solde_avec_fragiles_md": 29.31,
               "lettre_avec_fragiles": "C"
+            },
+            {
+              "variante": "chiffrages de l'auteur à l'autre bout",
+              "solde_md": 36.06,
+              "lettre": "C",
+              "solde_avec_fragiles_md": 39.66,
+              "lettre_avec_fragiles": "B"
+            },
+            {
+              "variante": "CVAE au coût annoncé (4,3)",
+              "solde_md": 35.25,
+              "lettre": "C",
+              "solde_avec_fragiles_md": 38.85,
+              "lettre_avec_fragiles": "B"
             }
           ],
           "annonce": {
@@ -5547,7 +5561,7 @@
             "solde_points": 4.69,
             "annonces_chiffrees": 41,
             "mention": null,
-            "ecart_md": 100.2,
+            "ecart_md": 101.99,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -5563,7 +5577,7 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 3.84
+                "montant_md": 5.63
               },
               {
                 "poste": "autres lectures de l'auteur",
@@ -5580,7 +5594,7 @@
               "pourquoi": "il chiffre des coûts hors de ses totaux, que nous ajoutons : intelligence artificielle (9,8 sur cinq ans, soit 1,96 par an), éloignements (2,4), fonds France Production (0,2)"
             }
           },
-          "solde_strict_md": -25.96,
+          "solde_strict_md": -27.75,
           "credite_au_seul_chiffre_md": 67.3
         },
         "il_dit_vrai": {
@@ -6584,10 +6598,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -241.86,
-          "solde_2032_points": -8.01,
-          "solde_avec_fragiles_md": -239.07,
-          "solde_avec_fragiles_points": -7.92,
+          "solde_2032_md": -242.86,
+          "solde_2032_points": -8.04,
+          "solde_avec_fragiles_md": -240.07,
+          "solde_avec_fragiles_points": -7.95,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -6601,9 +6615,9 @@
           ],
           "variantes_qui_changent_la_lettre": [],
           "annonce": {
-            "solde_md": 4.8,
-            "solde_points": 0.16,
-            "annonces_chiffrees": 14,
+            "solde_md": 3.8,
+            "solde_points": 0.13,
+            "annonces_chiffrees": 15,
             "mention": null,
             "ecart_md": 246.66,
             "postes": [
@@ -6632,7 +6646,7 @@
             "annonce_globale": null,
             "bilan_candidat": null
           },
-          "solde_strict_md": -245.86,
+          "solde_strict_md": -246.86,
           "credite_au_seul_chiffre_md": 4.0
         },
         "il_dit_vrai": {
@@ -6692,7 +6706,8 @@
           "doublement des procureurs chiffré par l'auteur ; les autres magistrats restent non chiffrés.",
           "Entretien au Figaro Magazine du 26/11/2026 (sécurité, justice, immigration) : aucun montant budgétaire nouveau. Mesures nouvelles sans montant, non chiffrées : réseau d'établissements disciplinaires pour jeunes délinquants, revalorisation financière des enquêteurs, fin de la carte scolaire « au moins en milieu urbain », titres de séjour légaux « en dessous de 100 000 par an ». Économie annoncée sans montant, non créditée : détenus dangereux accueillis dans les prisons de pays partenaires contre « un accord financier inférieur à 130 euros par place ». Les « 30 000 places de prison » qui « manquent » sont un constat : l'engagement compté reste celui de son site, vingt mille places.",
           "Capitalisation des retraites : comptée depuis le 06/12/2026, un point de PIB par an (30,2 Md€), le plus élevé de ses deux chiffres du 22/11/2026 ; trois points de cotisation, environ 22,2 Md€, dans l'autre hypothèse. Les pistes de financement de la transition (désindexation des pensions au-dessus d'au moins 2 000 € et abattement de 10 % « certaines années ») n'ont pas de durée : non créditées.",
-          "Nouveaux réacteurs nucléaires (EPR2) : six EPR (site du candidat, page écologie). Hors du solde, pour tous les programmes : le financement prévu est un prêt de l'État à EDF, qui pèse sur la dette et non sur le déficit que mesure la grille ; le coût pour l'État de la bonification de ce prêt, qui toucherait le déficit, n'est chiffré par aucune source lue (non trouvé) ; le contrat de prix garanti ne joue qu'après la mise en service, visée en 2038 pour le premier réacteur (EDF, 18 décembre 2025). La Commission européenne examine ces aides depuis le 31 mars 2026. Non vérifié : le traitement, en comptabilité nationale, d'un prêt public dont le remboursement serait jugé incertain."
+          "Nouveaux réacteurs nucléaires (EPR2) : six EPR (site du candidat, page écologie). Hors du solde, pour tous les programmes : le financement prévu est un prêt de l'État à EDF, qui pèse sur la dette et non sur le déficit que mesure la grille ; le coût pour l'État de la bonification de ce prêt, qui toucherait le déficit, n'est chiffré par aucune source lue (non trouvé) ; le contrat de prix garanti ne joue qu'après la mise en service, visée en 2038 pour le premier réacteur (EDF, 18 décembre 2025). La Commission européenne examine ces aides depuis le 31 mars 2026. Non vérifié : le traitement, en comptabilité nationale, d'un prêt public dont le remboursement serait jugé incertain.",
+          "Défense : le compte rendu du meeting de Lyon publié par son mouvement le 18/12/2026 écrit qu'il veut « porter l'effort de défense à 3 % du PIB en trois ans » ; la transcription du discours du 13/12/2026 n'en dit rien. Rien n'est compté sur ce seul compte rendu, tant que le candidat ne le dit pas lui-même (choix de l'auteur du 19/12/2026)."
         ],
         "documents_lus": [
           "S224",
@@ -14404,6 +14419,34 @@
       "auteur": "Haut Conseil des finances publiques",
       "date": "2026-12-17",
       "url": "https://www.hcfp.fr/liste-avis/avis-ndeg2026-7-previsions-revisees-lois-de-finances-2027"
+    },
+    {
+      "id": "S555",
+      "titre": "« Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative » : entretien repris en entier (18 décembre 2026)",
+      "auteur": "Nouvelle Énergie, site de David Lisnard",
+      "date": "2026-12-18",
+      "url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/"
+    },
+    {
+      "id": "S556",
+      "titre": "Dossier de presse « Protéger nos enfants » (7 p., thème mis en ligne le 15 décembre 2026)",
+      "auteur": "Bruno Retailleau, site de campagne",
+      "date": "2026-12-15",
+      "url": "https://www.avecretailleau.fr/api/media/file/BR%20Dossier%20presse%20Proteger%20nos%20enfants.pdf"
+    },
+    {
+      "id": "S557",
+      "titre": "« À Lyon, le souffle de l'espoir » : compte rendu du meeting du 13 décembre 2026, rédigé par le mouvement (18 décembre 2026)",
+      "auteur": "Nouvelle Énergie, site de David Lisnard",
+      "date": "2026-12-18",
+      "url": "https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/"
+    },
+    {
+      "id": "S558",
+      "titre": "Mesure 15 « Concentrer le primaire et le collège sur les savoirs » (page mise à jour le 15 décembre 2026)",
+      "auteur": "Bruno Retailleau, site de campagne",
+      "date": "2026-12-15",
+      "url": "https://www.avecretailleau.fr/projet/mesure/concentrer-le-primaire-et-le-college-sur-les-savoirs"
     }
   ]
 }
