@@ -6,6 +6,11 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 21/12/2026, suite | **Fabien Roussel, contradictions relevées.** La double rel",
+"nombres": []
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 21/12/2026 | **« Chiffres fiables ? » : pourcentage tronqué.** La part des mon",
 "nombres": [
 "9,95",
@@ -2360,6 +2365,16 @@
 {
 "section": "### Méthode, choix de calcul et présentation",
 "debut": "**Ce qui change dans la méthode.** Un « solde strict » est publié à côté du sold",
+"nombres": []
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Roussel : la relecture de ses contradictions, due avant la publicatio",
+"nombres": []
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Fabien Roussel : la relecture de ses contradictions, faite après coup (21 déce",
 "nombres": []
 },
 {
