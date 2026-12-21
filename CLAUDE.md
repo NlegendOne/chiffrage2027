@@ -55,7 +55,7 @@ Forme : français, direct et pédagogique, aucun tiret cadratin. Montants en Md�
 - « Choix de l'auteur du <date> ». Aucun numéro de lot, code de ligne ni note de travail à l'écran.
 - « Retenu » plutôt que « au bout favorable », « autre hypothèse » plutôt que « autre bout ». Décimale à virgule.
 - Les heures se lisent à l'horloge (`TZ=Europe/Paris date`), jamais de tête.
-- Un site qui refuse la lecture (franceinfo, Légifrance, annexes du PLF sur budget.gouv.fr) ou dont le robots.txt exclut les robots d'Anthropic (à lire avant d'ouvrir une page d'un site nouveau, agents compris) : donner le lien à Nicolas, qui l'ouvre dans son navigateur. Une protection anti-robot ne se contourne pas.
+- Le fichier robots.txt d'un site n'est pas vérifié avant sa lecture (décision de Nicolas du 21/12/2026). Un site qui refuse la lecture ou que l'outil de lecture refuse (franceinfo, Légifrance, annexes du PLF sur budget.gouv.fr) : donner le lien à Nicolas, qui l'ouvre dans son navigateur. Un refus et une protection anti-robot ne se contournent pas.
 
 ## Tenir ces consignes courtes
 
