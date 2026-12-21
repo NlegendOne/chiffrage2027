@@ -319,7 +319,9 @@ def energie(inp, p=P):
     prix_ht = p["prix_carb"][inp.get("carburant", "gazole")] / 1.2   # prix moyen 2026 hors TVA
     litres, facture = float(inp.get("litres", 0)), float(inp.get("facture", 0))
     return {"tva_carb": 0.145 * litres * prix_ht, "tva_elec": 0.145 * facture / 1.2, "accises": litres * acc / 3 * 1.2, "carb40": litres * 0.40,
-            "tva_accise": 0.20 * acc * litres, "carb13": litres * 0.13}   # Dupont-Aignan (H2) : TVA sur l'accise, calcul de l'auteur et chiffre du candidat
+            "tva_accise": 0.20 * acc * litres, "carb13": litres * 0.13,
+            # Roussel (registre A-2026-12-21-09 et 10) : 30 % de la facture d'électricité et de gaz, chiffre du candidat ; carburant plafonné à 1,60 € le litre
+            "elec30": 0.30 * facture, "carb160": litres * max(0.0, p["prix_carb"][inp.get("carburant", "gazole")] - 1.60)}   # Dupont-Aignan (H2) : TVA sur l'accise, calcul de l'auteur et chiffre du candidat
 
 
 def prefill(carburant, p=P):
@@ -396,8 +398,12 @@ def mesures_scenarios(f, e, p=P):
     smic2000 = sal_net_de_brut(2000.0, False, p)[0]
     M["tondelier"] = {"smic": [lambda g: _smic(g, smic2000, h_brut(2000.0))],
                       "abattement_pensions": [lambda g: variante(g, sans_abt10=True), lambda g: variante(g, sans_abt10=True, csg_pens_bas=True)] if ret else [lambda g: g]}
-    M["roussel"] = {"smic": [lambda g: _smic(g, 1500.0, h_net(1500.0))],
-                    "tva_energie": [("direct", e["tva_elec"]), ("direct", e["tva_elec"] + e["tva_carb"])]}
+    # Roussel (registre A-2026-12-21-07 à 10) : SMIC à 2 200 € brut ; TVA à 5,5 % sur le gaz et l'électricité (calcul de l'auteur) ou 30 % de la
+    # facture (chiffre du candidat) ; carburant plafonné à 1,60 € le litre
+    smic2200 = sal_net_de_brut(2200.0, False, p)[0]
+    M["roussel"] = {"smic": [lambda g: _smic(g, smic2200, h_brut(2200.0))],
+                    "energie": [("direct", e["tva_elec"]), ("direct", e["elec30"])],
+                    "carburant": [("direct", e["carb160"])]}
     # Dupont-Aignan (registre du 10/12/2026, H1 à H3) : SMIC à 1 600 € net par une baisse des cotisations salariales (brut inchangé),
     # TVA sur l'accise des carburants supprimée, quotient familial et allocations familiales « au niveau de 2012 »
     def nda_smic(g):

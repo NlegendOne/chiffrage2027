@@ -40,7 +40,13 @@ villepin,5,"Prix du carburant encadré entre 1,75 et 2,50 € par litre (effet s
 villepin,6,"Bourses de 400 € par mois pour les 18-25 ans, remboursables (conditions non publiées)"
 villepin,7,Chèque fiscal associatif de 30 € par contribuable (à verser à une association)
 cazeneuve,1,Rétablissement de la pénibilité ; durée de cotisation comme levier principal
-roussel,1,Effets sur les ménages pas encore calculés : programme entré dans la grille le 19/12/2026
+roussel,1,"Revalorisation « immédiate » des pensions, en commençant par les plus modestes (sans taux)"
+roussel,2,Soins prescrits remboursés à 100 % par la Sécurité sociale (dépend des dépenses de santé du foyer)
+roussel,3,Sortie du marché européen de l'électricité et pôle public de l'énergie (sans paramètre ; l'objectif de 30 % du candidat est donné comme autre lecture de la baisse de TVA)
+roussel,4,Taxes sur l'essence réduites (sans taux)
+roussel,5,"Transports publics gratuits, véhicule électrique à moins de 100 € par mois, prime pour l'achat d'une voiture (montants par foyer non publiés)"
+roussel,6,Salaires et pensions indexés sur les prix (aucun effet en euros constants)
+roussel,7,Allocation d'autonomie pour les étudiants (étudiants hors périmètre)
 dupont-aignan,1,"Électricité à 11 c€/kWh et gaz 20 % moins cher, par un monopole public : le gain dépend du contrat et de la consommation, que le simulateur ne connaît pas ; le coût de la mesure n'est compté nulle part, EDF étant hors des administrations publiques"
 dupont-aignan,2,"SMIC : au-dessus de 1 600 € net, baisse dégressive des cotisations dont le barème n'est pas publié"
 dupont-aignan,3,TVA à 0 % sur 50 produits de première nécessité (liste non publiée)

@@ -40,6 +40,9 @@ ruffin,2,SMIC,smic_net_mensuel,1600,1501.94,€ net par mois,temps plein,,,publi
 villepin,1,Bascule des cotisations vers la CSG,gain_salaire_net,"{""min"": 100, ""max"": 200}",,"€ par mois (au SMIC ; en moyenne), à terme",,,,publié,S329,"« plus de 100 euros » au salaire minimum, « 200 euros » sur les salaires nets moyens, sur dix ans"
 villepin,2,Successions en ligne directe,transmission_sans_droits,1000000,,€,,,,publié,S329,"Exonération jusqu'à 1 M€ ; au-delà, 50 à 60 %"
 polony,1,"Salaire net, par une bascule de cotisations vers une CSG à assiette élargie",hausse_salaire_net_mensuel,250,,€ net par mois,salaires,4500,,publié,S508,"« J'augmenterai de 250 € le salaire net mensuel des Français jusqu'à 4 500 € brut » (p. 4). Brut inchangé ; seuil : 4 500 € de salaire brut mensuel ; hausse de CSG qui finance la mesure : barème non publié, non chiffrée pour les foyers."
+roussel,1,SMIC,smic_brut_mensuel,2200,1897.35,€ brut par mois,temps plein,,,publié,S559,
+roussel,2,TVA sur l'électricité et le gaz,taux_tva_electricite_gaz,5.5,20,%,électricité et gaz,,,publié,S563,Compte rendu de la campagne du 07/12/2026 ; le candidat vise une baisse de 30 % des prix du gaz et de l'électricité (S559)
+roussel,3,Prix des carburants,prix_plafond_carburant,1.6,,€ par litre,gazole et sans-plomb,,,publié,S559,Durée du plafond non précisée
 cazeneuve,1,Aide aux étudiants boursiers,aide_boursiers,2000,,"€ au moins, par an",,deux premières années d'études,,publié,S92,
 cazeneuve,2,Avance jeunesse,avance_jeunesse,3000,,€,,"18-24 ans sans diplôme ni emploi, sous conditions de ressources",,publié,S92,
 dupont-aignan,1,"SMIC net, par une baisse dégressive des cotisations salariales",smic_net_mensuel,1600,1501.94,€ net par mois,salaires,,,publié,S466,"Brut inchangé : le net d'un salarié sous 1 600 € y est porté par la baisse des cotisations ; au-dessus, barème dégressif non publié (0). Plan, mesure 12."

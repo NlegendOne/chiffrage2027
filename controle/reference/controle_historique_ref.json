@@ -6,6 +6,16 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 21/12/2026, après-midi | **Fabien Roussel dans « Et pour moi ? ».** SMIC à 2 2",
+"nombres": [
+"2200",
+"5,5",
+"30",
+"1,60"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 21/12/2026, suite | **Fabien Roussel, contradictions relevées.** La double rel",
 "nombres": []
 },
@@ -660,6 +670,33 @@
 "section": "### Résultats qui ont changé",
 "debut": "| 24 novembre 2026 | Marine Le Pen | « Chiffres fiables ? » | trop peu de chiffr",
 "nombres": []
+},
+{
+"section": "### Annonces et programmes des candidats",
+"debut": "*En bref : Roussel dans le simulateur : SMIC à 2 200 € brut, TVA à 5,5 % sur le ",
+"nombres": [
+"2200",
+"5,5",
+"30",
+"1,60"
+]
+},
+{
+"section": "### Annonces et programmes des candidats",
+"debut": "**Fabien Roussel : ses mesures chiffrées dans le simulateur « Et pour moi ? » (2",
+"nombres": [
+"2200",
+"1742",
+"+1358",
+"20",
+"5,5",
+"+227",
+"30",
+"+564",
+"1,60",
+"+462",
+"100"
+]
 },
 {
 "section": "### Annonces et programmes des candidats",

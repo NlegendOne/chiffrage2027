@@ -533,7 +533,9 @@ function energie(inp, p) {
   const prix_ht = p.prix_carb[inp.carburant || "gazole"] / 1.2;
   const litres = +(inp.litres || 0), facture = +(inp.facture || 0);
   return {tva_carb: 0.145 * litres * prix_ht, tva_elec: 0.145 * facture / 1.2, accises: litres * acc / 3 * 1.2, carb40: litres * 0.40,
-          tva_accise: 0.20 * acc * litres, carb13: litres * 0.13};   // Dupont-Aignan (H2) : TVA sur l'accise, calcul de l'auteur et chiffre du candidat
+          tva_accise: 0.20 * acc * litres, carb13: litres * 0.13,
+          // Roussel (registre A-2026-12-21-09 et 10) : 30 % de la facture d'électricité et de gaz, chiffre du candidat ; carburant plafonné à 1,60 € le litre
+          elec30: 0.30 * facture, carb160: litres * Math.max(0.0, p.prix_carb[inp.carburant || "gazole"] - 1.60)};   // Dupont-Aignan (H2) : TVA sur l'accise, calcul de l'auteur et chiffre du candidat
 }
 function prefill(carburant, p) {
   p = p || P;
@@ -585,7 +587,9 @@ function mesures_scenarios(f, e, p) {
                                 g => SAL.indexOf(g.situation) >= 0 ? variante(g, {csg_plaf: [3000.0, "seuil"]}) : g]};
   const smic2000 = sal_net_de_brut(2000.0, false, p)[0];
   M["tondelier"] = {smic: [g => _smic(g, smic2000, h_brut(2000.0))], abattement_pensions: ret ? [g => variante(g, {sans_abt10: true}), g => variante(g, {sans_abt10: true, csg_pens_bas: true})] : [ID]};
-  M["roussel"] = {smic: [g => _smic(g, 1500.0, h_net(1500.0))], tva_energie: [["direct", e.tva_elec], ["direct", e.tva_elec + e.tva_carb]]};
+  // Roussel (registre A-2026-12-21-07 à 10) : SMIC à 2 200 € brut ; TVA à 5,5 % sur le gaz et l'électricité ou 30 % de la facture ; carburant plafonné à 1,60 €
+  const smic2200 = sal_net_de_brut(2200.0, false, p)[0];
+  M["roussel"] = {smic: [g => _smic(g, smic2200, h_brut(2200.0))], energie: [["direct", e.tva_elec], ["direct", e.elec30]], carburant: [["direct", e.carb160]]};
   // Dupont-Aignan (registre du 10/12/2026, H1 à H3)
   const nda_smic = g => SAL.indexOf(g.situation) < 0 ? g : variante(g, {dnet: [g.dnet[0] + (g.r1 > 0 ? Math.max(0.0, 1600.0 - g.r1) : 0.0),
                                                                           g.dnet[1] + (g.r2 > 0 ? Math.max(0.0, 1600.0 - g.r2) : 0.0)]});
