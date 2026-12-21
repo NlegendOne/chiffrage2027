@@ -33,7 +33,10 @@ MESURES = {  # libellé, niveau (P publiés, L lecture, I illustration), sources
     "dupont-aignan": {"smic": ("SMIC à 1 600 € net par une baisse des cotisations salariales, brut inchangé ; au-dessus de 1 600 € net, baisse dégressive non publiée, non chiffrée", "P", ["S466"]),
                       "tva_accise": ("TVA supprimée sur l'accise des carburants : 20 % de l'accise par litre (calcul de l'auteur) ou 13 centimes par litre (chiffre du candidat)", "P", ["S466"]),
                       "qf_af": ("Quotient familial « au niveau de 2012 » (plafond de 2 336 € par demi-part) ou à 3 000 € par demi-part (page « Famille »), et allocations familiales sans condition de ressources", "L", ["S466", "S471", "S491"])},
-    # roussel : retiré le 28/11/2026 (23 h 47), aucun programme 2027 publié, non chiffré en attendant (synthese/arbitrages_r31.py)
+    # roussel : entré dans la grille le 19/12/2026 ; mesures du registre A-2026-12-21-07 à 10
+    "roussel": {"smic": ("SMIC à 2 200 € brut par mois", "P", ["S559"]),
+                "energie": ("TVA sur le gaz et l'électricité ramenée de 20 % à 5,5 % (calcul de l'auteur), ou baisse de 30 % des prix du gaz et de l'électricité, objectif du candidat", "L", ["S563", "S559", "S157"]),
+                "carburant": ("Carburant plafonné à 1,60 € le litre : écart avec le prix moyen de 2026, plafond supposé appliqué toute l'année", "P", ["S559", "S366"])},
     "polony": {"salaire": ("Salaire net + 250 € par mois jusqu'à 4 500 € brut, à brut inchangé, par une bascule de cotisations vers une CSG à assiette élargie (hausse de CSG non publiée, non chiffrée)", "P", ["S508"])},  # A-2026-12-17-21
 }
 BAREMES_SRC = ["S172", "S150", "S153", "S154", "S152", "S160", "S161", "S157"]

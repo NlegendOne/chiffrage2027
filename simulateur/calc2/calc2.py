@@ -37,7 +37,7 @@ SALAIRE_MOYEN = 2733.0
 SMIC_RATIO = {
     "melenchon": 1700.0 / SMIC_NET_M,
     "ruffin": 1600.0 / SMIC_NET_M,
-    "roussel": 1500.0 / SMIC_NET_M,      # inférieur à 1 : seuils inchangés
+    "roussel": 2200.0 / SMIC_BRUT_M,     # SMIC annoncé en brut (§ 10)
     "tondelier": 2000.0 / SMIC_BRUT_M,
     "glucksmann": 2040.65 / SMIC_BRUT_M,
 }
@@ -529,6 +529,14 @@ CONSO_ELEC_MOY = 144600000.0 / 35035000.0
 LISNARD_ELEC_CANDIDAT = 300.0
 
 
+# roussel (baremes_2026.md § 10) : SMIC à 2 200 EUR brut par mois ; objectif de
+# « 30 % » de baisse des prix du gaz et de l'électricité (seconde lecture de la
+# mesure énergie, part de la facture TTC) ; carburant plafonné à 1,60 EUR le
+# litre TTC.
+ROUSSEL_SMIC_BRUT = 2200.0
+ROUSSEL_BAISSE_ENERGIE = 0.30
+ROUSSEL_PLAFOND_CARBURANT = 1.60
+
 # dupont-aignan : TVA supprimée sur l'accise des carburants (S466), deux lectures
 DA_TVA_SUR_ACCISE = 0.20   # (a) part de l'accise du carburant, par litre
 DA_TVA_PAR_LITRE = 0.13    # (b) EUR par litre (« 13 centimes »)
@@ -900,9 +908,22 @@ def simulate(inp):
                   for b in (False, True)]
                  if situation == "retraite" else [0.0])
 
-    # roussel (v6.1)
-    rous_smic = [eff(t_smic(persons, 1500.0, cadre), smic_candidat="roussel")]
-    rous_tva = [g_tva_elec, g_tva_elec + g_tva_carb]
+    # roussel (baremes_2026.md § 10, lignes du 21/12/2026)
+    # smic : SMIC à 2 200 EUR brut par mois. Tout salarié (cadre ou non) dont
+    # le net est inférieur à N0 passe à N0, net d'un non-cadre pour 2 200 EUR
+    # brut (§ 2) ; les seuils de la bonification de la prime d'activité suivent
+    # le SMIC horaire du candidat, pour tous les foyers.
+    SEUIL_ROUSSEL = _sal_gross_to_net(ROUSSEL_SMIC_BRUT, False)[0]   # non-cadre
+    rous_smic = [eff(t_smic(persons, SEUIL_ROUSSEL, cadre),
+                     smic_candidat="roussel")]
+    # energie : gain direct en deux lectures, calcul de l'auteur sur la TVA
+    # seule (14,5 % x facture / 1,2), puis chiffre du candidat (30 % de la
+    # facture TTC saisie). Les carburants n'y entrent pas.
+    rous_energie = [g_tva_elec, ROUSSEL_BAISSE_ENERGIE * facture]
+    # carburant : plafond à 1,60 EUR le litre, gain direct, une seule lecture :
+    # litres x max(0 ; prix moyen TTC 2026 du carburant choisi - 1,60).
+    rous_carb = [litres * max(0.0, PRIX_TTC_2026[carburant]
+                              - ROUSSEL_PLAFOND_CARBURANT)]
 
     # dupont-aignan (règles du 10/12/2026)
     # smic : net porté à 1 600 EUR par baisse des cotisations salariales, une
@@ -947,7 +968,8 @@ def simulate(inp):
         "villepin": {"salaire": _mm(villepin)},
         "tondelier": {"smic": _mm(tond_smic),
                       "abattement_pensions": _mm(tond_abat)},
-        "roussel": {"smic": _mm(rous_smic), "tva_energie": _mm(rous_tva)},
+        "roussel": {"smic": _mm(rous_smic), "energie": _mm(rous_energie),
+                    "carburant": _mm(rous_carb)},
         "dupont-aignan": {"smic": _mm(da_smic), "tva_accise": _mm(da_tva),
                           "qf_af": _mm(da_qf)},
     }
@@ -991,8 +1013,9 @@ def simulate(inp):
                     smic_candidat="tondelier")
                 for b in ((False, True) if retraite else (False,))]
 
-    # roussel: SMIC 1500 + energy VAT readings (direct gains, additive)
-    rous_tot = [rous_smic[0] + g for g in rous_tva]
+    # roussel : SMIC à 2 200 EUR brut, plus les gains directs (énergie en deux
+    # lectures, carburant), qui s'ajoutent sans effet sur la prime ni l'impôt
+    rous_tot = [rous_smic[0] + g + rous_carb[0] for g in rous_energie]
 
     # lisnard: salaire readings + accise sur l'électricité (direct gain, additive),
     # toutes les combinaisons des lectures des deux mesures

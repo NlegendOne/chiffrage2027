@@ -9578,54 +9578,54 @@
       "impact_cas_types": [
         {
           "cas_type": "C1",
-          "min": null,
-          "max": null,
-          "hypotheses": "Programme entré dans la grille le 19/12/2026 : effets sur les ménages pas encore calculés à cette date (SMIC à 2 200 € brut, pensions, TVA sur l'énergie).",
-          "source": null,
-          "niveau_confiance": null,
-          "niveau_confiance_detail": null
+          "min": 2047,
+          "max": 2384,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC à 2 200 € brut par mois (S559), soit 1 742 € nets : +1 358 € par an après prime d'activité et impôt. TVA sur le gaz et l'électricité ramenée de 20 % à 5,5 % (compte rendu de la campagne du 07/12/2026, S563) : 14,5 % x 1 567 € de facture hors TVA d'un ménage moyen (SDES 2024, S157) = 227 € par an, répercussion intégrale supposée. Le candidat vise une baisse de 30 % des prix du gaz et de l'électricité, par la TVA, la sortie du marché européen de l'électricité et un pôle public de l'énergie (S559) : 30 % x 1 880 € de facture = 564 € par an, chiffre du candidat ; seule la TVA a un paramètre publié. Carburant plafonné à 1,60 € le litre (S559) : 1 004 litres par an (SDES 2024, S157) x l'écart entre le prix moyen du gazole en 2026 (2,06 €, S366) et 1,60 € = 462 € par an, plafond supposé appliqué toute l'année. La mesure est annoncée face à une flambée des prix : une moyenne annuelle décrit mal un plafond, et le calcul ne dit pas qui en supporte le coût. Total : +2 047 € à +2 384 € par an. Les seuils de la bonification de la prime d'activité, fixés par le droit en multiples du SMIC horaire, suivent le SMIC du candidat (article D. 843-2 du code de la sécurité sociale).",
+          "source": "S559",
+          "niveau_confiance": "hypothèse de lecture",
+          "niveau_confiance_detail": "SMIC et plafond du carburant : paramètres publiés par le candidat. Électricité et gaz : deux lectures, la baisse de TVA seule (calcul de l'auteur) et l'objectif de 30 % du candidat ; dépenses d'un ménage moyen."
         },
         {
           "cas_type": "C2",
-          "min": null,
-          "max": null,
-          "hypotheses": "Programme entré dans la grille le 19/12/2026 : effets sur les ménages pas encore calculés à cette date (SMIC à 2 200 € brut, pensions, TVA sur l'énergie).",
-          "source": null,
-          "niveau_confiance": null,
-          "niveau_confiance_detail": null
+          "min": 689,
+          "max": 1026,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC à 2 200 € brut par mois (S559), soit 1 742 € nets : sans effet pour deux salaires de 2 238 € nets. TVA sur le gaz et l'électricité ramenée de 20 % à 5,5 % (compte rendu de la campagne du 07/12/2026, S563) : 14,5 % x 1 567 € de facture hors TVA d'un ménage moyen (SDES 2024, S157) = 227 € par an, répercussion intégrale supposée. Le candidat vise une baisse de 30 % des prix du gaz et de l'électricité, par la TVA, la sortie du marché européen de l'électricité et un pôle public de l'énergie (S559) : 30 % x 1 880 € de facture = 564 € par an, chiffre du candidat ; seule la TVA a un paramètre publié. Carburant plafonné à 1,60 € le litre (S559) : 1 004 litres par an (SDES 2024, S157) x l'écart entre le prix moyen du gazole en 2026 (2,06 €, S366) et 1,60 € = 462 € par an, plafond supposé appliqué toute l'année. La mesure est annoncée face à une flambée des prix : une moyenne annuelle décrit mal un plafond, et le calcul ne dit pas qui en supporte le coût. Total : +689 € à +1 026 € par an.",
+          "source": "S559",
+          "niveau_confiance": "hypothèse de lecture",
+          "niveau_confiance_detail": "SMIC et plafond du carburant : paramètres publiés par le candidat. Électricité et gaz : deux lectures, la baisse de TVA seule (calcul de l'auteur) et l'objectif de 30 % du candidat ; dépenses d'un ménage moyen."
         },
         {
           "cas_type": "C3",
-          "min": null,
-          "max": null,
-          "hypotheses": "Programme entré dans la grille le 19/12/2026 : effets sur les ménages pas encore calculés à cette date (SMIC à 2 200 € brut, pensions, TVA sur l'énergie).",
-          "source": null,
-          "niveau_confiance": null,
-          "niveau_confiance_detail": null
+          "min": 689,
+          "max": 1026,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC à 2 200 € brut par mois (S559) : sans effet à ce niveau de salaire. TVA sur le gaz et l'électricité ramenée de 20 % à 5,5 % (compte rendu de la campagne du 07/12/2026, S563) : 14,5 % x 1 567 € de facture hors TVA d'un ménage moyen (SDES 2024, S157) = 227 € par an, répercussion intégrale supposée. Le candidat vise une baisse de 30 % des prix du gaz et de l'électricité, par la TVA, la sortie du marché européen de l'électricité et un pôle public de l'énergie (S559) : 30 % x 1 880 € de facture = 564 € par an, chiffre du candidat ; seule la TVA a un paramètre publié. Carburant plafonné à 1,60 € le litre (S559) : 1 004 litres par an (SDES 2024, S157) x l'écart entre le prix moyen du gazole en 2026 (2,06 €, S366) et 1,60 € = 462 € par an, plafond supposé appliqué toute l'année. La mesure est annoncée face à une flambée des prix : une moyenne annuelle décrit mal un plafond, et le calcul ne dit pas qui en supporte le coût. Total : +689 € à +1 026 € par an.",
+          "source": "S559",
+          "niveau_confiance": "hypothèse de lecture",
+          "niveau_confiance_detail": "SMIC et plafond du carburant : paramètres publiés par le candidat. Électricité et gaz : deux lectures, la baisse de TVA seule (calcul de l'auteur) et l'objectif de 30 % du candidat ; dépenses d'un ménage moyen."
         },
         {
           "cas_type": "C4",
-          "min": null,
-          "max": null,
-          "hypotheses": "Programme entré dans la grille le 19/12/2026 : effets sur les ménages pas encore calculés à cette date (SMIC à 2 200 € brut, pensions, TVA sur l'énergie).",
-          "source": null,
-          "niveau_confiance": null,
-          "niveau_confiance_detail": null
+          "min": 689,
+          "max": 1026,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Pensions indexées sur les prix : aucun effet en euros constants ; revalorisation « immédiate » des pensions : sans taux, non chiffrée. TVA sur le gaz et l'électricité ramenée de 20 % à 5,5 % (compte rendu de la campagne du 07/12/2026, S563) : 14,5 % x 1 567 € de facture hors TVA d'un ménage moyen (SDES 2024, S157) = 227 € par an, répercussion intégrale supposée. Le candidat vise une baisse de 30 % des prix du gaz et de l'électricité, par la TVA, la sortie du marché européen de l'électricité et un pôle public de l'énergie (S559) : 30 % x 1 880 € de facture = 564 € par an, chiffre du candidat ; seule la TVA a un paramètre publié. Carburant plafonné à 1,60 € le litre (S559) : 1 004 litres par an (SDES 2024, S157) x l'écart entre le prix moyen du gazole en 2026 (2,06 €, S366) et 1,60 € = 462 € par an, plafond supposé appliqué toute l'année. La mesure est annoncée face à une flambée des prix : une moyenne annuelle décrit mal un plafond, et le calcul ne dit pas qui en supporte le coût. Total : +689 € à +1 026 € par an.",
+          "source": "S559",
+          "niveau_confiance": "hypothèse de lecture",
+          "niveau_confiance_detail": "SMIC et plafond du carburant : paramètres publiés par le candidat. Électricité et gaz : deux lectures, la baisse de TVA seule (calcul de l'auteur) et l'objectif de 30 % du candidat ; dépenses d'un ménage moyen."
         },
         {
           "cas_type": "C5",
-          "min": null,
-          "max": null,
-          "hypotheses": "Programme entré dans la grille le 19/12/2026 : effets sur les ménages pas encore calculés à cette date (SMIC à 2 200 € brut, pensions, TVA sur l'énergie).",
-          "source": null,
-          "niveau_confiance": null,
-          "niveau_confiance_detail": null
+          "min": 689,
+          "max": 1026,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC à 2 200 € brut par mois (S559) : sans effet pour un indépendant. TVA sur le gaz et l'électricité ramenée de 20 % à 5,5 % (compte rendu de la campagne du 07/12/2026, S563) : 14,5 % x 1 567 € de facture hors TVA d'un ménage moyen (SDES 2024, S157) = 227 € par an, répercussion intégrale supposée. Le candidat vise une baisse de 30 % des prix du gaz et de l'électricité, par la TVA, la sortie du marché européen de l'électricité et un pôle public de l'énergie (S559) : 30 % x 1 880 € de facture = 564 € par an, chiffre du candidat ; seule la TVA a un paramètre publié. Carburant plafonné à 1,60 € le litre (S559) : 1 004 litres par an (SDES 2024, S157) x l'écart entre le prix moyen du gazole en 2026 (2,06 €, S366) et 1,60 € = 462 € par an, plafond supposé appliqué toute l'année. La mesure est annoncée face à une flambée des prix : une moyenne annuelle décrit mal un plafond, et le calcul ne dit pas qui en supporte le coût. Total : +689 € à +1 026 € par an.",
+          "source": "S559",
+          "niveau_confiance": "hypothèse de lecture",
+          "niveau_confiance_detail": "SMIC et plafond du carburant : paramètres publiés par le candidat. Électricité et gaz : deux lectures, la baisse de TVA seule (calcul de l'auteur) et l'objectif de 30 % du candidat ; dépenses d'un ménage moyen."
         },
         {
           "cas_type": "C6",
           "min": null,
           "max": null,
-          "hypotheses": "Programme entré dans la grille le 19/12/2026 : effets sur les ménages pas encore calculés à cette date (SMIC à 2 200 € brut, pensions, TVA sur l'énergie).",
+          "hypotheses": "Aucun effet chiffrable sur une transmission à partir des paramètres publiés au 21/12/2026.",
           "source": null,
           "niveau_confiance": null,
           "niveau_confiance_detail": null
@@ -9683,9 +9683,55 @@
           "source": null
         }
       ],
-      "parametres_menages": [],
+      "parametres_menages": [
+        {
+          "mesure": "SMIC",
+          "parametre": "smic_brut_mensuel",
+          "valeur_proposee": 2200,
+          "valeur_actuelle": 1897.35,
+          "unite": "€ brut par mois",
+          "assiette": "temps plein",
+          "seuil": null,
+          "date_effet": null,
+          "statut": "publié",
+          "source": "S559",
+          "note": null
+        },
+        {
+          "mesure": "TVA sur l'électricité et le gaz",
+          "parametre": "taux_tva_electricite_gaz",
+          "valeur_proposee": 5.5,
+          "valeur_actuelle": 20,
+          "unite": "%",
+          "assiette": "électricité et gaz",
+          "seuil": null,
+          "date_effet": null,
+          "statut": "publié",
+          "source": "S563",
+          "note": "Compte rendu de la campagne du 07/12/2026 ; le candidat vise une baisse de 30 % des prix du gaz et de l'électricité (S559)"
+        },
+        {
+          "mesure": "Prix des carburants",
+          "parametre": "prix_plafond_carburant",
+          "valeur_proposee": 1.6,
+          "valeur_actuelle": null,
+          "unite": "€ par litre",
+          "assiette": "gazole et sans-plomb",
+          "seuil": null,
+          "date_effet": null,
+          "statut": "publié",
+          "source": "S559",
+          "note": "Durée du plafond non précisée"
+        }
+      ],
       "mesures_menages_non_chiffrables": [
-        "Effets sur les ménages pas encore calculés : programme entré dans la grille le 19/12/2026"
+        "Revalorisation « immédiate » des pensions, en commençant par les plus modestes (sans taux)",
+        "Soins prescrits remboursés à 100 % par la Sécurité sociale (dépend des dépenses de santé du foyer)",
+        "Sortie du marché européen de l'électricité et pôle public de l'énergie (sans paramètre ; l'objectif de 30 % du candidat est donné comme autre lecture de la baisse de TVA)",
+        "Taxes sur l'essence réduites (sans taux)",
+        "Transports publics gratuits, véhicule électrique à moins de 100 € par mois, prime pour l'achat d'une voiture (montants par foyer non publiés)",
+        "Salaires et pensions indexés sur les prix (aucun effet en euros constants)",
+        "Allocation d'autonomie pour les étudiants (étudiants hors périmètre)"
       ],
       "grille": {
         "liste_a_part": false,
