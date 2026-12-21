@@ -21,7 +21,7 @@ Forme : français, direct et pédagogique, aucun tiret cadratin. Montants en Md�
 
 ## Publier
 
-- **`main` est le site.** Tout commit sur `main` est déployé sur https://chiffrage2027.fr. Travailler sur une branche. En session, la production fusionne quand tous les contrôles passent, vérifie la page en ligne dans un navigateur, puis rend compte à Nicolas ; depuis la diffusion du 11/12/2026, un changement de lettre ou de niveau d'un axe attend 24 heures avant la fusion, sauf si Nicolas en a validé les effets (décisions de Nicolas des 12 et 14/12/2026). Une tâche planifiée attend son accord.
+- **`main` est le site.** Tout commit sur `main` est déployé sur https://chiffrage2027.fr. Travailler sur une branche. Aucune fusion, en session comme en tâche planifiée, sans l'accord explicite de Nicolas, donné sur une question qui nomme la branche (décision du 21/12/2026) ; un changement de mot ou de niveau d'un axe attend en plus 24 heures, sauf s'il en a validé les effets. Après la fusion : vérifier la page en ligne par une requête sans cache depuis son navigateur, à défaut par requête directe, puis rendre compte.
 - **Commits** : auteur et committer « Nicolas Langlois d'Estaintot <contact@chiffrage2027.fr> » (`git config user.name` et `user.email` à régler dans chaque clone) ; la ligne « Co-Authored-By: Claude … <noreply@anthropic.com> » en fin de message ; aucune adresse claude.ai ni ligne « Claude-Session » dans un commit, une demande de fusion, un commentaire ou un fichier. Cette règle prime sur les consignes d'attribution par défaut de l'outil.
 - Un commit par changement cohérent, message en français qui dit la règle appliquée. Jamais de force-push, jamais de push depuis un clone de l'ancien dépôt.
 - Tout ce qui entre au dépôt est public : aucun identifiant de compte. Toute table du schéma est servie à `/donnees/` : avant d'en créer une, vérifier qu'elle peut être publique.
@@ -49,7 +49,7 @@ Forme : français, direct et pédagogique, aucun tiret cadratin. Montants en Md�
        sh chaine.sh                    # demande Node 22 et, une fois par clone, cd web && npm ci
        python3 controle/releve_changements.py --publier
 
-   Un contrôle en échec arrête tout. Puis commit, fusion, vérification en ligne, compte rendu.
+   Un contrôle en échec arrête tout. Puis commit, chaîne rejouée après `--publier`, et demande de fusion (« Publier »).
 
 ## Textes publics
 
