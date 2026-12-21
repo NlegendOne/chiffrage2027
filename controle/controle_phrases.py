@@ -122,6 +122,8 @@ def centieme(o, S):
             centieme(v, S)
     elif isinstance(o, float) and abs(o) <= 1.5:
         S |= formes(o * 100)
+        if 0 <= o <= 1:   # taux de « Chiffres fiables ? », affiché à une décimale tronquée (règle d'affichage du 21/12/2026)
+            S |= formes((int(round(o * 100000)) // 100) / 10)
 
 
 PCT = re.compile(r"(%s) ?%%" % NUM)

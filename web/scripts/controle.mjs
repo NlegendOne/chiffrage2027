@@ -296,7 +296,11 @@ if (!existsSync(sortie)) {
       const v = donnee(k)
       // Cascade de l'écart : un poste s'affiche par son effet sur le solde, soit le nombre du jeu au signe opposé.
       const oppose = attr('data-oppose') === '1'
-      const attendu = typeof v === 'number' ? fmt(oppose ? -v : v, d, s) : null
+      // Taux de « Chiffres fiables ? » : une décimale tronquée (règle d'affichage du 21/12/2026) ; ce taux doit porter la marque, et lui seul.
+      const tronque = attr('data-tronque') === '1'
+      verifier('nombres affichés', tronque === /:il_dit_vrai\.taux/.test(k), chemin + ' ' + k + ' : marque de troncature ' + (tronque ? 'en trop' : 'absente'))
+      const q = Math.pow(10, d)
+      const attendu = typeof v === 'number' ? fmt(tronque ? Math.floor(Math.round(v * 1000) / (1000 / q)) / q : (oppose ? -v : v), d, s) : null
       verifier('nombres affichés', attendu !== null && serre(m[2]) === serre(attendu), chemin + ' ' + k + ' : affiché « ' + m[2] + ' », donnée ' + v)
       const ancien = anciens.get(k + '|' + d + '|' + (s ? 1 : 0))
       // La formule d'un nombre est celle de la page d'origine, et aucun nombre n'en reçoit une nouvelle.

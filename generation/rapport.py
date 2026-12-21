@@ -37,6 +37,11 @@ COURT = {"économies et recettes non détaillées ou non créditées": "non dét
 VERDICT = {"cohérent": "Cohérent", "surestimé": "Surestimé", "sous-estimé": "Sous-estimé", "favorable au solde": "Favorable au solde"}
 
 
+def tronq(v, dec=1):
+    """Taux de « Chiffres fiables ? », en pour cent : décimale tronquée, jamais arrondie (règle d'affichage du 21/12/2026)."""
+    return (int(round(v * 1000)) // 10 ** (3 - dec)) / 10 ** dec
+
+
 def fmt(v, dec=1, sign=False):
     p = 10 ** dec
     r = math.floor(abs(v) * p + 0.5) / p
@@ -97,7 +102,7 @@ def vrai_synth(vr):
     if vr["rien_a_verifier"]:
         n = vr["lignes_confrontees"]
         return f"{RIEN} ({n} montant{'s' if n > 1 else ''} confronté{'s' if n > 1 else ''})"
-    return f"{MOTS[vr['lettre']]} ({fmt(vr['taux'] * 100, 1)} % : {fmt(vr['ecarts_md'], 2)} Md€ sur {fmt(vr['montant_confronte_md'], 1)}, {vr['lignes_confrontees']} montants)"
+    return f"{MOTS[vr['lettre']]} ({fmt(tronq(vr['taux'] * 100), 1)} % : {fmt(vr['ecarts_md'], 2)} Md€ sur {fmt(vr['montant_confronte_md'], 1)}, {vr['lignes_confrontees']} montants)"
 
 
 def sans_strict(V):
@@ -142,9 +147,9 @@ def phrase(c, gr, courte=False):
         s += " ; trop peu de montants confrontés à un repère pour juger de leur fiabilité"
     else:
         tm = (gr.get("il_dit_vrai") or {}).get("taux_max")
-        s += f" ; les montants vérifiés sont enjolivés de {fmt(vr['taux'] * 100, 1)} %"
-        if not courte and tm is not None and fmt(tm * 100, 1) != fmt(vr["taux"] * 100, 1):
-            s += f" ({fmt(tm * 100, 1)} % à l'autre bout de nos fourchettes)"
+        s += f" ; les montants vérifiés sont enjolivés de {fmt(tronq(vr['taux'] * 100), 1)} %"
+        if not courte and tm is not None and fmt(tronq(tm * 100), 1) != fmt(tronq(vr["taux"] * 100), 1):
+            s += f" ({fmt(tronq(tm * 100), 1)} % à l'autre bout de nos fourchettes)"
     for a in ([] if courte else autres_lectures(c)):
         s += " ; " + a
     return s + "." + reserves_axe(c["id"])
@@ -192,7 +197,7 @@ def bloc_fiche(c, quoi, gr):
         if vr["rien_a_verifier"]:
             n = vr["lignes_confrontees"]
             return [f"| Chiffres fiables ? | {RIEN.capitalize()} ({n} montant{'s' if n > 1 else ''} confronté{'s' if n > 1 else ''}) |"]
-        return [f"| Chiffres fiables ? | **{MOTS[vr['lettre']].capitalize()}** : {fmt(vr['taux'] * 100, 1)} % ({fmt(vr['ecarts_md'], 2)} Md€ d'écarts sur "
+        return [f"| Chiffres fiables ? | **{MOTS[vr['lettre']].capitalize()}** : {fmt(tronq(vr['taux'] * 100), 1)} % ({fmt(vr['ecarts_md'], 2)} Md€ d'écarts sur "
                 f"{fmt(vr['montant_confronte_md'], 1)} Md€ confrontés, {vr['lignes_confrontees']} montants) |"]
     if quoi == "transparence":
         return [f"| Transparence | {tr['oui']} critère{'s' if tr['oui'] > 1 else ''} sur {tr['sur']} |"]
@@ -426,8 +431,8 @@ def bloc_grand_public_point(jeu, quoi):
         tx = lambda c: c["grille"]["il_dit_vrai"]["taux"]
         bas, haut = min(verif, key=tx), max(verif, key=tx)
         nr = len(G) - len(verif)
-        return [f"8. Les chiffres annoncés sont souvent enjolivés : sur ce que nous avons pu vérifier, de {fmt(tx(bas) * 100, 1)} % ({bas['nom']}) à "
-                f"{fmt(tx(haut) * 100, 1)} % ({haut['nom']}), avec les estimations les plus favorables aux candidats. "
+        return [f"8. Les chiffres annoncés sont souvent enjolivés : sur ce que nous avons pu vérifier, de {fmt(tronq(tx(bas) * 100), 1)} % ({bas['nom']}) à "
+                f"{fmt(tronq(tx(haut) * 100), 1)} % ({haut['nom']}), avec les estimations les plus favorables aux candidats. "
                 f"{lettres(nr, True)} programme{'s' if nr > 1 else ''} donne{'nt' if nr > 1 else ''} trop peu de chiffres pour être vérifié{'s' if nr > 1 else ''}."]
     raise ValueError(quoi)
 

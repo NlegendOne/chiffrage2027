@@ -44,6 +44,11 @@ def niveau_axe(c):
     return "creuse" if v < 0 else ("sous 3 %" if v >= D["meta"]["grille"]["ca_tient"]["chemin_md"] else "réduit")
 
 
+def tronq(v, dec=1):
+    """Taux de « Chiffres fiables ? », en pour cent : décimale tronquée, jamais arrondie (règle d'affichage du 21/12/2026)."""
+    return (int(round(v * 1000)) // 10 ** (3 - dec)) / 10 ** dec
+
+
 def fmt(v, dec, sign=False):
     p = 10 ** dec; r = math.floor(abs(v) * p + 0.5) / p
     i, _, d = f"{r:.{dec}f}".partition(".")
@@ -88,9 +93,9 @@ def phrase(c, gr, courte=False):
         s += " ; trop peu de montants confrontés à un repère pour juger de leur fiabilité"
     else:
         tm = (gr.get("il_dit_vrai") or {}).get("taux_max")
-        s += f" ; les montants vérifiés sont enjolivés de {fmt(vr['taux'] * 100, 1)} %"
-        if not courte and tm is not None and fmt(tm * 100, 1) != fmt(vr["taux"] * 100, 1):
-            s += f" ({fmt(tm * 100, 1)} % à l'autre bout de nos fourchettes)"
+        s += f" ; les montants vérifiés sont enjolivés de {fmt(tronq(vr['taux'] * 100), 1)} %"
+        if not courte and tm is not None and fmt(tronq(tm * 100), 1) != fmt(tronq(vr["taux"] * 100), 1):
+            s += f" ({fmt(tronq(tm * 100), 1)} % à l'autre bout de nos fourchettes)"
     for a in ([] if courte else autres_lectures(c)):
         s += " ; " + a
     return s + "." + "".join(" " + r["texte"] for r in AXD[c["id"]]["reserves"])
@@ -114,7 +119,7 @@ for c in GRID:
     if vr["rien_a_verifier"]:
         n = vr["lignes_confrontees"]; a = f"{RIEN} ({n} montant{'s' if n > 1 else ''} confronté{'s' if n > 1 else ''})"
     else:
-        a = f"{MOTS[vr['lettre']]} ({fmt(vr['taux'] * 100, 1)} % : {fmt(vr['ecarts_md'], 2)} Md€ sur {fmt(vr['montant_confronte_md'], 1)}, {vr['lignes_confrontees']} montants)"
+        a = f"{MOTS[vr['lettre']]} ({fmt(tronq(vr['taux'] * 100), 1)} % : {fmt(vr['ecarts_md'], 2)} Md€ sur {fmt(vr['montant_confronte_md'], 1)}, {vr['lignes_confrontees']} montants)"
     attendu(s[4].startswith(a), f"synthèse {cid} il dit vrai : {s[4]} / {a}")
     attendu(s[5] == f"{tr['oui']}/{tr['sur']}", f"synthèse {cid} transparence : {s[5]}")
     V = [v for v in ct["variantes_qui_changent_la_lettre"] if not v["variante"].lower().startswith("solde strict")]   # solde strict publié à part, sans lettre (registre, 07/12/2026)
@@ -147,7 +152,7 @@ for c in GRID:
     if vr["rien_a_verifier"]:
         attendu(f"| {AXE} | {RIEN.capitalize()} ({vr['lignes_confrontees']} montant" in bloc, f"fiche {cid} : rien à vérifier")
     else:
-        attendu(f"| {AXE} | **{MOTS[vr['lettre']].capitalize()}** : {fmt(vr['taux'] * 100, 1)} % ({fmt(vr['ecarts_md'], 2)} Md€ d'écarts sur {fmt(vr['montant_confronte_md'], 1)} Md€ confrontés, {vr['lignes_confrontees']} montants)" in bloc, f"fiche {cid} : il dit vrai")
+        attendu(f"| {AXE} | **{MOTS[vr['lettre']].capitalize()}** : {fmt(tronq(vr['taux'] * 100), 1)} % ({fmt(vr['ecarts_md'], 2)} Md€ d'écarts sur {fmt(vr['montant_confronte_md'], 1)} Md€ confrontés, {vr['lignes_confrontees']} montants)" in bloc, f"fiche {cid} : il dit vrai")
 for c in D["candidats"]:
     if c["grille"].get("liste_a_part") is True:
         tr = c["grille"]["transparence"]
@@ -256,6 +261,7 @@ def nombres_de(o, S):
         for v in o: nombres_de(v, S)
     elif isinstance(o, (int, float)) and not isinstance(o, bool):
         for dec in (0, 1, 2): S.add(fmt(o, dec).lstrip("-+")); S.add(fmt(o * 100, dec).lstrip("-+"))
+        if 0 <= o <= 1: S.add(fmt(tronq(o * 100), 1))   # taux de « Chiffres fiables ? », affiché à une décimale tronquée
 PROPRES = {}
 for cid in C:
     S = set(); nombres_de(C[cid].get("grille"), S); PROPRES[cid] = S

@@ -6,6 +6,15 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 21/12/2026 | **« Chiffres fiables ? » : pourcentage tronqué.** La part des mon",
+"nombres": [
+"9,95",
+"10,0",
+"10"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 19/12/2026, soir, suite | **Bruno Retailleau, deux entretiens.** Acteurs publi",
 "nombres": [
 "40"
@@ -1369,6 +1378,26 @@
 "debut": "**Ligne ajoutée.** Éric Zemmour annonce la suppression des « principaux impôts d",
 "nombres": [
 "16"
+]
+},
+{
+"section": "### Méthode, choix de calcul et présentation",
+"debut": "*En bref : Le pourcentage de « Chiffres fiables ? » est tronqué à une décimale a",
+"nombres": []
+},
+{
+"section": "### Méthode, choix de calcul et présentation",
+"debut": "**« Chiffres fiables ? » : le pourcentage est tronqué, il n'est plus arrondi (21",
+"nombres": [
+"9,95",
+"10,0",
+"10",
+"9,9",
+"10,0",
+"23,9",
+"24,0",
+"66,9",
+"67,0"
 ]
 },
 {

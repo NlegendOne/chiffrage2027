@@ -57,6 +57,11 @@ def fmt(v, dec, sign=False):
     return ("+" if sign else "") + s
 
 
+def tronq(v, dec=1):
+    """Taux de « Chiffres fiables ? », en pour cent : décimale tronquée, jamais arrondie (règle d'affichage du 21/12/2026)."""
+    return (int(round(v * 1000)) // 10 ** (3 - dec)) / 10 ** dec
+
+
 def expected(k):
     p = k.split(":")
     if p[0] == "c":
@@ -145,7 +150,7 @@ def phrase(c):
     ct, vr = g["ca_tient"], g["il_dit_vrai"]
     v = ct["solde_2032_md"]
     s = "Après vérification, le programme " + AXE["candidats"][c["id"]]["libelle_en_phrase"]
-    return s + (" ; trop peu de chiffres pour être vérifiés." if vr["rien_a_verifier"] else f" ; {fmt(vr['taux'] * 100, 1)} % des montants vérifiés enjolivent le programme.") + "".join(" " + r["texte"] for r in AXE["candidats"][c["id"]]["reserves"])
+    return s + (" ; trop peu de chiffres pour être vérifiés." if vr["rien_a_verifier"] else f" ; {fmt(tronq(vr['taux'] * 100), 1)} % des montants vérifiés enjolivent le programme.") + "".join(" " + r["texte"] for r in AXE["candidats"][c["id"]]["reserves"])
 
 
 def trois_reperes(c):
@@ -175,6 +180,8 @@ def _collecte(o):
         for dec in (0, 1, 2, 3):
             CONNUS.add(fmt(o, dec).lstrip("-").replace(" ", ""))
         CONNUS.add(fmt(o * 100, 0).lstrip("-").replace(" ", "")); CONNUS.add(fmt(o * 100, 1).lstrip("-").replace(" ", ""))
+        if 0 <= o <= 1:   # taux de « Chiffres fiables ? », affiché à une décimale tronquée
+            CONNUS.add(fmt(tronq(o * 100), 1).replace(" ", ""))
 
 
 _collecte(data)
@@ -255,12 +262,16 @@ with sync_playwright() as pw:
             errors.append(f"[{tag}] débordement horizontal de {ow} px (tout déplié)")
         if tag == "ordinateur":
             pg.close(); continue
-        for k, txt, d, s, oppose in pg.eval_on_selector_all("[data-k]", "els => els.map(e => [e.dataset.k, e.textContent, +(e.dataset.d || 0), e.dataset.s === '1', e.dataset.oppose === '1'])"):
+        for k, txt, d, s, oppose, tronque in pg.eval_on_selector_all("[data-k]", "els => els.map(e => [e.dataset.k, e.textContent, +(e.dataset.d || 0), e.dataset.s === '1', e.dataset.oppose === '1', e.dataset.tronque === '1'])"):
             n_num += 1
             try:
                 v = expected(k)
             except Exception as ex:
                 errors.append(f"clé inconnue {k} ({ex})"); continue
+            if tronque != k.endswith(":il_dit_vrai.taux"):
+                errors.append(f"montant {k} : marque de troncature {'en trop' if tronque else 'absente'}")
+            if tronque and v is not None:   # taux de « Chiffres fiables ? » : décimale tronquée
+                v = tronq(v, d)
             if oppose and v is not None:   # poste de l'écart affiché par son effet sur le solde : signe opposé à celui du jeu
                 v = -v
             if v is None or fmt(v, d, s) != txt.replace("\u202f", " ").replace("\u00a0", " "):
