@@ -790,7 +790,24 @@ Aucune incohérence retenue dans les documents lus.
 
 ### Fabien Roussel
 
-Aucune incohérence retenue dans les documents lus.
+- **Construction de logements** (deux montants). Le résumé du Plan Climat écrit 300 000 logements neufs par an à partir de 2030 ; le compte rendu du grand oral de la FNAIM, comme l'index des propositions, écrit deux millions de logements en cinq ans.
+  - « 300 000 logements neufs seront construits chaque année dès 2030 pour répondre à l’actuelle crise d’accès. » (S560, p. 4, « Bâtiment »)
+  - « Il propose deux millions de logements en cinq ans, un million dans le parc social et un million dans le privé » (S566, compte rendu du grand oral de la FNAIM (8 décembre 2026))
+- **Rénovation des collèges, des lycées et des écoles** (deux montants). Le Plan Jeunesse chiffre la rénovation des collèges et des lycées à 5 Md€ par an de prêts à taux zéro ; le résumé du Plan Climat porte à 10 Md€ par an la part du Fonds vert pour les écoles, les collèges et les lycées, sans dire qu'il remplace le premier.
+  - « L'État engagera 5 milliards d’euros par an pendant cinq ans, soit 25 milliards d’euros sur le quinquennat, sous la forme de prêts à taux zéro » (S344, p. 5)
+  - « Des rénovations similaires auront lieu dans les lieux d’enseignements (écoles, collèges, lycée), grâce à une hausse de la part dédiée du Fond Vert à 10 Mds d’€ par an. » (S560, p. 13)
+- **Nationalisations : remboursement annuel des obligations** (deux montants). Le texte donne un coût de 12,6 Md€ par an, le principal lissé sur quinze ans ; le graphique de la page suivante donne un remboursement annuel de 18,3 à 13 Md€, intérêts à 3 % compris.
+  - « un prix total aux alentours de 189 Md€, qui correspond à un coût annuel de 12,6 Md€ si on le lisse sur 15 ans » (S560, p. 18)
+  - « Remboursement annuel de 189 Md€ d’obligations sur 15 ans à 3 % · 45,4 Md€ d’intérêts au total » (S560, p. 19, graphique)
+- **« Dépenses courantes » par an du Plan Climat** (deux périmètres). Sur la même page, les « dépenses courantes » valent 73 Md€ dans le graphique et 60 Md€ dans le schéma, qui compte à part 13 Md€ de bonifications versées au pôle public bancaire.
+  - « Circuit 3 : 144 Md€ de recettes, 73 Md€ de dépenses courantes par an » (S560, p. 21, graphique)
+  - « 60 Md€ dépenses courantes » (S560, p. 21, schéma des trois circuits)
+- **32 heures de cours par semaine** (deux périmètres). Le Plan Jeunesse promet 32 heures de cours par semaine à « chaque élève » dans ses objectifs, et aux lycéens dans sa proposition 6 et dans son calendrier.
+  - « chaque élève recevra 32 heures de cours par semaine » (S344, p. 4, objectifs)
+  - « Les lycéens recevront 32 heures de cours par semaine, assurées par des enseignants. » (S344, p. 7, proposition 6)
+- **Budget de la défense** (deux montants). L'index des propositions gèle les budgets militaires ; le Plan Jeunesse finance 90 000 postes d'enseignants par 3,5 Md€ pris sur le budget de la défense. Les documents ne disent pas par rapport à quel niveau le gel s'entend.
+  - « Fabien Roussel propose de geler les budgets militaires. » (S559, index des propositions)
+  - « 3,5 Md€ passent du budget de la défense à celui de l'école, une fois les 90 000 postes pourvus. » (S344, p. 11)
 
 ### Dominique de Villepin
 
@@ -3832,6 +3849,7 @@ Le rapport a été publié puis révisé les 14, 15 et 16 novembre 2026, mis à 
 
 | Date | Ce qui a changé |
 | --- | --- |
+| 21/12/2026, suite | **Fabien Roussel, contradictions relevées.** La double relecture de ses documents, due avant la publication du 19 décembre, est faite : six cas ajoutés à la section « Quand un programme se contredit ». Aucun résultat ne change. |
 | 21/12/2026 | **« Chiffres fiables ? » : pourcentage tronqué.** La part des montants vérifiés qui enjolivent un programme s'affiche à une décimale tronquée, et non plus arrondie : un taux de 9,95 % s'affichait « 10,0 % » sous le niveau « fiables » (moins de 10 %). Règle d'affichage, la même pour tous : huit pourcentages affichés baissent d'un dixième ; aucun calcul, aucun seuil, aucun niveau ne change. |
 | 19/12/2026, soir, suite | **Bruno Retailleau, deux entretiens.** Acteurs publics (16/12) et JDD (13/12) cités dans les textes de ses lignes : heures payées des agents et exonération de leurs heures supplémentaires non chiffrées ; 40 Md€ aux entreprises annoncés au JDD, contre 30 dans le plan écrit, écart non compté (une seule source). Aucun résultat ne change. |
 | 19/12/2026, soir | **Fabien Roussel entre dans la grille.** Les propositions de son site, son Plan Jeunesse 2027-2032 et le Plan Climat « Empreinte 2050 » présenté le 14 décembre sont lus en entier et relevés deux fois ; 44 lignes, dont quatre montants confrontés au repère commun (solde vérifié -215,48 Md€). Il quittait la liste à part, où il figurait depuis le 28 novembre faute de programme 2027. La liste à part ne compte plus que Teddy Riner. |
@@ -4646,6 +4664,14 @@ Effets : toutes les lignes de postes et de places de prison sont recalculées. T
 **Ce qui change dans la méthode.** Un « solde strict » est publié à côté du solde, sans lettre (annexe B, règle 2). Une règle unique traite la retraite par capitalisation (annexe B, règle 8). Les choix faits en connaissant leur effet sont listés en annexe C.
 
 ### Erreurs corrigées et données mises à jour
+
+#### 21 décembre 2026
+
+<!--c:C-2026-12-21-02-->
+
+*En bref : Roussel : la relecture de ses contradictions, due avant la publication du 19 décembre, est faite ; six cas ajoutés, aucun résultat ne change.*
+
+**Fabien Roussel : la relecture de ses contradictions, faite après coup (21 décembre 2026).** Tout candidat qui entre dans la grille voit ses documents relus deux fois, séparément, pour y relever les passages qui se contredisent. Pour Fabien Roussel, entré le 19 décembre 2026, cette relecture n'avait pas été faite avant la publication : elle l'a été le 21 décembre, avec la même grille que pour les autres. Six cas sont ajoutés à la section « Quand un programme se contredit » : le nombre de logements construits, la rénovation des établissements scolaires, le remboursement des nationalisations, les « dépenses courantes » du Plan Climat, les 32 heures de cours et le budget de la défense. Aucun montant, aucun résultat ne change.
 
 #### 19 décembre 2026
 
