@@ -2,9 +2,9 @@
 // Chaque fonction rend une suite de segments (texte, nombre, mot, source) que les composants affichent sans rien calculer.
 // Les textes de l'axe « Et le déficit ? » sont lus tels quels dans sorties/axe_deficit.json, jamais recomposés.
 // Le script de contrôle compare le texte de ces segments à celui de la page d'origine.
-import { fmt, lire, ptu } from './format.ts'
+import { fmt, lire, ptu, tronq } from './format.ts'
 
-export interface Nombre { n: number, d: number, s?: boolean, u?: string, k: string, calc?: string, src?: string[], oppose?: boolean }
+export interface Nombre { n: number, d: number, s?: boolean, u?: string, k: string, calc?: string, src?: string[], oppose?: boolean, tronque?: boolean }
 export type Segment =
   | string
   | Nombre
@@ -89,7 +89,7 @@ export function bilanEnDeux(bloc: Segment[]): { cite: Segment[], retrouve?: stri
 export function texteSegments(segments: Segment[]): string {
   return segments.map((s) => {
     if (typeof s === 'string') return s
-    if ('n' in s) return fmt(s.oppose ? -s.n : s.n, s.d, s.s) + (s.u ? ' ' + s.u : '')
+    if ('n' in s) return fmt(s.tronque ? tronq(s.n, s.d) : (s.oppose ? -s.n : s.n), s.d, s.s) + (s.u ? ' ' + s.u : '')
     if ('lettre' in s) return s.lettre === RIEN ? TROP_PEU : s.lettre
     if ('mot' in s) return s.mot === RIEN ? TROP_PEU : (MOTS[s.mot] || s.mot)
     if ('ax' in s) return s.ax
@@ -275,7 +275,7 @@ export function lireGrille(D: any, AXE: any) {
       return [{ lettre: RIEN }, ' : ', md(c, 'il_dit_vrai.lignes_confrontees', 0),
         ' montant' + pluriel(vr.lignes_confrontees) + ' confronté' + pluriel(vr.lignes_confrontees) + ' à un repère, moins de 3']
     }
-    return [{ mot: vr.lettre }, ' : ', nombre(vr.taux * 100, 1, { k: 'gpc:' + c.id + ':il_dit_vrai.taux', u: '%', calc: vr.calcul }), ' : ',
+    return [{ mot: vr.lettre }, ' : ', nombre(vr.taux * 100, 1, { k: 'gpc:' + c.id + ':il_dit_vrai.taux', u: '%', calc: vr.calcul, tronque: true }), ' : ',
       md(c, 'il_dit_vrai.ecarts_md', 2, { u: 'Md€' }), ' d\'écarts qui enjolivent le programme, sur ',
       md(c, 'il_dit_vrai.montant_confronte_md', 1, { u: 'Md€' }), ' confrontés (', md(c, 'il_dit_vrai.lignes_confrontees', 0), ' lignes)']
   }
@@ -317,7 +317,7 @@ export function lireGrille(D: any, AXE: any) {
     if (g.liste_a_part) return ['Liste à part : ', { txt: g.motif || '', liens: true }, '.']
     const vr = g.il_dit_vrai
     return ['Après vérification, le programme ', ax(c, 'libelle_en_phrase'),
-      vr.rien_a_verifier ? ' ; trop peu de chiffres pour être vérifiés.' : ' ; ' + fmt(vr.taux * 100, 1) + ' % des montants vérifiés enjolivent le programme.', ...reserves(c)]
+      vr.rien_a_verifier ? ' ; trop peu de chiffres pour être vérifiés.' : ' ; ' + fmt(tronq(vr.taux * 100, 1), 1) + ' % des montants vérifiés enjolivent le programme.', ...reserves(c)]
   }
 
   // Les trois montants confrontés les plus élevés d'un candidat.

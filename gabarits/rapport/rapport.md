@@ -2334,7 +2334,7 @@ Ces candidatures ont été relevées au 14/11/2026 ; Xavier Bertrand, Nathalie A
 [[historique:annonces_modifiees]]
 ## Corrections
 
-Cette section date chaque correction apportée au rapport après sa première publication. Dernière mise à jour : 19 décembre 2026 (données au 19 décembre 2026).
+Cette section date chaque correction apportée au rapport après sa première publication. Dernière mise à jour : 21 décembre 2026 (données au 19 décembre 2026).
 
 Les corrections sont rangées en trois rubriques, la plus récente d'abord dans chacune : annonces et programmes des candidats ; méthode, choix de calcul et présentation ; erreurs corrigées et données mises à jour. Le tableau qui ouvre la section reprend les résultats de la grille qui ont changé.
 

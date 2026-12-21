@@ -153,7 +153,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 *Candidat de Debout la France, candidature annoncée le 8 mars 2025 (Sud Radio, S492). Programme analysé : programme et plan de financement économique de Debout la France du 16 novembre 2026 (20 p., S466), lu en entier le 10/12/2026, et les 32 pages du projet en ligne, modifiées du 5 février 2024 au 4 décembre 2026, lues pour leurs mesures et leurs montants (les 20 qui fondent une ligne : S467 à S486).*
 
-**En une phrase.** Après vérification, le programme creuse le déficit de 96,1 Md€ ; les montants vérifiés sont enjolivés de 67,0 % (79,2 % à l'autre bout de nos fourchettes).
+**En une phrase.** Après vérification, le programme creuse le déficit de 96,1 Md€ ; les montants vérifiés sont enjolivés de 66,9 % (79,1 % à l'autre bout de nos fourchettes).
 
 | Repère | Résultat (calcul de l'auteur) |
 | --- | --- |
@@ -161,7 +161,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 | Et le déficit ? | **Creuse le déficit de 96,1 Md€** en 2032 (-3,2 points de PIB). |
 | Avec les mesures juridiquement fragiles | **Creuse le déficit de 77,4 Md€** en 2032 |
 | Solde strict | Identique : aucune économie ni recette créditée au seul chiffre du candidat |
-| Chiffres fiables ? | **Très enjolivés** : 67,0 % (21,77 Md€ d'écarts sur 32,5 Md€ confrontés, 7 montants) |
+| Chiffres fiables ? | **Très enjolivés** : 66,9 % (21,77 Md€ d'écarts sur 32,5 Md€ confrontés, 7 montants) |
 | Transparence | 6 critères sur 7 |
 
 **Ce que dit le programme.** Le plan annonce, en fin de mandat, 100 Md€ d'économies et 40 Md€ de recettes nouvelles par an : « 140 milliards de ressources supplémentaires » qui financent « 90 milliards d'euros de baisse d'impôt et de dépenses nouvelles » et réduisent le déficit de 50 Md€ « sans compter l'effet de la croissance ». Il attend en plus 50 Md€ de recettes de la reprise (cotisations de 2 millions d'emplois, relance). Avec la fin des aides à l'Ukraine (7 Md€, hors des totaux du plan) et les montants de pages du projet, ses annonces chiffrées font +104,0 Md€ (calcul de l'auteur). Cible : un déficit de 2,0 % du PIB en 2032, sous 3 % dès 2030, avec une croissance de 2,0 % par an de 2030 à 2032. Mesures phares : sortie de l'Union européenne, SMIC à 1 600 € net par une baisse des cotisations salariales, capital de 10 000 € pour chaque nouveau-né, professeurs payés 20 % de plus.
@@ -210,7 +210,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 *Candidate du Rassemblement national, déclarée le 7 juillet 2026. Programme analysé : dossier chiffré du RN daté du 6 octobre 2026 (125 lignes de mesures, année par année de 2027 à 2031), en ligne chez un tiers et non sur les sites du parti, lu le 23/11/2026 ; projet de réforme des retraites présenté le 17 novembre 2026, connu par la presse.*
 
-**En une phrase.** Après vérification, le programme creuse le déficit de 88,9 Md€ ; les montants vérifiés sont enjolivés de 20,1 % (55,8 % à l'autre bout de nos fourchettes) ; selon d'autres lectures publiées, le programme ferait plus de la moitié du chemin vers 3 % ou ferait moins de la moitié du chemin vers 3 %.
+**En une phrase.** Après vérification, le programme creuse le déficit de 88,9 Md€ ; les montants vérifiés sont enjolivés de 20,1 % (55,7 % à l'autre bout de nos fourchettes) ; selon d'autres lectures publiées, le programme ferait plus de la moitié du chemin vers 3 % ou ferait moins de la moitié du chemin vers 3 %.
 
 | Repère | Résultat (calcul de l'auteur) |
 | --- | --- |
@@ -268,7 +268,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 *Candidat déclaré de La France insoumise. Programme analysé : budget « rectificatif » 2027 présenté le 14 octobre 2026 (« Comment nous allons remettre de l'ordre dans les comptes publics », 24 p., S83), lu le 14/11/2026, et L'Avenir en commun, 5e édition (6 novembre 2026, 1 069 mesures, S210). Chiffrage complet annoncé pour début 2027.*
 
-**En une phrase.** Après vérification, le programme creuse le déficit de 221,2 Md€ ; les montants vérifiés sont enjolivés de 51,7 % (82,3 % à l'autre bout de nos fourchettes).
+**En une phrase.** Après vérification, le programme creuse le déficit de 221,2 Md€ ; les montants vérifiés sont enjolivés de 51,7 % (82,2 % à l'autre bout de nos fourchettes).
 
 | Repère | Résultat (calcul de l'auteur) |
 | --- | --- |
@@ -354,7 +354,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 *Candidat des Républicains, désigné par les adhérents le 19 avril 2026. Programme analysé : livret « Rétablir l'ordre dans les comptes publics » (17 p., 12 octobre 2026, S217) et projet du site de campagne (S221), lus le 15/11/2026.*
 
-**En une phrase.** Après vérification, le programme réduit le déficit de 39,6 Md€, soit 55 % du chemin vers 3 % ; les montants vérifiés sont enjolivés de 33,5 % (47,8 % à l'autre bout de nos fourchettes) ; selon d'autres lectures publiées, le programme ramènerait le déficit sous 3 % ou ferait moins de la moitié du chemin vers 3 %.
+**En une phrase.** Après vérification, le programme réduit le déficit de 39,6 Md€, soit 55 % du chemin vers 3 % ; les montants vérifiés sont enjolivés de 33,5 % (47,7 % à l'autre bout de nos fourchettes) ; selon d'autres lectures publiées, le programme ramènerait le déficit sous 3 % ou ferait moins de la moitié du chemin vers 3 %.
 
 | Repère | Résultat (calcul de l'auteur) |
 | --- | --- |
@@ -384,7 +384,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 *Candidat du PCF, désigné par 72 % des adhérents le 6 septembre 2026 (S202). Programme analysé : propositions de son site de campagne (S559), Plan Jeunesse 2027-2032 (6 octobre 2026, S344), lettres, tracts et comptes rendus de la campagne, et Plan Climat « Empreinte 2050 » (résumé du 14 décembre 2026, S560), document du PCF présenté par le candidat, lus en entier le 19/12/2026 et relevés deux fois. Sur la liste à part du 28 novembre au 19 décembre 2026, faute de programme 2027.*
 
-**En une phrase.** Après vérification, le programme creuse le déficit de 215,5 Md€ ; les montants vérifiés sont enjolivés de 10,0 % (17,0 % à l'autre bout de nos fourchettes).
+**En une phrase.** Après vérification, le programme creuse le déficit de 215,5 Md€ ; les montants vérifiés sont enjolivés de 9,9 % (17,0 % à l'autre bout de nos fourchettes).
 
 | Repère | Résultat (calcul de l'auteur) |
 | --- | --- |
@@ -392,7 +392,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 | Et le déficit ? | **Creuse le déficit de 215,5 Md€** en 2032 (-7,1 points de PIB). |
 | Avec les mesures juridiquement fragiles | Aucune mesure fragile |
 | Solde strict | -219,0 Md€ : sans les 3,5 Md€ d'économies et de recettes créditées au seul chiffre du candidat |
-| Chiffres fiables ? | **Fiables** : 10,0 % (9,31 Md€ d'écarts sur 93,5 Md€ confrontés, 4 montants) |
+| Chiffres fiables ? | **Fiables** : 9,9 % (9,31 Md€ d'écarts sur 93,5 Md€ confrontés, 4 montants) |
 | Transparence | 1 critère sur 7 |
 
 **Ce que dit le programme.** Aucun coût d'ensemble ni cible de déficit. Le Plan Climat chiffre 73 Md€ par an de dépenses courantes « à plein régime » : gratuité des transports publics et baisse des billets (10), prime auto-social (5), 500 000 emplois publics (25), fonds national pour l'emploi et la formation (13), fonds international pour le climat (20). Il les finance par 144 Md€ de recettes nouvelles : fin de toutes les exonérations de cotisations sociales (64), réduction d'un tiers des niches fiscales (20), lutte contre la fraude (60, « à terme »), soit « un excédent d'environ 71 Md€ ». Il fait racheter sept grandes entreprises (BNP Paribas, Société Générale, AXA, EDF, Engie, TotalEnergies, Eiffage) pour environ 189 Md€, payés en obligations d'État remboursées par leurs profits, et prêter jusqu'à 95,5 Md€ par an par un pôle public bancaire. Le Plan Jeunesse chiffre 90 000 enseignants (3,5 Md€ en 2032), financés par 3,5 Md€ pris au budget de la défense. Le site promet 15 Md€ par an d'aides à la construction de logements et, sans coût, le SMIC à 2 200 € brut, la retraite à 60 ans à taux plein, les soins remboursés à 100 %, 300 000 places dans le supérieur et une baisse de la TVA sur l'énergie ; un tract de la campagne relève le point d'indice de 30 %. Hypothèse de croissance : non trouvée.
@@ -435,7 +435,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 *Candidat de Reconquête, candidature officialisée le 10 novembre 2026. Programme analysé : plan relayé par Reconquête (budget2027.fr, 20 mesures, page refaite relevée le 12 décembre 2026, S507), repris à son compte par le candidat dans son discours de Toulon du 21 novembre 2026, et site de campagne, sans montant (S198).*
 
-**En une phrase.** Après vérification, le programme creuse le déficit de 62,4 Md€ ; les montants vérifiés sont enjolivés de 24,0 % (28,1 % à l'autre bout de nos fourchettes) ; selon d'autres lectures publiées, le programme ramènerait le déficit sous 3 %.
+**En une phrase.** Après vérification, le programme creuse le déficit de 62,4 Md€ ; les montants vérifiés sont enjolivés de 23,9 % (28,0 % à l'autre bout de nos fourchettes) ; selon d'autres lectures publiées, le programme ramènerait le déficit sous 3 %.
 
 | Repère | Résultat (calcul de l'auteur) |
 | --- | --- |
@@ -443,7 +443,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 | Et le déficit ? | **Creuse le déficit de 62,4 Md€** en 2032 (-2,1 points de PIB). |
 | Avec les mesures juridiquement fragiles | **Creuse le déficit de 36,4 Md€** en 2032 |
 | Solde strict | -98,4 Md€ : sans les 36,0 Md€ d'économies et de recettes créditées au seul chiffre du candidat |
-| Chiffres fiables ? | **Plutôt fiables** : 24,0 % (16,30 Md€ d'écarts sur 68,0 Md€ confrontés, 4 montants) |
+| Chiffres fiables ? | **Plutôt fiables** : 23,9 % (16,30 Md€ d'écarts sur 68,0 Md€ confrontés, 4 montants) |
 | Transparence | 5 critères sur 7 |
 
 **Ce que dit le programme.** À Toulon, le 21 novembre 2026, il a repris à son compte le plan de son parti : « un grand plan d'économie de 280 milliards d'euros, 140 milliards pour financer les baisses d'impôts [...], 140 milliards pour combler le déficit public ». Le plan, refait (budget2027.fr, relevé le 12 décembre 2026), détaille ces 280 Md€ « pour l'année 2032 » : 20 mesures d'économies pour 312 Md€, dont 32 Md€ financent des dépenses nouvelles (défense 16, santé 7, intérieur et justice 3, école 3, petites communes et outre-mer 3). Chaque mesure n'a qu'un intitulé et un montant. Son site promet, sans montant, la fin de la CSG des actifs, des droits de succession et de l'IFI, et des carburants moins taxés. Cible et horizon donnés à Toulon : des comptes publics à l'équilibre « et même en excédent » à l'horizon 2032.
@@ -818,7 +818,7 @@ Solde 2032 vérifié sans les mesures fragiles, en Md€ et en points de PIB (ca
 | Candidat | Solde 2032 vérifié | Et le déficit ? | Avec les mesures fragiles | Chiffres fiables ? | Transparence | Choix qui changeraient le résultat |
 | --- | --- | --- | --- | --- | --- | --- |
 | Gabriel Attal | -60,9 Md€ (-2,02 pt) | Creuse le déficit | aucune mesure fragile | enjolivés (49,7 % : 26,73 Md€ sur 53,8, 4 montants) | 5/7 | les trois étages du tableau lus comme des niveaux annuels et crédités en entier (150 Md€) : réduit le déficit de 67,2 Md€, soit 93 % du chemin vers 3 % |
-| Nicolas Dupont-Aignan | -96,1 Md€ (-3,18 pt) | Creuse le déficit | Creuse le déficit de 77,4 Md€ | très enjolivés (67,0 % : 21,77 Md€ sur 32,5, 7 montants) | 6/7 | lignes floues et totaux non détaillés crédités : creuse le déficit de 26,1 Md€ (avec les mesures fragiles : réduit le déficit de 2,6 Md€, soit 4 % du chemin vers 3 %) |
+| Nicolas Dupont-Aignan | -96,1 Md€ (-3,18 pt) | Creuse le déficit | Creuse le déficit de 77,4 Md€ | très enjolivés (66,9 % : 21,77 Md€ sur 32,5, 7 montants) | 6/7 | lignes floues et totaux non détaillés crédités : creuse le déficit de 26,1 Md€ (avec les mesures fragiles : réduit le déficit de 2,6 Md€, soit 4 % du chemin vers 3 %) |
 | Raphaël Glucksmann | -89,8 Md€ (-2,97 pt) | Creuse le déficit | Creuse le déficit de 69,8 Md€ | trop peu de chiffres vérifiables (2 montants confrontés) | 2/7 | aucun |
 | David Lisnard | -242,9 Md€ (-8,04 pt) | Creuse le déficit | Creuse le déficit de 240,1 Md€ | enjolivés (29,0 % : 22,13 Md€ sur 76,2, 9 montants) | 3/7 | aucun |
 | Jean-Luc Mélenchon | -221,2 Md€ (-7,32 pt) | Creuse le déficit | Creuse le déficit de 206,2 Md€ | très enjolivés (51,7 % : 61,55 Md€ sur 119,0, 16 montants) | 4/7 | aucun |
@@ -826,9 +826,9 @@ Solde 2032 vérifié sans les mesures fragiles, en Md€ et en points de PIB (ca
 | Édouard Philippe | -25,9 Md€ (-0,86 pt) | Creuse le déficit | aucune mesure fragile | trop peu de chiffres vérifiables (0 montant confronté) | 4/7 | totaux non détaillés crédités : ramène le déficit sous 3 % : le réduit de 102,3 Md€ ; lignes floues et totaux non détaillés crédités : ramène le déficit sous 3 % : le réduit de 102,3 Md€ |
 | Natacha Polony | -20,0 Md€ (-0,66 pt) | Creuse le déficit | aucune mesure fragile | trop peu de chiffres vérifiables (0 montant confronté) | 2/7 | lignes floues créditées au montant du candidat : réduit le déficit de 15,0 Md€, soit 21 % du chemin vers 3 % ; lignes floues et totaux non détaillés crédités : réduit le déficit de 15,0 Md€, soit 21 % du chemin vers 3 % |
 | Bruno Retailleau | +39,6 Md€ (+1,31 pt) | Réduit le déficit | Réduit le déficit de 43,2 Md€, soit 60 % du chemin vers 3 % | enjolivés (33,5 % : 22,54 Md€ sur 67,2, 14 montants) | 7/7 | lignes floues créditées au montant du candidat : ramène le déficit sous 3 % : le réduit de 96,4 Md€ ; lignes floues et totaux non détaillés crédités : ramène le déficit sous 3 % : le réduit de 96,4 Md€ ; écarts confrontés au milieu : réduit le déficit de 33,2 Md€, soit 46 % du chemin vers 3 % ; écarts confrontés au maximum : réduit le déficit de 26,8 Md€, soit 37 % du chemin vers 3 % ; chiffrages de l'auteur à l'autre bout : réduit le déficit de 36,1 Md€, soit 50 % du chemin vers 3 % ; CVAE au coût annoncé (4,3) : réduit le déficit de 35,3 Md€, soit 49 % du chemin vers 3 % |
-| Fabien Roussel | -215,5 Md€ (-7,14 pt) | Creuse le déficit | aucune mesure fragile | fiables (10,0 % : 9,31 Md€ sur 93,5, 4 montants) | 1/7 | aucun |
+| Fabien Roussel | -215,5 Md€ (-7,14 pt) | Creuse le déficit | aucune mesure fragile | fiables (9,9 % : 9,31 Md€ sur 93,5, 4 montants) | 1/7 | aucun |
 | Dominique de Villepin | -12,8 Md€ (-0,42 pt) | Creuse le déficit | aucune mesure fragile | trop peu de chiffres vérifiables (0 montant confronté) | 4/7 | budget de décarbonation lu comme un niveau annuel (4,5) : réduit le déficit de 5,2 Md€, soit 7 % du chemin vers 3 % |
-| Éric Zemmour | -62,4 Md€ (-2,07 pt) | Creuse le déficit | Creuse le déficit de 36,4 Md€ | plutôt fiables (24,0 % : 16,30 Md€ sur 68,0, 4 montants) | 5/7 | lignes floues créditées au montant du candidat : ramène le déficit sous 3 % : le réduit de 100,6 Md€ ; lignes floues et totaux non détaillés crédités : ramène le déficit sous 3 % : le réduit de 100,6 Md€ |
+| Éric Zemmour | -62,4 Md€ (-2,07 pt) | Creuse le déficit | Creuse le déficit de 36,4 Md€ | plutôt fiables (23,9 % : 16,30 Md€ sur 68,0, 4 montants) | 5/7 | lignes floues créditées au montant du candidat : ramène le déficit sous 3 % : le réduit de 100,6 Md€ ; lignes floues et totaux non détaillés crédités : ramène le déficit sous 3 % : le réduit de 100,6 Md€ |
 
 
 ### Deux soldes : ce que le programme annonce, ce que nous avons pu vérifier
@@ -3832,6 +3832,7 @@ Le rapport a été publié puis révisé les 14, 15 et 16 novembre 2026, mis à 
 
 | Date | Ce qui a changé |
 | --- | --- |
+| 21/12/2026 | **« Chiffres fiables ? » : pourcentage tronqué.** La part des montants vérifiés qui enjolivent un programme s'affiche à une décimale tronquée, et non plus arrondie : un taux de 9,95 % s'affichait « 10,0 % » sous le niveau « fiables » (moins de 10 %). Règle d'affichage, la même pour tous : huit pourcentages affichés baissent d'un dixième ; aucun calcul, aucun seuil, aucun niveau ne change. |
 | 19/12/2026, soir, suite | **Bruno Retailleau, deux entretiens.** Acteurs publics (16/12) et JDD (13/12) cités dans les textes de ses lignes : heures payées des agents et exonération de leurs heures supplémentaires non chiffrées ; 40 Md€ aux entreprises annoncés au JDD, contre 30 dans le plan écrit, écart non compté (une seule source). Aucun résultat ne change. |
 | 19/12/2026, soir | **Fabien Roussel entre dans la grille.** Les propositions de son site, son Plan Jeunesse 2027-2032 et le Plan Climat « Empreinte 2050 » présenté le 14 décembre sont lus en entier et relevés deux fois ; 44 lignes, dont quatre montants confrontés au repère commun (solde vérifié -215,48 Md€). Il quittait la liste à part, où il figurait depuis le 28 novembre faute de programme 2027. La liste à part ne compte plus que Teddy Riner. |
 | 19/12/2026, après-midi | **David Lisnard et Bruno Retailleau.** Lisnard : plan pour 20 000 enfants handicapés compté 1 Md€ par an, au chiffre du candidat (solde vérifié -242,86 Md€). Retailleau : 30 000 postes de l'aide sociale à l'enfance comptés 1,79 Md€ (solde vérifié +39,55 Md€). Les économies que les deux candidats attendent de la baisse du nombre d'élèves ne sont pas créditées, comme pour tous. Aucun mot de « Et le déficit ? » ni aucun niveau de « Chiffres fiables ? » ne change. |
@@ -3915,7 +3916,7 @@ Quand un candidat change un objectif, une mesure ou un chiffre, sa version la pl
 
 ## Corrections
 
-Cette section date chaque correction apportée au rapport après sa première publication. Dernière mise à jour : 19 décembre 2026 (données au 19 décembre 2026).
+Cette section date chaque correction apportée au rapport après sa première publication. Dernière mise à jour : 21 décembre 2026 (données au 19 décembre 2026).
 
 Les corrections sont rangées en trois rubriques, la plus récente d'abord dans chacune : annonces et programmes des candidats ; méthode, choix de calcul et présentation ; erreurs corrigées et données mises à jour. Le tableau qui ouvre la section reprend les résultats de la grille qui ont changé.
 
@@ -4225,6 +4226,14 @@ Les changements de résultat de la grille que les corrections ci-dessous décriv
 **Ligne ajoutée.** Éric Zemmour annonce la suppression des « principaux impôts de production » (entretien au JDD du 15/11/2026, discours de Toulon du 21/11/2026), sans dire lesquels ni combien. La mesure apparaît dans sa fiche comme une ligne floue, non chiffrée, comme les niches de Dominique de Villepin. Un comparateur de tiers donne une liste et un montant (16 Md€), sans source : ils ne sont pas repris. Sans effet sur un solde ni sur une lettre.
 
 ### Méthode, choix de calcul et présentation
+
+#### 21 décembre 2026
+
+<!--c:C-2026-12-21-01-->
+
+*En bref : Le pourcentage de « Chiffres fiables ? » est tronqué à une décimale au lieu d'être arrondi : huit pourcentages affichés baissent d'un dixième, aucun niveau ne change.*
+
+**« Chiffres fiables ? » : le pourcentage est tronqué, il n'est plus arrondi (21 décembre 2026).** La part des montants vérifiés qui enjolivent un programme s'affichait à une décimale arrondie. Le taux de Fabien Roussel, 9,95 %, s'affichait ainsi « 10,0 % » à côté du niveau « fiables », qui veut dire « moins de 10 % ». Ce pourcentage est désormais tronqué à la première décimale, pour tous les candidats, dans le rapport, les pages et les fiches : un taux affiché ne franchit plus un seuil que le calcul n'a pas franchi (méthode, règle d'affichage précisée le 21 décembre 2026 ; choix de l'auteur, fait en connaissant les résultats publiés). Huit pourcentages affichés baissent d'un dixième : le taux retenu de Fabien Roussel (9,9 % au lieu de 10,0 %), d'Éric Zemmour (23,9 % au lieu de 24,0 %) et de Nicolas Dupont-Aignan (66,9 % au lieu de 67,0 %), et cinq taux à l'autre bout de nos fourchettes (Marine Le Pen, Jean-Luc Mélenchon, Bruno Retailleau, Éric Zemmour, Nicolas Dupont-Aignan). Aucun calcul, aucun seuil, aucun niveau ne change ; les données ouvertes gardent les taux à cinq décimales.
 
 #### 17 décembre 2026
 

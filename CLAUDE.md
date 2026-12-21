@@ -37,6 +37,7 @@ Forme : français, direct et pédagogique, aucun tiret cadratin. Montants en Md�
 ## Faire une mise à jour
 
 1. Lire la source et l'archiver avec `travail/outils/archiver_copies.py` (copie dans le dépôt privé, cloné à côté ; index et empreinte ici). Ajouter sa ligne à la table `sources`.
+   - Lire une page web (décision de Nicolas du 21/12/2026 ; même règle pour la production, la veille et la mise à jour du samedi, agents compris). D'abord l'outil de lecture. Téléchargement direct seulement si le robots.txt du site n'interdit l'accès ni aux robots en général, ni à ceux d'Anthropic (ClaudeBot, Claude-User, Claude-Web, anthropic-ai) : le vérifier avant d'ouvrir une page d'un site nouveau. Sinon (robots.txt qui exclut les robots d'Anthropic, lecture refusée par l'outil comme franceinfo, Légifrance ou les annexes du PLF, site qui ne se lit que dans un navigateur) : ouvrir la page dans le navigateur de Nicolas (Claude in Chrome ou navigateur intégré de l'app Claude) si la session en a, sans lui demander page par page ; sans navigateur, la noter « à ouvrir à la main » avec son lien. Une page lue ainsi compte comme lue, y compris pour le verrou de fusion de la mise à jour du samedi. Jamais de cache, d'archive, de copie ni de miroir, ni de changement d'agent utilisateur ; une page de vérification ou un CAPTCHA ne se contourne pas, même dans le navigateur. Une page exclue des robots d'Anthropic s'archive en extrait recopié, signalé comme tel.
 2. Saisir : une ligne de `mesures`, sa ligne de `montants_annonces` (une annonce modifiée est une nouvelle ligne, l'ancienne reçoit `remplace_par`), au besoin un repère dans `reperes`, celui de la mesure type (`mesures_types`). Une lecture que les règles générales ne donnent pas va dans `lectures`.
 3. Programme nouveau, calcul de l'auteur nouveau ou dont le détail manque : il se fait deux fois, séparément, et les écarts se rapprochent un par un.
 4. Texte de détail d'une mesure, dans l'ordre : ce que dit le candidat, le repère et sa source, « Nous comptons X Md€ » et pourquoi, l'autre hypothèse, « Historique : » en dernière phrase. Le même texte dans `mesures.traitement_publie` et `fiches_lignes.traitement_texte`.
@@ -55,7 +56,6 @@ Forme : français, direct et pédagogique, aucun tiret cadratin. Montants en Md�
 - « Choix de l'auteur du <date> ». Aucun numéro de lot, code de ligne ni note de travail à l'écran.
 - « Retenu » plutôt que « au bout favorable », « autre hypothèse » plutôt que « autre bout ». Décimale à virgule.
 - Les heures se lisent à l'horloge (`TZ=Europe/Paris date`), jamais de tête.
-- Un site qui refuse la lecture (franceinfo, Légifrance, annexes du PLF sur budget.gouv.fr) ou dont le robots.txt exclut les robots d'Anthropic (à lire avant d'ouvrir une page d'un site nouveau, agents compris) : donner le lien à Nicolas, qui l'ouvre dans son navigateur. Une protection anti-robot ne se contourne pas.
 
 ## Tenir ces consignes courtes
 

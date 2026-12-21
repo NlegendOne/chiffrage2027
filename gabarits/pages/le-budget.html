@@ -477,14 +477,16 @@ function fmt(v, dec, sign){
 }
 function dfr(iso){ if (!iso) return null; const m = /^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(iso); if (!m) return iso; return m[3] ? m[3] + "/" + m[2] + "/" + m[1] : m[2] + "/" + m[1]; }
 function srcAttr(ids){ ids = (ids || []).filter(Boolean); ids.forEach(i => USED.add(i)); return ids.length ? ' data-src="' + ids.join(" ") + '"' : ""; }
+// Taux de « Chiffres fiables ? » : une décimale tronquée, jamais arrondie (règle d'affichage du 21/12/2026). v est en pour cent, à trois décimales au plus.
+function tronq(v, dec){ const q = Math.pow(10, dec); return Math.floor(Math.round(v * 1000) / (1000 / q)) / q; }
 function num(v, dec, o){
   o = o || {};
   if (v === null || v === undefined || Number.isNaN(v)) return nul(o.nul || "nc");
   const calc = o.calc ? ' data-calc="' + esc(o.calc) + '"' : "";
   // oppose : le nombre s'affiche au signe opposé (effet d'un poste de l'écart sur le solde) ; le contrôle le lit dans data-oppose.
-  const w = o.oppose ? -v : v;
+  const w = o.tronque ? tronq(v, dec) : (o.oppose ? -v : v);
   const lab = esc((o.label ? o.label + " : " : "") + fmt(w, dec, o.sign) + (o.unit ? " " + o.unit : "") + ". Voir la source.");
-  return '<button type="button" class="num" aria-label="' + lab + '" data-k="' + esc(o.k) + '" data-d="' + dec + '" data-s="' + (o.sign ? 1 : 0) + '"' + (o.oppose ? ' data-oppose="1"' : "") + srcAttr(o.src) + calc + '>' + fmt(w, dec, o.sign) + '</button>' + (o.unit ? " " + o.unit : "");
+  return '<button type="button" class="num" aria-label="' + lab + '" data-k="' + esc(o.k) + '" data-d="' + dec + '" data-s="' + (o.sign ? 1 : 0) + '"' + (o.oppose ? ' data-oppose="1"' : "") + (o.tronque ? ' data-tronque="1"' : "") + srcAttr(o.src) + calc + '>' + fmt(w, dec, o.sign) + '</button>' + (o.unit ? " " + o.unit : "");
 }
 const NUL = {nc: "Non chiffré par le candidat", calc: "Non calculable", verif: "Non vérifiable", pub: "Aucune cible publiée"};
 function nul(kind){ return '<span class="nul">' + NUL[kind] + '</span>'; }
@@ -642,7 +644,7 @@ function rVrai(c){
   const g = c.grille; if (g.liste_a_part) return SANS;
   const vr = g.il_dit_vrai;
   return vr.rien_a_verifier ? lettre("rien à vérifier", "rien") + ' : ' + md(c, "il_dit_vrai.lignes_confrontees", 0) + ' montant' + (vr.lignes_confrontees > 1 ? 's' : '') + ' confronté' + (vr.lignes_confrontees > 1 ? 's' : '') + ' à un repère, moins de 3'
-    : lettre(vr.lettre) + ' : ' + num(vr.taux * 100, 1, {k: "gpc:" + c.id + ":il_dit_vrai.taux", unit: "%", calc: vr.calcul}) + ' : ' + md(c, "il_dit_vrai.ecarts_md", 2, {unit: "Md€"}) + ' d\'écarts qui enjolivent le programme, sur ' + md(c, "il_dit_vrai.montant_confronte_md", 1, {unit: "Md€"}) + ' confrontés (' + md(c, "il_dit_vrai.lignes_confrontees", 0) + ' lignes)';
+    : lettre(vr.lettre) + ' : ' + num(vr.taux * 100, 1, {k: "gpc:" + c.id + ":il_dit_vrai.taux", unit: "%", calc: vr.calcul, tronque: 1}) + ' : ' + md(c, "il_dit_vrai.ecarts_md", 2, {unit: "Md€"}) + ' d\'écarts qui enjolivent le programme, sur ' + md(c, "il_dit_vrai.montant_confronte_md", 1, {unit: "Md€"}) + ' confrontés (' + md(c, "il_dit_vrai.lignes_confrontees", 0) + ' lignes)';
 }
 function rTransp(c){
   const tr = c.grille.transparence, K = "g:" + c.id + ":";
@@ -726,7 +728,7 @@ function lineDl(c, m, i){
     const ct = g.ca_tient, vr = g.il_dit_vrai, v = ct.solde_2032_md;
     let s = 'Après vérification, ses mesures ' + (v > 0 ? 'réduiraient le déficit de ' + fmt(v, 1) + ' Md€' : v < 0 ? 'creuseraient le déficit de ' + fmt(v, 1).replace(/^-/, "") + ' Md€' : 'ne changeraient pas le déficit') + ' en 2032';
     if (ct.part_du_chemin !== null) s += ', soit ' + fmt(ct.part_du_chemin * 100, 0) + ' % du chemin vers 3 %';
-    return s + (vr.rien_a_verifier ? ' ; trop peu de chiffres pour être vérifiés.' : ' ; ' + fmt(vr.taux * 100, 1) + ' % des montants vérifiés enjolivent le programme.');
+    return s + (vr.rien_a_verifier ? ' ; trop peu de chiffres pour être vérifiés.' : ' ; ' + fmt(tronq(vr.taux * 100, 1), 1) + ' % des montants vérifiés enjolivent le programme.');
   }
   function reperes(c){
     const L = (c.lignes_verifiees || []).map((m, i) => ({m: m, i: i})).filter(o => o.m.compte_pour_il_dit_vrai);

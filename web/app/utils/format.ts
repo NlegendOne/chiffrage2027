@@ -16,6 +16,12 @@ export function fmt(v: number, dec = 0, sign = false): string {
   return (sign ? '+' : '') + s
 }
 
+// Taux de « Chiffres fiables ? » : une décimale tronquée, jamais arrondie (règle d'affichage du 21/12/2026). v est en pour cent, à trois décimales au plus.
+export function tronq(v: number, dec = 1): number {
+  const q = Math.pow(10, dec)
+  return Math.floor(Math.round(v * 1000) / (1000 / q)) / q
+}
+
 // Dizaine du montant arrondi à l'euro, symétrique (règle du 16/11/2026).
 export function d10(v: number): number {
   const e = Math.floor(Math.abs(v) + 0.5)

@@ -217,7 +217,8 @@ def nb(x, d=1):
 
 
 def pc(x):
-    return nb(100 * x) + " %"
+    # taux de « Chiffres fiables ? » : décimale tronquée, jamais arrondie (règle d'affichage du 21/12/2026)
+    return nb((int(round(x * 100000)) // 100) / 10) + " %"
 
 
 def _effet(s):
