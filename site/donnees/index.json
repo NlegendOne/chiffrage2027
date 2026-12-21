@@ -42,8 +42,8 @@
    "description": "Sources citées. Un identifiant n'est jamais réattribué. archive et empreinte : copie dans le dépôt privé presidentielle-2027-sources.",
    "lignes": 554,
    "depot": "donnees/sources.csv",
-   "octets": 195975,
-   "sha256": "25a5b7f08f6766a9e02ad56a3af9d6348a42351de6b9283149ae089a283d7a4d",
+   "octets": 202961,
+   "sha256": "7c52ebb5bed20b997c5e343f6a1d6537d6a129be33851031c27ff6d60297d241",
    "adresse": "https://chiffrage2027.fr/donnees/tables/sources.csv"
   },
   {
