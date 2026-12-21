@@ -280,20 +280,20 @@
    "fichier": "tables/historique.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Sections datées du rapport (annexe F, annonces modifiées par les candidats ; les corrections sont dans la table corrections depuis le 07/12/2026) : une ligne garde la valeur de sa date, elle n'est jamais recalculée depuis le jeu du jour. Table d'ajout : on ajoute des lignes, on ne réécrit pas les anciennes.",
-   "lignes": 86,
+   "lignes": 87,
    "depot": "donnees/historique.csv",
-   "octets": 32814,
-   "sha256": "a910829a03e5bb632fef846570847ed9919bca23dda002106f760979a95eb416",
+   "octets": 33098,
+   "sha256": "dfd70a256830ea61b9951f13ce8b82de56a3bbd073f03b453364d52ac2d61c25",
    "adresse": "https://chiffrage2027.fr/donnees/tables/historique.csv"
   },
   {
    "fichier": "tables/corrections.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Section « Corrections » du rapport et page /corrections/ (depuis le 07/12/2026 ; avant, dans la table historique). Une ligne par paragraphe, ligne de tableau ou point de liste d'une correction, dans l'ordre (ligne). date : jour de la correction ; rubrique : erreur (erreur, oubli ou texte inexact corrigé, données de contexte mises à jour), annonce (document ou annonce d'un candidat lu, candidatures), methode (règle, repère, choix de calcul, présentation). resume : une phrase « ce qui change pour le lecteur », sur la première ligne de la correction, obligatoire après le 07/12/2026. Table d'ajout : une ligne datée n'est jamais réécrite.",
-   "lignes": 328,
+   "lignes": 329,
    "depot": "donnees/corrections.csv",
-   "octets": 218292,
-   "sha256": "88ef1e34c7904d8b36314593a816f1e98772996e3d5a45626a112c045513e664",
+   "octets": 219234,
+   "sha256": "7701bd26e7b5ccb1bb4f4e67429b826017742844fed090cddd6670929367492b",
    "adresse": "https://chiffrage2027.fr/donnees/tables/corrections.csv"
   },
   {
@@ -310,10 +310,10 @@
    "fichier": "tables/incoherences.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Incohérences relevées dans les documents d'un candidat (grille : travail/incoherences/grille.md, fixée le 07/12/2026 avant toute lecture) : deux passages de documents publiés par le candidat, sa campagne ou son parti en son nom, qui font deux énoncés incompatibles sur une même mesure ou un même total. releves : deux (cas trouvé par les deux relevés indépendants) ou un (trouvé par un seul, vérifié par la production sur le document).",
-   "lignes": 35,
+   "lignes": 41,
    "depot": "donnees/incoherences.csv",
-   "octets": 25494,
-   "sha256": "45bed0987af6855c46d7b3f209ccd050b459e311fbb1bbd4b951536da7b87e33",
+   "octets": 29197,
+   "sha256": "75cb2621172a89d0edeb8b553a63f07d866442d7fae02f03a380291fc7ad6ab9",
    "adresse": "https://chiffrage2027.fr/donnees/tables/incoherences.csv"
   },
   {
