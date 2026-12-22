@@ -24,7 +24,7 @@ Sur cette page : [Les 10 choses à retenir](#les-10-choses-à-retenir) · [La gr
 | Candidat | Ce que le programme annonce | Et le déficit ? | Chiffres fiables ? | En une phrase |
 | --- | --- | --- | --- | --- |
 | Gabriel Attal | +25,7 Md€ | Creuse le déficit de 85,7 Md€ | enjolivés | Après vérification, le programme creuse le déficit de 85,7 Md€ ; les montants vérifiés sont enjolivés de 49,7 %. |
-| Nicolas Dupont-Aignan | +104,0 Md€ | Creuse le déficit de 92,0 Md€ | très enjolivés | Après vérification, le programme creuse le déficit de 92,0 Md€ ; les montants vérifiés sont enjolivés de 66,9 %. |
+| Nicolas Dupont-Aignan | +102,0 Md€ | Creuse le déficit de 94,5 Md€ | très enjolivés | Après vérification, le programme creuse le déficit de 94,5 Md€ ; les montants vérifiés sont enjolivés de 66,9 %. |
 | Raphaël Glucksmann | -46,0 Md€ | Creuse le déficit de 98,2 Md€ | trop peu de chiffres vérifiables | Après vérification, le programme creuse le déficit de 98,2 Md€ ; trop peu de montants confrontés à un repère pour juger de leur fiabilité. |
 | Marine Le Pen | +105,3 Md€ | Creuse le déficit de 97,4 Md€ | plutôt fiables | Après vérification, le programme creuse le déficit de 97,4 Md€ ; les montants vérifiés sont enjolivés de 20,1 %. |
 | David Lisnard | +3,8 Md€ | Creuse le déficit de 248,8 Md€ | enjolivés | Après vérification, le programme creuse le déficit de 248,8 Md€ ; les montants vérifiés sont enjolivés de 29,0 %. |

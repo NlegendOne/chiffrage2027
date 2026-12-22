@@ -184,7 +184,7 @@
       "S326",
       "S327"
     ],
-    "date_mise_a_jour": "2026-12-22",
+    "date_mise_a_jour": "2026-12-23",
     "sources_lot_correctif_r32": [
       "S345",
       "S346",
@@ -4563,7 +4563,7 @@
           "repere": "Les repères ne portent que sur l'âge : 20,7 Md€ à l'horizon 2032 pour le report de 62 à 65 ans, dont environ 7 Md€ déjà acquis à 64 ans (Institut Montaigne, 2022 : « autour de 7 Md€ au lieu des 17 espérés » si l'âge s'arrête à 64 ans) ; 32 Md€ par an en 2035 (chiffrages du gouvernement présentés aux partenaires sociaux en 2023, Public Sénat). 64 ans étant déjà la loi (réforme de 2023, suspendue jusqu'en janvier 2028), l'effet propre du passage à 65 ans est de 10 à 13,7 Md€ en 2032. Effet des 45 annuités : non trouvé. Nous retenons 13,7 Md€ pour 2032 ; autre hypothèse : 10 Md€.",
           "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne) ; chiffrage d'un promoteur (gouvernement, partenaires sociaux)",
           "annee_comparaison": "2022 et 2023",
-          "traitement_solde_2032": "La ligne n'entre pas dans « Chiffres fiables ? » : les repères ne portent que sur l'âge, pas sur les 45 annuités. Nous comptons 13,7 Md€, effet propre du passage de 64 à 65 ans en 2032 : 20,7 Md€ pour le report de 62 à 65 ans, moins environ 7 Md€ déjà acquis à 64 ans, soit 20,7 - 7 = 13,7 (Institut Montaigne, 2022). Autre hypothèse : 17 - 7 = 10 Md€ (même source : « autour de 7 Md€ au lieu des 17 espérés » si l'âge s'arrête à 64 ans). Les 30 Md€ annoncés ne sont pas comptés en entier : la montée en charge « en moins de dix ans » n'est pas chiffrée par le candidat.",
+          "traitement_solde_2032": "La ligne n'entre pas dans « Chiffres fiables ? » : les repères ne portent que sur l'âge, pas sur les 45 annuités. Nous comptons 13,7 Md€, effet propre du passage de 64 à 65 ans en 2032 : 20,7 Md€ pour le report de 62 à 65 ans, moins environ 7 Md€ déjà acquis à 64 ans, soit 20,7 - 7 = 13,7 (Institut Montaigne, 2022). Autre hypothèse : 17 - 7 = 10 Md€ (même source : « autour de 7 Md€ au lieu des 17 espérés » si l'âge s'arrête à 64 ans). Les 30 Md€ annoncés ne sont pas comptés en entier : la montée en charge « en moins de dix ans » n'est pas chiffrée par le candidat. Le programme dit qu'« un Français sur trois pourra partir avant 65 ans » : il énumère des départs anticipés qui existent déjà et sont maintenus (handicap, incapacité, invalidité, carrières longues). Aucun chiffrage de cette version par un tiers n'a été trouvé ; notre repère n'est pas corrigé, faute de savoir si l'Institut Montaigne tient compte de ces départs.",
           "fragile": false,
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": 10.0,
@@ -10243,7 +10243,7 @@
       "statut": "declare",
       "date_version_programme": {
         "date": "2026-11-16",
-        "libelle": "Programme et plan de financement économique de Debout la France du 16/11/2026 (20 p.), lu en entier le 10/12/2026 et relevé deux fois ; 32 pages du projet en ligne, modifiées du 05/02/2024 au 04/12/2026, lues pour leurs mesures et leurs montants."
+        "libelle": "Programme et plan de financement économique de Debout la France du 16/11/2026 (20 p.), lu en entier le 10/12/2026 et relevé deux fois ; 32 pages du projet en ligne, modifiées du 05/02/2024 au 04/12/2026, lues pour leurs mesures et leurs montants ; page « Santé » réécrite le 18/12/2026 et douze livrets, lus le 22/12/2026."
       },
       "resume_neutre": "Candidat de Debout la France, candidature annoncée le 8 mars 2025. Son plan du 16 novembre 2026 annonce 100 Md€ d'économies et 40 Md€ de recettes par an en 2032, qui financent 90 Md€ de dépenses nouvelles et de baisses d'impôts, soit 50 Md€ de déficit en moins, puis 50 Md€ de plus attendus de la croissance. Il propose la sortie de l'Union européenne, un SMIC à 1 600 € net par une baisse des cotisations salariales, un capital de 10 000 € à chaque naissance, la défense à 2,3 % puis 2,5 % du PIB et 40 000 places de prison. Cible : un déficit de 2,0 % du PIB en 2032.",
       "chiffres_cles": [
@@ -10632,10 +10632,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -92.01,
-          "solde_2032_points": -3.05,
-          "solde_avec_fragiles_md": -73.28,
-          "solde_avec_fragiles_points": -2.43,
+          "solde_2032_md": -94.52,
+          "solde_2032_points": -3.13,
+          "solde_avec_fragiles_md": -75.79,
+          "solde_avec_fragiles_points": -2.51,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -10662,18 +10662,18 @@
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "floues et totaux non détaillés crédités",
-              "solde_md": -22.01,
+              "solde_md": -24.52,
               "lettre": "D",
-              "solde_avec_fragiles_md": 6.69,
+              "solde_avec_fragiles_md": 4.19,
               "lettre_avec_fragiles": "C"
             }
           ],
           "annonce": {
-            "solde_md": 104.0,
-            "solde_points": 3.44,
-            "annonces_chiffrees": 70,
+            "solde_md": 102.0,
+            "solde_points": 3.38,
+            "annonces_chiffrees": 71,
             "mention": null,
-            "ecart_md": 196.01,
+            "ecart_md": 196.52,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -10689,7 +10689,7 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": -0.09
+                "montant_md": 0.42
               },
               {
                 "poste": "autres lectures de l'auteur",
@@ -10706,11 +10706,11 @@
               "montant_md": 50.0,
               "texte": "« 140 milliards de ressources supplémentaires, nous permettent de financer 90 milliards d'euros de baisse d'impôt et de dépenses nouvelles et ainsi de réduire le déficit budgétaire de 50 milliards d'euros sans compter l'effet de la croissance »",
               "source": "S466",
-              "ecart_md": 54.0,
-              "pourquoi": "il chiffre hors de ses totaux la fin des aides à l'Ukraine (7 Md€) et, dans des pages, des mesures absentes du plan (audiovisuel, prime à la conversion, MaPrimeRénov', nucléaire), que nous ajoutons ; sa trajectoire ajoute 50 Md€ de croissance"
+              "ecart_md": 52.0,
+              "pourquoi": "il chiffre hors de ses totaux la fin des aides à l'Ukraine (7 Md€) et, dans des pages, des mesures absentes du plan (audiovisuel, prime à la conversion, MaPrimeRénov', nucléaire, industrie pharmaceutique), que nous ajoutons ; sa trajectoire ajoute 50 Md€ de croissance"
             }
           },
-          "solde_strict_md": -92.01,
+          "solde_strict_md": -94.52,
           "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
@@ -10786,7 +10786,8 @@
           "S481",
           "S482",
           "S483",
-          "S484"
+          "S484",
+          "S618"
         ]
       },
       "lignes_verifiees": [
@@ -10816,7 +10817,7 @@
           "repere": "Somme des repères des deux mesures chiffrables : AME supprimée, 1,21 à 1,57 Md€ (Sénat, PLF 2027) ; cinq ans de résidence avant les prestations non contributives, 1,6 à 2,7 Md€ (Institut Montaigne, 2022, même repère que pour Bruno Retailleau et David Lisnard) ; soit 2,81 à 4,27 Md€. Fraudes aux mineurs isolés : aucun repère.",
           "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne) ; donnée officielle (Sénat)",
           "annee_comparaison": "2022 et 2026",
-          "traitement_solde_2032": "Le plan annonce 5 Md€ pour trois mesures : la condition de cinq ans avant les prestations non contributives, la suppression de l'AME et la lutte contre les fraudes aux mineurs isolés. Le texte de la mesure dit « 5 ans de résidence », le tableau « 5 ans de travail légal », une page du 04/12/2026 « supprimer » ces aides pour les étrangers : nous retenons la résidence, version de la mesure n° 24 du plan, la moins favorable au solde. Les 5 Md€ sont confrontés à la somme des deux repères chiffrables, AME (1,21 à 1,57 Md€) et cinq ans de résidence (Institut Montaigne, 2022, même repère que pour Bruno Retailleau et David Lisnard : 1,6 à 2,7 Md€), soit 2,81 à 4,27 Md€ : écart de 0,73 à 2,19 Md€. Les fraudes aux mineurs isolés n'ont pas d'instrument chiffrable. Nous comptons 2,7 Md€, mais seulement avec les mesures fragiles : la condition de cinq ans est juridiquement fragile pour tous les candidats (méthode, § 1), et la ligne est hors du solde principal ; l'AME est comptée à part. Autre hypothèse : 1,6 Md€.",
+          "traitement_solde_2032": "Le plan annonce 5 Md€ pour trois mesures : la condition de cinq ans avant les prestations non contributives, la suppression de l'AME et la lutte contre les fraudes aux mineurs isolés. Le texte de la mesure dit « 5 ans de résidence », le tableau « 5 ans de travail légal », une page du 04/12/2026 « supprimer » ces aides pour les étrangers : nous retenons la résidence, version de la mesure n° 24 du plan, la moins favorable au solde. Les 5 Md€ sont confrontés à la somme des deux repères chiffrables, AME (1,21 à 1,57 Md€) et cinq ans de résidence (Institut Montaigne, 2022, même repère que pour Bruno Retailleau et David Lisnard : 1,6 à 2,7 Md€), soit 2,81 à 4,27 Md€ : écart de 0,73 à 2,19 Md€. Les fraudes aux mineurs isolés n'ont pas d'instrument chiffrable. Nous comptons 2,7 Md€, mais seulement avec les mesures fragiles : la condition de cinq ans est juridiquement fragile pour tous les candidats (méthode, § 1), et la ligne est hors du solde principal ; l'AME est comptée à part. Autre hypothèse : 1,6 Md€. La page « Santé » du 18 décembre 2026 ne supprime plus l'AME, elle la recentre, sans nouveau montant : les 5 Md€ restent confrontés à ce qu'ils chiffraient.",
           "fragile": true,
           "compte_pour_il_dit_vrai": true,
           "ecart_min_md": 0.73,
@@ -15208,6 +15209,27 @@
       "auteur": "Caducee.net, d'après l'Assurance maladie",
       "date": "2026",
       "url": "https://www.caducee.net/actualite-medicale/16994/installations-de-generalistes-un-rebond-a-confirmer-une-file-active-en-recul.html"
+    },
+    {
+      "id": "S618",
+      "titre": "Projet en ligne, page « Santé » (réécrite le 18/12/2026)",
+      "auteur": "Debout la France",
+      "date": "2026-12-18",
+      "url": "https://www.debout-la-france.fr/projet/sante/"
+    },
+    {
+      "id": "S619",
+      "titre": "Projections des effectifs de médecins et d'étudiants en troisième cycle à l'horizon 2070 (modèle ProMédI) : 12 200 entrées par an en deuxième année",
+      "auteur": "Drees (ministère de la Santé)",
+      "date": "2026-10-06",
+      "url": "https://data.drees.solidarites-sante.gouv.fr/explore/assets/projections-des-effectifs-de-medecins/"
+    },
+    {
+      "id": "S620",
+      "titre": "LFI veut investir 2,3 Md€ contre la crise de l'eau en Guadeloupe (dont 670 M€ la première année)",
+      "auteur": "Outremers360, avec l'AFP",
+      "date": "2026-12-18",
+      "url": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-lfi-veut-investir-2-3-milliards-deuros-contre-la-crise-de-leau-en-guadeloupe"
     }
   ]
 }

@@ -3621,7 +3621,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Le candidat écrit : « Nous engagerons 2 milliards par an, soit 10 milliards sur tout le quinquennat », pour un plan pluriannuel d'investissement (canalisations, énergies renouvelables, agriculture) et de développement des services publics outre-mer (plan « Outre-mer », 11 décembre 2026). Il n'existe aucun repère. Nous comptons 2,0 Md€ : c'est une enveloppe annuelle du candidat, comptée en entier (méthode, § 2). Les autres mesures chiffrées du plan (SMIC, garantie d'autonomie, point d'indice) sont déjà comptées à leurs lignes nationales."
+     "Le candidat écrit : « Nous engagerons 2 milliards par an, soit 10 milliards sur tout le quinquennat », pour un plan pluriannuel d'investissement (canalisations, énergies renouvelables, agriculture) et de développement des services publics outre-mer (plan « Outre-mer », 11 décembre 2026). Il n'existe aucun repère. Nous comptons 2,0 Md€ : c'est une enveloppe annuelle du candidat, comptée en entier (méthode, § 2). Les autres mesures chiffrées du plan (SMIC, garantie d'autonomie, point d'indice) sont déjà comptées à leurs lignes nationales. Le plan pour l'eau en Guadeloupe présenté le 17 décembre 2026 (2,3 Md€ sur le quinquennat, dont 670 M€ la première année, d'après Outremers360 et l'AFP) n'est pas ajouté : le plan « Outre-mer » range déjà les canalisations dans ses 10 Md€ (lecture de l'auteur). S'il s'y ajoutait, il coûterait 0,46 Md€ de plus par an (2,3 / 5). Le document lui-même n'a pas été trouvé."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3951,7 +3951,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "La ligne n'entre pas dans « Chiffres fiables ? » : les repères ne portent que sur l'âge, pas sur les 45 annuités. Nous comptons 13,7 Md€, effet propre du passage de 64 à 65 ans en 2032 : 20,7 Md€ pour le report de 62 à 65 ans, moins environ 7 Md€ déjà acquis à 64 ans, soit 20,7 - 7 = 13,7 (Institut Montaigne, 2022). Autre hypothèse : 17 - 7 = 10 Md€ (même source : « autour de 7 Md€ au lieu des 17 espérés » si l'âge s'arrête à 64 ans). Les 30 Md€ annoncés ne sont pas comptés en entier : la montée en charge « en moins de dix ans » n'est pas chiffrée par le candidat."
+     "La ligne n'entre pas dans « Chiffres fiables ? » : les repères ne portent que sur l'âge, pas sur les 45 annuités. Nous comptons 13,7 Md€, effet propre du passage de 64 à 65 ans en 2032 : 20,7 Md€ pour le report de 62 à 65 ans, moins environ 7 Md€ déjà acquis à 64 ans, soit 20,7 - 7 = 13,7 (Institut Montaigne, 2022). Autre hypothèse : 17 - 7 = 10 Md€ (même source : « autour de 7 Md€ au lieu des 17 espérés » si l'âge s'arrête à 64 ans). Les 30 Md€ annoncés ne sont pas comptés en entier : la montée en charge « en moins de dix ans » n'est pas chiffrée par le candidat. Le programme dit qu'« un Français sur trois pourra partir avant 65 ans » : il énumère des départs anticipés qui existent déjà et sont maintenus (handicap, incapacité, invalidité, carrières longues). Aucun chiffrage de cette version par un tiers n'a été trouvé ; notre repère n'est pas corrigé, faute de savoir si l'Institut Montaigne tient compte de ces départs."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -9014,16 +9014,16 @@
     "id": "NDA-E2a",
     "rang": 1,
     "theme": null,
-    "libelle": "Suppression de l'aide médicale de l'État (AME)",
+    "libelle": "Aide médicale de l'État (AME) recentrée sur les urgences et les maladies contagieuses",
     "annonce_md": null,
     "annonce": "non chiffré",
-    "compte_md": 1.57,
-    "compte": "+1,6",
+    "compte_md": 1.1,
+    "compte": "+1,1",
     "fragile": false,
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le plan chiffre ensemble trois mesures (5 Md€ : condition de cinq ans avant les aides non contributives, suppression de l'AME, fraudes aux mineurs isolés) et ne chiffre pas l'AME seule. Elle reçoit le même repère et le même traitement que chez Éric Zemmour : 1,21 Md€ de crédits et environ 1,57 Md€ de dépense réelle attendue en 2027 (Sénat, PLF 2027, mission Santé). Nous comptons 1,57 Md€, la valeur la plus favorable au candidat ; autre hypothèse : 1,21 Md€. La comparaison avec les 5 Md€ annoncés est faite sur la ligne de la condition de cinq ans."
+     "Le plan du 16 novembre 2026 et la page « Immigration » suppriment l'AME. La page « Santé », réécrite le 18 décembre, ne la supprime plus : elle veut « recentrer son dispositif sur les urgences sanitaires, les maladies contagieuses et les situations médicales qui nécessitent une prise en charge indispensable ». La version la plus récente est seule analysée (méthode, § 2). Même repère que pour les autres candidats qui remplacent l'aide médicale d'État par une aide réduite : 0,7 Md€, estimation haute 1,1 Md€ (Institut Montaigne, 2024). Nous comptons 1,1 Md€, la valeur la plus favorable au candidat. Autre hypothèse : 0,7 Md€. Le candidat ne donne pas de montant pour l'AME seule ; la comparaison avec les 5 Md€ annoncés pour trois mesures est faite sur la ligne de la condition de cinq ans. Historique : 1,57 Md€ jusqu'au 22/12/2026, pour une suppression."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -9044,7 +9044,7 @@
     "detail": [
      "Verdict : surestimé (écart de 0,73 à 2,19 Md€) ; juridiquement fragile.",
      "Somme des repères des deux mesures chiffrables : AME supprimée, 1,21 à 1,57 Md€ (Sénat, PLF 2027) ; cinq ans de résidence avant les prestations non contributives, 1,6 à 2,7 Md€ (Institut Montaigne, 2022, même repère que pour Bruno Retailleau et David Lisnard) ; soit 2,81 à 4,27 Md€. Fraudes aux mineurs isolés : aucun repère. Origine : chiffrage d'un tiers (Institut Montaigne) ; donnée officielle (Sénat), 2022 et 2026.",
-     "Dans le solde de 2032 : Le plan annonce 5 Md€ pour trois mesures : la condition de cinq ans avant les prestations non contributives, la suppression de l'AME et la lutte contre les fraudes aux mineurs isolés. Le texte de la mesure dit « 5 ans de résidence », le tableau « 5 ans de travail légal », une page du 04/12/2026 « supprimer » ces aides pour les étrangers : nous retenons la résidence, version de la mesure n° 24 du plan, la moins favorable au solde. Les 5 Md€ sont confrontés à la somme des deux repères chiffrables, AME (1,21 à 1,57 Md€) et cinq ans de résidence (Institut Montaigne, 2022, même repère que pour Bruno Retailleau et David Lisnard : 1,6 à 2,7 Md€), soit 2,81 à 4,27 Md€ : écart de 0,73 à 2,19 Md€. Les fraudes aux mineurs isolés n'ont pas d'instrument chiffrable. Nous comptons 2,7 Md€, mais seulement avec les mesures fragiles : la condition de cinq ans est juridiquement fragile pour tous les candidats (méthode, § 1), et la ligne est hors du solde principal ; l'AME est comptée à part. Autre hypothèse : 1,6 Md€."
+     "Dans le solde de 2032 : Le plan annonce 5 Md€ pour trois mesures : la condition de cinq ans avant les prestations non contributives, la suppression de l'AME et la lutte contre les fraudes aux mineurs isolés. Le texte de la mesure dit « 5 ans de résidence », le tableau « 5 ans de travail légal », une page du 04/12/2026 « supprimer » ces aides pour les étrangers : nous retenons la résidence, version de la mesure n° 24 du plan, la moins favorable au solde. Les 5 Md€ sont confrontés à la somme des deux repères chiffrables, AME (1,21 à 1,57 Md€) et cinq ans de résidence (Institut Montaigne, 2022, même repère que pour Bruno Retailleau et David Lisnard : 1,6 à 2,7 Md€), soit 2,81 à 4,27 Md€ : écart de 0,73 à 2,19 Md€. Les fraudes aux mineurs isolés n'ont pas d'instrument chiffrable. Nous comptons 2,7 Md€, mais seulement avec les mesures fragiles : la condition de cinq ans est juridiquement fragile pour tous les candidats (méthode, § 1), et la ligne est hors du solde principal ; l'AME est comptée à part. Autre hypothèse : 1,6 Md€. La page « Santé » du 18 décembre 2026 ne supprime plus l'AME, elle la recentre, sans nouveau montant : les 5 Md€ restent confrontés à ce qu'ils chiffraient."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -10042,7 +10042,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Annonce du candidat au niveau de 2032 : 0,6 Md€. Nous comptons 0,6 Md€ : un coût annoncé est compté en entier (méthode, § 2). Le plan dit cinq ans d'installation, une page du 04/12/2026 trois : sans effet sur le montant annoncé."
+     "Annonce du candidat au niveau de 2032 : 0,6 Md€. Nous comptons 0,6 Md€ : un coût annoncé est compté en entier (méthode, § 2). Le plan et la page « Santé » du 18 décembre 2026 disent cinq ans d'installation : sans effet sur le montant annoncé."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -10615,6 +10615,101 @@
     "verdict": null,
     "detail": [
      "Ligne commune à tous les candidats qui ne renoncent pas à cette hausse : ce n'est pas une mesure de ce programme. La loi du 16 août 2026 porte l'effort national de défense à 2,5 % du PIB au minimum en 2030, avec des crédits fixés année par année. En 2026, il est de 2,22 % (estimation de l'OTAN du 7 juillet 2026, pensions comprises). La hausse vaut (2,5 - 2,22) x 30,2 = 8,46 Md€ (calcul de l'auteur). La loi ne fixe rien pour 2032 : nous supposons, par convention, le niveau de 2030 maintenu. L'objectif de 3,5 % en 2035 n'a pas de crédits : il n'est pas compté."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-S1",
+    "rang": 91,
+    "theme": null,
+    "libelle": "Industrie pharmaceutique : enveloppe « pouvant atteindre deux milliards d'euros par an »",
+    "annonce_md": -2.0,
+    "annonce": "-2,0",
+    "compte_md": -2.0,
+    "compte": "-2,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "La page « Santé » du 18 décembre 2026 veut « consacrer une enveloppe pouvant atteindre deux milliards d'euros par an » à la production de médicaments en France. Nous comptons 2 Md€ : une enveloppe annoncée est comptée en entier (méthode, § 2). Le plan chiffré du 16 novembre, antérieur, n'en parle pas ; il a un fonds de relocalisation (4 Md€) et des crédits de recherche (2 Md€), sans citer la pharmacie. Le candidat dit que ses mesures de santé seront financées d'abord par « une meilleure organisation des dépenses existantes », sans liste : rien n'est crédité à ce titre. Autre hypothèse : 0, si l'enveloppe est prise dans ces deux lignes du plan."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-S2",
+    "rang": 92,
+    "theme": null,
+    "libelle": "13 000 nouveaux médecins diplômés par an au lieu de 8 500",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -0.032,
+    "compte": "-0,03",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "La page « Santé » du 18 décembre 2026 veut « porter rapidement le nombre de nouveaux médecins diplômés chaque année d'environ 8 500 à 13 000 », sans coût. Il faut environ dix ans pour former un généraliste : les diplômés de 2032 sont déjà étudiants, et seules les entrées peuvent changer d'ici là. Or la Drees retient, pour les années à venir, 12 200 entrées par an en deuxième année (octobre 2026). La mesure ajoute donc au moins 800 étudiants à chaque rentrée, 4 000 en 2032 si elle commence en 2027. Nous comptons 0,032 Md€ (calcul de l'auteur) : 4 000 x 3 992,5 € de coût de formation à l'université (Cour des comptes, 2026), plus la paie des 800 étudiants de chacune des quatrième, cinquième et sixième années, 800 x 19 578 € (ministère de la Santé, 2026), au même coût par étudiant que pour Natacha Polony. C'est un minimum : l'encadrement à l'hôpital n'a pas de coût publié, et les abandons en cours d'études ne sont pas comptés. Autre hypothèse : 0,28 Md€, pour les 4 500 médecins de plus que dit l'annonce et à la dépense moyenne par étudiant, tous financeurs (Insee, 2024)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "NDA-S3",
+    "rang": 93,
+    "theme": null,
+    "libelle": "Administration de l'hôpital : « au moins un milliard d'euros d'économies annuelles », réinvesti dans les soins",
+    "annonce_md": 0.0,
+    "annonce": "0,0",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "« Ces sommes seront intégralement réinvesties dans les soins, les recrutements, les rémunérations » (page « Santé » du 18 décembre 2026). Une économie redépensée en entier ne change pas le solde : rien n'est compté, comme pour les autres candidats (méthode, § 2)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": true
+   },
+   {
+    "id": "NDA-S4",
+    "rang": 94,
+    "theme": null,
+    "libelle": "Dette des hôpitaux publics reprise par l'État",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "La page « Santé » du 18 décembre 2026 veut « faire reprendre par l'État la totalité de la dette hospitalière ». Les hôpitaux publics et l'État font partie des mêmes comptes publics : la dette change de porteur, le déficit ne bouge pas (méthode, § 2). Si les hôpitaux empruntent de nouveau pour investir, la dépense s'ajoutera ; aucun montant n'est annoncé."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": true
+   },
+   {
+    "id": "NDA-X10",
+    "rang": 95,
+    "theme": null,
+    "libelle": "Fermetures de lits suspendues cinq ans, réserve sanitaire, IRM en vingt jours, médicaments mieux payés, soignants revalorisés",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "Annoncées sur la page « Santé » du 18 décembre 2026, non chiffrables : ni coût, ni nombre de lits ou de médicaments, ni montant des revalorisations publiés. Rien n'est compté."
     ],
     "phare": false,
     "hors_annonce": false,
