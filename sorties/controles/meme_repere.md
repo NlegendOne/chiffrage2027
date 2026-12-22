@@ -86,6 +86,11 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 
 - `melenchon.r-cvae` (non vérifiable floue) : CVAE des grandes entreprises
 
+## defense_pib : 2 repères
+
+- `r.defense_pib` (Défense portée de 2,3 à 2,5 % du PIB, à partir du montant publié par le candidat pour 2,3 %) : dupont-aignan.nda-d23
+- `r.defense_pib.2` (Défense portée à 3 % du PIB en 2032, au-delà des 2,5 % votés) : attal.a-defense
+
 ## enseignants_revalorisation : 5 repères
 
 - `r.enseignants_revalorisation.1` (+15 %) : tondelier.t-ens

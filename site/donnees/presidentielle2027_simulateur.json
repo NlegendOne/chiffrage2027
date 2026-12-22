@@ -887,10 +887,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -88.92,
-          "solde_2032_points": -2.94,
-          "solde_avec_fragiles_md": -75.8,
-          "solde_avec_fragiles_points": -2.51,
+          "solde_2032_md": -97.38,
+          "solde_2032_points": -3.22,
+          "solde_avec_fragiles_md": -84.26,
+          "solde_avec_fragiles_points": -2.79,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -925,16 +925,16 @@
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "floues créditées au montant du candidat",
-              "solde_md": 34.9,
+              "solde_md": 26.45,
               "lettre": "C",
-              "solde_avec_fragiles_md": 48.02,
+              "solde_avec_fragiles_md": 39.57,
               "lettre_avec_fragiles": "B"
             },
             {
               "variante": "floues et totaux non détaillés crédités",
-              "solde_md": 38.5,
-              "lettre": "B",
-              "solde_avec_fragiles_md": 51.62,
+              "solde_md": 30.05,
+              "lettre": "C",
+              "solde_avec_fragiles_md": 43.17,
               "lettre_avec_fragiles": "B"
             }
           ],
@@ -943,7 +943,7 @@
             "solde_points": 3.49,
             "annonces_chiffrees": 123,
             "mention": null,
-            "ecart_md": 194.19,
+            "ecart_md": 202.65,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -960,6 +960,10 @@
               {
                 "poste": "autres lectures de l'auteur",
                 "montant_md": 14.95
+              },
+              {
+                "poste": "hausse déjà votée, commune à tous",
+                "montant_md": 8.46
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
@@ -972,7 +976,7 @@
               "pourquoi": "les retraites du dossier d'octobre (+5,5 net) sont remplacées par le projet du 17/11/2026 (-10,1), les 12 Md€ par an réaffectés au fonds de capitalisation sortent des comptes publics (-12), la suppression des intercommunalités et des métropoles (1,25) a été abandonnée le 24/11/2026 et la baisse de l'impôt sur les sociétés des TPE et PME annoncée le 25/11/2026 coûte 6,2"
             }
           },
-          "solde_strict_md": -110.46,
+          "solde_strict_md": -118.92,
           "credite_au_seul_chiffre_md": 21.54
         },
         "il_dit_vrai": {
@@ -3059,10 +3063,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -221.16,
-          "solde_2032_points": -7.32,
-          "solde_avec_fragiles_md": -206.16,
-          "solde_avec_fragiles_points": -6.83,
+          "solde_2032_md": -229.61,
+          "solde_2032_points": -7.6,
+          "solde_avec_fragiles_md": -214.61,
+          "solde_avec_fragiles_points": -7.11,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -3076,7 +3080,7 @@
             "solde_points": 0.54,
             "annonces_chiffrees": 34,
             "mention": null,
-            "ecart_md": 237.51,
+            "ecart_md": 245.96,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -3093,13 +3097,17 @@
               {
                 "poste": "mesures que le candidat ne chiffre pas",
                 "montant_md": 112.45
+              },
+              {
+                "poste": "hausse déjà votée, commune à tous",
+                "montant_md": 8.46
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
             "annonce_globale": null,
             "bilan_candidat": null
           },
-          "solde_strict_md": -221.16,
+          "solde_strict_md": -229.61,
           "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
@@ -3967,10 +3975,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -89.77,
-          "solde_2032_points": -2.97,
-          "solde_avec_fragiles_md": -69.77,
-          "solde_avec_fragiles_points": -2.31,
+          "solde_2032_md": -98.23,
+          "solde_2032_points": -3.25,
+          "solde_avec_fragiles_md": -78.23,
+          "solde_avec_fragiles_points": -2.59,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -3988,18 +3996,22 @@
             "solde_points": -1.52,
             "annonces_chiffrees": 5,
             "mention": null,
-            "ecart_md": 43.77,
+            "ecart_md": 52.23,
             "postes": [
               {
                 "poste": "mesures que le candidat ne chiffre pas",
                 "montant_md": 43.77
+              },
+              {
+                "poste": "hausse déjà votée, commune à tous",
+                "montant_md": 8.46
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
             "annonce_globale": null,
             "bilan_candidat": null
           },
-          "solde_strict_md": -89.77,
+          "solde_strict_md": -98.23,
           "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
@@ -4417,25 +4429,25 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -25.91,
-          "solde_2032_points": -0.86,
-          "solde_avec_fragiles_md": -25.91,
-          "solde_avec_fragiles_points": -0.86,
+          "solde_2032_md": -34.36,
+          "solde_2032_points": -1.14,
+          "solde_avec_fragiles_md": -34.36,
+          "solde_avec_fragiles_points": -1.14,
           "part_du_chemin": null,
           "mesures_fragiles": [],
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "totaux non détaillés crédités",
-              "solde_md": 102.3,
+              "solde_md": 93.85,
               "lettre": "A",
-              "solde_avec_fragiles_md": 102.3,
+              "solde_avec_fragiles_md": 93.85,
               "lettre_avec_fragiles": "A"
             },
             {
               "variante": "floues et totaux non détaillés crédités",
-              "solde_md": 102.3,
+              "solde_md": 93.85,
               "lettre": "A",
-              "solde_avec_fragiles_md": 102.3,
+              "solde_avec_fragiles_md": 93.85,
               "lettre_avec_fragiles": "A"
             }
           ],
@@ -4444,7 +4456,7 @@
             "solde_points": 4.9,
             "annonces_chiffrees": 5,
             "mention": null,
-            "ecart_md": 173.91,
+            "ecart_md": 182.36,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -4461,6 +4473,10 @@
               {
                 "poste": "autres lectures de l'auteur",
                 "montant_md": -1.31
+              },
+              {
+                "poste": "hausse déjà votée, commune à tous",
+                "montant_md": 8.46
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
@@ -4473,7 +4489,7 @@
               "pourquoi": "son seul coût chiffré vient en moins : fonds d'adaptation (2) ; ses 50 Md€ de baisse des impôts de production et ses 50 Md€ de baisse des aides aux entreprises s'annulent"
             }
           },
-          "solde_strict_md": -25.91,
+          "solde_strict_md": -34.36,
           "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
@@ -4524,7 +4540,7 @@
           ]
         },
         "remarques": [
-          "Mesures précises non chiffrées faute de donnée (comptées 0, ce qui flatte le solde) : IR nul 3 ans après une naissance, 3 000 € de réduction, donations, défense ; depuis la relecture du site du 06/12/2026 (18 pages) : premier achat des moins de 35 ans sans droits de mutation, prélèvement forfaitaire unique sur les loyers de location longue durée, IFI supprimé sur les logements loués en longue durée (ajouté le 7 décembre 2026 ; aucun chiffrage de cette seule exclusion trouvé), prêt à taux zéro à chaque naissance, temps partiel parental payé en entier pendant deux mois, répit de 15 jours par an pour les aidants, cumul de l'AAH et d'un salaire pendant un an, 100 000 places d'habitat inclusif d'ici 2035, 14 000 médecins formés par an, 20 000 assistants médicaux et 10 000 infirmiers en pratique avancée, 100 000 ingénieurs par an. La TVA des logements neufs reversée aux maires est un transfert entre administrations, sans effet sur le solde.",
+          "Mesures précises non chiffrées faute de donnée (comptées 0, ce qui flatte le solde) : IR nul 3 ans après une naissance, 3 000 € de réduction, donations, défense au-delà de la hausse déjà votée ; depuis la relecture du site du 06/12/2026 (18 pages) : premier achat des moins de 35 ans sans droits de mutation, prélèvement forfaitaire unique sur les loyers de location longue durée, IFI supprimé sur les logements loués en longue durée (ajouté le 7 décembre 2026 ; aucun chiffrage de cette seule exclusion trouvé), prêt à taux zéro à chaque naissance, temps partiel parental payé en entier pendant deux mois, répit de 15 jours par an pour les aidants, cumul de l'AAH et d'un salaire pendant un an, 100 000 places d'habitat inclusif d'ici 2035, 14 000 médecins formés par an, 20 000 assistants médicaux et 10 000 infirmiers en pratique avancée, 100 000 ingénieurs par an. La TVA des logements neufs reversée aux maires est un transfert entre administrations, sans effet sur le solde.",
           "Allocation de 350 € par mois dès le premier enfant : aucun coût publié par le candidat (le « milliard » compté jusqu'au 29/11/2026 était le chiffre d'un autre candidat pour une autre mesure, correction du 05/12/2026) ; barème dégressif et prestations fusionnées non publiés : non chiffrée, non trouvé. Heures exonérées (impôt et cotisations salariales au-delà de 35 heures, cotisations patronales au-delà de la 37e heure) : comptées 0 faute de repère daté.",
           "500 € au premier emploi, trois jours de carence, réservistes et chômage limité à douze mois avant 50 ans chiffrés par l'auteur ; le service militaire volontaire de 50 000 jeunes est remplacé, sur le site du 18/11/2026, par un service national obligatoire et universel sans durée publiée, chiffré au repère d'une mesure voisine (Cour des comptes, 2024).",
           "Nouveaux réacteurs nucléaires (EPR2) : huit EPR de plus que les six prévus (site du candidat, page énergie). Hors du solde, pour tous les programmes : le financement prévu est un prêt de l'État à EDF, qui pèse sur la dette et non sur le déficit que mesure la grille ; le coût pour l'État de la bonification de ce prêt, qui toucherait le déficit, n'est chiffré par aucune source lue (non trouvé) ; le contrat de prix garanti ne joue qu'après la mise en service, visée en 2038 pour le premier réacteur (EDF, 18 décembre 2025). La Commission européenne examine ces aides depuis le 31 mars 2026. Non vérifié : le traitement, en comptabilité nationale, d'un prêt public dont le remboursement serait jugé incertain."
@@ -4870,18 +4886,18 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -60.94,
-          "solde_2032_points": -2.02,
-          "solde_avec_fragiles_md": -60.94,
-          "solde_avec_fragiles_points": -2.02,
+          "solde_2032_md": -84.5,
+          "solde_2032_points": -2.8,
+          "solde_avec_fragiles_md": -84.5,
+          "solde_avec_fragiles_points": -2.8,
           "part_du_chemin": null,
           "mesures_fragiles": [],
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "Les trois étages du tableau lus comme des niveaux annuels et crédités en entier (150 Md€)",
-              "solde_md": 67.21,
+              "solde_md": 43.66,
               "lettre": "B",
-              "solde_avec_fragiles_md": 67.21,
+              "solde_avec_fragiles_md": 43.66,
               "lettre_avec_fragiles": "B"
             }
           ],
@@ -4890,7 +4906,7 @@
             "solde_points": 0.77,
             "annonces_chiffrees": 9,
             "mention": null,
-            "ecart_md": 84.28,
+            "ecart_md": 107.84,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -4902,7 +4918,11 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 3.8
+                "montant_md": 18.9
+              },
+              {
+                "poste": "hausse déjà votée, commune à tous",
+                "montant_md": 8.46
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
@@ -4915,7 +4935,7 @@
               "pourquoi": "98 de ces 150 Md€ sont des « économies cumulées sur la période 2029-2032 », ramenées ici à une année (24,5, soit 73,5 de moins) ; ses coûts chiffrés viennent en moins : suppression de la CSG sur les salaires (40), part publique du plan d'intelligence artificielle (10), revalorisation des professeurs (2,5), 1 000 € à la naissance (0,66)"
             }
           },
-          "solde_strict_md": -70.94,
+          "solde_strict_md": -94.5,
           "credite_au_seul_chiffre_md": 10.0
         },
         "il_dit_vrai": {
@@ -5503,13 +5523,13 @@
       "grille": {
         "liste_a_part": false,
         "ca_tient": {
-          "lettre": "B",
-          "lettre_avec_fragiles": "B",
-          "solde_2032_md": 39.55,
-          "solde_2032_points": 1.31,
-          "solde_avec_fragiles_md": 43.15,
-          "solde_avec_fragiles_points": 1.43,
-          "part_du_chemin": 0.546,
+          "lettre": "C",
+          "lettre_avec_fragiles": "C",
+          "solde_2032_md": 31.1,
+          "solde_2032_points": 1.03,
+          "solde_avec_fragiles_md": 34.7,
+          "solde_avec_fragiles_points": 1.15,
+          "part_du_chemin": 0.429,
           "mesures_fragiles": [
             {
               "mesure": "Cinq ans de séjour pour les prestations (conditionnés au référendum)",
@@ -5523,51 +5543,58 @@
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "floues créditées au montant du candidat",
-              "solde_md": 96.35,
+              "solde_md": 87.9,
               "lettre": "A",
-              "solde_avec_fragiles_md": 99.95,
+              "solde_avec_fragiles_md": 91.5,
               "lettre_avec_fragiles": "A"
             },
             {
               "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
-              "solde_md": -27.75,
+              "solde_md": -36.2,
               "lettre": "D",
-              "solde_avec_fragiles_md": -24.15,
+              "solde_avec_fragiles_md": -32.6,
               "lettre_avec_fragiles": "D"
             },
             {
               "variante": "floues et totaux non détaillés crédités",
-              "solde_md": 96.35,
+              "solde_md": 87.9,
               "lettre": "A",
-              "solde_avec_fragiles_md": 99.95,
+              "solde_avec_fragiles_md": 91.5,
               "lettre_avec_fragiles": "A"
             },
             {
-              "variante": "écarts confrontés au milieu",
-              "solde_md": 33.18,
+              "variante": "Âge de départ à 12 (livret)",
+              "solde_md": 34.1,
               "lettre": "C",
-              "solde_avec_fragiles_md": 36.23,
-              "lettre_avec_fragiles": "C"
-            },
-            {
-              "variante": "écarts confrontés au maximum",
-              "solde_md": 26.81,
-              "lettre": "C",
-              "solde_avec_fragiles_md": 29.31,
-              "lettre_avec_fragiles": "C"
-            },
-            {
-              "variante": "chiffrages de l'auteur à l'autre bout",
-              "solde_md": 36.06,
-              "lettre": "C",
-              "solde_avec_fragiles_md": 39.66,
+              "solde_avec_fragiles_md": 37.7,
               "lettre_avec_fragiles": "B"
             },
             {
-              "variante": "CVAE au coût annoncé (4,3)",
-              "solde_md": 35.25,
+              "variante": "Seuil zéro cotisation autofinancé (0)",
+              "solde_md": 35.4,
               "lettre": "C",
-              "solde_avec_fragiles_md": 38.85,
+              "solde_avec_fragiles_md": 39.0,
+              "lettre_avec_fragiles": "B"
+            },
+            {
+              "variante": "9 000 € par logement non comptés",
+              "solde_md": 33.48,
+              "lettre": "C",
+              "solde_avec_fragiles_md": 37.08,
+              "lettre_avec_fragiles": "B"
+            },
+            {
+              "variante": "Retour mécanique d'impôt sur les sociétés crédité (3,75)",
+              "solde_md": 34.85,
+              "lettre": "C",
+              "solde_avec_fragiles_md": 38.45,
+              "lettre_avec_fragiles": "B"
+            },
+            {
+              "variante": "Sans la hausse de la défense déjà votée",
+              "solde_md": 39.55,
+              "lettre": "B",
+              "solde_avec_fragiles_md": 43.15,
               "lettre_avec_fragiles": "B"
             }
           ],
@@ -5576,7 +5603,7 @@
             "solde_points": 4.69,
             "annonces_chiffrees": 41,
             "mention": null,
-            "ecart_md": 101.99,
+            "ecart_md": 110.44,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -5597,6 +5624,10 @@
               {
                 "poste": "autres lectures de l'auteur",
                 "montant_md": 9.0
+              },
+              {
+                "poste": "hausse déjà votée, commune à tous",
+                "montant_md": 8.46
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
@@ -5609,7 +5640,7 @@
               "pourquoi": "il chiffre des coûts hors de ses totaux, que nous ajoutons : intelligence artificielle (9,8 sur cinq ans, soit 1,96 par an), éloignements (2,4), fonds France Production (0,2)"
             }
           },
-          "solde_strict_md": -27.75,
+          "solde_strict_md": -36.2,
           "credite_au_seul_chiffre_md": 67.3
         },
         "il_dit_vrai": {
@@ -6615,10 +6646,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -242.86,
-          "solde_2032_points": -8.04,
-          "solde_avec_fragiles_md": -240.07,
-          "solde_avec_fragiles_points": -7.95,
+          "solde_2032_md": -251.31,
+          "solde_2032_points": -8.32,
+          "solde_avec_fragiles_md": -248.52,
+          "solde_avec_fragiles_points": -8.23,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -6636,7 +6667,7 @@
             "solde_points": 0.13,
             "annonces_chiffrees": 15,
             "mention": null,
-            "ecart_md": 246.66,
+            "ecart_md": 255.11,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -6657,13 +6688,17 @@
               {
                 "poste": "autres lectures de l'auteur",
                 "montant_md": 40.0
+              },
+              {
+                "poste": "hausse déjà votée, commune à tous",
+                "montant_md": 8.46
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
             "annonce_globale": null,
             "bilan_candidat": null
           },
-          "solde_strict_md": -246.86,
+          "solde_strict_md": -255.31,
           "credite_au_seul_chiffre_md": 4.0
         },
         "il_dit_vrai": {
@@ -6718,7 +6753,7 @@
           ]
         },
         "remarques": [
-          "Non chiffrées (0) : barème des successions, défense, magistrats, médecins, versement automatique des prestations, énergies renouvelables ramenées « dans le droit commun » (sommes réinvesties dans le nucléaire selon le programme ; 6 Md€ d'économies selon sa liste du 20/01/2026 : la moins favorable des deux affectations est retenue), objectif de 40 % des retraites capitalisées (116 Md€, sans calendrier) ; CSG des actifs ramenée de 9,2 % à 6,2 % (Lyon, 13/12/2026), lue comme comprise dans les 120.",
+          "Non chiffrées (0) : barème des successions, défense au-delà de la hausse déjà votée, magistrats, médecins, versement automatique des prestations, énergies renouvelables ramenées « dans le droit commun » (sommes réinvesties dans le nucléaire selon le programme ; 6 Md€ d'économies selon sa liste du 20/01/2026 : la moins favorable des deux affectations est retenue), objectif de 40 % des retraites capitalisées (116 Md€, sans calendrier) ; CSG des actifs ramenée de 9,2 % à 6,2 % (Lyon, 13/12/2026), lue comme comprise dans les 120.",
           "Condition de cinq ans de résidence (8 Md€ annoncés, 2,7 après vérification) : classée juridiquement fragile, comme chez Retailleau, donc exclue du solde ; son montant reste confronté pour « Chiffres fiables ? ». À Lyon, le 13/12/2026, il a parlé de dix ans, sans montant : la ligne reste lue sur la page de son mouvement.",
           "doublement des procureurs chiffré par l'auteur ; les autres magistrats restent non chiffrés.",
           "Entretien au Figaro Magazine du 26/11/2026 (sécurité, justice, immigration) : aucun montant budgétaire nouveau. Mesures nouvelles sans montant, non chiffrées : réseau d'établissements disciplinaires pour jeunes délinquants, revalorisation financière des enquêteurs, fin de la carte scolaire « au moins en milieu urbain », titres de séjour légaux « en dessous de 100 000 par an ». Économie annoncée sans montant, non créditée : détenus dangereux accueillis dans les prisons de pays partenaires contre « un accord financier inférieur à 130 euros par place ». Les « 30 000 places de prison » qui « manquent » sont un constat : l'engagement compté reste celui de son site, vingt mille places.",
@@ -7515,6 +7550,14 @@
               {
                 "poste": "mesures que le candidat ne chiffre pas",
                 "montant_md": -5.16
+              },
+              {
+                "poste": "autres lectures de l'auteur",
+                "montant_md": -8.46
+              },
+              {
+                "poste": "hausse déjà votée, commune à tous",
+                "montant_md": 8.46
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
@@ -8682,38 +8725,34 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -12.8,
-          "solde_2032_points": -0.42,
-          "solde_avec_fragiles_md": -12.8,
-          "solde_avec_fragiles_points": -0.42,
+          "solde_2032_md": -21.25,
+          "solde_2032_points": -0.7,
+          "solde_avec_fragiles_md": -21.25,
+          "solde_avec_fragiles_points": -0.7,
           "part_du_chemin": null,
           "mesures_fragiles": [],
-          "variantes_qui_changent_la_lettre": [
-            {
-              "variante": "Budget de décarbonation lu comme un niveau annuel (4,5)",
-              "solde_md": 5.2,
-              "lettre": "C",
-              "solde_avec_fragiles_md": 5.2,
-              "lettre_avec_fragiles": "C"
-            }
-          ],
+          "variantes_qui_changent_la_lettre": [],
           "annonce": {
             "solde_md": 9.33,
             "solde_points": 0.31,
             "annonces_chiffrees": 8,
             "mention": null,
-            "ecart_md": 22.13,
+            "ecart_md": 30.58,
             "postes": [
               {
                 "poste": "mesures que le candidat ne chiffre pas",
                 "montant_md": 22.13
+              },
+              {
+                "poste": "hausse déjà votée, commune à tous",
+                "montant_md": 8.46
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
             "annonce_globale": null,
             "bilan_candidat": null
           },
-          "solde_strict_md": -12.8,
+          "solde_strict_md": -21.25,
           "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
@@ -8767,7 +8806,7 @@
           "Candidature déclarée le 20 novembre 2026 ; la fiche porte sur le programme mis en ligne ce jour-là, qui remplace les textes d'août 2026.",
           "Non chiffrées (0) : électricité -15 %, logement, leasing, R&D, liaison horaire, successions, Fonds France, revenu des artistes, retraites à trois étages (propositions 161 et 162 : réforme qui exige un modèle, non trouvé), soins palliatifs (une unité et une maison d'accompagnement par département d'ici 2030), magistrats portés à la moyenne européenne par habitant en dix ans (proposition 18, à lire avec des effectifs « strictement stabilisés », proposition 63).",
           "Abolition des impôts de production : comptée (aucun texte ne la dit neutre ou couverte). Bascule des cotisations vers la CSG : comptée zéro, le candidat ne disant pas si elle est neutre pour les finances publiques ; 10 Md€ de coût dans l'autre hypothèse.",
-          "mesures aux paramètres précis sans repère trouvé au 23/11/2026, non comptées : Défense à 3,5 % du PIB (prop. 50) : visée par la loi de programmation 2031-2036, niveau de 2032 non dit ; un objectif de 3,5 % du PIB à l'horizon 2035 a été voté à l'article 1er de l'actualisation de la loi de programmation (loi n° 2026-791 du 16/08/2026, art. 1er : au moins 2,5 % du PIB en 2030 et objectif de 3,5 % à l'horizon 2035 ; texte lu le 29/11/2026) : écart à la trajectoire en vigueur non mesurable ; 100 000 places d'EHPAD et de logements intermédiaires sur dix ans (prop. 151) : partage entre les deux types de places non dit ; coût public par place non publié (CNSA, situation budgétaire des EHPAD en 2023, novembre 2025 : 10,75 Md€ de la branche autonomie et 4,05 Md€ des départements pour les EHPAD publics et privés non lucratifs, sans nombre de places) ; non chiffré ; 500 000 logements par an dont 100 000 sociaux, « en réorientant les aides à la pierre » (prop. 107) : financement dit par redéploiement, aucun montant ; Bourses de 400 € par mois pour les 18-25 ans, remboursables à taux zéro (prop. 147) : c'est une avance, le nombre de bénéficiaires et le taux de remboursement ne sont pas dits ; non chiffré ; 15 000 places pour primo-délinquants (prop. 72) : nature des places non dite ; Part du budget de l'État consacrée aux associations portée à 2,5 % (prop. 167) ; 150 000 emplois associatifs au SMIC et chèque de 30 € (prop. 168 et 170), dits financés par le redéploiement des niches ; Revenu garanti de 1 000 € par mois pour les artistes (prop. 246) ; 5 000 artistes résidents (prop. 199) ; Dépense par élève +20 % à dix ans (prop. 188) ; 2 500 contrats CIFRE (prop. 211) ; service militaire volontaire à 5 000 places (prop. 52) ; Contrats pour différence couvrant 95 % de la facture d'électricité (prop. 116 et 236) ; carte mobilité de 100 € (prop. 112) ; Prix du carburant maintenu entre 1,75 et 2,50 € par litre par modulation de l'accise (prop. 4) ; 1 000 fonctionnaires pour 75 brigades spécialisées (prop. 66) : lus comme un redéploiement, les effectifs étant « strictement stabilisés » (prop. 63) ; 0,05 s'ils s'ajoutent",
+          "mesures aux paramètres précis sans repère trouvé au 23/11/2026, non comptées : Défense à 3,5 % du PIB (prop. 50) : visée par la loi de programmation 2031-2036, niveau de 2032 non dit ; un objectif de 3,5 % du PIB à l'horizon 2035 a été voté à l'article 1er de l'actualisation de la loi de programmation (loi n° 2026-791 du 16/08/2026, art. 1er : au moins 2,5 % du PIB en 2030 et objectif de 3,5 % à l'horizon 2035 ; texte lu le 29/11/2026) : rien ne s'ajoute à la hausse déjà votée, comptée à tous les candidats ; 100 000 places d'EHPAD et de logements intermédiaires sur dix ans (prop. 151) : partage entre les deux types de places non dit ; coût public par place non publié (CNSA, situation budgétaire des EHPAD en 2023, novembre 2025 : 10,75 Md€ de la branche autonomie et 4,05 Md€ des départements pour les EHPAD publics et privés non lucratifs, sans nombre de places) ; non chiffré ; 500 000 logements par an dont 100 000 sociaux, « en réorientant les aides à la pierre » (prop. 107) : financement dit par redéploiement, aucun montant ; Bourses de 400 € par mois pour les 18-25 ans, remboursables à taux zéro (prop. 147) : c'est une avance, le nombre de bénéficiaires et le taux de remboursement ne sont pas dits ; non chiffré ; 15 000 places pour primo-délinquants (prop. 72) : nature des places non dite ; Part du budget de l'État consacrée aux associations portée à 2,5 % (prop. 167) ; 150 000 emplois associatifs au SMIC et chèque de 30 € (prop. 168 et 170), dits financés par le redéploiement des niches ; Revenu garanti de 1 000 € par mois pour les artistes (prop. 246) ; 5 000 artistes résidents (prop. 199) ; Dépense par élève +20 % à dix ans (prop. 188) ; 2 500 contrats CIFRE (prop. 211) ; service militaire volontaire à 5 000 places (prop. 52) ; Contrats pour différence couvrant 95 % de la facture d'électricité (prop. 116 et 236) ; carte mobilité de 100 € (prop. 112) ; Prix du carburant maintenu entre 1,75 et 2,50 € par litre par modulation de l'accise (prop. 4) ; 1 000 fonctionnaires pour 75 brigades spécialisées (prop. 66) : lus comme un redéploiement, les effectifs étant « strictement stabilisés » (prop. 63) ; 0,05 s'ils s'ajoutent",
           "Nouveaux réacteurs nucléaires (EPR2) : poursuivre le programme des six EPR2 (« Réussir à nouveau », chapitre 1). Hors du solde, pour tous les programmes : le financement prévu est un prêt de l'État à EDF, qui pèse sur la dette et non sur le déficit que mesure la grille ; le coût pour l'État de la bonification de ce prêt, qui toucherait le déficit, n'est chiffré par aucune source lue (non trouvé) ; le contrat de prix garanti ne joue qu'après la mise en service, visée en 2038 pour le premier réacteur (EDF, 18 décembre 2025). La Commission européenne examine ces aides depuis le 31 mars 2026. Non vérifié : le traitement, en comptabilité nationale, d'un prêt public dont le remboursement serait jugé incertain.",
           "Rémunérations publiques indexées sur l'inflation : comptées à coût nul, tous les montants étant en euros constants de 2026 (convention appliquée à tous, méthode, limite 12). Face à un point d'indice gelé jusqu'en 2032, la mesure coûterait 24,8 Md€ : cette autre hypothèse est publiée en variante, hors du solde."
         ],
@@ -9070,25 +9109,25 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -20.0,
-          "solde_2032_points": -0.66,
-          "solde_avec_fragiles_md": -20.0,
-          "solde_avec_fragiles_points": -0.66,
+          "solde_2032_md": -28.46,
+          "solde_2032_points": -0.94,
+          "solde_avec_fragiles_md": -28.46,
+          "solde_avec_fragiles_points": -0.94,
           "part_du_chemin": null,
           "mesures_fragiles": [],
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "floues créditées au montant du candidat",
-              "solde_md": 15.0,
+              "solde_md": 6.54,
               "lettre": "C",
-              "solde_avec_fragiles_md": 15.0,
+              "solde_avec_fragiles_md": 6.54,
               "lettre_avec_fragiles": "C"
             },
             {
               "variante": "floues et totaux non détaillés crédités",
-              "solde_md": 15.0,
+              "solde_md": 6.54,
               "lettre": "C",
-              "solde_avec_fragiles_md": 15.0,
+              "solde_avec_fragiles_md": 6.54,
               "lettre_avec_fragiles": "C"
             }
           ],
@@ -9097,7 +9136,7 @@
             "solde_points": 1.08,
             "annonces_chiffrees": 6,
             "mention": null,
-            "ecart_md": 52.51,
+            "ecart_md": 60.97,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -9106,13 +9145,17 @@
               {
                 "poste": "mesures que le candidat ne chiffre pas",
                 "montant_md": 17.51
+              },
+              {
+                "poste": "hausse déjà votée, commune à tous",
+                "montant_md": 8.46
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
             "annonce_globale": null,
             "bilan_candidat": null
           },
-          "solde_strict_md": -20.0,
+          "solde_strict_md": -28.46,
           "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
@@ -9755,10 +9798,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -215.48,
-          "solde_2032_points": -7.14,
-          "solde_avec_fragiles_md": -215.48,
-          "solde_avec_fragiles_points": -7.14,
+          "solde_2032_md": -218.98,
+          "solde_2032_points": -7.25,
+          "solde_avec_fragiles_md": -218.98,
+          "solde_avec_fragiles_points": -7.25,
           "part_du_chemin": null,
           "mesures_fragiles": [],
           "variantes_qui_changent_la_lettre": [],
@@ -9767,7 +9810,7 @@
             "solde_points": 2.4,
             "annonces_chiffrees": 14,
             "mention": null,
-            "ecart_md": 288.08,
+            "ecart_md": 291.58,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -9780,6 +9823,10 @@
               {
                 "poste": "mesures que le candidat ne chiffre pas",
                 "montant_md": 181.18
+              },
+              {
+                "poste": "autres lectures de l'auteur",
+                "montant_md": 3.5
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
@@ -9793,7 +9840,7 @@
             }
           },
           "solde_strict_md": -218.98,
-          "credite_au_seul_chiffre_md": 3.5
+          "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
           "lettre": "A",
@@ -9848,7 +9895,7 @@
         },
         "remarques": [
           "Documents lus le 19/12/2026 et relevés deux fois, la seconde sans voir la première ; aucun écart de montant entre les deux relevés. Le Plan Climat « Empreinte 2050 » est un document du PCF, de son mouvement de jeunesse et d'une revue, présenté par le candidat le 14/12/2026 et lié depuis son site : il est lu comme un document du candidat. Sa version intégrale, à laquelle le résumé renvoie, n'a pas été trouvée.",
-          "Plusieurs mesures changent d'un document à l'autre : le bâti scolaire (5 Md€ par an de prêts dans le Plan Jeunesse, Fonds vert à 10 Md€ par an dans le Plan Climat), la rénovation des logements (5 Md€ de plus par an, ou 5 + 5 Md€, à l'oral ; Anah à 30 Md€ par an dans le Plan Climat), les réacteurs (20 EPR2 et 12 petits réacteurs, ou 20 réacteurs), TotalEnergies (nationalisation, ou entrée au capital). Le document le plus récent est seul analysé. Le budget de la défense est à la fois « gelé » et diminué de 3,5 Md€ pour l'école : les deux sont compatibles.",
+          "Plusieurs mesures changent d'un document à l'autre : le bâti scolaire (5 Md€ par an de prêts dans le Plan Jeunesse, Fonds vert à 10 Md€ par an dans le Plan Climat), la rénovation des logements (5 Md€ de plus par an, ou 5 + 5 Md€, à l'oral ; Anah à 30 Md€ par an dans le Plan Climat), les réacteurs (20 EPR2 et 12 petits réacteurs, ou 20 réacteurs), TotalEnergies (nationalisation, ou entrée au capital). Le document le plus récent est seul analysé. Le budget de la défense est à la fois « gelé » et diminué de 3,5 Md€ pour l'école : le gel, au niveau de 2026, est seul retenu.",
           "Mesures non chiffrées (rien n'est compté, ce ne sont pas des coûts nuls) : revalorisation « immédiate » des pensions, statut des AESH, 32 heures de cours, médecins scolaires, allocation d'autonomie étudiante, carburant à 1,60 €, cotisation des revenus financiers et contribution des grandes fortunes, coût du taux zéro du fonds de 500 Md€, et plusieurs promesses sans montant (audiovisuel public, communes, ministères, assurance, autoroutes).",
           "Mesures sans effet budgétaire chiffrable, citées sans ligne : égalité salariale entre femmes et hommes en un an, 60 % de la commande publique aux entreprises françaises, aides publiques conditionnées à l'emploi et à l'écologie, suppression de Parcoursup et de MonMaster, congé payé en cas de chaleur extrême, retour de l'eau en régie publique, service public vétérinaire, production d'un million de véhicules électriques en France."
         ],
@@ -9948,10 +9995,10 @@
           "chiffre_candidat_md": 3.5,
           "categorie": "non vérifiable",
           "verdict": "non vérifiable",
-          "repere": "Redéploiement précis : aucun chiffre de comparaison nécessaire.",
+          "repere": "Redéploiement incompatible avec un gel lu à la lettre : la lecture la moins favorable est retenue.",
           "origine_comparaison": "aucun chiffre de comparaison",
           "annee_comparaison": null,
-          "traitement_solde_2032": "Le candidat finance les 90 000 enseignants par un redéploiement : « 3,5 Md€ passent du budget de la défense à celui de l'école, une fois les 90 000 postes pourvus » (Plan Jeunesse, p. 11). Le levier est précis : nous comptons 3,5 Md€ d'économie, le chiffre du candidat. Il propose aussi de « geler les budgets militaires » (ligne neutre plus bas) ; aucun de ses documents ne prévoit de hausse de ce budget. Autre hypothèse, celle du solde strict : rien.",
+          "traitement_solde_2032": "Le candidat finance les 90 000 enseignants par un redéploiement : « 3,5 Md€ passent du budget de la défense à celui de l'école, une fois les 90 000 postes pourvus » (Plan Jeunesse, p. 11). Il propose aussi de « geler les budgets militaires ». Un gel garde la dépense à son niveau de 2026, il ne la baisse pas : entre ces deux lectures de ses documents, nous retenons la moins favorable au solde (méthode, § 2) et ne comptons pas les 3,5 Md€ à part. Autre hypothèse : 3,5 Md€ d'économie, sous le niveau de 2026. Historique : 3,5 Md€ comptés jusqu'au 21/12/2026.",
           "fragile": false,
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": null,
@@ -10592,10 +10639,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -96.1,
-          "solde_2032_points": -3.18,
-          "solde_avec_fragiles_md": -77.37,
-          "solde_avec_fragiles_points": -2.56,
+          "solde_2032_md": -92.01,
+          "solde_2032_points": -3.05,
+          "solde_avec_fragiles_md": -73.28,
+          "solde_avec_fragiles_points": -2.43,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -10622,9 +10669,9 @@
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "floues et totaux non détaillés crédités",
-              "solde_md": -26.1,
+              "solde_md": -22.01,
               "lettre": "D",
-              "solde_avec_fragiles_md": 2.6,
+              "solde_avec_fragiles_md": 6.69,
               "lettre_avec_fragiles": "C"
             }
           ],
@@ -10633,7 +10680,7 @@
             "solde_points": 3.44,
             "annonces_chiffrees": 70,
             "mention": null,
-            "ecart_md": 200.1,
+            "ecart_md": 196.01,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -10649,11 +10696,15 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 5.95
+                "montant_md": -0.09
               },
               {
                 "poste": "autres lectures de l'auteur",
-                "montant_md": 7.1
+                "montant_md": 0.6
+              },
+              {
+                "poste": "hausse déjà votée, commune à tous",
+                "montant_md": 8.46
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
@@ -10666,7 +10717,7 @@
               "pourquoi": "il chiffre hors de ses totaux la fin des aides à l'Ukraine (7 Md€) et, dans des pages, des mesures absentes du plan (audiovisuel, prime à la conversion, MaPrimeRénov', nucléaire), que nous ajoutons ; sa trajectoire ajoute 50 Md€ de croissance"
             }
           },
-          "solde_strict_md": -96.1,
+          "solde_strict_md": -92.01,
           "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
@@ -10723,7 +10774,7 @@
         "remarques": [
           "Plan de financement du 16/11/2026 (20 p.), lu en entier et relevé deux fois, la seconde sans voir la première ; les montants des tableaux concordent. Les colonnes « 2027-28 » à « 2031-32 » ne sont pas définies : la dernière est lue comme 2032.",
           "Incohérences internes du plan : total du bloc « services publics » différent de la somme de ses lignes (de 0,1 à 0,4 Md€ selon l'année, juste en 2031-32) ; tableau p. 18, déficit de 2031 et dette de 2029 décalés d'1 Md€ ; graphiques qui ne concordent pas avec les tableaux (p. 20 : dette plus basse et déficit plus élevé que dans le tableau de la p. 18 ; p. 19 : ressources de la première année plus basses que dans le tableau de la même page) ; PIB en euros qui croît exactement comme la croissance en volume, sans inflation.",
-          "Pages du projet qui disent autre chose que le plan : contribution nette à l'UE de 10 ou 10,7 Md€ (15 au plan) ; défense à 2,5 % du PIB (2,3 %) ; 10 000 policiers et gendarmes et 10 000 agents aux frontières (le plan : 30 000 membres des forces de l'ordre et 10 000 personnels administratifs) ; congé parental à 75 % du SMIC pendant trois ans ; justice de 10,1 à 15 Md€ (+6 au plan). Règle appliquée : le chiffre le moins favorable au solde, ou la version la plus récente quand elle est datée (méthode, § 2).",
+          "Pages du projet qui disent autre chose que le plan : contribution nette à l'UE de 10 ou 10,7 Md€ (15 au plan) ; défense à 2,5 % du PIB, le niveau déjà voté (2,3 % au plan) ; 10 000 policiers et gendarmes et 10 000 agents aux frontières (le plan : 30 000 membres des forces de l'ordre et 10 000 personnels administratifs) ; congé parental à 75 % du SMIC pendant trois ans ; justice de 10,1 à 15 Md€ (+6 au plan). Règle appliquée : le chiffre le moins favorable au solde, ou la version la plus récente quand elle est datée (méthode, § 2).",
           "Mesures précises non chiffrées (0) : âge de départ maintenu à 62 ans et 9 mois (chiffrage d'un tiers non trouvé), prix de l'électricité et du gaz, commande publique réservée, Livret A, grand emprunt national, autoroutes et péages, logement, billets vers l'outre-mer."
         ],
         "documents_lus": [
@@ -14961,6 +15012,27 @@
       "auteur": "Le JDD (G. Antoine, A. André)",
       "date": "2026-12-13",
       "url": "https://www.lejdd.fr/politique/bruno-retailleau-a-propos-de-david-lisnard-le-candidat-dont-je-me-sens-le-plus-proche-191220"
+    },
+    {
+      "id": "S577",
+      "titre": "Dépenses de défense des pays de l'OTAN (2014-2026), tableau 3 : France, 2,22 % du PIB en 2026 (estimation ; en anglais)",
+      "auteur": "OTAN",
+      "date": "2026-07-07",
+      "url": "https://www.nato.int/content/dam/nato/webready/documents/finance/def-exp-2026-en.pdf"
+    },
+    {
+      "id": "S578",
+      "titre": "Projet de loi de finances pour 2027, mission « Défense », note de présentation (p. 15 et 16 : trajectoire en part de PIB)",
+      "auteur": "Sénat, commission des finances",
+      "date": "2026-11-10",
+      "url": "https://www.senat.fr/fileadmin/cru-1796113076/Commissions/Finances/2026-2027/PLF_2027/NP/NP_Defense_2027.pdf"
+    },
+    {
+      "id": "S579",
+      "titre": "Projet de loi de finances pour 2027, avis sur les crédits de la recherche, l'essentiel : loi de programmation de la recherche non suivie",
+      "auteur": "Sénat, commission de la culture",
+      "date": "2026-11",
+      "url": "https://www.senat.fr/rap/a26-161-51/a26-161-51-syn.pdf"
     }
   ]
 }

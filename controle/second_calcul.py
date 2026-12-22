@@ -42,8 +42,10 @@ REGLES_NULLES = {
     "neutre", "ponctuelle", "croissance", "hors programme", "non chiffrée",
     "incluse dans une autre ligne",
 }
+REGLE_DEJA_VOTEE = "hausse déjà votée"
 REGLES_CHIFFREES = {
     "chiffrage de l'auteur", "calcul de l'auteur", "chiffrage d'un tiers",
+    REGLE_DEJA_VOTEE,
 }
 REGLES_POSTE_NON_CREDITE = {
     "non vérifiable floue", "non rattaché", "non créditée (mécanisme)",
@@ -56,8 +58,9 @@ POSTE_NON_CHIFFRE = "mesures que le candidat ne chiffre pas"
 POSTE_NON_CREDITE = "économies et recettes non détaillées ou non créditées"
 POSTE_REPERE = "chiffres corrigés par un repère"
 POSTE_AUTRES = "autres lectures de l'auteur"
+POSTE_DEJA_VOTEE = "hausse déjà votée, commune à tous"
 POSTES = [POSTE_NON_CREDITE, POSTE_FRAGILES, POSTE_REPERE, POSTE_NON_CHIFFRE,
-          POSTE_AUTRES]
+          POSTE_AUTRES, POSTE_DEJA_VOTEE]
 
 V_FLOUES = "floues créditées au montant du candidat"
 V_TOTAUX = "totaux non détaillés crédités"
@@ -545,6 +548,9 @@ def calculer_candidat(cid, lignes, parametres, totaux, variantes):
                  % l["mesure_id"])
         if l["fragile"]:
             poste = POSTE_FRAGILES
+        elif l["regle"] == REGLE_DEJA_VOTEE:
+            # avant le test « chiffre » : ce n'est pas une mesure du candidat
+            poste = POSTE_DEJA_VOTEE
         elif not l["chiffre"]:
             poste = POSTE_NON_CHIFFRE
         elif l["regle"] in REGLES_POSTE_NON_CREDITE:
@@ -568,7 +574,7 @@ def calculer_candidat(cid, lignes, parametres, totaux, variantes):
                  "dans « %s »" % (cid, POSTE_AUTRES))
             poste = POSTE_AUTRES
         if poste not in postes:
-            note("%s : annonce globale sans ligne, poste hors des cinq : %s"
+            note("%s : annonce globale sans ligne, poste hors des six : %s"
                  % (cid, poste))
             postes[poste] = ZERO
         total += valeur

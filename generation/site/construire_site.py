@@ -747,7 +747,7 @@ def construire(sortie):
              '<li><a href="/rapport/">Le rapport complet</a></li></ul></header>'
              '<div class="wrap"><div class="encart contexte"><p><b>Comment lire les cartes.</b> « Ce que le programme annonce » est le total des annonces chiffrées de chaque candidat, calcul de l\'auteur. '
              '« Et le déficit ? » est ce que nous avons pu vérifier, mesure par mesure. ' + e(AXE["meta"]["phrase_de_sens"]) + ' L\'écart entre les deux ne dit pas qu\'un candidat se trompe sur tout : '
-             'il vient d\'économies ou de recettes non détaillées, de mesures juridiquement fragiles, de chiffres corrigés par un repère et de mesures que le candidat ne chiffre pas. '
+             'il vient d\'économies ou de recettes non détaillées, de mesures juridiquement fragiles, de chiffres corrigés par un repère, de mesures que le candidat ne chiffre pas, et de la hausse de la défense déjà votée, comptée à tous sauf à celui qui la gèle. '
              'Le détail de l\'écart est sur chaque fiche et sur <a href="/le-budget/">Le budget</a>.</p></div>' + cartes + '</div>'
              '<div class="wrap prose"><h2 id="qui-est-candidat">Qui est candidat</h2>' + relier(vers_html(decaler(qui, 4, 3)), "/") + "</div>")
     ecrire("/", page("/", "Présidentielle 2027 : les candidats et leurs programmes, chiffrés et vérifiés",
