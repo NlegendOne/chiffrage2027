@@ -4279,6 +4279,25 @@
     "phare": false,
     "hors_annonce": false,
     "hors_mesure": false
+   },
+   {
+    "id": "P-assistants",
+    "rang": 18,
+    "theme": null,
+    "libelle": "20 000 assistants médicaux recrutés",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -0.335,
+    "compte": "-0,34",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le candidat veut « recruter 20 000 assistants médicaux », sans coût. Recruter, c'est ajouter à ceux qui sont déjà en poste (9 987 contrats mi-2026, Assurance maladie). Coût par assistant : l'Assurance maladie a versé 156 M€ d'aide aux médecins employeurs en 2025 (109 aux généralistes, 47 aux spécialistes ; DREES) pour 9 304 contrats en fin d'année, soit 16 767 € par contrat. Nous comptons 20 000 x 16 767 € = 0,335 Md€ (calcul de l'auteur). Autre hypothèse, s'ils sont tous à temps plein, à 22 000 € par an à partir de la troisième année : 0,440 Md€. S'il fallait lire 20 000 assistants en tout, le coût serait de 0,168 Md€. Même coût par assistant que pour Gabriel Attal. Historique : jusqu'au 22/12/2026, la mesure était classée non chiffrée, faute de donnée."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
    }
   ],
   "attal": [
@@ -4354,8 +4373,8 @@
     "facon": "confrontee",
     "verdict": "Sous-estimé",
     "detail": [
-     "La brochure « Un temps d'avance » du 02/12/2026 écrit « jusqu'à 270 € d'augmentation nette par mois pour tous les salariés, en supprimant la CSG sur les revenus d'activité » (engagement n° 10) et « la suppression de la CSG sur les salaires inférieurs à 3 000 € bruts coûte environ 40 Mds€ » (p. 17). Le texte se lit de deux façons. Lecture retenue : la CSG (9,2 % de 98,25 % du salaire brut) est supprimée pour tous les salariés sur la part du salaire qui ne dépasse pas 3 000 € bruts, soit un gain plafonné à 271 € par mois : 65,83 Md€ (calcul de l'auteur : CSG prélevée sur les salaires, 91 Md€, d'après la DREES, 2024, et la Commission des comptes de la Sécurité sociale, juin 2025 ; part du salaire sous le plafond d'après la distribution des salaires en équivalent temps plein, Insee) ; 68,72 Md€ en comptant tout sauf les indépendants. Autre lecture, publiée à côté : la CSG n'est supprimée que pour les salaires inférieurs à 3 000 € bruts, 30,69 Md€ ; le chiffre du candidat serait alors supérieur au coût calculé. Entre deux lectures de son texte, la moins favorable au solde est retenue (méthode, § 2). Le 16/11/2026, le candidat parlait d'une suppression sans plafond, « en moyenne 270 euros », pour « autour de 50 milliards » (91 Md€ selon le même calcul). Aucun chiffrage de tiers trouvé. Origine : calcul de l'auteur à partir de données officielles (DREES, Commission des comptes de la Sécurité sociale, Insee), 2024.",
-     "Dans le solde de 2032 : Le candidat écrit que « la suppression de la CSG sur les salaires inférieurs à 3 000 € bruts coûte environ 40 Mds€ » (brochure du 02/12/2026, p. 17) et promet « jusqu'à 270 € d'augmentation nette par mois pour tous les salariés » (engagement n° 10). Ce texte se lit de deux façons : la CSG est supprimée pour tous sur la part du salaire jusqu'à 3 000 € bruts (9,2 % de 98,25 % de 3 000 € = 271 € par mois, le plafond annoncé), ou seulement pour les salaires inférieurs à 3 000 € bruts. Entre deux lectures de son texte, nous retenons la moins favorable au solde (méthode, § 2) : la première, 65,83 Md€ (calcul de l'auteur : même base que la ligne de Zemmour, CSG d'activité de 107,1 Md€, DREES, 2024, dont 91,0 sur les salaires ; distribution des salaires en équivalent temps plein, Insee). L'autre lecture, publiée à côté : 30,69 Md€. Autre hypothèse de calcul : 68,72 Md€, sur la base de 95 Md€ (tout sauf la part des indépendants). Coût confronté : les 40 Md€ annoncés plus l'écart, de 25,83 à 28,72 Md€. Une relecture indépendante a retenu la même lecture, avec une certitude « moyenne ». Historique : la mesure a connu trois versions, d'une baisse de cotisations (juillet 2026) à la suppression de la ligne de CSG de tous les salariés, sans plafond (« en moyenne 270 euros », 16/11/2026, « autour de 50 milliards »), puis à la brochure du 02/12/2026 ; la formulation la plus récente est analysée."
+     "La brochure « Un temps d'avance » du 02/12/2026 écrit « jusqu'à 270 € d'augmentation nette par mois pour tous les salariés, en supprimant la CSG sur les revenus d'activité » (engagement n° 10) et « la suppression de la CSG sur les salaires inférieurs à 3 000 € bruts coûte environ 40 Mds€ » (p. 17). Son site précise depuis que la CSG tombe pour « tous les salariés, sur les 3 000 premiers euros bruts de leur salaire » (page mise à jour le 19/12/2026) : la CSG (9,2 % de 98,25 % du salaire brut) est supprimée pour tous les salariés sur la part du salaire qui ne dépasse pas 3 000 € bruts, soit un gain plafonné à 271 € par mois : 65,83 Md€ (calcul de l'auteur : CSG prélevée sur les salaires, 91 Md€, d'après la DREES, 2024, et la Commission des comptes de la Sécurité sociale, juin 2025 ; part du salaire sous le plafond d'après la distribution des salaires en équivalent temps plein, Insee) ; 68,72 Md€ en comptant tout sauf les indépendants. Le 16/11/2026, le candidat parlait d'une suppression sans plafond, « en moyenne 270 euros », pour « autour de 50 milliards » (91 Md€ selon le même calcul). Aucun chiffrage de tiers trouvé. Origine : calcul de l'auteur à partir de données officielles (DREES, Commission des comptes de la Sécurité sociale, Insee), 2024.",
+     "Dans le solde de 2032 : La brochure du 02/12/2026 promet « jusqu'à 270 € d'augmentation nette par mois pour tous les salariés » (engagement n° 10) et chiffre « la suppression de la CSG sur les salaires inférieurs à 3 000 € bruts » à « environ 40 Mds€ » (p. 17). Son site le précise depuis : la CSG tombe pour « tous les salariés, sur les 3 000 premiers euros bruts de leur salaire » (page mise à jour le 19/12/2026), soit un gain de 271 € par mois au plus (9,2 % de 98,25 % de 3 000 €). Nous comptons 65,83 Md€ (calcul de l'auteur : même base que la ligne de Zemmour, CSG d'activité de 107,1 Md€, DREES, 2024, dont 91,0 sur les salaires ; distribution des salaires en équivalent temps plein, Insee). Autre hypothèse de calcul : 68,72 Md€, sur la base de 95 Md€ (tout sauf la part des indépendants). Coût confronté : les 40 Md€ annoncés plus l'écart, de 25,83 à 28,72 Md€. Historique : la mesure a connu trois versions, d'une baisse de cotisations (juillet 2026) à la suppression de la ligne de CSG de tous les salariés, sans plafond (« en moyenne 270 euros », 16/11/2026, « autour de 50 milliards »), puis à la brochure du 02/12/2026. Jusqu'au 22/12/2026, une autre lecture de la brochure était publiée à côté (seulement les salaires inférieurs à 3 000 € bruts, 30,69 Md€) ; la précision du site l'écarte."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -4365,16 +4384,16 @@
     "id": "A-ia",
     "rang": 4,
     "theme": null,
-    "libelle": "Part publique du plan IA (100 Md€ d'ici dix ans)",
-    "annonce_md": -10.0,
-    "annonce": "-10,0",
-    "compte_md": -10.0,
-    "compte": "-10,0",
+    "libelle": "Part publique du plan IA (100 Md€ d'ici 2040)",
+    "annonce_md": -7.692,
+    "annonce": "-7,7",
+    "compte_md": -7.692,
+    "compte": "-7,7",
     "fragile": false,
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Le candidat annonce 100 Md€ de part publique d'ici dix ans. Nous en comptons un dixième par an : 100 / 10 = 10 Md€."
+     "Le candidat veut investir « 200 Mds€ d'ici 2040, à parité entre fonds publics et privés », soit 100 Md€ d'argent public. Un montant étalé se divise par sa durée (méthode, § 2) : 100 / 13 budgets, de 2028 à 2040, = 7,69 Md€ par an. Autre hypothèse, sur dix ans : 10 Md€ ; une page de son site parle encore de « dix ans ». Historique : jusqu'au 22/12/2026, nous divisions par dix, la durée que donnait son site pendant l'été 2026."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -4451,7 +4470,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat ne chiffre pas la mesure. Avec les effectifs projetés par la DEPP pour la rentrée 2032 (Document de travail n° 2026-E08, scénario intermédiaire : premier degré x 0,8696 par rapport à 2025) et les classes de 2025 maintenues, il faut 228 724 classes de 20 élèves pour 252 144 existantes (231 116 avec les élèves d'ULIS et d'UEEA) : aucune classe n'est à créer, et rien n'est compté. Une baisse d'effectifs ne donne pas non plus d'économie. C'est l'effet des « moyens libérés par la baisse démographique » que le candidat invoque, compté de la même façon pour tous."
+     "Le candidat ne chiffre pas la mesure. Avec les effectifs projetés par la DEPP pour la rentrée 2032 (Document de travail n° 2026-E08, scénario intermédiaire : premier degré x 0,8696 par rapport à 2025) et les classes de 2025 maintenues, il faut 228 724 classes de 20 élèves pour 252 144 existantes (231 116 avec les élèves d'ULIS et d'UEEA) : aucune classe n'est à créer, et rien n'est compté. Une baisse d'effectifs ne donne pas non plus d'économie. C'est l'effet des « moyens libérés par la baisse démographique » que le candidat invoque, compté de la même façon pour tous. « Moins de 20 élèves » est lu comme une moyenne, comme chez Marine Tondelier et Jean-Luc Mélenchon. Le 18/12/2026, son site écrivait aussi qu'« aucune classe ne dépassera 20 élèves » : un plafond dans chaque classe demanderait plus de classes, ce que ce calcul ne compte pas. Annuler les suppressions de postes prévues au budget 2027, comme il le propose, ramène au niveau de 2026, notre point de départ : effet nul."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -4646,6 +4665,139 @@
     "phare": false,
     "hors_annonce": false,
     "hors_mesure": false
+   },
+   {
+    "id": "A-donations",
+    "rang": 19,
+    "theme": null,
+    "libelle": "Petits-enfants : 100 000 € transmis sans impôt par chaque grand-parent, comme pour les enfants",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -1.0,
+    "compte": "-1,0",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le candidat veut « aligner la fiscalité des transmissions aux petits-enfants sur celle des enfants » : 100 000 € sans impôt par grand-parent, contre 31 865 € aujourd'hui pour une donation et 1 594 € pour un héritage. Il ne donne pas de coût. L'Institut Montaigne a chiffré la même mesure dans un programme de 2024 : 1 Md€ par an pour les abattements des grands-parents, un ordre de grandeur que l'institut dit incertain. Nous comptons 1 Md€. C'est un minimum : ce chiffre porte sur les successions ; pour les donations, l'institut donne un montant commun aux enfants et aux petits-enfants, qu'on ne peut pas partager. Autre hypothèse : non trouvée. La même famille de mesure est chiffrée chez Marine Le Pen, mais son 1 Md€ vient surtout du délai entre deux donations, ramené de quinze à dix ans, que Gabriel Attal ne propose pas."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "A-avion",
+    "rang": 20,
+    "theme": null,
+    "libelle": "Hausse de 2025 de la taxe sur les billets d'avion annulée",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -0.89,
+    "compte": "-0,89",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le candidat veut « revenir sur les hausses de fiscalité votées depuis la dissolution, dont celle de la taxe sur les billets d'avion » (page du 14/12/2026), sans chiffre. La hausse de 2025 devait rapporter 850 M€ par an sur les vols réguliers (Gouvernement, amendement au budget 2025 ; même montant dans l'étude de l'aviation civile de novembre 2025) ; sur l'aviation d'affaires, touchée par le même vote, elle rapporte 40 M€ (Sénat, novembre 2026). Nous comptons 0,850 + 0,040 = 0,890 Md€ (calcul de l'auteur). Autre hypothèse, avec les 150 M€ attendus au départ sur l'aviation d'affaires : 1 Md€. C'est un minimum : les autres hausses qu'il annulerait ne sont pas nommées, elles ne sont pas comptées."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "A-retention",
+    "rang": 21,
+    "theme": null,
+    "libelle": "3 000 places de rétention administrative en plus d'ici 2030",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -0.357,
+    "compte": "-0,36",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le candidat annonce « 3 000 places de rétention en plus d'ici 2030 », sans coût. Nous comptons leur fonctionnement, comme pour les places de prison : en 2024, les centres de rétention ont coûté 265 M€, dont 5 M€ d'investissement, pour 2 187 places (Sénat, octobre 2025). 260 / 2 187 x 3 000 = 0,357 Md€ (calcul de l'auteur). Autre hypothèse, au coût de 602 € par jour et par personne retenue de la Cour des comptes (2024), au périmètre plus large, bâtiments compris, et au taux d'occupation de 2024 (92,3 %) : 0,608 Md€. La construction n'est pas comptée. Le candidat ne dit pas si ses places comprennent le plan en cours, qui vise 3 000 places au total : elles sont lues comme s'y ajoutant."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "A-assistants",
+    "rang": 22,
+    "theme": null,
+    "libelle": "Plus de 20 000 assistants médicaux",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -0.168,
+    "compte": "-0,17",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le candidat veut « plus de 20 000 assistants médicaux », sans coût. Nous lisons un total : il y avait 9 987 contrats mi-2026 (Assurance maladie), il en manque 10 013. Coût par assistant : l'Assurance maladie a versé 156 M€ d'aide aux médecins employeurs en 2025 (109 aux généralistes, 47 aux spécialistes ; DREES) pour 9 304 contrats en fin d'année, soit 16 767 € par contrat. Nous comptons 10 013 x 16 767 € = 0,168 Md€ (calcul de l'auteur). Autre hypothèse, s'ils sont tous à temps plein, à 22 000 € par an à partir de la troisième année : 0,220 Md€. S'il fallait lire 20 000 assistants de plus, le coût serait de 0,335 Md€. Même coût par assistant que pour Édouard Philippe."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "A-parl",
+    "rang": 23,
+    "theme": null,
+    "libelle": "Parlementaires : 350 députés et 200 sénateurs",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0.034,
+    "compte": "+0,03",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le candidat veut « 227 députés et 148 sénateurs en moins ». Son site attend « plusieurs centaines de millions d'euros » par an, sans chiffre ni détail. Même calcul que pour Nicolas Dupont-Aignan : 375 élus de moins x 7 637,39 € d'indemnité brute par mois x 12 = 34,4 M€. Nous comptons 0,034 Md€ d'économie (calcul de l'auteur). C'est un plancher : crédits de collaborateurs et frais de mandat, non trouvés pour un nombre réduit d'élus, ne sont pas comptés."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "A-plusvalue",
+    "rang": 24,
+    "theme": null,
+    "libelle": "Deux ans sans impôt sur la plus-value à la vente d'un logement",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le candidat veut « deux ans sans impôt sur la plus-value pour ceux qui vendent un logement », sans date de départ ni coût. Nous comptons 0 en 2032 : la mesure est temporaire, elle serait terminée. Elle n'est pas gratuite pour autant : l'impôt et les prélèvements sociaux sur ces plus-values ont rapporté 3,5 Md€ par an en moyenne de 2017 à 2023 (Cour des comptes, novembre 2025), perdus pendant chacune des deux années si les prélèvements sociaux sont compris."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "A-ase",
+    "rang": 25,
+    "theme": null,
+    "libelle": "Allocations des enfants placés : environ 500 M€ versés à l'aide sociale à l'enfance au lieu des parents",
+    "annonce_md": 0.0,
+    "annonce": "0,0",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "« Dès qu'un enfant est placé, ses parents ne touchent plus les allocations versées pour lui. Cela représente environ 500 M€ par an, intégralement réalloués à l'ASE » (brochure du 02/12/2026). Une économie réaffectée à l'euro près est sans effet sur le solde. Son montant n'a pas été confronté à un repère."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": true
    }
   ],
   "retailleau": [

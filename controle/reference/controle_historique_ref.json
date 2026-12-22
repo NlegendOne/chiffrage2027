@@ -6,6 +6,16 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 22/12/2026, soir | **Programme de Gabriel Attal relu en entier.** Sept lignes ",
+"nombres": [
+"-85,67",
+"-85,74",
+"-34,36",
+"-34,70"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 22/12/2026, après-midi | **Sources des annonces et crèches de Gabriel Attal.**",
 "nombres": [
 "1,172"
@@ -802,6 +812,27 @@
 "+1495",
 "+1017",
 "+2229"
+]
+},
+{
+"section": "### Annonces et programmes des candidats",
+"debut": "*En bref : Attal : plan IA étalé jusqu'en 2040 (7,69 Md€ par an au lieu de 10) ;",
+"nombres": [
+"7,69",
+"3000"
+]
+},
+{
+"section": "### Annonces et programmes des candidats",
+"debut": "**Gabriel Attal : deux précisions de sa part (22 décembre 2026).** Plan IA : sa ",
+"nombres": [
+"100",
+"7,69",
+"+23,3",
+"+25,6",
+"80000",
+"2605",
+"2605"
 ]
 },
 {
@@ -2617,6 +2648,47 @@
 "1,640",
 "-84,5",
 "-85,7"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Attal : programme relu en entier, sept mesures ajoutées, dont cinq av",
+"nombres": [
+"-85,67",
+"-85,74"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Gabriel Attal : programme relu en entier, sept mesures ajoutées (22 décembre 2",
+"nombres": [
+"100000",
+"1",
+"0,89",
+"0,36",
+"0,17",
+"0,03",
+"-85,67",
+"-85,74"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Philippe : 20 000 assistants médicaux, jusqu'ici non chiffrés, compté",
+"nombres": [
+"0,34",
+"-34,36",
+"-34,70"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Édouard Philippe : 20 000 assistants médicaux désormais chiffrés (22 décembre ",
+"nombres": [
+"0,335",
+"0,440",
+"-34,36",
+"-34,70"
 ]
 },
 {

@@ -395,9 +395,8 @@ def mesures_scenarios(f, e, p=P):
     M["philippe"] = {"ir_jeunes_parents": [("ir_red", 2500.0), ("ir_red", 3000.0)] if f["moins3"] else [("direct", 0.0)]}
     M["lisnard"] = {"salaire": [pct(0.10), pct(0.16)], "accise_elec": [("direct", LISNARD_ACCISE_ELEC), ("direct", 300.0)]}
     M["villepin"] = {"salaire": [pct(100.0 / 1501.94), pct(200.0 / 2797.0)]}  # programme du 20/11/2026, prop. 106 ; 2 797 € : Insee Première n° 2132
-    # R36 (05/12/2026) : brochure du 02/12/2026, CSG supprimée jusqu'à 3 000 € bruts par mois (lecture retenue au budget), ou seulement sous 3 000 € bruts
-    M["attal"] = {"droit_au_brut": [lambda g: variante(g, csg_plaf=(3000.0, "plafond")) if g["situation"] in SAL else g,
-                                    lambda g: variante(g, csg_plaf=(3000.0, "seuil")) if g["situation"] in SAL else g]}
+    # R36 (05/12/2026) : brochure du 02/12/2026, CSG supprimée jusqu'à 3 000 € bruts par mois ; l'autre lecture (seulement sous 3 000 € bruts) est retirée le 22/12/2026, le site du candidat l'écartant (A-2026-12-22-25)
+    M["attal"] = {"droit_au_brut": [lambda g: variante(g, csg_plaf=(3000.0, "plafond")) if g["situation"] in SAL else g]}
     smic2000 = sal_net_de_brut(2000.0, False, p)[0]
     M["tondelier"] = {"smic": [lambda g: _smic(g, smic2000, h_brut(2000.0))],
                       "abattement_pensions": [lambda g: variante(g, sans_abt10=True), lambda g: variante(g, sans_abt10=True, csg_pens_bas=True)] if ret else [lambda g: g]}

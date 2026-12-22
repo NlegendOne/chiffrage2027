@@ -18,7 +18,7 @@ MESURES = {  # libellé, niveau (P publiés, L lecture, I illustration), sources
                "tva_elec_gaz": ("TVA à 5,5 % sur l'électricité et le gaz (bois et fioul, aussi visés, non chiffrés)", "P", ["S331", "S157"]),
                "part_entiere": ("Part fiscale pleine dès le deuxième enfant", "P", ["S183"]),
                "ir_moins30": ("Exonération d'impôt sur le revenu jusqu'à 30 ans, « jusqu'à quatre fois le Smic » (plafond brut ou net non précisé)", "L", ["S183"])},
-    "attal": {"droit_au_brut": ("Droit au brut : CSG sur les salaires supprimée jusqu'à 3 000 € bruts par mois, « jusqu'à 270 € » (brochure du 02/12/2026) ; autre lecture : seulement sous 3 000 € bruts", "L", ["https://doc.parti.re/2026/Un%20temps%20d'avance.pdf"]),
+    "attal": {"droit_au_brut": ("Droit au brut : CSG sur les salaires supprimée pour tous sur les 3 000 premiers euros bruts par mois, « jusqu'à 270 € » (brochure du 02/12/2026 et site)", "L", ["https://doc.parti.re/2026/Un%20temps%20d'avance.pdf"]),
               "pa": ("Année blanche 2028 : prime d'activité gelée (inflation de 1,8 %)", "P", ["S50"]),
               "af": ("Année blanche 2028 : allocations familiales gelées", "P", ["S50"]),
               "pensions": ("Année blanche 2028 : pensions gelées, sauf petites retraites (seuil non précisé)", "L", ["S50"])},

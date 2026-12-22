@@ -157,3 +157,7 @@ exonerations_cotisations_suppression,Suppression de toutes les exonérations de 
 anah_hausse,Budget de l'Anah relevé,logement et énergie,dépense,budget visé
 fonds_vert_ecoles,Part du Fonds vert pour la rénovation des écoles relevée,"éducation, recherche et jeunesse",dépense,montant annuel visé
 nationalisations_interets,Intérêts des obligations émises pour payer des nationalisations,investissement et industrie,dépense,"montant, taux et échéancier des obligations"
+retention_places,Places de rétention administrative (même coût par place pour tous),justice et sécurité,dépense,nombre de places
+assistants_medicaux,Assistants médicaux aidés par l'Assurance maladie (même coût par contrat pour tous),santé,dépense,nombre d'assistants
+taxe_billets_avion_baisse,Retour de la taxe sur les billets d'avion à son niveau d'avant 2025,fiscalité,baisse de prélèvement,hausse annulée
+plus_values_immobilieres,Plus-values immobilières des particuliers exonérées,fiscalité,baisse de prélèvement,durée de la mesure

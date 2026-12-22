@@ -1763,10 +1763,10 @@
    ]
   },
   "philippe": {
-   "solde_2032": -34.37,
-   "solde_2032_points": -1.14,
-   "solde_avec_fragiles": -34.37,
-   "solde_avec_fragiles_points": -1.14,
+   "solde_2032": -34.7,
+   "solde_2032_points": -1.15,
+   "solde_avec_fragiles": -34.7,
+   "solde_avec_fragiles_points": -1.15,
    "ca_tient": "D",
    "ca_tient_avec_fragiles": "D",
    "lignes": {
@@ -1895,6 +1895,13 @@
      "defavorable": -8.456,
      "ecart_min": null,
      "ecart_max": null
+    },
+    "P-assistants": {
+     "retenu": -0.335,
+     "favorable": -0.335,
+     "defavorable": -0.44,
+     "ecart_min": null,
+     "ecart_max": null
     }
    },
    "il_dit_vrai": {
@@ -1913,94 +1920,94 @@
    "solde_annonce": {
     "solde_md": 148.0,
     "annonces_chiffrees": 5,
-    "ecart_md": 182.37,
+    "ecart_md": 182.7,
     "postes": {
      "économies et recettes non détaillées ou non créditées": 170.0,
      "mesures juridiquement fragiles": 0.0,
      "chiffres corrigés par un repère": 12.28,
-     "mesures que le candidat ne chiffre pas": -7.06,
+     "mesures que le candidat ne chiffre pas": -6.72,
      "autres lectures de l'auteur": -1.32,
      "hausse déjà votée, commune à tous": 8.46
     }
    },
-   "solde_strict": -34.37,
+   "solde_strict": -34.7,
    "variantes": [
     {
      "variante": "floues créditées au montant du candidat",
-     "solde": -34.37,
+     "solde": -34.7,
      "lettre": "D",
-     "solde_avec_fragiles": -34.37,
+     "solde_avec_fragiles": -34.7,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "totaux non détaillés crédités",
-     "solde": 93.85,
+     "solde": 93.51,
      "lettre": "A",
-     "solde_avec_fragiles": 93.85,
+     "solde_avec_fragiles": 93.51,
      "lettre_avec_fragiles": "A"
     },
     {
      "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
-     "solde": -34.37,
+     "solde": -34.7,
      "lettre": "D",
-     "solde_avec_fragiles": -34.37,
+     "solde_avec_fragiles": -34.7,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "floues et totaux non détaillés crédités",
-     "solde": 93.85,
+     "solde": 93.51,
      "lettre": "A",
-     "solde_avec_fragiles": 93.85,
+     "solde_avec_fragiles": 93.51,
      "lettre_avec_fragiles": "A"
     },
     {
      "variante": "écarts confrontés au milieu",
-     "solde": -34.37,
+     "solde": -34.7,
      "lettre": "D",
-     "solde_avec_fragiles": -34.37,
+     "solde_avec_fragiles": -34.7,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "écarts confrontés au maximum",
-     "solde": -34.37,
+     "solde": -34.7,
      "lettre": "D",
-     "solde_avec_fragiles": -34.37,
+     "solde_avec_fragiles": -34.7,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "chiffrages de l'auteur à l'autre bout",
-     "solde": -37.34,
+     "solde": -37.78,
      "lettre": "D",
-     "solde_avec_fragiles": -37.34,
+     "solde_avec_fragiles": -37.78,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "Retraites à 30 Md€ (année pleine, après 2032)",
-     "solde": -18.07,
+     "solde": -18.4,
      "lettre": "D",
-     "solde_avec_fragiles": -18.07,
+     "solde_avec_fragiles": -18.4,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "150 Md€ lus comme un cumul sur cinq ans : rien ne reste hors croissance, retraites et postes (0)",
-     "solde": -34.37,
+     "solde": -34.7,
      "lettre": "D",
-     "solde_avec_fragiles": -34.37,
+     "solde_avec_fragiles": -34.7,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "Sans la hausse de la défense déjà votée",
-     "solde": -25.91,
+     "solde": -26.24,
      "lettre": "D",
-     "solde_avec_fragiles": -25.91,
+     "solde_avec_fragiles": -26.24,
      "lettre_avec_fragiles": "D"
     }
    ]
   },
   "attal": {
-   "solde_2032": -85.67,
+   "solde_2032": -85.74,
    "solde_2032_points": -2.84,
-   "solde_avec_fragiles": -85.67,
+   "solde_avec_fragiles": -85.74,
    "solde_avec_fragiles_points": -2.84,
    "ca_tient": "D",
    "ca_tient_avec_fragiles": "D",
@@ -2034,9 +2041,9 @@
      "ecart_max": 28.72
     },
     "A-ia": {
-     "retenu": -10.0,
-     "favorable": -10.0,
-     "defavorable": -10.0,
+     "retenu": -7.692,
+     "favorable": -7.692,
+     "defavorable": -7.692,
      "ecart_min": null,
      "ecart_max": null
     },
@@ -2137,6 +2144,55 @@
      "defavorable": -1.64,
      "ecart_min": null,
      "ecart_max": null
+    },
+    "A-donations": {
+     "retenu": -1.0,
+     "favorable": -1.0,
+     "defavorable": -1.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "A-avion": {
+     "retenu": -0.89,
+     "favorable": -0.89,
+     "defavorable": -1.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "A-retention": {
+     "retenu": -0.357,
+     "favorable": -0.357,
+     "defavorable": -0.608,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "A-assistants": {
+     "retenu": -0.168,
+     "favorable": -0.168,
+     "defavorable": -0.22,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "A-parl": {
+     "retenu": 0.034,
+     "favorable": 0.034,
+     "defavorable": 0.034,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "A-plusvalue": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
+    },
+    "A-ase": {
+     "retenu": 0.0,
+     "favorable": 0.0,
+     "defavorable": 0.0,
+     "ecart_min": null,
+     "ecart_max": null
     }
    },
    "il_dit_vrai": {
@@ -2153,95 +2209,95 @@
     "lettre_max": "D"
    },
    "solde_annonce": {
-    "solde_md": 23.34,
+    "solde_md": 25.65,
     "annonces_chiffrees": 9,
-    "ecart_md": 109.01,
+    "ecart_md": 111.39,
     "postes": {
      "économies et recettes non détaillées ou non créditées": 53.75,
      "mesures juridiquement fragiles": 0.0,
      "chiffres corrigés par un repère": 26.73,
-     "mesures que le candidat ne chiffre pas": 20.07,
+     "mesures que le candidat ne chiffre pas": 22.45,
      "autres lectures de l'auteur": 0.0,
      "hausse déjà votée, commune à tous": 8.46
     }
    },
-   "solde_strict": -95.67,
+   "solde_strict": -95.74,
    "variantes": [
     {
      "variante": "floues créditées au montant du candidat",
-     "solde": -31.92,
+     "solde": -31.99,
      "lettre": "D",
-     "solde_avec_fragiles": -31.92,
+     "solde_avec_fragiles": -31.99,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "totaux non détaillés crédités",
-     "solde": -85.67,
+     "solde": -85.74,
      "lettre": "D",
-     "solde_avec_fragiles": -85.67,
+     "solde_avec_fragiles": -85.74,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
-     "solde": -95.67,
+     "solde": -95.74,
      "lettre": "D",
-     "solde_avec_fragiles": -95.67,
+     "solde_avec_fragiles": -95.74,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "floues et totaux non détaillés crédités",
-     "solde": -31.92,
+     "solde": -31.99,
      "lettre": "D",
-     "solde_avec_fragiles": -31.92,
+     "solde_avec_fragiles": -31.99,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "écarts confrontés au milieu",
-     "solde": -87.31,
+     "solde": -87.39,
      "lettre": "D",
-     "solde_avec_fragiles": -87.31,
+     "solde_avec_fragiles": -87.39,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "écarts confrontés au maximum",
-     "solde": -88.96,
+     "solde": -89.03,
      "lettre": "D",
-     "solde_avec_fragiles": -88.96,
+     "solde_avec_fragiles": -89.03,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "chiffrages de l'auteur à l'autre bout",
-     "solde": -87.64,
+     "solde": -88.12,
      "lettre": "D",
-     "solde_avec_fragiles": -87.64,
+     "solde_avec_fragiles": -88.12,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "Les trois étages du tableau lus comme des niveaux annuels et crédités en entier (150 Md€)",
-     "solde": 42.48,
+     "solde": 42.41,
      "lettre": "B",
-     "solde_avec_fragiles": 42.48,
+     "solde_avec_fragiles": 42.41,
      "lettre_avec_fragiles": "B"
     },
     {
-     "variante": "CSG supprimée seulement pour les salaires inférieurs à 3 000 € bruts (autre lecture du texte)",
-     "solde": -50.53,
+     "variante": "Part publique du plan IA étalée sur dix ans au lieu de treize",
+     "solde": -88.05,
      "lettre": "D",
-     "solde_avec_fragiles": -50.53,
+     "solde_avec_fragiles": -88.05,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "Troisième étage du tableau lu avec une montée en charge régulière (dernière année : 40 % du cumul)",
-     "solde": -84.22,
+     "solde": -84.29,
      "lettre": "D",
-     "solde_avec_fragiles": -84.22,
+     "solde_avec_fragiles": -84.29,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "Sans la hausse de la défense déjà votée",
-     "solde": -77.21,
+     "solde": -77.28,
      "lettre": "D",
-     "solde_avec_fragiles": -77.21,
+     "solde_avec_fragiles": -77.28,
      "lettre_avec_fragiles": "D"
     }
    ]

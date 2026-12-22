@@ -679,7 +679,7 @@ def t_knafo_csg(persons):
 #               3 000 EUR (toute l'assiette), rien sinon.
 # Le brut est comparé au centime (la bissection rend le brut à 1e-9 près).
 ATTAL_DAB_LIMITE_BRUT = 3000.0
-ATTAL_DAB_LECTURES = ("plafond", "seuil")
+ATTAL_DAB_LECTURES = ("plafond",)  # "seuil" retirée le 22/12/2026 : le site du candidat l'écarte (A-2026-12-22-25)
 
 
 def attal_dab_assiette(B, S, lecture):

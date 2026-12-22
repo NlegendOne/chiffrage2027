@@ -4429,25 +4429,25 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -34.36,
-          "solde_2032_points": -1.14,
-          "solde_avec_fragiles_md": -34.36,
-          "solde_avec_fragiles_points": -1.14,
+          "solde_2032_md": -34.7,
+          "solde_2032_points": -1.15,
+          "solde_avec_fragiles_md": -34.7,
+          "solde_avec_fragiles_points": -1.15,
           "part_du_chemin": null,
           "mesures_fragiles": [],
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "totaux non détaillés crédités",
-              "solde_md": 93.85,
+              "solde_md": 93.51,
               "lettre": "A",
-              "solde_avec_fragiles_md": 93.85,
+              "solde_avec_fragiles_md": 93.51,
               "lettre_avec_fragiles": "A"
             },
             {
               "variante": "floues et totaux non détaillés crédités",
-              "solde_md": 93.85,
+              "solde_md": 93.51,
               "lettre": "A",
-              "solde_avec_fragiles_md": 93.85,
+              "solde_avec_fragiles_md": 93.51,
               "lettre_avec_fragiles": "A"
             }
           ],
@@ -4456,7 +4456,7 @@
             "solde_points": 4.9,
             "annonces_chiffrees": 5,
             "mention": null,
-            "ecart_md": 182.36,
+            "ecart_md": 182.7,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -4468,7 +4468,7 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": -7.06
+                "montant_md": -6.72
               },
               {
                 "poste": "autres lectures de l'auteur",
@@ -4489,7 +4489,7 @@
               "pourquoi": "son seul coût chiffré vient en moins : fonds d'adaptation (2) ; ses 50 Md€ de baisse des impôts de production et ses 50 Md€ de baisse des aides aux entreprises s'annulent"
             }
           },
-          "solde_strict_md": -34.36,
+          "solde_strict_md": -34.7,
           "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
@@ -4578,9 +4578,9 @@
       "statut": "declare",
       "date_version_programme": {
         "date": "2026-12-02",
-        "libelle": "Brochure « Un temps d'avance », 74 engagements, présentée le 2 décembre 2026 et lue le 5 décembre 2026 ; site attalpresident.fr (173 pages de mesures, inchangées depuis le 28/11/2026) ; lettre aux Français sur les finances publiques du 15/10/2026 ; candidat déclaré le 22/05/2026, propose depuis le 28/10/2026 une « grande primaire des démocrates »."
+        "libelle": "Brochure « Un temps d'avance », 74 engagements, présentée le 2 décembre 2026 et lue le 5 décembre 2026 ; site attalpresident.fr (224 pages de mesures, relues le 22/12/2026) ; lettre aux Français sur les finances publiques du 15/10/2026 ; candidat déclaré le 22/05/2026, propose depuis le 28/10/2026 une « grande primaire des démocrates »."
       },
-      "resume_neutre": "Candidat de Renaissance, déclaré le 22 mai 2026 ; propose une primaire depuis le 28 octobre. Sa brochure du 2 décembre 2026, « Un temps d'avance », détaille « 150 Md€ d'économies sur le quinquennat » en trois étages : 20 Md€ dès l'été 2027, 32 Md€ au budget 2028, puis 98 Md€ de réformes structurelles, « économies cumulées sur la période 2029-2032 ». Il vise un déficit sous 3 % avant 2032 et l'équilibre en 2037, sans hausse d'impôts pendant cinq ans. Mesures : 100 000 postes de fonctionnaires en moins, année blanche en 2028 pour l'État et pour les prestations sociales, réforme de l'assurance chômage, « droit au brut ». Cette dernière mesure a changé trois fois : baisse de cotisations en juillet 2026 ; suppression de la CSG de tous les salariés, « en moyenne 270 euros », le 16 novembre ; puis, dans la brochure, « jusqu'à 270 € d'augmentation nette par mois pour tous les salariés » et une suppression « sur les salaires inférieurs à 3 000 € bruts », chiffrée par lui à « environ 40 Mds€ ». Il propose aussi 1 000 € placés par l'État à la naissance de chaque enfant sur un plan d'épargne retraite.",
+      "resume_neutre": "Candidat de Renaissance, déclaré le 22 mai 2026 ; propose une primaire depuis le 28 octobre. Sa brochure du 2 décembre 2026, « Un temps d'avance », détaille « 150 Md€ d'économies sur le quinquennat » en trois étages : 20 Md€ dès l'été 2027, 32 Md€ au budget 2028, puis 98 Md€ de réformes structurelles, « économies cumulées sur la période 2029-2032 ». Il vise un déficit sous 3 % avant 2032 et l'équilibre en 2037, sans hausse d'impôts pendant cinq ans. Mesures : 100 000 postes de fonctionnaires en moins, année blanche en 2028 pour l'État et pour les prestations sociales, réforme de l'assurance chômage, « droit au brut ». Cette dernière mesure a changé trois fois : baisse de cotisations en juillet 2026 ; suppression de la CSG de tous les salariés, « en moyenne 270 euros », le 16 novembre ; puis, dans la brochure, « jusqu'à 270 € d'augmentation nette par mois pour tous les salariés » et une suppression « sur les salaires inférieurs à 3 000 € bruts », chiffrée par lui à « environ 40 Mds€ » ; son site précise depuis qu'elle porte sur les 3 000 premiers euros bruts du salaire de tous. Il propose aussi 1 000 € placés par l'État à la naissance de chaque enfant sur un plan d'épargne retraite.",
       "chiffres_cles": [
         {
           "libelle": "Économies annoncées",
@@ -4666,7 +4666,7 @@
           "sources": [
             "S355"
           ],
-          "horizon": "« environ 40 Mds€ » pour les salaires inférieurs à 3 000 € bruts",
+          "horizon": "« environ 40 Mds€ » ; sur les 3 000 premiers euros bruts du salaire",
           "unite": "Md€"
         },
         {
@@ -4724,11 +4724,11 @@
         },
         {
           "theme": "Dépenses de l'État",
-          "intitule": "Investir 200 Md€ dans l'IA et l'innovation d'ici dix ans (moitié publique)",
+          "intitule": "Investir 200 Md€ dans l'IA d'ici 2040 (moitié publique)",
           "cout_annonce": null,
           "origine_chiffrage": "aucun",
           "sources": [
-            "S51"
+            "S355"
           ]
         },
         {
@@ -4746,7 +4746,7 @@
           "cas_type": "C1",
           "min": 1480,
           "max": 1480,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Droit au brut : « jusqu'à 270 € d'augmentation nette par mois pour tous les salariés, en supprimant la CSG sur les revenus d'activité » (brochure du 02/12/2026). Calcul de l'auteur : CSG de 9,2 % sur 98,25 % du salaire brut, supprimée jusqu'à 3 000 € bruts par mois ; autre lecture du texte : seulement pour les salaires inférieurs à 3 000 € bruts. Effet après prime d'activité et impôt : +1 579 €. Année blanche 2028 appliquée à la prime d'activité, inflation de 1,8 % : -99 €. Total : +1 480 € par an. Financement : « aucune hausse d'impôts » sur le site ; TVA sociale évoquée dans la presse.",
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Droit au brut : « jusqu'à 270 € d'augmentation nette par mois pour tous les salariés, en supprimant la CSG sur les revenus d'activité » (brochure du 02/12/2026). Calcul de l'auteur : CSG de 9,2 % sur 98,25 % du salaire brut, supprimée pour tous les salariés sur les 3 000 premiers euros bruts par mois, comme le précise son site (page mise à jour le 19/12/2026). Effet après prime d'activité et impôt : +1 579 €. Année blanche 2028 appliquée à la prime d'activité, inflation de 1,8 % : -99 €. Total : +1 480 € par an. Financement : « aucune hausse d'impôts » sur le site ; TVA sociale évoquée dans la presse.",
           "source": "S355",
           "niveau_confiance": "hypothèse de lecture",
           "niveau_confiance_detail": null
@@ -4755,16 +4755,16 @@
           "cas_type": "C2",
           "min": 5448,
           "max": 5448,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Droit au brut : « jusqu'à 270 € d'augmentation nette par mois pour tous les salariés, en supprimant la CSG sur les revenus d'activité » (brochure du 02/12/2026). Calcul de l'auteur : CSG de 9,2 % sur 98,25 % du salaire brut, supprimée jusqu'à 3 000 € bruts par mois ; autre lecture du texte : seulement pour les salaires inférieurs à 3 000 € bruts. Effet après prime d'activité et impôt : +5 481 €. Allocations familiales gelées en 2028 : -33 €. Total : +5 448 € par an. Financement : « aucune hausse d'impôts » sur le site ; TVA sociale évoquée dans la presse.",
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Droit au brut : « jusqu'à 270 € d'augmentation nette par mois pour tous les salariés, en supprimant la CSG sur les revenus d'activité » (brochure du 02/12/2026). Calcul de l'auteur : CSG de 9,2 % sur 98,25 % du salaire brut, supprimée pour tous les salariés sur les 3 000 premiers euros bruts par mois, comme le précise son site (page mise à jour le 19/12/2026). Effet après prime d'activité et impôt : +5 481 €. Allocations familiales gelées en 2028 : -33 €. Total : +5 448 € par an. Financement : « aucune hausse d'impôts » sur le site ; TVA sociale évoquée dans la presse.",
           "source": "S355",
           "niveau_confiance": "hypothèse de lecture",
           "niveau_confiance_detail": null
         },
         {
           "cas_type": "C3",
-          "min": 0,
+          "min": 2605,
           "max": 2605,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Droit au brut : « jusqu'à 270 € d'augmentation nette par mois pour tous les salariés, en supprimant la CSG sur les revenus d'activité » (brochure du 02/12/2026). Calcul de l'auteur : CSG de 9,2 % sur 98,25 % du salaire brut, supprimée jusqu'à 3 000 € bruts par mois ; autre lecture du texte : seulement pour les salaires inférieurs à 3 000 € bruts. Effet après prime d'activité et impôt : de 0 € (autre lecture) à +2 605 €. Total : 0 € à +2 605 € par an. Financement : « aucune hausse d'impôts » sur le site ; TVA sociale évoquée dans la presse.",
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Droit au brut : « jusqu'à 270 € d'augmentation nette par mois pour tous les salariés, en supprimant la CSG sur les revenus d'activité » (brochure du 02/12/2026). Calcul de l'auteur : CSG de 9,2 % sur 98,25 % du salaire brut, supprimée pour tous les salariés sur les 3 000 premiers euros bruts par mois, comme le précise son site (page mise à jour le 19/12/2026). Effet après prime d'activité et impôt : +2 605 €. Total : +2 605 € par an. Financement : « aucune hausse d'impôts » sur le site ; TVA sociale évoquée dans la presse.",
           "source": "S355",
           "niveau_confiance": "hypothèse de lecture",
           "niveau_confiance_detail": null
@@ -4874,7 +4874,7 @@
           "date_effet": null,
           "statut": "publié",
           "source": "S355",
-          "note": "« Jusqu'à 270 € d'augmentation nette par mois pour tous les salariés » (brochure du 02/12/2026) ; coût annoncé : « environ 40 Mds€ » ; autre lecture du texte : seulement les salaires inférieurs à 3 000 € bruts"
+          "note": "« Jusqu'à 270 € d'augmentation nette par mois pour tous les salariés » (brochure du 02/12/2026) ; coût annoncé : « environ 40 Mds€ » ; « de tous les salariés, sur les 3 000 premiers euros bruts de leur salaire » (site, page mise à jour le 19/12/2026, S591)"
         }
       ],
       "mesures_menages_non_chiffrables": [
@@ -4886,27 +4886,27 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -85.67,
+          "solde_2032_md": -85.74,
           "solde_2032_points": -2.84,
-          "solde_avec_fragiles_md": -85.67,
+          "solde_avec_fragiles_md": -85.74,
           "solde_avec_fragiles_points": -2.84,
           "part_du_chemin": null,
           "mesures_fragiles": [],
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "Les trois étages du tableau lus comme des niveaux annuels et crédités en entier (150 Md€)",
-              "solde_md": 42.48,
+              "solde_md": 42.41,
               "lettre": "B",
-              "solde_avec_fragiles_md": 42.48,
+              "solde_avec_fragiles_md": 42.41,
               "lettre_avec_fragiles": "B"
             }
           ],
           "annonce": {
-            "solde_md": 23.34,
-            "solde_points": 0.77,
+            "solde_md": 25.65,
+            "solde_points": 0.85,
             "annonces_chiffrees": 9,
             "mention": null,
-            "ecart_md": 109.01,
+            "ecart_md": 111.39,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -4918,7 +4918,7 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 20.07
+                "montant_md": 22.45
               },
               {
                 "poste": "hausse déjà votée, commune à tous",
@@ -4931,11 +4931,11 @@
               "montant_md": 150.0,
               "texte": "« 150 Md€ d'économies sur le quinquennat » (un total d'économies, pas un solde ; détaillé dans sa brochure du 02/12/2026)",
               "source": "S333",
-              "ecart_md": -126.66,
-              "pourquoi": "98 de ces 150 Md€ sont des « économies cumulées sur la période 2029-2032 », ramenées ici à une année (24,5, soit 73,5 de moins) ; ses coûts chiffrés viennent en moins : suppression de la CSG sur les salaires (40), part publique du plan d'intelligence artificielle (10), revalorisation des professeurs (2,5), 1 000 € à la naissance (0,66)"
+              "ecart_md": -124.35,
+              "pourquoi": "98 de ces 150 Md€ sont des « économies cumulées sur la période 2029-2032 », ramenées ici à une année (24,5, soit 73,5 de moins) ; ses coûts chiffrés viennent en moins : suppression de la CSG sur les salaires (40), part publique du plan d'intelligence artificielle (7,7), revalorisation des professeurs (2,5), 1 000 € à la naissance (0,66)"
             }
           },
-          "solde_strict_md": -95.67,
+          "solde_strict_md": -95.74,
           "credite_au_seul_chiffre_md": 10.0
         },
         "il_dit_vrai": {
@@ -4946,14 +4946,7 @@
           "montant_confronte_md": 53.75,
           "ecarts_md": 26.73,
           "taux": 0.4973,
-          "calcul": "26,73 ÷ 53,75 = 49,7 %",
-          "autre_lecture": {
-            "texte": "Si la CSG n'est supprimée que pour les salaires inférieurs à 3 000 € bruts (autre lecture du texte du candidat), son coût calculé est de 30,69 Md€, inférieur aux 40 Md€ annoncés : aucun écart n'est compté sur cette ligne.",
-            "cout_md": 30.69,
-            "ecarts_md": 0.9,
-            "taux": 0.01674,
-            "lettre": "A"
-          }
+          "calcul": "26,73 ÷ 53,75 = 49,7 %"
         },
         "transparence": {
           "oui": 5,
@@ -5055,10 +5048,10 @@
           "chiffre_candidat_md": 40.0,
           "categorie": "sous-estimé",
           "verdict": "sous-estimé",
-          "repere": "La brochure « Un temps d'avance » du 02/12/2026 écrit « jusqu'à 270 € d'augmentation nette par mois pour tous les salariés, en supprimant la CSG sur les revenus d'activité » (engagement n° 10) et « la suppression de la CSG sur les salaires inférieurs à 3 000 € bruts coûte environ 40 Mds€ » (p. 17). Le texte se lit de deux façons. Lecture retenue : la CSG (9,2 % de 98,25 % du salaire brut) est supprimée pour tous les salariés sur la part du salaire qui ne dépasse pas 3 000 € bruts, soit un gain plafonné à 271 € par mois : 65,83 Md€ (calcul de l'auteur : CSG prélevée sur les salaires, 91 Md€, d'après la DREES, 2024, et la Commission des comptes de la Sécurité sociale, juin 2025 ; part du salaire sous le plafond d'après la distribution des salaires en équivalent temps plein, Insee) ; 68,72 Md€ en comptant tout sauf les indépendants. Autre lecture, publiée à côté : la CSG n'est supprimée que pour les salaires inférieurs à 3 000 € bruts, 30,69 Md€ ; le chiffre du candidat serait alors supérieur au coût calculé. Entre deux lectures de son texte, la moins favorable au solde est retenue (méthode, § 2). Le 16/11/2026, le candidat parlait d'une suppression sans plafond, « en moyenne 270 euros », pour « autour de 50 milliards » (91 Md€ selon le même calcul). Aucun chiffrage de tiers trouvé.",
+          "repere": "La brochure « Un temps d'avance » du 02/12/2026 écrit « jusqu'à 270 € d'augmentation nette par mois pour tous les salariés, en supprimant la CSG sur les revenus d'activité » (engagement n° 10) et « la suppression de la CSG sur les salaires inférieurs à 3 000 € bruts coûte environ 40 Mds€ » (p. 17). Son site précise depuis que la CSG tombe pour « tous les salariés, sur les 3 000 premiers euros bruts de leur salaire » (page mise à jour le 19/12/2026) : la CSG (9,2 % de 98,25 % du salaire brut) est supprimée pour tous les salariés sur la part du salaire qui ne dépasse pas 3 000 € bruts, soit un gain plafonné à 271 € par mois : 65,83 Md€ (calcul de l'auteur : CSG prélevée sur les salaires, 91 Md€, d'après la DREES, 2024, et la Commission des comptes de la Sécurité sociale, juin 2025 ; part du salaire sous le plafond d'après la distribution des salaires en équivalent temps plein, Insee) ; 68,72 Md€ en comptant tout sauf les indépendants. Le 16/11/2026, le candidat parlait d'une suppression sans plafond, « en moyenne 270 euros », pour « autour de 50 milliards » (91 Md€ selon le même calcul). Aucun chiffrage de tiers trouvé.",
           "origine_comparaison": "calcul de l'auteur à partir de données officielles (DREES, Commission des comptes de la Sécurité sociale, Insee)",
           "annee_comparaison": "2024",
-          "traitement_solde_2032": "Le candidat écrit que « la suppression de la CSG sur les salaires inférieurs à 3 000 € bruts coûte environ 40 Mds€ » (brochure du 02/12/2026, p. 17) et promet « jusqu'à 270 € d'augmentation nette par mois pour tous les salariés » (engagement n° 10). Ce texte se lit de deux façons : la CSG est supprimée pour tous sur la part du salaire jusqu'à 3 000 € bruts (9,2 % de 98,25 % de 3 000 € = 271 € par mois, le plafond annoncé), ou seulement pour les salaires inférieurs à 3 000 € bruts. Entre deux lectures de son texte, nous retenons la moins favorable au solde (méthode, § 2) : la première, 65,83 Md€ (calcul de l'auteur : même base que la ligne de Zemmour, CSG d'activité de 107,1 Md€, DREES, 2024, dont 91,0 sur les salaires ; distribution des salaires en équivalent temps plein, Insee). L'autre lecture, publiée à côté : 30,69 Md€. Autre hypothèse de calcul : 68,72 Md€, sur la base de 95 Md€ (tout sauf la part des indépendants). Coût confronté : les 40 Md€ annoncés plus l'écart, de 25,83 à 28,72 Md€. Une relecture indépendante a retenu la même lecture, avec une certitude « moyenne ». Historique : la mesure a connu trois versions, d'une baisse de cotisations (juillet 2026) à la suppression de la ligne de CSG de tous les salariés, sans plafond (« en moyenne 270 euros », 16/11/2026, « autour de 50 milliards »), puis à la brochure du 02/12/2026 ; la formulation la plus récente est analysée.",
+          "traitement_solde_2032": "La brochure du 02/12/2026 promet « jusqu'à 270 € d'augmentation nette par mois pour tous les salariés » (engagement n° 10) et chiffre « la suppression de la CSG sur les salaires inférieurs à 3 000 € bruts » à « environ 40 Mds€ » (p. 17). Son site le précise depuis : la CSG tombe pour « tous les salariés, sur les 3 000 premiers euros bruts de leur salaire » (page mise à jour le 19/12/2026), soit un gain de 271 € par mois au plus (9,2 % de 98,25 % de 3 000 €). Nous comptons 65,83 Md€ (calcul de l'auteur : même base que la ligne de Zemmour, CSG d'activité de 107,1 Md€, DREES, 2024, dont 91,0 sur les salaires ; distribution des salaires en équivalent temps plein, Insee). Autre hypothèse de calcul : 68,72 Md€, sur la base de 95 Md€ (tout sauf la part des indépendants). Coût confronté : les 40 Md€ annoncés plus l'écart, de 25,83 à 28,72 Md€. Historique : la mesure a connu trois versions, d'une baisse de cotisations (juillet 2026) à la suppression de la ligne de CSG de tous les salariés, sans plafond (« en moyenne 270 euros », 16/11/2026, « autour de 50 milliards »), puis à la brochure du 02/12/2026. Jusqu'au 22/12/2026, une autre lecture de la brochure était publiée à côté (seulement les salaires inférieurs à 3 000 € bruts, 30,69 Md€) ; la précision du site l'écarte.",
           "fragile": false,
           "compte_pour_il_dit_vrai": true,
           "ecart_min_md": 25.83,
@@ -15110,6 +15103,111 @@
       "auteur": "Nouvelle Énergie (David Lisnard)",
       "date": "consulté le 2026-12-22",
       "url": "https://www.unenouvelleenergie.fr/notre-programme/immigration/"
+    },
+    {
+      "id": "S591",
+      "titre": "Pages de mesures (224 pages, mises à jour jusqu'au 20/12/2026), dont « Droit au brut », « Plan IA », « Faciliter les donations » et « 350 députés »",
+      "auteur": "Gabriel Attal, site de campagne",
+      "date": "2026-12-20",
+      "url": "https://attalpresident.fr/programme"
+    },
+    {
+      "id": "S592",
+      "titre": "Législatives 2024, Ensemble : abattements de 150 000 € pour les enfants et de 100 000 € pour les petits-enfants (3 Md€, dont 1 pour les grands-parents)",
+      "auteur": "Institut Montaigne",
+      "date": "2024",
+      "url": "https://www.institutmontaigne.org/legislatives-2024/ensemble-majorite-presidentielle/relever-labattement-sur-les-droits-de-succession-a-150-000-e-en-ligne-directe-enfants-et-100-000-e-en-ligne-indirecte/"
+    },
+    {
+      "id": "S593",
+      "titre": "« Les dépenses de santé en 2025 », édition 2026, fiches 11 et 12 : aide à l'embauche d'assistants médicaux (109 et 47 M€ en 2025)",
+      "auteur": "DREES",
+      "date": "2026-09",
+      "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-09/Les%20d%C3%A9penses%20de%20sant%C3%A9%20en%202025_0.pdf"
+    },
+    {
+      "id": "S594",
+      "titre": "Aide à l'emploi d'un assistant médical : barème (22 000 € par an pour un temps plein à partir de la troisième année)",
+      "auteur": "Assurance maladie (ameli.fr)",
+      "date": "2025-02-06",
+      "url": "https://www.ameli.fr/medecin/exercice-liberal/vie-cabinet/aides-financieres/aide-emploi-assistants-medicaux-dans-les-cabinets/aide-individuelle-emploi-assistants-medicaux/modalites-generales-du-dispositif-d-aide-l-emploi-d-un-assistant-medical"
+    },
+    {
+      "id": "S595",
+      "titre": "Rapport d'information n° 4 (2025-2026) sur les centres de rétention administrative : 265 M€ en 2024 pour 2 187 places",
+      "auteur": "Sénat, commission des finances",
+      "date": "2025-10-01",
+      "url": "https://www.senat.fr/rap/r25-004/r25-0041.pdf"
+    },
+    {
+      "id": "S596",
+      "titre": "L'imposition des plus-values immobilières des particuliers (3,5 Md€ par an en moyenne de 2017 à 2023)",
+      "auteur": "Cour des comptes",
+      "date": "2025-11",
+      "url": "https://www.vie-publique.fr/files/rapport/pdf/301091.pdf"
+    },
+    {
+      "id": "S597",
+      "titre": "Amendement n° I-3630 au projet de loi de finances pour 2025 : hausse de la taxe sur les billets d'avion (850 M€ et 150 M€ attendus)",
+      "auteur": "Gouvernement (Assemblée nationale)",
+      "date": "2024-10-19",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/0324A/AN/3630.pdf"
+    },
+    {
+      "id": "S598",
+      "titre": "Avis sur les transports aériens, projet de loi de finances pour 2027 (aviation d'affaires : 40 M€ constatés)",
+      "auteur": "Sénat, commission de l'aménagement du territoire",
+      "date": "2026-11-17",
+      "url": "https://www.senat.fr/fileadmin/cru-1796113076/Commissions/Amenagement_territoire_Developpement_durable/Documents_pdf/Budget_2027/Essentiel_PLF_Aerien.pdf"
+    },
+    {
+      "id": "S599",
+      "titre": "Rapport sur le projet de loi de finances pour 2027, mission « Sécurités » : 14 207 réservistes dans la police, 40 788 dans la gendarmerie",
+      "auteur": "Sénat, commission des finances",
+      "date": "2026-11-19",
+      "url": "https://www.senat.fr/rap/l26-156-329-1/l26-156-329-11.pdf"
+    },
+    {
+      "id": "S600",
+      "titre": "Actualité « Grand oral du tourisme » (hausses d'impôts annulées, dont la taxe sur les billets d'avion)",
+      "auteur": "Gabriel Attal, site de campagne",
+      "date": "2026-12-14",
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-grand-oral-tourisme"
+    },
+    {
+      "id": "S601",
+      "titre": "Programme, page « Santé » (mise à jour le 30/11/2026)",
+      "auteur": "Édouard Philippe, site de campagne",
+      "date": "2026-11-30",
+      "url": "https://www.edouardphilippe.fr/programme/sante"
+    },
+    {
+      "id": "S602",
+      "titre": "Actualité « Projet école » (« aucune classe ne dépassera 20 élèves »)",
+      "auteur": "Gabriel Attal, site de campagne",
+      "date": "2026-12-18",
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-projet-ecole"
+    },
+    {
+      "id": "S603",
+      "titre": "Étude sur la hausse de la taxe sur les billets d'avion de mars 2025 (850 M€ de plus par an pour l'aviation commerciale)",
+      "auteur": "Direction générale de l'aviation civile",
+      "date": "2025-11",
+      "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/etude_impact_TSBA_transport_aerien_france_novembre2025.pdf"
+    },
+    {
+      "id": "S604",
+      "titre": "Rapport d'information n° 3178 : rétention administrative (602 € par jour et par personne retenue, d'après la Cour des comptes, janvier 2024)",
+      "auteur": "Assemblée nationale, commission des finances",
+      "date": "2026",
+      "url": "https://www.assemblee-nationale.fr/dyn/docs/RINFANR5L17B3178.raw"
+    },
+    {
+      "id": "S605",
+      "titre": "Observatoire de l'accès aux soins, mise à jour du 22/10/2026 : 9 987 contrats d'assistants médicaux fin juin 2026, 9 304 fin 2025",
+      "auteur": "Caducee.net, d'après l'Assurance maladie",
+      "date": "2026",
+      "url": "https://www.caducee.net/actualite-medicale/16994/installations-de-generalistes-un-rebond-a-confirmer-une-file-active-en-recul.html"
     }
   ]
 }

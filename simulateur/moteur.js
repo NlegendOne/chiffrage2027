@@ -285,9 +285,8 @@ function mesures_scenarios(f, e, p) {
   M["philippe"] = {ir_jeunes_parents: f.moins3 ? [["ir_red", 2500.0], ["ir_red", 3000.0]] : [["direct", 0.0]]};
   M["lisnard"] = {salaire: [pct(0.10), pct(0.16)], accise_elec: [["direct", LISNARD_ACCISE_ELEC], ["direct", 300.0]]};
   M["villepin"] = {salaire: [pct(100.0 / 1501.94), pct(200.0 / 2797.0)]};
-  // R36 (05/12/2026) : brochure du 02/12/2026, CSG supprimée jusqu'à 3 000 € bruts par mois, ou seulement sous 3 000 € bruts
-  M["attal"] = {droit_au_brut: [g => SAL.indexOf(g.situation) >= 0 ? variante(g, {csg_plaf: [3000.0, "plafond"]}) : g,
-                                g => SAL.indexOf(g.situation) >= 0 ? variante(g, {csg_plaf: [3000.0, "seuil"]}) : g]};
+  // R36 (05/12/2026) : brochure du 02/12/2026, CSG supprimée jusqu'à 3 000 € bruts par mois (autre lecture retirée le 22/12/2026)
+  M["attal"] = {droit_au_brut: [g => SAL.indexOf(g.situation) >= 0 ? variante(g, {csg_plaf: [3000.0, "plafond"]}) : g]};
   const smic2000 = sal_net_de_brut(2000.0, false, p)[0];
   M["tondelier"] = {smic: [g => _smic(g, smic2000, h_brut(2000.0))], abattement_pensions: ret ? [g => variante(g, {sans_abt10: true}), g => variante(g, {sans_abt10: true, csg_pens_bas: true})] : [ID]};
   // Roussel (registre A-2026-12-21-07 à 10) : SMIC à 2 200 € brut ; TVA à 5,5 % sur le gaz et l'électricité ou 30 % de la facture ; carburant plafonné à 1,60 €
