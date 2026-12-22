@@ -8,6 +8,8 @@ melenchon,2,ISF renforcé (barème non publié)
 melenchon,3,Impôt sur le revenu à 14 tranches (barème non publié)
 melenchon,4,Abrogation des réformes de l'assurance chômage
 melenchon,5,"Taxe d'habitation rétablie, progressive selon les revenus et la valeur du logement, 80 % des ménages exonérés (barème non publié)"
+melenchon,6,Blocage des prix des produits de première nécessité et des loyers (niveaux non publiés)
+melenchon,7,Premières quantités d'énergie gratuites (quantités non publiées)
 glucksmann,1,"Leasing social, pompes à chaleur, pass mobilité (montants non publiés)"
 glucksmann,2,Retraites : réforme intégrant l'espérance de vie en bonne santé
 glucksmann,3,Prime d'activité « recalibrée avec un objectif de coût global constant » (barème non publié : barème actuel appliqué)
@@ -32,11 +34,13 @@ tondelier,2,CSG +1 point et progressive (barème non publié)
 tondelier,3,"Cotisation retraite +1 point déplafonnée, puis +0,2 point par an (partage salarié-employeur non publié)"
 tondelier,4,"Garantie d'autonomie à 50 % du SMIC net dès 18 ans, à la place du RSA"
 ruffin,1,Prime de 1 000 € pour les bas salaires (nature et périodicité non précisées)
+ruffin,2,Taxe flottante sur les carburants (prix donné en exemple seulement)
+ruffin,3,"Crédit d'impôt sur les trajets domicile-travail, à la place d'avantages existants (dépend des trajets et de ces avantages)"
 villepin,1,Hausse de la CSG qui finance la bascule des cotisations (taux et part appliquée aux pensions non publiés)
 villepin,2,Successions au-delà de 1 M€ (barème non publié)
 villepin,3,Successions et donations hors de la famille exonérées jusqu'à 100 000 € par personne (situation hors des profils)
 villepin,4,Prix « avantageux » de l'électricité (niveau non publié)
-villepin,5,"Prix du carburant encadré entre 1,75 et 2,50 € par litre (effet selon les cours)"
+villepin,5,"Prix du carburant encadré entre 1,75 et 2,50 € par litre (sans effet au prix moyen de 2026, qui est entre ces deux bornes)"
 villepin,6,"Bourses de 400 € par mois pour les 18-25 ans, remboursables (conditions non publiées)"
 villepin,7,Chèque fiscal associatif de 30 € par contribuable (à verser à une association)
 cazeneuve,1,Rétablissement de la pénibilité ; durée de cotisation comme levier principal
@@ -47,16 +51,15 @@ roussel,4,Taxes sur l'essence réduites (sans taux)
 roussel,5,"Transports publics gratuits, véhicule électrique à moins de 100 € par mois, prime pour l'achat d'une voiture (montants par foyer non publiés)"
 roussel,6,Salaires et pensions indexés sur les prix (aucun effet en euros constants)
 roussel,7,Allocation d'autonomie pour les étudiants (étudiants hors périmètre)
-dupont-aignan,1,"Électricité à 11 c€/kWh et gaz 20 % moins cher, par un monopole public : le gain dépend du contrat et de la consommation, que le simulateur ne connaît pas ; le coût de la mesure n'est compté nulle part, EDF étant hors des administrations publiques"
-dupont-aignan,2,"SMIC : au-dessus de 1 600 € net, baisse dégressive des cotisations dont le barème n'est pas publié"
-dupont-aignan,3,TVA à 0 % sur 50 produits de première nécessité (liste non publiée)
-dupont-aignan,4,Droits de succession supprimés sur la résidence principale et abattement en ligne directe réévalué (part de la résidence principale non précisée dans le profil ; abattement sans montant)
-dupont-aignan,5,"Donations : plafonds d'exonération doublés, durées divisées par deux (profils sans donation)"
-dupont-aignan,6,Heures supplémentaires défiscalisées jusqu'à 300 heures par an (les profils travaillent 35 heures par semaine)
-dupont-aignan,7,Droits de mutation supprimés pour les primo-accédants (profils sans achat)
-dupont-aignan,8,"Capital de 10 000 € pour chaque nouveau-né, bloqué jusqu'à la retraite (aucun revenu disponible)"
-dupont-aignan,9,AAH revalorisée de 100 € (profils sans AAH) ; PAJE au niveau de 2012 (prestation hors du simulateur)
-dupont-aignan,10,"Pensions et traitements réindexés sur l'inflation (calcul en euros constants : aucun effet, comme chez les autres candidats)"
+dupont-aignan,1,"SMIC : au-dessus de 1 600 € net, baisse dégressive des cotisations dont le barème n'est pas publié"
+dupont-aignan,2,TVA à 0 % sur 50 produits de première nécessité (liste non publiée)
+dupont-aignan,3,Droits de succession supprimés sur la résidence principale et abattement en ligne directe réévalué (part de la résidence principale non précisée dans le profil ; abattement sans montant)
+dupont-aignan,4,"Donations : plafonds d'exonération doublés, durées divisées par deux (profils sans donation)"
+dupont-aignan,5,Heures supplémentaires défiscalisées jusqu'à 300 heures par an (les profils travaillent 35 heures par semaine)
+dupont-aignan,6,Droits de mutation supprimés pour les primo-accédants (profils sans achat)
+dupont-aignan,7,"Capital de 10 000 € pour chaque nouveau-né, bloqué jusqu'à la retraite (aucun revenu disponible)"
+dupont-aignan,8,AAH revalorisée de 100 € (profils sans AAH) ; PAJE au niveau de 2012 (prestation hors du simulateur)
+dupont-aignan,9,"Pensions et traitements réindexés sur l'inflation (calcul en euros constants : aucun effet, comme chez les autres candidats)"
 polony,1,Hausse de la CSG « à assiette élargie » qui finance la hausse des salaires (taux et assiette non publiés)
 polony,2,Désindexation des pensions de plus de 2 500 € par mois (ampleur non publiée)
 polony,3,Fiscalité des héritages de plusieurs millions d'euros (barème et seuil non publiés)

@@ -7,6 +7,7 @@ import style_commun
 
 MESURES = {  # libellé, niveau (P publiés, L lecture, I illustration), sources
     "melenchon": {"smic": ("SMIC à 1 700 € net", "P", ["S83"]), "af10": ("Allocations familiales + 10 %", "P", ["S83"]),
+                  "carburant": ("Carburant bloqué à 1,70 € le litre : écart avec le prix moyen de 2026, blocage supposé appliqué toute l'année", "P", ["S83", "S366"]),
                   "cantine": ("Cantine scolaire gratuite (144 repas à 3,80 € par enfant de 3 ans et plus)", "P", ["S83", "S159"]),
                   "pensions10": ("Pensions + 10 % (lecture littérale du document)", "L", ["S83", "S166"])},
     "ruffin": {"smic": ("SMIC à 1 600 € (net, lecture de l'auteur : le site ne précise pas)", "L", ["https://nouspresident.fr/plan-de-redressement/", "https://nouspresident.fr/statut-travailleurs-essentiels/"])},
@@ -31,7 +32,8 @@ MESURES = {  # libellé, niveau (P publiés, L lecture, I illustration), sources
     "tondelier": {"smic": ("SMIC à 2 000 € brut (programme, p. 55)", "P", ["https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"]),
                   "abattement_pensions": ("Suppression de l'abattement de 10 % sur les pensions (programme, p. 66 à 68) ; au bord d'un plafond de CSG, quand aucun taux n'est stable, l'effet est donné aux deux taux", "P", ["https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"])},   # R30 : Votons remplacé par le PDF public
     "dupont-aignan": {"smic": ("SMIC à 1 600 € net par une baisse des cotisations salariales, brut inchangé ; au-dessus de 1 600 € net, baisse dégressive non publiée, non chiffrée", "P", ["S466"]),
-                      "tva_accise": ("TVA supprimée sur l'accise des carburants : 20 % de l'accise par litre (calcul de l'auteur) ou 13 centimes par litre (chiffre du candidat)", "P", ["S466"]),
+                      "carburants": ("Carburants : TVA supprimée sur l'accise seule (calcul de l'auteur), ou 40 centimes de moins par litre, objectif du candidat, non vérifié", "L", ["S466"]),
+                      "energie": ("Gaz 20 % moins cher (minimum : toute la facture en gaz) et électricité à moitié prix (maximum : tout électrique), chiffres du candidat, non vérifiés", "L", ["S466", "S157"]),
                       "qf_af": ("Quotient familial « au niveau de 2012 » (plafond de 2 336 € par demi-part) ou à 3 000 € par demi-part (page « Famille »), et allocations familiales sans condition de ressources", "L", ["S466", "S471", "S491"])},
     # roussel : entré dans la grille le 19/12/2026 ; mesures du registre A-2026-12-21-07 à 10
     "roussel": {"smic": ("SMIC à 2 200 € brut par mois", "P", ["S559"]),

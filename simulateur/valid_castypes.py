@@ -34,7 +34,7 @@ def t(cas, cid, which): return R[cas]["candidats"][cid][which]
 MAP = [  # (cand, cas, champ, valeur moteur)
  ("le-pen", "C1", "min", lambda: t("C1", "le-pen", "min")), ("le-pen", "C1", "max", lambda: t("C1", "le-pen", "max")),
  ("melenchon", "C1", "min", lambda: t("C1", "melenchon", "min")), ("melenchon", "C2", "min", lambda: t("C2", "melenchon", "min")),
- ("melenchon", "C4", "max", lambda: m("C4", "melenchon", "pensions10", "max")), ("melenchon", "C4", "min", lambda: m("C4b", "melenchon", "pensions10", "max")),
+ ("melenchon", "C4", "max", lambda: t("C4", "melenchon", "max")), ("melenchon", "C4", "min", lambda: t("C4b", "melenchon", "max")),
  ("ruffin", "C1", "min", lambda: t("C1", "ruffin", "min")), ("glucksmann", "C1", "min", lambda: t("C1", "glucksmann", "min")), ("glucksmann", "C2", "min", lambda: t("C2", "glucksmann", "min")),
  ("zemmour", "C1", "min", lambda: m("C1", "zemmour", "csg", "min")), ("zemmour", "C1", "max", lambda: t("C1", "zemmour", "max")),
  ("zemmour", "C2", "min", lambda: m("C2", "zemmour", "csg", "min")), ("zemmour", "C2", "max", lambda: t("C2", "zemmour", "max")),
@@ -69,3 +69,4 @@ for cas in ("C2", "C3", "C4", "C5"):
 ko = [c for c in checks if not c[3]]
 print(f"{len(checks)} montants contrôlés, {len(ko)} écarts (SMIC horaire des seuils de bonification : {SMIC_H})")
 for c in ko: print("  ECART", c)
+sys.exit(1 if ko else 0)   # bloquant depuis le 22/12/2026 : deux écarts s'affichaient sans arrêter la chaîne
