@@ -3621,7 +3621,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Le candidat écrit : « Nous engagerons 2 milliards par an, soit 10 milliards sur tout le quinquennat », pour un plan pluriannuel d'investissement (canalisations, énergies renouvelables, agriculture) et de développement des services publics outre-mer (plan « Outre-mer », 11 décembre 2026). Il n'existe aucun repère. Nous comptons 2,0 Md€ : c'est une enveloppe annuelle du candidat, comptée en entier (méthode, § 2). Les autres mesures chiffrées du plan (SMIC, garantie d'autonomie, point d'indice) sont déjà comptées à leurs lignes nationales. Le plan pour l'eau en Guadeloupe présenté le 17 décembre 2026 (2,3 Md€ sur le quinquennat, dont 670 M€ la première année, d'après Outremers360 et l'AFP) n'est pas ajouté : les canalisations sont dans les 10 Md€ du plan « Outre-mer ». Le document lui-même n'a pas été trouvé."
+     "Le candidat écrit : « Nous engagerons 2 milliards par an, soit 10 milliards sur tout le quinquennat », pour un plan pluriannuel d'investissement (canalisations, énergies renouvelables, agriculture) et de développement des services publics outre-mer (plan « Outre-mer », 11 décembre 2026). Il n'existe aucun repère. Nous comptons 2,0 Md€ : c'est une enveloppe annuelle du candidat, comptée en entier (méthode, § 2). Les autres mesures chiffrées du plan (SMIC, garantie d'autonomie, point d'indice) sont déjà comptées à leurs lignes nationales. Le plan pour l'eau en Guadeloupe présenté le 17 décembre 2026 (2,3 Md€ sur le quinquennat, dont 670 M€ la première année, d'après Outremers360 et l'AFP) n'est pas ajouté : le plan « Outre-mer » range déjà les canalisations dans ses 10 Md€ (lecture de l'auteur). S'il s'y ajoutait, il coûterait 0,46 Md€ de plus par an (2,3 / 5). Le document lui-même n'a pas été trouvé."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3951,7 +3951,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "La ligne n'entre pas dans « Chiffres fiables ? » : les repères ne portent que sur l'âge, pas sur les 45 annuités. Nous comptons 13,7 Md€, effet propre du passage de 64 à 65 ans en 2032 : 20,7 Md€ pour le report de 62 à 65 ans, moins environ 7 Md€ déjà acquis à 64 ans, soit 20,7 - 7 = 13,7 (Institut Montaigne, 2022). Autre hypothèse : 17 - 7 = 10 Md€ (même source : « autour de 7 Md€ au lieu des 17 espérés » si l'âge s'arrête à 64 ans). Les 30 Md€ annoncés ne sont pas comptés en entier : la montée en charge « en moins de dix ans » n'est pas chiffrée par le candidat. Le programme dit qu'« un Français sur trois pourra partir avant 65 ans » : il énumère des départs anticipés qui existent déjà et sont maintenus (handicap, incapacité, invalidité, carrières longues). Aucun chiffrage de cette version par un tiers n'a été trouvé ; notre repère n'est pas corrigé, faute de savoir ce qu'il comprend."
+     "La ligne n'entre pas dans « Chiffres fiables ? » : les repères ne portent que sur l'âge, pas sur les 45 annuités. Nous comptons 13,7 Md€, effet propre du passage de 64 à 65 ans en 2032 : 20,7 Md€ pour le report de 62 à 65 ans, moins environ 7 Md€ déjà acquis à 64 ans, soit 20,7 - 7 = 13,7 (Institut Montaigne, 2022). Autre hypothèse : 17 - 7 = 10 Md€ (même source : « autour de 7 Md€ au lieu des 17 espérés » si l'âge s'arrête à 64 ans). Les 30 Md€ annoncés ne sont pas comptés en entier : la montée en charge « en moins de dix ans » n'est pas chiffrée par le candidat. Le programme dit qu'« un Français sur trois pourra partir avant 65 ans » : il énumère des départs anticipés qui existent déjà et sont maintenus (handicap, incapacité, invalidité, carrières longues). Aucun chiffrage de cette version par un tiers n'a été trouvé ; notre repère n'est pas corrigé, faute de savoir si l'Institut Montaigne tient compte de ces départs."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -10652,7 +10652,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "La page « Santé » du 18 décembre 2026 veut « porter rapidement le nombre de nouveaux médecins diplômés chaque année d'environ 8 500 à 13 000 », sans coût. Les études durent au moins neuf ans : les diplômés de 2032 sont déjà étudiants, et seules les entrées peuvent changer d'ici là. Or 12 200 entrées par an en deuxième année sont déjà prévues (Drees, octobre 2026). La mesure ajoute donc au moins 800 étudiants à chaque rentrée, 4 000 en 2032 si elle commence en 2027. Nous comptons 0,032 Md€ (calcul de l'auteur) : 4 000 x 3 992,5 € de coût de formation à l'université (Cour des comptes, 2026), plus la paie des 800 étudiants de chacune des quatrième, cinquième et sixième années, 800 x 19 578 € (ministère de la Santé, 2026), au même coût par étudiant que pour Natacha Polony. C'est un minimum : l'encadrement à l'hôpital n'a pas de coût publié, et les abandons en cours d'études ne sont pas comptés. Autre hypothèse : 0,28 Md€, pour les 4 500 médecins de plus que dit l'annonce et à la dépense moyenne par étudiant, tous financeurs (Insee, 2024)."
+     "La page « Santé » du 18 décembre 2026 veut « porter rapidement le nombre de nouveaux médecins diplômés chaque année d'environ 8 500 à 13 000 », sans coût. Il faut environ dix ans pour former un généraliste : les diplômés de 2032 sont déjà étudiants, et seules les entrées peuvent changer d'ici là. Or la Drees retient, pour les années à venir, 12 200 entrées par an en deuxième année (octobre 2026). La mesure ajoute donc au moins 800 étudiants à chaque rentrée, 4 000 en 2032 si elle commence en 2027. Nous comptons 0,032 Md€ (calcul de l'auteur) : 4 000 x 3 992,5 € de coût de formation à l'université (Cour des comptes, 2026), plus la paie des 800 étudiants de chacune des quatrième, cinquième et sixième années, 800 x 19 578 € (ministère de la Santé, 2026), au même coût par étudiant que pour Natacha Polony. C'est un minimum : l'encadrement à l'hôpital n'a pas de coût publié, et les abandons en cours d'études ne sont pas comptés. Autre hypothèse : 0,28 Md€, pour les 4 500 médecins de plus que dit l'annonce et à la dépense moyenne par étudiant, tous financeurs (Insee, 2024)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -10699,8 +10699,8 @@
    {
     "id": "NDA-X10",
     "rang": 95,
-    "theme": "Santé",
-    "libelle": "Fermetures de lits suspendues cinq ans, réserve sanitaire, IRM en vingt jours, médicaments mieux payés",
+    "theme": null,
+    "libelle": "Fermetures de lits suspendues cinq ans, réserve sanitaire, IRM en vingt jours, médicaments mieux payés, soignants revalorisés",
     "annonce_md": null,
     "annonce": "non chiffré",
     "compte_md": 0,
@@ -10709,7 +10709,7 @@
     "facon": "nul",
     "verdict": null,
     "detail": [
-     "Annoncées sur la page « Santé » du 18 décembre 2026, non chiffrables : ni coût, ni nombre de lits ou de médicaments concernés publiés. Rien n'est compté."
+     "Annoncées sur la page « Santé » du 18 décembre 2026, non chiffrables : ni coût, ni nombre de lits ou de médicaments, ni montant des revalorisations publiés. Rien n'est compté."
     ],
     "phare": false,
     "hors_annonce": false,

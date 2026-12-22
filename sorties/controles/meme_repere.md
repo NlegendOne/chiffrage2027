@@ -150,7 +150,7 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 ## medecine_places : 2 repères
 
 - `r.medecine_places` (4 000 admis de plus à chaque rentrée de 2027 à 2031, soit 20 000 étudiants de plus en 2032 : au coût de formation par étudiant pour les universités seules, plus la paie des trois promotions en quatrième, cinquième et sixième années, au coût de référence de 2026 (bas, plancher) ; à la dépense moyenne par étudiant à l'université, tous financeurs (haut)) : polony.np-m12b
-- `r.medecine_places.2` (13 000 entrées par an au lieu des 12 200 déjà prévues : 800 admis de plus à chaque rentrée de 2027 à 2031, aux mêmes coûts que pour 4 000 (bas, plancher) ; 4 500 de plus, écart de l'annonce du candidat (8 500 à 13 000), à la dépense moyenne par étudiant à l'université, tous financeurs (haut)) : dupont-aignan.nda-s2
+- `r.medecine_places.2` (13 000 entrées par an au lieu des 12 200 retenues par la Drees : 800 admis de plus à chaque rentrée de 2027 à 2031, aux mêmes coûts que pour 4 000 (bas, plancher) ; 4 500 de plus, écart de l'annonce du candidat (8 500 à 13 000), à la dépense moyenne par étudiant à l'université, tous financeurs (haut)) : dupont-aignan.nda-s2
 
 ## parlementaires_reduction : 2 repères
 
