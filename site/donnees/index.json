@@ -72,8 +72,8 @@
    "description": "Une ligne par mesure d'un candidat (ligne de la grille). regle : règle de la méthode appliquée ; sens : effet sur le solde public.",
    "lignes": 623,
    "depot": "donnees/mesures.csv",
-   "octets": 633754,
-   "sha256": "7b4f314c081f9e4fd8155f2d8d8b11342771a8d1350401a77f26d75ced47be6e",
+   "octets": 633883,
+   "sha256": "62a19e1eb1483fb728652f74a46aca7a0192fd3bf722c94da020210def8690c0",
    "adresse": "https://chiffrage2027.fr/donnees/tables/mesures.csv"
   },
   {
@@ -292,8 +292,8 @@
    "description": "Section « Corrections » du rapport et page /corrections/ (depuis le 07/12/2026 ; avant, dans la table historique). Une ligne par paragraphe, ligne de tableau ou point de liste d'une correction, dans l'ordre (ligne). date : jour de la correction ; rubrique : erreur (erreur, oubli ou texte inexact corrigé, données de contexte mises à jour), annonce (document ou annonce d'un candidat lu, candidatures), methode (règle, repère, choix de calcul, présentation). resume : une phrase « ce qui change pour le lecteur », sur la première ligne de la correction, obligatoire après le 07/12/2026. Table d'ajout : une ligne datée n'est jamais réécrite.",
    "lignes": 340,
    "depot": "donnees/corrections.csv",
-   "octets": 231518,
-   "sha256": "2edd55099795c5f8f509f34f1805a88743ca598d791962e71f33d9cac28d5e0b",
+   "octets": 231717,
+   "sha256": "e8457cd10847376d1b01c827a555f53f68ba0dbe679381a093e72130a4905e34",
    "adresse": "https://chiffrage2027.fr/donnees/tables/corrections.csv"
   },
   {
