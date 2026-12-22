@@ -4035,7 +4035,7 @@ Les changements de résultat de la grille que les corrections ci-dessous décriv
 
 *En bref : Attal : plan IA étalé jusqu'en 2040 (7,69 Md€ par an au lieu de 10) ; son site confirme que la baisse de CSG vaut pour tous les salariés, jusqu'à 3 000 € bruts.*
 
-**Gabriel Attal : deux précisions de sa part (22 décembre 2026).** Plan IA : sa brochure et son site disent désormais « d'ici 2040 » au lieu de « d'ici dix ans » ; les 100 Md€ d'argent public sont étalés sur treize budgets, soit 7,69 Md€ par an au lieu de 10. Son total sur ses propres chiffres passe de +23,3 à +25,6 Md€. Suppression de la CSG : son site précise qu'elle vaut pour tous les salariés, « sur les 3 000 premiers euros bruts de leur salaire ». C'était la lecture retenue ; l'autre lecture de sa brochure n'est plus publiée. Dans « Et pour moi ? », le cadre à 80 000 € brut gagne 2 605 € par an, au lieu de « 0 à 2 605 € ».
+**Gabriel Attal : deux précisions de sa part (22 décembre 2026).** Plan IA : sa brochure et son site disent désormais « d'ici 2040 » au lieu de « d'ici dix ans » ; les 100 Md€ d'argent public sont étalés sur treize budgets, soit 7,69 Md€ par an au lieu de 10. Son total sur ses propres chiffres passe de +23,3 à +25,7 Md€. Suppression de la CSG : son site précise qu'elle vaut pour tous les salariés, « sur les 3 000 premiers euros bruts de leur salaire ». C'était la lecture retenue ; l'autre lecture de sa brochure n'est plus publiée. Dans « Et pour moi ? », le cadre à 80 000 € brut gagne 2 605 € par an, au lieu de « 0 à 2 605 € ».
 
 #### 21 décembre 2026
 
