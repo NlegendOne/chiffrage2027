@@ -392,11 +392,17 @@ if (!existsSync(sortie)) {
     }
   }
 
+  // Cache : une règle de _headers vaut aussi pour une réponse 404, reçue pendant une mise en ligne ; une durée longue bloquerait un visiteur.
+  const entetes = readFileSync(join(sortie, '_headers'), 'utf8')
+  const durees = [...entetes.matchAll(/max-age=(\d+)/g)].map(m => Number(m[1]))
+  verifier('cache sans durée longue', !/immutable/.test(entetes) && durees.every(d => d <= 86400), 'durées lues : ' + durees.join(', '))
+  verifier('cache, code du site toujours revalidé', !/\/_code/.test(entetes), '_headers')
+
   // Icônes : chacune de celles que nomment les gabarits est dans le paquet servi au navigateur, sans quoi elle manque après une navigation interne.
   const sources = (function lister(dossier) {
     return readdirSync(dossier, { withFileTypes: true }).flatMap(f => f.isDirectory() ? lister(join(dossier, f.name)) : /\.(vue|ts)$/.test(f.name) ? [join(dossier, f.name)] : [])
   })(join(web, 'app'))
-  const paquet = readdirSync(join(sortie, '_nuxt')).filter(f => f.endsWith('.js')).map(f => readFileSync(join(sortie, '_nuxt', f), 'utf8')).join('\n')
+  const paquet = readdirSync(join(sortie, '_code')).filter(f => f.endsWith('.js')).map(f => readFileSync(join(sortie, '_code', f), 'utf8')).join('\n')
   for (const nom of new Set(sources.flatMap(f => [...readFileSync(f, 'utf8').matchAll(/i-lucide-([a-z0-9-]+)/g)].map(m => m[1])))) {
     verifier('icônes dans le paquet client', paquet.includes('"' + nom + '":{'), 'i-lucide-' + nom)
   }

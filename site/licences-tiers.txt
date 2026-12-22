@@ -1,4 +1,4 @@
-Code tiers servi au navigateur par chiffrage2027.fr (fichiers de /_nuxt/ et icônes des pages), paquet par paquet, avec le texte de sa licence. Liste tirée de la construction du site (web/scripts/publier.mjs) : 38 paquets.
+Code tiers servi au navigateur par chiffrage2027.fr (fichiers de /_code/ et icônes des pages), paquet par paquet, avec le texte de sa licence. Liste tirée de la construction du site (web/scripts/publier.mjs) : 38 paquets.
 
 @floating-ui/core 1.8.0, licence MIT
 
