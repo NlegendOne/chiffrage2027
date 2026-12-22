@@ -1,6 +1,6 @@
 # Présidentielle 2027 : l'essentiel en une page
 
-*État au 19 décembre 2026. Chaque chiffre est sourcé dans l'onglet « Rapport complet ». Aucune recommandation de vote.*
+*État au 22 décembre 2026. Chaque chiffre est sourcé dans l'onglet « Rapport complet ». Aucune recommandation de vote.*
 
 Sur cette page : [Les 10 choses à retenir](#les-10-choses-à-retenir) · [La grille en un tableau](#la-grille-en-un-tableau) · [Ce que la grille ne dit pas](#ce-que-la-grille-ne-dit-pas) · [Ce qu'on ne sait pas encore](#ce-quon-ne-sait-pas-encore)
 
@@ -23,7 +23,7 @@ Sur cette page : [Les 10 choses à retenir](#les-10-choses-à-retenir) · [La gr
 
 | Candidat | Ce que le programme annonce | Et le déficit ? | Chiffres fiables ? | En une phrase |
 | --- | --- | --- | --- | --- |
-| Gabriel Attal | +23,3 Md€ | Creuse le déficit de 84,5 Md€ | enjolivés | Après vérification, le programme creuse le déficit de 84,5 Md€ ; les montants vérifiés sont enjolivés de 49,7 %. |
+| Gabriel Attal | +23,3 Md€ | Creuse le déficit de 85,7 Md€ | enjolivés | Après vérification, le programme creuse le déficit de 85,7 Md€ ; les montants vérifiés sont enjolivés de 49,7 %. |
 | Nicolas Dupont-Aignan | +104,0 Md€ | Creuse le déficit de 92,0 Md€ | très enjolivés | Après vérification, le programme creuse le déficit de 92,0 Md€ ; les montants vérifiés sont enjolivés de 66,9 %. |
 | Raphaël Glucksmann | -46,0 Md€ | Creuse le déficit de 98,2 Md€ | trop peu de chiffres vérifiables | Après vérification, le programme creuse le déficit de 98,2 Md€ ; trop peu de montants confrontés à un repère pour juger de leur fiabilité. |
 | Marine Le Pen | +105,3 Md€ | Creuse le déficit de 97,4 Md€ | plutôt fiables | Après vérification, le programme creuse le déficit de 97,4 Md€ ; les montants vérifiés sont enjolivés de 20,1 %. |

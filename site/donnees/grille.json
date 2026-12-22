@@ -4620,10 +4620,10 @@
   },
   "attal": {
    "liste_a_part": false,
-   "solde_2032": -84.5,
-   "solde_2032_points": -2.8,
-   "solde_avec_fragiles": -84.5,
-   "solde_avec_fragiles_points": -2.8,
+   "solde_2032": -85.67,
+   "solde_2032_points": -2.84,
+   "solde_avec_fragiles": -85.67,
+   "solde_avec_fragiles_points": -2.84,
    "ca_tient": "D",
    "ca_tient_avec_fragiles": "D",
    "composantes": [
@@ -4937,6 +4937,23 @@
      "annonce_2032": 0.0,
      "mesure_type": "defense_pib",
      "repere": "r.defense_pib.2"
+    },
+    {
+     "id": "A-creches",
+     "mesure_id": "attal.a-creches",
+     "libelle": "90 000 places de crèche en cinq ans",
+     "nature": "coût",
+     "montant_candidat": null,
+     "categorie": "chiffrage de l'auteur",
+     "traitement": "A-2026-12-22-22 et 23, niveau 1 : même repère d'un tiers que chez Mélenchon, Polony et Dupont-Aignan ; second calcul à l'aveugle, aucun écart",
+     "retenu": -1.172,
+     "favorable": -1.172,
+     "defavorable": -1.64,
+     "milieu": -1.172,
+     "fragile": false,
+     "annonce_2032": 0.0,
+     "mesure_type": "creches_places",
+     "repere": "r.creches_places.4"
     }
    ],
    "il_dit_vrai": {
@@ -4982,99 +4999,99 @@
    "variantes": [
     {
      "variante": "floues créditées au montant du candidat",
-     "solde": -30.74,
+     "solde": -31.92,
      "lettre": "D",
-     "solde_avec_fragiles": -30.74,
+     "solde_avec_fragiles": -31.92,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "totaux non détaillés crédités",
-     "solde": -84.5,
+     "solde": -85.67,
      "lettre": "D",
-     "solde_avec_fragiles": -84.5,
+     "solde_avec_fragiles": -85.67,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
-     "solde": -94.5,
+     "solde": -95.67,
      "lettre": "D",
-     "solde_avec_fragiles": -94.5,
+     "solde_avec_fragiles": -95.67,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "floues et totaux non détaillés crédités",
-     "solde": -30.74,
+     "solde": -31.92,
      "lettre": "D",
-     "solde_avec_fragiles": -30.74,
+     "solde_avec_fragiles": -31.92,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "écarts confrontés au milieu",
-     "solde": -86.14,
+     "solde": -87.31,
      "lettre": "D",
-     "solde_avec_fragiles": -86.14,
+     "solde_avec_fragiles": -87.31,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "écarts confrontés au maximum",
-     "solde": -87.78,
+     "solde": -88.96,
      "lettre": "D",
-     "solde_avec_fragiles": -87.78,
+     "solde_avec_fragiles": -88.96,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "chiffrages de l'auteur à l'autre bout",
-     "solde": -86.0,
+     "solde": -87.63,
      "lettre": "D",
-     "solde_avec_fragiles": -86.0,
+     "solde_avec_fragiles": -87.63,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "Les trois étages du tableau lus comme des niveaux annuels et crédités en entier (150 Md€)",
-     "solde": 43.66,
+     "solde": 42.48,
      "lettre": "B",
-     "solde_avec_fragiles": 43.66,
+     "solde_avec_fragiles": 42.48,
      "lettre_avec_fragiles": "B",
      "change_la_lettre": true,
      "change_la_lettre_avec_fragiles": true
     },
     {
      "variante": "CSG supprimée seulement pour les salaires inférieurs à 3 000 € bruts (autre lecture du texte)",
-     "solde": -49.36,
+     "solde": -50.53,
      "lettre": "D",
-     "solde_avec_fragiles": -49.36,
+     "solde_avec_fragiles": -50.53,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "Troisième étage du tableau lu avec une montée en charge régulière (dernière année : 40 % du cumul)",
-     "solde": -83.05,
+     "solde": -84.22,
      "lettre": "D",
-     "solde_avec_fragiles": -83.05,
+     "solde_avec_fragiles": -84.22,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "Sans la hausse de la défense déjà votée",
-     "solde": -76.04,
+     "solde": -77.21,
      "lettre": "D",
-     "solde_avec_fragiles": -76.04,
+     "solde_avec_fragiles": -77.21,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
@@ -5091,12 +5108,12 @@
     "solde_md": 23.34,
     "annonces_chiffrees": 9,
     "mention": null,
-    "ecart_md": 107.84,
+    "ecart_md": 109.01,
     "postes": {
      "économies et recettes non détaillées ou non créditées": 53.75,
      "mesures juridiquement fragiles": 0.0,
      "chiffres corrigés par un repère": 26.73,
-     "mesures que le candidat ne chiffre pas": 18.9,
+     "mesures que le candidat ne chiffre pas": 20.07,
      "autres lectures de l'auteur": 0.0,
      "hausse déjà votée, commune à tous": 8.46
     },
@@ -6155,7 +6172,7 @@
     }
    ],
    "remarques": [
-    "Mesures précises non chiffrées faute de donnée (0) : épargne retraite, intérêts d'emprunt déductibles, dons de 150 000 €, statut du bailleur, indemnisation des expulsions, seniors, stocks d'uranium ; thèmes Justice, Sécurité, Santé « à venir ».",
+    "Mesures précises non chiffrées faute de donnée (0) : épargne retraite, intérêts d'emprunt déductibles, dons de 150 000 €, statut du bailleur, indemnisation des expulsions, seniors, stocks d'uranium, places de crèche en plus (« sans dépense nouvelle », sans nombre) ; thèmes Justice, Sécurité, Santé « à venir ».",
     "Réserves, alignement sur l'Agirc-Arrco et cotisation de 1 % : doutes de mécanisme (revenus déjà placés, régime des partenaires sociaux, comptes individuels), sans obstacle juridique documenté : lignes non créditées.",
     "Hausse mécanique de l'impôt sur les sociétés annoncée (4 Md€, 3,75 après vérification) : non créditée, comme tout effet mécanique sur une autre assiette (méthode, § 2, règle 11) ; son montant reste vérifié pour « Chiffres fiables ? » ; variante qui la crédite publiée.",
     "Condition de cinq ans de séjour (3,6 Md€ annoncés, conditionnés au référendum) : confrontée au même repère que chez Lisnard (2,7 après vérification), toujours fragile donc exclue du solde.",

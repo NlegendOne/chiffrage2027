@@ -64,11 +64,12 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 - `r.conge_second_parent.1` (16 semaines) : tondelier.t-conge
 - `r.conge_second_parent.2` (20 semaines) : melenchon.m-r80-conge
 
-## creches_places : 3 repères
+## creches_places : 4 repères
 
 - `r.creches_places` (Ouverture progressive de 500 000 places d'accueil des jeunes enfants ; crèches publiques gratuites) : melenchon.d-creches
 - `r.creches_places.2` (100 000 places d'accueil des jeunes enfants en cinq ans) : dupont-aignan.nda-p2
 - `r.creches_places.3` (200 000 places d'accueil des jeunes enfants d'ici 2032) : polony.np-m13
+- `r.creches_places.4` (90 000 places d'accueil des jeunes enfants en cinq ans) : attal.a-creches
 
 ## csg_capital : 2 repères
 
