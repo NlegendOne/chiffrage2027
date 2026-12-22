@@ -1,6 +1,6 @@
 {
   "meta": {
-    "date_recherche": "2026-12-22",
+    "date_recherche": "2026-12-23",
     "version": "données du 12/12/2026 (méthode gelée le 15/11/2026 ; corrections du 29 novembre et du 5 décembre 2026 : dernières sources relues sur les documents, agrégateurs retirés, six cas laissés ouverts tranchés ; une erreur d'attribution corrigée et un repère introuvable retiré ; fiche de Gabriel Attal refaite sur sa brochure du 2 décembre 2026 ; précisions de méthode du 5 décembre 2026, dont un seuil de 3 % sous lequel un écart est tenu pour nul ; soldes modifiés pour Gabriel Attal, David Lisnard, Jean-Luc Mélenchon, Édouard Philippe, Bruno Retailleau, Marine Tondelier et Éric Zemmour ; une lettre modifiée, « Chiffres fiables ? » de Gabriel Attal, de D à C ; variantes de calcul et libellés de cinq verdicts corrigés le 6 décembre 2026, sans solde ni lettre modifiés ; précédente version publiée : données du 28/11/2026)",
     "perimetre": "Élection présidentielle française des 18 avril et 2 mai 2027. Depuis le 10/12/2026, le dossier analyse les candidats déclarés qui obtiennent au moins 2 % des suffrages exprimés dans au moins une hypothèse de premier tour d'un sondage d'intentions de vote publié dans les trois derniers mois, dont la notice est déposée à la Commission des sondages (méthode, § 1). Jusque-là, il analysait les candidats au-dessus de 3 % de moyenne des sondages et des candidats ajoutés par l'auteur (liste du 15/11/2026). Un candidat qui ne remplit plus le critère garde sa fiche, hors grille, avec son statut daté.",
     "reference_pib": {
@@ -9213,7 +9213,9 @@
           "S515",
           "S516",
           "S351",
-          "S70"
+          "S70",
+          "S624",
+          "S625"
         ]
       },
       "lignes_verifiees": [
@@ -9227,7 +9229,7 @@
           "repere": "Aucune niche n'est nommée : ni liste des dispositifs supprimés, ni taille du recentrage des autres.",
           "origine_comparaison": "aucun chiffre de comparaison",
           "annee_comparaison": null,
-          "traitement_solde_2032": "La candidate annonce « 30 milliards d'euros d'économies sur les niches fiscales, en supprimant les dispositifs inefficaces et en recentrant les autres sur leur utilité économique et sociale » (p. 19). Rien n'est compté : le document ne nomme aucune niche (méthode, § 2), comme pour les niches de Jean-Luc Mélenchon et d'Éric Zemmour. C'est un montant annuel sans année, lu comme en vigueur en 2032. Autre hypothèse, la plus favorable à la candidate : le montant annoncé.",
+          "traitement_solde_2032": "La candidate annonce « 30 milliards d'euros d'économies sur les niches fiscales, en supprimant les dispositifs inefficaces et en recentrant les autres sur leur utilité économique et sociale » (p. 19). Rien n'est compté : le document ne nomme aucune niche (méthode, § 2), comme pour les niches de Jean-Luc Mélenchon et d'Éric Zemmour. Sur BFMTV, le 16/12/2026, elle a nommé une niche à réduire, le crédit d'impôt pour les services à domicile « de confort » (hors garde d'enfants, personnes âgées et handicapées), et une niche à garder, le pacte Dutreil, sans dire de combien : une baisse sans taille n'est comptée chez aucun candidat. C'est un montant annuel sans année, lu comme en vigueur en 2032. Autre hypothèse, la plus favorable à la candidate : le montant annoncé.",
           "fragile": false,
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": null,
@@ -9968,18 +9970,18 @@
           "mesure": "Fin de toutes les exonérations de cotisations sociales",
           "nature": "recette",
           "chiffre_candidat_md": 64.0,
-          "categorie": "surestimé",
-          "verdict": "surestimé possible",
-          "repere": "Allègements généraux de 2026 : 57,4 Md€ (avis n° 3339 de l'Assemblée nationale sur le PLFSS 2027) ; ensemble des exonérations : 71,5 Md€ (annexe 4 du PLFSS 2026, avant les mesures de cette loi)",
-          "origine_comparaison": "donnée officielle (Assemblée nationale ; annexe 4 du PLFSS 2026)",
-          "annee_comparaison": "2026",
-          "traitement_solde_2032": "Le Plan Climat propose de « mettre fin à ces exonérations, de manière totale pour les cotisations sociales », ce qui « nous ramènera à la situation de 1992 » et apportera « 64 Md€ par an » (p. 20). Repère : 57,4 Md€ pour les allègements généraux de 2026 (avis n° 3339 de la commission des finances de l'Assemblée nationale sur le PLFSS 2027), 71,5 Md€ pour l'ensemble des exonérations (annexe 4 du PLFSS 2026, avant les mesures de cette loi, donc plus haut que leur montant de 2026 : un choix favorable au candidat). Les 64 Md€ sont dans cette fourchette : nous les comptons, sans écart. Autre hypothèse : 57,4 Md€, les seuls allègements généraux (écart de 6,6 Md€). Le calcul est statique : il ne compte pas les emplois que la hausse du coût du travail pourrait supprimer (méthode, § 2), ni la hausse de cette recette avec celle du SMIC.",
+          "categorie": "favorable au solde",
+          "verdict": "favorable au solde (montant annoncé inférieur au repère)",
+          "repere": "Exonérations de cotisations en faveur de l'emploi, régimes de base, assurance chômage, retraite complémentaire et aide au logement : 88,7 Md€ en 2025, 83,3 Md€ prévus en 2027 (rapport d'octobre 2026)",
+          "origine_comparaison": "donnée officielle (Commission des comptes de la Sécurité sociale)",
+          "annee_comparaison": "2025 et 2027",
+          "traitement_solde_2032": "Le Plan Climat propose de « mettre fin à ces exonérations, de manière totale pour les cotisations sociales », ce qui « nous ramènera à la situation de 1992 » et apportera « 64 Md€ par an » (p. 20). Repère : 88,7 Md€ d'exonérations en faveur de l'emploi en 2025, tous organismes compris (régimes de base, assurance chômage, retraite complémentaire, aide au logement), et 83,3 Md€ prévus en 2027 (Commission des comptes de la Sécurité sociale, octobre 2026). Le montant annoncé est plus bas que ce repère : nous comptons 64 Md€, sans écart, dans les deux hypothèses. Il est proche du coût pour les seuls régimes de base (63,8 Md€ prévus en 2027), mais le document ne dit pas s'il s'y limite. Le calcul est statique : il ne compte pas les emplois que la hausse du coût du travail pourrait supprimer (méthode, § 2), ni la hausse de cette recette avec celle du SMIC. Historique : jusqu'au 22/12/2026, le repère allait de 57,4 à 71,5 Md€ et ne couvrait que les régimes de base ; l'autre hypothèse comptait 57,4 Md€.",
           "fragile": false,
           "compte_pour_il_dit_vrai": true,
           "ecart_min_md": 0.0,
-          "ecart_max_md": 6.6,
-          "repere_min_md": 57.4,
-          "repere_max_md": 71.5
+          "ecart_max_md": 0.0,
+          "repere_min_md": 83.288,
+          "repere_max_md": 88.669
         },
         {
           "id": "FR-DEFENSE",
@@ -15244,6 +15246,27 @@
       "auteur": "Drees",
       "date": "2026-12-17",
       "url": "https://www.data.gouv.fr/datasets/6226330d43207324363e0c4c"
+    },
+    {
+      "id": "S623",
+      "titre": "Rapport d'octobre 2026, fiche 1.6 : exonérations de cotisations en faveur de l'emploi, tous organismes, 88,7 Md€ en 2025, 87,1 Md€ prévus en 2026, 83,3 Md€ prévus en 2027 (dont régimes de base : 74,5, 66,7 et 63,8 ; p. 66 et 67)",
+      "auteur": "Commission des comptes de la Sécurité sociale",
+      "date": "2026-10",
+      "url": "https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/CCSS/2026/CCSS-octobre-2026_assemble_VDEF.pdf"
+    },
+    {
+      "id": "S624",
+      "titre": "Entretien du 16 décembre 2026 : vidéo, lue par la transcription automatique de la plateforme (niches fiscales, aides aux entreprises, baccalauréat, peines courtes)",
+      "auteur": "BFMTV, entretien avec Natacha Polony",
+      "date": "2026-12-16",
+      "url": "https://www.youtube.com/watch?v=_Xx-oFt53E8"
+    },
+    {
+      "id": "S625",
+      "titre": "Entretien du 20 décembre 2026 : vidéo intégrale, lue par la transcription automatique de la plateforme (250 € nets, niches fiscales, agences de l'État)",
+      "auteur": "BFMTV, entretien avec Natacha Polony",
+      "date": "2026-12-20",
+      "url": "https://www.youtube.com/watch?v=pVHbxEYvJR0"
     }
   ]
 }

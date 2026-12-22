@@ -4286,9 +4286,9 @@
     "FR-EXO": {
      "retenu": 64.0,
      "favorable": 64.0,
-     "defavorable": 57.4,
+     "defavorable": 64.0,
      "ecart_min": 0.0,
-     "ecart_max": 6.6
+     "ecart_max": 0.0
     },
     "FR-NICHES": {
      "retenu": 0.0,
@@ -4492,13 +4492,13 @@
     "lettre": "A",
     "montant_confronte": 93.5,
     "ecarts_min": 9.305,
-    "ecarts_milieu": 12.605,
-    "ecarts_max": 15.905,
+    "ecarts_milieu": 9.305,
+    "ecarts_max": 9.305,
     "taux": 0.09952,
-    "taux_milieu": 0.13481,
-    "taux_max": 0.17011,
-    "lettre_milieu": "B",
-    "lettre_max": "B"
+    "taux_milieu": 0.09952,
+    "taux_max": 0.09952,
+    "lettre_milieu": "A",
+    "lettre_max": "A"
    },
    "solde_annonce": {
     "solde_md": 12.6,
@@ -4545,16 +4545,16 @@
     },
     {
      "variante": "écarts confrontés au milieu",
-     "solde": -222.28,
+     "solde": -218.98,
      "lettre": "D",
-     "solde_avec_fragiles": -222.28,
+     "solde_avec_fragiles": -218.98,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "écarts confrontés au maximum",
-     "solde": -225.58,
+     "solde": -218.98,
      "lettre": "D",
-     "solde_avec_fragiles": -225.58,
+     "solde_avec_fragiles": -218.98,
      "lettre_avec_fragiles": "D"
     },
     {

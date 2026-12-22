@@ -6,6 +6,17 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 23/12/2026, matin | **Fabien Roussel, exonérations de cotisations.** Repère él",
+"nombres": [
+"88,7",
+"83,3",
+"57,4",
+"71,5",
+"64"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 23/12/2026, suite | **Recettes de CSG et prestations de 2025.** La CSG sur les",
 "nombres": [
 "110,7",
@@ -2733,6 +2744,28 @@
 "120",
 "36,09",
 "34,92"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Roussel : la fin des exonérations de cotisations est comparée au coût",
+"nombres": [
+"88,7",
+"64"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Fabien Roussel : repère de la fin des exonérations de cotisations (23 décembre",
+"nombres": [
+"64",
+"57,4",
+"71,5",
+"88,7",
+"83,3",
+"57,4",
+"+25,6",
+"+25,7"
 ]
 },
 {

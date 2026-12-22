@@ -8780,7 +8780,7 @@
      "nature": "recette",
      "montant_candidat": 30.0,
      "categorie": "non vérifiable floue",
-     "traitement": "A-2026-12-14-17, niveau 1 : sans liste, non créditée (règles 1, 3 et 19 ; précédents Mélenchon et Zemmour) ; montant annuel sans année, en vigueur en 2032 ; montant au bout favorable",
+     "traitement": "A-2026-12-14-17, niveau 1 : sans liste, non créditée (règles 1, 3 et 19 ; précédents Mélenchon et Zemmour) ; montant annuel sans année, en vigueur en 2032 ; montant au bout favorable ; A-2026-12-23-03 : S624",
      "retenu": 0,
      "favorable": 30.0,
      "defavorable": 0,
@@ -9103,7 +9103,7 @@
      "nature": "économie",
      "montant_candidat": null,
      "categorie": "non chiffrée",
-     "traitement": "A-2026-12-14-42, niveau 1 : sans montant ni liste, non créditée",
+     "traitement": "A-2026-12-14-42, niveau 1 : sans montant ni liste, non créditée ; A-2026-12-23-03 : S624",
      "retenu": 0,
      "favorable": 0,
      "defavorable": 0,
@@ -9463,16 +9463,16 @@
      "nature": "recette",
      "montant_candidat": 64.0,
      "categorie": "confrontée",
-     "traitement": "A-2026-12-19-52, niveau 2, contre-avis concordant : confrontée ; bas 57,4 (allègements généraux 2026, avis n° 3339, S570) ; haut 71,5 (ensemble des exonérations, annexe 4 du PLFSS 2026, S373, valeur antérieure aux mesures du PLFSS 2026, favorable au candidat) ; statique",
+     "traitement": "A-2026-12-19-52, niveau 2, contre-avis concordant : confrontée ; bas 57,4 (allègements généraux 2026, avis n° 3339, S570) ; haut 71,5 (ensemble des exonérations, annexe 4 du PLFSS 2026, S373, valeur antérieure aux mesures du PLFSS 2026, favorable au candidat) ; statique ; A-2026-12-23-01, niveau 2, contre-avis concordant : repère tous organismes, 88,669 (2025, constaté) et 83,288 (2027, prévision), CCSS, octobre 2026, fiche 1.6 (S623) ; 64 sous le repère, écart nul",
      "retenu": 64.0,
      "favorable": 64.0,
-     "defavorable": 57.4,
-     "milieu": 60.7,
+     "defavorable": 64.0,
+     "milieu": 64.0,
      "fragile": false,
      "annonce_2032": 64.0,
      "mesure_type": "exonerations_cotisations_suppression",
      "repere": "r.exonerations_cotisations_suppression",
-     "ecart_max_applique": 57.4
+     "ecart_max_applique": 64.0
     },
     {
      "id": "FR-NICHES",
@@ -9942,19 +9942,19 @@
       "id": "FR-EXO",
       "montant": 64.0,
       "ecart_min": 0.0,
-      "ecart_max": 6.6
+      "ecart_max": 0.0
      }
     ],
     "montant_confronte": 93.5,
     "ecarts_min": 9.305,
-    "ecarts_milieu": 12.605,
-    "ecarts_max": 15.905,
+    "ecarts_milieu": 9.305,
+    "ecarts_max": 9.305,
     "taux": 0.09952,
     "lettre": "A",
-    "taux_milieu": 0.13481,
-    "lettre_milieu": "B",
-    "taux_max": 0.17011,
-    "lettre_max": "B",
+    "taux_milieu": 0.09952,
+    "lettre_milieu": "A",
+    "taux_max": 0.09952,
+    "lettre_max": "A",
     "mention": null
    },
    "variantes": [
@@ -9996,18 +9996,18 @@
     },
     {
      "variante": "écarts confrontés au milieu",
-     "solde": -222.28,
+     "solde": -218.98,
      "lettre": "D",
-     "solde_avec_fragiles": -222.28,
+     "solde_avec_fragiles": -218.98,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "écarts confrontés au maximum",
-     "solde": -225.58,
+     "solde": -218.98,
      "lettre": "D",
-     "solde_avec_fragiles": -225.58,
+     "solde_avec_fragiles": -218.98,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false

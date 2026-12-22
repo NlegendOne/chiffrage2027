@@ -5,6 +5,7 @@ Ajoute, dans un bloc <noscript>, la grille en tableau (une ligne par candidat de
 règle d'affichage 1) et la liste à part, et écrit la date « État au » dans le HTML servi. Aucune valeur n'est saisie :
 tout vient du jeu publié. Le contrôle controle/pages/controle_statique.py relit le résultat contre le jeu.
 """
+import math
 import html, json, os, sys
 
 # Axe « Et le déficit ? » (08/12/2026) : le libellé est lu tel quel dans sorties/axe_deficit.json, plus aucune lettre affichée.
@@ -23,7 +24,7 @@ def date_longue(iso):
 def md(v):
     if v is None:
         return None
-    s = ("+" if v > 0 else "-" if v < 0 else "") + ("%.1f" % abs(v)).replace(".", ",")
+    s = ("+" if v > 0 else "-" if v < 0 else "") + ("%.1f" % (math.floor(abs(v) * 10 + 0.5) / 10)).replace(".", ",")
     return s + " Md€"
 
 
