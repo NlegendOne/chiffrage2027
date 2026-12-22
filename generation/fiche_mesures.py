@@ -24,6 +24,8 @@ def facon_de(k, facons):
         return next(f for f in facons if f["condition"] == "fragile")
     if k["annonce_exclue"]:
         return next(f for f in facons if f["condition"] == "remplacée")
+    if k["regle"] == "confrontée" and not k["compte_chiffres_fiables"]:   # réduction plafonnée au budget (méthode, § 3)
+        return next(f for f in facons if f["condition"] == "plafond")
     r = k["retenu"] or 0
     for f in facons:
         if k["regle"] in (f["regles"] or []) and (f["condition"] == "toutes" or (f["condition"] == "creuse" and r < 0) or (f["condition"] == "réduit" and r > 0)):
@@ -90,7 +92,7 @@ def lignes(c, g, facons):
         if t and t != "non trouvé" and t not in detail:
             detail.append(("Dans le solde de 2032 : " + t) if detail else t)
         # Verdict court dans la ligne ; le verdict publié, quand il est plus long, est donné dans le détail, mot pour mot.
-        verdict = re.split(r" \(| ; ", l["verdict"])[0] if l and l.get("categorie") not in SANS_VERDICT else None
+        verdict = re.split(r" \(| ; ", l["verdict"])[0] if l and (l.get("categorie") not in SANS_VERDICT or f["facon_id"] == "plafond") else None
         if verdict and l["verdict"] != verdict:
             detail.insert(0, "Verdict : " + l["verdict"] + ".")
         out.append({"id": k["ligne_id"], "rang": rang, "theme": theme.group(1) if theme else None, "libelle": R.lib(k["libelle"]),

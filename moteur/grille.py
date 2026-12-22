@@ -170,7 +170,7 @@ def categorie_verdict(m, o):
     """Catégorie affichée du verdict (methode.md, § 3) : sortie, jamais saisie."""
     if m["regle"] == "à risque":
         return "à risque"
-    if m["regle"].startswith("non vérifiable") and not m["compte_chiffres_fiables"]:
+    if (m["regle"].startswith("non vérifiable") or m["regle"] == CONFRONTEE) and not m["compte_chiffres_fiables"]:
         return "non vérifiable"
     if o["ecart_min"] is None:
         return "non vérifiable"

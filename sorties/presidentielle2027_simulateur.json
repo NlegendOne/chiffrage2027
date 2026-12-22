@@ -887,9 +887,9 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -97.38,
-          "solde_2032_points": -3.22,
-          "solde_avec_fragiles_md": -84.26,
+          "solde_2032_md": -97.52,
+          "solde_2032_points": -3.23,
+          "solde_avec_fragiles_md": -84.4,
           "solde_avec_fragiles_points": -2.79,
           "part_du_chemin": null,
           "mesures_fragiles": [
@@ -925,17 +925,17 @@
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "floues créditées au montant du candidat",
-              "solde_md": 26.45,
+              "solde_md": 19.2,
               "lettre": "C",
-              "solde_avec_fragiles_md": 39.57,
-              "lettre_avec_fragiles": "B"
+              "solde_avec_fragiles_md": 32.32,
+              "lettre_avec_fragiles": "C"
             },
             {
               "variante": "floues et totaux non détaillés crédités",
-              "solde_md": 30.05,
+              "solde_md": 22.8,
               "lettre": "C",
-              "solde_avec_fragiles_md": 43.17,
-              "lettre_avec_fragiles": "B"
+              "solde_avec_fragiles_md": 35.92,
+              "lettre_avec_fragiles": "C"
             }
           ],
           "annonce": {
@@ -943,7 +943,7 @@
             "solde_points": 3.49,
             "annonces_chiffrees": 123,
             "mention": null,
-            "ecart_md": 202.65,
+            "ecart_md": 202.79,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -955,7 +955,7 @@
               },
               {
                 "poste": "chiffres corrigés par un repère",
-                "montant_md": 1.39
+                "montant_md": 1.53
               },
               {
                 "poste": "autres lectures de l'auteur",
@@ -976,18 +976,18 @@
               "pourquoi": "les retraites du dossier d'octobre (+5,5 net) sont remplacées par le projet du 17/11/2026 (-10,1), les 12 Md€ par an réaffectés au fonds de capitalisation sortent des comptes publics (-12), la suppression des intercommunalités et des métropoles (1,25) a été abandonnée le 24/11/2026 et la baisse de l'impôt sur les sociétés des TPE et PME annoncée le 25/11/2026 coûte 6,2"
             }
           },
-          "solde_strict_md": -118.92,
-          "credite_au_seul_chiffre_md": 21.54
+          "solde_strict_md": -118.1,
+          "credite_au_seul_chiffre_md": 20.58
         },
         "il_dit_vrai": {
           "lettre": "B",
           "rien_a_verifier": false,
-          "lignes_confrontees": 22,
+          "lignes_confrontees": 24,
           "mention": null,
-          "montant_confronte_md": 97.48,
-          "ecarts_md": 19.627,
-          "taux": 0.20134,
-          "calcul": "19,627 ÷ 97,48 = 20,1 %"
+          "montant_confronte_md": 108.54,
+          "ecarts_md": 26.87,
+          "taux": 0.24756,
+          "calcul": "26,87 ÷ 108,54 = 24,8 %"
         },
         "transparence": {
           "oui": 5,
@@ -1234,24 +1234,6 @@
           "repere_max_md": null
         },
         {
-          "id": "RN25-29",
-          "mesure": "Rationalisation des dépenses : Réforme de la politique de la ville + Quartiers 2030",
-          "nature": "Positif : Baisse dépenses",
-          "chiffre_candidat_md": 0.65,
-          "categorie": "cohérent",
-          "verdict": "cohérent",
-          "repere": "Réforme, et non fin, de la politique de la ville : la fourchette de la fin de la politique de la ville (fiche Zemmour : 0,751 à 1,707 Md€ ; crédits de l'État au PLF 2027 à dépenses propres en 2032, renouvellement urbain compris) sert de borne haute. Le dossier annonce 0,65 Md€, en dessous : écart nul.",
-          "origine_comparaison": "données officielles (Sénat, PLF 2027 et rapport n° 616) ; calcul de l'auteur",
-          "annee_comparaison": "2027 et 2032",
-          "traitement_solde_2032": "C'est une réforme, et non la fin de la politique de la ville : la fourchette de la fin (ligne « Fin de la politique de la ville » du plan repris par Éric Zemmour, de 0,751 à 1,707 Md€) sert de borne haute. Les 0,65 Md€ annoncés sont dessous : l'écart est nul, et ils sont comptés. Historique : jusqu'au 06/12/2026, même repère que pour le programme d'Éric Zemmour, 0,65 Md€.",
-          "fragile": false,
-          "compte_pour_il_dit_vrai": true,
-          "ecart_min_md": 0.0,
-          "ecart_max_md": 0,
-          "repere_min_md": 0.0,
-          "repere_max_md": 1.707
-        },
-        {
           "id": "RN25-30",
           "mesure": "Rationalisation des dépenses : Réserver les chèques apprentissage aux étudiants avant la licence",
           "nature": "Positif : Baisse dépenses",
@@ -1448,6 +1430,76 @@
           "ecart_max_md": 2.8,
           "repere_min_md": 3.5,
           "repere_max_md": 4.0
+        },
+        {
+          "id": "RN25-32",
+          "mesure": "Rationalisation des dépenses : Suppression des coûts indirects du carbone pour les activités électro-intensives exposées à la […]",
+          "nature": "Positif : Baisse dépenses",
+          "chiffre_candidat_md": 0.81,
+          "categorie": "cohérent",
+          "verdict": "cohérent",
+          "repere": "Compensation carbone : 814,1 M€ au PLF 2027, 782 M€ en 2026 (Sénat).",
+          "origine_comparaison": "donnée officielle (Sénat, PLF 2027)",
+          "annee_comparaison": "2027",
+          "traitement_solde_2032": "La candidate supprime la compensation des coûts indirects du carbone, versée aux industries électro-intensives : 0,81 Md€ annoncés, 0,814 Md€ inscrits au PLF 2027. L'écart est nul, et nous comptons son chiffre. Historique : jusqu'au 22/12/2026, comptée sans repère.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": true,
+          "ecart_min_md": 0.0,
+          "ecart_max_md": 0.0,
+          "repere_min_md": 0.814,
+          "repere_max_md": 0.814
+        },
+        {
+          "id": "RN25-37",
+          "mesure": "Rationalisation des dépenses : Suppressions et réinternalisations d'agences et d'opérateurs",
+          "nature": "Positif : Baisse dépenses",
+          "chiffre_candidat_md": 10.1,
+          "categorie": "surestimé",
+          "verdict": "surestimé (écart de 7,1 à 8,1 Md€)",
+          "repere": "Gouvernement : 2 à 3 Md€ pour des suppressions ou fusions d'agences (ministre des Comptes publics, juillet 2025, d'après Public Sénat). La commission d'enquête du Sénat chiffre à 540 M€ au plus les économies de fonctionnement à politiques inchangées : autre objet, non retenu comme repère. Écart : de 7,1 à 8,1 Md€ (10,1 - 3 ; 10,1 - 2).",
+          "origine_comparaison": "chiffrage d'un promoteur (gouvernement)",
+          "annee_comparaison": "2025",
+          "traitement_solde_2032": "Le dossier annonce 10,1 Md€ en 2031, sans nommer aucune agence. Le gouvernement attendait 2 à 3 Md€ de suppressions ou de fusions d'agences : l'écart est de 7,1 à 8,1 Md€. Faute d'une liste fermée d'agences supprimées, nous comptons 0 Md€, pour tous les candidats (méthode, § 2 et § 3). Autre hypothèse, la plus favorable à la candidate : 3 Md€, le haut du repère. Historique : jusqu'au 22/12/2026, la ligne n'était pas confrontée.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": true,
+          "ecart_min_md": 7.1,
+          "ecart_max_md": 8.1,
+          "repere_min_md": 0.54,
+          "repere_max_md": 3.0
+        },
+        {
+          "id": "RN25-49",
+          "mesure": "Sécurité sociale : Diminuer le de 10 % les postes administratifs dans les hôpitaux publics",
+          "nature": "Positif : Baisse dépenses",
+          "chiffre_candidat_md": 0.8,
+          "categorie": "surestimé",
+          "verdict": "surestimé (écart de 0,143 Md€)",
+          "repere": "10 % x 110 089 postes x 59 700 € = 0,657 Md€ (DREES, postes au 31/12/2024 ; coût commun par poste, Insee, 2025).",
+          "origine_comparaison": "calcul de l'auteur à partir de données officielles (DREES, Insee)",
+          "annee_comparaison": "2024 et 2025",
+          "traitement_solde_2032": "La candidate annonce 0,8 Md€. Repère : 10 % des 110 089 postes administratifs des hôpitaux publics fin 2024 (DREES), au coût commun de 59 700 € par poste, soit 0,657 Md€. L'écart est de 0,143 Md€, et nous comptons 0,657 Md€. La statistique compte des postes, et non des équivalents temps plein : l'économie est plutôt majorée. Historique : 0,8 Md€ comptés jusqu'au 22/12/2026, au seul chiffre de la candidate.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": true,
+          "ecart_min_md": 0.143,
+          "ecart_max_md": 0.143,
+          "repere_min_md": 0.657,
+          "repere_max_md": 0.657
+        },
+        {
+          "id": "RN25-29",
+          "mesure": "Rationalisation des dépenses : Réforme de la politique de la ville + Quartiers 2030",
+          "nature": "Positif : Baisse dépenses",
+          "chiffre_candidat_md": 0.65,
+          "categorie": "non vérifiable",
+          "verdict": "dans la limite du budget",
+          "repere": "Réforme, et non fin, de la politique de la ville : la fourchette de la fin de la politique de la ville (fiche Zemmour : 0,751 à 1,707 Md€ ; crédits de l'État au PLF 2027 à dépenses propres en 2032, renouvellement urbain compris) sert de borne haute. Le dossier annonce 0,65 Md€, en dessous : écart nul.",
+          "origine_comparaison": "données officielles (Sénat, PLF 2027 et rapport n° 616) ; calcul de l'auteur",
+          "annee_comparaison": "2027 et 2032",
+          "traitement_solde_2032": "C'est une réforme, et non la fin de la politique de la ville : la fourchette de la fin (ligne « Fin de la politique de la ville » du plan repris par Éric Zemmour, de 0,751 à 1,707 Md€) sert de plafond. Les 0,65 Md€ annoncés sont dessous, et ils sont comptés. Autre hypothèse : 0. Le budget est un plafond, il ne dit pas ce que la coupe rapporte : la ligne ne compte pas dans « Chiffres fiables ? » et sort du solde strict, publié à côté. Historique : comptée dans « Chiffres fiables ? » jusqu'au 22/12/2026.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": false,
+          "repere_min_md": 0.0,
+          "repere_max_md": 1.707
         },
         {
           "id": "RN24-01",
@@ -1967,15 +2019,15 @@
           "nature": "Positif : Baisse dépenses",
           "chiffre_candidat_md": 2.1,
           "categorie": "non vérifiable",
-          "verdict": "non vérifiable",
-          "repere": null,
-          "origine_comparaison": null,
-          "annee_comparaison": null,
-          "traitement_solde_2032": "Coupe chiffrée sur une politique nommée : elle est comptée, comme les enveloppes de coupe des autres programmes. Le budget de l'aide publique au développement (3,17 Md€) en est une borne haute, pas un repère de la mesure : comptée au seul chiffre de la candidate, la ligne n'entre pas dans le solde strict, publié à côté.",
+          "verdict": "dans la limite du budget",
+          "repere": "Mission Aide publique au développement, 3,171 Md€, et mission Action extérieure de l'État, 3,46 Md€, en crédits de paiement de 2027.",
+          "origine_comparaison": "calcul de l'auteur à partir de données officielles (annexe au PLF 2027 ; Sénat)",
+          "annee_comparaison": "2027",
+          "traitement_solde_2032": "Réduction de deux politiques au budget connu : la mission d'aide au développement (3,17 Md€ en 2027) et l'action extérieure de l'État (3,46 Md€). Les 2,1 Md€ annoncés sont sous ce plafond, et ils sont comptés (méthode, § 3). Autre hypothèse : 0. Le budget est un plafond, il ne dit pas ce que la coupe rapporte : la ligne ne compte pas dans « Chiffres fiables ? » et sort du solde strict, publié à côté. Historique : jusqu'au 22/12/2026, seule l'aide au développement était citée comme borne haute.",
           "fragile": false,
           "compte_pour_il_dit_vrai": false,
-          "repere_min_md": null,
-          "repere_max_md": null
+          "repere_min_md": 0.0,
+          "repere_max_md": 6.631
         },
         {
           "id": "RN25-26",
@@ -1999,37 +2051,21 @@
           "nature": "Positif : Baisse dépenses",
           "chiffre_candidat_md": 0.18,
           "categorie": "non vérifiable",
-          "verdict": "non vérifiable",
-          "repere": null,
-          "origine_comparaison": null,
-          "annee_comparaison": null,
-          "traitement_solde_2032": "La candidate diminue les aides à la presse, hors aide au transport postal, et chiffre la baisse : c'est une coupe chiffrée sur une politique nommée, comptée comme les enveloppes de coupe des autres programmes (méthode, § 2). Les aides directes à la presse font près de 0,178 Md€ au PLF 2027 (S494), y compris une aide à la diffusion par la poste que la candidate exclut, pour un montant non trouvé : c'est une borne haute de la baisse, pas un repère de la mesure. La baisse annoncée pour 2031, 0,18 Md€, dépasse à peine cette borne : l'écart, inférieur à 3 % du montant, est tenu pour nul, et nous comptons le chiffre de la candidate. Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne. Historique : jusqu'au 11/12/2026, le texte disait seulement que le levier était nommé.",
+          "verdict": "au niveau du budget entier",
+          "repere": "Aides directes à la presse : 0,178 Md€ au PLF 2027 (programme 180, Sénat).",
+          "origine_comparaison": "donnée officielle (Sénat, PLF 2027)",
+          "annee_comparaison": "2027",
+          "traitement_solde_2032": "La candidate diminue les aides à la presse, hors aide au transport postal, et chiffre la baisse. Réduction d'une politique au budget connu : près de 0,178 Md€ d'aides directes au PLF 2027 (S494), y compris une aide à la diffusion par la poste que la candidate exclut, pour un montant non trouvé. La baisse annoncée pour 2031, 0,18 Md€, dépasse à peine ce plafond : l'écart, inférieur à 3 % du montant, est tenu pour nul, et nous comptons son chiffre. C'est donc la quasi-totalité de ces aides. Autre hypothèse : 0. Le budget est un plafond, il ne dit pas ce que la coupe rapporte : la ligne ne compte pas dans « Chiffres fiables ? » et sort du solde strict, publié à côté. Historique : jusqu'au 22/12/2026, comptée sans être confrontée à ce budget.",
           "fragile": false,
           "compte_pour_il_dit_vrai": false,
-          "repere_min_md": null,
-          "repere_max_md": null
+          "repere_min_md": 0.0,
+          "repere_max_md": 0.178
         },
         {
           "id": "RN25-31",
           "mesure": "Rationalisation des dépenses : Plafonner les aides au logement à part de loyer à 90 % du loyer",
           "nature": "Positif : Baisse dépenses",
           "chiffre_candidat_md": 1.0,
-          "categorie": "non vérifiable",
-          "verdict": "non vérifiable",
-          "repere": null,
-          "origine_comparaison": null,
-          "annee_comparaison": null,
-          "traitement_solde_2032": "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne.",
-          "fragile": false,
-          "compte_pour_il_dit_vrai": false,
-          "repere_min_md": null,
-          "repere_max_md": null
-        },
-        {
-          "id": "RN25-32",
-          "mesure": "Rationalisation des dépenses : Suppression des coûts indirects du carbone pour les activités électro-intensives exposées à la […]",
-          "nature": "Positif : Baisse dépenses",
-          "chiffre_candidat_md": 0.81,
           "categorie": "non vérifiable",
           "verdict": "non vérifiable",
           "repere": null,
@@ -2080,26 +2116,10 @@
           "chiffre_candidat_md": 0.27,
           "categorie": "non vérifiable",
           "verdict": "non vérifiable",
-          "repere": null,
+          "repere": "Subvention de l'État à France compétences : 573 M€ en 2026, aucune au PLF 2027 (Sénat, p. 35).",
           "origine_comparaison": null,
           "annee_comparaison": null,
-          "traitement_solde_2032": "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne.",
-          "fragile": false,
-          "compte_pour_il_dit_vrai": false,
-          "repere_min_md": null,
-          "repere_max_md": null
-        },
-        {
-          "id": "RN25-37",
-          "mesure": "Rationalisation des dépenses : Suppressions et réinternalisations d'agences et d'opérateurs",
-          "nature": "Positif : Baisse dépenses",
-          "chiffre_candidat_md": 10.1,
-          "categorie": "non vérifiable",
-          "verdict": "non vérifiable",
-          "repere": null,
-          "origine_comparaison": null,
-          "annee_comparaison": null,
-          "traitement_solde_2032": "Aucune agence ni aucun dispositif n'est nommé : la ligne est floue, et rien n'est compté. Règle appliquée à tous : une suppression d'agences se vérifie structure par structure, en séparant le fonctionnement des aides qu'elle distribue.",
+          "traitement_solde_2032": "La candidate met fin à la subvention de l'État à France compétences et chiffre l'économie à 0,27 Md€ : nous comptons son montant. La subvention était de 0,573 Md€ en 2026, année de référence du dossier, et le PLF 2027 n'en prévoit plus. Autre hypothèse : 0, l'économie étant déjà faite. Les années ne correspondent pas : la ligne n'est pas confrontée, et le solde strict, publié à côté, ne la compte pas. Historique : jusqu'au 22/12/2026, le texte ne citait pas la subvention.",
           "fragile": false,
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": null,
@@ -2174,22 +2194,6 @@
           "mesure": "Rationalisation des dépenses : Suppression de la niche journalistes / conseillers régionaux",
           "nature": "Positif : Hausse impôts",
           "chiffre_candidat_md": 0.1,
-          "categorie": "non vérifiable",
-          "verdict": "non vérifiable",
-          "repere": null,
-          "origine_comparaison": null,
-          "annee_comparaison": null,
-          "traitement_solde_2032": "Le levier est nommé : nous comptons le montant de la candidate (méthode, § 2). Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne.",
-          "fragile": false,
-          "compte_pour_il_dit_vrai": false,
-          "repere_min_md": null,
-          "repere_max_md": null
-        },
-        {
-          "id": "RN25-49",
-          "mesure": "Sécurité sociale : Diminuer le de 10 % les postes administratifs dans les hôpitaux publics",
-          "nature": "Positif : Baisse dépenses",
-          "chiffre_candidat_md": 0.8,
           "categorie": "non vérifiable",
           "verdict": "non vérifiable",
           "repere": null,
@@ -4429,25 +4433,25 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -34.7,
-          "solde_2032_points": -1.15,
-          "solde_avec_fragiles_md": -34.7,
-          "solde_avec_fragiles_points": -1.15,
+          "solde_2032_md": -38.72,
+          "solde_2032_points": -1.28,
+          "solde_avec_fragiles_md": -38.72,
+          "solde_avec_fragiles_points": -1.28,
           "part_du_chemin": null,
           "mesures_fragiles": [],
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "totaux non détaillés crédités",
-              "solde_md": 93.51,
+              "solde_md": 89.49,
               "lettre": "A",
-              "solde_avec_fragiles_md": 93.51,
+              "solde_avec_fragiles_md": 89.49,
               "lettre_avec_fragiles": "A"
             },
             {
               "variante": "floues et totaux non détaillés crédités",
-              "solde_md": 93.51,
+              "solde_md": 89.49,
               "lettre": "A",
-              "solde_avec_fragiles_md": 93.51,
+              "solde_avec_fragiles_md": 89.49,
               "lettre_avec_fragiles": "A"
             }
           ],
@@ -4456,7 +4460,7 @@
             "solde_points": 4.9,
             "annonces_chiffrees": 5,
             "mention": null,
-            "ecart_md": 182.7,
+            "ecart_md": 186.72,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -4464,7 +4468,7 @@
               },
               {
                 "poste": "chiffres corrigés par un repère",
-                "montant_md": 12.28
+                "montant_md": 16.3
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
@@ -4489,7 +4493,7 @@
               "pourquoi": "son seul coût chiffré vient en moins : fonds d'adaptation (2) ; ses 50 Md€ de baisse des impôts de production et ses 50 Md€ de baisse des aides aux entreprises s'annulent"
             }
           },
-          "solde_strict_md": -34.7,
+          "solde_strict_md": -38.72,
           "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
@@ -5518,12 +5522,16 @@
         "ca_tient": {
           "lettre": "C",
           "lettre_avec_fragiles": "C",
-          "solde_2032_md": 31.1,
-          "solde_2032_points": 1.03,
-          "solde_avec_fragiles_md": 34.7,
-          "solde_avec_fragiles_points": 1.15,
-          "part_du_chemin": 0.429,
+          "solde_2032_md": 8.95,
+          "solde_2032_points": 0.3,
+          "solde_avec_fragiles_md": 16.55,
+          "solde_avec_fragiles_points": 0.55,
+          "part_du_chemin": 0.123,
           "mesures_fragiles": [
+            {
+              "mesure": "Périmètre de l'État : énergies intermittentes subventionnées",
+              "montant_md": 4.0
+            },
             {
               "mesure": "Cinq ans de séjour pour les prestations (conditionnés au référendum)",
               "montant_md": 2.7
@@ -5536,79 +5544,51 @@
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "floues créditées au montant du candidat",
-              "solde_md": 87.9,
+              "solde_md": 83.25,
               "lettre": "A",
-              "solde_avec_fragiles_md": 91.5,
+              "solde_avec_fragiles_md": 90.84,
               "lettre_avec_fragiles": "A"
             },
             {
               "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
-              "solde_md": -36.2,
+              "solde_md": -36.85,
               "lettre": "D",
-              "solde_avec_fragiles_md": -32.6,
+              "solde_avec_fragiles_md": -29.25,
               "lettre_avec_fragiles": "D"
             },
             {
               "variante": "floues et totaux non détaillés crédités",
-              "solde_md": 87.9,
+              "solde_md": 83.25,
               "lettre": "A",
-              "solde_avec_fragiles_md": 91.5,
+              "solde_avec_fragiles_md": 90.84,
               "lettre_avec_fragiles": "A"
             },
             {
-              "variante": "Âge de départ à 12 (livret)",
-              "solde_md": 34.1,
-              "lettre": "C",
-              "solde_avec_fragiles_md": 37.7,
-              "lettre_avec_fragiles": "B"
-            },
-            {
-              "variante": "Seuil zéro cotisation autofinancé (0)",
-              "solde_md": 35.4,
-              "lettre": "C",
-              "solde_avec_fragiles_md": 39.0,
-              "lettre_avec_fragiles": "B"
-            },
-            {
-              "variante": "9 000 € par logement non comptés",
-              "solde_md": 33.48,
-              "lettre": "C",
-              "solde_avec_fragiles_md": 37.08,
-              "lettre_avec_fragiles": "B"
-            },
-            {
-              "variante": "Retour mécanique d'impôt sur les sociétés crédité (3,75)",
-              "solde_md": 34.85,
-              "lettre": "C",
-              "solde_avec_fragiles_md": 38.45,
-              "lettre_avec_fragiles": "B"
-            },
-            {
-              "variante": "Sans la hausse de la défense déjà votée",
-              "solde_md": 39.55,
-              "lettre": "B",
-              "solde_avec_fragiles_md": 43.15,
-              "lettre_avec_fragiles": "B"
+              "variante": "écarts confrontés au maximum",
+              "solde_md": -8.89,
+              "lettre": "D",
+              "solde_avec_fragiles_md": -2.39,
+              "lettre_avec_fragiles": "D"
             }
           ],
           "annonce": {
             "solde_md": 141.54,
             "solde_points": 4.69,
-            "annonces_chiffrees": 41,
+            "annonces_chiffrees": 47,
             "mention": null,
-            "ecart_md": 110.44,
+            "ecart_md": 132.59,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
-                "montant_md": 65.1
+                "montant_md": 83.6
               },
               {
                 "poste": "mesures juridiquement fragiles",
-                "montant_md": 4.5
+                "montant_md": 8.5
               },
               {
                 "poste": "chiffres corrigés par un repère",
-                "montant_md": 17.76
+                "montant_md": 17.41
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
@@ -5633,18 +5613,18 @@
               "pourquoi": "il chiffre des coûts hors de ses totaux, que nous ajoutons : intelligence artificielle (9,8 sur cinq ans, soit 1,96 par an), éloignements (2,4), fonds France Production (0,2)"
             }
           },
-          "solde_strict_md": -36.2,
-          "credite_au_seul_chiffre_md": 67.3
+          "solde_strict_md": -36.85,
+          "credite_au_seul_chiffre_md": 45.8
         },
         "il_dit_vrai": {
           "lettre": "C",
           "rien_a_verifier": false,
-          "lignes_confrontees": 14,
+          "lignes_confrontees": 16,
           "mention": null,
-          "montant_confronte_md": 67.2,
-          "ecarts_md": 22.54,
-          "taux": 0.33542,
-          "calcul": "22,54 ÷ 67,2 = 33,5 %"
+          "montant_confronte_md": 70.2,
+          "ecarts_md": 23.191,
+          "taux": 0.33036,
+          "calcul": "23,191 ÷ 70,2 = 33,0 %"
         },
         "transparence": {
           "oui": 7,
@@ -5744,7 +5724,7 @@
           "repere": "Gouvernement : 2 à 3 Md€ pour des suppressions ou fusions d'agences (ministre des Comptes publics, juillet 2025, d'après Public Sénat). La commission d'enquête du Sénat chiffre à 540 M€ au plus les économies de fonctionnement à politiques inchangées : autre objet, non retenu comme repère. Écart : de 1 à 2 Md€ (4 - 3 ; 4 - 2).",
           "origine_comparaison": "chiffrage d'un promoteur (gouvernement)",
           "annee_comparaison": "2025",
-          "traitement_solde_2032": "Le candidat annonce 4 Md€. Nous comptons 3 Md€, avec le plus petit écart de nos fourchettes (1 Md€) : notre incertitude profite au candidat. Autre hypothèse : 2 Md€ (écart de 2 Md€).",
+          "traitement_solde_2032": "Le candidat annonce 4 Md€ et vise les 1 153 agences, comités et opérateurs recensés par le Sénat, « supprimés ou rapatriés », sans dire lesquels disparaissent. Le gouvernement attendait 2 à 3 Md€ de suppressions ou de fusions d'agences : l'écart est de 1 à 2 Md€. Faute d'une liste fermée d'agences supprimées, nous comptons 0 Md€, pour tous les candidats (méthode, § 2 et § 3). Autre hypothèse, la plus favorable au candidat : 3 Md€, le haut du repère. Historique : 3 Md€ comptés jusqu'au 22/12/2026.",
           "fragile": false,
           "compte_pour_il_dit_vrai": true,
           "ecart_min_md": 1.0,
@@ -5969,16 +5949,52 @@
           "repere_max_md": 2.072
         },
         {
+          "id": "F4-renov",
+          "mesure": "Périmètre de l'État : transition : MaPrimeRénov'",
+          "nature": "économie",
+          "chiffre_candidat_md": 2.0,
+          "categorie": "surestimé",
+          "verdict": "surestimé (écart de 0,167 Md€)",
+          "repere": "Anah, ressources publiques de 2027 : subvention de l'État, 1,233 Md€, et quotas carbone affectés, 0,600 Md€ (annexe au PLF 2027). Les certificats d'économies d'énergie, payés par les fournisseurs, n'en sont pas. L'agence finance aussi d'autres aides, non isolées.",
+          "origine_comparaison": "calcul de l'auteur à partir de données officielles (annexe au PLF 2027)",
+          "annee_comparaison": "2027",
+          "traitement_solde_2032": "Le livret annonce 2 Md€ et finance par ailleurs un « relais de MaPrimeRénov' » : nous lisons une suppression du dispositif (lecture de l'auteur). L'agence qui le distribue reçoit 1,833 Md€ d'argent public en 2027, autres aides comprises : l'écart est de 0,167 Md€, et nous comptons 1,833 Md€. Historique : comptée jusqu'au 22/12/2026 dans une ligne commune à sept enveloppes, au chiffre du candidat.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": true,
+          "ecart_min_md": 0.167,
+          "ecart_max_md": 0.167,
+          "repere_min_md": 1.833,
+          "repere_max_md": 1.833
+        },
+        {
+          "id": "F4-emploi",
+          "mesure": "Périmètre de l'État : emploi et jeunesse : contrats aidés, service civique, SNU",
+          "nature": "économie",
+          "chiffre_candidat_md": 1.0,
+          "categorie": "surestimé",
+          "verdict": "surestimé (écart de 0,484 Md€)",
+          "repere": "Contrats aidés, 0,031 Md€ ; service civique, 0,485 Md€ ; service national universel, aucun crédit (PLF 2027).",
+          "origine_comparaison": "calcul de l'auteur à partir de données officielles (PLF 2027)",
+          "annee_comparaison": "2027",
+          "traitement_solde_2032": "Le livret annonce 1 Md€ par la fin des contrats aidés, du service civique et du service national universel. Ces trois dispositifs coûtent 0,516 Md€ en 2027 : l'écart est de 0,484 Md€, et nous comptons 0,516 Md€. Historique : comptée jusqu'au 22/12/2026 dans une ligne commune à sept enveloppes, au chiffre du candidat.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": true,
+          "ecart_min_md": 0.484,
+          "ecart_max_md": 0.484,
+          "repere_min_md": 0.516,
+          "repere_max_md": 0.516
+        },
+        {
           "id": "F3-2",
           "mesure": "Opérateurs hors départs",
           "nature": "économie",
           "chiffre_candidat_md": 5.0,
           "categorie": "non vérifiable",
           "verdict": "non vérifiable",
-          "repere": "aucune source dans le livret",
+          "repere": "Base citée par le livret : fonctions support des opérateurs, sans nombre de postes.",
           "origine_comparaison": null,
           "annee_comparaison": null,
-          "traitement_solde_2032": "Rien n'est compté : aucun levier n'est décrit, aucune source n'est citée. Autre hypothèse, la plus favorable au candidat : le montant annoncé.",
+          "traitement_solde_2032": "Rien n'est compté : le livret prévoit des contrats non renouvelés et des départs volontaires dans les « fonctions support des opérateurs », sans nombre de postes. Ce sont des moyens généraux, et non une politique nommée (méthode, § 2). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : jusqu'au 22/12/2026, le texte disait qu'aucun levier n'était décrit ; le compte ne change pas.",
           "fragile": false,
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": null,
@@ -5991,10 +6007,10 @@
           "chiffre_candidat_md": 3.5,
           "categorie": "non vérifiable",
           "verdict": "non vérifiable",
-          "repere": "enveloppe (choix de coupe)",
+          "repere": "enveloppe sans politique nommée",
           "origine_comparaison": null,
           "annee_comparaison": null,
-          "traitement_solde_2032": "Enveloppe de coupe, qui relève d'un choix du candidat : nous comptons son montant. Cette ligne est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne.",
+          "traitement_solde_2032": "Rien n'est compté : les concours aux opérateurs seraient « recentrés » et « conditionnés aux résultats », sans opérateur, politique ni taux de baisse. Une enveloppe de coupe n'est créditée que si elle vise une politique nommée (méthode, § 2). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : 3,5 Md€ comptés jusqu'au 22/12/2026.",
           "fragile": false,
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": null,
@@ -6033,20 +6049,84 @@
           "repere_max_md": null
         },
         {
-          "id": "F4",
-          "mesure": "Périmètre de l'État : fiche 4, 9 lignes d'enveloppes, dont 7 créditées (hors « autres » et hors volet État de l'immigration)",
+          "id": "F4-achats",
+          "mesure": "Périmètre de l'État : immobilier, achats et systèmes d'information de l'État",
           "nature": "économie",
-          "chiffre_candidat_md": 32,
+          "chiffre_candidat_md": 5.0,
           "categorie": "non vérifiable",
           "verdict": "non vérifiable",
-          "repere": "enveloppes : APD, culture, MaPrimeRénov', niches, intermittentes, formation",
+          "repere": "Base citée par le livret : Cour des comptes 2023 ; Sénat 2022.",
           "origine_comparaison": null,
           "annee_comparaison": null,
-          "traitement_solde_2032": "Le livret donne des enveloppes de coupe : nous comptons leur montant, 24,1 Md€. La ligne « immigration volet État » (3 Md€) est retirée, car elle est déjà comptée dans les lignes de la fiche 9 du livret ; la ligne « autres » (4,9 Md€), floue, est traitée à part. Trois coupes dépassent la dépense qu'elles visent, lue au plus étroit : aide au développement (0,33 Md€), MaPrimeRénov' (0,6 à 0,8 Md€), emploi et jeunesse (0,47 Md€), soit 1,4 à 1,6 Md€ au total. Autre hypothèse : 1,6 Md€ de moins ; rien n'est retiré au solde principal. Une assiette est un plafond, pas un repère de la même mesure : la ligne n'est pas confrontée. Cette ligne est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne.",
+          "traitement_solde_2032": "Rien n'est compté : l'enveloppe vise des moyens généraux (immobilier, achats, systèmes d'information), et non une politique nommée (méthode, § 2). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : comptée jusqu'au 22/12/2026 dans une ligne commune à sept enveloppes, au chiffre du candidat.",
           "fragile": false,
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": null,
           "repere_max_md": null
+        },
+        {
+          "id": "F4-formation",
+          "mesure": "Périmètre de l'État : formation",
+          "nature": "économie",
+          "chiffre_candidat_md": 6.0,
+          "categorie": "non vérifiable",
+          "verdict": "non vérifiable",
+          "repere": "Dépense publique de formation et d'apprentissage hors fonction publique : 27,2 Md€ en 2025, dont 13,2 Md€ pour l'apprentissage (annexe au PLF 2027). Les 56,6 Md€ que cite le livret comprennent les entreprises et les ménages.",
+          "origine_comparaison": null,
+          "annee_comparaison": null,
+          "traitement_solde_2032": "Rien n'est compté : le livret donne un montant, sans mesure ; Public Sénat (12/10/2026) la dit « confiée aux régions », ce qui serait un transfert entre administrations. La formation professionnelle n'est pas un budget que l'État plafonne : l'apprentissage est payé contrat par contrat, en enveloppe ouverte depuis 2018, et le compte personnel de formation est un droit individuel. Il faut alors un paramètre (méthode, § 2). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : comptée jusqu'au 22/12/2026 dans une ligne commune à sept enveloppes, au chiffre du candidat.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": false,
+          "repere_min_md": null,
+          "repere_max_md": null
+        },
+        {
+          "id": "F4-enr",
+          "mesure": "Périmètre de l'État : énergies intermittentes subventionnées",
+          "nature": "économie",
+          "chiffre_candidat_md": 4.0,
+          "categorie": "à risque",
+          "verdict": "juridiquement fragile",
+          "repere": "Soutien aux renouvelables électriques en métropole : 7,32 Md€ au PLF 2027 (Sénat), pour l'essentiel des contrats de vingt ans.",
+          "origine_comparaison": "donnée officielle (Sénat, PLF 2027)",
+          "annee_comparaison": "2027",
+          "traitement_solde_2032": "Mettre fin aux contrats en cours toucherait des contrats légalement conclus : la loi ne peut y porter atteinte sans motif d'intérêt général suffisant (Conseil constitutionnel, 28 décembre 2020). Le livret ne dit pas s'il vise ces contrats : la ligne est classée fragile, comme chez Éric Zemmour et Nicolas Dupont-Aignan (lecture de l'auteur). Nous comptons 4 Md€, le montant annoncé, mais seulement avec les mesures fragiles : la mesure est hors du solde principal. Historique : comptée jusqu'au 22/12/2026 dans une ligne commune à sept enveloppes, au chiffre du candidat.",
+          "fragile": true,
+          "compte_pour_il_dit_vrai": false,
+          "repere_min_md": null,
+          "repere_max_md": null
+        },
+        {
+          "id": "F4-cooperation",
+          "mesure": "Périmètre de l'État : coopération (aide au développement)",
+          "nature": "économie",
+          "chiffre_candidat_md": 3.5,
+          "categorie": "non vérifiable",
+          "verdict": "dans la limite du budget",
+          "repere": "Mission Aide publique au développement : 3,171 Md€ de crédits de paiement en 2027 ; avec les crédits d'action à l'étranger des autres missions, 3,549 Md€ (annexe au PLF 2027, p. 37 et 38). Non retenus : les étudiants, la recherche, l'asile et les prêts que l'annexe ajoute (total de 6,69 Md€), et l'aide au sens de l'OCDE (13,9 Md€ en 2023, 12,9 en 2025), qui n'est pas une dépense budgétaire.",
+          "origine_comparaison": "calcul de l'auteur à partir de données officielles (annexe au PLF 2027)",
+          "annee_comparaison": "2027",
+          "traitement_solde_2032": "Le livret annonce 3,5 Md€ sur la mission d'aide au développement. Réduction d'une politique au budget connu : elle est comptée dans la limite de ce budget, 3,549 Md€ (méthode, § 3). Nous comptons 3,5 Md€, le chiffre du candidat ; c'est presque toute l'aide budgétaire. Autre hypothèse : 0. Le budget est un plafond, il ne dit pas ce que la coupe rapporte : la ligne ne compte pas dans « Chiffres fiables ? » et sort du solde strict, publié à côté. Historique : comptée jusqu'au 22/12/2026 dans une ligne commune à sept enveloppes, au chiffre du candidat.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": false,
+          "repere_min_md": 0.0,
+          "repere_max_md": 3.549
+        },
+        {
+          "id": "F4-culture",
+          "mesure": "Périmètre de l'État : culture et médias",
+          "nature": "économie",
+          "chiffre_candidat_md": 2.6,
+          "categorie": "non vérifiable",
+          "verdict": "dans la limite du budget",
+          "repere": "Audiovisuel public, 3,82 Md€, et programme 361 du ministère de la Culture, Pass culture compris, 0,712 Md€ (PLF 2027).",
+          "origine_comparaison": "calcul de l'auteur à partir de données officielles (PLF 2027)",
+          "annee_comparaison": "2027",
+          "traitement_solde_2032": "Le livret annonce 2,6 Md€ sur l'audiovisuel public, le Pass culture et un programme du ministère de la Culture. Réduction d'une politique au budget connu : elle est comptée dans la limite de ce budget, 4,532 Md€ (méthode, § 3). Nous comptons 2,6 Md€, le chiffre du candidat. Autre hypothèse : 0. Le budget est un plafond, il ne dit pas ce que la coupe rapporte : la ligne ne compte pas dans « Chiffres fiables ? » et sort du solde strict, publié à côté. Historique : comptée jusqu'au 22/12/2026 dans une ligne commune à sept enveloppes, au chiffre du candidat.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": false,
+          "repere_min_md": 0.0,
+          "repere_max_md": 4.532
         },
         {
           "id": "F4-autres",
@@ -6639,10 +6719,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -251.31,
-          "solde_2032_points": -8.32,
-          "solde_avec_fragiles_md": -248.52,
-          "solde_avec_fragiles_points": -8.23,
+          "solde_2032_md": -251.79,
+          "solde_2032_points": -8.34,
+          "solde_avec_fragiles_md": -249.0,
+          "solde_avec_fragiles_points": -8.25,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -6660,11 +6740,11 @@
             "solde_points": 0.13,
             "annonces_chiffrees": 15,
             "mention": null,
-            "ecart_md": 255.11,
+            "ecart_md": 255.59,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
-                "montant_md": 137.0
+                "montant_md": 149.5
               },
               {
                 "poste": "mesures juridiquement fragiles",
@@ -6672,7 +6752,7 @@
               },
               {
                 "poste": "chiffres corrigés par un repère",
-                "montant_md": 15.93
+                "montant_md": 3.91
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
@@ -6691,18 +6771,18 @@
             "annonce_globale": null,
             "bilan_candidat": null
           },
-          "solde_strict_md": -255.31,
-          "credite_au_seul_chiffre_md": 4.0
+          "solde_strict_md": -256.5,
+          "credite_au_seul_chiffre_md": 4.71
         },
         "il_dit_vrai": {
           "lettre": "C",
           "rien_a_verifier": false,
-          "lignes_confrontees": 9,
+          "lignes_confrontees": 8,
           "mention": null,
-          "montant_confronte_md": 76.2,
-          "ecarts_md": 22.134,
-          "taux": 0.29047,
-          "calcul": "22,134 ÷ 76,2 = 29,0 %"
+          "montant_confronte_md": 71.2,
+          "ecarts_md": 18.841,
+          "taux": 0.26462,
+          "calcul": "18,841 ÷ 71,2 = 26,5 %"
         },
         "transparence": {
           "oui": 3,
@@ -6876,47 +6956,13 @@
           "repere": "Gouvernement : 2 à 3 Md€ pour des suppressions ou fusions d'agences (ministre des Comptes publics, juillet 2025, d'après Public Sénat). Les 86 à 110 Md€ que cite le candidat sont pour l'essentiel des budgets d'intervention, qui ne disparaissent pas avec les structures. Écart : de 9,5 à 10,5 Md€ (12,5 - 3 ; 12,5 - 2).",
           "origine_comparaison": "chiffrage d'un promoteur (gouvernement)",
           "annee_comparaison": "2025",
-          "traitement_solde_2032": "Le candidat annonce 10 à 15 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Montant confronté : 12,5 Md€, le milieu de sa fourchette. Repère : même repère que pour Bruno Retailleau et Nicolas Dupont-Aignan, le chiffre du gouvernement pour des suppressions ou fusions d'agences, 2 à 3 Md€ ; les budgets d'intervention de ces agences (86 à 110 Md€ selon le candidat) ne disparaissent pas avec leurs structures. Nous comptons 3 Md€, avec le plus petit écart de nos fourchettes (9,5 Md€) : notre incertitude profite au candidat. Autre hypothèse : 2 Md€ (écart de 10,5 Md€). Historique : ligne entrée le 14/12/2026, à la lecture de la liste projetée le 20/01/2026 ; jusque-là, cette économie était comprise dans le total non détaillé.",
+          "traitement_solde_2032": "Le candidat annonce 10 à 15 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année), sans liste. Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Montant confronté : 12,5 Md€, le milieu de sa fourchette. Les budgets d'intervention de ces agences (86 à 110 Md€ selon lui) ne disparaissent pas avec leurs structures. Le gouvernement attendait 2 à 3 Md€ de suppressions ou de fusions d'agences : l'écart est de 9,5 à 10,5 Md€. Faute d'une liste fermée d'agences supprimées, nous comptons 0 Md€, pour tous les candidats (méthode, § 2 et § 3). Autre hypothèse, la plus favorable au candidat : 3 Md€, le haut du repère. Historique : 3 Md€ comptés jusqu'au 22/12/2026 ; ligne entrée le 14/12/2026.",
           "fragile": false,
           "compte_pour_il_dit_vrai": true,
           "ecart_min_md": 9.5,
           "ecart_max_md": 10.5,
           "repere_min_md": 0.54,
           "repere_max_md": 3.0
-        },
-        {
-          "id": "L-ville",
-          "mesure": "Fin de la « gabegie » des politiques de la ville",
-          "nature": "économie",
-          "chiffre_candidat_md": 5,
-          "categorie": "surestimé",
-          "verdict": "surestimé",
-          "repere": "Fin de la politique de la ville : 0,751 à 1,707 Md€ (crédits de l'État au PLF 2027 ; dépenses propres de la politique de la ville en 2032, renouvellement urbain compris). Le candidat n'annonce pas sa suppression : cette fourchette est une borne haute. Écart : de 3,293 à 5 Md€ (5 - 1,707 ; 5 - 0).",
-          "origine_comparaison": "données officielles (Sénat, PLF 2027 et rapport n° 616) ; calcul de l'auteur",
-          "annee_comparaison": "2027 et 2032",
-          "traitement_solde_2032": "Le candidat annonce 5 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Il ne dit pas supprimer la politique de la ville : comme pour la réforme annoncée par Marine Le Pen, la fourchette de sa suppression (0,751 à 1,707 Md€ : crédits de l'État au PLF 2027, à dépenses propres en 2032, renouvellement urbain compris ; calcul de l'auteur) sert de borne haute. Nous comptons 1,707 Md€, avec le plus petit écart de nos fourchettes (3,293 Md€) : notre incertitude profite au candidat. Autre hypothèse : 0 Md€, la mesure n'ayant pas de taille (écart de 5 Md€). Historique : ligne entrée le 14/12/2026 ; jusque-là, cette économie était comprise dans le total non détaillé.",
-          "fragile": false,
-          "compte_pour_il_dit_vrai": true,
-          "ecart_min_md": 3.293,
-          "ecart_max_md": 5.0,
-          "repere_min_md": 0.0,
-          "repere_max_md": 1.707
-        },
-        {
-          "id": "L-apd",
-          "mesure": "Réduction de l'aide publique au développement",
-          "nature": "économie",
-          "chiffre_candidat_md": 4,
-          "categorie": "non vérifiable",
-          "verdict": "non vérifiable",
-          "repere": null,
-          "origine_comparaison": null,
-          "annee_comparaison": null,
-          "traitement_solde_2032": "Le candidat annonce 3 à 5 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Coupe chiffrée sur une politique nommée : elle est comptée, comme celle de Marine Le Pen. Les crédits de la mission (3,17 Md€) en sont une borne haute, pas un repère de la mesure : comptée au seul chiffre du candidat, la ligne n'entre pas dans le solde strict, publié à côté. Nous comptons 4 Md€, le milieu de sa fourchette. Pas d'autre hypothèse. Historique : ligne entrée le 14/12/2026 ; jusque-là, cette économie était comprise dans le total non détaillé.",
-          "fragile": false,
-          "compte_pour_il_dit_vrai": false,
-          "repere_min_md": null,
-          "repere_max_md": null
         },
         {
           "id": "L-audio",
@@ -6928,7 +6974,7 @@
           "repere": "Privatisation hors France Médias Monde : 2 Md€ (Institut Montaigne, programme du RN, 2024) ; concours publics à l'audiovisuel public : 3,82 Md€ au PLF 2027. Le montant confronté (2,5 Md€) est dans cette fourchette.",
           "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne) ; donnée officielle (PLF 2027)",
           "annee_comparaison": "2024 et 2026",
-          "traitement_solde_2032": "Le candidat annonce 2 à 3 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Montant confronté : 2,5 Md€, le milieu de sa fourchette. Repère, le même que pour Éric Zemmour : 2 Md€ pour la privatisation hors France Médias Monde (Institut Montaigne, 2024) à 3,82 Md€ de concours publics à l'audiovisuel public (PLF 2027). Son montant est dans cette fourchette : l'écart est nul. Nous comptons 2,5 Md€. Autre hypothèse : 2 Md€ (écart de 0,5 Md€). Historique : ligne entrée le 14/12/2026 ; jusque-là, cette économie était comprise dans le total non détaillé.",
+          "traitement_solde_2032": "Le candidat annonce 2 à 3 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Montant confronté : 2,5 Md€, le milieu de sa fourchette. Repère, le même que pour Éric Zemmour : 2 Md€ pour la privatisation hors France Médias Monde (Institut Montaigne, 2024) à 3,82 Md€ de concours publics à l'audiovisuel public (PLF 2027). Son montant est dans cette fourchette : l'écart est nul. Nous comptons 2 Md€, le bas de sa fourchette (méthode, § 2). Historique : 2,5 Md€ comptés du 14 au 22/12/2026, par erreur.",
           "fragile": false,
           "compte_pour_il_dit_vrai": true,
           "ecart_min_md": 0.0,
@@ -6953,6 +6999,38 @@
           "ecart_max_md": 0.916,
           "repere_min_md": 0.084,
           "repere_max_md": 0.094
+        },
+        {
+          "id": "L-ville",
+          "mesure": "Fin de la « gabegie » des politiques de la ville",
+          "nature": "économie",
+          "chiffre_candidat_md": 5,
+          "categorie": "non vérifiable",
+          "verdict": "dépasse le budget de la politique",
+          "repere": "Fin de la politique de la ville : 0,751 à 1,707 Md€ (crédits de l'État au PLF 2027 ; dépenses propres de la politique de la ville en 2032, renouvellement urbain compris). Le candidat n'annonce pas sa suppression : cette fourchette est une borne haute. Écart : de 3,293 à 5 Md€ (5 - 1,707 ; 5 - 0).",
+          "origine_comparaison": "données officielles (Sénat, PLF 2027 et rapport n° 616) ; calcul de l'auteur",
+          "annee_comparaison": "2027 et 2032",
+          "traitement_solde_2032": "Le candidat annonce 5 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Il ne dit pas supprimer la politique de la ville : comme pour la réforme annoncée par Marine Le Pen, la fourchette de sa suppression (0,751 à 1,707 Md€ : crédits de l'État au PLF 2027, à dépenses propres en 2032, renouvellement urbain compris ; calcul de l'auteur) sert de borne haute. Nous comptons 1,707 Md€, avec le plus petit écart de nos fourchettes (3,293 Md€) : notre incertitude profite au candidat. Autre hypothèse : 0 Md€, la mesure n'ayant pas de taille (écart de 5 Md€). Le budget est un plafond, il ne dit pas ce que la coupe rapporte : la ligne ne compte pas dans « Chiffres fiables ? » et sort du solde strict, publié à côté. Les 5 Md€ annoncés dépassent tout le budget de cette politique. Historique : ligne entrée le 14/12/2026 ; comptée dans « Chiffres fiables ? » jusqu'au 22/12/2026.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": false,
+          "repere_min_md": 0.0,
+          "repere_max_md": 1.707
+        },
+        {
+          "id": "L-apd",
+          "mesure": "Réduction de l'aide publique au développement",
+          "nature": "économie",
+          "chiffre_candidat_md": 4,
+          "categorie": "non vérifiable",
+          "verdict": "dans la limite du budget au bas de sa fourchette",
+          "repere": "Mission Aide publique au développement : 3,171 Md€ de crédits de paiement en 2027 ; avec les crédits d'action à l'étranger des autres missions, 3,549 Md€ (annexe au PLF 2027, p. 37 et 38). Non retenus : les étudiants, la recherche, l'asile et les prêts que l'annexe ajoute (total de 6,69 Md€), et l'aide au sens de l'OCDE (13,9 Md€ en 2023, 12,9 en 2025), qui n'est pas une dépense budgétaire.",
+          "origine_comparaison": "calcul de l'auteur à partir de données officielles (annexe au PLF 2027)",
+          "annee_comparaison": "2027",
+          "traitement_solde_2032": "Le candidat annonce 3 à 5 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Réduction d'une politique au budget connu : elle est comptée dans la limite de ce budget, 3,549 Md€ (méthode, § 3). Nous comptons 3 Md€, le bas de sa fourchette ; le haut, 5 Md€, dépasse tout le budget. Autre hypothèse : 0. Le budget est un plafond, il ne dit pas ce que la coupe rapporte : la ligne ne compte pas dans « Chiffres fiables ? » et sort du solde strict, publié à côté. Historique : 4 Md€ comptés du 14 au 22/12/2026.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": false,
+          "repere_min_md": 0.0,
+          "repere_max_md": 3.549
         }
       ]
     },
@@ -7470,10 +7548,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -62.38,
-          "solde_2032_points": -2.07,
-          "solde_avec_fragiles_md": -36.38,
-          "solde_avec_fragiles_points": -1.2,
+          "solde_2032_md": -62.0,
+          "solde_2032_points": -2.05,
+          "solde_avec_fragiles_md": -36.0,
+          "solde_avec_fragiles_points": -1.19,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -7508,16 +7586,16 @@
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "floues créditées au montant du candidat",
-              "solde_md": 100.62,
+              "solde_md": 74.0,
               "lettre": "A",
-              "solde_avec_fragiles_md": 126.62,
+              "solde_avec_fragiles_md": 100.0,
               "lettre_avec_fragiles": "A"
             },
             {
               "variante": "floues et totaux non détaillés crédités",
-              "solde_md": 100.62,
+              "solde_md": 74.0,
               "lettre": "A",
-              "solde_avec_fragiles_md": 126.62,
+              "solde_avec_fragiles_md": 100.0,
               "lettre_avec_fragiles": "A"
             }
           ],
@@ -7526,7 +7604,7 @@
             "solde_points": 4.64,
             "annonces_chiffrees": 28,
             "mention": null,
-            "ecart_md": 202.38,
+            "ecart_md": 202.0,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -7538,7 +7616,7 @@
               },
               {
                 "poste": "chiffres corrigés par un repère",
-                "montant_md": 11.54
+                "montant_md": 11.16
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
@@ -7566,18 +7644,18 @@
               "pourquoi": null
             }
           },
-          "solde_strict_md": -98.38,
+          "solde_strict_md": -98.0,
           "credite_au_seul_chiffre_md": 36.0
         },
         "il_dit_vrai": {
-          "lettre": "B",
+          "lettre": "C",
           "rien_a_verifier": false,
-          "lignes_confrontees": 4,
+          "lignes_confrontees": 5,
           "mention": null,
-          "montant_confronte_md": 68.0,
-          "ecarts_md": 16.303,
-          "taux": 0.23975,
-          "calcul": "16,303 ÷ 68,0 = 24,0 %"
+          "montant_confronte_md": 98.0,
+          "ecarts_md": 42.924,
+          "taux": 0.438,
+          "calcul": "42,924 ÷ 98,0 = 43,8 %"
         },
         "transparence": {
           "oui": 5,
@@ -7681,17 +7759,17 @@
           "nature": "économie ou recette",
           "chiffre_candidat_md": 14.0,
           "categorie": "surestimé",
-          "verdict": "surestimé",
-          "repere": "Crédits de la mission Aide publique au développement : 3,17 Md€ en 2027 (Sénat). Les 13,9 Md€ d'APD au sens de l'OCDE (2023) comprennent des dépenses hors de cette mission (allègements de dette, étudiants, réfugiés, part européenne) que la suppression de l'APD et de l'AFD ne fait pas disparaître du budget.",
-          "origine_comparaison": "donnée officielle (Sénat, PLF 2027)",
-          "annee_comparaison": "2026",
-          "traitement_solde_2032": "Le plan annonce 14 Md€. Nous comptons 3,17 Md€, le repère (écart de 10,83 Md€). Historique : même montant dans la version du 07/12/2026, qui nommait aussi l'AFD.",
+          "verdict": "surestimé (écart de 10,45 à 10,83 Md€)",
+          "repere": "Mission Aide publique au développement : 3,171 Md€ de crédits de paiement en 2027 ; avec les crédits d'action à l'étranger des autres missions, 3,549 Md€ (annexe au PLF 2027, p. 37 et 38). Non retenus : les étudiants, la recherche, l'asile et les prêts que l'annexe ajoute (total de 6,69 Md€), et l'aide au sens de l'OCDE (13,9 Md€ en 2023, 12,9 en 2025), qui n'est pas une dépense budgétaire.",
+          "origine_comparaison": "calcul de l'auteur à partir de données officielles (annexe au PLF 2027)",
+          "annee_comparaison": "2027",
+          "traitement_solde_2032": "Le plan annonce 14 Md€. Le repère va de 3,171 Md€, la mission budgétaire, à 3,549 Md€ avec les crédits d'action à l'étranger des autres missions : l'écart est de 10,451 à 10,829 Md€. Nous comptons 3,549 Md€ : notre incertitude profite au candidat. Autre hypothèse : 3,171 Md€. Le plan ne dit pas ce que recouvrent ses 14 Md€. Historique : 3,17 Md€ comptés jusqu'au 22/12/2026 ; la version du 07/12/2026 nommait aussi l'AFD.",
           "fragile": false,
           "compte_pour_il_dit_vrai": true,
-          "ecart_min_md": 10.83,
-          "ecart_max_md": 10.83,
-          "repere_min_md": 3.17,
-          "repere_max_md": 3.17
+          "ecart_min_md": 10.451,
+          "ecart_max_md": 10.829,
+          "repere_min_md": 3.171,
+          "repere_max_md": 3.549
         },
         {
           "id": "L21",
@@ -7710,6 +7788,24 @@
           "ecart_max_md": 2.0,
           "repere_min_md": 2.0,
           "repere_max_md": 3.82
+        },
+        {
+          "id": "Z-agences",
+          "mesure": "Suppression d'agences et d'opérateurs de l'État",
+          "nature": "économie",
+          "chiffre_candidat_md": 30.0,
+          "categorie": "surestimé",
+          "verdict": "surestimé (écart de 27 à 28 Md€)",
+          "repere": "Gouvernement : 2 à 3 Md€ pour des suppressions ou fusions d'agences (ministre des Comptes publics, juillet 2025, d'après Public Sénat). La commission d'enquête du Sénat chiffre à 540 M€ au plus les économies de fonctionnement à politiques inchangées : autre objet, non retenu comme repère. Écart : de 27 à 28 Md€ (30 - 3 ; 30 - 2).",
+          "origine_comparaison": "chiffrage d'un promoteur (gouvernement)",
+          "annee_comparaison": "2025",
+          "traitement_solde_2032": "La page annonce 30 Md€ sans nommer aucune agence. Le gouvernement attendait 2 à 3 Md€ de suppressions ou de fusions d'agences : l'écart est de 27 à 28 Md€. Faute d'une liste fermée d'agences supprimées, nous comptons 0 Md€, pour tous les candidats (méthode, § 2 et § 3). Autre hypothèse, la plus favorable au candidat : 3 Md€, le haut du repère. Historique : jusqu'au 22/12/2026, la ligne n'était pas confrontée ; la version du 07/12/2026 nommait l'Anah, l'Ademe hors renouvelables, la mise en relation de France Travail, les ARS, d'autres structures et le CESE avec les Ceser, que la page refaite ne nomme plus.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": true,
+          "ecart_min_md": 27.0,
+          "ecart_max_md": 28.0,
+          "repere_min_md": 0.54,
+          "repere_max_md": 3.0
         },
         {
           "id": "L3",
@@ -7914,22 +8010,6 @@
           "origine_comparaison": "aucun chiffre de comparaison",
           "annee_comparaison": null,
           "traitement_solde_2032": "Rien n'est compté : la page donne un intitulé et un montant, sans levier, liste ni paramètre (méthode, § 2, règle 3). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : mesure absente de la version du 07/12/2026, qui avait une ligne « Fin de la gratuité des études pour les étudiants étrangers » (4 Md€), que la page refaite ne cite plus.",
-          "fragile": false,
-          "compte_pour_il_dit_vrai": false,
-          "repere_min_md": null,
-          "repere_max_md": null
-        },
-        {
-          "id": "Z-agences",
-          "mesure": "Suppression d'agences et d'opérateurs de l'État",
-          "nature": "économie",
-          "chiffre_candidat_md": 30.0,
-          "categorie": "non vérifiable",
-          "verdict": "non vérifiable",
-          "repere": "Aucun repère : la page ne décrit pas la mesure au-delà de son intitulé.",
-          "origine_comparaison": "aucun chiffre de comparaison",
-          "annee_comparaison": null,
-          "traitement_solde_2032": "Rien n'est compté : la page ne nomme aucun des éléments regroupés (méthode, § 2, règles 3 et 19). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : la version du 07/12/2026 nommait l'Anah (6 Md€), l'Ademe hors renouvelables (3,4), la mise en relation de France Travail (4), les ARS (1), d'autres structures (1) et le CESE avec les Ceser (0,066) ; la page refaite ne les nomme plus.",
           "fragile": false,
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": null,
@@ -10632,10 +10712,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -92.01,
-          "solde_2032_points": -3.05,
-          "solde_avec_fragiles_md": -73.28,
-          "solde_avec_fragiles_points": -2.43,
+          "solde_2032_md": -95.01,
+          "solde_2032_points": -3.15,
+          "solde_avec_fragiles_md": -76.28,
+          "solde_avec_fragiles_points": -2.53,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -10673,11 +10753,11 @@
             "solde_points": 3.44,
             "annonces_chiffrees": 70,
             "mention": null,
-            "ecart_md": 196.01,
+            "ecart_md": 199.01,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
-                "montant_md": 130.0
+                "montant_md": 150.0
               },
               {
                 "poste": "mesures juridiquement fragiles",
@@ -10685,7 +10765,7 @@
               },
               {
                 "poste": "chiffres corrigés par un repère",
-                "montant_md": 21.04
+                "montant_md": 4.04
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
@@ -10710,7 +10790,7 @@
               "pourquoi": "il chiffre hors de ses totaux la fin des aides à l'Ukraine (7 Md€) et, dans des pages, des mesures absentes du plan (audiovisuel, prime à la conversion, MaPrimeRénov', nucléaire), que nous ajoutons ; sa trajectoire ajoute 50 Md€ de croissance"
             }
           },
-          "solde_strict_md": -92.01,
+          "solde_strict_md": -95.01,
           "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
@@ -10791,22 +10871,6 @@
       },
       "lignes_verifiees": [
         {
-          "id": "NDA-E1",
-          "mesure": "Lutte contre les fraudes à la sécurité sociale (cartes Vitale, faux documents, RSA, retraites versées à l'étranger)",
-          "nature": "économie",
-          "chiffre_candidat_md": 20.0,
-          "categorie": "non vérifiable",
-          "verdict": "non vérifiable",
-          "repere": "Le plan ne cite pas les « travaux d'estimation » dont il dit retenir le bas. Ce que la mesure rapporterait dépend de contrôles dont ni le nombre ni le rendement ne sont publiés.",
-          "origine_comparaison": "aucun chiffre de comparaison",
-          "annee_comparaison": null,
-          "traitement_solde_2032": "Rien n'est compté : la lutte contre la fraude n'a pas d'instrument chiffrable ; le plan dit son estimation « plutôt basse » sans citer les travaux sur lesquels elle repose. Autre hypothèse, la plus favorable au candidat : le montant annoncé.",
-          "fragile": false,
-          "compte_pour_il_dit_vrai": false,
-          "repere_min_md": null,
-          "repere_max_md": null
-        },
-        {
           "id": "NDA-E2",
           "mesure": "Aides sociales non contributives conditionnées à cinq ans de résidence pour les étrangers, fraudes aux mineurs isolés (avec l'AME : 5 Md€)",
           "nature": "économie",
@@ -10825,6 +10889,130 @@
           "repere_max_md": 4.27
         },
         {
+          "id": "NDA-E4",
+          "mesure": "Agences de l'État supprimées progressivement, missions reprises par les ministères (ADEME, ARS, ANAH, AFITF, INERIS, VNF…)",
+          "nature": "économie",
+          "chiffre_candidat_md": 20.0,
+          "categorie": "surestimé",
+          "verdict": "surestimé (écart de 17 à 18 Md€)",
+          "repere": "Gouvernement : 2 à 3 Md€ pour des suppressions ou fusions d'agences (ministre des Comptes publics, juillet 2025, d'après Public Sénat). Les 80 Md€ cités par le plan sont des budgets d'intervention, que les ministères reprendraient. Écart : de 17 à 18 Md€ (20 - 3 ; 20 - 2).",
+          "origine_comparaison": "chiffrage d'un promoteur (gouvernement)",
+          "annee_comparaison": "2025",
+          "traitement_solde_2032": "Le plan annonce 20 Md€ « au bout de 3 ans », en rapportant l'objectif aux « 80 milliards d'euros par an » que coûteraient ces agences. Leurs missions étant reprises par les ministères, seules les structures disparaissent (lecture de l'auteur). La liste du plan est ouverte (« … »). Le gouvernement attendait 2 à 3 Md€ de suppressions ou de fusions d'agences : l'écart est de 17 à 18 Md€. Faute d'une liste fermée d'agences supprimées, nous comptons 0 Md€, pour tous les candidats (méthode, § 2 et § 3). Autre hypothèse, la plus favorable au candidat : 3 Md€, le haut du repère. Historique : 3 Md€ comptés jusqu'au 22/12/2026.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": true,
+          "ecart_min_md": 17.0,
+          "ecart_max_md": 18.0,
+          "repere_min_md": 0.54,
+          "repere_max_md": 3.0
+        },
+        {
+          "id": "NDA-AV",
+          "mesure": "Audiovisuel public : budget divisé par deux (2 chaînes de télévision, 2 de radio)",
+          "nature": "économie",
+          "chiffre_candidat_md": 2.0,
+          "categorie": "surestimé",
+          "verdict": "surestimé (écart de 0,09 Md€)",
+          "repere": "Dotation publique de l'audiovisuel public au PLF 2027 : 3,82 Md€ ; la moitié : 1,91 Md€ (calcul de l'auteur). Écart : 2 - 1,91 = 0,09 Md€.",
+          "origine_comparaison": "calcul de l'auteur à partir d'une donnée officielle (PLF 2027)",
+          "annee_comparaison": "2026",
+          "traitement_solde_2032": "Une page du 04/12/2026 annonce une « division par 2 » du budget de l'audiovisuel public, « de 4 milliards à 2 milliards », mesure absente du plan. Dotation publique au PLF 2027, d'après la presse spécialisée : 3,82 Md€ ; sa moitié, 1,91 Md€ (calcul de l'auteur). Nous comptons 1,91 Md€ : l'économie annoncée est surestimée de 0,09 Md€. La même page prend 0,5 Md€ sur ce budget pour le patrimoine : ce coût est compté sur la ligne du patrimoine.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": true,
+          "ecart_min_md": 0.09,
+          "ecart_max_md": 0.09,
+          "repere_min_md": 1.91,
+          "repere_max_md": 1.91
+        },
+        {
+          "id": "NDA-D20",
+          "mesure": "Service civique obligatoire de trois mois, avec un passage du permis de conduire",
+          "nature": "coût",
+          "chiffre_candidat_md": 0.5,
+          "categorie": "sous-estimé",
+          "verdict": "sous-estimé (écart de 3 à 4,5 Md€)",
+          "repere": "Coût de fonctionnement annuel du service national universel généralisé à une classe d'âge : 3,5 à 5 Md€ (Cour des comptes, septembre 2024), même repère pour tous les services obligatoires. Écart : de 3 à 4,5 Md€.",
+          "origine_comparaison": "donnée officielle (Cour des comptes)",
+          "annee_comparaison": "2024",
+          "traitement_solde_2032": "Le plan annonce 0,5 Md€. Même repère que pour le service national ou civique obligatoire d'Édouard Philippe, de Raphaël Glucksmann et de Gabriel Attal : le coût de fonctionnement annuel du service national universel généralisé à une classe d'âge, 3,5 à 5 Md€ (Cour des comptes, septembre 2024). Nous comptons 3,5 Md€, avec le plus petit écart de nos fourchettes (3 Md€) : notre incertitude profite au candidat. Autre hypothèse : 5 Md€. Le passage du permis de conduire, compris dans la mesure, n'est pas couvert par ce repère : non chiffré.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": true,
+          "ecart_min_md": 3.0,
+          "ecart_max_md": 4.5,
+          "repere_min_md": 3.5,
+          "repere_max_md": 5.0
+        },
+        {
+          "id": "NDA-D25",
+          "mesure": "30 000 membres des forces de l'ordre et 10 000 personnels administratifs recrutés",
+          "nature": "coût",
+          "chiffre_candidat_md": 2.2,
+          "categorie": "sous-estimé",
+          "verdict": "sous-estimé (écart de 9 %)",
+          "repere": "40 000 postes x 59 700 € par poste (calcul de l'auteur, méthode, § 2 : rémunération des salariés des administrations publiques en 2025, cotisations employeur comprises, divisée par leur emploi en équivalent temps plein, Insee, comptes nationaux ; même coût par poste pour tous les candidats) = 2,388 Md€.",
+          "origine_comparaison": "calcul de l'auteur à partir de données officielles (Insee)",
+          "annee_comparaison": "2025",
+          "traitement_solde_2032": "Le plan annonce un coût de 2,2 Md€ en 2032. Nous comptons 40 000 x 59 700 € par poste = 2,388 Md€ (même coût par poste public pour tous, méthode, § 2) : le coût annoncé est sous-estimé de 0,188 Md€. Des pages du 04/12/2026 parlent de 10 000 policiers et gendarmes et de 10 000 douaniers et policiers aux frontières : le nombre du plan, le moins favorable au solde, est retenu.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": true,
+          "ecart_min_md": 0.188,
+          "ecart_max_md": 0.188,
+          "repere_min_md": 2.388,
+          "repere_max_md": 2.388
+        },
+        {
+          "id": "NDA-D27",
+          "mesure": "40 000 places de prison créées pendant le quinquennat",
+          "nature": "coût",
+          "chiffre_candidat_md": 1.8,
+          "categorie": "sous-estimé",
+          "verdict": "sous-estimé (écart de 5 %)",
+          "repere": "40 000 places x 365 x 129,33 € (ministère de la Justice, coût moyen d'une journée de détention en 2024 ; même coût pour tous) = 1,888 Md€.",
+          "origine_comparaison": "calcul de l'auteur à partir d'une donnée officielle (ministère de la Justice)",
+          "annee_comparaison": "2024",
+          "traitement_solde_2032": "Le plan compte 1,8 Md€ en 2032, après 3,9 Md€ en 2029-2030 : lu comme le coût de fonctionnement, la construction étant faite. Nous comptons 40 000 x 365 x 129,33 € (ministère de la Justice, coût moyen d'une journée de détention en 2024, le même pour tous) = 1,888 Md€ : le coût annoncé est sous-estimé de 0,088 Md€. Ce coût comprend le personnel : les 20 000 surveillants d'une page du 04/12/2026 ne sont pas comptés une seconde fois. Le candidat ne dit pas si ces places s'ajoutent aux programmes déjà engagés : elles sont comptées en entier, comme chez les autres candidats.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": true,
+          "ecart_min_md": 0.088,
+          "ecart_max_md": 0.088,
+          "repere_min_md": 1.888,
+          "repere_max_md": 1.888
+        },
+        {
+          "id": "NDA-D44",
+          "mesure": "AAH revalorisée de 100 €",
+          "nature": "coût",
+          "chiffre_candidat_md": 1.0,
+          "categorie": "sous-estimé",
+          "verdict": "sous-estimé (écart de 68 %)",
+          "repere": "1 397 800 allocataires de l'AAH fin 2024 (DREES, Minima sociaux 2025) x 100 € x 12 = 1,677 Md€ (calcul de l'auteur).",
+          "origine_comparaison": "calcul de l'auteur à partir d'une donnée officielle (DREES)",
+          "annee_comparaison": "2024",
+          "traitement_solde_2032": "Le plan annonce 1 Md€ pour « revaloriser l'AAH de 100 euros », sans période ; l'AAH étant versée chaque mois, nous lisons 100 € par mois (lecture de l'auteur). Nous comptons 1 397 800 allocataires fin 2024 (DREES, Minima sociaux 2025) x 100 € x 12 = 1,677 Md€, la même base que pour Marine Tondelier : le coût annoncé est sous-estimé de 0,677 Md€. Les nouveaux entrants ne sont pas comptés. Une page du 08/10/2026, antérieure au plan, parlait d'environ 300 € pour le seul handicap lourd : le plan, plus récent, est retenu.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": true,
+          "ecart_min_md": 0.677,
+          "ecart_max_md": 0.677,
+          "repere_min_md": 1.677,
+          "repere_max_md": 1.677
+        },
+        {
+          "id": "NDA-E1",
+          "mesure": "Lutte contre les fraudes à la sécurité sociale (cartes Vitale, faux documents, RSA, retraites versées à l'étranger)",
+          "nature": "économie",
+          "chiffre_candidat_md": 20.0,
+          "categorie": "non vérifiable",
+          "verdict": "non vérifiable",
+          "repere": "Le plan ne cite pas les « travaux d'estimation » dont il dit retenir le bas. Ce que la mesure rapporterait dépend de contrôles dont ni le nombre ni le rendement ne sont publiés.",
+          "origine_comparaison": "aucun chiffre de comparaison",
+          "annee_comparaison": null,
+          "traitement_solde_2032": "Rien n'est compté : la lutte contre la fraude n'a pas d'instrument chiffrable ; le plan dit son estimation « plutôt basse » sans citer les travaux sur lesquels elle repose. Autre hypothèse, la plus favorable au candidat : le montant annoncé.",
+          "fragile": false,
+          "compte_pour_il_dit_vrai": false,
+          "repere_min_md": null,
+          "repere_max_md": null
+        },
+        {
           "id": "NDA-E3",
           "mesure": "Sortie de l'Union européenne : fin de la contribution nette",
           "nature": "économie",
@@ -10839,24 +11027,6 @@
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": null,
           "repere_max_md": null
-        },
-        {
-          "id": "NDA-E4",
-          "mesure": "Agences de l'État supprimées progressivement, missions reprises par les ministères (ADEME, ARS, ANAH, AFITF, INERIS, VNF…)",
-          "nature": "économie",
-          "chiffre_candidat_md": 20.0,
-          "categorie": "surestimé",
-          "verdict": "surestimé (écart de 17 à 18 Md€)",
-          "repere": "Gouvernement : 2 à 3 Md€ pour des suppressions ou fusions d'agences (ministre des Comptes publics, juillet 2025, d'après Public Sénat). Les 80 Md€ cités par le plan sont des budgets d'intervention, que les ministères reprendraient. Écart : de 17 à 18 Md€ (20 - 3 ; 20 - 2).",
-          "origine_comparaison": "chiffrage d'un promoteur (gouvernement)",
-          "annee_comparaison": "2025",
-          "traitement_solde_2032": "Le plan annonce 20 Md€ « au bout de 3 ans », en rapportant l'objectif aux « 80 milliards d'euros par an » que coûteraient ces agences. Leurs missions étant reprises par les ministères, seules les structures disparaissent (lecture de l'auteur) : même repère que pour Bruno Retailleau, le chiffre du gouvernement pour des suppressions ou fusions d'agences, 2 à 3 Md€. Nous comptons 3 Md€, avec le plus petit écart de nos fourchettes (17 Md€) : notre incertitude profite au candidat. Autre hypothèse : 2 Md€ (écart de 18 Md€). La liste du plan est ouverte (« … »).",
-          "fragile": false,
-          "compte_pour_il_dit_vrai": true,
-          "ecart_min_md": 17.0,
-          "ecart_max_md": 18.0,
-          "repere_min_md": 0.54,
-          "repere_max_md": 3.0
         },
         {
           "id": "NDA-E5",
@@ -10937,24 +11107,6 @@
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": null,
           "repere_max_md": null
-        },
-        {
-          "id": "NDA-AV",
-          "mesure": "Audiovisuel public : budget divisé par deux (2 chaînes de télévision, 2 de radio)",
-          "nature": "économie",
-          "chiffre_candidat_md": 2.0,
-          "categorie": "surestimé",
-          "verdict": "surestimé (écart de 0,09 Md€)",
-          "repere": "Dotation publique de l'audiovisuel public au PLF 2027 : 3,82 Md€ ; la moitié : 1,91 Md€ (calcul de l'auteur). Écart : 2 - 1,91 = 0,09 Md€.",
-          "origine_comparaison": "calcul de l'auteur à partir d'une donnée officielle (PLF 2027)",
-          "annee_comparaison": "2026",
-          "traitement_solde_2032": "Une page du 04/12/2026 annonce une « division par 2 » du budget de l'audiovisuel public, « de 4 milliards à 2 milliards », mesure absente du plan. Dotation publique au PLF 2027, d'après la presse spécialisée : 3,82 Md€ ; sa moitié, 1,91 Md€ (calcul de l'auteur). Nous comptons 1,91 Md€ : l'économie annoncée est surestimée de 0,09 Md€. La même page prend 0,5 Md€ sur ce budget pour le patrimoine : ce coût est compté sur la ligne du patrimoine.",
-          "fragile": false,
-          "compte_pour_il_dit_vrai": true,
-          "ecart_min_md": 0.09,
-          "ecart_max_md": 0.09,
-          "repere_min_md": 1.91,
-          "repere_max_md": 1.91
         },
         {
           "id": "NDA-R1",
@@ -11051,78 +11203,6 @@
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": null,
           "repere_max_md": null
-        },
-        {
-          "id": "NDA-D20",
-          "mesure": "Service civique obligatoire de trois mois, avec un passage du permis de conduire",
-          "nature": "coût",
-          "chiffre_candidat_md": 0.5,
-          "categorie": "sous-estimé",
-          "verdict": "sous-estimé (écart de 3 à 4,5 Md€)",
-          "repere": "Coût de fonctionnement annuel du service national universel généralisé à une classe d'âge : 3,5 à 5 Md€ (Cour des comptes, septembre 2024), même repère pour tous les services obligatoires. Écart : de 3 à 4,5 Md€.",
-          "origine_comparaison": "donnée officielle (Cour des comptes)",
-          "annee_comparaison": "2024",
-          "traitement_solde_2032": "Le plan annonce 0,5 Md€. Même repère que pour le service national ou civique obligatoire d'Édouard Philippe, de Raphaël Glucksmann et de Gabriel Attal : le coût de fonctionnement annuel du service national universel généralisé à une classe d'âge, 3,5 à 5 Md€ (Cour des comptes, septembre 2024). Nous comptons 3,5 Md€, avec le plus petit écart de nos fourchettes (3 Md€) : notre incertitude profite au candidat. Autre hypothèse : 5 Md€. Le passage du permis de conduire, compris dans la mesure, n'est pas couvert par ce repère : non chiffré.",
-          "fragile": false,
-          "compte_pour_il_dit_vrai": true,
-          "ecart_min_md": 3.0,
-          "ecart_max_md": 4.5,
-          "repere_min_md": 3.5,
-          "repere_max_md": 5.0
-        },
-        {
-          "id": "NDA-D25",
-          "mesure": "30 000 membres des forces de l'ordre et 10 000 personnels administratifs recrutés",
-          "nature": "coût",
-          "chiffre_candidat_md": 2.2,
-          "categorie": "sous-estimé",
-          "verdict": "sous-estimé (écart de 9 %)",
-          "repere": "40 000 postes x 59 700 € par poste (calcul de l'auteur, méthode, § 2 : rémunération des salariés des administrations publiques en 2025, cotisations employeur comprises, divisée par leur emploi en équivalent temps plein, Insee, comptes nationaux ; même coût par poste pour tous les candidats) = 2,388 Md€.",
-          "origine_comparaison": "calcul de l'auteur à partir de données officielles (Insee)",
-          "annee_comparaison": "2025",
-          "traitement_solde_2032": "Le plan annonce un coût de 2,2 Md€ en 2032. Nous comptons 40 000 x 59 700 € par poste = 2,388 Md€ (même coût par poste public pour tous, méthode, § 2) : le coût annoncé est sous-estimé de 0,188 Md€. Des pages du 04/12/2026 parlent de 10 000 policiers et gendarmes et de 10 000 douaniers et policiers aux frontières : le nombre du plan, le moins favorable au solde, est retenu.",
-          "fragile": false,
-          "compte_pour_il_dit_vrai": true,
-          "ecart_min_md": 0.188,
-          "ecart_max_md": 0.188,
-          "repere_min_md": 2.388,
-          "repere_max_md": 2.388
-        },
-        {
-          "id": "NDA-D27",
-          "mesure": "40 000 places de prison créées pendant le quinquennat",
-          "nature": "coût",
-          "chiffre_candidat_md": 1.8,
-          "categorie": "sous-estimé",
-          "verdict": "sous-estimé (écart de 5 %)",
-          "repere": "40 000 places x 365 x 129,33 € (ministère de la Justice, coût moyen d'une journée de détention en 2024 ; même coût pour tous) = 1,888 Md€.",
-          "origine_comparaison": "calcul de l'auteur à partir d'une donnée officielle (ministère de la Justice)",
-          "annee_comparaison": "2024",
-          "traitement_solde_2032": "Le plan compte 1,8 Md€ en 2032, après 3,9 Md€ en 2029-2030 : lu comme le coût de fonctionnement, la construction étant faite. Nous comptons 40 000 x 365 x 129,33 € (ministère de la Justice, coût moyen d'une journée de détention en 2024, le même pour tous) = 1,888 Md€ : le coût annoncé est sous-estimé de 0,088 Md€. Ce coût comprend le personnel : les 20 000 surveillants d'une page du 04/12/2026 ne sont pas comptés une seconde fois. Le candidat ne dit pas si ces places s'ajoutent aux programmes déjà engagés : elles sont comptées en entier, comme chez les autres candidats.",
-          "fragile": false,
-          "compte_pour_il_dit_vrai": true,
-          "ecart_min_md": 0.088,
-          "ecart_max_md": 0.088,
-          "repere_min_md": 1.888,
-          "repere_max_md": 1.888
-        },
-        {
-          "id": "NDA-D44",
-          "mesure": "AAH revalorisée de 100 €",
-          "nature": "coût",
-          "chiffre_candidat_md": 1.0,
-          "categorie": "sous-estimé",
-          "verdict": "sous-estimé (écart de 68 %)",
-          "repere": "1 397 800 allocataires de l'AAH fin 2024 (DREES, Minima sociaux 2025) x 100 € x 12 = 1,677 Md€ (calcul de l'auteur).",
-          "origine_comparaison": "calcul de l'auteur à partir d'une donnée officielle (DREES)",
-          "annee_comparaison": "2024",
-          "traitement_solde_2032": "Le plan annonce 1 Md€ pour « revaloriser l'AAH de 100 euros », sans période ; l'AAH étant versée chaque mois, nous lisons 100 € par mois (lecture de l'auteur). Nous comptons 1 397 800 allocataires fin 2024 (DREES, Minima sociaux 2025) x 100 € x 12 = 1,677 Md€, la même base que pour Marine Tondelier : le coût annoncé est sous-estimé de 0,677 Md€. Les nouveaux entrants ne sont pas comptés. Une page du 08/10/2026, antérieure au plan, parlait d'environ 300 € pour le seul handicap lourd : le plan, plus récent, est retenu.",
-          "fragile": false,
-          "compte_pour_il_dit_vrai": true,
-          "ecart_min_md": 0.677,
-          "ecart_max_md": 0.677,
-          "repere_min_md": 1.677,
-          "repere_max_md": 1.677
         }
       ]
     }
@@ -15208,6 +15288,90 @@
       "auteur": "Caducee.net, d'après l'Assurance maladie",
       "date": "2026",
       "url": "https://www.caducee.net/actualite-medicale/16994/installations-de-generalistes-un-rebond-a-confirmer-une-file-active-en-recul.html"
+    },
+    {
+      "id": "S606",
+      "titre": "Document de politique transversale « Politique française en faveur du développement » (crédits de 2027 par programme, p. 37 et 38)",
+      "auteur": "Gouvernement, annexe au PLF 2027",
+      "date": "2026-10",
+      "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1129666/file/1-DPT%202027%20-%20Politique%20fran%C3%A7aise%20en%20faveur%20du%20d%C3%A9veloppement.pdf"
+    },
+    {
+      "id": "S607",
+      "titre": "Mission « Action extérieure de l'État », PLF 2027, l'essentiel (3,46 Md€ de crédits de paiement)",
+      "auteur": "Sénat, commission des finances",
+      "date": "2026-11",
+      "url": "https://www.senat.fr/rap/l26-156-31/l26-156-31-syn.pdf"
+    },
+    {
+      "id": "S608",
+      "titre": "Mission « Économie », PLF 2027 (compensation des coûts indirects du carbone : 814,1 M€ en 2027, p. 34)",
+      "auteur": "Sénat, commission des finances",
+      "date": "2026-11",
+      "url": "https://www.senat.fr/rap/l26-156-312/l26-156-3121.pdf"
+    },
+    {
+      "id": "S609",
+      "titre": "Mission « Culture », PLF 2027 (programme 361 : 712 M€ de crédits de paiement)",
+      "auteur": "Sénat, commission des finances",
+      "date": "2026-11",
+      "url": "https://www.senat.fr/rap/l26-156-38/l26-156-38_mono.html"
+    },
+    {
+      "id": "S610",
+      "titre": "Projet annuel de performances « Cohésion des territoires » (Anah : subvention de 1 233 M€, p. 108, et 600 M€ de quotas carbone affectés, p. 91)",
+      "auteur": "Gouvernement, annexe au PLF 2027",
+      "date": "2026-10",
+      "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1128212/file/PAP%202027%20-%20Coh%C3%A9sion%20des%20territoires.pdf"
+    },
+    {
+      "id": "S611",
+      "titre": "Projet annuel de performances « Travail, emploi et administration des ministères sociaux » (contrats aidés : 31,07 M€ de crédits de paiement, p. 63)",
+      "auteur": "Gouvernement, annexe au PLF 2027",
+      "date": "2026-10",
+      "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1128284/file/PAP%202027%20-%20Travail%20emploi%20et%20administration%20des%20minist%C3%A8res%20sociaux.pdf"
+    },
+    {
+      "id": "S612",
+      "titre": "Mission « Sport, jeunesse et vie associative », PLF 2027 (service civique : 484,7 M€ ; service national universel sans crédits)",
+      "auteur": "Sénat, commission des finances",
+      "date": "2026-11",
+      "url": "https://www.senat.fr/rap/l26-156-331/l26-156-331_mono.html"
+    },
+    {
+      "id": "S613",
+      "titre": "Mission « Travail, emploi », PLF 2027, note de présentation (France compétences : 573 M€ en 2026, rien en 2027, p. 35 ; apprentissage en enveloppe ouverte)",
+      "auteur": "Sénat, commission des finances",
+      "date": "2026-10",
+      "url": "https://www.senat.fr/fileadmin/cru-1792598966/Commissions/Finances/2026-2027/PLF_2027/NP/NP_PLF_2027_Travail_et_emploi.pdf"
+    },
+    {
+      "id": "S614",
+      "titre": "Annexe « Formation professionnelle » (dépense de 2025 par financeur, p. 9 à 11)",
+      "auteur": "Gouvernement, annexe au PLF 2027",
+      "date": "2026-10",
+      "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1129738/file/7-Jaune%202027%20-%20Formation%20professionnelle.pdf"
+    },
+    {
+      "id": "S615",
+      "titre": "Les établissements de santé en 2024, édition 2026, fiche 06 (110 089 postes administratifs dans les hôpitaux publics fin 2024)",
+      "auteur": "DREES",
+      "date": "2026-07",
+      "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-07/ES%202026%20-%20Fiche%2006%20-%20Les%20postes%20de%20personnel%20non%20m%C3%A9dical%20salari%C3%A9.pdf"
+    },
+    {
+      "id": "S616",
+      "titre": "Mission « Écologie », PLF 2027 (soutien aux énergies renouvelables électriques, contrats de vingt ans)",
+      "auteur": "Sénat, commission des finances",
+      "date": "2026-11",
+      "url": "https://www.senat.fr/rap/l26-156-311-1/l26-156-311-1_mono.html"
+    },
+    {
+      "id": "S617",
+      "titre": "Mission « Recherche et enseignement supérieur », PLF 2027 (enseignement supérieur : 19 Md€ de crédits de paiement)",
+      "auteur": "Sénat, commission des finances",
+      "date": "2026-11",
+      "url": "https://www.senat.fr/rap/l26-156-324/l26-156-324_mono.html"
     }
   ]
 }

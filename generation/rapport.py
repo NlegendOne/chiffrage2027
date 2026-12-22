@@ -276,6 +276,8 @@ def regle_appliquee(k):
             t = qui + ", valeur retenue et autre hypothèse dans le détail (méthode, § 2)"
     elif r == "hausse déjà votée":
         t = "Déjà votée : comptée de la même façon à tous les candidats (méthode, § 2, règle 21)"
+    elif r == "confrontée" and not k["compte_chiffres_fiables"]:
+        t = "Réduction comptée dans la limite du budget de la politique visée (méthode, § 3)"
     elif r == "confrontée":
         t = "Montant du candidat confronté à un repère de la même mesure (méthode, § 3)"
     elif r == "non trouvé":
@@ -305,7 +307,7 @@ def blocs_annexe_a(c, g):
     else:
         s4 += ["Aucun montant du programme n'a pu être confronté à un repère de la même mesure.", ""]
     if autres:
-        s4 += ["", "Autres lignes, non comptées dans « Chiffres fiables ? » (juridiquement fragiles ou non vérifiables) :", "",
+        s4 += ["", "Autres lignes, non comptées dans « Chiffres fiables ? » (juridiquement fragiles, non vérifiables, ou comptées dans la limite d'un budget) :", "",
                "| Mesure | Montant annoncé | Pourquoi | Verdict |", "| --- | --- | --- | --- |"]
         for l in autres:
             m = l.get("chiffre_candidat_md")
@@ -475,7 +477,7 @@ def messages_cles(jeu, G):
     # message 1
     pos = [cid for cid in ct if ct[cid]["solde_2032_md"] > 0]
     verifie(pos == ["retailleau"], "un seul programme réduit le déficit, Bruno Retailleau (" + ", ".join(pos) + ")")
-    verifie(ct["retailleau"]["lettre"] == "C" and [v["lettre"] for v in var("retailleau", "Sans la hausse de la défense")] == ["B"], "moins de la moitié du chemin, plus de la moitié sans la hausse votée")
+    verifie(ct["retailleau"]["lettre"] == "C" and not var("retailleau", "Sans la hausse de la défense"), "moins de la moitié du chemin, avec ou sans la hausse votée")
     plein = [c["id"] for c in grille if c["grille"]["transparence"]["oui"] == c["grille"]["transparence"]["sur"]]
     verifie(plein == ["retailleau"], "seul plan qui remplit les sept critères (" + ", ".join(plein) + ")")
     verifie(ct["retailleau"]["credite_au_seul_chiffre_md"] > 0 and ct["retailleau"]["solde_strict_md"] < 0, "son solde strict « tombe » sous zéro")
@@ -490,9 +492,9 @@ def messages_cles(jeu, G):
     # message 5
     g = lambda cid: G[cid]["il_dit_vrai"]
     verifie(vr["attal"]["lettre"] == "C" and 0.45 <= vr["attal"]["taux"] < 0.50, "Gabriel Attal « enjolivé », juste sous le seuil")
-    verifie(g("le-pen")["lettre"] == "B" and g("le-pen")["lettre_max"] == "D", "Marine Le Pen « plutôt fiable » au bas, « très enjolivée » à l'autre bout")
+    verifie(g("le-pen")["lettre"] == "B" and 0.23 <= g("le-pen")["taux"] < 0.25 and g("le-pen")["lettre_max"] == "D", "Marine Le Pen « plutôt fiable » au bas, « très enjolivée » à l'autre bout")
     verifie((g("melenchon")["lettre"], g("melenchon")["lettre_milieu"], g("melenchon")["lettre_max"]) == ("D", "D", "D") and 0.50 <= g("melenchon")["taux"] < 0.55, "Jean-Luc Mélenchon « très enjolivé » d'un bout à l'autre, juste au-dessus du seuil au bas")
-    verifie(all((g(c)["lettre"], g(c)["lettre_milieu"], g(c)["lettre_max"]) == ("B", "C", "C") for c in ("zemmour",)), "Éric Zemmour")
+    verifie(all((g(c)["lettre"], g(c)["lettre_milieu"], g(c)["lettre_max"]) == ("C", "C", "C") for c in ("zemmour",)), "Éric Zemmour « enjolivé » d'un bout à l'autre")
     verifie((g("retailleau")["lettre"], g("retailleau")["lettre_milieu"], g("retailleau")["lettre_max"]) == ("C", "C", "C"), "Bruno Retailleau « enjolivé » d'un bout à l'autre")
     verifie(g("lisnard")["lettre"] == "C" and 0.25 <= g("lisnard")["taux"] < 0.30, "David Lisnard juste au-dessus du seuil")
     # valeurs

@@ -15,16 +15,17 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 ## agences_operateurs : lignes sans repère alors que la mesure type en a un
 
 - `retailleau.f3-2` (non vérifiable floue) : Opérateurs hors départs
-- `le-pen.rn25-37` (non vérifiable floue) : Rationalisation des dépenses : Suppressions et réinternalisations d'agences et d'opérateurs
 
-## aides_presse : lignes sans repère alors que la mesure type en a un
+## aides_presse : 2 repères
 
-- `le-pen.rn25-28` (non vérifiable précise) : Rationalisation des dépenses : Diminution et rationalisation des aides à la presse (hors avantage postal)
+- `r.aides_presse` (Aides directes à la presse (programme 180, action « Aides à la presse »), crédits de paiement) : zemmour.l23
+- `r.aides_presse.2` (Réduction des aides directes à la presse : plafond, le budget entier) : le-pen.rn25-28
 
-## apd_baisse : lignes sans repère alors que la mesure type en a un
+## apd_baisse : 3 repères
 
-- `lisnard.l-apd` (non vérifiable précise) : Réduction de l'aide publique au développement
-- `le-pen.rn25-25` (non vérifiable précise) : Rationalisation des dépenses : Rationalisation de l'Aide publique au développement et de l'action extérieure d
+- `r.apd_action_exterieure` (Réduction de l'aide publique au développement et de l'action extérieure de l'État : plafond, les deux missions) : le-pen.rn25-25
+- `r.apd_baisse` (Suppression de l'aide publique au développement : la mission budgétaire, puis avec les crédits d'action à l'étranger des autres missions) : zemmour.l14
+- `r.apd_baisse.2` (Réduction de l'aide publique au développement : plafond, le budget entier) : retailleau.f4-cooperation, lisnard.l-apd
 
 ## assistants_medicaux : 2 repères
 
@@ -168,7 +169,6 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 ## postes_publics : lignes sans repère alors que la mesure type en a un
 
 - `le-pen.rn24-03` (non vérifiable floue) : Collectivités territoriales : Ajustement des effectifs à la suite de la rationalisation des compétences des co
-- `le-pen.rn25-49` (non vérifiable précise) : Sécurité sociale : Diminuer le de 10 % les postes administratifs dans les hôpitaux publics
 - `melenchon.d-hopital` (enveloppe ou coût du candidat) : Hôpital (au moins 10 000 soignants)
 - `dupont-aignan.nda-d51` (coût du candidat) : 30 000 postes d'aides-soignants et d'assistants (dépendance)
 

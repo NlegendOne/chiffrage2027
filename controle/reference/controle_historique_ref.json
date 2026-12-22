@@ -6,6 +6,18 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 22/12/2026, soir | **Coupes budgétaires, agences, impôt déjà supprimé : mêmes ",
+"nombres": [
+"+31,10",
+"+8,95",
+"50",
+"-34,70",
+"-38,72",
+"3"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 22/12/2026, soir | **Programme de Gabriel Attal relu en entier.** Sept lignes ",
 "nombres": [
 "-85,67",
@@ -606,6 +618,23 @@
 {
 "section": "### Résultats qui ont changé",
 "debut": "| Date | Candidat | Axe | Avant | Après | Correction |",
+"nombres": []
+},
+{
+"section": "### Résultats qui ont changé",
+"debut": "| 22 décembre 2026 | Bruno Retailleau | « Et le déficit ? » | Réduit le déficit ",
+"nombres": [
+"31,1",
+"43",
+"3",
+"9,0",
+"12",
+"3"
+]
+},
+{
+"section": "### Résultats qui ont changé",
+"debut": "| 22 décembre 2026 | Éric Zemmour | « Chiffres fiables ? » | Plutôt fiables | En",
 "nombres": []
 },
 {
@@ -1638,6 +1667,41 @@
 "section": "### Méthode, choix de calcul et présentation",
 "debut": "**Chaque montant annoncé porte sa source et sa page (22 décembre 2026).** Dans l",
 "nombres": []
+},
+{
+"section": "### Méthode, choix de calcul et présentation",
+"debut": "*En bref : Coupes budgétaires, agences sans liste, impôt déjà supprimé : mêmes r",
+"nombres": [
+"+8,95",
+"+31,10"
+]
+},
+{
+"section": "### Méthode, choix de calcul et présentation",
+"debut": "**Coupes budgétaires : mêmes règles pour tous (22 décembre 2026).** Des coupes v",
+"nombres": [
+"3",
+"24,1",
+"8,4",
+"3,5",
+"+31,10",
+"+8,95",
+"30",
+"3,17",
+"3,55",
+"-62,38",
+"-62,00",
+"-92,01",
+"-95,01",
+"40",
+"-251,31",
+"-251,79",
+"10,1",
+"0,66",
+"0,8",
+"-97,38",
+"-97,52"
+]
 },
 {
 "section": "### Méthode, choix de calcul et présentation",
@@ -2689,6 +2753,28 @@
 "0,440",
 "-34,36",
 "-34,70"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Philippe : ses 50 Md€ d'impôts de production en moins sont comptés en",
+"nombres": [
+"50",
+"-34,70",
+"-38,72"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Édouard Philippe et David Lisnard : deux erreurs de lecture (22 décembre 2026)",
+"nombres": [
+"50",
+"50",
+"-34,70",
+"-38,72",
+"5",
+"3",
+"2"
 ]
 },
 {
