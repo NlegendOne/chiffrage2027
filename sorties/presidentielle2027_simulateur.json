@@ -4429,25 +4429,25 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -34.7,
-          "solde_2032_points": -1.15,
-          "solde_avec_fragiles_md": -34.7,
-          "solde_avec_fragiles_points": -1.15,
+          "solde_2032_md": -38.72,
+          "solde_2032_points": -1.28,
+          "solde_avec_fragiles_md": -38.72,
+          "solde_avec_fragiles_points": -1.28,
           "part_du_chemin": null,
           "mesures_fragiles": [],
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "totaux non détaillés crédités",
-              "solde_md": 93.51,
+              "solde_md": 89.49,
               "lettre": "A",
-              "solde_avec_fragiles_md": 93.51,
+              "solde_avec_fragiles_md": 89.49,
               "lettre_avec_fragiles": "A"
             },
             {
               "variante": "floues et totaux non détaillés crédités",
-              "solde_md": 93.51,
+              "solde_md": 89.49,
               "lettre": "A",
-              "solde_avec_fragiles_md": 93.51,
+              "solde_avec_fragiles_md": 89.49,
               "lettre_avec_fragiles": "A"
             }
           ],
@@ -4456,7 +4456,7 @@
             "solde_points": 4.9,
             "annonces_chiffrees": 5,
             "mention": null,
-            "ecart_md": 182.7,
+            "ecart_md": 186.72,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -4464,7 +4464,7 @@
               },
               {
                 "poste": "chiffres corrigés par un repère",
-                "montant_md": 12.28
+                "montant_md": 16.3
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
@@ -4489,7 +4489,7 @@
               "pourquoi": "son seul coût chiffré vient en moins : fonds d'adaptation (2) ; ses 50 Md€ de baisse des impôts de production et ses 50 Md€ de baisse des aides aux entreprises s'annulent"
             }
           },
-          "solde_strict_md": -34.7,
+          "solde_strict_md": -38.72,
           "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
@@ -6639,10 +6639,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -251.31,
-          "solde_2032_points": -8.32,
-          "solde_avec_fragiles_md": -248.52,
-          "solde_avec_fragiles_points": -8.23,
+          "solde_2032_md": -248.79,
+          "solde_2032_points": -8.24,
+          "solde_avec_fragiles_md": -246.0,
+          "solde_avec_fragiles_points": -8.15,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -6660,7 +6660,7 @@
             "solde_points": 0.13,
             "annonces_chiffrees": 15,
             "mention": null,
-            "ecart_md": 255.11,
+            "ecart_md": 252.59,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -6672,7 +6672,7 @@
               },
               {
                 "poste": "chiffres corrigés par un repère",
-                "montant_md": 15.93
+                "montant_md": 12.41
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
@@ -6680,7 +6680,7 @@
               },
               {
                 "poste": "autres lectures de l'auteur",
-                "montant_md": 40.0
+                "montant_md": 41.0
               },
               {
                 "poste": "hausse déjà votée, commune à tous",
@@ -6691,8 +6691,8 @@
             "annonce_globale": null,
             "bilan_candidat": null
           },
-          "solde_strict_md": -255.31,
-          "credite_au_seul_chiffre_md": 4.0
+          "solde_strict_md": -251.79,
+          "credite_au_seul_chiffre_md": 3.0
         },
         "il_dit_vrai": {
           "lettre": "C",
@@ -6912,7 +6912,7 @@
           "repere": null,
           "origine_comparaison": null,
           "annee_comparaison": null,
-          "traitement_solde_2032": "Le candidat annonce 3 à 5 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Coupe chiffrée sur une politique nommée : elle est comptée, comme celle de Marine Le Pen. Les crédits de la mission (3,17 Md€) en sont une borne haute, pas un repère de la mesure : comptée au seul chiffre du candidat, la ligne n'entre pas dans le solde strict, publié à côté. Nous comptons 4 Md€, le milieu de sa fourchette. Pas d'autre hypothèse. Historique : ligne entrée le 14/12/2026 ; jusque-là, cette économie était comprise dans le total non détaillé.",
+          "traitement_solde_2032": "Le candidat annonce 3 à 5 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Coupe chiffrée sur une politique nommée : elle est comptée, comme celle de Marine Le Pen. Les crédits de la mission (3,17 Md€) en sont une borne haute, pas un repère de la mesure : comptée au seul chiffre du candidat, la ligne n'entre pas dans le solde strict, publié à côté. Nous comptons 3 Md€, le bas de sa fourchette (méthode, § 2). Pas d'autre hypothèse. Historique : 4 Md€, le milieu, comptés par erreur jusqu'au 22/12/2026 ; ligne entrée le 14/12/2026 ; jusque-là, cette économie était comprise dans le total non détaillé.",
           "fragile": false,
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": null,
@@ -6928,7 +6928,7 @@
           "repere": "Privatisation hors France Médias Monde : 2 Md€ (Institut Montaigne, programme du RN, 2024) ; concours publics à l'audiovisuel public : 3,82 Md€ au PLF 2027. Le montant confronté (2,5 Md€) est dans cette fourchette.",
           "origine_comparaison": "chiffrage d'un tiers (Institut Montaigne) ; donnée officielle (PLF 2027)",
           "annee_comparaison": "2024 et 2026",
-          "traitement_solde_2032": "Le candidat annonce 2 à 3 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Montant confronté : 2,5 Md€, le milieu de sa fourchette. Repère, le même que pour Éric Zemmour : 2 Md€ pour la privatisation hors France Médias Monde (Institut Montaigne, 2024) à 3,82 Md€ de concours publics à l'audiovisuel public (PLF 2027). Son montant est dans cette fourchette : l'écart est nul. Nous comptons 2,5 Md€. Autre hypothèse : 2 Md€ (écart de 0,5 Md€). Historique : ligne entrée le 14/12/2026 ; jusque-là, cette économie était comprise dans le total non détaillé.",
+          "traitement_solde_2032": "Le candidat annonce 2 à 3 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Montant confronté : 2,5 Md€, le milieu de sa fourchette. Repère, le même que pour Éric Zemmour : 2 Md€ pour la privatisation hors France Médias Monde (Institut Montaigne, 2024) à 3,82 Md€ de concours publics à l'audiovisuel public (PLF 2027). Son montant est dans cette fourchette : l'écart est nul. Nous comptons 2 Md€, le bas de sa fourchette (méthode, § 2). Pas d'autre montant compté dans l'autre hypothèse, où l'écart est de 0,5 Md€. Historique : 2,5 Md€, le milieu, comptés par erreur jusqu'au 22/12/2026 ; ligne entrée le 14/12/2026 ; jusque-là, cette économie était comprise dans le total non détaillé.",
           "fragile": false,
           "compte_pour_il_dit_vrai": true,
           "ecart_min_md": 0.0,
