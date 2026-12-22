@@ -10,7 +10,7 @@ Sur cette page : [Les 10 choses à retenir](#les-10-choses-à-retenir) · [La gr
 2. Chaque année, l'État, la Sécu et les collectivités dépensent plus qu'ils ne gagnent : l'écart atteint 5,4 % de la richesse produite en 2026.
 3. La dette publique équivaut à 119 % de cette richesse. Ses intérêts coûteraient 91 milliards d'euros en 2027.
 4. La France a promis à l'Europe de repasser sous 3 % de déficit en 2029. Aucun candidat ne vise cette date.
-5. Sur leurs propres chiffres, six programmes ramèneraient le déficit sous 3 % en 2032. Nous avons vérifié les programmes mesure par mesure, avec les mêmes règles pour tous : après vérification, aucun ne le ramène.
+5. Sur leurs propres chiffres, cinq programmes ramèneraient le déficit sous 3 % en 2032. Nous avons vérifié les programmes mesure par mesure, avec les mêmes règles pour tous : après vérification, aucun ne le ramène.
 6. Aucun programme ne réduit nettement le déficit. Bruno Retailleau le réduit de moins de la moitié du chemin ; onze programmes le creusent.
 7. La raison principale de l'écart : beaucoup de candidats annoncent des dizaines de milliards d'économies sans dire lesquelles. Nous ne comptons que ce qui est écrit. Un candidat qui publie le détail de ses économies verra son résultat évoluer.
 8. Les chiffres annoncés sont souvent enjolivés : sur ce que nous avons pu vérifier, de 9,9 % (Fabien Roussel) à 66,9 % (Nicolas Dupont-Aignan), avec les estimations les plus favorables aux candidats. Quatre programmes donnent trop peu de chiffres pour être vérifiés.
@@ -32,7 +32,7 @@ Sur cette page : [Les 10 choses à retenir](#les-10-choses-à-retenir) · [La gr
 | Édouard Philippe | +148,0 Md€ | Creuse le déficit de 34,4 Md€ | trop peu de chiffres vérifiables | Selon le calcul de l'auteur, le programme creuse le déficit de 34,4 Md€ ; trop peu de montants confrontés à un repère pour juger de leur fiabilité. |
 | Natacha Polony | +32,5 Md€ | Creuse le déficit de 28,5 Md€ | trop peu de chiffres vérifiables | Selon le calcul de l'auteur, le programme creuse le déficit de 28,5 Md€ ; trop peu de montants confrontés à un repère pour juger de leur fiabilité. |
 | Bruno Retailleau | +141,5 Md€ | Réduit le déficit de 31,1 Md€, soit 43 % du chemin vers 3 % | enjolivés | Après vérification, le programme réduit le déficit de 31,1 Md€, soit 43 % du chemin vers 3 % ; les montants vérifiés sont enjolivés de 33,5 %. |
-| Fabien Roussel | +72,6 Md€ | Creuse le déficit de 219,0 Md€ | fiables | Après vérification, le programme creuse le déficit de 219,0 Md€ ; les montants vérifiés sont enjolivés de 9,9 %. |
+| Fabien Roussel | +12,6 Md€ | Creuse le déficit de 219,0 Md€ | fiables | Après vérification, le programme creuse le déficit de 219,0 Md€ ; les montants vérifiés sont enjolivés de 9,9 %. |
 | Dominique de Villepin | +9,3 Md€ | Creuse le déficit de 21,3 Md€ | trop peu de chiffres vérifiables | Selon le calcul de l'auteur, le programme creuse le déficit de 21,3 Md€ ; trop peu de montants confrontés à un repère pour juger de leur fiabilité. |
 | Éric Zemmour | +140,0 Md€ | Creuse le déficit de 62,4 Md€ | plutôt fiables | Après vérification, le programme creuse le déficit de 62,4 Md€ ; les montants vérifiés sont enjolivés de 23,9 %. |
 

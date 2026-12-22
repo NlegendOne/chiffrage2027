@@ -304,7 +304,7 @@ export function lireGrille(D: any, AXE: any) {
     const g = c.grille
     if (g.liste_a_part) return [[SANS]]
     const ct = g.ca_tient
-    if (!ct.variantes_qui_changent_la_lettre.length) return [['Aucun choix de calcul ne fait franchir un seuil']]
+    if (!ct.variantes_qui_changent_la_lettre.length) return [['Aucun choix de calcul ne change le résultat « Et le déficit ? »']]
     return ct.variantes_qui_changent_la_lettre.map((v: any, i: number) => {
       const s: Segment[] = [{ txt: v.variante }, ' : ', ax(c, 'choix.' + i + '.libelle_en_phrase')]
       if (ct.mesures_fragiles.length) s.push(' (avec les mesures fragiles : ', ax(c, 'choix.' + i + '.avec_fragiles.libelle_en_phrase'), ')')

@@ -6,6 +6,13 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 22/12/2026, après-midi | **Montant daté après 2032.** Règle 1 précisée (annexe",
+"nombres": [
+"60"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 22/12/2026, après-midi | **Hausse de la défense déjà votée, comptée à tous.** ",
 "nombres": [
 "8,46",
@@ -1567,6 +1574,25 @@
 },
 {
 "section": "### Méthode, choix de calcul et présentation",
+"debut": "*En bref : Roussel : 60 Md€ de recettes que son document attend après 2032 sorte",
+"nombres": [
+"60",
+"+12,6",
+"+72,6"
+]
+},
+{
+"section": "### Méthode, choix de calcul et présentation",
+"debut": "**Un montant que le candidat date après 2032 n'entre plus dans son total annoncé",
+"nombres": [
+"60",
+"+72,6",
+"+12,6",
+"3"
+]
+},
+{
+"section": "### Méthode, choix de calcul et présentation",
 "debut": "*En bref : Le pourcentage de « Chiffres fiables ? » est tronqué à une décimale a",
 "nombres": []
 },
@@ -2546,6 +2572,18 @@
 "section": "### Méthode, choix de calcul et présentation",
 "debut": "**Ce qui change dans la méthode.** Un « solde strict » est publié à côté du sold",
 "nombres": []
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Mélenchon : une phrase de sa fiche sur les autres lectures de « Chiff",
+"nombres": []
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Jean-Luc Mélenchon : phrase périmée sur « Chiffres fiables ? » (22 décembre 20",
+"nombres": [
+"47,6"
+]
 },
 {
 "section": "### Erreurs corrigées et données mises à jour",

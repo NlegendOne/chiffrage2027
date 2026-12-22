@@ -4236,7 +4236,7 @@
     },
     "FR-FRAUDE": {
      "retenu": 0.0,
-     "favorable": 60.0,
+     "favorable": 0.0,
      "defavorable": 0.0,
      "ecart_min": null,
      "ecart_max": null
@@ -4438,11 +4438,11 @@
     "lettre_max": "B"
    },
    "solde_annonce": {
-    "solde_md": 72.6,
+    "solde_md": 12.6,
     "annonces_chiffrees": 14,
-    "ecart_md": 291.58,
+    "ecart_md": 231.58,
     "postes": {
-     "économies et recettes non détaillées ou non créditées": 97.6,
+     "économies et recettes non détaillées ou non créditées": 37.6,
      "mesures juridiquement fragiles": 0.0,
      "chiffres corrigés par un repère": 9.31,
      "mesures que le candidat ne chiffre pas": 181.18,
@@ -4454,9 +4454,9 @@
    "variantes": [
     {
      "variante": "floues créditées au montant du candidat",
-     "solde": -121.38,
+     "solde": -181.38,
      "lettre": "D",
-     "solde_avec_fragiles": -121.38,
+     "solde_avec_fragiles": -181.38,
      "lettre_avec_fragiles": "D"
     },
     {
@@ -4475,9 +4475,9 @@
     },
     {
      "variante": "floues et totaux non détaillés crédités",
-     "solde": -121.38,
+     "solde": -181.38,
      "lettre": "D",
-     "solde_avec_fragiles": -121.38,
+     "solde_avec_fragiles": -181.38,
      "lettre_avec_fragiles": "D"
     },
     {

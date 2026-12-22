@@ -154,6 +154,25 @@ _md(jeu.get("situation_depart") or {})
 MONTANT = re.compile(r"((?:%s)(?: (?:à|et|ou) (?:%s))*) (?:Md€|milliards)" % (NUM, NUM))
 ecarts, lus, vus_admis = [], 0, set()
 ecarts_pe, lus_pe, vus_pe = [], 0, set()
+
+
+def lectures_melenchon(g):
+    """Quatre autres lectures de « Chiffres fiables ? » écrites dans la fiche de Jean-Luc Mélenchon (registre, A-2026-12-06-30, A-2026-12-06-31
+    et A-2026-12-22-17) : recalculées sur la grille du jour, une seule ligne changeant à chaque fois. Rend {pourcentage tronqué : très enjolivés ?}."""
+    v = g["il_dit_vrai"]
+    li, e, m = {x["id"]: x for x in v["lignes"]}, v["ecarts_min"], v["montant_confronte"]
+    renov, chauf, loc = li["M-renov"], li["M-chauffage"], li["M-location"]
+    prive = 5.3                                             # isolation des logements privés, part de l'État (plan BTP, p. 16)
+    repere = renov["montant"] + renov["ecart_min"]          # 700 000 rénovations moins celles de 2025, à l'aide moyenne de l'Anah
+    repere_prive = repere * (550000 - 120306) / (700000 - 120306)
+    q = {"550 000 logements privés": (e - renov["ecart_min"] + repere_prive - prive) / (m - renov["montant"] + prive),
+         "chaudières non confrontées": (e - chauf["ecart_min"]) / (m - chauf["montant"]),
+         "location, valeur unique": (e - loc["ecart_min"] + 0.35 * 1.4 / 1.02 - loc["montant"]) / m,
+         "isolation seule": (e - renov["ecart_min"] + repere - prive) / (m - renov["montant"] + prive)}
+    return {n: (f"{int(x * 1000) / 10:.1f}".replace(".", ","), x >= 0.5) for n, x in q.items()}
+
+
+ecarts_lect = []
 for c in jeu["candidats"]:
     nom, cid = c["nom"], c["id"]
     secs = [section(k) for k, l in titres_fiches if l.startswith("### " + nom) or l.startswith("#### " + nom) or l.startswith("### Annexe A · " + nom)]
@@ -192,6 +211,14 @@ for c in jeu["candidats"]:
     for g in (gr.get(cid), g612.get(cid) if not gr.get(cid, {}).get("composantes") else None):
         if g:
             centieme(g, ref_p)
+    if cid == "melenchon":
+        lect = lectures_melenchon(gr[cid])
+        ref_p |= {x for x, _ in lect.values()}
+        corps = " ".join(l for _, l in phrases)
+        bloc = re.search(r"Un choix ramènerait ses chiffres de « très enjolivés » à « enjolivés » : (.*?)\. Les autres lectures les laissent « très enjolivés » : (.*)", corps)
+        for n, (x, tres) in lect.items():
+            if gr[cid]["il_dit_vrai"]["taux"] < 0.5 or not bloc or f"({x} %)" not in bloc.group(2 if tres else 1):
+                ecarts_lect.append((n, x, "très enjolivés" if tres else "enjolivés"))
     # Axe « Et le déficit ? » (08/12/2026) : la part du chemin vers 3 % d'un solde publié de la grille (solde retenu, solde avec les mesures
     # fragiles, solde de chaque choix de calcul) est recalculée ici, avec la règle d'arrondi du registre (sans décimale, 99 au plus).
     _ref = json.load(open(gr_p, encoding="utf-8"))["meta"]["reference_md"]
@@ -304,6 +331,9 @@ for nom, k, x, ctx in ecarts:
 print(f"contrôle des pourcentages et des euros des phrases rédigées : {lus_pe} lus, {len(ecarts_pe)} introuvable(s), {len(vus_pe)} admis avec motif")
 for nom, k, x, u, ctx in ecarts_pe:
     print(f"  INTROUVABLE {nom}, ligne {k} : {x} {u} | … {ctx} …")
+print(f"contrôle des autres lectures de « Chiffres fiables ? » (Jean-Luc Mélenchon) : 4 recalculées, {len(ecarts_lect)} en écart avec la phrase")
+for n, x, mot in ecarts_lect:
+    print(f"  LECTURE {n} : {x} %, « {mot} », absente ou mal rangée dans la fiche")
 print(f"contrôle des montants écrits après le nom d'une ligne : {lus_l} lus, {len(ecarts_l)} incohérent(s)")
 for nom, k, x, lid, ctx in ecarts_l:
     print(f"  INCOHÉRENT {nom}, ligne {k} : {x} Md€ n'est pas une valeur de la ligne {lid} | … {ctx} …")
@@ -321,4 +351,4 @@ for k in INC:
 print(f"contrôle de la section des incohérences : {lus_i} nombres lus, {len(ecarts_i)} absent(s) de la table incoherences")
 for k, x in ecarts_i:
     print(f"  ABSENT ligne {k} : {x}")
-sys.exit(1 if ecarts or inutiles or ecarts_d or ecarts_pe or ecarts_l or ecarts_i else 0)
+sys.exit(1 if ecarts or inutiles or ecarts_d or ecarts_pe or ecarts_l or ecarts_i or ecarts_lect else 0)

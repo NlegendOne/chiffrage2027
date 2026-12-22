@@ -9806,15 +9806,15 @@
           "mesures_fragiles": [],
           "variantes_qui_changent_la_lettre": [],
           "annonce": {
-            "solde_md": 72.6,
-            "solde_points": 2.4,
+            "solde_md": 12.6,
+            "solde_points": 0.42,
             "annonces_chiffrees": 14,
             "mention": null,
-            "ecart_md": 291.58,
+            "ecart_md": 231.58,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
-                "montant_md": 97.6
+                "montant_md": 37.6
               },
               {
                 "poste": "chiffres corrigés par un repère",
@@ -9835,8 +9835,8 @@
               "montant_md": 71.0,
               "texte": "« un excédent d'environ 71 Md€ à allouer aux autres grandes priorités sociales et économiques du pays » : 144 Md€ de recettes moins 73 Md€ de dépenses courantes, pour le seul « circuit 3 » du Plan Climat (pas un solde du programme)",
               "source": "S560",
-              "ecart_md": 1.6,
-              "pourquoi": "le bilan ne porte que sur le « circuit 3 » ; ses autres montants s'y ajoutent : profits des entreprises nationalisées (+17,6), aides à la construction (-15), police (-1) ; les 90 000 enseignants et les 3,5 Md€ pris à la défense s'annulent ; la recette de la fraude n'arrive selon lui qu'« au bout d'une dizaine d'années »"
+              "ecart_md": -58.4,
+              "pourquoi": "le bilan ne porte que sur le « circuit 3 » ; ses autres montants s'y ajoutent : profits des entreprises nationalisées (+17,6), aides à la construction (-15), police (-1) ; les 90 000 enseignants et les 3,5 Md€ pris à la défense s'annulent ; il compte les 60 Md€ de la fraude « à plein régime », alors qu'il ne les attend qu'« au bout d'une dizaine d'années » : ils n'entrent pas dans notre total de 2032"
             }
           },
           "solde_strict_md": -218.98,
@@ -10030,7 +10030,7 @@
           "repere": "Aucun repère : la mesure n'a pas d'instrument.",
           "origine_comparaison": "aucun chiffre de comparaison",
           "annee_comparaison": null,
-          "traitement_solde_2032": "Le Plan Climat compte 60 Md€ de recettes par la « lutte contre la fraude (à terme) », en précisant que « la fraude n'est recouvrée qu'au bout d'une dizaine d'années » (graphique p. 21). Rien n'est compté : aucun moyen de contrôle n'est décrit, la mesure ne peut donc pas être chiffrée, et le document lui-même place la recette au-delà de 2032. Autre hypothèse, la plus favorable au candidat : les 60 Md€ annoncés.",
+          "traitement_solde_2032": "Le Plan Climat compte 60 Md€ de recettes par la « lutte contre la fraude (à terme) », en précisant que « la fraude n'est recouvrée qu'au bout d'une dizaine d'années » (graphique p. 21). Le document attend cette recette après 2032 : elle n'entre pas dans le total annoncé de 2032. Rien n'est compté non plus au solde vérifié : aucun moyen de contrôle n'est décrit, la mesure ne peut donc pas être chiffrée. Pas d'autre hypothèse pour 2032. Historique : les 60 Md€ étaient lus comme en vigueur en 2032, dans le total annoncé, jusqu'au 21/12/2026.",
           "fragile": false,
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": null,
