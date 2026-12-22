@@ -233,9 +233,11 @@ function energie(inp, p) {
   const prix_ht = p.prix_carb[inp.carburant || "gazole"] / 1.2;
   const litres = +(inp.litres || 0), facture = +(inp.facture || 0);
   return {tva_carb: 0.145 * litres * prix_ht, tva_elec: 0.145 * facture / 1.2, accises: litres * acc / 3 * 1.2, carb40: litres * 0.40,
-          tva_accise: 0.20 * acc * litres, carb13: litres * 0.13,
+          tva_accise: 0.20 * acc * litres,   // Dupont-Aignan (H2) : TVA sur l'accise, calcul de l'auteur
           // Roussel (registre A-2026-12-21-09 et 10) : 30 % de la facture d'électricité et de gaz, chiffre du candidat ; carburant plafonné à 1,60 € le litre
-          elec30: 0.30 * facture, carb160: litres * Math.max(0.0, p.prix_carb[inp.carburant || "gazole"] - 1.60)};   // Dupont-Aignan (H2) : TVA sur l'accise, calcul de l'auteur et chiffre du candidat
+          elec30: 0.30 * facture, carb160: litres * Math.max(0.0, p.prix_carb[inp.carburant || "gazole"] - 1.60),
+          // registre A-2026-12-22-02 et 05 : carburant à 1,70 € le litre (Mélenchon) ; gaz 20 % moins cher, électricité divisée par deux (Dupont-Aignan)
+          carb170: litres * Math.max(0.0, p.prix_carb[inp.carburant || "gazole"] - 1.70), fact20: 0.20 * facture, fact50: 0.50 * facture};
 }
 function prefill(carburant, p) {
   p = p || P;
@@ -261,7 +263,8 @@ function mesures_scenarios(f, e, p) {
     smic: [g => _smic(g, 1700.0, h_net(1700.0))],
     af10: [g => variante(g, {af_coef: (g.af_coef === undefined ? 1.0 : g.af_coef) * 1.1})],
     cantine: [["direct", cant]],
-    pensions10: ret ? [g => variante(g, {pens_coef: 1.1}), ID] : [ID]
+    pensions10: ret ? [g => variante(g, {pens_coef: 1.1}), ID] : [ID],
+    carburant: [["direct", e.carb170]]
   };
   M["ruffin"] = {smic: [g => _smic(g, 1600.0, h_net(1600.0))]};
   M["glucksmann"] = {smic: [g => SAL.indexOf(g.situation) >= 0 ? variante(g, {glucks: true, smic_h: h_brut(GL_SMIC_BRUT)}) : variante(g, {smic_h: h_brut(GL_SMIC_BRUT)})]};   // R30 : SMIC brut et CSG
@@ -293,7 +296,7 @@ function mesures_scenarios(f, e, p) {
   // Dupont-Aignan (registre du 10/12/2026, H1 à H3)
   const nda_smic = g => SAL.indexOf(g.situation) < 0 ? g : variante(g, {dnet: [g.dnet[0] + (g.r1 > 0 ? Math.max(0.0, 1600.0 - g.r1) : 0.0),
                                                                           g.dnet[1] + (g.r2 > 0 ? Math.max(0.0, 1600.0 - g.r2) : 0.0)]});
-  M["dupont-aignan"] = {smic: [nda_smic], tva_accise: [["direct", e.tva_accise], ["direct", e.carb13]],
+  M["dupont-aignan"] = {smic: [nda_smic], carburants: [["direct", e.tva_accise], ["direct", e.carb40]], energie: [["direct", e.fact20], ["direct", e.fact50]],
                         qf_af: enf > 0 ? [g => variante(g, {qf_plaf: 2336.0, af_univ: true}), g => variante(g, {qf_plaf: 3000.0, af_univ: true})] : [ID]};
   // Polony (registre A-2026-12-17-21 ; S508, p. 4) : + 250 € nets par mois à brut inchangé si le brut mensuel est d'au plus 4 500 €
   const polony_sal = g => {

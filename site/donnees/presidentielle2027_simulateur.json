@@ -184,7 +184,7 @@
       "S326",
       "S327"
     ],
-    "date_mise_a_jour": "2026-12-21",
+    "date_mise_a_jour": "2026-12-22",
     "sources_lot_correctif_r32": [
       "S345",
       "S346",
@@ -2873,48 +2873,48 @@
       "impact_cas_types": [
         {
           "cas_type": "C1",
-          "min": 1134,
-          "max": 1134,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC à 1 700 € net : +2 377 € de salaire net, -954 € de prime d'activité, -289 € d'impôt sur le revenu (le foyer devient imposable) = +1 134 € par an. APL +10 % sans effet (pas d'APL supposée). Les seuils de la bonification de la prime d'activité, fixés par le droit en multiples du SMIC horaire, suivent le SMIC du candidat (article D. 843-2 du code de la sécurité sociale).",
+          "min": 1495,
+          "max": 1495,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC à 1 700 € net : +2 377 € de salaire net, -954 € de prime d'activité, -289 € d'impôt sur le revenu (le foyer devient imposable) = +1 134 € par an. APL +10 % sans effet (pas d'APL supposée). Les seuils de la bonification de la prime d'activité, fixés par le droit en multiples du SMIC horaire, suivent le SMIC du candidat (article D. 843-2 du code de la sécurité sociale). Carburant bloqué à 1,70 € le litre (S83) : 1 004 litres par an (SDES 2024, S157) x l'écart entre le prix moyen du gazole en 2026 (2,06 €, S366) et 1,70 € = 361 € par an, blocage supposé appliqué toute l'année ; le calcul ne dit pas qui en supporte le coût. Total : +1 495 € par an.",
           "source": "S150",
           "niveau_confiance": "paramètres publiés",
           "niveau_confiance_detail": "Paramètre publié par le candidat appliqué aux barèmes 2026."
         },
         {
           "cas_type": "C2",
-          "min": 1277,
-          "max": 1277,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Allocations familiales +10 % : +183 € ; cantines gratuites : 2 enfants x 144 jours x 3,80 € (tarif moyen AMF 2024, S159) = +1 094 €. Fin du quotient conjugal (sans effet à revenus égaux) et crédit d'impôt par enfant à la place des demi-parts (montant non publié) : non chiffrés.",
+          "min": 1639,
+          "max": 1639,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Allocations familiales +10 % : +183 € ; cantines gratuites : 2 enfants x 144 jours x 3,80 € (tarif moyen AMF 2024, S159) = +1 094 €. Fin du quotient conjugal (sans effet à revenus égaux) et crédit d'impôt par enfant à la place des demi-parts (montant non publié) : non chiffrés. Carburant bloqué à 1,70 € le litre (S83) : 1 004 litres par an (SDES 2024, S157) x l'écart entre le prix moyen du gazole en 2026 (2,06 €, S366) et 1,70 € = 361 € par an, blocage supposé appliqué toute l'année ; le calcul ne dit pas qui en supporte le coût. Total : +1 639 € par an.",
           "source": "S83",
           "niveau_confiance": "paramètres publiés",
           "niveau_confiance_detail": "Paramètre publié par le candidat appliqué aux barèmes 2026."
         },
         {
           "cas_type": "C3",
-          "min": null,
-          "max": null,
-          "hypotheses": "Aucun effet chiffrable à partir des paramètres publiés au 14/11/2026.",
-          "source": null,
-          "niveau_confiance": null,
-          "niveau_confiance_detail": null
+          "min": 361,
+          "max": 361,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine. Carburant bloqué à 1,70 € le litre (S83) : 1 004 litres par an (SDES 2024, S157) x l'écart entre le prix moyen du gazole en 2026 (2,06 €, S366) et 1,70 € = 361 € par an, blocage supposé appliqué toute l'année ; le calcul ne dit pas qui en supporte le coût.",
+          "source": "S83",
+          "niveau_confiance": "paramètres publiés",
+          "niveau_confiance_detail": "Paramètre publié par le candidat appliqué à la consommation d'un ménage moyen."
         },
         {
           "cas_type": "C4",
-          "min": 1024,
-          "max": 1837,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Lecture littérale du document (« toutes les pensions, allocations familiales et APL » +10 % pour 8 Md€, S83), alors que 10 % des seules pensions de vieillesse et de survie (395 Md€, S166) coûteraient environ 40 Md€ : +1 920 € brut, soit +1 837 € à 65 ans ou plus (la CSG reste au taux réduit grâce à l'abattement des 65 ans et plus) et +1 024 € avant 65 ans (passage au taux médian de CSG de 7,4 % et 159 € d'impôt).",
+          "min": 1385,
+          "max": 2199,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Lecture littérale du document (« toutes les pensions, allocations familiales et APL » +10 % pour 8 Md€, S83), alors que 10 % des seules pensions de vieillesse et de survie (395 Md€, S166) coûteraient environ 40 Md€ : +1 920 € brut, soit +1 837 € à 65 ans ou plus (la CSG reste au taux réduit grâce à l'abattement des 65 ans et plus) et +1 024 € avant 65 ans (passage au taux médian de CSG de 7,4 % et 159 € d'impôt). Carburant bloqué à 1,70 € le litre (S83) : 1 004 litres par an (SDES 2024, S157) x l'écart entre le prix moyen du gazole en 2026 (2,06 €, S366) et 1,70 € = 361 € par an, blocage supposé appliqué toute l'année ; le calcul ne dit pas qui en supporte le coût. Total : +1 385 € avant 65 ans, +2 199 € à 65 ans ou plus.",
           "source": "S152",
           "niveau_confiance": "hypothèse de lecture",
           "niveau_confiance_detail": "Hausse de 10 % des pensions en lecture littérale du document, dont le chiffrage (8 Md€) ne couvre pas toutes les pensions."
         },
         {
           "cas_type": "C5",
-          "min": null,
-          "max": null,
-          "hypotheses": "Aucun effet chiffrable à partir des paramètres publiés au 14/11/2026.",
-          "source": null,
-          "niveau_confiance": null,
-          "niveau_confiance_detail": null
+          "min": 361,
+          "max": 361,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine. Carburant bloqué à 1,70 € le litre (S83) : 1 004 litres par an (SDES 2024, S157) x l'écart entre le prix moyen du gazole en 2026 (2,06 €, S366) et 1,70 € = 361 € par an, blocage supposé appliqué toute l'année ; le calcul ne dit pas qui en supporte le coût.",
+          "source": "S83",
+          "niveau_confiance": "paramètres publiés",
+          "niveau_confiance_detail": "Paramètre publié par le candidat appliqué à la consommation d'un ménage moyen."
         },
         {
           "cas_type": "C6",
@@ -3030,6 +3030,19 @@
           "statut": "publié",
           "source": "S40",
           "note": null
+        },
+        {
+          "mesure": "Prix des carburants",
+          "parametre": "prix_plafond_carburant",
+          "valeur_proposee": 1.7,
+          "valeur_actuelle": null,
+          "unite": "€ par litre",
+          "assiette": "carburants",
+          "seuil": null,
+          "date_effet": null,
+          "statut": "publié",
+          "source": "S83",
+          "note": "« ramener le prix à la pompe à 1,70 euro par litre » ; durée du blocage non précisée"
         }
       ],
       "mesures_menages_non_chiffrables": [
@@ -3037,7 +3050,9 @@
         "ISF renforcé (barème non publié)",
         "Impôt sur le revenu à 14 tranches (barème non publié)",
         "Abrogation des réformes de l'assurance chômage",
-        "Taxe d'habitation rétablie, progressive selon les revenus et la valeur du logement, 80 % des ménages exonérés (barème non publié)"
+        "Taxe d'habitation rétablie, progressive selon les revenus et la valeur du logement, 80 % des ménages exonérés (barème non publié)",
+        "Blocage des prix des produits de première nécessité et des loyers (niveaux non publiés)",
+        "Premières quantités d'énergie gratuites (quantités non publiées)"
       ],
       "grille": {
         "liste_a_part": false,
@@ -8394,7 +8409,9 @@
         }
       ],
       "mesures_menages_non_chiffrables": [
-        "Prime de 1 000 € pour les bas salaires (nature et périodicité non précisées)"
+        "Prime de 1 000 € pour les bas salaires (nature et périodicité non précisées)",
+        "Taxe flottante sur les carburants (prix donné en exemple seulement)",
+        "Crédit d'impôt sur les trajets domicile-travail, à la place d'avantages existants (dépend des trajets et de ces avantages)"
       ],
       "grille": {
         "liste_a_part": null,
@@ -8656,7 +8673,7 @@
         "Successions au-delà de 1 M€ (barème non publié)",
         "Successions et donations hors de la famille exonérées jusqu'à 100 000 € par personne (situation hors des profils)",
         "Prix « avantageux » de l'électricité (niveau non publié)",
-        "Prix du carburant encadré entre 1,75 et 2,50 € par litre (effet selon les cours)",
+        "Prix du carburant encadré entre 1,75 et 2,50 € par litre (sans effet au prix moyen de 2026, qui est entre ces deux bornes)",
         "Bourses de 400 € par mois pour les 18-25 ans, remboursables (conditions non publiées)",
         "Chèque fiscal associatif de 30 € par contribuable (à verser à une association)"
       ],
@@ -10358,48 +10375,48 @@
       "impact_cas_types": [
         {
           "cas_type": "C1",
-          "min": 1009,
-          "max": 1017,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC à 1 600 € net par une baisse des cotisations salariales, brut inchangé (plan du 16/11/2026, S466) : +1 177 € de net, -186 € de prime d'activité, -104 € d'impôt = +887 € par an. TVA supprimée sur l'accise des carburants (plan du 16/11/2026, S466) : 20 % de l'accise du gazole (0,6075 €/L, S194) x 1 004 litres par an pour un ménage moyen (SDES 2024, S157) = 122 €, ou 13 centimes par litre, chiffre du candidat = 131 €, si la baisse est répercutée. Total : +1 009 € à +1 017 € par an. Électricité à 11 c€/kWh et gaz 20 % moins cher : non chiffrés (voir les effets non chiffrables).",
+          "min": 1385,
+          "max": 2229,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC à 1 600 € net par une baisse des cotisations salariales, brut inchangé (plan du 16/11/2026, S466) : +1 177 € de net, -186 € de prime d'activité, -104 € d'impôt = +887 € par an. Carburants (plan du 16/11/2026, S466), deux lectures : TVA supprimée sur l'accise seule, calcul de l'auteur, 20 % de l'accise du gazole (0,6075 €/L, S194) x 1 004 litres par an pour un ménage moyen (SDES 2024, S157) = 122 € ; « 40 centimes » par litre, chiffre du candidat repris sans vérification = 402 €. Les 17 centimes des certificats d'économies d'énergie et les 10 centimes des marges sont ses chiffres : le minimum ne les compte pas, ce qui ne veut pas dire que leur effet est nul. Électricité divisée par deux et gaz 20 % moins cher (S466), chiffres du candidat, non vérifiés, sur une facture de 1 880 € par an (SDES 2024, S157) : 376 € si elle est tout en gaz, 940 € si elle est tout électrique ; la répartition entre les deux n'est pas connue, aucun calcul de l'auteur. Le coût de cette mesure n'est compté nulle part, EDF étant hors des administrations publiques. Total : +1 385 € à +2 229 € par an.",
           "source": "S466",
-          "niveau_confiance": "paramètres publiés",
-          "niveau_confiance_detail": "Paramètres publiés par le candidat appliqués aux barèmes 2026 ; au-dessus de 1 600 € net, baisse dégressive des cotisations non publiée."
+          "niveau_confiance": "hypothèse de lecture",
+          "niveau_confiance_detail": "SMIC : paramètre publié par le candidat ; au-dessus de 1 600 € net, baisse dégressive des cotisations non publiée. Carburants : la TVA sur l'accise seule (calcul de l'auteur) ou les 40 centimes du candidat. Électricité et gaz : chiffres du candidat, fourchette due à la répartition inconnue de la facture ; dépenses d'un ménage moyen."
         },
         {
           "cas_type": "C2",
-          "min": 122,
-          "max": 131,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC : aucun effet, les deux salaires dépassent 1 600 € net. Quotient familial et allocations familiales « au niveau de 2012 » : aucun effet à ce revenu (l'avantage du quotient familial reste sous le plafond actuel ; les allocations sont déjà au montant plein). TVA supprimée sur l'accise des carburants (plan du 16/11/2026, S466) : 20 % de l'accise du gazole (0,6075 €/L, S194) x 1 004 litres par an pour un ménage moyen (SDES 2024, S157) = 122 €, ou 13 centimes par litre, chiffre du candidat = 131 €, si la baisse est répercutée. Total : +122 € à +131 € par an. Électricité à 11 c€/kWh et gaz 20 % moins cher : non chiffrés (voir les effets non chiffrables).",
+          "min": 498,
+          "max": 1342,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC : aucun effet, les deux salaires dépassent 1 600 € net. Quotient familial et allocations familiales « au niveau de 2012 » : aucun effet à ce revenu (l'avantage du quotient familial reste sous le plafond actuel ; les allocations sont déjà au montant plein). Carburants (plan du 16/11/2026, S466), deux lectures : TVA supprimée sur l'accise seule, calcul de l'auteur, 20 % de l'accise du gazole (0,6075 €/L, S194) x 1 004 litres par an pour un ménage moyen (SDES 2024, S157) = 122 € ; « 40 centimes » par litre, chiffre du candidat repris sans vérification = 402 €. Les 17 centimes des certificats d'économies d'énergie et les 10 centimes des marges sont ses chiffres : le minimum ne les compte pas, ce qui ne veut pas dire que leur effet est nul. Électricité divisée par deux et gaz 20 % moins cher (S466), chiffres du candidat, non vérifiés, sur une facture de 1 880 € par an (SDES 2024, S157) : 376 € si elle est tout en gaz, 940 € si elle est tout électrique ; la répartition entre les deux n'est pas connue, aucun calcul de l'auteur. Le coût de cette mesure n'est compté nulle part, EDF étant hors des administrations publiques. Total : +498 € à +1 342 € par an.",
           "source": "S466",
-          "niveau_confiance": "paramètres publiés",
-          "niveau_confiance_detail": "Paramètres publiés par le candidat appliqués aux barèmes 2026 ; au-dessus de 1 600 € net, baisse dégressive des cotisations non publiée."
+          "niveau_confiance": "hypothèse de lecture",
+          "niveau_confiance_detail": "SMIC : paramètre publié par le candidat ; au-dessus de 1 600 € net, baisse dégressive des cotisations non publiée. Carburants : la TVA sur l'accise seule (calcul de l'auteur) ou les 40 centimes du candidat. Électricité et gaz : chiffres du candidat, fourchette due à la répartition inconnue de la facture ; dépenses d'un ménage moyen."
         },
         {
           "cas_type": "C3",
-          "min": 122,
-          "max": 131,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC : aucun effet à ce salaire. TVA supprimée sur l'accise des carburants (plan du 16/11/2026, S466) : 20 % de l'accise du gazole (0,6075 €/L, S194) x 1 004 litres par an pour un ménage moyen (SDES 2024, S157) = 122 €, ou 13 centimes par litre, chiffre du candidat = 131 €, si la baisse est répercutée. Total : +122 € à +131 € par an. Électricité à 11 c€/kWh et gaz 20 % moins cher : non chiffrés (voir les effets non chiffrables).",
+          "min": 498,
+          "max": 1342,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC : aucun effet à ce salaire. Carburants (plan du 16/11/2026, S466), deux lectures : TVA supprimée sur l'accise seule, calcul de l'auteur, 20 % de l'accise du gazole (0,6075 €/L, S194) x 1 004 litres par an pour un ménage moyen (SDES 2024, S157) = 122 € ; « 40 centimes » par litre, chiffre du candidat repris sans vérification = 402 €. Les 17 centimes des certificats d'économies d'énergie et les 10 centimes des marges sont ses chiffres : le minimum ne les compte pas, ce qui ne veut pas dire que leur effet est nul. Électricité divisée par deux et gaz 20 % moins cher (S466), chiffres du candidat, non vérifiés, sur une facture de 1 880 € par an (SDES 2024, S157) : 376 € si elle est tout en gaz, 940 € si elle est tout électrique ; la répartition entre les deux n'est pas connue, aucun calcul de l'auteur. Le coût de cette mesure n'est compté nulle part, EDF étant hors des administrations publiques. Total : +498 € à +1 342 € par an.",
           "source": "S466",
-          "niveau_confiance": "paramètres publiés",
-          "niveau_confiance_detail": "Paramètres publiés par le candidat appliqués aux barèmes 2026 ; au-dessus de 1 600 € net, baisse dégressive des cotisations non publiée."
+          "niveau_confiance": "hypothèse de lecture",
+          "niveau_confiance_detail": "SMIC : paramètre publié par le candidat ; au-dessus de 1 600 € net, baisse dégressive des cotisations non publiée. Carburants : la TVA sur l'accise seule (calcul de l'auteur) ou les 40 centimes du candidat. Électricité et gaz : chiffres du candidat, fourchette due à la répartition inconnue de la facture ; dépenses d'un ménage moyen."
         },
         {
           "cas_type": "C4",
-          "min": 122,
-          "max": 131,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Pensions réindexées sur l'inflation : aucun effet en euros constants. TVA supprimée sur l'accise des carburants (plan du 16/11/2026, S466) : 20 % de l'accise du gazole (0,6075 €/L, S194) x 1 004 litres par an pour un ménage moyen (SDES 2024, S157) = 122 €, ou 13 centimes par litre, chiffre du candidat = 131 €, si la baisse est répercutée. Total : +122 € à +131 € par an. Électricité à 11 c€/kWh et gaz 20 % moins cher : non chiffrés (voir les effets non chiffrables).",
+          "min": 498,
+          "max": 1342,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Pensions réindexées sur l'inflation : aucun effet en euros constants. Carburants (plan du 16/11/2026, S466), deux lectures : TVA supprimée sur l'accise seule, calcul de l'auteur, 20 % de l'accise du gazole (0,6075 €/L, S194) x 1 004 litres par an pour un ménage moyen (SDES 2024, S157) = 122 € ; « 40 centimes » par litre, chiffre du candidat repris sans vérification = 402 €. Les 17 centimes des certificats d'économies d'énergie et les 10 centimes des marges sont ses chiffres : le minimum ne les compte pas, ce qui ne veut pas dire que leur effet est nul. Électricité divisée par deux et gaz 20 % moins cher (S466), chiffres du candidat, non vérifiés, sur une facture de 1 880 € par an (SDES 2024, S157) : 376 € si elle est tout en gaz, 940 € si elle est tout électrique ; la répartition entre les deux n'est pas connue, aucun calcul de l'auteur. Le coût de cette mesure n'est compté nulle part, EDF étant hors des administrations publiques. Total : +498 € à +1 342 € par an.",
           "source": "S466",
-          "niveau_confiance": "paramètres publiés",
-          "niveau_confiance_detail": "Paramètres publiés par le candidat appliqués aux barèmes 2026 ; au-dessus de 1 600 € net, baisse dégressive des cotisations non publiée."
+          "niveau_confiance": "hypothèse de lecture",
+          "niveau_confiance_detail": "SMIC : paramètre publié par le candidat ; au-dessus de 1 600 € net, baisse dégressive des cotisations non publiée. Carburants : la TVA sur l'accise seule (calcul de l'auteur) ou les 40 centimes du candidat. Électricité et gaz : chiffres du candidat, fourchette due à la répartition inconnue de la facture ; dépenses d'un ménage moyen."
         },
         {
           "cas_type": "C5",
-          "min": 122,
-          "max": 131,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Aucune mesure sur les cotisations des indépendants. TVA supprimée sur l'accise des carburants (plan du 16/11/2026, S466) : 20 % de l'accise du gazole (0,6075 €/L, S194) x 1 004 litres par an pour un ménage moyen (SDES 2024, S157) = 122 €, ou 13 centimes par litre, chiffre du candidat = 131 €, si la baisse est répercutée. Total : +122 € à +131 € par an. Électricité à 11 c€/kWh et gaz 20 % moins cher : non chiffrés (voir les effets non chiffrables).",
+          "min": 498,
+          "max": 1342,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Aucune mesure sur les cotisations des indépendants. Carburants (plan du 16/11/2026, S466), deux lectures : TVA supprimée sur l'accise seule, calcul de l'auteur, 20 % de l'accise du gazole (0,6075 €/L, S194) x 1 004 litres par an pour un ménage moyen (SDES 2024, S157) = 122 € ; « 40 centimes » par litre, chiffre du candidat repris sans vérification = 402 €. Les 17 centimes des certificats d'économies d'énergie et les 10 centimes des marges sont ses chiffres : le minimum ne les compte pas, ce qui ne veut pas dire que leur effet est nul. Électricité divisée par deux et gaz 20 % moins cher (S466), chiffres du candidat, non vérifiés, sur une facture de 1 880 € par an (SDES 2024, S157) : 376 € si elle est tout en gaz, 940 € si elle est tout électrique ; la répartition entre les deux n'est pas connue, aucun calcul de l'auteur. Le coût de cette mesure n'est compté nulle part, EDF étant hors des administrations publiques. Total : +498 € à +1 342 € par an.",
           "source": "S466",
-          "niveau_confiance": "paramètres publiés",
-          "niveau_confiance_detail": "Paramètres publiés par le candidat appliqués aux barèmes 2026 ; au-dessus de 1 600 € net, baisse dégressive des cotisations non publiée."
+          "niveau_confiance": "hypothèse de lecture",
+          "niveau_confiance_detail": "SMIC : paramètre publié par le candidat ; au-dessus de 1 600 € net, baisse dégressive des cotisations non publiée. Carburants : la TVA sur l'accise seule (calcul de l'auteur) ou les 40 centimes du candidat. Électricité et gaz : chiffres du candidat, fourchette due à la répartition inconnue de la facture ; dépenses d'un ménage moyen."
         },
         {
           "cas_type": "C6",
@@ -10488,7 +10505,7 @@
           "date_effet": null,
           "statut": "publié",
           "source": "S466",
-          "note": "Deux lectures : 20 % de l'accise du carburant du foyer par litre (calcul de l'auteur) ; 0,13 € par litre (« 13 centimes », chiffre du candidat). Juridiquement fragile au budget."
+          "note": "Lecture basse des carburants : 20 % de l'accise du carburant du foyer par litre (calcul de l'auteur). Le candidat annonce 13 centimes, compris dans ses 40 centimes. Juridiquement fragile au budget."
         },
         {
           "mesure": "Plafond du quotient familial par demi-part",
@@ -10518,10 +10535,48 @@
           "statut": "publié",
           "source": "S471",
           "note": "Universalité rétablie : montant plein quels que soient les revenus ; montants inchangés."
+        },
+        {
+          "mesure": "Prix des carburants",
+          "parametre": "baisse_prix_carburants",
+          "valeur_proposee": 0.4,
+          "valeur_actuelle": null,
+          "unite": "€ par litre",
+          "assiette": "carburants",
+          "seuil": null,
+          "date_effet": null,
+          "statut": "publié",
+          "source": "S466",
+          "note": "Lecture haute, chiffre du candidat : 17 centimes pour les certificats d'économies d'énergie, 13 pour la TVA sur l'accise, 10 pour les marges des raffineurs"
+        },
+        {
+          "mesure": "Prix de l'électricité",
+          "parametre": "baisse_prix_electricite",
+          "valeur_proposee": 50,
+          "valeur_actuelle": null,
+          "unite": "%",
+          "assiette": "électricité",
+          "seuil": null,
+          "date_effet": null,
+          "statut": "publié",
+          "source": "S466",
+          "note": "« Diviser par 2 le prix de l'électricité » ; tarif annoncé de 11 centimes par kWh, non utilisé dans le calcul"
+        },
+        {
+          "mesure": "Prix du gaz",
+          "parametre": "baisse_prix_gaz",
+          "valeur_proposee": 20,
+          "valeur_actuelle": null,
+          "unite": "%",
+          "assiette": "gaz",
+          "seuil": null,
+          "date_effet": null,
+          "statut": "publié",
+          "source": "S466",
+          "note": "« Réduire de 20 % le prix du gaz »"
         }
       ],
       "mesures_menages_non_chiffrables": [
-        "Électricité à 11 c€/kWh et gaz 20 % moins cher, par un monopole public : le gain dépend du contrat et de la consommation, que le simulateur ne connaît pas ; le coût de la mesure n'est compté nulle part, EDF étant hors des administrations publiques",
         "SMIC : au-dessus de 1 600 € net, baisse dégressive des cotisations dont le barème n'est pas publié",
         "TVA à 0 % sur 50 produits de première nécessité (liste non publiée)",
         "Droits de succession supprimés sur la résidence principale et abattement en ligne directe réévalué (part de la résidence principale non précisée dans le profil ; abattement sans montant)",

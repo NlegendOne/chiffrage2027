@@ -319,9 +319,11 @@ def energie(inp, p=P):
     prix_ht = p["prix_carb"][inp.get("carburant", "gazole")] / 1.2   # prix moyen 2026 hors TVA
     litres, facture = float(inp.get("litres", 0)), float(inp.get("facture", 0))
     return {"tva_carb": 0.145 * litres * prix_ht, "tva_elec": 0.145 * facture / 1.2, "accises": litres * acc / 3 * 1.2, "carb40": litres * 0.40,
-            "tva_accise": 0.20 * acc * litres, "carb13": litres * 0.13,
+            "tva_accise": 0.20 * acc * litres,   # Dupont-Aignan (H2) : TVA sur l'accise, calcul de l'auteur
             # Roussel (registre A-2026-12-21-09 et 10) : 30 % de la facture d'électricité et de gaz, chiffre du candidat ; carburant plafonné à 1,60 € le litre
-            "elec30": 0.30 * facture, "carb160": litres * max(0.0, p["prix_carb"][inp.get("carburant", "gazole")] - 1.60)}   # Dupont-Aignan (H2) : TVA sur l'accise, calcul de l'auteur et chiffre du candidat
+            "elec30": 0.30 * facture, "carb160": litres * max(0.0, p["prix_carb"][inp.get("carburant", "gazole")] - 1.60),
+            # registre A-2026-12-22-02 et 05 : carburant à 1,70 € le litre (Mélenchon) ; gaz 20 % moins cher, électricité divisée par deux (Dupont-Aignan)
+            "carb170": litres * max(0.0, p["prix_carb"][inp.get("carburant", "gazole")] - 1.70), "fact20": 0.20 * facture, "fact50": 0.50 * facture}
 
 
 def prefill(carburant, p=P):
@@ -367,6 +369,7 @@ def mesures_scenarios(f, e, p=P):
         "af10": [lambda g: variante(g, af_coef=g.get("af_coef", 1.0) * 1.1)],
         "cantine": [("direct", cant)],
         "pensions10": [lambda g: variante(g, pens_coef=1.1), lambda g: g] if ret else [lambda g: g],
+        "carburant": [("direct", e["carb170"])],
     }
     M["ruffin"] = {"smic": [lambda g: _smic(g, 1600.0, h_net(1600.0))]}
     M["glucksmann"] = {"smic": [lambda g: variante(g, glucks=True, smic_h=h_brut(GL_SMIC_BRUT)) if g["situation"] in SAL else variante(g, smic_h=h_brut(GL_SMIC_BRUT))]}   # R30 : SMIC brut et CSG (simulateur du candidat)
@@ -412,7 +415,8 @@ def mesures_scenarios(f, e, p=P):
         return variante(g, dnet=[g["dnet"][0] + (max(0.0, 1600.0 - g["r1"]) if g["r1"] > 0 else 0.0),
                                  g["dnet"][1] + (max(0.0, 1600.0 - g["r2"]) if g["r2"] > 0 else 0.0)])
     M["dupont-aignan"] = {"smic": [nda_smic],
-                          "tva_accise": [("direct", e["tva_accise"]), ("direct", e["carb13"])],
+                          "carburants": [("direct", e["tva_accise"]), ("direct", e["carb40"])],   # A-2026-12-22-04 : TVA seule, ou 40 centimes
+                          "energie": [("direct", e["fact20"]), ("direct", e["fact50"])],         # A-2026-12-22-05 : tout gaz, ou tout électrique
                           "qf_af": [lambda g: variante(g, qf_plaf=2336.0, af_univ=True), lambda g: variante(g, qf_plaf=3000.0, af_univ=True)] if enf > 0 else [lambda g: g]}
     # Polony (registre A-2026-12-17-21 ; S508, p. 4) : + 250 € nets par mois à brut inchangé pour chaque salarié dont le brut mensuel,
     # déduit de son net, est d'au plus 4 500 € ; financement par la CSG élargie non chiffré pour les foyers (barème non publié)

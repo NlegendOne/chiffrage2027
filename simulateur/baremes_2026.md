@@ -132,8 +132,11 @@ Niveaux : P = paramètres publiés ; L = hypothèse de lecture (calculer chaque 
 | melenchon | SMIC à 1 700 € net | tout salarié dont N < 1 700 passe à N = 1 700 | P |
 | melenchon | Allocations familiales + 10 % | AF × 1,1 | P |
 | melenchon | Cantine gratuite | gain direct = (enfants − 1 si la case « moins de 3 ans » est cochée, sinon enfants) × 144 jours × 3,80 € | P |
+| melenchon | Carburant bloqué à 1,70 € le litre (S83 ; registre A-2026-12-22-02) | gain direct = litres × max(0 ; prix moyen TTC 2026 du carburant choisi (§ 9) − 1,70), plafond supposé appliqué toute l'année ; une seule lecture | P |
+| dupont-aignan | Carburants : « baisser de 40 centimes » (S466 ; registre A-2026-12-22-04) | gain direct, deux lectures : calcul de l'auteur sur la seule TVA de l'accise = 20 % × accise du carburant choisi (§ 9) × litres ; chiffre du candidat = 0,40 € × litres. Afficher min et max. Remplace l'ancienne lecture à 0,13 € par litre | L |
+| dupont-aignan | Électricité à moitié prix, gaz 20 % moins cher (S466 ; registre A-2026-12-22-05) | gain direct, deux lectures sur la facture TTC saisie (électricité et gaz ensemble) : 20 % × facture (facture tout en gaz) ; 50 % × facture (facture tout en électricité). Afficher min et max | L |
 | melenchon | Pensions + 10 % | lectures : pensions × 1,1, ou pensions inchangées | L |
-| ruffin | SMIC à 1 700 € net | comme ci-dessus | P |
+| ruffin | SMIC à 1 600 € net | tout salarié dont N < 1 600 passe à N = 1 600 (rectification du 22/12/2026 : la ligne disait encore 1 700 €, le calcul applique 1 600 €) | P |
 | glucksmann | SMIC à 1 600 € net | N < 1 600 passe à 1 600 | P |
 | knafo | Suppression de la CSG sur les revenus d'activité | salariés : net + 9,2 % × S, imposable + 6,8 % × S ; indépendants : disponible + 9,2 % × A, imposable + 6,8 % × A (donc revenu de prime d'activité aussi) | P |
 | knafo, zemmour | Accises sur les carburants − 1/3 | gain direct = litres × accise / 3 × 1,2 | P |

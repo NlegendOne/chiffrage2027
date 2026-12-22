@@ -537,9 +537,15 @@ ROUSSEL_SMIC_BRUT = 2200.0
 ROUSSEL_BAISSE_ENERGIE = 0.30
 ROUSSEL_PLAFOND_CARBURANT = 1.60
 
-# dupont-aignan : TVA supprimée sur l'accise des carburants (S466), deux lectures
-DA_TVA_SUR_ACCISE = 0.20   # (a) part de l'accise du carburant, par litre
-DA_TVA_PAR_LITRE = 0.13    # (b) EUR par litre (« 13 centimes »)
+# melenchon (baremes_2026.md § 10, S83) : carburant bloqué à 1,70 EUR le litre TTC.
+MELENCHON_PLAFOND_CARBURANT = 1.70
+
+# dupont-aignan (baremes_2026.md § 10, S466) : carburants, deux lectures
+DA_TVA_SUR_ACCISE = 0.20       # (a) part de l'accise du carburant, par litre
+DA_CARBURANT_PAR_LITRE = 0.40  # (b) EUR par litre (« baisser de 40 centimes »)
+# dupont-aignan (§ 10, S466) : électricité à moitié prix, gaz 20 % moins cher,
+# deux lectures en part de la facture TTC : (a) tout en gaz, (b) tout en électricité
+DA_BAISSE_ENERGIE = (0.20, 0.50)
 
 # dupont-aignan : plafond par demi-part « au niveau de 2012 » (S466, S491) et
 # « 3 000 EUR par demi-part » (S471)
@@ -836,6 +842,10 @@ def simulate(inp):
     af10 = [eff(_copy(persons), af_mult=1.1)]
     cantine = [g_cantine]
     pensions10 = [eff(t_pensions(persons, 1.1)), 0.0]
+    # melenchon, carburant : bloqué à 1,70 EUR le litre, gain direct, une seule
+    # lecture : litres x max(0 ; prix moyen TTC 2026 du carburant choisi - 1,70).
+    mel_carb = [litres * max(0.0, PRIX_TTC_2026[carburant]
+                             - MELENCHON_PLAFOND_CARBURANT)]
 
     knafo_csg = [eff(t_knafo_csg(persons))]
     accises = [g_accises]
@@ -929,10 +939,14 @@ def simulate(inp):
     # smic : net porté à 1 600 EUR par baisse des cotisations salariales, une
     # seule lecture (voir t_dupont_smic).
     da_smic = [eff(t_dupont_smic(persons))]
-    # tva_accise : TVA supprimée sur l'accise des carburants, gain direct annuel.
-    # Lectures : (a) 20 % de l'accise du carburant du foyer par litre ;
-    # (b) 0,13 EUR par litre (« 13 centimes », chiffre du candidat).
-    da_tva = [DA_TVA_SUR_ACCISE * accise * litres, DA_TVA_PAR_LITRE * litres]
+    # carburants : gain direct annuel. Lectures : (a) calcul de l'auteur, TVA de
+    # l'accise seule, 20 % de l'accise du carburant choisi par litre ;
+    # (b) chiffre du candidat, 0,40 EUR par litre.
+    da_carb = [DA_TVA_SUR_ACCISE * accise * litres,
+               DA_CARBURANT_PAR_LITRE * litres]
+    # energie : gain direct annuel sur la facture TTC saisie (électricité et gaz
+    # ensemble). Lectures : (a) 20 % (tout en gaz) ; (b) 50 % (tout en électricité).
+    da_energie = [k * facture for k in DA_BAISSE_ENERGIE]
     # qf_af : quotient familial et allocations familiales « au niveau de 2012 ».
     # Chaque lecture applique les deux changements à la fois : plafond par
     # demi-part de 2 336 EUR (lecture 1) ou 3 000 EUR (lecture 2), et allocations
@@ -947,7 +961,8 @@ def simulate(inp):
 
     mesures = {
         "melenchon": {"smic": _mm(smic1700), "af10": _mm(af10),
-                      "cantine": _mm(cantine), "pensions10": _mm(pensions10)},
+                      "cantine": _mm(cantine), "pensions10": _mm(pensions10),
+                      "carburant": _mm(mel_carb)},
         "ruffin": {"smic": _mm(smic1600)},
         "glucksmann": {"smic": _mm(glucksmann)},
         "zemmour": {"csg": _mm(knafo_csg), "carburants": _mm([g_carb40])},
@@ -970,16 +985,18 @@ def simulate(inp):
                       "abattement_pensions": _mm(tond_abat)},
         "roussel": {"smic": _mm(rous_smic), "energie": _mm(rous_energie),
                     "carburant": _mm(rous_carb)},
-        "dupont-aignan": {"smic": _mm(da_smic), "tva_accise": _mm(da_tva),
-                          "qf_af": _mm(da_qf)},
+        "dupont-aignan": {"smic": _mm(da_smic), "carburants": _mm(da_carb),
+                          "energie": _mm(da_energie), "qf_af": _mm(da_qf)},
     }
 
     # --- candidate totals: measures applied together ---------------------
     # melenchon: SMIC 1700 + AF x1.1 + pensions {x1.1, x1} + cantine
+    # + carburant bloqué (gains directs)
     mel = []
     for k in (1.1, 1.0):
         ps = t_pensions(t_smic(persons, 1700.0, cadre), k)
-        mel.append(eff(ps, af_mult=1.1, smic_candidat="melenchon") + g_cantine)
+        mel.append(eff(ps, af_mult=1.1, smic_candidat="melenchon") + g_cantine
+                   + mel_carb[0])
 
     # zemmour (plan Knafo fondu): CSG on activity income + 40 centimes per litre
     kn = [knafo_csg[0] + g_carb40]
@@ -1022,10 +1039,10 @@ def simulate(inp):
     lis_tot = [v + g for v in lisnard for g in lisnard_elec]
 
     # dupont-aignan: SMIC + quotient familial et AF dans le même foyer (un seul
-    # calcul du revenu disponible), plus le gain direct de la TVA sur l'accise ;
-    # toutes les combinaisons des lectures de qf_af et de tva_accise.
-    da_tot = [eff(t_dupont_smic(persons), **kw) + g
-              for kw in da_qf_kw for g in da_tva]
+    # calcul du revenu disponible), plus les gains directs (carburants, énergie) ;
+    # toutes les combinaisons des lectures de qf_af, de carburants et d'energie.
+    da_tot = [eff(t_dupont_smic(persons), **kw) + g + e
+              for kw in da_qf_kw for g in da_carb for e in da_energie]
 
     candidats = {
         "melenchon": _mm(mel),

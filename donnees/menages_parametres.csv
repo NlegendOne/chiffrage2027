@@ -8,6 +8,7 @@ melenchon,1,SMIC,smic_net_mensuel,1700,1501.94,€ net par mois,temps plein,,,pu
 melenchon,2,"Pensions, allocations familiales et APL",revalorisation_prestations,10,,%,,,,"publié, périmètre ambigu",S83,"Si toutes les pensions sont visées, le coût dépasse 40 Md€ (lecture littérale)"
 melenchon,3,Garantie d'autonomie des jeunes,garantie_autonomie_mensuelle,1337,,€ par mois,,,,publié,S36,
 melenchon,4,Âge de départ à taux plein,age_taux_plein,60,,ans,,40 annuités,à terme,publié,S40,
+melenchon,5,Prix des carburants,prix_plafond_carburant,1.7,,€ par litre,carburants,,,publié,S83,"« ramener le prix à la pompe à 1,70 euro par litre » ; durée du blocage non précisée"
 glucksmann,1,Chèque énergie,cheque_energie,500,,€,,6 millions de familles (200 € pour 10 millions d'autres) ; critères non publiés,,publié,S42,
 glucksmann,2,Livret unique (Livret A et LDDS),taux_livret,2.5,,%,,,,publié,S42,Plafond doublé
 glucksmann,3,SMIC,smic_brut_mensuel,2040.65,,€ brut par mois,,,,publié,S342,"Au 1er septembre 2027 ; 1 700 € net avec la baisse de CSG (simulateur). Auparavant : 1 700 € net (presse, 30/10/2026), 1 600 € net en deux ans"
@@ -46,6 +47,9 @@ roussel,3,Prix des carburants,prix_plafond_carburant,1.6,,€ par litre,gazole e
 cazeneuve,1,Aide aux étudiants boursiers,aide_boursiers,2000,,"€ au moins, par an",,deux premières années d'études,,publié,S92,
 cazeneuve,2,Avance jeunesse,avance_jeunesse,3000,,€,,"18-24 ans sans diplôme ni emploi, sous conditions de ressources",,publié,S92,
 dupont-aignan,1,"SMIC net, par une baisse dégressive des cotisations salariales",smic_net_mensuel,1600,1501.94,€ net par mois,salaires,,,publié,S466,"Brut inchangé : le net d'un salarié sous 1 600 € y est porté par la baisse des cotisations ; au-dessus, barème dégressif non publié (0). Plan, mesure 12."
-dupont-aignan,2,TVA sur l'accise des carburants,tva_sur_accise_carburants,0,20,%,accise des carburants,,,publié,S466,"Deux lectures : 20 % de l'accise du carburant du foyer par litre (calcul de l'auteur) ; 0,13 € par litre (« 13 centimes », chiffre du candidat). Juridiquement fragile au budget."
+dupont-aignan,2,TVA sur l'accise des carburants,tva_sur_accise_carburants,0,20,%,accise des carburants,,,publié,S466,"Lecture basse des carburants : 20 % de l'accise du carburant du foyer par litre (calcul de l'auteur). Le candidat annonce 13 centimes, compris dans ses 40 centimes. Juridiquement fragile au budget."
 dupont-aignan,3,Plafond du quotient familial par demi-part,plafond_qf_demi_part,"{""min"": 2336, ""max"": 3000}",1807,€ par demi-part,,,,deux versions du candidat,S466,"« Au niveau de 2012 » (plan) : 2 336 €, plafond appliqué aux revenus de 2010 et 2011 (BOFiP, S491) ; « 3 000 € par demi-part » (page « Famille », S471)."
 dupont-aignan,4,Allocations familiales universelles,modulation_allocations_familiales,0,,,,,,publié,S471,Universalité rétablie : montant plein quels que soient les revenus ; montants inchangés.
+dupont-aignan,5,Prix des carburants,baisse_prix_carburants,0.4,,€ par litre,carburants,,,publié,S466,"Lecture haute, chiffre du candidat : 17 centimes pour les certificats d'économies d'énergie, 13 pour la TVA sur l'accise, 10 pour les marges des raffineurs"
+dupont-aignan,6,Prix de l'électricité,baisse_prix_electricite,50,,%,électricité,,,publié,S466,"« Diviser par 2 le prix de l'électricité » ; tarif annoncé de 11 centimes par kWh, non utilisé dans le calcul"
+dupont-aignan,7,Prix du gaz,baisse_prix_gaz,20,,%,gaz,,,publié,S466,« Réduire de 20 % le prix du gaz »
