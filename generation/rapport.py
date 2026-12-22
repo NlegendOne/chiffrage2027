@@ -427,7 +427,7 @@ def bloc_grand_public_point(jeu, quoi):
         if nc == 0:
             t += f" {'Les ' + lettres(ndf) + ' autres le creusent' if ndf > 1 else ('L' + chr(39) + 'autre le creuse' if ndf == 1 else '')}."
         else:
-            t += f" {lettres(nc, True)} le rédui{'sen' if nc > 1 else ''}t de moins de la moitié du chemin ; {lettres(ndf)} le creuse{'nt' if ndf > 1 else ''}."
+            t += (f" {L['C'][0]['nom']} le réduit de moins de la moitié du chemin ; {lettres(ndf)} programmes le creusent." if nc == 1 and ndf > 1 else f" {lettres(nc, True)} le rédui{'sen' if nc > 1 else ''}t de moins de la moitié du chemin ; {lettres(ndf)} le creuse{'nt' if ndf > 1 else ''}.")
         return [t]
     if quoi == "enjolives":
         tx = lambda c: c["grille"]["il_dit_vrai"]["taux"]
@@ -475,17 +475,17 @@ def messages_cles(jeu, G):
     # message 1
     pos = [cid for cid in ct if ct[cid]["solde_2032_md"] > 0]
     verifie(pos == ["retailleau"], "un seul programme réduit le déficit, Bruno Retailleau (" + ", ".join(pos) + ")")
-    verifie(ct["retailleau"]["lettre"] in ("A", "B"), "« réduit nettement » suppose au moins la moitié du chemin")
+    verifie(ct["retailleau"]["lettre"] == "C" and [v["lettre"] for v in var("retailleau", "Sans la hausse de la défense")] == ["B"], "moins de la moitié du chemin, plus de la moitié sans la hausse votée")
     plein = [c["id"] for c in grille if c["grille"]["transparence"]["oui"] == c["grille"]["transparence"]["sur"]]
     verifie(plein == ["retailleau"], "seul plan qui remplit les sept critères (" + ", ".join(plein) + ")")
     verifie(ct["retailleau"]["credite_au_seul_chiffre_md"] > 0 and ct["retailleau"]["solde_strict_md"] < 0, "son solde strict « tombe » sous zéro")
     # message 4
     ft = "floues et totaux non détaillés crédités"
-    attendu4 = {"philippe": "A", "retailleau": "A", "zemmour": "A", "le-pen": "B", "polony": "C"}
+    attendu4 = {"philippe": "A", "retailleau": "A", "zemmour": "A", "le-pen": "C", "polony": "C"}
     vu4 = {cid: [v["lettre"] for v in ct[cid]["variantes_qui_changent_la_lettre"] if v["variante"] == ft and v["lettre"] != ct[cid]["lettre"]] for cid in ct}
     verifie({cid: l[0] for cid, l in vu4.items() if l} == attendu4, "lettres en créditant les totaux et les lignes floues : " + str({k: v for k, v in vu4.items() if v}))
     verifie(ct["attal"]["lettre"] == "D" and [v["lettre"] for v in var("attal", "Les trois étages")] == ["B"], "Gabriel Attal resterait en D, ou passerait en B")
-    verifie(ct["villepin"]["lettre"] == "D" and [v["lettre"] for v in var("villepin", "Budget de décarbonation")] == ["C"], "Dominique de Villepin de D à C")
+    verifie(ct["villepin"]["lettre"] == "D" and not var("villepin", "Budget de décarbonation"), "Dominique de Villepin creuse le déficit dans les deux lectures")
     verifie(not any("zucman" in v["variante"].lower() for cid in ct for v in ct[cid]["variantes_qui_changent_la_lettre"]), "la taxe Zucman ne change plus aucune lettre")
     # message 5
     g = lambda cid: G[cid]["il_dit_vrai"]

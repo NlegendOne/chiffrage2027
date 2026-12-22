@@ -30,9 +30,10 @@ Hors de la grille, sur la liste à part : Teddy Riner (aucun programme chiffré 
 ## Ce que la grille ne dit pas
 
 - Elle juge la qualité des chiffres, pas les idées : un programme bien chiffré peut proposer des mesures que vous rejetez, et l'inverse.
-- Si l'on croyait les candidats sur parole pour les économies qu'ils ne détaillent pas, les programmes d'Édouard Philippe, de Bruno Retailleau et d'Éric Zemmour ramèneraient le déficit sous 3 %, celui de Marine Le Pen ferait plus de la moitié du chemin ; celui de Gabriel Attal ferait plus de la moitié du chemin si les 150 Md€ de son tableau étaient comptés en entier chaque année.
+- Si l'on croyait les candidats sur parole pour les économies qu'ils ne détaillent pas, les programmes d'Édouard Philippe, de Bruno Retailleau et d'Éric Zemmour ramèneraient le déficit sous 3 %, celui de Marine Le Pen le réduirait au lieu de le creuser ; celui de Gabriel Attal ferait plus de la moitié du chemin si les 150 Md€ de son tableau étaient comptés en entier chaque année.
 - Certaines mesures risquent d'être bloquées par le droit (taxe Zucman, conditions de résidence pour les prestations, baisse des taxes sur les carburants sous le minimum européen). Nous les mettons de côté ; les remettre ne change aucun résultat de la grille.
-- À l'inverse, certaines économies sont précises mais reposent sur le seul chiffre du candidat. Sans elles, le solde de Bruno Retailleau passerait de +41,3 à -26,0 Md€.
+- À l'inverse, certaines économies sont précises mais reposent sur le seul chiffre du candidat. Sans elles, le solde de Bruno Retailleau passerait de +31,1 à -36,2 Md€.
+- Une hausse de la défense est déjà votée jusqu'en 2030. Nous la comptons à tous les programmes (8,46 Md€ en 2032), sauf à celui de Fabien Roussel, qui la gèle. Sans elle, Bruno Retailleau ferait plus de la moitié du chemin vers 3 %.
 
 ## Ce qu'on ne sait pas encore
 

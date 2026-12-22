@@ -39,6 +39,11 @@
    "id": "nul",
    "libelle": "Sans effet en 2032",
    "definition": "Mesure ponctuelle, transfert entre administrations, mesure hors programme ou sans montant : aucun effet compté sur le solde de 2032."
+  },
+  {
+   "id": "votee",
+   "libelle": "Déjà votée, commune à tous",
+   "definition": "Ce n'est pas une mesure du programme : une loi prévoit déjà cette hausse, année par année. Elle est comptée de la même façon à tous les candidats, sauf à celui qui y renonce."
   }
  ],
  "candidats": {
@@ -2516,6 +2521,25 @@
     "phare": false,
     "hors_annonce": false,
     "hors_mesure": false
+   },
+   {
+    "id": "VOTE-defense",
+    "rang": 129,
+    "theme": null,
+    "libelle": "Déjà voté : hausse du budget de la défense",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -8.456,
+    "compte": "-8,5",
+    "fragile": false,
+    "facon": "votee",
+    "verdict": null,
+    "detail": [
+     "Ligne commune à tous les candidats qui ne renoncent pas à cette hausse : ce n'est pas une mesure de ce programme. La loi du 16 août 2026 porte l'effort national de défense à 2,5 % du PIB au minimum en 2030, avec des crédits fixés année par année. En 2026, il est de 2,22 % (estimation de l'OTAN du 7 juillet 2026, pensions comprises). La hausse vaut (2,5 - 2,22) x 30,2 = 8,46 Md€ (calcul de l'auteur). La loi ne fixe rien pour 2032 : nous supposons, par convention, le niveau de 2030 maintenu. L'objectif de 3,5 % en 2035 n'a pas de crédits : il n'est pas compté."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
    }
   ],
   "melenchon": [
@@ -3640,6 +3664,25 @@
     "phare": false,
     "hors_annonce": false,
     "hors_mesure": false
+   },
+   {
+    "id": "VOTE-defense",
+    "rang": 58,
+    "theme": null,
+    "libelle": "Déjà voté : hausse du budget de la défense",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -8.456,
+    "compte": "-8,5",
+    "fragile": false,
+    "facon": "votee",
+    "verdict": null,
+    "detail": [
+     "Ligne commune à tous les candidats qui ne renoncent pas à cette hausse : ce n'est pas une mesure de ce programme. La loi du 16 août 2026 porte l'effort national de défense à 2,5 % du PIB au minimum en 2030, avec des crédits fixés année par année. En 2026, il est de 2,22 % (estimation de l'OTAN du 7 juillet 2026, pensions comprises). La hausse vaut (2,5 - 2,22) x 30,2 = 8,46 Md€ (calcul de l'auteur). La loi ne fixe rien pour 2032 : nous supposons, par convention, le niveau de 2030 maintenu. L'objectif de 3,5 % en 2035 n'a pas de crédits : il n'est pas compté."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
    }
   ],
   "glucksmann": [
@@ -3873,6 +3916,25 @@
     "phare": false,
     "hors_annonce": false,
     "hors_mesure": false
+   },
+   {
+    "id": "VOTE-defense",
+    "rang": 12,
+    "theme": null,
+    "libelle": "Déjà voté : hausse du budget de la défense",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -8.456,
+    "compte": "-8,5",
+    "fragile": false,
+    "facon": "votee",
+    "verdict": null,
+    "detail": [
+     "Ligne commune à tous les candidats qui ne renoncent pas à cette hausse : ce n'est pas une mesure de ce programme. La loi du 16 août 2026 porte l'effort national de défense à 2,5 % du PIB au minimum en 2030, avec des crédits fixés année par année. En 2026, il est de 2,22 % (estimation de l'OTAN du 7 juillet 2026, pensions comprises). La hausse vaut (2,5 - 2,22) x 30,2 = 8,46 Md€ (calcul de l'auteur). La loi ne fixe rien pour 2032 : nous supposons, par convention, le niveau de 2030 maintenu. L'objectif de 3,5 % en 2035 n'a pas de crédits : il n'est pas compté."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
    }
   ],
   "philippe": [
@@ -4098,7 +4160,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat ne chiffre pas la mesure, confirmée sur son site le 18/11/2026. Nous comptons 0,771 Md€ (calcul de l'auteur). La loi de programmation militaire prévoit déjà 80 000 réservistes en 2030 : la mesure en ajoute 250 000 - 80 000 = 170 000. Coût de la solde en 2025 : 220,5 M€ pour 48 595 réservistes, soit 4 537,50 € chacun (Sénat, avis sur le PLF 2026, S464). 170 000 x 4 537,50 € = 0,771 Md€. C'est un plancher : seule la solde est comptée ; équipement, formation et encadrement : non trouvés. Autre hypothèse, comptée depuis les 45 000 réservistes que cite le candidat : 205 000 x 4 537,50 € = 0,930 Md€. Historique : jusqu'au 09/12/2026, l'autre hypothèse affichée était de 1,212 Md€, chiffre dont le calcul n'a pas été retrouvé."
+     "Le candidat ne chiffre pas la mesure, confirmée sur son site le 18/11/2026. Nous comptons 0,771 Md€ (calcul de l'auteur). La loi de programmation militaire prévoit déjà 80 000 réservistes en 2030 : la mesure en ajoute 250 000 - 80 000 = 170 000, seule part comptée ici, la hausse déjà votée ayant sa propre ligne. Coût de la solde en 2025 : 220,5 M€ pour 48 595 réservistes, soit 4 537,50 € chacun (Sénat, avis sur le PLF 2026, S464). 170 000 x 4 537,50 € = 0,771 Md€. C'est un plancher : seule la solde est comptée ; équipement, formation et encadrement : non trouvés. Autre hypothèse, comptée depuis les 45 000 réservistes que cite le candidat : 205 000 x 4 537,50 € = 0,930 Md€. Historique : jusqu'au 09/12/2026, l'autre hypothèse affichée était de 1,212 Md€, chiffre dont le calcul n'a pas été retrouvé."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -4194,6 +4256,25 @@
     "verdict": null,
     "detail": [
      "« Édouard Philippe va-t-il supprimer la réduction de loyer de solidarité (RLS) ? Oui, intégralement » (programme, page « Logement », mise à jour le 20/11/2026, S455), sans montant. La RLS réduit d'autant les APL à la charge de l'État : la supprimer est un coût. Nous comptons 0,9 Md€, cible de la LF 2026 (arrêté du 22/05/2026 ; Seban Avocats, 24/06/2026). Autre hypothèse : 1,3 Md€ (PLF 2026 initial). Même repère que chez Marine Tondelier (calcul de l'auteur). L'extinction de la RLS vers 2030 figure dans une proposition de loi dont l'adoption n'est pas vérifiée : elle n'est pas retenue. La contrepartie annoncée, des « objectifs élevés de production à négocier avec les bailleurs », n'a ni montant ni paramètre : elle n'est pas comptée (méthode, § 2). Ligne ajoutée le 7 décembre 2026 (choix de l'auteur du 7 décembre 2026)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "VOTE-defense",
+    "rang": 17,
+    "theme": null,
+    "libelle": "Déjà voté : hausse du budget de la défense",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -8.456,
+    "compte": "-8,5",
+    "fragile": false,
+    "facon": "votee",
+    "verdict": null,
+    "detail": [
+     "Ligne commune à tous les candidats qui ne renoncent pas à cette hausse : ce n'est pas une mesure de ce programme. La loi du 16 août 2026 porte l'effort national de défense à 2,5 % du PIB au minimum en 2030, avec des crédits fixés année par année. En 2026, il est de 2,22 % (estimation de l'OTAN du 7 juillet 2026, pensions comprises). La hausse vaut (2,5 - 2,22) x 30,2 = 8,46 Md€ (calcul de l'auteur). La loi ne fixe rien pour 2032 : nous supposons, par convention, le niveau de 2030 maintenu. L'objectif de 3,5 % en 2035 n'a pas de crédits : il n'est pas compté."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -4504,6 +4585,44 @@
     "verdict": null,
     "detail": [
      "« Il veut mener enfin à terme la suppression de la CVAE » ; « La CVAE [...] disparaît » (site, mesure « Une loi de programmation économique, fiscale et énergétique sur dix ans », 27/08/2026, S454), sans montant ni calendrier. La CVAE disparaît déjà au 1er janvier 2030 en droit actuel (loi 2025-127, art. 62) : le coût est nul en 2032 par rapport au droit en vigueur, même repère que chez Bruno Retailleau et Marine Le Pen (calcul de l'auteur). Si la suppression était avancée avant 2030, son coût porterait sur les années 2027 à 2029, hors de l'année 2032 que mesure la grille (calendrier non trouvé). Ligne ajoutée le 7 décembre 2026 (choix de l'auteur du 7 décembre 2026)."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "VOTE-defense",
+    "rang": 16,
+    "theme": null,
+    "libelle": "Déjà voté : hausse du budget de la défense",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -8.456,
+    "compte": "-8,5",
+    "fragile": false,
+    "facon": "votee",
+    "verdict": null,
+    "detail": [
+     "Ligne commune à tous les candidats qui ne renoncent pas à cette hausse : ce n'est pas une mesure de ce programme. La loi du 16 août 2026 porte l'effort national de défense à 2,5 % du PIB au minimum en 2030, avec des crédits fixés année par année. En 2026, il est de 2,22 % (estimation de l'OTAN du 7 juillet 2026, pensions comprises). La hausse vaut (2,5 - 2,22) x 30,2 = 8,46 Md€ (calcul de l'auteur). La loi ne fixe rien pour 2032 : nous supposons, par convention, le niveau de 2030 maintenu. L'objectif de 3,5 % en 2035 n'a pas de crédits : il n'est pas compté."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "A-defense",
+    "rang": 17,
+    "theme": "Défense",
+    "libelle": "Part au-delà de la hausse déjà votée",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -15.1,
+    "compte": "-15,1",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "« Porter le budget de la défense à 3 % du PIB d'ici 2032, puis à 3,5 % en 2035 » (brochure du 02/12/2026), sans montant. La loi prévoit déjà 2,5 % : cette part est comptée à tous les candidats, sur la ligne « déjà voté ». Nous comptons ici ce que le candidat ajoute, (3 - 2,5) x 30,2 = 15,1 Md€ (calcul de l'auteur). L'objectif de 2035 est hors de l'année 2032 que mesure la grille."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -5401,6 +5520,25 @@
     "phare": false,
     "hors_annonce": false,
     "hors_mesure": false
+   },
+   {
+    "id": "VOTE-defense",
+    "rang": 46,
+    "theme": null,
+    "libelle": "Déjà voté : hausse du budget de la défense",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -8.456,
+    "compte": "-8,5",
+    "fragile": false,
+    "facon": "votee",
+    "verdict": null,
+    "detail": [
+     "Ligne commune à tous les candidats qui ne renoncent pas à cette hausse : ce n'est pas une mesure de ce programme. La loi du 16 août 2026 porte l'effort national de défense à 2,5 % du PIB au minimum en 2030, avec des crédits fixés année par année. En 2026, il est de 2,22 % (estimation de l'OTAN du 7 juillet 2026, pensions comprises). La hausse vaut (2,5 - 2,22) x 30,2 = 8,46 Md€ (calcul de l'auteur). La loi ne fixe rien pour 2032 : nous supposons, par convention, le niveau de 2030 maintenu. L'objectif de 3,5 % en 2035 n'a pas de crédits : il n'est pas compté."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
    }
   ],
   "lisnard": [
@@ -5960,6 +6098,25 @@
     "verdict": null,
     "detail": [
      "Le candidat annonce « un plan permettant de prendre en charge 20 000 enfants supplémentaires sur le quinquennat » dans des structures spécialisées, et ajoute : « Lorsque les économies liées à la démographie scolaire seront arrivées à plein régime, je propose d'y consacrer environ un milliard d'euros » (entretien à Valeurs actuelles, repris en entier par son mouvement le 18/12/2026, S555). Il n'existe aucun repère. Nous lisons ce milliard comme un montant annuel, atteint en fin de mandat (choix de l'auteur du 19/12/2026), et nous comptons 1,0 Md€ en entier : c'est un coût annoncé, et la baisse du nombre d'élèves qui doit le financer n'est pas créditée, pour tous les candidats (méthode, § 2). Autre hypothèse : un milliard en tout sur le quinquennat, soit 0,2 Md€ par an."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "VOTE-defense",
+    "rang": 30,
+    "theme": null,
+    "libelle": "Déjà voté : hausse du budget de la défense",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -8.456,
+    "compte": "-8,5",
+    "fragile": false,
+    "facon": "votee",
+    "verdict": null,
+    "detail": [
+     "Ligne commune à tous les candidats qui ne renoncent pas à cette hausse : ce n'est pas une mesure de ce programme. La loi du 16 août 2026 porte l'effort national de défense à 2,5 % du PIB au minimum en 2030, avec des crédits fixés année par année. En 2026, il est de 2,22 % (estimation de l'OTAN du 7 juillet 2026, pensions comprises). La hausse vaut (2,5 - 2,22) x 30,2 = 8,46 Md€ (calcul de l'auteur). La loi ne fixe rien pour 2032 : nous supposons, par convention, le niveau de 2030 maintenu. L'objectif de 3,5 % en 2035 n'a pas de crédits : il n'est pas compté."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -6720,13 +6877,13 @@
     "libelle": "Dépenses nouvelles : défense",
     "annonce_md": -16.0,
     "annonce": "-16,0",
-    "compte_md": -16.0,
-    "compte": "-16,0",
+    "compte_md": -7.544,
+    "compte": "-7,5",
     "fragile": false,
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "La page annonce 16 Md€ de dépenses nouvelles en 2032 pour ce poste, sans détail. C'est un coût annoncé : nous le comptons en entier (méthode, § 2, règle 5). Historique : ces dépenses nouvelles n'existaient pas dans la version du 07/12/2026."
+     "La page annonce 16 Md€ de dépenses nouvelles en 2032 pour la défense, sans détail ni point de départ. Une hausse est déjà votée, et comptée à tous les candidats sur sa propre ligne. Le tableau du plan n'a pas de ligne pour elle : nous lisons les 16 Md€ comme la comprenant, et ne comptons ici que le reste, 7,54 Md€ (choix de l'auteur du 22/12/2026). Autre hypothèse : 16 Md€ en plus de la hausse votée. Historique : 16 Md€ comptés sur cette ligne jusqu'au 21/12/2026 ; le total ne change pas."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -6898,6 +7055,25 @@
     "verdict": null,
     "detail": [
      "La page annonce 37 Md€ pour « Fin de l'assistanat », sans levier ni liste. Elle est lue comme comprenant la réforme de l'assurance chômage, que le candidat chiffre à 30 Md€ et qui a sa propre ligne : seuls les 7 Md€ restants sont portés ici, pour ne pas compter deux fois les 30 (méthode, § 2, règle 17 ; choix de l'auteur du 14/12/2026). Rien n'est compté pour ces 7 Md€, sans levier ni paramètre (règle 3). Autre hypothèse, la plus favorable au candidat : 7 Md€. Historique : mesure absente de la version du 07/12/2026."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "VOTE-defense",
+    "rang": 49,
+    "theme": null,
+    "libelle": "Déjà voté : hausse du budget de la défense",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -8.456,
+    "compte": "-8,5",
+    "fragile": false,
+    "facon": "votee",
+    "verdict": null,
+    "detail": [
+     "Ligne commune à tous les candidats qui ne renoncent pas à cette hausse : ce n'est pas une mesure de ce programme. La loi du 16 août 2026 porte l'effort national de défense à 2,5 % du PIB au minimum en 2030, avec des crédits fixés année par année. En 2026, il est de 2,22 % (estimation de l'OTAN du 7 juillet 2026, pensions comprises). La hausse vaut (2,5 - 2,22) x 30,2 = 8,46 Md€ (calcul de l'auteur). La loi ne fixe rien pour 2032 : nous supposons, par convention, le niveau de 2030 maintenu. L'objectif de 3,5 % en 2035 n'a pas de crédits : il n'est pas compté."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -7280,6 +7456,25 @@
     "verdict": null,
     "detail": [
      "Le candidat ne chiffre pas la mesure (proposition 63, « en réindexant le point d'indice sur l'inflation »). Maintenir le pouvoir d'achat a un coût nul en euros constants de 2026 : c'est la convention de la grille (calcul statique ; même traitement que chez Marine Tondelier et Jean-Luc Mélenchon), et rien n'est compté. Autre hypothèse : l'écart avec un point gelé jusqu'en 2032, soit 2,4 Md€ brut par point (Bercy) x 10,32 % d'inflation cumulée 2027-2032 (Banque de France, projections de septembre 2026, prolongées) = 24,8 Md€. Ligne ajoutée le 07/12/2026."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "VOTE-defense",
+    "rang": 20,
+    "theme": null,
+    "libelle": "Déjà voté : hausse du budget de la défense",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -8.456,
+    "compte": "-8,5",
+    "fragile": false,
+    "facon": "votee",
+    "verdict": null,
+    "detail": [
+     "Ligne commune à tous les candidats qui ne renoncent pas à cette hausse : ce n'est pas une mesure de ce programme. La loi du 16 août 2026 porte l'effort national de défense à 2,5 % du PIB au minimum en 2030, avec des crédits fixés année par année. En 2026, il est de 2,22 % (estimation de l'OTAN du 7 juillet 2026, pensions comprises). La hausse vaut (2,5 - 2,22) x 30,2 = 8,46 Md€ (calcul de l'auteur). La loi ne fixe rien pour 2032 : nous supposons, par convention, le niveau de 2030 maintenu. L'objectif de 3,5 % en 2035 n'a pas de crédits : il n'est pas compté."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -7875,6 +8070,25 @@
     "phare": false,
     "hors_annonce": false,
     "hors_mesure": false
+   },
+   {
+    "id": "VOTE-defense",
+    "rang": 31,
+    "theme": null,
+    "libelle": "Déjà voté : hausse du budget de la défense",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -8.456,
+    "compte": "-8,5",
+    "fragile": false,
+    "facon": "votee",
+    "verdict": null,
+    "detail": [
+     "Ligne commune à tous les candidats qui ne renoncent pas à cette hausse : ce n'est pas une mesure de ce programme. La loi du 16 août 2026 porte l'effort national de défense à 2,5 % du PIB au minimum en 2030, avec des crédits fixés année par année. En 2026, il est de 2,22 % (estimation de l'OTAN du 7 juillet 2026, pensions comprises). La hausse vaut (2,5 - 2,22) x 30,2 = 8,46 Md€ (calcul de l'auteur). La loi ne fixe rien pour 2032 : nous supposons, par convention, le niveau de 2030 maintenu. L'objectif de 3,5 % en 2035 n'a pas de crédits : il n'est pas compté."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
    }
   ],
   "roussel": [
@@ -7982,13 +8196,13 @@
     "libelle": "3,5 Md€ pris au budget de la défense pour l'école",
     "annonce_md": 3.5,
     "annonce": "+3,5",
-    "compte_md": 3.5,
-    "compte": "+3,5",
+    "compte_md": null,
+    "compte": "incluse dans une autre ligne",
     "fragile": false,
-    "facon": "creditee",
+    "facon": "confrontee",
     "verdict": null,
     "detail": [
-     "Le candidat finance les 90 000 enseignants par un redéploiement : « 3,5 Md€ passent du budget de la défense à celui de l'école, une fois les 90 000 postes pourvus » (Plan Jeunesse, p. 11). Le levier est précis : nous comptons 3,5 Md€ d'économie, le chiffre du candidat. Il propose aussi de « geler les budgets militaires » (ligne neutre plus bas) ; aucun de ses documents ne prévoit de hausse de ce budget. Autre hypothèse, celle du solde strict : rien."
+     "Le candidat finance les 90 000 enseignants par un redéploiement : « 3,5 Md€ passent du budget de la défense à celui de l'école, une fois les 90 000 postes pourvus » (Plan Jeunesse, p. 11). Il propose aussi de « geler les budgets militaires ». Un gel garde la dépense à son niveau de 2026, il ne la baisse pas : entre ces deux lectures de ses documents, nous retenons la moins favorable au solde (méthode, § 2) et ne comptons pas les 3,5 Md€ à part. Autre hypothèse : 3,5 Md€ d'économie, sous le niveau de 2026. Historique : 3,5 Md€ comptés jusqu'au 21/12/2026."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8579,7 +8793,7 @@
     "facon": "nul",
     "verdict": null,
     "detail": [
-     "Le candidat propose de « geler les budgets militaires » et de sortir de l'OTAN. Un gel laisse la dépense à son niveau de 2026, la référence de tous les candidats : rien n'est compté. Le prélèvement de 3,5 Md€ sur ce budget pour l'école est compté sur sa ligne."
+     "Le candidat propose de « geler les budgets militaires » et de sortir de l'OTAN. La loi votée en août 2026 prévoit une hausse de la défense, comptée à tous les autres candidats de la grille. Il y renonce : cette hausse n'est pas comptée chez lui, et la dépense reste à son niveau de 2026 (choix de l'auteur du 22/12/2026). Rien d'autre n'est compté."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -9297,25 +9511,6 @@
     "hors_mesure": false
    },
    {
-    "id": "NDA-D19",
-    "rang": 36,
-    "theme": null,
-    "libelle": "Condition militaire : formation, solde, hébergement",
-    "annonce_md": -1.0,
-    "annonce": "-1,0",
-    "compte_md": -1.0,
-    "compte": "-1,0",
-    "fragile": false,
-    "facon": "cout",
-    "verdict": null,
-    "detail": [
-     "Annonce du candidat au niveau de 2032 : 1 Md€. Nous comptons 1 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
-    ],
-    "phare": false,
-    "hors_annonce": false,
-    "hors_mesure": false
-   },
-   {
     "id": "NDA-D20",
     "rang": 37,
     "theme": null,
@@ -9331,63 +9526,6 @@
      "Verdict : sous-estimé (écart de 3 à 4,5 Md€).",
      "Coût de fonctionnement annuel du service national universel généralisé à une classe d'âge : 3,5 à 5 Md€ (Cour des comptes, septembre 2024), même repère pour tous les services obligatoires. Écart : de 3 à 4,5 Md€. Origine : donnée officielle (Cour des comptes), 2024.",
      "Dans le solde de 2032 : Le plan annonce 0,5 Md€. Même repère que pour le service national ou civique obligatoire d'Édouard Philippe, de Raphaël Glucksmann et de Gabriel Attal : le coût de fonctionnement annuel du service national universel généralisé à une classe d'âge, 3,5 à 5 Md€ (Cour des comptes, septembre 2024). Nous comptons 3,5 Md€, avec le plus petit écart de nos fourchettes (3 Md€) : notre incertitude profite au candidat. Autre hypothèse : 5 Md€. Le passage du permis de conduire, compris dans la mesure, n'est pas couvert par ce repère : non chiffré."
-    ],
-    "phare": false,
-    "hors_annonce": false,
-    "hors_mesure": false
-   },
-   {
-    "id": "NDA-D21",
-    "rang": 38,
-    "theme": null,
-    "libelle": "Budget du renseignement doublé",
-    "annonce_md": -1.0,
-    "annonce": "-1,0",
-    "compte_md": -1.0,
-    "compte": "-1,0",
-    "fragile": false,
-    "facon": "cout",
-    "verdict": null,
-    "detail": [
-     "Annonce du candidat au niveau de 2032 : 1 Md€. Nous comptons 1 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
-    ],
-    "phare": false,
-    "hors_annonce": false,
-    "hors_mesure": false
-   },
-   {
-    "id": "NDA-D22",
-    "rang": 39,
-    "theme": null,
-    "libelle": "Second porte-avions et équipements (drones, frégates)",
-    "annonce_md": -4.5,
-    "annonce": "-4,5",
-    "compte_md": -4.5,
-    "compte": "-4,5",
-    "fragile": false,
-    "facon": "cout",
-    "verdict": null,
-    "detail": [
-     "Annonce du candidat au niveau de 2032 : 4,5 Md€. Nous comptons 4,5 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
-    ],
-    "phare": false,
-    "hors_annonce": false,
-    "hors_mesure": false
-   },
-   {
-    "id": "NDA-D23",
-    "rang": 40,
-    "theme": null,
-    "libelle": "Défense portée à 2,5 % du PIB (page du 04/12/2026) au lieu de 2,3 % (plan)",
-    "annonce_md": null,
-    "annonce": "non chiffré",
-    "compte_md": -6.04,
-    "compte": "-6,0",
-    "fragile": false,
-    "facon": "auteur",
-    "verdict": null,
-    "detail": [
-     "Le plan chiffre la défense à 2,3 % du PIB, « soit environ 7 milliards d'euros à l'horizon 2032 » (lignes du plan : militaires, service civique, renseignement, porte-avions et équipements) ; une page du 04/12/2026 dit 2,5 % du PIB. Deux niveaux du candidat pour la même mesure : nous retenons 2,5 %, le plus récent et le moins favorable au solde (méthode, § 2). Les 7 Md€ du plan donnent le niveau de départ ; les 0,2 point de plus valent 0,2 x 30,2 = 6,04 Md€ avec la valeur d'un point de PIB retenue pour tous (calcul de l'auteur). Cette convention, sur le PIB de 2026, minore plutôt l'écart en euros de 2032. Nous comptons 6,04 Md€. La page finance par cette hausse ses « 15 mesures », dont les « deux porte-avions » et la garde nationale : elles sont dans cette enveloppe et ne sont pas comptées à part. Autre hypothèse : aucun coût au-delà des 7 Md€ du plan, seul niveau que le candidat chiffre pour 2032, la page ne datant pas les 2,5 %."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -10287,6 +10425,25 @@
     "verdict": null,
     "detail": [
      "Annoncée, non chiffrable : coût du dispositif non publié. Rien n'est compté."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "VOTE-defense",
+    "rang": 90,
+    "theme": null,
+    "libelle": "Déjà voté : hausse du budget de la défense",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -8.456,
+    "compte": "-8,5",
+    "fragile": false,
+    "facon": "votee",
+    "verdict": null,
+    "detail": [
+     "Ligne commune à tous les candidats qui ne renoncent pas à cette hausse : ce n'est pas une mesure de ce programme. La loi du 16 août 2026 porte l'effort national de défense à 2,5 % du PIB au minimum en 2030, avec des crédits fixés année par année. En 2026, il est de 2,22 % (estimation de l'OTAN du 7 juillet 2026, pensions comprises). La hausse vaut (2,5 - 2,22) x 30,2 = 8,46 Md€ (calcul de l'auteur). La loi ne fixe rien pour 2032 : nous supposons, par convention, le niveau de 2030 maintenu. L'objectif de 3,5 % en 2035 n'a pas de crédits : il n'est pas compté."
     ],
     "phare": false,
     "hors_annonce": false,

@@ -40,40 +40,40 @@
    "fichier": "tables/sources.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Sources citées. Un identifiant n'est jamais réattribué. archive et empreinte : copie dans le dépôt privé presidentielle-2027-sources.",
-   "lignes": 554,
+   "lignes": 557,
    "depot": "donnees/sources.csv",
-   "octets": 202961,
-   "sha256": "7c52ebb5bed20b997c5e343f6a1d6537d6a129be33851031c27ff6d60297d241",
+   "octets": 204415,
+   "sha256": "353299b3280c1f3b6992c3c6d4d75df939e0f7676ca46d26a9e8e4cf2fbedc08",
    "adresse": "https://chiffrage2027.fr/donnees/tables/sources.csv"
   },
   {
    "fichier": "tables/mesures_types.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Catalogue commun des mesures types : un repère appartient à une mesure type, pas à un candidat.",
-   "lignes": 157,
+   "lignes": 158,
    "depot": "donnees/mesures_types.csv",
-   "octets": 17581,
-   "sha256": "20ed4c70bd1933d9f5ee4523b243b23f3a4e7fee2e9083885500a7ef49091463",
+   "octets": 17709,
+   "sha256": "06dc8ce588aa98d1815c40c2a580fabff2d91cc74dc11809d4f406e8ca2b8a56",
    "adresse": "https://chiffrage2027.fr/donnees/tables/mesures_types.csv"
   },
   {
    "fichier": "tables/reperes.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Chiffres de comparaison. valeur_min et valeur_max en Md€ (grandeur de la mesure, sans signe), ou repère unitaire dont la valeur est un paramètre de méthode (parametre_methode x facteur, en € par unité).",
-   "lignes": 169,
+   "lignes": 171,
    "depot": "donnees/reperes.csv",
-   "octets": 36990,
-   "sha256": "fb51f6b8abeaad2613bddf7ba28fc37e8f99a1741ff2ed211db8e8b15225fb27",
+   "octets": 37575,
+   "sha256": "e44404645db91c5da814704c5cf737c69ef09ef1e6c5b97aa11b616fdde09fb2",
    "adresse": "https://chiffrage2027.fr/donnees/tables/reperes.csv"
   },
   {
    "fichier": "tables/mesures.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Une ligne par mesure d'un candidat (ligne de la grille). regle : règle de la méthode appliquée ; sens : effet sur le solde public.",
-   "lignes": 602,
+   "lignes": 614,
    "depot": "donnees/mesures.csv",
-   "octets": 610988,
-   "sha256": "4afbc7d22e129a36ebd71f4f667e23da149c5de881d4d6372faa0820f7688205",
+   "octets": 622484,
+   "sha256": "d5e94b444901d3dbf68242021c0745b876b86f3049737ba1e71af336b4413b60",
    "adresse": "https://chiffrage2027.fr/donnees/tables/mesures.csv"
   },
   {
@@ -90,20 +90,20 @@
    "fichier": "tables/lectures.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Lectures propres à une ligne : valeur publiée que les règles générales du moteur ne redonnent pas, avec son motif. nature : lecture documentée (règle ou décision écrite), ou asymétrie (à corriger par une correction datée).",
-   "lignes": 133,
+   "lignes": 135,
    "depot": "donnees/lectures.csv",
-   "octets": 72699,
-   "sha256": "332345f8902138890f78e08e968ab97162428b6189938b79acb4d812e08e5144",
+   "octets": 73026,
+   "sha256": "e59771cc079f04405307bf6ae47c35da43d86a3d03c9ad3f457f9ff4e55e8e39",
    "adresse": "https://chiffrage2027.fr/donnees/tables/lectures.csv"
   },
   {
    "fichier": "tables/variantes.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Variantes de calcul publiées à côté du solde. générique : même définition pour tous ; propre : substitutions de valeurs pour les lignes nommées (null = bout favorable de la ligne).",
-   "lignes": 136,
+   "lignes": 150,
    "depot": "donnees/variantes.csv",
-   "octets": 11188,
-   "sha256": "01f6d1e35cffdea7f88da1a8b2ff74073d9616c1faf4333bf78cd87cd831cab0",
+   "octets": 12661,
+   "sha256": "02c5e47d512a3a29ca9598324a5b019a17690cb9b3926bad38eafc48946db141",
    "adresse": "https://chiffrage2027.fr/donnees/tables/variantes.csv"
   },
   {
@@ -112,8 +112,8 @@
    "description": "Textes rédigés des lignes affichées dans les fiches (verdict, chiffre de comparaison, traitement). Les nombres de ces textes sont contrôlés contre les sorties.",
    "lignes": 235,
    "depot": "donnees/fiches_lignes.csv",
-   "octets": 186564,
-   "sha256": "099571e1fa8e542567d0c2c980b120ba6d2f7931a48910a794666cc48841db70",
+   "octets": 186713,
+   "sha256": "3fb9b0536850898bea6b02693fffcf59eaa9d022e223b8351b1f56ca60f15674",
    "adresse": "https://chiffrage2027.fr/donnees/tables/fiches_lignes.csv"
   },
   {
@@ -152,8 +152,8 @@
    "description": "Remarques de calcul affichées dans la fiche de chaque candidat (textes rédigés, contrôlés contre les sorties).",
    "lignes": 75,
    "depot": "donnees/remarques.csv",
-   "octets": 38069,
-   "sha256": "3c7c80d4aee35741a1bf6e0cc7e476cb1bb742a553ed7fa5ec92ca943de49c39",
+   "octets": 38216,
+   "sha256": "2e18e48fd3cd0ba0464c8fc2ff944b04eddd9200f19e6b1dc5e79c25ca924124",
    "adresse": "https://chiffrage2027.fr/donnees/tables/remarques.csv"
   },
   {
@@ -270,40 +270,40 @@
    "fichier": "tables/decisions.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Décisions et arbitrages datés (registre des arbitrages délégués ; les décisions de l'auteur sont au journal des décisions).",
-   "lignes": 327,
+   "lignes": 337,
    "depot": "donnees/decisions.csv",
-   "octets": 264585,
-   "sha256": "6cfe201257e134103add77551336d921de6e87c5232b4d1175e12f9fb524dc60",
+   "octets": 268097,
+   "sha256": "766932d0256d0f74f1bc0414335561e9d1382df7c5240e1ccf9734b62b78840d",
    "adresse": "https://chiffrage2027.fr/donnees/tables/decisions.csv"
   },
   {
    "fichier": "tables/historique.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Sections datées du rapport (annexe F, annonces modifiées par les candidats ; les corrections sont dans la table corrections depuis le 07/12/2026) : une ligne garde la valeur de sa date, elle n'est jamais recalculée depuis le jeu du jour. Table d'ajout : on ajoute des lignes, on ne réécrit pas les anciennes.",
-   "lignes": 89,
+   "lignes": 90,
    "depot": "donnees/historique.csv",
-   "octets": 33943,
-   "sha256": "65f7d186f39311beb3dc1c0929ec1016747128b43ed80509f3632f0c489c7ec2",
+   "octets": 34488,
+   "sha256": "4d43aebdb638bc33690e6272f1c447fdb1e006956927cf982b7c0f972a92590e",
    "adresse": "https://chiffrage2027.fr/donnees/tables/historique.csv"
   },
   {
    "fichier": "tables/corrections.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Section « Corrections » du rapport et page /corrections/ (depuis le 07/12/2026 ; avant, dans la table historique). Une ligne par paragraphe, ligne de tableau ou point de liste d'une correction, dans l'ordre (ligne). date : jour de la correction ; rubrique : erreur (erreur, oubli ou texte inexact corrigé, données de contexte mises à jour), annonce (document ou annonce d'un candidat lu, candidatures), methode (règle, repère, choix de calcul, présentation). resume : une phrase « ce qui change pour le lecteur », sur la première ligne de la correction, obligatoire après le 07/12/2026. Table d'ajout : une ligne datée n'est jamais réécrite.",
-   "lignes": 331,
+   "lignes": 332,
    "depot": "donnees/corrections.csv",
-   "octets": 222522,
-   "sha256": "81aa8592dc5c212289dae2a6ef69ffc766f7249bd1fb5ac0bc11d777fcd518a3",
+   "octets": 224389,
+   "sha256": "0242348538859b789cf29e11002fada1435caaf4a1f5464b4cab4dc2f1cbee4f",
    "adresse": "https://chiffrage2027.fr/donnees/tables/corrections.csv"
   },
   {
    "fichier": "tables/corrections_lettres.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Lettres principales qui ont bougé (« Ça tient ? », « Chiffres fiables ? »), telles que la correction nommée les écrit ; tableau en tête de la section « Corrections ». Ni les variantes de calcul ni le solde avec les mesures juridiquement fragiles.",
-   "lignes": 18,
+   "lignes": 27,
    "depot": "donnees/corrections_lettres.csv",
-   "octets": 1767,
-   "sha256": "bda3c0a9697fbc608b00dad359800ed8b84e03e0392a648d5a11cb5935837e8a",
+   "octets": 2820,
+   "sha256": "28096f39fa6caee6d1c3fc22e39be1d405e2929d54dabe57e09adf1d70d52f60",
    "adresse": "https://chiffrage2027.fr/donnees/tables/corrections_lettres.csv"
   },
   {
@@ -330,10 +330,10 @@
    "fichier": "tables/facons_de_compter.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Façons de compter une mesure dans le solde de 2032, telles que la page d'un candidat les affiche dans « Les mesures, une par une » (choix de l'auteur du 09/12/2026). Elles regroupent les règles de calcul d'une ligne (colonne regle de la table mesures) sans en changer aucune. condition : « fragile » (toute ligne juridiquement fragile, quelle que soit sa règle), « remplacée » (ligne exclue du solde annoncé parce qu'une annonce plus récente la remplace), « creuse » ou « réduit » (selon le signe du montant compté), « toutes ».",
-   "lignes": 8,
+   "lignes": 9,
    "depot": "donnees/facons_de_compter.csv",
-   "octets": 2499,
-   "sha256": "6f6bd98c82ee9430749495799584d3b4034ec8e5425e3c879c308697ab7d38ee",
+   "octets": 2755,
+   "sha256": "712145d79ecf20abf0759343e071a64ad7d6bedf10199cd53c6a27dadd9f33fc",
    "adresse": "https://chiffrage2027.fr/donnees/tables/facons_de_compter.csv"
   },
   {
@@ -351,8 +351,8 @@
    "format": "JSON",
    "description": "Schéma des tables : colonnes, types, clés, références, description de chaque table.",
    "depot": "donnees/schema.json",
-   "octets": 27978,
-   "sha256": "1be8b7704d56a38190169fa46023ff3999f1618bacf16ede3e0a89f76d200a43",
+   "octets": 28007,
+   "sha256": "17efeba2b6353c608338fc068205e21a4475d2fc376d4ba2bb258d8c5b804d2f",
    "adresse": "https://chiffrage2027.fr/donnees/tables/schema.json"
   },
   {
@@ -360,8 +360,8 @@
    "format": "Markdown",
    "description": "Mode d'emploi des tables et règles de calcul.",
    "depot": "donnees/LISEZ-MOI.md",
-   "octets": 15260,
-   "sha256": "0acfd832faabcefc3e40dd38b0acd10c35b10186c94723870b4a57fbea96d854",
+   "octets": 15719,
+   "sha256": "d43c265ba2dc0c82f38783402b3e7f676808e3240a6c90dae5ab3407d4b0e9eb",
    "adresse": "https://chiffrage2027.fr/donnees/tables/LISEZ-MOI.md"
   },
   {
@@ -369,8 +369,8 @@
    "format": "JSON",
    "description": "La grille calculée : pour chaque candidat, les deux soldes, les lettres (noms de calcul), les variantes de calcul et le détail ligne par ligne.",
    "depot": "sorties/grille.json",
-   "octets": 512634,
-   "sha256": "4b4a6f4651c2a3f7d76fa6de77464129e86bf7f32c5e5cf5cfc9ee0722f54de6",
+   "octets": 520820,
+   "sha256": "392b50fa62095e50cf03c8f3fa474f8fd68204e6717fe6a105b1a7930147ca98",
    "adresse": "https://chiffrage2027.fr/donnees/grille.json"
   },
   {
@@ -378,8 +378,8 @@
    "format": "JSON",
    "description": "L'axe « Et le déficit ? » tel qu'il s'affiche : pour chaque candidat de la grille, le libellé (mot, montant, part du chemin vers 3 %), ses phrases de réserve, et le libellé des autres soldes publiés (avec les mesures fragiles, choix de calcul).",
    "depot": "sorties/axe_deficit.json",
-   "octets": 17874,
-   "sha256": "a27c83ae37d82962381745641a068667459c217b5ba927e101ca064f70f66a37",
+   "octets": 17879,
+   "sha256": "9a9d679068b3b31d5d569faef071f82edf5914897594d7e2e8d55bf7712a3305",
    "adresse": "https://chiffrage2027.fr/donnees/axe_deficit.json"
   },
   {
@@ -387,8 +387,8 @@
    "format": "JSON",
    "description": "Le jeu publié, celui que les pages « Le budget » et « Et pour moi ? » embarquent : candidats, mesures, budget, ménages, textes de méthode.",
    "depot": "sorties/presidentielle2027_simulateur.json",
-   "octets": 819585,
-   "sha256": "4e2385656d2372069c68cd462105aa0875757833624adaa90ab49cc6df1fac52",
+   "octets": 822662,
+   "sha256": "2b2d631339c83425923c306e0f52783c9acfc39276cf9414e67706d83b59ba5e",
    "adresse": "https://chiffrage2027.fr/donnees/presidentielle2027_simulateur.json"
   }
  ]
