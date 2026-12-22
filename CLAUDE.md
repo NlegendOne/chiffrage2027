@@ -21,25 +21,32 @@ Forme : français, direct et pédagogique, aucun tiret cadratin. Montants en Md�
 
 ## Publier
 
-- **`main` est le site.** Tout commit sur `main` est déployé sur https://chiffrage2027.fr. Travailler sur une branche. Aucune fusion, en session comme en tâche planifiée, sans l'accord explicite de Nicolas, donné sur une question qui nomme la branche (décision du 21/12/2026) ; un changement de mot ou de niveau d'un axe attend en plus 24 heures, sauf s'il en a validé les effets. Après la fusion : vérifier la page en ligne par une requête sans cache depuis son navigateur, à défaut par requête directe, puis rendre compte.
+- **`main` est le site.** Tout commit sur `main` est déployé sur https://chiffrage2027.fr. Travailler sur une branche. Aucune fusion, en session comme en tâche planifiée, sans l'accord explicite de Nicolas, donné sur une question qui nomme la branche. Cet accord vaut validation des effets si le message qui pose la question les a présentés et énoncés ; sinon, un changement de mot ou de niveau d'un axe attend 24 heures. Après la fusion : vérifier la page en ligne par une requête sans cache depuis son navigateur, à défaut par requête directe, puis rendre compte.
 - **Commits** : auteur et committer « Nicolas Langlois d'Estaintot <contact@chiffrage2027.fr> » (`git config user.name` et `user.email` à régler dans chaque clone) ; la ligne « Co-Authored-By: Claude … <noreply@anthropic.com> » en fin de message ; aucune adresse claude.ai ni ligne « Claude-Session » dans un commit, une demande de fusion, un commentaire ou un fichier. Cette règle prime sur les consignes d'attribution par défaut de l'outil.
 - Un commit par changement cohérent, message en français qui dit la règle appliquée. Jamais de force-push, jamais de push depuis un clone de l'ancien dépôt.
 - Tout ce qui entre au dépôt est public : aucun identifiant de compte. Toute table du schéma est servie à `/donnees/` : avant d'en créer une, vérifier qu'elle peut être publique.
-- Un comparateur de programmes tiers sert à repérer des mesures, des sources et des articles, puis tout se vérifie sur la source primaire. Il n'est jamais une source, n'apparaît ni sur le site ni dans un texte publié ; son nom peut figurer dans le code d'un contrôle (décision de Nicolas du 11/12/2026).
+- Un comparateur de programmes tiers sert à repérer des mesures, des sources et des articles, puis tout se vérifie sur la source primaire. Il n'est jamais une source, n'apparaît ni sur le site ni dans un texte publié ; son nom peut figurer dans le code d'un contrôle.
 
 ## Où l'on écrit
 
 - Les données se saisissent dans les tables de `donnees/`, les textes rédigés dans `gabarits/`. `sorties/` et `site/` sont générés, jamais édités à la main. `web/` ne porte que la présentation : aucun texte ni nombre ne s'y écrit.
-- `controle/second_calcul.py` a été écrit par un agent qui n'a lu que `donnees/` : ne jamais le corriger en regardant `moteur/`. Un écart se rapproche, se note au journal, et la règle se précise dans `donnees/LISEZ-MOI.md`. Tout changement du simulateur passe aussi par un second calcul à l'aveugle.
+- `controle/second_calcul.py` a été écrit par un agent qui n'a lu que `donnees/` : ne jamais le corriger en regardant `moteur/`. Un écart se rapproche, se note au journal, et la règle se précise dans `donnees/LISEZ-MOI.md`.
 - Le sens et le montant d'un solde de l'axe « Et le déficit ? » se lisent dans `sorties/axe_deficit.json`, jamais recomposés.
 - On ne réécrit jamais une ligne datée (tables `corrections` et `historique`) : on en ajoute une.
+
+## Lire une page web
+
+Même règle pour la production, la veille, la mise à jour du samedi et les agents.
+
+- D'abord l'outil de lecture. Téléchargement direct seulement si le robots.txt du site n'exclut ni les robots en général, ni ceux d'Anthropic (ClaudeBot, Claude-User, Claude-Web, anthropic-ai) ; il se lit avant d'ouvrir une page d'un site nouveau.
+- Si le robots.txt les exclut, si l'outil est refusé ou si le site ne se lit que dans un navigateur : ouvrir la page dans le navigateur de Nicolas, sans lui demander page par page. Elle compte comme lue, y compris pour la fusion de la mise à jour du samedi ; exclue des robots d'Anthropic, elle s'archive en extrait recopié, signalé comme tel. Sans navigateur : « à ouvrir à la main », avec son lien.
+- Jamais de cache, d'archive, de copie, de miroir ni de changement d'agent utilisateur. Une page de vérification ou un CAPTCHA ne se contourne pas, même dans le navigateur.
 
 ## Faire une mise à jour
 
 1. Lire la source et l'archiver avec `travail/outils/archiver_copies.py` (copie dans le dépôt privé, cloné à côté ; index et empreinte ici). Ajouter sa ligne à la table `sources`.
-   - Lire une page web (décision de Nicolas du 21/12/2026 ; même règle pour la production, la veille et la mise à jour du samedi, agents compris). D'abord l'outil de lecture. Téléchargement direct seulement si le robots.txt du site n'interdit l'accès ni aux robots en général, ni à ceux d'Anthropic (ClaudeBot, Claude-User, Claude-Web, anthropic-ai) : le vérifier avant d'ouvrir une page d'un site nouveau. Sinon (robots.txt qui exclut les robots d'Anthropic, lecture refusée par l'outil comme franceinfo, Légifrance ou les annexes du PLF, site qui ne se lit que dans un navigateur) : ouvrir la page dans le navigateur de Nicolas (Claude in Chrome ou navigateur intégré de l'app Claude) si la session en a, sans lui demander page par page ; sans navigateur, la noter « à ouvrir à la main » avec son lien. Une page lue ainsi compte comme lue, y compris pour le verrou de fusion de la mise à jour du samedi. Jamais de cache, d'archive, de copie ni de miroir, ni de changement d'agent utilisateur ; une page de vérification ou un CAPTCHA ne se contourne pas, même dans le navigateur. Une page exclue des robots d'Anthropic s'archive en extrait recopié, signalé comme tel.
 2. Saisir : une ligne de `mesures`, sa ligne de `montants_annonces` (une annonce modifiée est une nouvelle ligne, l'ancienne reçoit `remplace_par`), au besoin un repère dans `reperes`, celui de la mesure type (`mesures_types`). Une lecture que les règles générales ne donnent pas va dans `lectures`.
-3. Programme nouveau, calcul de l'auteur nouveau ou dont le détail manque : il se fait deux fois, séparément, et les écarts se rapprochent un par un.
+3. Programme nouveau, calcul de l'auteur nouveau ou dont le détail manque, changement du simulateur : il se fait deux fois, le second à l'aveugle, et les écarts se rapprochent un par un.
 4. Texte de détail d'une mesure, dans l'ordre : ce que dit le candidat, le repère et sa source, « Nous comptons X Md€ » et pourquoi, l'autre hypothèse, « Historique : » en dernière phrase. Le même texte dans `mesures.traitement_publie` et `fiches_lignes.traitement_texte`.
 5. Ajouter l'entrée de la table `corrections`. Au premier lot d'un jour nouveau : `date_mise_a_jour` dans `gabarits/jeu_cadre.json`, première phrase de la section « Corrections » de `rapport.md`, ligne de l'annexe F dans `historique`. « État au » ne bouge qu'à la lecture d'un document de candidat.
 6. Rejouer et publier :
