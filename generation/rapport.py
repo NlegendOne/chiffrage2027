@@ -489,7 +489,7 @@ def messages_cles(jeu, G):
     verifie(not any("zucman" in v["variante"].lower() for cid in ct for v in ct[cid]["variantes_qui_changent_la_lettre"]), "la taxe Zucman ne change plus aucune lettre")
     # message 5
     g = lambda cid: G[cid]["il_dit_vrai"]
-    verifie(vr["attal"]["lettre"] == "C" and 0.45 <= vr["attal"]["taux"] < 0.50, "Gabriel Attal « enjolivé », juste sous le seuil")
+    verifie(vr["attal"]["lettre"] == "D" and 0.50 < vr["attal"]["taux"] <= 0.55, "Gabriel Attal « très enjolivé », juste au-dessus du seuil")
     verifie(g("le-pen")["lettre"] == "B" and g("le-pen")["lettre_max"] == "D", "Marine Le Pen « plutôt fiable » au bas, « très enjolivée » à l'autre bout")
     verifie((g("melenchon")["lettre"], g("melenchon")["lettre_milieu"], g("melenchon")["lettre_max"]) == ("D", "D", "D") and 0.50 <= g("melenchon")["taux"] < 0.55, "Jean-Luc Mélenchon « très enjolivé » d'un bout à l'autre, juste au-dessus du seuil au bas")
     verifie(all((g(c)["lettre"], g(c)["lettre_milieu"], g(c)["lettre_max"]) == ("B", "C", "C") for c in ("zemmour",)), "Éric Zemmour")

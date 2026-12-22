@@ -6,6 +6,26 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 23/12/2026, suite | **Recettes de CSG et prestations de 2025.** La CSG sur les",
+"nombres": [
+"110,7",
+"107,1",
+"-85,74",
+"-87,66",
+"-62,38",
+"-65,95",
+"-98,23",
+"-98,87",
+"-229,61",
+"-229,65",
+"+31,10",
+"+31,20",
+"36,09",
+"34,92"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 23/12/2026 | **Nicolas Dupont-Aignan, page « Santé » et livrets.** Industrie p",
 "nombres": [
 "2",
@@ -630,6 +650,11 @@
 {
 "section": "### Résultats qui ont changé",
 "debut": "| Date | Candidat | Axe | Avant | Après | Correction |",
+"nombres": []
+},
+{
+"section": "### Résultats qui ont changé",
+"debut": "| 23 décembre 2026 | Gabriel Attal | « Chiffres fiables ? » | enjolivés | très e",
 "nombres": []
 },
 {
@@ -2668,6 +2693,47 @@
 "section": "### Méthode, choix de calcul et présentation",
 "debut": "**Ce qui change dans la méthode.** Un « solde strict » est publié à côté du sold",
 "nombres": []
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Recettes de CSG et prestations de 2025. Attal : ses chiffres passent ",
+"nombres": [
+"49,7",
+"53,3",
+"-85,74",
+"-87,66",
+"-62,38",
+"-65,95",
+"-98,23",
+"-98,87",
+"0,2"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Recettes de CSG et prestations de 2025 : cinq soldes et un niveau changent (23",
+"nombres": [
+"110,7",
+"107,1",
+"-62,38",
+"-65,95",
+"-85,74",
+"-87,66",
+"40",
+"67,8",
+"65,8",
+"49,7",
+"53,3",
+"-98,23",
+"-98,87",
+"-229,61",
+"-229,65",
+"+31,10",
+"+31,20",
+"120",
+"36,09",
+"34,92"
+]
 },
 {
 "section": "### Erreurs corrigées et données mises à jour",

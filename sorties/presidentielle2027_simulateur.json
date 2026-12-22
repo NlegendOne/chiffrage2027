@@ -3063,9 +3063,9 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -229.61,
+          "solde_2032_md": -229.65,
           "solde_2032_points": -7.6,
-          "solde_avec_fragiles_md": -214.61,
+          "solde_avec_fragiles_md": -214.65,
           "solde_avec_fragiles_points": -7.11,
           "part_du_chemin": null,
           "mesures_fragiles": [
@@ -3080,7 +3080,7 @@
             "solde_points": 0.54,
             "annonces_chiffrees": 34,
             "mention": null,
-            "ecart_md": 245.96,
+            "ecart_md": 246.0,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -3092,7 +3092,7 @@
               },
               {
                 "poste": "chiffres corrigés par un repère",
-                "montant_md": 61.55
+                "montant_md": 61.59
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
@@ -3107,7 +3107,7 @@
             "annonce_globale": null,
             "bilan_candidat": null
           },
-          "solde_strict_md": -229.61,
+          "solde_strict_md": -229.65,
           "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
@@ -3116,9 +3116,9 @@
           "lignes_confrontees": 16,
           "mention": null,
           "montant_confronte_md": 119.0,
-          "ecarts_md": 61.551,
-          "taux": 0.51724,
-          "calcul": "61,551 ÷ 119,0 = 51,7 %"
+          "ecarts_md": 61.591,
+          "taux": 0.51757,
+          "calcul": "61,591 ÷ 119,0 = 51,8 %"
         },
         "transparence": {
           "oui": 4,
@@ -3378,17 +3378,17 @@
           "nature": "coût",
           "chiffre_candidat_md": 8.0,
           "categorie": "sous-estimé",
-          "verdict": "sous-estimé d'au moins 34,19 Md€",
-          "repere": "Le document de LFI (automne 2026) annonce pensions, allocations familiales et APL « rehaussées de 10 % » pour 8 Md€. Lecture littérale, la moins favorable au solde (méthode, § 2) : 10 % des pensions de retraite (401 Md€ en 2025, COR), des allocations familiales (13,8 Md€ en 2024, DREES) et de l'APL (7,1 Md€ en 2024, DREES) font 42,19 Md€ ; 43,07 Md€ avec l'ALS et l'ALF (calcul de l'auteur) ; l'imprécision du candidat ne le protège pas.",
+          "verdict": "sous-estimé d'au moins 34,23 Md€",
+          "repere": "Le document de LFI (automne 2026) annonce pensions, allocations familiales et APL « rehaussées de 10 % » pour 8 Md€. Lecture littérale, la moins favorable au solde (méthode, § 2) : 10 % des pensions de retraite (401 Md€ en 2025, COR), des allocations familiales (13,8 Md€ en 2025, DREES) et de l'APL (7,5 Md€ en 2025, DREES) font 42,23 Md€ ; 43,12 Md€ avec l'ALS et l'ALF (calcul de l'auteur) ; l'imprécision du candidat ne le protège pas.",
           "origine_comparaison": "calcul de l'auteur à partir de données officielles (COR ; DREES)",
-          "annee_comparaison": "2024 et 2025",
-          "traitement_solde_2032": "Le candidat écrit : « nous indexerons toutes les pensions, allocations familiales et APL, qui seront rehaussées de 10 % (8 milliards d'euros) » (document de LFI, automne 2026) ; L'Avenir en commun ne cite que les APL à +10 %. Entre les deux lectures, nous retenons la lecture littérale, la moins favorable au solde (méthode, § 2) : 10 % des pensions de retraite de base et complémentaire, droits directs et dérivés (401 Md€ en 2025, COR), des allocations familiales (13,8 Md€ en 2024, DREES) et de l'aide personnalisée au logement (7,1 Md€ en 2024, DREES). Nous comptons 42,19 Md€ (calcul de l'auteur), l'APL étant lue au sens strict du sigle. Autre hypothèse : 43,07 Md€ avec les deux autres aides au logement, l'ALS et l'ALF (5,5 et 3,3 Md€ en 2024, DREES). Les pensions d'invalidité ne sont pas comptées. Historique : jusqu'au 17/12/2026, nous comptions 40 Md€, 10 % des « quelque 400 Md€ » de dépenses de retraite de 2024 selon l'iFRAP, sans les allocations familiales ni l'APL.",
+          "annee_comparaison": "2025",
+          "traitement_solde_2032": "Le candidat écrit : « nous indexerons toutes les pensions, allocations familiales et APL, qui seront rehaussées de 10 % (8 milliards d'euros) » (document de LFI, automne 2026) ; L'Avenir en commun ne cite que les APL à +10 %. Entre les deux lectures, nous retenons la lecture littérale, la moins favorable au solde (méthode, § 2) : 10 % des pensions de retraite de base et complémentaire, droits directs et dérivés (401 Md€ en 2025, COR), des allocations familiales (13,8 Md€ en 2025, DREES) et de l'aide personnalisée au logement (7,5 Md€ en 2025, DREES). Nous comptons 42,23 Md€ (calcul de l'auteur), l'APL étant lue au sens strict du sigle. Autre hypothèse : 43,12 Md€ avec les deux autres aides au logement, l'ALS et l'ALF (5,6 et 3,3 Md€ en 2025, DREES). Les pensions d'invalidité ne sont pas comptées. Historique : jusqu'au 17/12/2026, nous comptions 40 Md€, 10 % des « quelque 400 Md€ » de dépenses de retraite de 2024 selon l'iFRAP, sans les allocations familiales ni l'APL ; jusqu'au 22/12/2026, 42,19 Md€, avec les aides de 2024.",
           "fragile": false,
           "compte_pour_il_dit_vrai": true,
-          "ecart_min_md": 34.19,
-          "ecart_max_md": 35.07,
-          "repere_min_md": 42.19,
-          "repere_max_md": 43.07
+          "ecart_min_md": 34.23,
+          "ecart_max_md": 35.12,
+          "repere_min_md": 42.23,
+          "repere_max_md": 43.12
         },
         {
           "id": "D-chomage",
@@ -3975,10 +3975,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -98.23,
-          "solde_2032_points": -3.25,
-          "solde_avec_fragiles_md": -78.23,
-          "solde_avec_fragiles_points": -2.59,
+          "solde_2032_md": -98.87,
+          "solde_2032_points": -3.27,
+          "solde_avec_fragiles_md": -78.87,
+          "solde_avec_fragiles_points": -2.61,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -3996,11 +3996,11 @@
             "solde_points": -1.52,
             "annonces_chiffrees": 5,
             "mention": null,
-            "ecart_md": 52.23,
+            "ecart_md": 52.87,
             "postes": [
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 43.77
+                "montant_md": 44.41
               },
               {
                 "poste": "hausse déjà votée, commune à tous",
@@ -4011,7 +4011,7 @@
             "annonce_globale": null,
             "bilan_candidat": null
           },
-          "solde_strict_md": -98.23,
+          "solde_strict_md": -98.87,
           "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
@@ -4886,18 +4886,18 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -85.74,
-          "solde_2032_points": -2.84,
-          "solde_avec_fragiles_md": -85.74,
-          "solde_avec_fragiles_points": -2.84,
+          "solde_2032_md": -87.66,
+          "solde_2032_points": -2.9,
+          "solde_avec_fragiles_md": -87.66,
+          "solde_avec_fragiles_points": -2.9,
           "part_du_chemin": null,
           "mesures_fragiles": [],
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "Les trois étages du tableau lus comme des niveaux annuels et crédités en entier (150 Md€)",
-              "solde_md": 42.41,
+              "solde_md": 40.49,
               "lettre": "B",
-              "solde_avec_fragiles_md": 42.41,
+              "solde_avec_fragiles_md": 40.49,
               "lettre_avec_fragiles": "B"
             }
           ],
@@ -4906,7 +4906,7 @@
             "solde_points": 0.85,
             "annonces_chiffrees": 9,
             "mention": null,
-            "ecart_md": 111.39,
+            "ecart_md": 113.31,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -4914,7 +4914,7 @@
               },
               {
                 "poste": "chiffres corrigés par un repère",
-                "montant_md": 26.73
+                "montant_md": 28.65
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
@@ -4935,18 +4935,18 @@
               "pourquoi": "98 de ces 150 Md€ sont des « économies cumulées sur la période 2029-2032 », ramenées ici à une année (24,5, soit 73,5 de moins) ; ses coûts chiffrés viennent en moins : suppression de la CSG sur les salaires (40), part publique du plan d'intelligence artificielle (7,7), revalorisation des professeurs (2,5), 1 000 € à la naissance (0,66)"
             }
           },
-          "solde_strict_md": -95.74,
+          "solde_strict_md": -97.66,
           "credite_au_seul_chiffre_md": 10.0
         },
         "il_dit_vrai": {
-          "lettre": "C",
+          "lettre": "D",
           "rien_a_verifier": false,
           "lignes_confrontees": 4,
           "mention": null,
           "montant_confronte_md": 53.75,
-          "ecarts_md": 26.73,
-          "taux": 0.4973,
-          "calcul": "26,73 ÷ 53,75 = 49,7 %"
+          "ecarts_md": 28.65,
+          "taux": 0.53302,
+          "calcul": "28,65 ÷ 53,75 = 53,3 %"
         },
         "transparence": {
           "oui": 5,
@@ -5048,16 +5048,16 @@
           "chiffre_candidat_md": 40.0,
           "categorie": "sous-estimé",
           "verdict": "sous-estimé",
-          "repere": "La brochure « Un temps d'avance » du 02/12/2026 écrit « jusqu'à 270 € d'augmentation nette par mois pour tous les salariés, en supprimant la CSG sur les revenus d'activité » (engagement n° 10) et « la suppression de la CSG sur les salaires inférieurs à 3 000 € bruts coûte environ 40 Mds€ » (p. 17). Son site précise depuis que la CSG tombe pour « tous les salariés, sur les 3 000 premiers euros bruts de leur salaire » (page mise à jour le 19/12/2026) : la CSG (9,2 % de 98,25 % du salaire brut) est supprimée pour tous les salariés sur la part du salaire qui ne dépasse pas 3 000 € bruts, soit un gain plafonné à 271 € par mois : 65,83 Md€ (calcul de l'auteur : CSG prélevée sur les salaires, 91 Md€, d'après la DREES, 2024, et la Commission des comptes de la Sécurité sociale, juin 2025 ; part du salaire sous le plafond d'après la distribution des salaires en équivalent temps plein, Insee) ; 68,72 Md€ en comptant tout sauf les indépendants. Le 16/11/2026, le candidat parlait d'une suppression sans plafond, « en moyenne 270 euros », pour « autour de 50 milliards » (91 Md€ selon le même calcul). Aucun chiffrage de tiers trouvé.",
-          "origine_comparaison": "calcul de l'auteur à partir de données officielles (DREES, Commission des comptes de la Sécurité sociale, Insee)",
-          "annee_comparaison": "2024",
-          "traitement_solde_2032": "La brochure du 02/12/2026 promet « jusqu'à 270 € d'augmentation nette par mois pour tous les salariés » (engagement n° 10) et chiffre « la suppression de la CSG sur les salaires inférieurs à 3 000 € bruts » à « environ 40 Mds€ » (p. 17). Son site le précise depuis : la CSG tombe pour « tous les salariés, sur les 3 000 premiers euros bruts de leur salaire » (page mise à jour le 19/12/2026), soit un gain de 271 € par mois au plus (9,2 % de 98,25 % de 3 000 €). Nous comptons 65,83 Md€ (calcul de l'auteur : même base que la ligne de Zemmour, CSG d'activité de 107,1 Md€, DREES, 2024, dont 91,0 sur les salaires ; distribution des salaires en équivalent temps plein, Insee). Autre hypothèse de calcul : 68,72 Md€, sur la base de 95 Md€ (tout sauf la part des indépendants). Coût confronté : les 40 Md€ annoncés plus l'écart, de 25,83 à 28,72 Md€. Historique : la mesure a connu trois versions, d'une baisse de cotisations (juillet 2026) à la suppression de la ligne de CSG de tous les salariés, sans plafond (« en moyenne 270 euros », 16/11/2026, « autour de 50 milliards »), puis à la brochure du 02/12/2026. Jusqu'au 22/12/2026, une autre lecture de la brochure était publiée à côté (seulement les salaires inférieurs à 3 000 € bruts, 30,69 Md€) ; la précision du site l'écarte.",
+          "repere": "La brochure « Un temps d'avance » du 02/12/2026 écrit « jusqu'à 270 € d'augmentation nette par mois pour tous les salariés, en supprimant la CSG sur les revenus d'activité » (engagement n° 10) et « la suppression de la CSG sur les salaires inférieurs à 3 000 € bruts coûte environ 40 Mds€ » (p. 17). Son site précise depuis que la CSG tombe pour « tous les salariés, sur les 3 000 premiers euros bruts de leur salaire » (page mise à jour le 19/12/2026) : la CSG (9,2 % de 98,25 % du salaire brut) est supprimée pour tous les salariés sur la part du salaire qui ne dépasse pas 3 000 € bruts, soit un gain plafonné à 271 € par mois : 67,75 Md€ (calcul de l'auteur : CSG prélevée sur les salaires en 2025, 93,7 Md€, Commission des comptes de la Sécurité sociale, octobre 2026 ; part du salaire sous le plafond d'après la distribution des salaires en équivalent temps plein, Insee) ; 70,83 Md€ en comptant tout sauf les indépendants. Le 16/11/2026, le candidat parlait d'une suppression sans plafond, « en moyenne 270 euros », pour « autour de 50 milliards » (93,7 Md€ selon la même source). Aucun chiffrage de tiers trouvé.",
+          "origine_comparaison": "calcul de l'auteur à partir de données officielles (Commission des comptes de la Sécurité sociale, Insee)",
+          "annee_comparaison": "2025",
+          "traitement_solde_2032": "La brochure du 02/12/2026 promet « jusqu'à 270 € d'augmentation nette par mois pour tous les salariés » (engagement n° 10) et chiffre « la suppression de la CSG sur les salaires inférieurs à 3 000 € bruts » à « environ 40 Mds€ » (p. 17). Son site le précise depuis : la CSG tombe pour « tous les salariés, sur les 3 000 premiers euros bruts de leur salaire » (page mise à jour le 19/12/2026), soit un gain de 271 € par mois au plus (9,2 % de 98,25 % de 3 000 €). Nous comptons 67,75 Md€ (calcul de l'auteur : même source que la ligne de Zemmour, CSG de 2025, dont 93,7 Md€ sur les salaires, Commission des comptes de la Sécurité sociale ; distribution des salaires en équivalent temps plein, Insee). Autre hypothèse de calcul : 70,83 Md€, sur la base de 97,9 Md€ (tout sauf la part des indépendants). Coût confronté : les 40 Md€ annoncés plus l'écart, de 27,75 à 30,83 Md€. Historique : la mesure a connu trois versions, d'une baisse de cotisations (juillet 2026) à la suppression de la ligne de CSG de tous les salariés, sans plafond (« en moyenne 270 euros », 16/11/2026, « autour de 50 milliards »), puis à la brochure du 02/12/2026. Jusqu'au 22/12/2026, une autre lecture de la brochure était publiée à côté (seulement les salaires inférieurs à 3 000 € bruts, 30,69 Md€) ; la précision du site l'écarte. Jusqu'à la même date, le coût était calculé sur les recettes de 2024 : 65,83 Md€.",
           "fragile": false,
           "compte_pour_il_dit_vrai": true,
-          "ecart_min_md": 25.83,
-          "ecart_max_md": 28.72,
-          "repere_min_md": 65.83,
-          "repere_max_md": 68.72
+          "ecart_min_md": 27.75,
+          "ecart_max_md": 30.83,
+          "repere_min_md": 67.75,
+          "repere_max_md": 70.83
         },
         {
           "id": "A-gel",
@@ -5518,11 +5518,11 @@
         "ca_tient": {
           "lettre": "C",
           "lettre_avec_fragiles": "C",
-          "solde_2032_md": 31.1,
+          "solde_2032_md": 31.2,
           "solde_2032_points": 1.03,
-          "solde_avec_fragiles_md": 34.7,
+          "solde_avec_fragiles_md": 34.8,
           "solde_avec_fragiles_points": 1.15,
-          "part_du_chemin": 0.429,
+          "part_du_chemin": 0.43,
           "mesures_fragiles": [
             {
               "mesure": "Cinq ans de séjour pour les prestations (conditionnés au référendum)",
@@ -5536,58 +5536,58 @@
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "floues créditées au montant du candidat",
-              "solde_md": 87.9,
+              "solde_md": 88.0,
               "lettre": "A",
-              "solde_avec_fragiles_md": 91.5,
+              "solde_avec_fragiles_md": 91.6,
               "lettre_avec_fragiles": "A"
             },
             {
               "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
-              "solde_md": -36.2,
+              "solde_md": -36.1,
               "lettre": "D",
-              "solde_avec_fragiles_md": -32.6,
+              "solde_avec_fragiles_md": -32.5,
               "lettre_avec_fragiles": "D"
             },
             {
               "variante": "floues et totaux non détaillés crédités",
-              "solde_md": 87.9,
+              "solde_md": 88.0,
               "lettre": "A",
-              "solde_avec_fragiles_md": 91.5,
+              "solde_avec_fragiles_md": 91.6,
               "lettre_avec_fragiles": "A"
             },
             {
               "variante": "Âge de départ à 12 (livret)",
-              "solde_md": 34.1,
+              "solde_md": 34.2,
               "lettre": "C",
-              "solde_avec_fragiles_md": 37.7,
+              "solde_avec_fragiles_md": 37.8,
               "lettre_avec_fragiles": "B"
             },
             {
               "variante": "Seuil zéro cotisation autofinancé (0)",
-              "solde_md": 35.4,
+              "solde_md": 35.5,
               "lettre": "C",
-              "solde_avec_fragiles_md": 39.0,
+              "solde_avec_fragiles_md": 39.1,
               "lettre_avec_fragiles": "B"
             },
             {
               "variante": "9 000 € par logement non comptés",
-              "solde_md": 33.48,
+              "solde_md": 33.58,
               "lettre": "C",
-              "solde_avec_fragiles_md": 37.08,
+              "solde_avec_fragiles_md": 37.18,
               "lettre_avec_fragiles": "B"
             },
             {
               "variante": "Retour mécanique d'impôt sur les sociétés crédité (3,75)",
-              "solde_md": 34.85,
+              "solde_md": 34.95,
               "lettre": "C",
-              "solde_avec_fragiles_md": 38.45,
+              "solde_avec_fragiles_md": 38.55,
               "lettre_avec_fragiles": "B"
             },
             {
               "variante": "Sans la hausse de la défense déjà votée",
-              "solde_md": 39.55,
+              "solde_md": 39.65,
               "lettre": "B",
-              "solde_avec_fragiles_md": 43.15,
+              "solde_avec_fragiles_md": 43.25,
               "lettre_avec_fragiles": "B"
             }
           ],
@@ -5596,7 +5596,7 @@
             "solde_points": 4.69,
             "annonces_chiffrees": 41,
             "mention": null,
-            "ecart_md": 110.44,
+            "ecart_md": 110.34,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -5608,7 +5608,7 @@
               },
               {
                 "poste": "chiffres corrigés par un repère",
-                "montant_md": 17.76
+                "montant_md": 17.66
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
@@ -5633,7 +5633,7 @@
               "pourquoi": "il chiffre des coûts hors de ses totaux, que nous ajoutons : intelligence artificielle (9,8 sur cinq ans, soit 1,96 par an), éloignements (2,4), fonds France Production (0,2)"
             }
           },
-          "solde_strict_md": -36.2,
+          "solde_strict_md": -36.1,
           "credite_au_seul_chiffre_md": 67.3
         },
         "il_dit_vrai": {
@@ -5642,9 +5642,9 @@
           "lignes_confrontees": 14,
           "mention": null,
           "montant_confronte_md": 67.2,
-          "ecarts_md": 22.54,
-          "taux": 0.33542,
-          "calcul": "22,54 ÷ 67,2 = 33,5 %"
+          "ecarts_md": 22.44,
+          "taux": 0.33393,
+          "calcul": "22,44 ÷ 67,2 = 33,4 %"
         },
         "transparence": {
           "oui": 7,
@@ -5939,16 +5939,16 @@
           "chiffre_candidat_md": 0.0,
           "categorie": "sous-estimé",
           "verdict": "sous-estimé",
-          "repere": "Le candidat (mesures 75 et 76 du site, 12/09/2026) : « réforme à budget constant » ; dispositifs supprimés (allocations familiales, majoration pour âge, complément familial, quotient familial) 41 Md€, coût 40,3 Md€, bonification du troisième enfant « environ 1,5 milliard », gestion 0,6 à 0,8 Md€. Vérification des deux côtés (méthode, § 2) : allocations familiales 13,8 et complément familial 2,5 Md€ en 2024 (DREES) ; quotient familial 16,544 Md€ en 2021 (Cour des comptes, méthode de l'Insee) ou 11,73 Md€ sur les revenus de 2020 (DGFiP, demi-parts des enfants) : de 28,03 à 32,844 Md€ supprimés, et non 41 ; coût 40,3 Md€ (39,94 sur les 13 868 000 mineurs de l'Insee, écart sous 3 %) ; bonification 3,642 Md€ (1 264 600 familles de trois enfants mineurs ou plus, Insee, x 240 € x 12) ; gestion 0,6 Md€, bas de sa fourchette, sans repère. Net vérifié : -10,498 Md€ (-15,312 dans l'autre hypothèse), contre 0 annoncé. En avril, le livret attribuait les mêmes 41 Md€ à douze dispositifs ; les repères datent de 2020 à 2024 et ne sont pas projetés à 2032.",
+          "repere": "Le candidat (mesures 75 et 76 du site, 12/09/2026) : « réforme à budget constant » ; dispositifs supprimés (allocations familiales, majoration pour âge, complément familial, quotient familial) 41 Md€, coût 40,3 Md€, bonification du troisième enfant « environ 1,5 milliard », gestion 0,6 à 0,8 Md€. Vérification des deux côtés (méthode, § 2) : allocations familiales 13,8 et complément familial 2,6 Md€ en 2025 (DREES) ; quotient familial 16,544 Md€ en 2021 (Cour des comptes, méthode de l'Insee) ou 11,73 Md€ sur les revenus de 2020 (DGFiP, demi-parts des enfants) : de 28,13 à 32,944 Md€ supprimés, et non 41 ; coût 40,3 Md€ (39,94 sur les 13 868 000 mineurs de l'Insee, écart sous 3 %) ; bonification 3,642 Md€ (1 264 600 familles de trois enfants mineurs ou plus, Insee, x 240 € x 12) ; gestion 0,6 Md€, bas de sa fourchette, sans repère. Net vérifié : -10,398 Md€ (-15,212 dans l'autre hypothèse), contre 0 annoncé. En avril, le livret attribuait les mêmes 41 Md€ à douze dispositifs ; les repères datent de 2020 à 2025 et ne sont pas projetés à 2032.",
           "origine_comparaison": "données officielles (DREES, Cour des comptes, Insee) ; calcul de l'auteur",
-          "annee_comparaison": "2020 à 2024",
-          "traitement_solde_2032": "Réforme déclarée à budget constant, vérifiée des deux côtés (méthode, § 2). Dispositifs supprimés (allocations familiales, majoration pour âge, complément familial, quotient familial ; mesures du 12/09/2026) : nous retenons 32,844 Md€ (allocations familiales 13,8 Md€ et complément familial 2,5 Md€ en 2024, DREES ; quotient familial 16,544 Md€ en 2021, Cour des comptes) ; autre hypothèse, 28,03 Md€ (quotient familial 11,73 Md€, revenus de 2020, DGFiP). Coût : 40,3 Md€, chiffre du candidat (39,94 Md€ sur les mineurs de l'Insee, écart sous 3 %). Bonification du troisième enfant : 3,642 Md€ (1 264 600 familles, Insee ; le candidat dit 1,5 Md€). Économie de gestion : 0,6 Md€, bas de sa fourchette, sans repère. Net vérifié : un coût de 10,498 Md€ (15,312 Md€ dans l'autre hypothèse), contre 0 annoncé. Choix de l'auteur du 06/12/2026. Historique : jusqu'au 06/12/2026, le net de ses chiffres, un coût de 1,6 Md€, était compté sans vérification.",
+          "annee_comparaison": "2020 à 2025",
+          "traitement_solde_2032": "Réforme déclarée à budget constant, vérifiée des deux côtés (méthode, § 2). Dispositifs supprimés (allocations familiales, majoration pour âge, complément familial, quotient familial ; mesures du 12/09/2026) : nous retenons 32,944 Md€ (allocations familiales 13,8 Md€ et complément familial 2,6 Md€ en 2025, DREES ; quotient familial 16,544 Md€ en 2021, Cour des comptes) ; autre hypothèse, 28,13 Md€ (quotient familial 11,73 Md€, revenus de 2020, DGFiP). Coût : 40,3 Md€, chiffre du candidat (39,94 Md€ sur les mineurs de l'Insee, écart sous 3 %). Bonification du troisième enfant : 3,642 Md€ (1 264 600 familles, Insee ; le candidat dit 1,5 Md€). Économie de gestion : 0,6 Md€, bas de sa fourchette, sans repère. Net vérifié : un coût de 10,398 Md€ (15,212 Md€ dans l'autre hypothèse), contre 0 annoncé. Choix de l'auteur du 06/12/2026. Historique : jusqu'au 06/12/2026, le net de ses chiffres, un coût de 1,6 Md€, était compté sans vérification ; jusqu'au 22/12/2026, 10,498 Md€, sur les prestations de 2024.",
           "fragile": false,
           "compte_pour_il_dit_vrai": true,
-          "ecart_min_md": 10.498,
-          "ecart_max_md": 15.312,
-          "repere_min_md": 10.498,
-          "repere_max_md": 15.312
+          "ecart_min_md": 10.398,
+          "ecart_max_md": 15.212,
+          "repere_min_md": 10.398,
+          "repere_max_md": 15.212
         },
         {
           "id": "F5-4",
@@ -7470,10 +7470,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -62.38,
-          "solde_2032_points": -2.07,
-          "solde_avec_fragiles_md": -36.38,
-          "solde_avec_fragiles_points": -1.2,
+          "solde_2032_md": -65.95,
+          "solde_2032_points": -2.18,
+          "solde_avec_fragiles_md": -39.95,
+          "solde_avec_fragiles_points": -1.32,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -7508,16 +7508,16 @@
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "floues créditées au montant du candidat",
-              "solde_md": 100.62,
+              "solde_md": 97.05,
               "lettre": "A",
-              "solde_avec_fragiles_md": 126.62,
+              "solde_avec_fragiles_md": 123.05,
               "lettre_avec_fragiles": "A"
             },
             {
               "variante": "floues et totaux non détaillés crédités",
-              "solde_md": 100.62,
+              "solde_md": 97.05,
               "lettre": "A",
-              "solde_avec_fragiles_md": 126.62,
+              "solde_avec_fragiles_md": 123.05,
               "lettre_avec_fragiles": "A"
             }
           ],
@@ -7526,7 +7526,7 @@
             "solde_points": 4.64,
             "annonces_chiffrees": 28,
             "mention": null,
-            "ecart_md": 202.38,
+            "ecart_md": 205.95,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -7542,7 +7542,7 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": -5.16
+                "montant_md": -1.59
               },
               {
                 "poste": "autres lectures de l'auteur",
@@ -7566,7 +7566,7 @@
               "pourquoi": null
             }
           },
-          "solde_strict_md": -98.38,
+          "solde_strict_md": -101.95,
           "credite_au_seul_chiffre_md": 36.0
         },
         "il_dit_vrai": {
@@ -15230,6 +15230,20 @@
       "auteur": "Outremers360, avec l'AFP",
       "date": "2026-12-18",
       "url": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-lfi-veut-investir-2-3-milliards-deuros-contre-la-crise-de-leau-en-guadeloupe"
+    },
+    {
+      "id": "S621",
+      "titre": "Rapport d'octobre 2026, fiche 1.3 : CSG sur les revenus d'activité, 110,670 Md€ en 2025 (secteur privé 73,673 ; secteur public 19,998 ; indépendants 12,756 ; autres 4,243), 111,880 Md€ prévus en 2027 (tableau 2, p. 55)",
+      "auteur": "Commission des comptes de la Sécurité sociale",
+      "date": "2026-10",
+      "url": "https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/CCSS/2026/CCSS-octobre-2026_assemble_VDEF.pdf"
+    },
+    {
+      "id": "S622",
+      "titre": "Les comptes de la protection sociale, données de 1959 à 2025 : allocations familiales 13,8 Md€, complément familial 2,6 Md€, APL 7,5 Md€, ALS 5,6 Md€, ALF 3,3 Md€ en 2025",
+      "auteur": "Drees",
+      "date": "2026-12-17",
+      "url": "https://www.data.gouv.fr/datasets/6226330d43207324363e0c4c"
     }
   ]
 }
