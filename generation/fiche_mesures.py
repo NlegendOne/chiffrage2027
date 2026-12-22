@@ -93,6 +93,8 @@ def lignes(c, g, facons):
             detail.append(("Dans le solde de 2032 : " + t) if detail else t)
         # Verdict court dans la ligne ; le verdict publié, quand il est plus long, est donné dans le détail, mot pour mot.
         verdict = re.split(r" \(| ; ", l["verdict"])[0] if l and (l.get("categorie") not in SANS_VERDICT or f["facon_id"] == "plafond") else None
+        if verdict and f["facon_id"] == "plafond" and verdict.startswith("dans la limite"):   # la façon de compter le dit déjà
+            verdict = None
         if verdict and l["verdict"] != verdict:
             detail.insert(0, "Verdict : " + l["verdict"] + ".")
         out.append({"id": k["ligne_id"], "rang": rang, "theme": theme.group(1) if theme else None, "libelle": R.lib(k["libelle"]),

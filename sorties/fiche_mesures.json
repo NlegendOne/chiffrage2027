@@ -1468,7 +1468,7 @@
     "compte": "+2,1",
     "fragile": false,
     "facon": "plafond",
-    "verdict": "Dans la limite du budget",
+    "verdict": null,
     "detail": [
      "Réduction de deux politiques au budget connu : la mission d'aide au développement (3,17 Md€ en 2027) et l'action extérieure de l'État (3,46 Md€). Les 2,1 Md€ annoncés sont sous ce plafond, et ils sont comptés (méthode, § 3). Autre hypothèse : 0. Le budget est un plafond, il ne dit pas ce que la coupe rapporte : la ligne ne compte pas dans « Chiffres fiables ? » et sort du solde strict, publié à côté. Historique : jusqu'au 22/12/2026, seule l'aide au développement était citée comme borne haute."
     ],
@@ -1545,7 +1545,7 @@
     "compte": "+0,65",
     "fragile": false,
     "facon": "plafond",
-    "verdict": "Dans la limite du budget",
+    "verdict": null,
     "detail": [
      "C'est une réforme, et non la fin de la politique de la ville : la fourchette de la fin (ligne « Fin de la politique de la ville » du plan repris par Éric Zemmour, de 0,751 à 1,707 Md€) sert de plafond. Les 0,65 Md€ annoncés sont dessous, et ils sont comptés. Autre hypothèse : 0. Le budget est un plafond, il ne dit pas ce que la coupe rapporte : la ligne ne compte pas dans « Chiffres fiables ? » et sort du solde strict, publié à côté. Historique : comptée dans « Chiffres fiables ? » jusqu'au 22/12/2026."
     ],
@@ -5196,7 +5196,7 @@
     "compte": "+3,5",
     "fragile": false,
     "facon": "plafond",
-    "verdict": "Dans la limite du budget",
+    "verdict": null,
     "detail": [
      "Le livret annonce 3,5 Md€ sur la mission d'aide au développement. Réduction d'une politique au budget connu : elle est comptée dans la limite de ce budget, 3,549 Md€ (méthode, § 3). Nous comptons 3,5 Md€, le chiffre du candidat ; c'est presque toute l'aide budgétaire. Autre hypothèse : 0. Le budget est un plafond, il ne dit pas ce que la coupe rapporte : la ligne ne compte pas dans « Chiffres fiables ? » et sort du solde strict, publié à côté. Historique : comptée jusqu'au 22/12/2026 dans une ligne commune à sept enveloppes, au chiffre du candidat."
     ],
@@ -5215,7 +5215,7 @@
     "compte": "+2,6",
     "fragile": false,
     "facon": "plafond",
-    "verdict": "Dans la limite du budget",
+    "verdict": null,
     "detail": [
      "Le livret annonce 2,6 Md€ sur l'audiovisuel public, le Pass culture et un programme du ministère de la Culture. Réduction d'une politique au budget connu : elle est comptée dans la limite de ce budget, 4,532 Md€ (méthode, § 3). Nous comptons 2,6 Md€, le chiffre du candidat. Autre hypothèse : 0. Le budget est un plafond, il ne dit pas ce que la coupe rapporte : la ligne ne compte pas dans « Chiffres fiables ? » et sort du solde strict, publié à côté. Historique : comptée jusqu'au 22/12/2026 dans une ligne commune à sept enveloppes, au chiffre du candidat."
     ],
@@ -6352,7 +6352,7 @@
     "compte": "+3,0",
     "fragile": false,
     "facon": "plafond",
-    "verdict": "Dans la limite du budget au bas de sa fourchette",
+    "verdict": null,
     "detail": [
      "Le candidat annonce 3 à 5 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Réduction d'une politique au budget connu : elle est comptée dans la limite de ce budget, 3,549 Md€ (méthode, § 3). Nous comptons 3 Md€, le bas de sa fourchette ; le haut, 5 Md€, dépasse tout le budget. Autre hypothèse : 0. Le budget est un plafond, il ne dit pas ce que la coupe rapporte : la ligne ne compte pas dans « Chiffres fiables ? » et sort du solde strict, publié à côté. Historique : 4 Md€ comptés du 14 au 22/12/2026."
     ],
