@@ -887,10 +887,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -88.92,
-          "solde_2032_points": -2.94,
-          "solde_avec_fragiles_md": -75.8,
-          "solde_avec_fragiles_points": -2.51,
+          "solde_2032_md": -97.38,
+          "solde_2032_points": -3.22,
+          "solde_avec_fragiles_md": -84.26,
+          "solde_avec_fragiles_points": -2.79,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -925,16 +925,16 @@
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "floues créditées au montant du candidat",
-              "solde_md": 34.9,
+              "solde_md": 26.45,
               "lettre": "C",
-              "solde_avec_fragiles_md": 48.02,
+              "solde_avec_fragiles_md": 39.57,
               "lettre_avec_fragiles": "B"
             },
             {
               "variante": "floues et totaux non détaillés crédités",
-              "solde_md": 38.5,
-              "lettre": "B",
-              "solde_avec_fragiles_md": 51.62,
+              "solde_md": 30.05,
+              "lettre": "C",
+              "solde_avec_fragiles_md": 43.17,
               "lettre_avec_fragiles": "B"
             }
           ],
@@ -943,7 +943,7 @@
             "solde_points": 3.49,
             "annonces_chiffrees": 123,
             "mention": null,
-            "ecart_md": 194.19,
+            "ecart_md": 202.65,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -956,6 +956,10 @@
               {
                 "poste": "chiffres corrigés par un repère",
                 "montant_md": 1.39
+              },
+              {
+                "poste": "mesures que le candidat ne chiffre pas",
+                "montant_md": 8.46
               },
               {
                 "poste": "autres lectures de l'auteur",
@@ -972,7 +976,7 @@
               "pourquoi": "les retraites du dossier d'octobre (+5,5 net) sont remplacées par le projet du 17/11/2026 (-10,1), les 12 Md€ par an réaffectés au fonds de capitalisation sortent des comptes publics (-12), la suppression des intercommunalités et des métropoles (1,25) a été abandonnée le 24/11/2026 et la baisse de l'impôt sur les sociétés des TPE et PME annoncée le 25/11/2026 coûte 6,2"
             }
           },
-          "solde_strict_md": -110.46,
+          "solde_strict_md": -118.92,
           "credite_au_seul_chiffre_md": 21.54
         },
         "il_dit_vrai": {
@@ -3059,10 +3063,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -221.16,
-          "solde_2032_points": -7.32,
-          "solde_avec_fragiles_md": -206.16,
-          "solde_avec_fragiles_points": -6.83,
+          "solde_2032_md": -229.61,
+          "solde_2032_points": -7.6,
+          "solde_avec_fragiles_md": -214.61,
+          "solde_avec_fragiles_points": -7.11,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -3076,7 +3080,7 @@
             "solde_points": 0.54,
             "annonces_chiffrees": 34,
             "mention": null,
-            "ecart_md": 237.51,
+            "ecart_md": 245.96,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -3092,14 +3096,14 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 112.45
+                "montant_md": 120.91
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
             "annonce_globale": null,
             "bilan_candidat": null
           },
-          "solde_strict_md": -221.16,
+          "solde_strict_md": -229.61,
           "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
@@ -3967,10 +3971,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -89.77,
-          "solde_2032_points": -2.97,
-          "solde_avec_fragiles_md": -69.77,
-          "solde_avec_fragiles_points": -2.31,
+          "solde_2032_md": -98.23,
+          "solde_2032_points": -3.25,
+          "solde_avec_fragiles_md": -78.23,
+          "solde_avec_fragiles_points": -2.59,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -3988,18 +3992,18 @@
             "solde_points": -1.52,
             "annonces_chiffrees": 5,
             "mention": null,
-            "ecart_md": 43.77,
+            "ecart_md": 52.23,
             "postes": [
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 43.77
+                "montant_md": 52.23
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
             "annonce_globale": null,
             "bilan_candidat": null
           },
-          "solde_strict_md": -89.77,
+          "solde_strict_md": -98.23,
           "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
@@ -4417,25 +4421,25 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -25.91,
-          "solde_2032_points": -0.86,
-          "solde_avec_fragiles_md": -25.91,
-          "solde_avec_fragiles_points": -0.86,
+          "solde_2032_md": -34.36,
+          "solde_2032_points": -1.14,
+          "solde_avec_fragiles_md": -34.36,
+          "solde_avec_fragiles_points": -1.14,
           "part_du_chemin": null,
           "mesures_fragiles": [],
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "totaux non détaillés crédités",
-              "solde_md": 102.3,
+              "solde_md": 93.85,
               "lettre": "A",
-              "solde_avec_fragiles_md": 102.3,
+              "solde_avec_fragiles_md": 93.85,
               "lettre_avec_fragiles": "A"
             },
             {
               "variante": "floues et totaux non détaillés crédités",
-              "solde_md": 102.3,
+              "solde_md": 93.85,
               "lettre": "A",
-              "solde_avec_fragiles_md": 102.3,
+              "solde_avec_fragiles_md": 93.85,
               "lettre_avec_fragiles": "A"
             }
           ],
@@ -4444,7 +4448,7 @@
             "solde_points": 4.9,
             "annonces_chiffrees": 5,
             "mention": null,
-            "ecart_md": 173.91,
+            "ecart_md": 182.36,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -4456,7 +4460,7 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": -7.06
+                "montant_md": 1.4
               },
               {
                 "poste": "autres lectures de l'auteur",
@@ -4473,7 +4477,7 @@
               "pourquoi": "son seul coût chiffré vient en moins : fonds d'adaptation (2) ; ses 50 Md€ de baisse des impôts de production et ses 50 Md€ de baisse des aides aux entreprises s'annulent"
             }
           },
-          "solde_strict_md": -25.91,
+          "solde_strict_md": -34.36,
           "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
@@ -4870,18 +4874,18 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -60.94,
-          "solde_2032_points": -2.02,
-          "solde_avec_fragiles_md": -60.94,
-          "solde_avec_fragiles_points": -2.02,
+          "solde_2032_md": -84.5,
+          "solde_2032_points": -2.8,
+          "solde_avec_fragiles_md": -84.5,
+          "solde_avec_fragiles_points": -2.8,
           "part_du_chemin": null,
           "mesures_fragiles": [],
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "Les trois étages du tableau lus comme des niveaux annuels et crédités en entier (150 Md€)",
-              "solde_md": 67.21,
+              "solde_md": 43.66,
               "lettre": "B",
-              "solde_avec_fragiles_md": 67.21,
+              "solde_avec_fragiles_md": 43.66,
               "lettre_avec_fragiles": "B"
             }
           ],
@@ -4890,7 +4894,7 @@
             "solde_points": 0.77,
             "annonces_chiffrees": 9,
             "mention": null,
-            "ecart_md": 84.28,
+            "ecart_md": 107.84,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -4902,7 +4906,7 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 3.8
+                "montant_md": 27.35
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
@@ -4915,7 +4919,7 @@
               "pourquoi": "98 de ces 150 Md€ sont des « économies cumulées sur la période 2029-2032 », ramenées ici à une année (24,5, soit 73,5 de moins) ; ses coûts chiffrés viennent en moins : suppression de la CSG sur les salaires (40), part publique du plan d'intelligence artificielle (10), revalorisation des professeurs (2,5), 1 000 € à la naissance (0,66)"
             }
           },
-          "solde_strict_md": -70.94,
+          "solde_strict_md": -94.5,
           "credite_au_seul_chiffre_md": 10.0
         },
         "il_dit_vrai": {
@@ -5503,13 +5507,13 @@
       "grille": {
         "liste_a_part": false,
         "ca_tient": {
-          "lettre": "B",
-          "lettre_avec_fragiles": "B",
-          "solde_2032_md": 39.55,
-          "solde_2032_points": 1.31,
-          "solde_avec_fragiles_md": 43.15,
-          "solde_avec_fragiles_points": 1.43,
-          "part_du_chemin": 0.546,
+          "lettre": "C",
+          "lettre_avec_fragiles": "C",
+          "solde_2032_md": 31.1,
+          "solde_2032_points": 1.03,
+          "solde_avec_fragiles_md": 34.7,
+          "solde_avec_fragiles_points": 1.15,
+          "part_du_chemin": 0.429,
           "mesures_fragiles": [
             {
               "mesure": "Cinq ans de séjour pour les prestations (conditionnés au référendum)",
@@ -5523,51 +5527,58 @@
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "floues créditées au montant du candidat",
-              "solde_md": 96.35,
+              "solde_md": 87.9,
               "lettre": "A",
-              "solde_avec_fragiles_md": 99.95,
+              "solde_avec_fragiles_md": 91.5,
               "lettre_avec_fragiles": "A"
             },
             {
               "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
-              "solde_md": -27.75,
+              "solde_md": -36.2,
               "lettre": "D",
-              "solde_avec_fragiles_md": -24.15,
+              "solde_avec_fragiles_md": -32.6,
               "lettre_avec_fragiles": "D"
             },
             {
               "variante": "floues et totaux non détaillés crédités",
-              "solde_md": 96.35,
+              "solde_md": 87.9,
               "lettre": "A",
-              "solde_avec_fragiles_md": 99.95,
+              "solde_avec_fragiles_md": 91.5,
               "lettre_avec_fragiles": "A"
             },
             {
-              "variante": "écarts confrontés au milieu",
-              "solde_md": 33.18,
+              "variante": "Âge de départ à 12 (livret)",
+              "solde_md": 34.1,
               "lettre": "C",
-              "solde_avec_fragiles_md": 36.23,
-              "lettre_avec_fragiles": "C"
-            },
-            {
-              "variante": "écarts confrontés au maximum",
-              "solde_md": 26.81,
-              "lettre": "C",
-              "solde_avec_fragiles_md": 29.31,
-              "lettre_avec_fragiles": "C"
-            },
-            {
-              "variante": "chiffrages de l'auteur à l'autre bout",
-              "solde_md": 36.06,
-              "lettre": "C",
-              "solde_avec_fragiles_md": 39.66,
+              "solde_avec_fragiles_md": 37.7,
               "lettre_avec_fragiles": "B"
             },
             {
-              "variante": "CVAE au coût annoncé (4,3)",
-              "solde_md": 35.25,
+              "variante": "Seuil zéro cotisation autofinancé (0)",
+              "solde_md": 35.4,
               "lettre": "C",
-              "solde_avec_fragiles_md": 38.85,
+              "solde_avec_fragiles_md": 39.0,
+              "lettre_avec_fragiles": "B"
+            },
+            {
+              "variante": "9 000 € par logement non comptés (fiche)",
+              "solde_md": 33.48,
+              "lettre": "C",
+              "solde_avec_fragiles_md": 37.08,
+              "lettre_avec_fragiles": "B"
+            },
+            {
+              "variante": "Retour mécanique d'impôt sur les sociétés crédité (3,75)",
+              "solde_md": 34.85,
+              "lettre": "C",
+              "solde_avec_fragiles_md": 38.45,
+              "lettre_avec_fragiles": "B"
+            },
+            {
+              "variante": "Sans la hausse de la défense déjà votée",
+              "solde_md": 39.55,
+              "lettre": "B",
+              "solde_avec_fragiles_md": 43.15,
               "lettre_avec_fragiles": "B"
             }
           ],
@@ -5576,7 +5587,7 @@
             "solde_points": 4.69,
             "annonces_chiffrees": 41,
             "mention": null,
-            "ecart_md": 101.99,
+            "ecart_md": 110.44,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -5592,7 +5603,7 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 5.63
+                "montant_md": 14.09
               },
               {
                 "poste": "autres lectures de l'auteur",
@@ -5609,7 +5620,7 @@
               "pourquoi": "il chiffre des coûts hors de ses totaux, que nous ajoutons : intelligence artificielle (9,8 sur cinq ans, soit 1,96 par an), éloignements (2,4), fonds France Production (0,2)"
             }
           },
-          "solde_strict_md": -27.75,
+          "solde_strict_md": -36.2,
           "credite_au_seul_chiffre_md": 67.3
         },
         "il_dit_vrai": {
@@ -6615,10 +6626,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -242.86,
-          "solde_2032_points": -8.04,
-          "solde_avec_fragiles_md": -240.07,
-          "solde_avec_fragiles_points": -7.95,
+          "solde_2032_md": -251.31,
+          "solde_2032_points": -8.32,
+          "solde_avec_fragiles_md": -248.52,
+          "solde_avec_fragiles_points": -8.23,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -6636,7 +6647,7 @@
             "solde_points": 0.13,
             "annonces_chiffrees": 15,
             "mention": null,
-            "ecart_md": 246.66,
+            "ecart_md": 255.11,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -6652,7 +6663,7 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 44.73
+                "montant_md": 53.19
               },
               {
                 "poste": "autres lectures de l'auteur",
@@ -6663,7 +6674,7 @@
             "annonce_globale": null,
             "bilan_candidat": null
           },
-          "solde_strict_md": -246.86,
+          "solde_strict_md": -255.31,
           "credite_au_seul_chiffre_md": 4.0
         },
         "il_dit_vrai": {
@@ -7514,7 +7525,11 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": -5.16
+                "montant_md": 3.3
+              },
+              {
+                "poste": "autres lectures de l'auteur",
+                "montant_md": -8.46
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
@@ -8682,38 +8697,30 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -12.8,
-          "solde_2032_points": -0.42,
-          "solde_avec_fragiles_md": -12.8,
-          "solde_avec_fragiles_points": -0.42,
+          "solde_2032_md": -21.25,
+          "solde_2032_points": -0.7,
+          "solde_avec_fragiles_md": -21.25,
+          "solde_avec_fragiles_points": -0.7,
           "part_du_chemin": null,
           "mesures_fragiles": [],
-          "variantes_qui_changent_la_lettre": [
-            {
-              "variante": "Budget de décarbonation lu comme un niveau annuel (4,5)",
-              "solde_md": 5.2,
-              "lettre": "C",
-              "solde_avec_fragiles_md": 5.2,
-              "lettre_avec_fragiles": "C"
-            }
-          ],
+          "variantes_qui_changent_la_lettre": [],
           "annonce": {
             "solde_md": 9.33,
             "solde_points": 0.31,
             "annonces_chiffrees": 8,
             "mention": null,
-            "ecart_md": 22.13,
+            "ecart_md": 30.58,
             "postes": [
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 22.13
+                "montant_md": 30.58
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
             "annonce_globale": null,
             "bilan_candidat": null
           },
-          "solde_strict_md": -12.8,
+          "solde_strict_md": -21.25,
           "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
@@ -9070,25 +9077,25 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -20.0,
-          "solde_2032_points": -0.66,
-          "solde_avec_fragiles_md": -20.0,
-          "solde_avec_fragiles_points": -0.66,
+          "solde_2032_md": -28.46,
+          "solde_2032_points": -0.94,
+          "solde_avec_fragiles_md": -28.46,
+          "solde_avec_fragiles_points": -0.94,
           "part_du_chemin": null,
           "mesures_fragiles": [],
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "floues créditées au montant du candidat",
-              "solde_md": 15.0,
+              "solde_md": 6.54,
               "lettre": "C",
-              "solde_avec_fragiles_md": 15.0,
+              "solde_avec_fragiles_md": 6.54,
               "lettre_avec_fragiles": "C"
             },
             {
               "variante": "floues et totaux non détaillés crédités",
-              "solde_md": 15.0,
+              "solde_md": 6.54,
               "lettre": "C",
-              "solde_avec_fragiles_md": 15.0,
+              "solde_avec_fragiles_md": 6.54,
               "lettre_avec_fragiles": "C"
             }
           ],
@@ -9097,7 +9104,7 @@
             "solde_points": 1.08,
             "annonces_chiffrees": 6,
             "mention": null,
-            "ecart_md": 52.51,
+            "ecart_md": 60.97,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -9105,14 +9112,14 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 17.51
+                "montant_md": 25.96
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
             "annonce_globale": null,
             "bilan_candidat": null
           },
-          "solde_strict_md": -20.0,
+          "solde_strict_md": -28.46,
           "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
@@ -9755,10 +9762,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -215.48,
-          "solde_2032_points": -7.14,
-          "solde_avec_fragiles_md": -215.48,
-          "solde_avec_fragiles_points": -7.14,
+          "solde_2032_md": -218.98,
+          "solde_2032_points": -7.25,
+          "solde_avec_fragiles_md": -218.98,
+          "solde_avec_fragiles_points": -7.25,
           "part_du_chemin": null,
           "mesures_fragiles": [],
           "variantes_qui_changent_la_lettre": [],
@@ -9767,7 +9774,7 @@
             "solde_points": 2.4,
             "annonces_chiffrees": 14,
             "mention": null,
-            "ecart_md": 288.08,
+            "ecart_md": 291.58,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -9780,6 +9787,10 @@
               {
                 "poste": "mesures que le candidat ne chiffre pas",
                 "montant_md": 181.18
+              },
+              {
+                "poste": "autres lectures de l'auteur",
+                "montant_md": 3.5
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
@@ -9793,7 +9804,7 @@
             }
           },
           "solde_strict_md": -218.98,
-          "credite_au_seul_chiffre_md": 3.5
+          "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
           "lettre": "A",
@@ -10592,10 +10603,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -96.1,
-          "solde_2032_points": -3.18,
-          "solde_avec_fragiles_md": -77.37,
-          "solde_avec_fragiles_points": -2.56,
+          "solde_2032_md": -92.01,
+          "solde_2032_points": -3.05,
+          "solde_avec_fragiles_md": -73.28,
+          "solde_avec_fragiles_points": -2.43,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -10622,9 +10633,9 @@
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "floues et totaux non détaillés crédités",
-              "solde_md": -26.1,
+              "solde_md": -22.01,
               "lettre": "D",
-              "solde_avec_fragiles_md": 2.6,
+              "solde_avec_fragiles_md": 6.69,
               "lettre_avec_fragiles": "C"
             }
           ],
@@ -10633,7 +10644,7 @@
             "solde_points": 3.44,
             "annonces_chiffrees": 70,
             "mention": null,
-            "ecart_md": 200.1,
+            "ecart_md": 196.01,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -10649,11 +10660,11 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 5.95
+                "montant_md": 8.37
               },
               {
                 "poste": "autres lectures de l'auteur",
-                "montant_md": 7.1
+                "montant_md": 0.6
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
@@ -10666,7 +10677,7 @@
               "pourquoi": "il chiffre hors de ses totaux la fin des aides à l'Ukraine (7 Md€) et, dans des pages, des mesures absentes du plan (audiovisuel, prime à la conversion, MaPrimeRénov', nucléaire), que nous ajoutons ; sa trajectoire ajoute 50 Md€ de croissance"
             }
           },
-          "solde_strict_md": -96.1,
+          "solde_strict_md": -92.01,
           "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
