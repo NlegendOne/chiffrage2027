@@ -7875,7 +7875,7 @@
     "facon": "non",
     "verdict": null,
     "detail": [
-     "La candidate annonce « 30 milliards d'euros d'économies sur les niches fiscales, en supprimant les dispositifs inefficaces et en recentrant les autres sur leur utilité économique et sociale » (p. 19). Rien n'est compté : le document ne nomme aucune niche (méthode, § 2), comme pour les niches de Jean-Luc Mélenchon et d'Éric Zemmour. C'est un montant annuel sans année, lu comme en vigueur en 2032. Autre hypothèse, la plus favorable à la candidate : le montant annoncé."
+     "La candidate annonce « 30 milliards d'euros d'économies sur les niches fiscales, en supprimant les dispositifs inefficaces et en recentrant les autres sur leur utilité économique et sociale » (p. 19). Rien n'est compté : le document ne nomme aucune niche (méthode, § 2), comme pour les niches de Jean-Luc Mélenchon et d'Éric Zemmour. Sur BFMTV, le 16/12/2026, elle a nommé une niche à réduire, le crédit d'impôt pour les services à domicile « de confort » (hors garde d'enfants, personnes âgées et handicapées), et une niche à garder, le pacte Dutreil, sans dire de combien : une baisse sans taille n'est comptée chez aucun candidat. C'est un montant annuel sans année, lu comme en vigueur en 2032. Autre hypothèse, la plus favorable à la candidate : le montant annoncé."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -8236,7 +8236,7 @@
     "facon": "nul",
     "verdict": null,
     "detail": [
-     "Annoncée, non chiffrée : des économies sur « les aides aux entreprises non conditionnées », citées parmi les financements de la hausse des salaires nets (discours du 12/12/2026), sans montant ni liste. Rien n'est compté."
+     "Annoncée, non chiffrée : des économies sur « les aides aux entreprises non conditionnées », citées parmi les financements de la hausse des salaires nets (discours du 12/12/2026), sans montant ni liste. Sur BFMTV, le 16/12/2026, elle cite « toutes les exonérations de cotisations sur le SMIC » parmi les aides à limiter, sans dire de combien. Rien n'est compté."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8486,10 +8486,11 @@
     "compte": "+64,0",
     "fragile": false,
     "facon": "confrontee",
-    "verdict": "Surestimé possible",
+    "verdict": "Favorable au solde",
     "detail": [
-     "Allègements généraux de 2026 : 57,4 Md€ (avis n° 3339 de l'Assemblée nationale sur le PLFSS 2027) ; ensemble des exonérations : 71,5 Md€ (annexe 4 du PLFSS 2026, avant les mesures de cette loi) Origine : donnée officielle (Assemblée nationale ; annexe 4 du PLFSS 2026), 2026.",
-     "Dans le solde de 2032 : Le Plan Climat propose de « mettre fin à ces exonérations, de manière totale pour les cotisations sociales », ce qui « nous ramènera à la situation de 1992 » et apportera « 64 Md€ par an » (p. 20). Repère : 57,4 Md€ pour les allègements généraux de 2026 (avis n° 3339 de la commission des finances de l'Assemblée nationale sur le PLFSS 2027), 71,5 Md€ pour l'ensemble des exonérations (annexe 4 du PLFSS 2026, avant les mesures de cette loi, donc plus haut que leur montant de 2026 : un choix favorable au candidat). Les 64 Md€ sont dans cette fourchette : nous les comptons, sans écart. Autre hypothèse : 57,4 Md€, les seuls allègements généraux (écart de 6,6 Md€). Le calcul est statique : il ne compte pas les emplois que la hausse du coût du travail pourrait supprimer (méthode, § 2), ni la hausse de cette recette avec celle du SMIC."
+     "Verdict : favorable au solde (montant annoncé inférieur au repère).",
+     "Exonérations de cotisations en faveur de l'emploi, régimes de base, assurance chômage, retraite complémentaire et aide au logement : 88,7 Md€ en 2025, 83,3 Md€ prévus en 2027 (rapport d'octobre 2026) Origine : donnée officielle (Commission des comptes de la Sécurité sociale), 2025 et 2027.",
+     "Dans le solde de 2032 : Le Plan Climat propose de « mettre fin à ces exonérations, de manière totale pour les cotisations sociales », ce qui « nous ramènera à la situation de 1992 » et apportera « 64 Md€ par an » (p. 20). Repère : 88,7 Md€ d'exonérations en faveur de l'emploi en 2025, tous organismes compris (régimes de base, assurance chômage, retraite complémentaire, aide au logement), et 83,3 Md€ prévus en 2027 (Commission des comptes de la Sécurité sociale, octobre 2026). Le montant annoncé est plus bas que ce repère : nous comptons 64 Md€, sans écart, dans les deux hypothèses. Il est proche du coût pour les seuls régimes de base (63,8 Md€ prévus en 2027), mais le document ne dit pas s'il s'y limite. Le calcul est statique : il ne compte pas les emplois que la hausse du coût du travail pourrait supprimer (méthode, § 2), ni la hausse de cette recette avec celle du SMIC. Historique : jusqu'au 22/12/2026, le repère allait de 57,4 à 71,5 Md€ et ne couvrait que les régimes de base ; l'autre hypothèse comptait 57,4 Md€."
     ],
     "phare": true,
     "hors_annonce": false,
