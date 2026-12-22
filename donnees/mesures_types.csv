@@ -161,3 +161,7 @@ retention_places,Places de rétention administrative (même coût par place pour
 assistants_medicaux,Assistants médicaux aidés par l'Assurance maladie (même coût par contrat pour tous),santé,dépense,nombre d'assistants
 taxe_billets_avion_baisse,Retour de la taxe sur les billets d'avion à son niveau d'avant 2025,fiscalité,baisse de prélèvement,hausse annulée
 plus_values_immobilieres,Plus-values immobilières des particuliers exonérées,fiscalité,baisse de prélèvement,durée de la mesure
+compensation_carbone,Fin de la compensation carbone des industries électro-intensives,fiscalité des entreprises,économie,
+culture_medias,Réduction des crédits de la culture et des médias,"État, agences et collectivités",économie,
+maprimerenov_fin,Fin de MaPrimeRénov',logement,économie,
+contrats_aides_service_civique,Fin des contrats aidés et du service civique,"État, agences et collectivités",économie,

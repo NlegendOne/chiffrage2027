@@ -31,7 +31,14 @@ a.retailleau.f3-3b,retailleau.f3-3b,3.5,3.5,3.5,,3.5,non,,S217,"livret du 12/10/
 a.retailleau.f3-4,retailleau.f3-4,11.5,11.5,11.5,,11.5,non,,S217,"livret du 12/10/2026 (S217), fiche 3, p. 5",,,
 a.retailleau.f3-5,retailleau.f3-5,4.0,4.0,4.0,,4.0,non,,S217,"livret du 12/10/2026 (S217), fiche 3, p. 5",,,
 a.retailleau.f3-6,retailleau.f3-6,3.0,3.0,3.0,,3.0,non,,S217,"livret du 12/10/2026 (S217), fiche 3, p. 5",,,
-a.retailleau.f4,retailleau.f4,32,32,32,,24.1,non,,S217,"livret du 12/10/2026 (S217), fiche 4, p. 6",,,"32 = 24,1 + « autres » 4,9 (ligne à part) + immigration 3 (déjà dans F9) ; rapprochement avec le second calcul"
+a.retailleau.f4,retailleau.f4,32,32,32,,24.1,oui,,S217,"livret du 12/10/2026 (S217), fiche 4, p. 6",,,annonce scindée le 22/12/2026 en une ligne par enveloppe (registre A-2026-12-22-50)
+a.retailleau.f4-achats,retailleau.f4-achats,5.0,5.0,5.0,,5.0,non,,S217,"livret du 12/10/2026 (S217), fiche 4, p. 6",,,
+a.retailleau.f4-formation,retailleau.f4-formation,6.0,6.0,6.0,,6.0,non,,S217,"livret du 12/10/2026 (S217), fiche 4, p. 6",,,
+a.retailleau.f4-enr,retailleau.f4-enr,4.0,4.0,4.0,,4.0,non,,S217,"livret du 12/10/2026 (S217), fiche 4, p. 6",,,
+a.retailleau.f4-cooperation,retailleau.f4-cooperation,3.5,3.5,3.5,,3.5,non,,S217,"livret du 12/10/2026 (S217), fiche 4, p. 6",,,
+a.retailleau.f4-culture,retailleau.f4-culture,2.6,2.6,2.6,,2.6,non,,S217,"livret du 12/10/2026 (S217), fiche 4, p. 6",,,
+a.retailleau.f4-renov,retailleau.f4-renov,2.0,2.0,2.0,,2.0,non,,S217,"livret du 12/10/2026 (S217), fiche 4, p. 6",,,
+a.retailleau.f4-emploi,retailleau.f4-emploi,1.0,1.0,1.0,,1.0,non,,S217,"livret du 12/10/2026 (S217), fiche 4, p. 6",,,
 a.retailleau.f4-autres,retailleau.f4-autres,4.9,4.9,4.9,,4.9,non,,S217,"livret du 12/10/2026 (S217), fiche 4, p. 6",,,
 a.retailleau.f5-1,retailleau.f5-1,2.7,2.7,2.7,,2.7,non,,S217,"livret du 12/10/2026 (S217), fiche 5, p. 7",,,
 a.retailleau.f5-2,retailleau.f5-2,1.6,1.6,1.6,,1.6,non,,S217,"livret du 12/10/2026 (S217), fiche 5, p. 7",,,
