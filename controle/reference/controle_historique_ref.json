@@ -6,6 +6,18 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 23/12/2026 | **Nicolas Dupont-Aignan, page « Santé » et livrets.** Industrie p",
+"nombres": [
+"2",
+"0,032",
+"1,1",
+"1,57",
+"-92,01",
+"-94,52"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 22/12/2026, nuit | **Édouard Philippe et David Lisnard : trois erreurs de lect",
 "nombres": [
 "50",
@@ -800,6 +812,28 @@
 "section": "### Résultats qui ont changé",
 "debut": "| 24 novembre 2026 | Marine Le Pen | « Chiffres fiables ? » | trop peu de chiffr",
 "nombres": []
+},
+{
+"section": "### Annonces et programmes des candidats",
+"debut": "*En bref : Dupont-Aignan : page « Santé » du 18 décembre lue (industrie pharmace",
+"nombres": [
+"-92,01",
+"-94,52"
+]
+},
+{
+"section": "### Annonces et programmes des candidats",
+"debut": "**Nicolas Dupont-Aignan : page « Santé » réécrite, livrets lus (23 décembre 2026",
+"nombres": [
+"2",
+"0,032",
+"1,57",
+"1,1",
+"-92,01",
+"-94,52",
+"2,3",
+"10"
+]
 },
 {
 "section": "### Annonces et programmes des candidats",

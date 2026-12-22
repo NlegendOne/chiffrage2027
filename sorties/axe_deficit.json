@@ -1,7 +1,7 @@
 {
  "meta": {
   "axe": "Et le déficit ?",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "chemin_vers_3_pct_md": 72.48,
   "phrase_de_sens": "On additionne ce que les mesures du programme coûtent et rapportent en 2032. Ce n'est pas une prévision du déficit de 2032.",
   "note": "Libellés générés depuis la grille calculée ; aucun solde ne change. Les lettres restent des noms de calcul."
@@ -468,35 +468,35 @@
   "dupont-aignan": {
    "niveau": "creuse",
    "mot": "Creuse le déficit",
-   "montant_md": 92.0,
-   "montant_texte": "92,0 Md€",
+   "montant_md": 94.5,
+   "montant_texte": "94,5 Md€",
    "part_du_chemin_pct": null,
    "part_du_chemin_texte": null,
-   "libelle": "Creuse le déficit de 92,0 Md€",
-   "libelle_court": "creuse de 92,0 Md€",
-   "libelle_en_phrase": "creuse le déficit de 92,0 Md€",
-   "solde_md": -92.01,
+   "libelle": "Creuse le déficit de 94,5 Md€",
+   "libelle_court": "creuse de 94,5 Md€",
+   "libelle_en_phrase": "creuse le déficit de 94,5 Md€",
+   "solde_md": -94.52,
    "lettre_de_calcul": "D",
    "reserves": [],
    "avec_fragiles": {
     "niveau": "creuse",
-    "libelle": "Creuse le déficit de 73,3 Md€",
-    "libelle_en_phrase": "creuse le déficit de 73,3 Md€",
-    "solde_md": -73.28
+    "libelle": "Creuse le déficit de 75,8 Md€",
+    "libelle_en_phrase": "creuse le déficit de 75,8 Md€",
+    "solde_md": -75.79
    },
    "choix": [
     {
      "variante": "floues et totaux non détaillés crédités",
      "avec_fragiles": {
       "niveau": "réduit",
-      "libelle": "Réduit le déficit de 6,7 Md€, soit 9 % du chemin vers 3 %",
-      "libelle_en_phrase": "réduit le déficit de 6,7 Md€, soit 9 % du chemin vers 3 %",
-      "solde_md": 6.69
+      "libelle": "Réduit le déficit de 4,2 Md€, soit 6 % du chemin vers 3 %",
+      "libelle_en_phrase": "réduit le déficit de 4,2 Md€, soit 6 % du chemin vers 3 %",
+      "solde_md": 4.19
      },
      "niveau": "creuse",
-     "libelle": "Creuse le déficit de 22,0 Md€",
-     "libelle_en_phrase": "creuse le déficit de 22,0 Md€",
-     "solde_md": -22.01
+     "libelle": "Creuse le déficit de 24,5 Md€",
+     "libelle_en_phrase": "creuse le déficit de 24,5 Md€",
+     "solde_md": -24.52
     }
    ]
   }
