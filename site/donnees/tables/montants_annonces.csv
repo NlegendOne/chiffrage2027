@@ -409,7 +409,7 @@ a.roussel.fr-fonds-emploi,roussel.fr-fonds-emploi,13.0,13.0,13.0,,-13.0,non,,S56
 a.roussel.fr-fonds-climat,roussel.fr-fonds-climat,20.0,20.0,20.0,,-20.0,non,,S560,"Plan Climat (S560), graphique p. 21",2026-12-14,,"montant annuel « à plein régime », lu comme en vigueur en 2032"
 a.roussel.fr-exo,roussel.fr-exo,64.0,64.0,64.0,,64.0,non,,S560,"Plan Climat (S560), p. 20 et graphique p. 21",2026-12-14,,"recette annuelle, lue comme en vigueur en 2032"
 a.roussel.fr-niches,roussel.fr-niches,20.0,20.0,20.0,,20.0,non,,S560,"Plan Climat (S560), graphique p. 21",2026-12-14,,"recette annuelle, lue comme en vigueur en 2032"
-a.roussel.fr-fraude,roussel.fr-fraude,60.0,60.0,60.0,,60.0,non,,S560,"Plan Climat (S560), graphique p. 21",2026-12-14,,"recette annuelle « à terme », lue comme en vigueur en 2032 (lecture la plus favorable)"
+a.roussel.fr-fraude,roussel.fr-fraude,60.0,60.0,60.0,,0.0,non,au bout d'une dizaine d'années,S560,"Plan Climat (S560), graphique p. 21",2026-12-14,,"60 Md€ par an « à terme » ; le document précise que la fraude « n'est recouvrée qu'au bout d'une dizaine d'années » : daté après 2032 par le candidat, hors du total annoncé de 2032 (méthode, § 2, règle 1, précision du 22/12/2026)"
 a.roussel.fr-lycees,roussel.fr-lycees,5.0,5.0,5.0,,0.0,non,,S344,"Plan Jeunesse (S344), p. 5",2026-10-06,,"ponctuel : zéro en 2032 (§ 2, règle 1)"
 a.roussel.fr-logement,roussel.fr-logement,15.0,15.0,15.0,,-15.0,non,,S559,"index des propositions (S559), section logement",2026-11-30,,"montant annuel, lu comme en vigueur en 2032"
 a.roussel.fr-national,roussel.fr-national,189.0,189.0,189.0,,0.0,non,,S560,"Plan Climat (S560), p. 18",2026-12-14,,"achat d'actifs : opération financière, sans effet sur le déficit"

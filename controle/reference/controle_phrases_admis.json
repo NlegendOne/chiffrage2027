@@ -47,11 +47,7 @@
  },
  "pourcentages": {
   "melenchon": {
-   "14,4": "chiffre de source : Institut Montaigne (2024), 19,2 Md€ pour +14,39 % de SMIC, arrondi",
-   "50,0": "variante publiée (R92) : valeur unique pour la location abordable, scénario 5 de T&E rapporté au parc maximal (0,35 x 1,4 / 1,02), (59,355 - 0 + 0,18) / 119 ; registre A-2026-12-06-31",
-   "50,4": "variante publiée (R92) : rénovations confrontées sur la seule isolation, (59,355 - 15,33 + 15,73) / 118,6 ; registre A-2026-12-06-21",
-   "49,4": "variante publiée (R92) : sortie des chaudières non confrontée, (59,355 - 1,038) / 118 ; registre A-2026-12-06-30",
-   "45,8": "variante publiée (R92) : repère des rénovations limité aux 550 000 logements privés, (59,355 - 15,33 + 10,285) / 118,6 ; contre-avis de A-2026-12-06-30, remarque A"
+   "14,4": "chiffre de source : Institut Montaigne (2024), 19,2 Md€ pour +14,39 % de SMIC, arrondi"
   },
   "tondelier": {
    "14,4": "chiffre de source : Institut Montaigne (2024), 19,2 Md€ pour +14,39 % de SMIC, arrondi",

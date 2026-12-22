@@ -68,7 +68,7 @@ RETOUCHES = [
     (" d\\'économies et de recettes créditées au seul chiffre du candidat, faute de repère ou de calcul possible (sans lettre)'", " d\\'économies et de recettes créditées au seul chiffre du candidat, faute de repère ou de calcul possible'", 1),
     ("return ct.mesures_fragiles.length ? lettre(ct.lettre_avec_fragiles) + ' : ' + md(c, \"ca_tient.solde_avec_fragiles_md\"", "return ct.mesures_fragiles.length ? ax(c, \"avec_fragiles.libelle\") + ' : ' + md(c, \"ca_tient.solde_avec_fragiles_md\"", 1),
     (" + ', ' + md(c, \"ca_tient.variantes_qui_changent_la_lettre.\" + i + \".solde_md\", 1, {sign: true, unit: \"Md€\"}) + ' et lettre ' + lettre(v.lettre) + (ct.mesures_fragiles.length ? ' (avec les mesures fragiles : ' + lettre(v.lettre_avec_fragiles) + ')' : '')).join(\" ; \") : 'Aucun choix de calcul ne change la lettre';",
-     " + ' : ' + ax(c, \"choix.\" + i + \".libelle_en_phrase\") + (ct.mesures_fragiles.length ? ' (avec les mesures fragiles : ' + ax(c, \"choix.\" + i + \".avec_fragiles.libelle_en_phrase\") + ')' : '')).join(\" ; \") : 'Aucun choix de calcul ne fait franchir un seuil';", 1),
+     " + ' : ' + ax(c, \"choix.\" + i + \".libelle_en_phrase\") + (ct.mesures_fragiles.length ? ' (avec les mesures fragiles : ' + ax(c, \"choix.\" + i + \".avec_fragiles.libelle_en_phrase\") + ')' : '')).join(\" ; \") : 'Aucun choix de calcul ne change le résultat « Et le déficit ? »';", 1),
     # fiche : en-tête, « En une phrase », libellés des lignes
     ("'<span>Ça tient ? ' + lettre(g.ca_tient.lettre) + '</span><span>Chiffres ' + mot(vraiTxt(g)) + '</span>'", "'<span class=\"f-ax\">' + ax(c, \"libelle\") + '</span><span>Chiffres ' + mot(vraiTxt(g)) + '</span>'", 1),
     ("    let s = 'Après vérification, ses mesures ' + (v > 0 ? 'réduiraient le déficit de ' + fmt(v, 1) + ' Md€' : v < 0 ? 'creuseraient le déficit de ' + fmt(v, 1).replace(/^-/, \"\") + ' Md€' : 'ne changeraient pas le déficit') + ' en 2032';\n"
@@ -78,7 +78,7 @@ RETOUCHES = [
     ("[\"Ça tient ? ce que nous avons pu vérifier\", rCaTient]", "[\"Et le déficit ? Ce que nous avons pu vérifier\", rCaTient]", 2),
     ("'<p><strong>Mesures juridiquement fragiles</strong>, sorties du calcul de la lettre « Ça tient ? » : '", "'<p><strong>Mesures juridiquement fragiles</strong>, sorties du calcul du solde : '", 1),
     ("'<p><strong>Choix qui changent la lettre</strong> :<br>'", "'<p><strong>Choix de calcul qui changent le résultat</strong> :<br>'", 1),
-    ("'<p>Aucun choix de calcul ne change la lettre.</p>'", "'<p>Aucun choix de calcul ne fait franchir un seuil.</p>'", 1),
+    ("'<p>Aucun choix de calcul ne change la lettre.</p>'", "'<p>Aucun choix de calcul ne change le résultat « Et le déficit ? ».</p>'", 1),
     ("[\"Choix qui changent la lettre\", rChoix]", "[\"Choix de calcul qui changent le résultat\", rChoix]", 1),
     # graphique des soldes : plus de lettre à côté des montants
     (" + ', lettre ' + lettre(ct.lettre) + '</dd></div>'", " + '</dd></div>'", 1),

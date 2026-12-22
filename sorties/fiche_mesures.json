@@ -8348,17 +8348,17 @@
     "rang": 17,
     "theme": null,
     "libelle": "Lutte contre la fraude, « à terme »",
-    "annonce_md": 60.0,
-    "annonce": "+60,0",
+    "annonce_md": 0.0,
+    "annonce": "0,0",
     "compte_md": 0,
     "compte": "0,0",
     "fragile": false,
     "facon": "non",
     "verdict": null,
     "detail": [
-     "Le Plan Climat compte 60 Md€ de recettes par la « lutte contre la fraude (à terme) », en précisant que « la fraude n'est recouvrée qu'au bout d'une dizaine d'années » (graphique p. 21). Rien n'est compté : aucun moyen de contrôle n'est décrit, la mesure ne peut donc pas être chiffrée, et le document lui-même place la recette au-delà de 2032. Autre hypothèse, la plus favorable au candidat : les 60 Md€ annoncés."
+     "Le Plan Climat compte 60 Md€ de recettes par la « lutte contre la fraude (à terme) », en précisant que « la fraude n'est recouvrée qu'au bout d'une dizaine d'années » (graphique p. 21). Le document attend cette recette après 2032 : elle n'entre pas dans le total annoncé de 2032. Rien n'est compté non plus au solde vérifié : aucun moyen de contrôle n'est décrit, la mesure ne peut donc pas être chiffrée. Pas d'autre hypothèse pour 2032. Historique : les 60 Md€ étaient lus comme en vigueur en 2032, dans le total annoncé, jusqu'au 21/12/2026."
     ],
-    "phare": true,
+    "phare": false,
     "hors_annonce": false,
     "hors_mesure": false
    },
@@ -8719,7 +8719,7 @@
     "detail": [
      "Le Plan Climat compte « 17,6 Md€ par an » de « profits industriels socialisés » (dividendes et rachats d'actions de 2025 des seules entreprises industrielles) pour rembourser les obligations (graphique p. 19). Rien n'est compté : ces profits dépendent des résultats futurs des entreprises et des choix de l'État actionnaire, et l'État touche déjà une partie des dividendes d'EDF et d'Engie, sans donnée officielle pour isoler le gain net. Autre hypothèse, la plus favorable au candidat : les 17,6 Md€ annoncés."
     ],
-    "phare": false,
+    "phare": true,
     "hors_annonce": false,
     "hors_mesure": false
    },

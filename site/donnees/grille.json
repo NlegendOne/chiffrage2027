@@ -9347,11 +9347,11 @@
      "categorie": "non vérifiable floue",
      "traitement": "A-2026-12-19-44, niveau 1 : non créditée, sans levier (précédent melenchon.r-fraude) ; recouvrée « au bout d'une dizaine d'années » selon le document ; bout favorable",
      "retenu": 0,
-     "favorable": 60.0,
+     "favorable": 0.0,
      "defavorable": 0,
      "milieu": 0,
      "fragile": false,
-     "annonce_2032": 60.0,
+     "annonce_2032": 0.0,
      "mesure_type": "fraude_fiscale_lutte",
      "repere": null
     },
@@ -9807,9 +9807,9 @@
    "variantes": [
     {
      "variante": "floues créditées au montant du candidat",
-     "solde": -121.38,
+     "solde": -181.38,
      "lettre": "D",
-     "solde_avec_fragiles": -121.38,
+     "solde_avec_fragiles": -181.38,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
@@ -9834,9 +9834,9 @@
     },
     {
      "variante": "floues et totaux non détaillés crédités",
-     "solde": -121.38,
+     "solde": -181.38,
      "lettre": "D",
-     "solde_avec_fragiles": -121.38,
+     "solde_avec_fragiles": -181.38,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
@@ -9894,12 +9894,12 @@
     "Mesures sans effet budgétaire chiffrable, citées sans ligne : égalité salariale entre femmes et hommes en un an, 60 % de la commande publique aux entreprises françaises, aides publiques conditionnées à l'emploi et à l'écologie, suppression de Parcoursup et de MonMaster, congé payé en cas de chaleur extrême, retour de l'eau en régie publique, service public vétérinaire, production d'un million de véhicules électriques en France."
    ],
    "solde_annonce": {
-    "solde_md": 72.6,
+    "solde_md": 12.6,
     "annonces_chiffrees": 14,
     "mention": null,
-    "ecart_md": 291.58,
+    "ecart_md": 231.58,
     "postes": {
-     "économies et recettes non détaillées ou non créditées": 97.6,
+     "économies et recettes non détaillées ou non créditées": 37.6,
      "mesures juridiquement fragiles": 0.0,
      "chiffres corrigés par un repère": 9.31,
      "mesures que le candidat ne chiffre pas": 181.18,
