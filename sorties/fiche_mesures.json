@@ -3983,13 +3983,13 @@
     "libelle": "50 Md€ d'impôts de production en moins",
     "annonce_md": -50,
     "annonce": "-50,0",
-    "compte_md": -45.98,
-    "compte": "-46,0",
+    "compte_md": -50,
+    "compte": "-50,0",
     "fragile": false,
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Baisse d'impôt décidée : son coût est certain, et il est compté (méthode, § 2). Le candidat la dit financée par des économies non détaillées, qui ne sont pas comptées (confirmé le 24/11/2026). Des 50 Md€, nous retirons la CVAE, 4,02 Md€ (recettes de CVAE de 2025, « Évaluation des voies et moyens », tome I, annexe au PLF 2027) : elle est déjà nulle en 2032 en droit actuel (loi 2025-127, art. 62). Historique : jusqu'au 06/12/2026, la CVAE retirée était de 4,3 Md€, chiffre du livret de Bruno Retailleau."
+     "Baisse d'impôt décidée : son coût est certain, et il est compté en entier (méthode, § 2). Son programme la dit sans effet sur le déficit, « en supprimant autant d'aides publiques improductives », mais ne nomme aucune de ces aides : l'économie n'est pas comptée. S'il en publie la liste, seul le net comptera. Il ne nomme aucun impôt non plus. Autre hypothèse : 45,98 Md€, si l'enveloppe comprend la CVAE, déjà supprimée en 2032 en droit actuel (loi 2025-127, art. 62), soit 4,02 Md€ de recettes en 2025. Historique : la CVAE était retirée jusqu'au 22/12/2026, au motif que le candidat la nommait ; c'est l'article de Public Sénat du 06/11/2025 qui la citait, parmi les impôts que vise son parti."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -5799,13 +5799,13 @@
     "libelle": "Baisse des impôts de production (C3S et CVAE comprises)",
     "annonce_md": -40,
     "annonce": "-40,0",
-    "compte_md": -40,
-    "compte": "-40,0",
+    "compte_md": -35.98,
+    "compte": "-36,0",
     "fragile": false,
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Enveloppe de 40 Md€, comptée en entier ; la suppression de la C3S et de la CVAE (11,5 Md€, texte ancien) est comprise dedans. Le candidat la dit financée par des économies non détaillées, qui ne sont pas comptées (méthode, § 2)."
+     "Le candidat annonce 40 Md€ d'impôts de production en moins, « notamment par la suppression de la C3S et de la CVAE » (compte rendu du meeting de Lyon, 18/12/2026). La CVAE est déjà supprimée en 2032 en droit actuel (loi 2025-127, art. 62) : sa part, 4,02 Md€ de recettes en 2025, est retirée de l'enveloppe. Nous comptons 35,98 Md€. Le candidat dit la baisse financée par des économies non détaillées, qui ne sont pas comptées (méthode, § 2). Historique : 40 Md€ comptés jusqu'au 22/12/2026, l'annonce lue jusque-là ne nommant que la C3S."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -6203,13 +6203,13 @@
     "libelle": "Réduction de l'aide publique au développement",
     "annonce_md": 4,
     "annonce": "+4,0",
-    "compte_md": 4,
-    "compte": "+4,0",
+    "compte_md": 3.0,
+    "compte": "+3,0",
     "fragile": false,
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le candidat annonce 3 à 5 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Coupe chiffrée sur une politique nommée : elle est comptée, comme celle de Marine Le Pen. Les crédits de la mission (3,17 Md€) en sont une borne haute, pas un repère de la mesure : comptée au seul chiffre du candidat, la ligne n'entre pas dans le solde strict, publié à côté. Nous comptons 4 Md€, le milieu de sa fourchette. Pas d'autre hypothèse. Historique : ligne entrée le 14/12/2026 ; jusque-là, cette économie était comprise dans le total non détaillé."
+     "Le candidat annonce 3 à 5 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Coupe chiffrée sur une politique nommée : elle est comptée, comme celle de Marine Le Pen. Les crédits de la mission (3,17 Md€) en sont une borne haute, pas un repère de la mesure : comptée au seul chiffre du candidat, la ligne n'entre pas dans le solde strict, publié à côté. Nous comptons 3 Md€, le bas de sa fourchette (méthode, § 2). Pas d'autre hypothèse. Historique : 4 Md€, le milieu, comptés par erreur jusqu'au 22/12/2026 ; ligne entrée le 14/12/2026 ; jusque-là, cette économie était comprise dans le total non détaillé."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -6222,14 +6222,14 @@
     "libelle": "Privatisation de l'audiovisuel public",
     "annonce_md": 2.5,
     "annonce": "+2,5",
-    "compte_md": 2.5,
-    "compte": "+2,5",
+    "compte_md": 2.0,
+    "compte": "+2,0",
     "fragile": false,
     "facon": "confrontee",
     "verdict": "Possible",
     "detail": [
      "Privatisation hors France Médias Monde : 2 Md€ (Institut Montaigne, programme du RN, 2024) ; concours publics à l'audiovisuel public : 3,82 Md€ au PLF 2027. Le montant confronté (2,5 Md€) est dans cette fourchette. Origine : chiffrage d'un tiers (Institut Montaigne) ; donnée officielle (PLF 2027), 2024 et 2026.",
-     "Dans le solde de 2032 : Le candidat annonce 2 à 3 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Montant confronté : 2,5 Md€, le milieu de sa fourchette. Repère, le même que pour Éric Zemmour : 2 Md€ pour la privatisation hors France Médias Monde (Institut Montaigne, 2024) à 3,82 Md€ de concours publics à l'audiovisuel public (PLF 2027). Son montant est dans cette fourchette : l'écart est nul. Nous comptons 2,5 Md€. Autre hypothèse : 2 Md€ (écart de 0,5 Md€). Historique : ligne entrée le 14/12/2026 ; jusque-là, cette économie était comprise dans le total non détaillé."
+     "Dans le solde de 2032 : Le candidat annonce 2 à 3 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Montant confronté : 2,5 Md€, le milieu de sa fourchette. Repère, le même que pour Éric Zemmour : 2 Md€ pour la privatisation hors France Médias Monde (Institut Montaigne, 2024) à 3,82 Md€ de concours publics à l'audiovisuel public (PLF 2027). Son montant est dans cette fourchette : l'écart est nul. Nous comptons 2 Md€, le bas de sa fourchette (méthode, § 2). Pas d'autre montant compté dans l'autre hypothèse, où l'écart est de 0,5 Md€. Historique : 2,5 Md€, le milieu, comptés par erreur jusqu'au 22/12/2026 ; ligne entrée le 14/12/2026 ; jusque-là, cette économie était comprise dans le total non détaillé."
     ],
     "phare": false,
     "hors_annonce": false,

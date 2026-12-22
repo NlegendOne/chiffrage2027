@@ -47,7 +47,8 @@ for x in R:
     if not dispo.get(k):
         ecarts.append(f"ligne absente : {x['section']} | {x['debut']}")
         continue
-    nb = dispo[k].pop(0)
+    # deux lignes datées du même jour peuvent commencer pareil (22/12/2026) : on prend celle qui porte les nombres de la référence
+    nb = dispo[k].pop(next((i for i, n in enumerate(dispo[k]) if sous_suite(x["nombres"], n)), 0))
     if not sous_suite(x["nombres"], nb):
         perdus = [v for v in x["nombres"] if v not in nb]
         ecarts.append(f"nombres changés : {x['section']} | {x['debut'][:60]} | {perdus[:6]} -> {[v for v in nb if v not in x['nombres']][:6]}")
