@@ -6,6 +6,13 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 22/12/2026, après-midi | **Sources des annonces et crèches de Gabriel Attal.**",
+"nombres": [
+"1,172"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 22/12/2026, après-midi | **Montant daté après 2032.** Règle 1 précisée (annexe",
 "nombres": [
 "60"
@@ -1593,6 +1600,16 @@
 },
 {
 "section": "### Méthode, choix de calcul et présentation",
+"debut": "*En bref : Données ouvertes : chaque montant annoncé en vigueur indique son docu",
+"nombres": []
+},
+{
+"section": "### Méthode, choix de calcul et présentation",
+"debut": "**Chaque montant annoncé porte sa source et sa page (22 décembre 2026).** Dans l",
+"nombres": []
+},
+{
+"section": "### Méthode, choix de calcul et présentation",
 "debut": "*En bref : Le pourcentage de « Chiffres fiables ? » est tronqué à une décimale a",
 "nombres": []
 },
@@ -2583,6 +2600,23 @@
 "debut": "**Jean-Luc Mélenchon : phrase périmée sur « Chiffres fiables ? » (22 décembre 20",
 "nombres": [
 "47,6"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Attal : 90 000 places de crèche, oubliées jusqu'ici, sont comptées 1,",
+"nombres": [
+"1,17"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Gabriel Attal : 90 000 places de crèche désormais chiffrées (22 décembre 2026)",
+"nombres": [
+"1,172",
+"1,640",
+"-84,5",
+"-85,7"
 ]
 },
 {

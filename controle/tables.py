@@ -33,8 +33,12 @@ for s in T["sources"]:
         if n > DERNIERE_SOURCE_HERITEE and not s["limites_lecture"]:
             err.append(f"sources {s['source_id']} : source nouvelle sans copie archivée ni raison écrite (limites_lecture)")
 info.append(f"sources : {len(T['sources'])}, dont {sans} héritées sans copie archivée rattachée")
-ann_sans = sum(1 for a in T["montants_annonces"] if not a["source_id"])
-info.append(f"montants annoncés : {len(T['montants_annonces'])}, dont {ann_sans} hérités sans source structurée (la source est dans le texte de la ligne)")
+# toute annonce en vigueur porte sa source et l'endroit où le montant se lit (registre, A-2026-12-22-21) ; restent hors de la règle les annonces
+# remplacées ou exclues, gardées pour l'historique
+for a in T["montants_annonces"]:
+    if a["remplace_par"] is None and not a["exclue"] and not (a["source_id"] and a["page_ou_ancre"]):
+        err.append(f"montants_annonces {a['annonce_id']} : annonce en vigueur sans source ou sans page")
+info.append(f"montants annoncés : {len(T['montants_annonces'])}, dont {sum(1 for a in T['montants_annonces'] if not a['source_id'])} remplacés ou exclus sans source structurée")
 # 3. fourchettes et paramètres
 REP = {r["repere_id"]: r for r in T["reperes"]}
 for r in T["reperes"]:

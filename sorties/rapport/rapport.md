@@ -25,7 +25,7 @@
 
 Ce que coûtent les programmes des candidats, ce qui en est vérifiable, et ce que cela change pour un ménage, avec les mêmes règles pour tous.
 
-État au 19 décembre 2026. Pages interactives : [Le budget](https://chiffrage2027.fr/le-budget/) · [Et pour moi ?](https://chiffrage2027.fr/et-pour-moi/).
+État au 22 décembre 2026. Pages interactives : [Le budget](https://chiffrage2027.fr/le-budget/) · [Et pour moi ?](https://chiffrage2027.fr/et-pour-moi/).
 
 Sur leurs propres chiffres, cinq programmes ramèneraient le déficit sous 3 % du PIB en 2032. Après vérification mesure par mesure, aucun ne le ramène : un seul le réduit et onze le creusent (calcul de l'auteur). Chez huit des douze programmes comparables, la plus grosse part de l'écart vient d'économies et de recettes annoncées sans le détail qui permettrait de les vérifier. Le résultat « Et le déficit ? » décrit ce qui est documenté à ce jour, pas l'effet certain d'un programme : un candidat qui publie le détail de ses économies voit son solde vérifié évoluer.
 
@@ -43,7 +43,7 @@ Dans chaque case, les noms sont rangés par ordre alphabétique. Première ligne
 
 | Candidat | Ce que le programme annonce (Md€, 2032) | Ce que nous avons pu vérifier (Md€, 2032) | Écart | Premier poste de l'écart |
 | --- | --- | --- | --- | --- |
-| Gabriel Attal | +23,3 | -84,5 | 107,8 | non détaillé ou non crédité -53,8 |
+| Gabriel Attal | +23,3 | -85,7 | 109,0 | non détaillé ou non crédité -53,8 |
 | Nicolas Dupont-Aignan | +104,0 | -92,0 | 196,0 | non détaillé ou non crédité -130,0 |
 | Raphaël Glucksmann | -46,0 | -98,2 | 52,2 | non chiffré par le candidat -43,8 |
 | Marine Le Pen | +105,3 | -97,4 | 202,7 | non détaillé ou non crédité -153,5 |
@@ -64,7 +64,7 @@ Hors de la grille, sur la liste à part (signe du solde non établi) : Riner. Fa
 
 1. **Un seul programme réduit le déficit, de moins de la moitié du chemin vers 3 %, et grâce à des économies comptées à son seul chiffre.** Bruno Retailleau fait 43 % du chemin vers 3 % (+31,1 Md€ en 2032) ; il en ferait plus de la moitié sans la hausse de la défense déjà votée, comptée à tous. C'est aussi le seul plan qui remplit les sept critères de transparence. Mais 67,3 Md€ de ses économies sont précises sans être vérifiables : ni repère, ni chiffrage d'un tiers, ni calcul possible de notre côté. Sans elles, son solde tombe à -36,2 Md€ (message 3).
 2. **Onze programmes creusent le déficit**, de -21,3 Md€ (Villepin) à -251,3 Md€ (Lisnard). Deux raisons dominent. Des coûts annoncés sans financement sont comptés en entier. Des économies annoncées sans les mesures qui les portent ne sont pas créditées. Exemples : 128 des 200 Md€ de David Lisnard ; douze des dix-sept lignes d'économies de Gabriel Attal ; les 50 Md€ d'aides aux entreprises d'Édouard Philippe ; douze des vingt mesures du plan d'Éric Zemmour.
-3. **À côté du solde, un « solde strict » dit ce qui repose sur la parole du candidat.** Le solde crédite une économie précise au chiffre du candidat, même quand personne ne peut la vérifier. Le solde strict la retire. Il s'écarte du solde chez cinq candidats : Gabriel Attal (de -84,5 à -94,5 Md€), David Lisnard (de -251,3 à -255,3 Md€), Marine Le Pen (de -97,4 à -118,9 Md€), Bruno Retailleau (de +31,1 à -36,2 Md€) et Éric Zemmour (de -62,4 à -98,4 Md€). Il n'entre pas dans la grille : il dépend en partie des calculs que nous avons pu faire, et il y reviendra quand les programmes seront plus précis (annexe C).
+3. **À côté du solde, un « solde strict » dit ce qui repose sur la parole du candidat.** Le solde crédite une économie précise au chiffre du candidat, même quand personne ne peut la vérifier. Le solde strict la retire. Il s'écarte du solde chez cinq candidats : Gabriel Attal (de -85,7 à -95,7 Md€), David Lisnard (de -251,3 à -255,3 Md€), Marine Le Pen (de -97,4 à -118,9 Md€), Bruno Retailleau (de +31,1 à -36,2 Md€) et Éric Zemmour (de -62,4 à -98,4 Md€). Il n'entre pas dans la grille : il dépend en partie des calculs que nous avons pu faire, et il y reviendra quand les programmes seront plus précis (annexe C).
 4. **La grille mesure ce qui est écrit, pas ce qui est promis.** En créditant les totaux non détaillés et les lignes floues, les programmes d'Édouard Philippe, de Bruno Retailleau et d'Éric Zemmour ramèneraient le déficit sous 3 %. Ceux de Marine Le Pen et de Natacha Polony réduiraient le déficit au lieu de le creuser, sans faire la moitié du chemin. Celui de Gabriel Attal creuserait encore le déficit ; il ferait plus de la moitié du chemin si les trois étages de son tableau étaient lus comme des niveaux annuels. Ces résultats supposent que des économies sans contenu publié seront trouvées. La taxe Zucman, juridiquement fragile, ne fait plus franchir aucun seuil.
 5. **« Chiffres fiables ? » tient parfois à une ligne, et à la façon de la lire.** Gabriel Attal chiffre la suppression de la CSG sur les salaires à « environ 40 Mds€ ». Si elle vaut pour tous les salariés jusqu'à 3 000 € bruts, lecture retenue, elle coûte 65,8 Md€ (calcul de l'auteur sur les recettes de 2024) et ses chiffres sont « enjolivés » (49,7 % des montants confrontés, juste sous le seuil de « très enjolivés ») ; si elle ne vaut que pour les salaires inférieurs à 3 000 € bruts, autre lecture de son texte, elle coûte 30,7 Md€ et ses chiffres seraient « fiables ». Ailleurs, « Chiffres fiables ? » reste sensible aux fourchettes : les chiffres de Marine Le Pen sont « plutôt fiables » au bas des nôtres (20,1 %) et « très enjolivés » dans l'autre hypothèse (55,8 %) ; ceux de Jean-Luc Mélenchon sont « très enjolivés » d'un bout à l'autre, juste au-dessus du seuil au bas (51,7 %) ; ceux d'Éric Zemmour, « plutôt fiables » au bas (24,0 %), sont « enjolivés » au milieu (26 %) et dans l'autre hypothèse (28 %) ; ceux de Bruno Retailleau restent « enjolivés » d'un bout à l'autre (33,5 à 47,8 %) ; ceux de David Lisnard (29,0 %) sont juste au-dessus du seuil d'« enjolivés » ; ceux de Fabien Roussel sont « fiables » de justesse (9,95 %, juste sous le seuil de 10 %) et « plutôt fiables » dans l'autre hypothèse (17,0 %). Quatre programmes comptent moins de trois montants confrontés : « trop peu de chiffres vérifiables » signale un programme peu chiffré, pas un programme exact.
 6. **Pour les ménages, un gain affiché n'arrive jamais entier.** Au SMIC, un salaire porté à 1 700 € net (Mélenchon) rapporte +1 495 € par an et non +2 377 € (calcul de l'auteur, sur le SMIC du 1er décembre 2026). La prime d'activité baisse et l'impôt apparaît. Et un programme qui creuse le déficit se paiera plus tard, par l'impôt, des économies ou la dette.
@@ -123,14 +123,14 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 *Candidat de Renaissance, déclaré le 22 mai 2026. Programme analysé : la brochure « Un temps d'avance » du 2 décembre 2026 (S355), lue le 05/12/2026, et les 173 pages de mesures du site (avril à octobre 2026, S215), inchangées depuis leur lecture du 28/11/2026.*
 
-**En une phrase.** Après vérification, le programme creuse le déficit de 84,5 Md€ ; les montants vérifiés sont enjolivés de 49,7 % (57,7 % à l'autre bout de nos fourchettes) ; selon une autre lecture publiée, le programme ferait plus de la moitié du chemin vers 3 %.
+**En une phrase.** Après vérification, le programme creuse le déficit de 85,7 Md€ ; les montants vérifiés sont enjolivés de 49,7 % (57,7 % à l'autre bout de nos fourchettes) ; selon une autre lecture publiée, le programme ferait plus de la moitié du chemin vers 3 %.
 
 | Repère | Résultat (calcul de l'auteur) |
 | --- | --- |
 | Ce que le programme annonce | +23,3 Md€ en 2032 (total des 9 annonces chiffrées du candidat, calcul de l'auteur) |
-| Et le déficit ? | **Creuse le déficit de 84,5 Md€** en 2032 (-2,8 points de PIB). |
+| Et le déficit ? | **Creuse le déficit de 85,7 Md€** en 2032 (-2,8 points de PIB). |
 | Avec les mesures juridiquement fragiles | Aucune mesure fragile |
-| Solde strict | -94,5 Md€ : sans les 10,0 Md€ d'économies et de recettes créditées au seul chiffre du candidat |
+| Solde strict | -95,7 Md€ : sans les 10,0 Md€ d'économies et de recettes créditées au seul chiffre du candidat |
 | Chiffres fiables ? | **Enjolivés** : 49,7 % (26,73 Md€ d'écarts sur 53,8 Md€ confrontés, 4 montants) |
 | Transparence | 5 critères sur 7 |
 
@@ -143,7 +143,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 - Assurance chômage : 5 Md€ dans le texte de la brochure ; dans son tableau, 1 Md€ au budget 2028 puis 12 Md€ cumulés sur 2029-2032, soit 4 Md€ par an. Le plus bas de ses deux chiffres est compté au solde (4), le plus éloigné du repère est confronté (5) : 4 à 5,4 Md€ par an, chiffrage d'un tiers (Unédic, 2024) ; 3,6 Md€, chiffrage d'un promoteur (son gouvernement, 2024). Écart de 0 à 1,4 Md€.
 - Année blanche sur les prestations sociales : 8 Md€ dans son tableau (« 5 à 10 Mds€ » dans le texte, fourchette qui contient ce chiffre) ; 7,1 Md€ pour toute l'année blanche 2026 selon le gouvernement (2025), périmètre plus large. Surestimé de 0,9 Md€ ; 7,1 Md€ sont comptés.
 
-**Ce que nous en tirons (calcul de l'auteur).** Le tableau est ramené à l'année 2032 : les deux premiers étages sont comptés en entier ; le troisième, cumulé sur quatre ans, est divisé par quatre (méthode, § 2, règle 1). Douze de ses dix-sept lignes n'ont ni levier, ni liste, ni paramètre (53,75 Md€ par an ainsi ramenés) : elles ne sont pas comptées. Comptés : suppression de la CSG -65,8 Md€, part publique du plan IA -10, revalorisation des professeurs -2,5 (chiffre de son entourage rapporté par Public Sénat et l'AFP), 1 000 € versés à chaque naissance sur un plan d'épargne retraite -0,66, magistrats et greffiers -0,18, défense portée à 3 % du PIB -15,1 (la part au-delà des 2,5 % déjà votés), mois d'engagement civique obligatoire -3,5 (même repère que le service civique de Raphaël Glucksmann, Cour des comptes, 2024) ; année blanche pour l'État et ses opérateurs +10 (son chiffre, sans repère), année blanche sur les prestations +7,1, assurance chômage +4, postes +0,75. Quand il donne deux chiffres contradictoires pour une mesure, le moins favorable est compté au solde et le plus éloigné du repère est confronté (méthode, § 2, règle 7, précisions du 5 décembre 2026). Moins de vingt élèves par classe en primaire compte zéro : avec les effectifs projetés pour 2032 par la DEPP, les classes actuelles suffisent (même calcul pour tous les candidats). Le plan eau et la géoénergie redéploient des crédits existants : effet nul. Un choix changerait le résultat « Et le déficit ? » : en lisant les trois étages du tableau comme des niveaux annuels, crédités en entier, le solde serait de +43,7 Md€ (plus de la moitié du chemin vers 3 %). Un choix changerait « Chiffres fiables ? » : dans l'autre lecture de la CSG, aucun écart ne serait compté sur cette ligne, ses chiffres seraient « fiables » (1,7 %) et le solde serait de -49,4 Md€.
+**Ce que nous en tirons (calcul de l'auteur).** Le tableau est ramené à l'année 2032 : les deux premiers étages sont comptés en entier ; le troisième, cumulé sur quatre ans, est divisé par quatre (méthode, § 2, règle 1). Douze de ses dix-sept lignes n'ont ni levier, ni liste, ni paramètre (53,75 Md€ par an ainsi ramenés) : elles ne sont pas comptées. Comptés : suppression de la CSG -65,8 Md€, part publique du plan IA -10, revalorisation des professeurs -2,5 (chiffre de son entourage rapporté par Public Sénat et l'AFP), 1 000 € versés à chaque naissance sur un plan d'épargne retraite -0,66, magistrats et greffiers -0,18, défense portée à 3 % du PIB -15,1 (la part au-delà des 2,5 % déjà votés), 90 000 places de crèche -1,2, mois d'engagement civique obligatoire -3,5 (même repère que le service civique de Raphaël Glucksmann, Cour des comptes, 2024) ; année blanche pour l'État et ses opérateurs +10 (son chiffre, sans repère), année blanche sur les prestations +7,1, assurance chômage +4, postes +0,75. Quand il donne deux chiffres contradictoires pour une mesure, le moins favorable est compté au solde et le plus éloigné du repère est confronté (méthode, § 2, règle 7, précisions du 5 décembre 2026). Moins de vingt élèves par classe en primaire compte zéro : avec les effectifs projetés pour 2032 par la DEPP, les classes actuelles suffisent (même calcul pour tous les candidats). Le plan eau et la géoénergie redéploient des crédits existants : effet nul. Un choix changerait le résultat « Et le déficit ? » : en lisant les trois étages du tableau comme des niveaux annuels, crédités en entier, le solde serait de +42,5 Md€ (plus de la moitié du chemin vers 3 %). Un choix changerait « Chiffres fiables ? » : dans l'autre lecture de la CSG, aucun écart ne serait compté sur cette ligne, ses chiffres seraient « fiables » (1,7 %) et le solde serait de -50,5 Md€.
 
 **À savoir.** Aucune mesure juridiquement fragile. Le niveau « enjolivés » tient à une seule ligne, la CSG, et à la lecture retenue de son texte : comme pour tous les candidats, l'imprécision d'une annonce ne protège pas son auteur, et une précision de sa part changerait l'analyse. La part des montants enjolivés (49,7 %) est à 0,3 point du seuil de « très enjolivés » : avec ce calcul de contrôle (66,4 Md€ pour la CSG), elle serait de 50,7 %. Entre nos deux calculs, le plus favorable au candidat est retenu (méthode, § 2, règle 6). Le calendrier des 100 000 départs n'est pas publié. La brochure a été lue le 05/12/2026 ; le coût de la revalorisation des professeurs (2,5 Md€) vient de son entourage, cité par la presse.
 
@@ -834,7 +834,7 @@ Solde 2032 vérifié sans les mesures fragiles, en Md€ et en points de PIB (ca
 
 | Candidat | Solde 2032 vérifié | Et le déficit ? | Avec les mesures fragiles | Chiffres fiables ? | Transparence | Choix qui changeraient le résultat |
 | --- | --- | --- | --- | --- | --- | --- |
-| Gabriel Attal | -84,5 Md€ (-2,80 pt) | Creuse le déficit | aucune mesure fragile | enjolivés (49,7 % : 26,73 Md€ sur 53,8, 4 montants) | 5/7 | les trois étages du tableau lus comme des niveaux annuels et crédités en entier (150 Md€) : réduit le déficit de 43,7 Md€, soit 60 % du chemin vers 3 % |
+| Gabriel Attal | -85,7 Md€ (-2,84 pt) | Creuse le déficit | aucune mesure fragile | enjolivés (49,7 % : 26,73 Md€ sur 53,8, 4 montants) | 5/7 | les trois étages du tableau lus comme des niveaux annuels et crédités en entier (150 Md€) : réduit le déficit de 42,5 Md€, soit 59 % du chemin vers 3 % |
 | Nicolas Dupont-Aignan | -92,0 Md€ (-3,05 pt) | Creuse le déficit | Creuse le déficit de 73,3 Md€ | très enjolivés (66,9 % : 21,77 Md€ sur 32,5, 7 montants) | 6/7 | lignes floues et totaux non détaillés crédités : creuse le déficit de 22,0 Md€ (avec les mesures fragiles : réduit le déficit de 6,7 Md€, soit 9 % du chemin vers 3 %) |
 | Raphaël Glucksmann | -98,2 Md€ (-3,25 pt) | Creuse le déficit | Creuse le déficit de 78,2 Md€ | trop peu de chiffres vérifiables (2 montants confrontés) | 2/7 | aucun |
 | David Lisnard | -251,3 Md€ (-8,32 pt) | Creuse le déficit | Creuse le déficit de 248,5 Md€ | enjolivés (29,0 % : 22,13 Md€ sur 76,2, 9 montants) | 3/7 | aucun |
@@ -854,7 +854,7 @@ Solde 2032 vérifié sans les mesures fragiles, en Md€ et en points de PIB (ca
 
 | Candidat | Annoncé | Annonces chiffrées | Non détaillé ou non crédité | Juridiquement fragile | Corrigé par un repère | Non chiffré par le candidat | Autres lectures | Déjà voté | Vérifié | Solde strict |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Gabriel Attal | +23,3 | 9 | -53,8 | 0,0 | -26,7 | -18,9 | 0,0 | -8,5 | -84,5 | -94,5 |
+| Gabriel Attal | +23,3 | 9 | -53,8 | 0,0 | -26,7 | -20,1 | 0,0 | -8,5 | -85,7 | -95,7 |
 | Nicolas Dupont-Aignan | +104,0 | 70 | -130,0 | -36,0 | -21,0 | +0,1 | -0,6 | -8,5 | -92,0 | -92,0 |
 | Raphaël Glucksmann | -46,0 | 5 | 0,0 | 0,0 | 0,0 | -43,8 | 0,0 | -8,5 | -98,2 | -98,2 |
 | Marine Le Pen | +105,3 | 123 | -153,5 | -24,3 | -1,4 | 0,0 | -15,0 | -8,5 | -97,4 | -118,9 |
@@ -957,6 +957,7 @@ Notre chiffrage, à la valeur la plus favorable au candidat (autre hypothèse en
 
 - Hors de ses mesures, « déjà voté » : la hausse de la défense prévue par la loi du 16 août 2026, coût de 8,46 Md€, compté à tous les candidats sauf à celui qui la gèle (annexe B, règle 11).
 - Défense portée à 3 % du PIB d'ici 2032 : coût de 15,1 Md€ au-delà de la hausse déjà votée ; (3 - 2,5) x 30,2, calcul de l'auteur. L'objectif de 3,5 % en 2035 est hors de l'année 2032.
+- 90 000 places de crèche en cinq ans : coût de 1,172 Md€ par an (1,640) ; même chiffrage que pour Jean-Luc Mélenchon (Institut Montaigne, 2022), ramené au nombre de places ; son « livret garde d'enfant » prête pour les construire, il ne réduit pas la dépense.
 - Gel des prestations pendant une année, sauf petites retraites : économie de 7,1 Md€ retenue comme borne favorable, montant de l'année blanche 2026, plus large, du plan de redressement du gouvernement du 15/07/2025 (chiffrage du gouvernement pour son propre plan, 2025, S144 : il couvre aussi le gel des rémunérations publiques et des barèmes de l'impôt sur le revenu et de la CSG, d'où une borne très favorable au candidat) ; autre hypothèse : non trouvée, le seuil des petites retraites n'étant pas publié.
 - Pensions alimentaires perçues pour les enfants sorties du revenu imposable : coût de 0,12 Md€ par an ; chiffrage d'un tiers, 2025 (direction de la législation fiscale, revenus de 2022, citée par le rapport n° 2121 de la commission des affaires sociales de l'Assemblée nationale ([novembre 2025](https://www.assemblee-nationale.fr/dyn/17/rapports/cion-soc/l17b2121_rapport-fond.pdf)) : 121 M€ pour 162 372 foyers imposables, 747 € en moyenne, proche des 750 € annoncés) ; autre hypothèse non trouvée, le coût pour les enfants majeurs n'étant pas estimé. Le coût « autour d'un milliard », connu par une seule source de presse, n'est pas retenu (méthode, § 4).
 - Un mois d'engagement civique obligatoire avant 25 ans : coût de 3,5 Md€ (5,0) ; même repère que pour le service civique de Raphaël Glucksmann et le service national d'Édouard Philippe (Cour des comptes, septembre 2024, service généralisé à une classe d'âge), d'une durée proche de celle de la mesure ; ni indemnité ni coût publiés.
@@ -966,7 +967,7 @@ Non chiffrées, paramètres manquants, comptées 0 : nouvelle réforme des retra
 
 #### 6. Solde 2032 après vérification
 
-**Solde après vérification en 2032 : -84,5 Md€, soit -2,8 points de PIB, sans les mesures juridiquement fragiles. Aucune mesure juridiquement fragile.** Calcul de l'auteur, poste par poste :
+**Solde après vérification en 2032 : -85,7 Md€, soit -2,8 points de PIB, sans les mesures juridiquement fragiles. Aucune mesure juridiquement fragile.** Calcul de l'auteur, poste par poste :
 
 | Poste | Md€ | Règle appliquée | Traitement |
 | --- | --- | --- | --- |
@@ -983,7 +984,8 @@ Non chiffrées, paramètres manquants, comptées 0 : nouvelle réforme des retra
 | Un mois d'engagement civique obligatoire avant 25 ans | -3,5 | Chiffrée par l'auteur, bout favorable au candidat retenu (méthode, § 2) | « Avant 25 ans, donner 1 mois de son temps au service des autres, par un service civique obligatoire » (brochure du 02/12/2026) ; « chaque jeune, avant 25 ans » (page de mesure). Le candidat ne publie ni indemnité ni coût. Même repère que pour le service civique de Raphaël Glucksmann et le service national d'Édouard Philippe : le coût de fonctionnement annuel du service national universel (SNU) généralisé à une classe d'âge, de 3,5 à 5 Md€ (Cour des comptes, septembre 2024), dispositif d'une durée proche. Nous comptons 3,5 Md€, le bas de cette fourchette ; autre hypothèse : 5 Md€. |
 | Déjà voté : hausse du budget de la défense | -8,5 | Déjà votée : comptée de la même façon à tous les candidats (méthode, § 2, règle 21) | Ligne commune à tous les candidats qui ne renoncent pas à cette hausse : ce n'est pas une mesure de ce programme. La loi du 16 août 2026 porte l'effort national de défense à 2,5 % du PIB au minimum en 2030, avec des crédits fixés année par année. En 2026, il est de 2,22 % (estimation de l'OTAN du 7 juillet 2026, pensions comprises). La hausse vaut (2,5 - 2,22) x 30,2 = 8,46 Md€ (calcul de l'auteur). La loi ne fixe rien pour 2032 : nous supposons, par convention, le niveau de 2030 maintenu. L'objectif de 3,5 % en 2035 n'a pas de crédits : il n'est pas compté. |
 | Part au-delà de la hausse déjà votée | -15,1 | Chiffrée par l'auteur (méthode, § 2) | « Porter le budget de la défense à 3 % du PIB d'ici 2032, puis à 3,5 % en 2035 » (brochure du 02/12/2026), sans montant. La loi prévoit déjà 2,5 % : cette part est comptée à tous les candidats, sur la ligne « déjà voté ». Nous comptons ici ce que le candidat ajoute, (3 - 2,5) x 30,2 = 15,1 Md€ (calcul de l'auteur). L'objectif de 2035 est hors de l'année 2032 que mesure la grille. |
-| **Solde sans les mesures juridiquement fragiles** | **-84,5** |  |  |
+| 90 000 places de crèche en cinq ans | -1,2 | Chiffrée par l'auteur, bout favorable au candidat retenu (méthode, § 2) | Le candidat veut « ouvrir 90 000 places en crèche en 5 ans » (brochure du 02/12/2026, engagement n° 44), sans coût ni payeur. Même repère que pour les crèches de Jean-Luc Mélenchon, de Natacha Polony et de Nicolas Dupont-Aignan : Institut Montaigne, 2022, pour 500 000 places en cinq ans (investissement de 11 à 24 Md€ ; fonctionnement à la charge du public de 4,31 Md€ par an une fois les places ouvertes), ramené à 90 000 places, toutes ouvertes en 2032. Investissement annuel : 11 / 5 x 0,18 = 0,396 Md€ ; fonctionnement : 4,31 x 0,18 = 0,776 Md€. Nous comptons 1,172 Md€ (calcul de l'auteur), la valeur sourcée la plus favorable au candidat. Autre hypothèse, avec le haut de l'investissement : 0,864 + 0,776 = 1,640 Md€, plus proche si les places sont surtout portées par les collectivités. Son « livret garde d'enfant » prêterait l'épargne des ménages pour créer des places : un prêt ne réduit pas la dépense, et il ne paie pas le fonctionnement. La page de cette mesure dit qu'« il manque trois milliards d'euros pour être à la hauteur », sans période ni objet : ce chiffre n'est pas celui de sa mesure, il n'est pas compté. |
+| **Solde sans les mesures juridiquement fragiles** | **-85,7** |  |  |
 
 Lignes annoncées avec un montant et non comptées dans le solde :
 
@@ -995,7 +997,7 @@ Lignes annoncées avec un montant et non comptées dans le solde :
 
 Choix de calcul qui changeraient le résultat :
 
-- Les trois étages du tableau lus comme des niveaux annuels et crédités en entier (150 Md€) : réduit le déficit de 43,7 Md€, soit 60 % du chemin vers 3 %.
+- Les trois étages du tableau lus comme des niveaux annuels et crédités en entier (150 Md€) : réduit le déficit de 42,5 Md€, soit 59 % du chemin vers 3 %.
 
 Remarques de calcul :
 
@@ -2598,7 +2600,7 @@ Choix de calcul qui changeraient le résultat :
 
 Remarques de calcul :
 
-- Mesures précises non chiffrées faute de donnée (0) : épargne retraite, intérêts d'emprunt déductibles, dons de 150 000 €, statut du bailleur, indemnisation des expulsions, seniors, stocks d'uranium ; thèmes Justice, Sécurité, Santé « à venir ».
+- Mesures précises non chiffrées faute de donnée (0) : épargne retraite, intérêts d'emprunt déductibles, dons de 150 000 €, statut du bailleur, indemnisation des expulsions, seniors, stocks d'uranium, places de crèche en plus (« sans dépense nouvelle », sans nombre) ; thèmes Justice, Sécurité, Santé « à venir ».
 - Réserves, alignement sur l'Agirc-Arrco et cotisation de 1 % : doutes de mécanisme (revenus déjà placés, régime des partenaires sociaux, comptes individuels), sans obstacle juridique documenté : lignes non créditées.
 - Hausse mécanique de l'impôt sur les sociétés annoncée (4 Md€, 3,75 après vérification) : non créditée, comme tout effet mécanique sur une autre assiette (méthode, § 2, règle 11) ; son montant reste vérifié pour « Chiffres fiables ? » ; variante qui la crédite publiée.
 - Condition de cinq ans de séjour (3,6 Md€ annoncés, conditionnés au référendum) : confrontée au même repère que pour le programme de Lisnard (2,7 après vérification), toujours fragile donc exclue du solde.
@@ -3633,7 +3635,7 @@ Non trouvé : ni l'IPP (modèle TAXIPP), ni l'OFCE, ni OpenFisca, ni l'Institut 
 **Ce que montrent les calculs (analyse de l'auteur).**
 
 - **Au SMIC, un euro de salaire n'arrive pas entier.** Sur 2 377 € de hausse, 665 € (28 %) repartent en prime d'activité et en impôt ; la perte est de 25 % pour le SMIC à 1 600 € et de 23 % pour la suppression de la CSG. Comparer des hausses de salaire affichées sans ce calcul surestime leur effet d'un cinquième à plus d'un quart.
-- **Les gains les plus élevés viennent de programmes qui creusent le déficit.** Pour le couple médian, les plus forts gains viennent des programmes de David Lisnard (+4 677 à +7 658 €), d'Éric Zemmour (+5 481 à +5 883 €) et de Gabriel Attal (+5 448 €), dont le solde 2032 vérifié creuse le déficit (-251,3, -62,4 et -84,5 Md€). Le seul programme qui le réduit, celui de Bruno Retailleau (+31,1 Md€), rapporte +2 936 € à ce couple et coûte 1 228 € au salarié au SMIC. Un gain non financé sera payé plus tard, par un moyen que le programme ne dit pas. Le déficit ramené à un ménage (tableau ci-dessous) est une moyenne nationale : ce n'est pas la part de ce couple, et il ne se retranche pas de son gain.
+- **Les gains les plus élevés viennent de programmes qui creusent le déficit.** Pour le couple médian, les plus forts gains viennent des programmes de David Lisnard (+4 677 à +7 658 €), d'Éric Zemmour (+5 481 à +5 883 €) et de Gabriel Attal (+5 448 €), dont le solde 2032 vérifié creuse le déficit (-251,3, -62,4 et -85,7 Md€). Le seul programme qui le réduit, celui de Bruno Retailleau (+31,1 Md€), rapporte +2 936 € à ce couple et coûte 1 228 € au salarié au SMIC. Un gain non financé sera payé plus tard, par un moyen que le programme ne dit pas. Le déficit ramené à un ménage (tableau ci-dessous) est une moyenne nationale : ce n'est pas la part de ce couple, et il ne se retranche pas de son gain.
 - **Les seuils créent des écarts brutaux.** Une même hausse de pension de 10 % est conservée à 96 % par un retraité de 65 ans ou plus et à 53 % par un retraité plus jeune, à cause du seuil de CSG et de l'abattement réservé aux 65 ans et plus. Dans la zone de décote, chaque euro imposable du couple médian coûte 16 centimes d'impôt et non 11.
 - **Les gains sur l'énergie sont des moyennes.** Un ménage rural qui roule beaucoup gagnerait davantage, un ménage urbain sans voiture presque rien.
 - **Les gains les plus élevés reposent sur des lectures.** Ceux de Lisnard et d'Attal appliquent à tous les salaires un exemple donné pour un seul salaire ; celui de Villepin vaut à terme, après 2032. Un candidat qui publierait son barème pourrait faire varier ces montants.
@@ -3678,7 +3680,7 @@ Le gain d'un ménage ne dit rien de qui paiera ensuite. Ramené à un ménage (3
 
 | Candidat | Solde 2032 vérifié | Par ménage et par an | Avec les mesures fragiles |
 | --- | --- | --- | --- |
-| Gabriel Attal | -84,5 Md€ | -2 646 € | identique |
+| Gabriel Attal | -85,7 Md€ | -2 683 € | identique |
 | Nicolas Dupont-Aignan | -92,0 Md€ | -2 882 € | -2 295 € |
 | Raphaël Glucksmann | -98,2 Md€ | -3 076 € | -2 450 € |
 | David Lisnard | -251,3 Md€ | -7 871 € | -7 783 € |
@@ -3867,6 +3869,7 @@ Le rapport a été publié puis révisé les 14, 15 et 16 novembre 2026, mis à 
 
 | Date | Ce qui a changé |
 | --- | --- |
+| 22/12/2026, après-midi | **Sources des annonces et crèches de Gabriel Attal.** Chaque montant annoncé en vigueur porte son document et sa page dans les données ouvertes, avec un contrôle bloquant ; aucun montant ne change. Gabriel Attal : 90 000 places de crèche comptées 1,172 Md€, au repère commun. |
 | 22/12/2026, après-midi | **Montant daté après 2032.** Règle 1 précisée (annexe B) : une recette, une économie ou un coût que le document du candidat date après 2032 n'entre pas dans son total annoncé de 2032. Fabien Roussel : les 60 Md€ de fraude sortent de son total annoncé ; son solde vérifié ne change pas. Phrase de la fiche de Jean-Luc Mélenchon sur les autres lectures de « Chiffres fiables ? » corrigée. |
 | 22/12/2026, après-midi | **Hausse de la défense déjà votée, comptée à tous.** Règle nouvelle (annexe B, règle 11) : 8,46 Md€ en 2032 sur une ligne « déjà voté », sauf pour Fabien Roussel, qui gèle les budgets militaires. Gabriel Attal : 15,1 Md€ de plus pour 3 % du PIB. Nicolas Dupont-Aignan et Éric Zemmour : leurs annonces de défense ne sont pas comptées deux fois. Onze soldes changent, aucun mot de l'axe « Et le déficit ? » ; Bruno Retailleau passe sous la moitié du chemin vers 3 %. |
 | 22/12/2026 | **Prix de l'énergie dans « Et pour moi ? », même règle pour tous.** Carburant bloqué à 1,70 € le litre chez Jean-Luc Mélenchon ; 40 centimes de moins par litre, électricité à moitié prix et gaz 20 % moins cher chez Nicolas Dupont-Aignan : calculés pour les cinq profils et dans le simulateur, puis recalculés séparément sans écart. Aucun résultat de la grille ne change. |
@@ -3956,7 +3959,7 @@ Quand un candidat change un objectif, une mesure ou un chiffre, sa version la pl
 
 ## Corrections
 
-Cette section date chaque correction apportée au rapport après sa première publication. Dernière mise à jour : 22 décembre 2026 (données au 19 décembre 2026).
+Cette section date chaque correction apportée au rapport après sa première publication. Dernière mise à jour : 22 décembre 2026 (données au 22 décembre 2026).
 
 Les corrections sont rangées en trois rubriques, la plus récente d'abord dans chacune : annonces et programmes des candidats ; méthode, choix de calcul et présentation ; erreurs corrigées et données mises à jour. Le tableau qui ouvre la section reprend les résultats de la grille qui ont changé.
 
@@ -4305,6 +4308,12 @@ Les changements de résultat de la grille que les corrections ci-dessous décriv
 *En bref : Roussel : 60 Md€ de recettes que son document attend après 2032 sortent de son total annoncé de 2032 (+12,6 Md€ au lieu de +72,6).*
 
 **Un montant que le candidat date après 2032 n'entre plus dans son total annoncé de 2032 (22 décembre 2026).** Le Plan Climat présenté par Fabien Roussel compte 60 Md€ de lutte contre la fraude « à terme », et précise que cette recette n'arrive « qu'au bout d'une dizaine d'années ». Nous la lisions comme en vigueur en 2032. Elle sort de son total annoncé, qui passe de +72,6 à +12,6 Md€ : sur ses propres chiffres, son programme ne ramènerait plus le déficit sous 3 %, et cinq programmes le font au lieu de six. Son solde vérifié ne change pas : cette recette n'y était pas comptée. La règle vaut pour une recette, une économie ou un coût (méthode, § 2, règle 1 ; choix de l'auteur du 22 décembre 2026). Les copies des documents des douze programmes ont été relues avec le même filtre : aucun autre montant n'est concerné.
+
+<!--c:C-2026-12-22-06-->
+
+*En bref : Données ouvertes : chaque montant annoncé en vigueur indique son document et sa page. Aucun montant ne change.*
+
+**Chaque montant annoncé porte sa source et sa page (22 décembre 2026).** Dans les données ouvertes, plus de 250 montants d'annonces renvoyaient à une note de travail au lieu du document. Chacun indique désormais le document où il se lit et la page, la diapositive ou la proposition. Les documents ont été rouverts ; pour le dossier chiffré du Rassemblement national, 124 lignes ont été comparées une à une à notre table, sans écart. Un contrôle refuse désormais toute annonce en vigueur sans source ni page. Aucun montant ne change.
 
 #### 21 décembre 2026
 
@@ -4733,6 +4742,12 @@ Effets : toutes les lignes de postes et de places de prison sont recalculées. T
 *En bref : Mélenchon : une phrase de sa fiche sur les autres lectures de « Chiffres fiables ? » n'avait pas suivi la mise à jour du 17 décembre.*
 
 **Jean-Luc Mélenchon : phrase périmée sur « Chiffres fiables ? » (22 décembre 2026).** Sa fiche disait encore que deux choix de calcul feraient passer ses chiffres à « très enjolivés », alors qu'ils y sont depuis le 17 décembre. Les quatre autres lectures sont recalculées : une seule les ramènerait à « enjolivés », limiter le repère des rénovations aux 550 000 logements privés (47,6 %). Un contrôle recalcule désormais ces lectures à chaque mise à jour. Aucun résultat ne change.
+
+<!--c:C-2026-12-22-05-->
+
+*En bref : Attal : 90 000 places de crèche, oubliées jusqu'ici, sont comptées 1,17 Md€ par an, au même repère que chez les autres candidats.*
+
+**Gabriel Attal : 90 000 places de crèche désormais chiffrées (22 décembre 2026).** Sa brochure promet d'« ouvrir 90 000 places en crèche en 5 ans », sans coût. La mesure était oubliée, alors que la même est chiffrée chez Jean-Luc Mélenchon, Natacha Polony et Nicolas Dupont-Aignan. Même repère pour tous (Institut Montaigne, 2022), ramené au nombre de places : 1,172 Md€ par an en 2032, 1,640 dans l'autre hypothèse. Calcul fait deux fois, le second sans voir le premier. Son « livret garde d'enfant », ajouté à la fiche, prête l'épargne des ménages : il ne réduit pas la dépense. Son solde vérifié passe de -84,5 à -85,7 Md€ ; aucun mot ne change.
 
 #### 21 décembre 2026
 
@@ -5865,6 +5880,17 @@ Les pages ont été consultées entre le 13 et le 15 novembre 2026, du 23 au 24 
 | S577 | [Dépenses de défense des pays de l'OTAN (2014-2026), tableau 3 : France, 2,22 % du PIB en 2026 (estimation ; en anglais)](https://www.nato.int/content/dam/nato/webready/documents/finance/def-exp-2026-en.pdf) | OTAN ; lu le 22/12/2026 | 2026-07-07 |
 | S578 | [Projet de loi de finances pour 2027, mission « Défense », note de présentation (p. 15 et 16 : trajectoire en part de PIB)](https://www.senat.fr/fileadmin/cru-1796113076/Commissions/Finances/2026-2027/PLF_2027/NP/NP_Defense_2027.pdf) | Sénat, commission des finances ; lu le 22/12/2026 | 2026-11-10 |
 | S579 | [Projet de loi de finances pour 2027, avis sur les crédits de la recherche, l'essentiel : loi de programmation de la recherche non suivie](https://www.senat.fr/rap/a26-161-51/a26-161-51-syn.pdf) | Sénat, commission de la culture ; lu le 22/12/2026 | 2026-11 |
+| S580 | [Retraites : le projet du Rassemblement national présenté le 17 novembre 2026 (coût brut de 18,6 Md€ en 2032, décote, plancher de 160 trimestres)](https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen) | Public Sénat ; lu le 27/11/2026 | 2026-11-17 |
+| S581 | [Retraites : ce que prévoit le projet du Rassemblement national (fonds de capitalisation, au moins 12 Md€ par an)](https://www.lecourrierdesstrateges.fr/reforme-des-retraites-sous-le-rn-qui-seront-les-gagnants-les-perdants/) | Le Courrier des stratèges ; lu le 27/11/2026 | 2026-11 |
+| S582 | [Marine Le Pen promet un « ballon d'oxygène » aux très petites entreprises : impôt sur les sociétés à plusieurs tranches](https://www.bfmtv.com/economie/entreprises/marine-le-pen-promet-un-ballon-d-oxygene-de-6-milliards-d-euros-aux-tres-petites-entreprises-la-candidate-du-rn-a-la-presidentielle-veut-reformer-l-impot-sur-les-societes-en-instaurant-un-bareme-progressif_AD-202611260195.html) | BFM Business ; lu le 27/11/2026 | 2026-11-26 |
+| S583 | [Raphaël Glucksmann souhaite augmenter les salaires des enseignants d'au moins 10 %](https://www.ouest-france.fr/politique/raphael-glucksmann/raphael-glucksmann-souhaite-augmenter-les-salaires-des-enseignants-dau-moins-10-pourcent-05c71384-a495-11f1-94d9-ff4da0548a19) | Ouest-France ; lu le 28/11/2026 | 2026-08-30 |
+| S584 | [Combien je gagne : simulateur de la baisse des taxes sur les carburants (12 Md€ de manque à gagner)](https://combienjegagne.fr/) | Sarah Knafo ; lu le 23/11/2026 | consulté le 2026-11-23 |
+| S585 | [Pages de mesures (173 pages), dont « Un plan Eau sans impôts nouveaux » (10/08/2026) et « Doubler les subventions à la géoénergie » (25/06/2026)](https://attalpresident.fr/programme/mesures/) | Gabriel Attal, site de campagne ; lu le 28/11/2026 | 2026-11-28 |
+| S586 | [Amendement n° 3301 au projet de loi de finances pour 2026 (P. Midy, G. Attal et autres) : 1 000 € par naissance, 660 M€](https://www.assemblee-nationale.fr/dyn/17/amendements/2247/AN/3301.pdf) | Assemblée nationale ; lu le 22/12/2026 | 2026-01-10 |
+| S587 | [Mesure « Créer un livret garde d'enfant pour financer des places en crèche » (mise à jour le 19/12/2026)](https://attalpresident.fr/programme/mesures/livret-garde-d-enfant) | Gabriel Attal, site de campagne ; lu le 22/12/2026 | 2026-12-19 |
+| S588 | [Programme, page « Entreprises et industrie »](https://www.edouardphilippe.fr/programme/entreprises) | Édouard Philippe, site de campagne ; lu le 06/12/2026 | consulté le 2026-12-06 |
+| S589 | [Programme, page « Adaptation climatique »](https://www.edouardphilippe.fr/programme/adaptation-climatique) | Édouard Philippe, site de campagne ; lu le 06/12/2026 | consulté le 2026-12-06 |
+| S590 | [Programme, page « Immigration »](https://www.unenouvelleenergie.fr/notre-programme/immigration/) | Nouvelle Énergie (David Lisnard) ; lu le 22/12/2026 | consulté le 2026-12-22 |
 
 ### Documents cités sans identifiant
 

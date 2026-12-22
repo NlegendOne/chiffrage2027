@@ -4627,6 +4627,25 @@
     "phare": false,
     "hors_annonce": false,
     "hors_mesure": false
+   },
+   {
+    "id": "A-creches",
+    "rang": 18,
+    "theme": null,
+    "libelle": "90 000 places de crèche en cinq ans",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -1.172,
+    "compte": "-1,2",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le candidat veut « ouvrir 90 000 places en crèche en 5 ans » (brochure du 02/12/2026, engagement n° 44), sans coût ni payeur. Même repère que pour les crèches de Jean-Luc Mélenchon, de Natacha Polony et de Nicolas Dupont-Aignan : Institut Montaigne, 2022, pour 500 000 places en cinq ans (investissement de 11 à 24 Md€ ; fonctionnement à la charge du public de 4,31 Md€ par an une fois les places ouvertes), ramené à 90 000 places, toutes ouvertes en 2032. Investissement annuel : 11 / 5 x 0,18 = 0,396 Md€ ; fonctionnement : 4,31 x 0,18 = 0,776 Md€. Nous comptons 1,172 Md€ (calcul de l'auteur), la valeur sourcée la plus favorable au candidat. Autre hypothèse, avec le haut de l'investissement : 0,864 + 0,776 = 1,640 Md€, plus proche si les places sont surtout portées par les collectivités. Son « livret garde d'enfant » prêterait l'épargne des ménages pour créer des places : un prêt ne réduit pas la dépense, et il ne paie pas le fonctionnement. La page de cette mesure dit qu'« il manque trois milliards d'euros pour être à la hauteur », sans période ni objet : ce chiffre n'est pas celui de sa mesure, il n'est pas compté."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
    }
   ],
   "retailleau": [
