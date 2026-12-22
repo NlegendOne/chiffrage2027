@@ -23,7 +23,8 @@ CREDITEES = ("non vérifiable précise", "coût du candidat", "enveloppe", "enve
 NON_CREDITEES = ("non vérifiable floue", "non rattaché", "retour mécanique non crédité", "non créditée (mécanisme)")
 NULLES = ("neutre", "ponctuelle", "croissance", "hors programme", "non chiffrée", "incluse dans une autre ligne")
 ABSENTES = ("non trouvé",)
-CHIFFREES = ("chiffrage de l'auteur", "calcul de l'auteur", "chiffrage d'un tiers")
+VOTEE = "hausse déjà votée"   # méthode, § 2, règle 21 : ligne commune à tous, distincte des mesures du candidat
+CHIFFREES = ("chiffrage de l'auteur", "calcul de l'auteur", "chiffrage d'un tiers", VOTEE)
 CONFRONTEE = "confrontée"
 REGLES = CREDITEES + NON_CREDITEES + NULLES + ABSENTES + CHIFFREES + (CONFRONTEE,)
 
@@ -31,7 +32,7 @@ REGLES = CREDITEES + NON_CREDITEES + NULLES + ABSENTES + CHIFFREES + (CONFRONTEE
 NON_DETAILLE = ("non vérifiable floue", "non rattaché", "non créditée (mécanisme)", "retour mécanique non crédité", "croissance",
                 "autofinancement non crédité", "hors programme")
 POSTES = ("économies et recettes non détaillées ou non créditées", "mesures juridiquement fragiles", "chiffres corrigés par un repère",
-          "mesures que le candidat ne chiffre pas", "autres lectures de l'auteur")
+          "mesures que le candidat ne chiffre pas", "autres lectures de l'auteur", "hausse déjà votée, commune à tous")
 VARIANTES_GENERIQUES = ("floues créditées au montant du candidat", "totaux non détaillés crédités",
                         "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
                         "floues et totaux non détaillés crédités", "écarts confrontés au milieu", "écarts confrontés au maximum",
@@ -229,7 +230,7 @@ def variante(nom, typ, substitutions, defragilise, K, P):
 
 
 def annonce(K, solde, annonce_globale, P):
-    """Solde annoncé et écart en cinq postes (methode.md, § 9, règle 14). K : lignes calculées, avec annonce_2032 (niveau 2032 de
+    """Solde annoncé et écart en six postes (methode.md, § 9, règle 14). K : lignes calculées, avec annonce_2032 (niveau 2032 de
     l'annonce du candidat, null si l'annonce est remplacée), chiffre (le candidat chiffre la ligne) et compte_annonce."""
     tot, n, postes = 0.0, 0, {p: 0.0 for p in POSTES}
     for k in K:
@@ -244,6 +245,8 @@ def annonce(K, solde, annonce_globale, P):
         dlt = a - v
         if k["fragile"]:
             postes["mesures juridiquement fragiles"] += dlt
+        elif k["regle"] == VOTEE:
+            postes["hausse déjà votée, commune à tous"] += dlt
         elif not k["chiffre"]:
             postes["mesures que le candidat ne chiffre pas"] += dlt
         elif k["regle"] in NON_DETAILLE:

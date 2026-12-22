@@ -958,12 +958,12 @@
                 "montant_md": 1.39
               },
               {
-                "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 8.46
-              },
-              {
                 "poste": "autres lectures de l'auteur",
                 "montant_md": 14.95
+              },
+              {
+                "poste": "hausse déjà votée, commune à tous",
+                "montant_md": 8.46
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
@@ -3096,7 +3096,11 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 120.91
+                "montant_md": 112.45
+              },
+              {
+                "poste": "hausse déjà votée, commune à tous",
+                "montant_md": 8.46
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
@@ -3996,7 +4000,11 @@
             "postes": [
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 52.23
+                "montant_md": 43.77
+              },
+              {
+                "poste": "hausse déjà votée, commune à tous",
+                "montant_md": 8.46
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
@@ -4460,11 +4468,15 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 1.4
+                "montant_md": -7.06
               },
               {
                 "poste": "autres lectures de l'auteur",
                 "montant_md": -1.31
+              },
+              {
+                "poste": "hausse déjà votée, commune à tous",
+                "montant_md": 8.46
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
@@ -4906,7 +4918,11 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 27.35
+                "montant_md": 18.9
+              },
+              {
+                "poste": "hausse déjà votée, commune à tous",
+                "montant_md": 8.46
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
@@ -5603,11 +5619,15 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 14.09
+                "montant_md": 5.63
               },
               {
                 "poste": "autres lectures de l'auteur",
                 "montant_md": 9.0
+              },
+              {
+                "poste": "hausse déjà votée, commune à tous",
+                "montant_md": 8.46
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
@@ -6663,11 +6683,15 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 53.19
+                "montant_md": 44.73
               },
               {
                 "poste": "autres lectures de l'auteur",
                 "montant_md": 40.0
+              },
+              {
+                "poste": "hausse déjà votée, commune à tous",
+                "montant_md": 8.46
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
@@ -7525,11 +7549,15 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 3.3
+                "montant_md": -5.16
               },
               {
                 "poste": "autres lectures de l'auteur",
                 "montant_md": -8.46
+              },
+              {
+                "poste": "hausse déjà votée, commune à tous",
+                "montant_md": 8.46
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
@@ -8713,7 +8741,11 @@
             "postes": [
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 30.58
+                "montant_md": 22.13
+              },
+              {
+                "poste": "hausse déjà votée, commune à tous",
+                "montant_md": 8.46
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
@@ -9112,7 +9144,11 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 25.96
+                "montant_md": 17.51
+              },
+              {
+                "poste": "hausse déjà votée, commune à tous",
+                "montant_md": 8.46
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",
@@ -10660,11 +10696,15 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 8.37
+                "montant_md": -0.09
               },
               {
                 "poste": "autres lectures de l'auteur",
                 "montant_md": 0.6
+              },
+              {
+                "poste": "hausse déjà votée, commune à tous",
+                "montant_md": 8.46
               }
             ],
             "definition": "total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur)",

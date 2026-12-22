@@ -33,7 +33,7 @@ LIB_VAR = {"totaux non détaillés crédités": "totaux non détaillés crédit�
            "floues créditées au montant du candidat": "lignes floues créditées au montant du candidat"}
 COURT = {"économies et recettes non détaillées ou non créditées": "non détaillé ou non crédité", "mesures juridiquement fragiles": "juridiquement fragile",
          "chiffres corrigés par un repère": "corrigé par un repère", "mesures que le candidat ne chiffre pas": "non chiffré par le candidat",
-         "autres lectures de l'auteur": "autres lectures"}
+         "autres lectures de l'auteur": "autres lectures", "hausse déjà votée, commune à tous": "déjà voté"}
 VERDICT = {"cohérent": "Cohérent", "surestimé": "Surestimé", "sous-estimé": "Sous-estimé", "favorable au solde": "Favorable au solde"}
 
 
@@ -223,8 +223,8 @@ def bloc_deux_soldes_essentiel(jeu):
 
 def bloc_deux_soldes_annexe(jeu):
     G = tri_deux_soldes(grille_candidats(jeu))
-    rows = ["| Candidat | Annoncé | Annonces chiffrées | Non détaillé ou non crédité | Juridiquement fragile | Corrigé par un repère | Non chiffré par le candidat | Autres lectures | Vérifié | Solde strict |",
-            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
+    rows = ["| Candidat | Annoncé | Annonces chiffrées | Non détaillé ou non crédité | Juridiquement fragile | Corrigé par un repère | Non chiffré par le candidat | Autres lectures | Déjà voté | Vérifié | Solde strict |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
     for c in G:
         ct = c["grille"]["ca_tient"]
         an = ct["annonce"]
@@ -274,6 +274,8 @@ def regle_appliquee(k):
             t = qui + ", bout favorable au candidat retenu (méthode, § 2)"
         else:
             t = qui + ", valeur retenue et autre hypothèse dans le détail (méthode, § 2)"
+    elif r == "hausse déjà votée":
+        t = "Déjà votée : comptée de la même façon à tous les candidats (méthode, § 2, règle 21)"
     elif r == "confrontée":
         t = "Montant du candidat confronté à un repère de la même mesure (méthode, § 3)"
     elif r == "non trouvé":
