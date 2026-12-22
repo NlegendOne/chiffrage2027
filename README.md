@@ -81,7 +81,7 @@ Ce dépôt porte deux licences, selon la nature du contenu.
 | Données (tables, jeux JSON et CSV), méthode, rapport, textes des pages et des fiches, visuels générés | [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/deed.fr) (CC BY 4.0), texte complet dans `LICENSE-CC-BY-4.0.txt` |
 | Code (scripts de calcul et de contrôle, générateurs du rapport, des pages et du site) | MIT, texte dans `LICENSE` |
 | Polices Archivo et Libre Franklin (`site/polices/`, `gabarits/site/polices/`, `travail/polices2/`) | SIL Open Font License 1.1, fichiers `OFL*.txt` à côté des polices. Elles ne sont pas couvertes par les deux licences ci-dessus. |
-| Code tiers servi au navigateur par le site (`site/_nuxt/`, icônes) | Licences de ses auteurs (MIT, ISC), listées paquet par paquet avec leur texte dans `site/licences-tiers.txt`, écrit à chaque construction par `web/scripts/publier.mjs`. Il n'est pas couvert par les deux licences ci-dessus. |
+| Code tiers servi au navigateur par le site (`site/_code/`, icônes) | Licences de ses auteurs (MIT, ISC), listées paquet par paquet avec leur texte dans `site/licences-tiers.txt`, écrit à chaque construction par `web/scripts/publier.mjs`. Il n'est pas couvert par les deux licences ci-dessus. |
 
 ### Comment citer
 

@@ -62,6 +62,9 @@ export default defineNuxtConfig({
   },
 
   app: {
+    // Dossier du code servi, renommé le 22/12/2026 : des navigateurs avaient gardé pour un an des réponses 404 sur des adresses de /_nuxt/
+    // (règle de cache qui valait aussi pour les 404, reçues pendant une mise en ligne). De nouvelles adresses les débloquent.
+    buildAssetsDir: '/_code/',
     head: {
       htmlAttrs: { lang: 'fr' },
       title: 'chiffrage2027.fr',

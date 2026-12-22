@@ -934,7 +934,8 @@ def construire(sortie):
     ecrire("/llms.txt", "\n".join(lignes))
     ecrire("/robots.txt", "User-agent: *\nAllow: /\n\nSitemap: " + DOMAINE + "/sitemap.xml\n")
     ecrire("/_headers", "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n\n"
-           "/polices/*\n  Cache-Control: public, max-age=31536000, immutable\n\n"
+           # jamais « immutable » ni durée longue : la règle vaut aussi pour les réponses 404, reçues pendant une mise en ligne (22/12/2026)
+           "/polices/*\n  Cache-Control: public, max-age=86400\n\n"
            # fichiers texte : l'encodage est déclaré, sinon un navigateur affiche les lettres accentuées en caractères parasites (08/12/2026)
            "/*.txt\n  Content-Type: text/plain; charset=utf-8\n\n"
            "/*.md\n  Content-Type: text/markdown; charset=utf-8\n\n"

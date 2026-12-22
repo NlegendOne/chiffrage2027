@@ -17,7 +17,7 @@ L'étape 7 de `chaine.sh` (site et adresse datée) enchaîne, depuis la racine d
 
 L'étape 8 de la chaîne (données ouvertes dans `site/donnees/`, contrôle de `site/llms.txt`) suit sans changement : `llms.txt` est celui du générateur, repris tel quel.
 
-Code tiers servi au navigateur : `publier.mjs` relit les cartes de sources de Nuxt (`sourcemap.client: 'hidden'` dans `nuxt.config.ts`), en tire la liste des paquets dont un morceau est dans `site/_nuxt/`, et écrit leur nom, leur version, leur licence et le texte de celle-ci dans `site/licences-tiers.txt`. Les cartes ne sont jamais publiées. Le 08/12/2026 : 38 paquets, 36 sous licence MIT, les icônes Lucide (`@iconify-json/lucide`) sous ISC, et `vaul-vue` 0.4.1, qui ne déclare aucune licence dans son paquet et n'y livre pas de fichier de licence ; son dépôt source (Elliot-Alexander/vaul-vue) porte un fichier `LICENSE` MIT.
+Code tiers servi au navigateur : `publier.mjs` relit les cartes de sources de Nuxt (`sourcemap.client: 'hidden'` dans `nuxt.config.ts`), en tire la liste des paquets dont un morceau est dans `site/_code/`, et écrit leur nom, leur version, leur licence et le texte de celle-ci dans `site/licences-tiers.txt`. Les cartes ne sont jamais publiées. Le 08/12/2026 : 38 paquets, 36 sous licence MIT, les icônes Lucide (`@iconify-json/lucide`) sous ISC, et `vaul-vue` 0.4.1, qui ne déclare aucune licence dans son paquet et n'y livre pas de fichier de licence ; son dépôt source (Elliot-Alexander/vaul-vue) porte un fichier `LICENSE` MIT.
 
 Une fois, avant la première chaîne : `cd web && npm ci` (la chaîne s'arrête si `web/node_modules` manque). `site/` reste le dossier servi par Cloudflare (`wrangler.jsonc`), sans étape de compilation de leur côté : tout commit de `site/` sur `main` est publié.
 

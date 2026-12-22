@@ -272,7 +272,7 @@ cpSync(join(V1, 'polices'), join(PUBLIC, 'polices'), { recursive: true })
 // site.css n'est plus lue par les pages, mais son adresse reste servie : aucune adresse publiée ne disparaît (contrôle 8).
 for (const f of ['favicon.svg', 'robots.txt', 'llms.txt', 'site.css', 'partage.png']) cpSync(join(V1, f), join(PUBLIC, f))
 // Fichiers de Nuxt nommés par leur empreinte ; textes du rapport chargés par les pages, à ne pas indexer seuls.
-writeFileSync(join(PUBLIC, '_headers'), lire('_headers').trimEnd() + '\n\n/_nuxt/*\n  Cache-Control: public, max-age=31536000, immutable\n\n/_contenu/*\n  X-Robots-Tag: noindex\n')
+writeFileSync(join(PUBLIC, '_headers'), lire('_headers').trimEnd() + '\n\n/_contenu/*\n  X-Robots-Tag: noindex\n')
 
 console.log('preparer : état au %s, %d candidats dont %d avec une page, %d fragments, %d sources',
   jeu.meta.date_recherche, jeu.candidats.length, candidats.length, Object.keys(fragments).length, jeu.sources.length)

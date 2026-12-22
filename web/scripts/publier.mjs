@@ -74,7 +74,7 @@ if (!rendu) arret('date de génération illisible dans .donnees/site.json : ' + 
     }
   }
 })(sortie)
-const builds = join(sortie, '_nuxt', 'builds')
+const builds = join(sortie, '_code', 'builds')
 for (const f of [join(builds, 'latest.json'), ...readdirSync(join(builds, 'meta')).map(n => join(builds, 'meta', n))]) {
   writeFileSync(f, JSON.stringify({ ...JSON.parse(readFileSync(f, 'utf8')), timestamp: rendu }))
 }
@@ -91,7 +91,7 @@ function fichiers(dossier, base = dossier, liste = []) {
 
 // Licences du code tiers servi au navigateur : les paquets sont lus dans les cartes de sources de la construction (nuxt.config.ts),
 // qui ne sont pas publiées. Les icônes Lucide sont écrites dans les pages et dans le code servi.
-const nuxt = join(sortie, '_nuxt')
+const nuxt = join(sortie, '_code')
 const cartes = fichiers(nuxt).filter(f => f.endsWith('.map'))
 if (!cartes.length) arret('cartes de sources absentes de la construction : la liste des licences ne peut pas être écrite')
 const paquets = new Map([[join(web, 'node_modules', '@iconify-json', 'lucide'), '@iconify-json/lucide']])
@@ -111,12 +111,12 @@ const licences = [...paquets].sort((a, b) => a[1].localeCompare(b[1]) || a[0].lo
   const fichier = readdirSync(dossier).find(n => /^(licen[cs]e|copying)/i.test(n))
   return nom + ' ' + version + ', licence ' + (license || 'non déclarée') + '\n\n' + (fichier ? readFileSync(join(dossier, fichier), 'utf8').trim() : '(texte de licence absent du paquet)')
 })
-writeFileSync(join(sortie, 'licences-tiers.txt'), 'Code tiers servi au navigateur par chiffrage2027.fr (fichiers de /_nuxt/ et icônes des pages), paquet par paquet, '
+writeFileSync(join(sortie, 'licences-tiers.txt'), 'Code tiers servi au navigateur par chiffrage2027.fr (fichiers de /_code/ et icônes des pages), paquet par paquet, '
   + 'avec le texte de sa licence. Liste tirée de la construction du site (web/scripts/publier.mjs) : ' + licences.length + ' paquets.\n\n'
   + licences.join('\n\n' + '='.repeat(72) + '\n\n') + '\n')
 // Fichiers de Nuxt nommés par leur empreinte : remplacés à chaque construction, ce ne sont pas des adresses publiées.
 const GARDES = ['versions', 'donnees']
-const courant = f => !GARDES.some(d => f.startsWith(d + '/')) && !f.startsWith('_nuxt/')
+const courant = f => !GARDES.some(d => f.startsWith(d + '/')) && !/^_(code|nuxt)\//.test(f)   // /_nuxt/ : nom du même dossier jusqu'au 22/12/2026
 const avant = fichiers(site).filter(courant)
 // Morceaux de page qui cessent d'exister avec leur contenu : ce ne sont pas des adresses du plan du site. À nommer un par un, avec la date et la raison.
 const MORCEAUX_RETIRES = [
