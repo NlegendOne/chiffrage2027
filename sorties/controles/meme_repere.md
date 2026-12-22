@@ -26,6 +26,11 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 - `lisnard.l-apd` (non vérifiable précise) : Réduction de l'aide publique au développement
 - `le-pen.rn25-25` (non vérifiable précise) : Rationalisation des dépenses : Rationalisation de l'Aide publique au développement et de l'action extérieure d
 
+## assistants_medicaux : 2 repères
+
+- `r.assistants_medicaux.1` (20 000 assistants médicaux en tout, au lieu de 9 987 mi-2026) : attal.a-assistants
+- `r.assistants_medicaux.2` (20 000 assistants médicaux recrutés, en plus) : philippe.p-assistants
+
 ## assurance_chomage_duree_12_mois : lignes sans repère alors que la mesure type en a un
 
 - `zemmour.z-chomage` (non vérifiable précise) : Assurance chômage : douze mois d'indemnisation au plus (dix-huit aujourd'hui), allocation de 75 % du salaire p
@@ -92,6 +97,11 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 - `r.defense_pib` (Défense portée de 2,3 à 2,5 % du PIB, à partir du montant publié par le candidat pour 2,3 %) : dupont-aignan.nda-d23
 - `r.defense_pib.2` (Défense portée à 3 % du PIB en 2032, au-delà des 2,5 % votés) : attal.a-defense
 
+## donations_fiscalite : 2 repères
+
+- `r.donations_fiscalite` (Pouvoir d'achat : Réformer la fiscalité des donations (alignement grands-parents/parents ; 100 k€/enfant tous les 10 ans)) : le-pen.rn25-04
+- `r.donations_fiscalite.2` (Abattement des petits-enfants porté à 100 000 €, comme celui des enfants, sans changer le délai de quinze ans) : attal.a-donations
+
 ## enseignants_revalorisation : 5 repères
 
 - `r.enseignants_revalorisation.1` (+15 %) : tondelier.t-ens
@@ -136,6 +146,11 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 
 - `r.location_sociale_vehicules.1` (1 million) : tondelier.t-leasing
 - `r.location_sociale_vehicules.2` (1,4 million) : melenchon.m-location
+
+## parlementaires_reduction : 2 repères
+
+- `r.parlementaires_reduction` (500 députés et 300 sénateurs, indemnités réduites de 25 % (indemnités seules)) : dupont-aignan.nda-parl
+- `r.parlementaires_reduction.2` (350 députés et 200 sénateurs, indemnités inchangées (indemnités seules)) : attal.a-parl
 
 ## point_indice : 5 repères
 

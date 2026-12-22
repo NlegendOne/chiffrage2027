@@ -288,7 +288,7 @@ a.attal.a-postes,attal.a-postes,0.75,0.75,0.75,,0.75,non,,S355,"brochure du 02/1
 a.attal.a-chomage,attal.a-chomage,4.0,4.0,4.0,,4.0,non,,S355,"brochure du 02/12/2026 (S355), p. 21 (p. 11 du PDF) : 1 Md€ en 2028, plus 12 Md€ cumulés divisés par quatre",,,
 a.attal.a-total,attal.a-total,53.75,53.75,53.75,,53.75,non,,S355,"brochure du 02/12/2026 (S355), p. 21 (p. 11 du PDF) : lignes du tableau sans levier précis",,,"douze lignes du tableau de 150 Md€ sans levier précis, ramenées à l'année 2032 (règle 1 ; R35, 05/12/2026)"
 a.attal.a-brut,attal.a-brut,40.0,40.0,40.0,,-40.0,non,,S355,"brochure du 02/12/2026 (S355), p. 9 du PDF",,,
-a.attal.a-ia,attal.a-ia,100,100,100,,-10.0,non,,S355,"brochure du 02/12/2026 (S355), p. 17 du PDF, mesure 32 : 200 Md€ « à parité entre fonds publics et privés »",,,100 Md€ d'argent public d'ici dix ans : 10 par an
+a.attal.a-ia,attal.a-ia,100,100,100,,-7.692,non,,S355,"brochure du 02/12/2026 (S355), p. 17 du PDF, mesure 32 : 200 Md€ « d'ici 2040, à parité entre fonds publics et privés »",,,"100 Md€ d'argent public d'ici 2040 : treize budgets, de 2028 à 2040, 7,692 par an ; avant le 22/12/2026, dix ans"
 a.attal.a-gel,attal.a-gel,8.0,8.0,8.0,,8.0,non,,S355,"brochure du 02/12/2026 (S355), p. 21 (p. 11 du PDF)",,,
 a.attal.a-naissance,attal.a-naissance,0.66,0.66,0.66,,-0.66,non,,S586,"amendement n° 3301 (S586), p. 2 ; la page de la mesure ne donne pas de coût",,,
 a.attal.a-profs,attal.a-profs,2.5,2.5,2.5,,-2.5,non,,S355,"brochure du 02/12/2026 (S355), p. 7 du PDF",,,"chiffre de l'entourage rapporté par deux sources, Public Sénat et l'AFP (25/08/2026) ; R31, 28/11/2026 : la fourchette de 2,5 à 3 n'a qu'une source"
@@ -414,3 +414,4 @@ a.roussel.fr-lycees,roussel.fr-lycees,5.0,5.0,5.0,,0.0,non,,S344,"Plan Jeunesse 
 a.roussel.fr-logement,roussel.fr-logement,15.0,15.0,15.0,,-15.0,non,,S559,"index des propositions (S559), section logement",2026-11-30,,"montant annuel, lu comme en vigueur en 2032"
 a.roussel.fr-national,roussel.fr-national,189.0,189.0,189.0,,0.0,non,,S560,"Plan Climat (S560), p. 18",2026-12-14,,"achat d'actifs : opération financière, sans effet sur le déficit"
 a.roussel.fr-profits,roussel.fr-profits,17.6,17.6,17.6,,17.6,non,,S560,"Plan Climat (S560), graphique p. 19",2026-12-14,,"recette annuelle, lue comme en vigueur en 2032"
+a.attal.a-ase,attal.a-ase,0.5,0.5,0.5,,0.0,non,,S355,"brochure du 02/12/2026 (S355), p. 24 du PDF (p. 47 imprimée), engagement n° 47",,,

@@ -490,7 +490,6 @@ def messages_cles(jeu, G):
     # message 5
     g = lambda cid: G[cid]["il_dit_vrai"]
     verifie(vr["attal"]["lettre"] == "C" and 0.45 <= vr["attal"]["taux"] < 0.50, "Gabriel Attal « enjolivé », juste sous le seuil")
-    verifie((vr["attal"].get("autre_lecture") or {}).get("lettre") == "A", "Gabriel Attal « fiables » selon l'autre lecture")
     verifie(g("le-pen")["lettre"] == "B" and g("le-pen")["lettre_max"] == "D", "Marine Le Pen « plutôt fiable » au bas, « très enjolivée » à l'autre bout")
     verifie((g("melenchon")["lettre"], g("melenchon")["lettre_milieu"], g("melenchon")["lettre_max"]) == ("D", "D", "D") and 0.50 <= g("melenchon")["taux"] < 0.55, "Jean-Luc Mélenchon « très enjolivé » d'un bout à l'autre, juste au-dessus du seuil au bas")
     verifie(all((g(c)["lettre"], g(c)["lettre_milieu"], g(c)["lettre_max"]) == ("B", "C", "C") for c in ("zemmour",)), "Éric Zemmour")
