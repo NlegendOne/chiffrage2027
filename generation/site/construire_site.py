@@ -914,6 +914,7 @@ def construire(sortie):
                "- " + m_annonce.group(1),
                "- « Vérifié » : le solde après confrontation de chaque montant à un repère, selon les règles de la méthode. Le résultat « Et le déficit ? » porte sur ce solde. "
                "Il décrit ce qui est documenté à ce jour, pas l'effet certain du programme : un candidat qui publie le détail de ses économies voit son solde vérifié évoluer.",
+               "- Les postes de l'écart entre les deux soldes expliquent cet écart ; ils ne s'additionnent pas au solde vérifié. Pour créditer les annonces non détaillées d'un candidat, utiliser la variante « floues et totaux non détaillés crédités » du jeu de données.",
                "- La mention « calcul de l'auteur » doit rester attachée au chiffre qu'elle accompagne.",
                "", "## Dates et versions", "",
                "- « État au » (" + ETAT_AU + ") : jour de la dernière source lue dont les données tiennent compte.",

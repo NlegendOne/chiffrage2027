@@ -3,6 +3,7 @@
   "sites": [
     {"candidat": "attal", "site": "https://attalpresident.fr/", "plan": "à lire par robots.txt ou /sitemap.xml", "relu_le": "2026-12-19", "remarque": "document de parti aussi sur doc.parti.re"},
     {"candidat": "glucksmann", "site": "https://glucks2027.fr/", "plan": "à lire par robots.txt ou /sitemap.xml", "relu_le": "2026-12-19", "remarque": "meeting de lancement du 06/12/2026 à relire"},
+    {"candidat": "le-pen", "site": "https://marinelepen.com/", "plan": "https://marinelepen.com/sitemap.xml", "relu_le": "2026-12-25", "remarque": "site de campagne de la candidate, ajouté le 25/12/2026 (ouvert une seule fois auparavant, le 18/11/2026) ; robots.txt ouvert ; le plan du site est incomplet : relire aussi la liste des actualités et celle des déplacements"},
     {"candidat": "le-pen", "site": "https://rassemblementnational.fr/", "plan": null, "relu_le": "2026-12-19", "remarque": "pas de plan du site (/sitemap.xml : 404) : pages Communiqués, Conférences de presse, Discours, Vidéos, Livrets et Tribunes relues par requête directe (12 et 19/12/2026) ; vidéos sans texte"},
     {"candidat": "lisnard", "site": "https://www.unenouvelleenergie.fr/", "plan": "à lire par robots.txt ou /sitemap.xml", "relu_le": "2026-12-19", "remarque": "mouvement Nouvelle Énergie ; pages de programme et réponses aux questions"},
     {"candidat": "melenchon", "site": "https://melenchon2027.fr/", "plan": "à lire par robots.txt ou /sitemap.xml", "relu_le": "2026-12-19", "remarque": "livre-programme, document budgétaire et douze plans lus le 06/12/2026"},

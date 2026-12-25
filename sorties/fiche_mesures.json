@@ -1197,7 +1197,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Annonce de la candidate au niveau de 2032 : 1,8 Md€. Nous comptons 1,8 Md€ : un coût annoncé est compté en entier (méthode, § 2). Il a été confirmé le 27/11/2026 par Jordan Bardella, compensé « à l'euro près » aux collectivités (AFP via franceinfo, Outremers360)."
+     "Annonce de la candidate au niveau de 2032 : 1,8 Md€. Nous comptons 1,8 Md€ : un coût annoncé est compté en entier (méthode, § 2). Le site de campagne de la candidate le confirme (article du 27/11/2026) : la réforme « coûtera 1,8 milliard d'euros » et les collectivités « seront compensées à l'euro près ». Historique : jusqu'au 26/12/2026, cette confirmation était citée d'après la presse (AFP via franceinfo, Outremers360)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -1312,7 +1312,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Annonce de la candidate au niveau de 2032 : 3 Md€. Nous comptons 3 Md€ : un coût annoncé est compté en entier (méthode, § 2). Annonce du 27/11/2026 (conférence de presse sur les Outre-mer, Jordan Bardella) : effort de l'État « relevé de 10 %, soit près de 3 milliards d'euros supplémentaires d'ici 2032 » (AFP via franceinfo, Outremers360), « sur le quinquennat » selon LCP. C'est la même mesure, au même niveau en fin de mandat que dans le dossier. La lecture en cumul contredirait le profil annuel publié par le dossier, confirmé pour 2027 par le contre-budget du groupe RN : le montant compté ne change pas."
+     "Annonce de la candidate au niveau de 2032 : 3 Md€. Nous comptons 3 Md€ : un coût annoncé est compté en entier (méthode, § 2). Le site de campagne de la candidate le confirme (article du 27/11/2026) : l'effort de l'État sera « relevé de 10 %, soit près de 3 milliards d'euros supplémentaires d'ici 2032 », dans une loi-programme sur dix ans. C'est la même mesure, au même niveau en fin de mandat que dans le dossier. La lecture en cumul contredirait le profil annuel publié par le dossier, confirmé pour 2027 par le contre-budget du groupe RN : le montant compté ne change pas. Historique : jusqu'au 26/12/2026, cette annonce était citée d'après la presse (AFP via franceinfo, Outremers360, LCP)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -2459,7 +2459,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le RN annonce 2,7 Md€ (Public Sénat, Capital). Aucun repère n'a été trouvé : la ligne, précise, est comptée. Le taux par trimestre manquant n'est pas publié par la candidate (aucun document du RN au 27/11/2026) : les comptes rendus de presse de la conférence du 17/11/2026 donnent 5 % (Public Sénat) ou 2,5 % (Atlasinfo). C'est sans effet sur le montant compté, celui qu'annonce le RN. Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le RN annonce 2,7 Md€ (Public Sénat, Capital). Aucun repère n'a été trouvé : la ligne, précise, est comptée. Le site de campagne de la candidate donne le taux (article du 24/11/2026) : « La décote est de 2,5% par trimestre manquant, dans la limite de 50% » ; il ne donne pas le montant, connu par la presse. Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne. Historique : jusqu'au 26/12/2026, le texte disait le taux non publié par la candidate et citait les deux taux rapportés par la presse, 5 % et 2,5 %."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3683,6 +3683,25 @@
     "phare": false,
     "hors_annonce": false,
     "hors_mesure": false
+   },
+   {
+    "id": "M-apd",
+    "rang": 59,
+    "theme": null,
+    "libelle": "Aide publique au développement portée à 0,7 % du revenu national brut",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -5.7,
+    "compte": "-5,7",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le candidat ne chiffre pas la mesure, écrite dans son livre-programme (« Consacrer 0,7 % du revenu national brut à une aide publique au développement ») et dans son plan « Féminisme ». Même repère que chez Dominique de Villepin : l'aide est de 0,42 % du revenu national brut et 12,9 Md€ en 2025 (OCDE) ; la porter à 0,7 % ajoute 8,6 Md€, dont deux tiers en crédits budgétaires, soit 5,7 Md€. Nous comptons 5,7 Md€. Autre hypothèse : 9,52 Md€, soit tout l'écart depuis 0,39 % hors coûts de l'asile (0,31 point de RNB x 30,71 Md€). Son document budgétaire compte par ailleurs 7 Md€ pour annuler les coupes subies depuis 2026 dans plusieurs services, dont l'aide au développement : cette enveloppe ramène au niveau d'avant les coupes, d'où part notre repère, et ne couvre pas la marche vers 0,7 %. Historique : mesure absente de la fiche jusqu'au 26/12/2026."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
    }
   ],
   "glucksmann": [
@@ -4029,7 +4048,7 @@
     "detail": [
      "Le candidat annonce un fonds d'adaptation de 2 Md€ par an « réunissant le fonds Barnier et le Fonds vert ». Nous comptons le coût net nouveau : 2 Md€ moins les crédits de paiement actuels des deux fonds, 0,229 Md€ (fonds Barnier) et 1,086 Md€ (Fonds vert) au PLF 2026 (Assemblée nationale, rapport sur le PLF 2026, annexe 16, octobre 2025), soit 0,685 Md€ (calcul de l'auteur). Autre hypothèse, si le fonds s'ajoutait aux crédits actuels : un coût de 2 Md€. Niveaux de la loi de finances pour 2026 et du PLF 2027 : non trouvés."
     ],
-    "phare": true,
+    "phare": false,
     "hors_annonce": false,
     "hors_mesure": false
    },
@@ -4298,6 +4317,25 @@
     "phare": false,
     "hors_annonce": false,
     "hors_mesure": false
+   },
+   {
+    "id": "P-naissance",
+    "rang": 19,
+    "theme": null,
+    "libelle": "Impôt sur le revenu nul pendant les trois premières années de l'enfant (réduction de 3 000 € au-delà)",
+    "annonce_md": -3.0,
+    "annonce": "-3,0",
+    "compte_md": -3.0,
+    "compte": "-3,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Le candidat annonce un coût de 3 Md€ par an (article de son site du 8 octobre 2026). Les foyers qui paient moins de 3 000 € d'impôt sur le revenu n'en paient plus pendant les trois premières années de l'enfant ; les autres ont une réduction d'impôt de 3 000 €. Il dit la mesure financée « par le plan de redressement des finances publiques », sans nommer d'économie : ce financement n'est pas crédité. Nous comptons 3 Md€ : un coût annoncé est compté en entier (méthode, § 2). Aucun chiffrage d'un tiers n'a été trouvé. Historique : jusqu'au 26/12/2026, la mesure était dite sans coût publié et comptée 0 ; l'article, en ligne depuis le 8 octobre 2026, n'avait pas été lu."
+    ],
+    "phare": true,
+    "hors_annonce": false,
+    "hors_mesure": false
    }
   ],
   "attal": [
@@ -4489,7 +4527,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût donné par l'entourage du candidat : 2,5 Md€ par an selon Public Sénat et l'AFP (25/08/2026). La fourchette « entre 2,5 et 3 milliards d'euros » n'est rapportée que par L'Essentiel de l'Éco (27/08/2026) : la règle des deux sources de presse indépendantes, appliquée borne par borne, ne fonde que 2,5 Md€ (choix de l'auteur du 28/11/2026). Le coût est compté en entier, son financement « notamment par des économies sur les dépenses sociales » n'étant pas détaillé (méthode, § 2). Comme la mesure de même forme de Raphaël Glucksmann, il n'est pas confronté à un repère : le repère commun (Institut Montaigne, 2022, même repère que pour Édouard Philippe et David Lisnard) chiffre une hausse en pourcentage pour tous et ne couvre que le plancher de 200 €. La répartition de la part qui monte jusqu'à 500 € n'est pas publiée."
+     "La brochure du 2 décembre 2026 (p. 13) donne le coût : 2,5 Md€ par an, « entièrement financés par la baisse du nombre d'élèves dans les classes ces prochaines années, qui dégagera 4 Mds€ d'économies », sans dire sur quelle période. Une baisse d'effectifs ne donne pas d'économie dans nos calculs, pour tous les candidats : ce financement n'est pas crédité. Nous comptons 2,5 Md€ : un coût annoncé est compté en entier (méthode, § 2). Comme la mesure de même forme de Raphaël Glucksmann, il n'est pas confronté à un repère : le repère commun (Institut Montaigne, 2022, même repère que pour Édouard Philippe et David Lisnard) chiffre une hausse en pourcentage pour tous et ne couvre que le plancher de 200 €. La répartition de la part qui monte jusqu'à 500 € n'est pas publiée. Historique : jusqu'au 26/12/2026, le texte attribuait ce coût à l'entourage du candidat, cité par la presse en août 2026 (même montant), et citait le financement annoncé le 1er septembre 2026, « notamment par des économies sur les dépenses sociales »."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -5552,7 +5590,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Baisses annoncées sans condition : leur coût est compté. La mesure n° 79 du site (congé de naissance prolongé jusqu'aux six mois de l'enfant, indemnisé à 70 % du salaire sous plafond, « environ 700 millions d'euros ») n'est pas ajoutée : le livret compte déjà 3 Md€ pour « Familles et transmission d'entreprises », sans détail, et rien ne dit que ce coût s'y ajoute : faute de l'avoir trouvé, nous ne le comptons pas une seconde fois (méthode, § 2). Dans un entretien au JDD (13/12/2026), le candidat annonce : « j'allégerai de 40 milliards d'euros les charges et impôts des entreprises ». Son plan écrit du 12/10/2026 en compte 30 (C3S 5,3, CVAE 4,3, cotisations patronales 15, autres impôts de production 5,4) : l'écart de 10 Md€ n'est pas détaillé et n'est connu que par cet entretien, il n'est pas compté (méthode, § 4)."
+     "Baisses annoncées sans condition : leur coût est compté. La mesure n° 79 du site (congé de naissance prolongé jusqu'aux six mois de l'enfant, indemnisé à 70 % du salaire sous plafond, « environ 700 millions d'euros ») n'est pas ajoutée : le livret compte déjà 3 Md€ pour « Familles et transmission d'entreprises », sans détail, et rien ne dit que ce coût s'y ajoute : faute de l'avoir trouvé, nous ne le comptons pas une seconde fois (méthode, § 2). Même traitement pour la garde d'enfants (page mise à jour le 24/09/2026) : plafond d'exonération de l'aide de l'employeur porté de 2 421 à 7 000 € et crédit d'impôt famille déplafonné, coût « estimé à 800 millions d'euros », cité sans être ajouté. Dans un entretien au JDD (13/12/2026), le candidat annonce : « j'allégerai de 40 milliards d'euros les charges et impôts des entreprises ». Son plan écrit du 12/10/2026 en compte 30 (C3S 5,3, CVAE 4,3, cotisations patronales 15, autres impôts de production 5,4) : l'écart de 10 Md€ n'est pas détaillé et n'est connu que par cet entretien, il n'est pas compté (méthode, § 4)."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -6132,7 +6170,7 @@
     "detail": [
      "Verdict : surestimé (écart de 9,5 à 10,5 Md€).",
      "Gouvernement : 2 à 3 Md€ pour des suppressions ou fusions d'agences (ministre des Comptes publics, juillet 2025, d'après Public Sénat). Les 86 à 110 Md€ que cite le candidat sont pour l'essentiel des budgets d'intervention, qui ne disparaissent pas avec les structures. Écart : de 9,5 à 10,5 Md€ (12,5 - 3 ; 12,5 - 2). Origine : chiffrage d'un promoteur (gouvernement), 2025.",
-     "Dans le solde de 2032 : Le candidat annonce 10 à 15 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Montant confronté : 12,5 Md€, le milieu de sa fourchette. Repère : même repère que pour Bruno Retailleau et Nicolas Dupont-Aignan, le chiffre du gouvernement pour des suppressions ou fusions d'agences, 2 à 3 Md€ ; les budgets d'intervention de ces agences (86 à 110 Md€ selon le candidat) ne disparaissent pas avec leurs structures. Nous comptons 3 Md€, avec le plus petit écart de nos fourchettes (9,5 Md€) : notre incertitude profite au candidat. Autre hypothèse : 2 Md€ (écart de 10,5 Md€). Historique : ligne entrée le 14/12/2026, à la lecture de la liste projetée le 20/01/2026 ; jusque-là, cette économie était comprise dans le total non détaillé."
+     "Dans le solde de 2032 : Le candidat annonce 10 à 15 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Montant confronté : 12,5 Md€, le milieu de sa fourchette. Repère : même repère que pour Bruno Retailleau et Nicolas Dupont-Aignan, le chiffre du gouvernement pour des suppressions ou fusions d'agences, 2 à 3 Md€ ; les budgets d'intervention de ces agences (86 à 110 Md€ selon le candidat) ne disparaissent pas avec leurs structures. Nous comptons 3 Md€, avec le plus petit écart de nos fourchettes (9,5 Md€) : notre incertitude profite au candidat. Autre hypothèse : 2 Md€ (écart de 10,5 Md€). La page de questions de son mouvement (mise à jour le 27/11/2026) rapporte un autre montant, dit à Saint-Raphaël le 3 juillet 2026 : « un point et demi de PIB, soit au moins 45 milliards d'euros » attendus de 1 153 organismes d'État, sans horizon. Il n'est pas confronté à ce jour : on ne sait pas s'il vaut pour 2032, ni s'il recoupe les 450 000 postes en moins, comptés à part. Historique : ligne entrée le 14/12/2026, à la lecture de la liste projetée le 20/01/2026 ; jusque-là, cette économie était comprise dans le total non détaillé."
     ],
     "phare": false,
     "hors_annonce": false,

@@ -1,6 +1,6 @@
 # chiffrage2027.fr
 
-> Chiffrage des programmes économiques et budgétaires des candidats à l'élection présidentielle française de 2027. Même méthode pour tous ; chaque chiffre est daté et sourcé. Auteur : Nicolas Langlois d'Estaintot. État au 2026-12-23 ; dernière publication le 2026-12-23. Contenu sous licence CC BY 4.0.
+> Chiffrage des programmes économiques et budgétaires des candidats à l'élection présidentielle française de 2027. Même méthode pour tous ; chaque chiffre est daté et sourcé. Auteur : Nicolas Langlois d'Estaintot. État au 2026-12-25 ; dernière publication le 2026-12-26. Contenu sous licence CC BY 4.0.
 
 ## Pages principales
 
@@ -55,13 +55,14 @@ Chaque programme a deux soldes en 2032, affichés à égalité : « ce que le pr
 
 - « Annoncé » : le total des annonces chiffrées du candidat, au niveau de 2032, sans correction par un repère (calcul de l'auteur, règle du 23/11/2026) ; les économies non détaillées et les mesures juridiquement fragiles y entrent, les mesures qu'il ne chiffre pas n'y entrent pas.
 - « Vérifié » : le solde après confrontation de chaque montant à un repère, selon les règles de la méthode. Le résultat « Et le déficit ? » porte sur ce solde. Il décrit ce qui est documenté à ce jour, pas l'effet certain du programme : un candidat qui publie le détail de ses économies voit son solde vérifié évoluer.
+- Les postes de l'écart entre les deux soldes expliquent cet écart ; ils ne s'additionnent pas au solde vérifié. Pour créditer les annonces non détaillées d'un candidat, utiliser la variante « floues et totaux non détaillés crédités » du jeu de données.
 - La mention « calcul de l'auteur » doit rester attachée au chiffre qu'elle accompagne.
 
 ## Dates et versions
 
-- « État au » (2026-12-23) : jour de la dernière source lue dont les données tiennent compte.
-- Dernière publication (2026-12-23) : jour de la dernière publication datée.
-- Chaque publication garde une copie à une adresse datée, jamais réécrite ensuite : le chemin « /versions/ » suivi de la date au format AAAA-MM-JJ (celle du jour : https://chiffrage2027.fr/versions/2026-12-23/). Les pages sans date dans l'adresse sont toujours la version à jour.
+- « État au » (2026-12-25) : jour de la dernière source lue dont les données tiennent compte.
+- Dernière publication (2026-12-26) : jour de la dernière publication datée.
+- Chaque publication garde une copie à une adresse datée, jamais réécrite ensuite : le chemin « /versions/ » suivi de la date au format AAAA-MM-JJ (celle du jour : https://chiffrage2027.fr/versions/2026-12-26/). Les pages sans date dans l'adresse sont toujours la version à jour.
 - Un chiffre peut changer d'une publication à l'autre : chaque changement est daté et expliqué sur la page Corrections.
 
 ## Données ouvertes
@@ -77,4 +78,4 @@ Chaque programme a deux soldes en 2032, affichés à égalité : « ce que le pr
 - La grille juge le chiffrage, pas les mesures ni les candidats ; elle ne donne ni note unique ni classement. Ne pas en fabriquer un à partir des données, et ne pas additionner les deux axes.
 - Même grille et mêmes règles pour tous les candidats : une comparaison doit porter sur les mêmes champs pour chacun.
 - Ce site est un outil d'information, pas une consigne de vote.
-- Mention : « chiffrage2027.fr, Nicolas Langlois d'Estaintot, données au 2026-12-23, CC BY 4.0 ».
+- Mention : « chiffrage2027.fr, Nicolas Langlois d'Estaintot, données au 2026-12-25, CC BY 4.0 ».

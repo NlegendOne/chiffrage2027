@@ -6,6 +6,49 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 26/12/2026, nuit | **Raphaël Glucksmann, gain de salaire.** Son « Cahier de No",
+"nombres": [
+"150",
+"4000",
+"54,71",
+"4000"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
+"debut": "| 26/12/2026, soir, suite | **Jean-Luc Mélenchon, aide au développement.** Porté",
+"nombres": [
+"0,7",
+"5,7",
+"-229,65",
+"-235,35"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
+"debut": "| 26/12/2026, soir | **Marine Le Pen et Bruno Retailleau, mesures sans montant.*",
+"nombres": []
+},
+{
+"section": "## Annexe F. Historique des versions",
+"debut": "| 26/12/2026, suite | **Édouard Philippe, impôt nul après une naissance.** Coût ",
+"nombres": [
+"3",
+"-38,72",
+"-41,72",
+"+148,0",
+"+145,0"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
+"debut": "| 26/12/2026 | **Signalements d'un lecteur et sources primaires retrouvées.** Co",
+"nombres": [
+"45"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 23/12/2026, matin | **Fabien Roussel, exonérations de cotisations.** Repère él",
 "nombres": [
 "88,7",
@@ -634,6 +677,14 @@
 "nombres": []
 },
 {
+"section": "## Annonces modifiées par les candidats",
+"debut": "| Gabriel Attal | Revalorisation des professeurs : financement | Financée « nota",
+"nombres": [
+"2,5",
+"2,5"
+]
+},
+{
 "section": "## Corrections",
 "debut": "Cette section date chaque correction apportée au rapport après sa première publi",
 "nombres": []
@@ -662,6 +713,15 @@
 "section": "### Résultats qui ont changé",
 "debut": "| Date | Candidat | Axe | Avant | Après | Correction |",
 "nombres": []
+},
+{
+"section": "### Résultats qui ont changé",
+"debut": "| 26 décembre 2026 | Jean-Luc Mélenchon | « Et le déficit ? » | Creuse le défici",
+"nombres": [
+"229,7",
+"235,4",
+"0,7"
+]
 },
 {
 "section": "### Résultats qui ont changé",
@@ -848,6 +908,41 @@
 "section": "### Résultats qui ont changé",
 "debut": "| 24 novembre 2026 | Marine Le Pen | « Chiffres fiables ? » | trop peu de chiffr",
 "nombres": []
+},
+{
+"section": "### Annonces et programmes des candidats",
+"debut": "*En bref : Le Pen : site de campagne lu en entier, mesures sans montant ajoutées",
+"nombres": []
+},
+{
+"section": "### Annonces et programmes des candidats",
+"debut": "**Marine Le Pen et Bruno Retailleau : mesures sans montant relevées sur leurs si",
+"nombres": [
+"12"
+]
+},
+{
+"section": "### Annonces et programmes des candidats",
+"debut": "*En bref : Glucksmann : son cahier promet 85 à 150 € net de plus par mois sous 4",
+"nombres": [
+"150",
+"4000",
+"54,71",
+"4000"
+]
+},
+{
+"section": "### Annonces et programmes des candidats",
+"debut": "**Raphaël Glucksmann : le gain de salaire promis et celui que calcule son simula",
+"nombres": [
+"150",
+"4000",
+"107,85",
+"85",
+"3000",
+"54,71",
+"4000"
+]
 },
 {
 "section": "### Annonces et programmes des candidats",
@@ -2704,6 +2799,66 @@
 "section": "### Méthode, choix de calcul et présentation",
 "debut": "**Ce qui change dans la méthode.** Un « solde strict » est publié à côté du sold",
 "nombres": []
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Sources primaires retrouvées : coût des professeurs d'Attal dans sa b",
+"nombres": [
+"45"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Signalements d'un lecteur et sources primaires retrouvées (26 décembre 2026).*",
+"nombres": [
+"2,5",
+"2,5"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Philippe : l'impôt sur le revenu nul après une naissance coûte 3 Md€ ",
+"nombres": [
+"3",
+"-38,72",
+"-41,72"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Édouard Philippe : le coût de l'impôt nul après une naissance était publié (26",
+"nombres": [
+"3",
+"3000",
+"3000",
+"-38,72",
+"-41,72",
+"+148,0",
+"+145,0"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Mélenchon : aide au développement à 0,7 % du revenu national comptée ",
+"nombres": [
+"0,7",
+"5,7",
+"-229,65",
+"-235,35"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Jean-Luc Mélenchon : l'aide au développement à 0,7 % du revenu national n'étai",
+"nombres": [
+"0,7",
+"0,7",
+"5,7",
+"9,52",
+"7",
+"-229,65",
+"-235,35"
+]
 },
 {
 "section": "### Erreurs corrigées et données mises à jour",
