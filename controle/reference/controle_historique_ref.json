@@ -6,6 +6,13 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 25/12/2026 | **Signalements d'un lecteur et sources primaires retrouvées.** Co",
+"nombres": [
+"45"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 23/12/2026, matin | **Fabien Roussel, exonérations de cotisations.** Repère él",
 "nombres": [
 "88,7",
@@ -632,6 +639,14 @@
 "section": "## Annonces modifiées par les candidats",
 "debut": "| Marine Tondelier | Candidature | Candidate des Écologistes, candidature soumis",
 "nombres": []
+},
+{
+"section": "## Annonces modifiées par les candidats",
+"debut": "| Gabriel Attal | Revalorisation des professeurs : financement | Financée « nota",
+"nombres": [
+"2,5",
+"2,5"
+]
 },
 {
 "section": "## Corrections",
@@ -2704,6 +2719,21 @@
 "section": "### Méthode, choix de calcul et présentation",
 "debut": "**Ce qui change dans la méthode.** Un « solde strict » est publié à côté du sold",
 "nombres": []
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Sources primaires retrouvées : coût des professeurs d'Attal dans sa b",
+"nombres": [
+"45"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Signalements d'un lecteur et sources primaires retrouvées (25 décembre 2026).*",
+"nombres": [
+"2,5",
+"2,5"
+]
 },
 {
 "section": "### Erreurs corrigées et données mises à jour",

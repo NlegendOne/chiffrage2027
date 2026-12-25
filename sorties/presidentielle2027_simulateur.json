@@ -1,6 +1,6 @@
 {
   "meta": {
-    "date_recherche": "2026-12-23",
+    "date_recherche": "2026-12-25",
     "version": "données du 12/12/2026 (méthode gelée le 15/11/2026 ; corrections du 29 novembre et du 5 décembre 2026 : dernières sources relues sur les documents, agrégateurs retirés, six cas laissés ouverts tranchés ; une erreur d'attribution corrigée et un repère introuvable retiré ; fiche de Gabriel Attal refaite sur sa brochure du 2 décembre 2026 ; précisions de méthode du 5 décembre 2026, dont un seuil de 3 % sous lequel un écart est tenu pour nul ; soldes modifiés pour Gabriel Attal, David Lisnard, Jean-Luc Mélenchon, Édouard Philippe, Bruno Retailleau, Marine Tondelier et Éric Zemmour ; une lettre modifiée, « Chiffres fiables ? » de Gabriel Attal, de D à C ; variantes de calcul et libellés de cinq verdicts corrigés le 6 décembre 2026, sans solde ni lettre modifiés ; précédente version publiée : données du 28/11/2026)",
     "perimetre": "Élection présidentielle française des 18 avril et 2 mai 2027. Depuis le 10/12/2026, le dossier analyse les candidats déclarés qui obtiennent au moins 2 % des suffrages exprimés dans au moins une hypothèse de premier tour d'un sondage d'intentions de vote publié dans les trois derniers mois, dont la notice est déposée à la Commission des sondages (méthode, § 1). Jusque-là, il analysait les candidats au-dessus de 3 % de moyenne des sondages et des candidats ajoutés par l'auteur (liste du 15/11/2026). Un candidat qui ne remplit plus le critère garde sa fiche, hors grille, avec son statut daté.",
     "reference_pib": {
@@ -184,7 +184,7 @@
       "S326",
       "S327"
     ],
-    "date_mise_a_jour": "2026-12-23",
+    "date_mise_a_jour": "2026-12-25",
     "sources_lot_correctif_r32": [
       "S345",
       "S346",
@@ -1031,7 +1031,7 @@
           ]
         },
         "remarques": [
-          "Non chiffrées (0) : dons familiaux, prêt à taux zéro à partir du troisième enfant (amendement au PLF 2027, montant non publié). La suppression de la CVEC et le fonds de capitalisation, non chiffrés dans la version du 16/11/2026, sont comptés depuis. Programme pour les Outre-mer présenté le 27/11/2026 (conférence de presse ; AFP via franceinfo, Outremers360 et LCP), sans montant : aller-retour annuel vers l'Hexagone à un prix encadré (« bouclier tarifaire »), défiscalisation ciblée, grand ministère d'État des Outre-mer et du domaine maritime, base interarmées renforcée à Nouméa, plan pour l'eau potable, loi-programme sur douze ans. La commande publique réservée aux entreprises locales, l'indemnisation du chlordécone et la suppression de l'aide au développement versée aux Comores ne sont rapportées que par une source de presse : non reprises (règle des deux sources).",
+          "Non chiffrées (0) : dons familiaux, prêt à taux zéro à partir du troisième enfant (amendement au PLF 2027, montant non publié). La suppression de la CVEC et le fonds de capitalisation, non chiffrés dans la version du 16/11/2026, sont comptés depuis. Programme pour les Outre-mer présenté le 27/11/2026 (article du site de campagne du même jour ; AFP via franceinfo, Outremers360 et LCP), mesures sans montant : aller-retour annuel vers l'Hexagone à un prix encadré (« bouclier tarifaire »), défiscalisations ciblées, commande publique réservée aux entreprises locales, grand ministère d'État des Outre-mer et du domaine maritime, base interarmées renforcée à Nouméa, plan d'urgence pour l'eau potable, indemnisation des victimes du chlordécone, suspension de l'aide au développement aux Comores tant qu'elles ne reprennent pas leurs ressortissants, loi-programme sur dix ans (douze, écrivions-nous jusqu'au 25/12/2026, d'après la presse).",
           "Fiche refaite le 23/11/2026 sur le détail par mesure du dossier du RN du 6 octobre 2026 (125 lignes, diapositives 24 à 26), lu en image par deux lecteurs indépendants ; retraites : projet du 17/11/2026.",
           "Incohérences internes au dossier : solde net 2031 de 140,3 par la somme des lignes, 141,7 et 136,2 selon les diapositives ; sous-totaux de la « contribution positive » supérieurs de 1,1 à 2,3 à la somme de leurs composantes.",
           "Lignes retirées par rapport à la version du 16/11/2026 : enveloppes connues par la presse (20 Md€ d'impôts de production, 30 Md€ de baisses, 15 Md€ de droits nouveaux), part non rattachée des 140 Md€, 200 000 postes (compris dans les lignes d'effectifs du dossier, en variante seulement), « priorité nationale » (29) et Union européenne (9), remplacées par les lignes détaillées du dossier.",
@@ -1049,7 +1049,9 @@
           "S422",
           "S423",
           "S424",
-          "S544"
+          "S544",
+          "S628",
+          "S629"
         ]
       },
       "lignes_verifiees": [
@@ -2579,7 +2581,7 @@
           "repere": null,
           "origine_comparaison": null,
           "annee_comparaison": null,
-          "traitement_solde_2032": "Le RN annonce 2,7 Md€ (Public Sénat, Capital). Aucun repère n'a été trouvé : la ligne, précise, est comptée. Le taux par trimestre manquant n'est pas publié par la candidate (aucun document du RN au 27/11/2026) : les comptes rendus de presse de la conférence du 17/11/2026 donnent 5 % (Public Sénat) ou 2,5 % (Atlasinfo). C'est sans effet sur le montant compté, celui qu'annonce le RN. Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne.",
+          "traitement_solde_2032": "Le RN annonce 2,7 Md€ (Public Sénat, Capital). Aucun repère n'a été trouvé : la ligne, précise, est comptée. Le site de campagne de la candidate donne le taux (article du 24/11/2026) : « La décote est de 2,5% par trimestre manquant, dans la limite de 50% » ; il ne donne pas le montant, connu par la presse. Cette ligne est comptée au seul chiffre de la candidate, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne. Historique : jusqu'au 25/12/2026, le texte disait le taux non publié par la candidate et citait les deux taux rapportés par la presse, 5 % et 2,5 %.",
           "fragile": false,
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": null,
@@ -4163,7 +4165,7 @@
           "sources": []
         }
       },
-      "notes_budget": "Retraites : 30 Md€ en année pleine à l'horizon de dix ans. Impôts de production : -50 Md€ compensés par -50 Md€ d'aides (neutre selon l'équipe, proposition du 06/11/2025). Site officiel : « près de 150 milliards d'économies » depuis le 18/11/2026 (S332), sans montant par mesure ni trajectoire annuelle ; allocation familiale de 350 € par mois dès le premier enfant (S97) : aucun coût publié, non chiffrée (le milliard qui lui était attribué jusqu'au 29/11/2026 était le chiffre d'un autre candidat pour une autre mesure).",
+      "notes_budget": "Retraites : 30 Md€ en année pleine à l'horizon de dix ans. Impôts de production : -50 Md€ compensés par -50 Md€ d'aides (neutre selon l'équipe, proposition du 06/11/2025). Site officiel : « près de 150 milliards d'économies » depuis le 18/11/2026 (S332), sans montant par mesure ni trajectoire annuelle ; allocation familiale unique de 350 € par mois dès le premier enfant (S97, S626) : dite « à coût constant », sans chiffre ni barème, non chiffrée (le milliard qui lui était attribué jusqu'au 29/11/2026 était le chiffre d'un autre candidat pour une autre mesure).",
       "trajectoire": [
         {
           "annee": 2032,
@@ -4541,7 +4543,7 @@
         },
         "remarques": [
           "Mesures précises non chiffrées faute de donnée (comptées 0, ce qui flatte le solde) : IR nul 3 ans après une naissance, 3 000 € de réduction, donations, défense au-delà de la hausse déjà votée ; depuis la relecture du site du 06/12/2026 (18 pages) : premier achat des moins de 35 ans sans droits de mutation, prélèvement forfaitaire unique sur les loyers de location longue durée, IFI supprimé sur les logements loués en longue durée (ajouté le 7 décembre 2026 ; aucun chiffrage de cette seule exclusion trouvé), prêt à taux zéro à chaque naissance, temps partiel parental payé en entier pendant deux mois, répit de 15 jours par an pour les aidants, cumul de l'AAH et d'un salaire pendant un an, 100 000 places d'habitat inclusif d'ici 2035, 14 000 médecins formés par an, 20 000 assistants médicaux et 10 000 infirmiers en pratique avancée, 100 000 ingénieurs par an. La TVA des logements neufs reversée aux maires est un transfert entre administrations, sans effet sur le solde.",
-          "Allocation de 350 € par mois dès le premier enfant : aucun coût publié par le candidat (le « milliard » compté jusqu'au 29/11/2026 était le chiffre d'un autre candidat pour une autre mesure, correction du 05/12/2026) ; barème dégressif et prestations fusionnées non publiés : non chiffrée, non trouvé. Heures exonérées (impôt et cotisations salariales au-delà de 35 heures, cotisations patronales au-delà de la 37e heure) : comptées 0 faute de repère daté.",
+          "Allocation familiale unique de 350 € par mois dès le premier enfant : le candidat la dit « à coût constant en rationalisant les dispositifs existants (allocations familiales, supplément familial de traitement, prime de naissance…) » (article de son site du 08/10/2026), sans chiffrer l'allocation ni les prestations fusionnées, dont la liste reste ouverte ; barème dégressif non publié : non chiffrée, non trouvé (le « milliard » compté jusqu'au 29/11/2026 était le chiffre d'un autre candidat pour une autre mesure, correction du 05/12/2026 ; jusqu'au 25/12/2026, le texte disait les prestations fusionnées non publiées). Heures exonérées (impôt et cotisations salariales au-delà de 35 heures, cotisations patronales au-delà de la 37e heure) : comptées 0 faute de repère daté.",
           "500 € au premier emploi, trois jours de carence, réservistes et chômage limité à douze mois avant 50 ans chiffrés par l'auteur ; le service militaire volontaire de 50 000 jeunes est remplacé, sur le site du 18/11/2026, par un service national obligatoire et universel sans durée publiée, chiffré au repère d'une mesure voisine (Cour des comptes, 2024).",
           "Nouveaux réacteurs nucléaires (EPR2) : huit EPR de plus que les six prévus (site du candidat, page énergie). Hors du solde, pour tous les programmes : le financement prévu est un prêt de l'État à EDF, qui pèse sur la dette et non sur le déficit que mesure la grille ; le coût pour l'État de la bonification de ce prêt, qui toucherait le déficit, n'est chiffré par aucune source lue (non trouvé) ; le contrat de prix garanti ne joue qu'après la mise en service, visée en 2038 pour le premier réacteur (EDF, 18 décembre 2025). La Commission européenne examine ces aides depuis le 31 mars 2026. Non vérifié : le traitement, en comptabilité nationale, d'un prêt public dont le remboursement serait jugé incertain."
         ],
@@ -4549,7 +4551,8 @@
           "S87",
           "S212",
           "S213",
-          "S356"
+          "S356",
+          "S626"
         ]
       },
       "lignes_verifiees": [
@@ -6746,7 +6749,7 @@
           ]
         },
         "remarques": [
-          "Non chiffrées (0) : barème des successions, défense au-delà de la hausse déjà votée, magistrats, médecins, versement automatique des prestations, énergies renouvelables ramenées « dans le droit commun » (sommes réinvesties dans le nucléaire selon le programme ; 6 Md€ d'économies selon sa liste du 20/01/2026 : la moins favorable des deux affectations est retenue), objectif de 40 % des retraites capitalisées (116 Md€, sans calendrier) ; CSG des actifs ramenée de 9,2 % à 6,2 % (Lyon, 13/12/2026), lue comme comprise dans les 120.",
+          "Non chiffrées (0) : âge légal de départ à 65 ans (ni calendrier ni montant ; le passage de 64 à 65 ans vaut 10 à 13,7 Md€ en 2032 selon l'Institut Montaigne, 2022, repère compté chez Édouard Philippe, qui donne un horizon), barème des successions, défense au-delà de la hausse déjà votée, magistrats, médecins, versement automatique des prestations, énergies renouvelables ramenées « dans le droit commun » (sommes réinvesties dans le nucléaire selon le programme ; 6 Md€ d'économies selon sa liste du 20/01/2026 : la moins favorable des deux affectations est retenue), objectif de 40 % des retraites capitalisées (116 Md€, sans calendrier) ; CSG des actifs ramenée de 9,2 % à 6,2 % (Lyon, 13/12/2026), lue comme comprise dans les 120.",
           "Condition de cinq ans de résidence (8 Md€ annoncés, 2,7 après vérification) : classée juridiquement fragile, comme chez Retailleau, donc exclue du solde ; son montant reste confronté pour « Chiffres fiables ? ». À Lyon, le 13/12/2026, il a parlé de dix ans, sans montant : la ligne reste lue sur la page de son mouvement.",
           "doublement des procureurs chiffré par l'auteur ; les autres magistrats restent non chiffrés.",
           "Entretien au Figaro Magazine du 26/11/2026 (sécurité, justice, immigration) : aucun montant budgétaire nouveau. Mesures nouvelles sans montant, non chiffrées : réseau d'établissements disciplinaires pour jeunes délinquants, revalorisation financière des enquêteurs, fin de la carte scolaire « au moins en milieu urbain », titres de séjour légaux « en dessous de 100 000 par an ». Économie annoncée sans montant, non créditée : détenus dangereux accueillis dans les prisons de pays partenaires contre « un accord financier inférieur à 130 euros par place ». Les « 30 000 places de prison » qui « manquent » sont un constat : l'engagement compté reste celui de son site, vingt mille places.",
@@ -6772,7 +6775,8 @@
           "S541",
           "S542",
           "S543",
-          "S547"
+          "S547",
+          "S627"
         ]
       },
       "lignes_verifiees": [
@@ -6876,7 +6880,7 @@
           "repere": "Gouvernement : 2 à 3 Md€ pour des suppressions ou fusions d'agences (ministre des Comptes publics, juillet 2025, d'après Public Sénat). Les 86 à 110 Md€ que cite le candidat sont pour l'essentiel des budgets d'intervention, qui ne disparaissent pas avec les structures. Écart : de 9,5 à 10,5 Md€ (12,5 - 3 ; 12,5 - 2).",
           "origine_comparaison": "chiffrage d'un promoteur (gouvernement)",
           "annee_comparaison": "2025",
-          "traitement_solde_2032": "Le candidat annonce 10 à 15 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Montant confronté : 12,5 Md€, le milieu de sa fourchette. Repère : même repère que pour Bruno Retailleau et Nicolas Dupont-Aignan, le chiffre du gouvernement pour des suppressions ou fusions d'agences, 2 à 3 Md€ ; les budgets d'intervention de ces agences (86 à 110 Md€ selon le candidat) ne disparaissent pas avec leurs structures. Nous comptons 3 Md€, avec le plus petit écart de nos fourchettes (9,5 Md€) : notre incertitude profite au candidat. Autre hypothèse : 2 Md€ (écart de 10,5 Md€). Historique : ligne entrée le 14/12/2026, à la lecture de la liste projetée le 20/01/2026 ; jusque-là, cette économie était comprise dans le total non détaillé.",
+          "traitement_solde_2032": "Le candidat annonce 10 à 15 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Montant confronté : 12,5 Md€, le milieu de sa fourchette. Repère : même repère que pour Bruno Retailleau et Nicolas Dupont-Aignan, le chiffre du gouvernement pour des suppressions ou fusions d'agences, 2 à 3 Md€ ; les budgets d'intervention de ces agences (86 à 110 Md€ selon le candidat) ne disparaissent pas avec leurs structures. Nous comptons 3 Md€, avec le plus petit écart de nos fourchettes (9,5 Md€) : notre incertitude profite au candidat. Autre hypothèse : 2 Md€ (écart de 10,5 Md€). La page de questions de son mouvement (mise à jour le 27/11/2026) rapporte un autre montant, dit à Saint-Raphaël le 3 juillet 2026 : « un point et demi de PIB, soit au moins 45 milliards d'euros » attendus de 1 153 organismes d'État, sans horizon. Il n'est pas confronté à ce jour : on ne sait pas s'il vaut pour 2032, ni s'il recoupe les 450 000 postes en moins, comptés à part. Historique : ligne entrée le 14/12/2026, à la lecture de la liste projetée le 20/01/2026 ; jusque-là, cette économie était comprise dans le total non détaillé.",
           "fragile": false,
           "compte_pour_il_dit_vrai": true,
           "ecart_min_md": 9.5,
@@ -15267,6 +15271,34 @@
       "auteur": "BFMTV, entretien avec Natacha Polony",
       "date": "2026-12-20",
       "url": "https://www.youtube.com/watch?v=pVHbxEYvJR0"
+    },
+    {
+      "id": "S626",
+      "titre": "« Trois principales annonces d'Édouard Philippe à l'Heure de vérité » (article du 8 octobre 2026) : impôt sur le revenu nul pendant trois ans après une naissance, coût de 3 Md€ par an ; allocation familiale unique « à coût constant »",
+      "auteur": "Édouard Philippe, site de campagne",
+      "date": "2026-10-08",
+      "url": "https://www.edouardphilippe.fr/actualites/trois-principales-annonces-dedouard-philippe-a-lheure-de-verite"
+    },
+    {
+      "id": "S627",
+      "titre": "Où passe l'argent public selon David Lisnard ? (1 153 organismes d'État ; « au moins 45 milliards d'euros » attendus, d'après le meeting de Saint-Raphaël du 3 juillet 2026)",
+      "auteur": "Nouvelle Énergie (questions, mise à jour du 27/11/2026)",
+      "date": "2026-11-27",
+      "url": "https://www.unenouvelleenergie.fr/questions/ou-passe-l-argent-public-selon-david-lisnard/"
+    },
+    {
+      "id": "S628",
+      "titre": "« Marine Le Pen présente sa réforme pour réparer le système de retraites » (article du 24 novembre 2026) : paramètres du projet du 17 novembre 2026 (décote de 2,5 % par trimestre manquant, plancher de 160 trimestres, fonds de capitalisation)",
+      "auteur": "Marine Le Pen, site de campagne",
+      "date": "2026-11-24",
+      "url": "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites"
+    },
+    {
+      "id": "S629",
+      "titre": "« La France au grand large : Une vision pour l'Outre-mer » (article du 27 novembre 2026) : effort de l'État relevé de 10 %, réforme de l'octroi de mer, loi-programme sur dix ans",
+      "auteur": "Marine Le Pen, site de campagne",
+      "date": "2026-11-27",
+      "url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer"
     }
   ]
 }

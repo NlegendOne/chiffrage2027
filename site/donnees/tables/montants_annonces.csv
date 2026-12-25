@@ -291,7 +291,7 @@ a.attal.a-brut,attal.a-brut,40.0,40.0,40.0,,-40.0,non,,S355,"brochure du 02/12/2
 a.attal.a-ia,attal.a-ia,100,100,100,,-7.692,non,,S355,"brochure du 02/12/2026 (S355), p. 17 du PDF, mesure 32 : 200 Md€ « d'ici 2040, à parité entre fonds publics et privés »",,,"100 Md€ d'argent public d'ici 2040 : treize budgets, de 2028 à 2040, 7,692 par an ; avant le 22/12/2026, dix ans"
 a.attal.a-gel,attal.a-gel,8.0,8.0,8.0,,8.0,non,,S355,"brochure du 02/12/2026 (S355), p. 21 (p. 11 du PDF)",,,
 a.attal.a-naissance,attal.a-naissance,0.66,0.66,0.66,,-0.66,non,,S586,"amendement n° 3301 (S586), p. 2 ; la page de la mesure ne donne pas de coût",,,
-a.attal.a-profs,attal.a-profs,2.5,2.5,2.5,,-2.5,non,,S355,"brochure du 02/12/2026 (S355), p. 7 du PDF",,,"chiffre de l'entourage rapporté par deux sources, Public Sénat et l'AFP (25/08/2026) ; R31, 28/11/2026 : la fourchette de 2,5 à 3 n'a qu'une source"
+a.attal.a-profs,attal.a-profs,2.5,2.5,2.5,,-2.5,non,,S355,"brochure du 02/12/2026 (S355), p. 7 du PDF",2026-12-02,,"coût écrit dans la brochure du 02/12/2026, p. 13 (p. 7 du PDF) ; même chiffre que celui de l'entourage rapporté par Public Sénat et l'AFP (25/08/2026) ; R31, 28/11/2026 : la fourchette de 2,5 à 3 n'a qu'une source"
 a.attal.a-eau,attal.a-eau,0.6,0.6,0.6,,0.0,non,,S585,page « Un plan Eau sans impôts nouveaux » (10/08/2026),,,
 a.attal.a-geo,attal.a-geo,0.08,0.08,0.08,,0.0,non,,S585,"page « Doubler les subventions à la géoénergie » (25/06/2026) : 160 M€, soit 80 de plus",,,
 a.attal.a-etat,attal.a-etat,10.0,10.0,10.0,,10.0,non,,S355,"brochure du 02/12/2026 (S355), p. 21 (p. 11 du PDF)",,,
