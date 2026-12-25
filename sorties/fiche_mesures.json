@@ -4029,7 +4029,7 @@
     "detail": [
      "Le candidat annonce un fonds d'adaptation de 2 Md€ par an « réunissant le fonds Barnier et le Fonds vert ». Nous comptons le coût net nouveau : 2 Md€ moins les crédits de paiement actuels des deux fonds, 0,229 Md€ (fonds Barnier) et 1,086 Md€ (Fonds vert) au PLF 2026 (Assemblée nationale, rapport sur le PLF 2026, annexe 16, octobre 2025), soit 0,685 Md€ (calcul de l'auteur). Autre hypothèse, si le fonds s'ajoutait aux crédits actuels : un coût de 2 Md€. Niveaux de la loi de finances pour 2026 et du PLF 2027 : non trouvés."
     ],
-    "phare": true,
+    "phare": false,
     "hors_annonce": false,
     "hors_mesure": false
    },
@@ -4296,6 +4296,25 @@
      "Le candidat veut « recruter 20 000 assistants médicaux », sans coût. Recruter, c'est ajouter à ceux qui sont déjà en poste (9 987 contrats mi-2026, Assurance maladie). Coût par assistant : l'Assurance maladie a versé 156 M€ d'aide aux médecins employeurs en 2025 (109 aux généralistes, 47 aux spécialistes ; DREES) pour 9 304 contrats en fin d'année, soit 16 767 € par contrat. Nous comptons 20 000 x 16 767 € = 0,335 Md€ (calcul de l'auteur). Autre hypothèse, s'ils sont tous à temps plein, à 22 000 € par an à partir de la troisième année : 0,440 Md€. S'il fallait lire 20 000 assistants en tout, le coût serait de 0,168 Md€. Même coût par assistant que pour Gabriel Attal. Historique : jusqu'au 22/12/2026, la mesure était classée non chiffrée, faute de donnée."
     ],
     "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "P-naissance",
+    "rang": 19,
+    "theme": null,
+    "libelle": "Impôt sur le revenu nul pendant les trois premières années de l'enfant (réduction de 3 000 € au-delà)",
+    "annonce_md": -3.0,
+    "annonce": "-3,0",
+    "compte_md": -3.0,
+    "compte": "-3,0",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "Le candidat annonce un coût de 3 Md€ par an (article de son site du 8 octobre 2026). Les foyers qui paient moins de 3 000 € d'impôt sur le revenu n'en paient plus pendant les trois premières années de l'enfant ; les autres ont une réduction d'impôt de 3 000 €. Il dit la mesure financée « par le plan de redressement des finances publiques », sans nommer d'économie : ce financement n'est pas crédité. Nous comptons 3 Md€ : un coût annoncé est compté en entier (méthode, § 2). Aucun chiffrage d'un tiers n'a été trouvé. Historique : jusqu'au 25/12/2026, la mesure était dite sans coût publié et comptée 0 ; l'article, en ligne depuis le 8 octobre 2026, n'avait pas été lu."
+    ],
+    "phare": true,
     "hors_annonce": false,
     "hors_mesure": false
    }

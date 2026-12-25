@@ -4184,10 +4184,10 @@
   },
   "philippe": {
    "liste_a_part": false,
-   "solde_2032": -38.72,
-   "solde_2032_points": -1.28,
-   "solde_avec_fragiles": -38.72,
-   "solde_avec_fragiles_points": -1.28,
+   "solde_2032": -41.72,
+   "solde_2032_points": -1.38,
+   "solde_avec_fragiles": -41.72,
+   "solde_avec_fragiles_points": -1.38,
    "ca_tient": "D",
    "ca_tient_avec_fragiles": "D",
    "composantes": [
@@ -4513,6 +4513,23 @@
      "annonce_2032": 0.0,
      "mesure_type": "assistants_medicaux",
      "repere": "r.assistants_medicaux.2"
+    },
+    {
+     "id": "P-naissance",
+     "mesure_id": "philippe.p-naissance",
+     "libelle": "Impôt sur le revenu nul pendant les trois premières années de l'enfant (réduction de 3 000 € au-delà)",
+     "nature": "coût",
+     "montant_candidat": 3,
+     "categorie": "coût du candidat",
+     "traitement": "A-2026-12-25-10, niveau 1 : coût écrit par le candidat, « 3 Mds € par an financés par le plan de redressement des finances publiques » ; compté en entier (§ 2, règle 5), financement non crédité faute d'économie nommée (§ 2, règles 4 et 15) ; aucun chiffrage d'un tiers trouvé le 25/12/2026 ; jusqu'au 25/12/2026 : mesure rangée parmi les non chiffrées, comptée 0",
+     "retenu": -3.0,
+     "favorable": -3.0,
+     "defavorable": -3.0,
+     "milieu": -3.0,
+     "fragile": false,
+     "annonce_2032": -3.0,
+     "mesure_type": null,
+     "repere": null
     }
    ],
    "il_dit_vrai": {
@@ -4524,104 +4541,104 @@
    "variantes": [
     {
      "variante": "floues créditées au montant du candidat",
-     "solde": -38.72,
+     "solde": -41.72,
      "lettre": "D",
-     "solde_avec_fragiles": -38.72,
+     "solde_avec_fragiles": -41.72,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "totaux non détaillés crédités",
-     "solde": 89.49,
+     "solde": 86.49,
      "lettre": "A",
-     "solde_avec_fragiles": 89.49,
+     "solde_avec_fragiles": 86.49,
      "lettre_avec_fragiles": "A",
      "change_la_lettre": true,
      "change_la_lettre_avec_fragiles": true
     },
     {
      "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
-     "solde": -38.72,
+     "solde": -41.72,
      "lettre": "D",
-     "solde_avec_fragiles": -38.72,
+     "solde_avec_fragiles": -41.72,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "floues et totaux non détaillés crédités",
-     "solde": 89.49,
+     "solde": 86.49,
      "lettre": "A",
-     "solde_avec_fragiles": 89.49,
+     "solde_avec_fragiles": 86.49,
      "lettre_avec_fragiles": "A",
      "change_la_lettre": true,
      "change_la_lettre_avec_fragiles": true
     },
     {
      "variante": "écarts confrontés au milieu",
-     "solde": -38.72,
+     "solde": -41.72,
      "lettre": "D",
-     "solde_avec_fragiles": -38.72,
+     "solde_avec_fragiles": -41.72,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "écarts confrontés au maximum",
-     "solde": -38.72,
+     "solde": -41.72,
      "lettre": "D",
-     "solde_avec_fragiles": -38.72,
+     "solde_avec_fragiles": -41.72,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "chiffrages de l'auteur à l'autre bout",
-     "solde": -41.8,
+     "solde": -44.8,
      "lettre": "D",
-     "solde_avec_fragiles": -41.8,
+     "solde_avec_fragiles": -44.8,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "Retraites à 30 Md€ (année pleine, après 2032)",
-     "solde": -22.42,
+     "solde": -25.42,
      "lettre": "D",
-     "solde_avec_fragiles": -22.42,
+     "solde_avec_fragiles": -25.42,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "150 Md€ lus comme un cumul sur cinq ans : rien ne reste hors croissance, retraites et postes (0)",
-     "solde": -38.72,
+     "solde": -41.72,
      "lettre": "D",
-     "solde_avec_fragiles": -38.72,
+     "solde_avec_fragiles": -41.72,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "Sans la hausse de la défense déjà votée",
-     "solde": -30.26,
+     "solde": -33.26,
      "lettre": "D",
-     "solde_avec_fragiles": -30.26,
+     "solde_avec_fragiles": -33.26,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     }
    ],
    "remarques": [
-    "Mesures précises non chiffrées faute de donnée (comptées 0, ce qui flatte le solde) : IR nul 3 ans après une naissance, 3 000 € de réduction, donations, défense au-delà de la hausse déjà votée ; depuis la relecture du site du 06/12/2026 (18 pages) : premier achat des moins de 35 ans sans droits de mutation, prélèvement forfaitaire unique sur les loyers de location longue durée, IFI supprimé sur les logements loués en longue durée (ajouté le 7 décembre 2026 ; aucun chiffrage de cette seule exclusion trouvé), prêt à taux zéro à chaque naissance, temps partiel parental payé en entier pendant deux mois, répit de 15 jours par an pour les aidants, cumul de l'AAH et d'un salaire pendant un an, 100 000 places d'habitat inclusif d'ici 2035, 14 000 médecins formés par an, 20 000 assistants médicaux et 10 000 infirmiers en pratique avancée, 100 000 ingénieurs par an. La TVA des logements neufs reversée aux maires est un transfert entre administrations, sans effet sur le solde.",
+    "Mesures précises non chiffrées faute de donnée (comptées 0, ce qui flatte le solde) : donations, défense au-delà de la hausse déjà votée ; depuis la relecture du site du 06/12/2026 (18 pages) : premier achat des moins de 35 ans sans droits de mutation, prélèvement forfaitaire unique sur les loyers de location longue durée, IFI supprimé sur les logements loués en longue durée (ajouté le 7 décembre 2026 ; aucun chiffrage de cette seule exclusion trouvé), prêt à taux zéro à chaque naissance, temps partiel parental payé en entier pendant deux mois, répit de 15 jours par an pour les aidants, cumul de l'AAH et d'un salaire pendant un an, 100 000 places d'habitat inclusif d'ici 2035, 14 000 médecins formés par an, 20 000 assistants médicaux et 10 000 infirmiers en pratique avancée, 100 000 ingénieurs par an. La TVA des logements neufs reversée aux maires est un transfert entre administrations, sans effet sur le solde.",
     "Allocation familiale unique de 350 € par mois dès le premier enfant : le candidat la dit « à coût constant en rationalisant les dispositifs existants (allocations familiales, supplément familial de traitement, prime de naissance…) » (article de son site du 08/10/2026), sans chiffrer l'allocation ni les prestations fusionnées, dont la liste reste ouverte ; barème dégressif non publié : non chiffrée, non trouvé (le « milliard » compté jusqu'au 29/11/2026 était le chiffre d'un autre candidat pour une autre mesure, correction du 05/12/2026 ; jusqu'au 25/12/2026, le texte disait les prestations fusionnées non publiées). Heures exonérées (impôt et cotisations salariales au-delà de 35 heures, cotisations patronales au-delà de la 37e heure) : comptées 0 faute de repère daté.",
     "500 € au premier emploi, trois jours de carence, réservistes et chômage limité à douze mois avant 50 ans chiffrés par l'auteur ; le service militaire volontaire de 50 000 jeunes est remplacé, sur le site du 18/11/2026, par un service national obligatoire et universel sans durée publiée, chiffré au repère d'une mesure voisine (Cour des comptes, 2024).",
     "Nouveaux réacteurs nucléaires (EPR2) : huit EPR de plus que les six prévus (site du candidat, page énergie). Hors du solde, pour tous les programmes : le financement prévu est un prêt de l'État à EDF, qui pèse sur la dette et non sur le déficit que mesure la grille ; le coût pour l'État de la bonification de ce prêt, qui toucherait le déficit, n'est chiffré par aucune source lue (non trouvé) ; le contrat de prix garanti ne joue qu'après la mise en service, visée en 2038 pour le premier réacteur (EDF, 18 décembre 2025). La Commission européenne examine ces aides depuis le 31 mars 2026. Non vérifié : le traitement, en comptabilité nationale, d'un prêt public dont le remboursement serait jugé incertain."
    ],
    "solde_annonce": {
-    "solde_md": 148.0,
-    "annonces_chiffrees": 5,
+    "solde_md": 145.0,
+    "annonces_chiffrees": 6,
     "mention": null,
     "ecart_md": 186.72,
     "postes": {
