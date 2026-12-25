@@ -2985,6 +2985,7 @@ Les pages ont été consultées entre le 13 et le 15 novembre 2026, du 23 au 24 
 | S633 | [Mesure « Reconquérir les friches industrielles » (page mise à jour le 11 septembre 2026) : malus et crédit d'impôt, « sans coût net pour l'État »](https://www.avecretailleau.fr/projet/mesure/reconquerir-les-friches-industrielles) | Bruno Retailleau, site de campagne ; lu le 25/12/2026 | 2026-09-11 |
 | S634 | [Mesure « Financer la modernisation des fermes » (page mise à jour le 11 septembre 2026) : dispositifs existants redéployés, jusqu'à 700 millions d'euros à partir de 2028](https://www.avecretailleau.fr/projet/mesure/financer-la-modernisation-des-fermes) | Bruno Retailleau, site de campagne ; lu le 25/12/2026 | 2026-09-11 |
 | S635 | [Livre-programme, partie « Un monde ordonné », chapitre 3 : « Consacrer 0,7 % du revenu national brut à une aide publique au développement »](https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3) | La France insoumise, site de campagne de Jean-Luc Mélenchon ; lu le 25/12/2026 | 2026-11 |
+| S636 | [« Cahier de Noël » (24 pages, décembre 2026) : « de 85 à 150 € net de plus par mois pour tous ceux qui gagnent moins de 4000 € net », baisse de la CSG financée par une contribution sur les héritages](https://cahierdenoel.glucks2027.fr/telecharger/) | Raphaël Glucksmann, site de campagne ; lu le 25/12/2026 | 2026-12 |
 
 ### Documents cités sans identifiant
 

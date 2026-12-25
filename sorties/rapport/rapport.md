@@ -739,7 +739,9 @@ Nous avons relu les documents de chaque candidat de la grille pour repérer les 
 
 ### Raphaël Glucksmann
 
-Aucune incohérence retenue dans les documents lus.
+- **Salaire net : gain mensuel de la baisse de la CSG** (deux montants). Le cahier promet de 85 à 150 € net de plus par mois, par la baisse de la CSG, à tous ceux qui gagnent moins de 4 000 € net ; le simulateur du candidat, auquel le cahier renvoie, calcule une baisse de CSG de 107,85 € par mois au plus, inférieure à 85 € au-delà d'environ 3 000 € net. Les 150 € n'y sont approchés qu'au SMIC, hausse du SMIC comprise.
+  - « Dès le 1er septembre 2027, de 85 à 150 € net de plus par mois pour tous ceux qui gagnent moins de 4000 € net » (S636, p. 3)
+  - « Baisse de CSG calculée par le simulateur : 104,26 € par mois à 2 000 € net, 84,95 € à 3 000 € net, 54,71 € à 4 000 € net. » (S342, simulateur de salaire, calcul de la page pour une personne seule sans enfant)
 
 ### David Lisnard
 
@@ -1431,6 +1433,7 @@ Remarques de calcul :
 - Programme partiel (« première partie » écologique) ; fiscalité, salaires, retraites connus par la presse.
 - Non chiffrées (0) : pompes à chaleur et pass mobilité à 1 € par jour (coûts), superprofits, kérosène, billets d'avion (recettes sans montant).
 - Leasing social : 0 retenu (financement par les certificats d'économies d'énergie, hors budget en 2025) ; 1,9 Md€ par an dans l'autre hypothèse (aide maximale de 2026). Sécurité civile : 1 Md€ lu comme ponctuel, -1 Md€ s'il est annuel.
+- « Cahier de Noël » de sa campagne (24 pages, décembre 2026), lu le 25/12/2026 : il promet « de 85 à 150 € net de plus par mois pour tous ceux qui gagnent moins de 4000 € net », par la baisse de la CSG ; son simulateur de salaire, dont le barème n'a pas changé, calcule 54,71 € par mois à 4 000 € net (section « Quand un programme se contredit »). Le coût compté pour la baisse de la CSG ne change pas : il repose sur le barème du simulateur. Les autres mesures du cahier ne sont pas encore reprises dans cette fiche.
 
 #### 7. Transparence : les 7 critères
 
@@ -3902,6 +3905,7 @@ Le rapport a été publié puis révisé les 14, 15 et 16 novembre 2026, mis à 
 
 | Date | Ce qui a changé |
 | --- | --- |
+| 25/12/2026, nuit | **Raphaël Glucksmann, gain de salaire.** Son « Cahier de Noël » promet de 85 à 150 € net de plus par mois sous 4 000 € net ; son simulateur calcule 54,71 € par mois à 4 000 € net. Cas ajouté à la section « Quand un programme se contredit », après deux relevés indépendants. Aucun résultat ne change. |
 | 25/12/2026, soir, suite | **Jean-Luc Mélenchon, aide au développement.** Portée à 0,7 % du revenu national brut dans son livre-programme, elle manquait à sa fiche : comptée 5,7 Md€ par an, au même repère que pour Dominique de Villepin. Son solde vérifié passe de -229,65 à -235,35 Md€ ; aucun mot ne change. |
 | 25/12/2026, soir | **Marine Le Pen et Bruno Retailleau, mesures sans montant.** Site de campagne de Marine Le Pen lu en entier : plus-values immobilières, logements sociaux, paramètres de son projet de retraites, cités parmi ses mesures non chiffrées. Bruno Retailleau : garde d'enfants, friches industrielles et modernisation des fermes citées sans rien ajouter au compte. Aucun résultat ne change. |
 | 25/12/2026, suite | **Édouard Philippe, impôt nul après une naissance.** Coût de 3 Md€ par an, écrit sur son site le 8 octobre 2026 et jamais lu : compté en entier. Son solde vérifié passe de -38,72 à -41,72 Md€, le total de ses annonces de +148,0 à +145,0 Md€ ; aucun mot ne change. |
@@ -4053,6 +4057,12 @@ Les changements de résultat de la grille que les corrections ci-dessous décriv
 *En bref : Le Pen : site de campagne lu en entier, mesures sans montant ajoutées à sa liste des non chiffrées. Retailleau : garde d'enfants, friches et fermes citées. Aucun montant compté ne change.*
 
 **Marine Le Pen et Bruno Retailleau : mesures sans montant relevées sur leurs sites (25 décembre 2026).** Le site de campagne de Marine Le Pen, lu en entier pour la première fois, porte des mesures que sa fiche ne citait pas, toutes sans montant : exonération des plus-values immobilières après 15 ans de détention au lieu de 30, « 100 000 logements sociaux par an », et, dans son projet de retraites, une majoration de pension portée de 10 à 12 % pour les mères de trois enfants, une exemption de cotisations en fin de carrière, l'indexation de toutes les pensions pendant cinq ans. Elles rejoignent la liste de ses mesures non chiffrées. Bruno Retailleau : trois pages de mesures donnent un montant sans changer notre compte, la garde d'enfants (800 millions d'euros, non ajoutés à l'enveloppe « familles » déjà comptée), les friches industrielles (sans coût net) et la modernisation des fermes (crédits redéployés). Aucun montant compté, aucun solde, aucun mot ne change.
+
+<!--c:C-2026-12-25-05-->
+
+*En bref : Glucksmann : son cahier promet 85 à 150 € net de plus par mois sous 4 000 € net ; son simulateur calcule 54,71 € à 4 000 € net. Le cas entre dans « Quand un programme se contredit ». Aucun résultat ne change.*
+
+**Raphaël Glucksmann : le gain de salaire promis et celui que calcule son simulateur (25 décembre 2026).** Le « Cahier de Noël » de sa campagne écrit : « de 85 à 150 € net de plus par mois pour tous ceux qui gagnent moins de 4000 € net », grâce à la baisse de la CSG. Son simulateur de salaire, auquel le cahier renvoie et dont le barème n'a pas changé, calcule une baisse de CSG de 107,85 € par mois au plus, qui passe sous 85 € au-delà d'environ 3 000 € net : 54,71 € à 4 000 € net. Deux relevés indépendants ont conclu à deux énoncés incompatibles ; le cas entre dans la section « Quand un programme se contredit ». Le 14 décembre, nous n'avions pas retenu une phrase voisine, dite à l'oral et dont le seuil pouvait être du brut ; elle est désormais écrite, et en net. Le coût compté pour la baisse de la CSG ne change pas : il repose sur le barème du simulateur. Aucun résultat ne change.
 
 #### 23 décembre 2026
 
@@ -6043,6 +6053,7 @@ Les pages ont été consultées entre le 13 et le 15 novembre 2026, du 23 au 24 
 | S633 | [Mesure « Reconquérir les friches industrielles » (page mise à jour le 11 septembre 2026) : malus et crédit d'impôt, « sans coût net pour l'État »](https://www.avecretailleau.fr/projet/mesure/reconquerir-les-friches-industrielles) | Bruno Retailleau, site de campagne ; lu le 25/12/2026 | 2026-09-11 |
 | S634 | [Mesure « Financer la modernisation des fermes » (page mise à jour le 11 septembre 2026) : dispositifs existants redéployés, jusqu'à 700 millions d'euros à partir de 2028](https://www.avecretailleau.fr/projet/mesure/financer-la-modernisation-des-fermes) | Bruno Retailleau, site de campagne ; lu le 25/12/2026 | 2026-09-11 |
 | S635 | [Livre-programme, partie « Un monde ordonné », chapitre 3 : « Consacrer 0,7 % du revenu national brut à une aide publique au développement »](https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3) | La France insoumise, site de campagne de Jean-Luc Mélenchon ; lu le 25/12/2026 | 2026-11 |
+| S636 | [« Cahier de Noël » (24 pages, décembre 2026) : « de 85 à 150 € net de plus par mois pour tous ceux qui gagnent moins de 4000 € net », baisse de la CSG financée par une contribution sur les héritages](https://cahierdenoel.glucks2027.fr/telecharger/) | Raphaël Glucksmann, site de campagne ; lu le 25/12/2026 | 2026-12 |
 
 ### Documents cités sans identifiant
 
