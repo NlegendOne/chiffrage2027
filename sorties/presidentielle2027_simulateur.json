@@ -3068,10 +3068,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -229.65,
-          "solde_2032_points": -7.6,
-          "solde_avec_fragiles_md": -214.65,
-          "solde_avec_fragiles_points": -7.11,
+          "solde_2032_md": -235.35,
+          "solde_2032_points": -7.79,
+          "solde_avec_fragiles_md": -220.35,
+          "solde_avec_fragiles_points": -7.3,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -3085,7 +3085,7 @@
             "solde_points": 0.54,
             "annonces_chiffrees": 34,
             "mention": null,
-            "ecart_md": 246.0,
+            "ecart_md": 251.7,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -3101,7 +3101,7 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 112.45
+                "montant_md": 118.16
               },
               {
                 "poste": "hausse déjà votée, commune à tous",
@@ -3112,7 +3112,7 @@
             "annonce_globale": null,
             "bilan_candidat": null
           },
-          "solde_strict_md": -229.65,
+          "solde_strict_md": -235.35,
           "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
@@ -3211,7 +3211,8 @@
           "S527",
           "S526",
           "S545",
-          "S546"
+          "S546",
+          "S635"
         ]
       },
       "lignes_verifiees": [
@@ -15341,6 +15342,13 @@
       "auteur": "Bruno Retailleau, site de campagne",
       "date": "2026-09-11",
       "url": "https://www.avecretailleau.fr/projet/mesure/financer-la-modernisation-des-fermes"
+    },
+    {
+      "id": "S635",
+      "titre": "Livre-programme, partie « Un monde ordonné », chapitre 3 : « Consacrer 0,7 % du revenu national brut à une aide publique au développement »",
+      "auteur": "La France insoumise, site de campagne de Jean-Luc Mélenchon",
+      "date": "2026-11",
+      "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3"
     }
   ]
 }

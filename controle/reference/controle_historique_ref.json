@@ -6,6 +6,16 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 25/12/2026, soir, suite | **Jean-Luc Mélenchon, aide au développement.** Porté",
+"nombres": [
+"0,7",
+"5,7",
+"-229,65",
+"-235,35"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 25/12/2026, soir | **Marine Le Pen et Bruno Retailleau, mesures sans montant.*",
 "nombres": []
 },
@@ -693,6 +703,15 @@
 "section": "### Résultats qui ont changé",
 "debut": "| Date | Candidat | Axe | Avant | Après | Correction |",
 "nombres": []
+},
+{
+"section": "### Résultats qui ont changé",
+"debut": "| 25 décembre 2026 | Jean-Luc Mélenchon | « Et le déficit ? » | Creuse le défici",
+"nombres": [
+"229,7",
+"235,4",
+"0,7"
+]
 },
 {
 "section": "### Résultats qui ont changé",
@@ -2783,6 +2802,29 @@
 "-41,72",
 "+148,0",
 "+145,0"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Mélenchon : aide au développement à 0,7 % du revenu national comptée ",
+"nombres": [
+"0,7",
+"5,7",
+"-229,65",
+"-235,35"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Jean-Luc Mélenchon : l'aide au développement à 0,7 % du revenu national n'étai",
+"nombres": [
+"0,7",
+"0,7",
+"5,7",
+"9,52",
+"7",
+"-229,65",
+"-235,35"
 ]
 },
 {

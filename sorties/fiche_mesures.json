@@ -3683,6 +3683,25 @@
     "phare": false,
     "hors_annonce": false,
     "hors_mesure": false
+   },
+   {
+    "id": "M-apd",
+    "rang": 59,
+    "theme": null,
+    "libelle": "Aide publique au développement portée à 0,7 % du revenu national brut",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -5.7,
+    "compte": "-5,7",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le candidat ne chiffre pas la mesure, écrite dans son livre-programme (« Consacrer 0,7 % du revenu national brut à une aide publique au développement ») et dans son plan « Féminisme ». Même repère que chez Dominique de Villepin : l'aide est de 0,42 % du revenu national brut et 12,9 Md€ en 2025 (OCDE) ; la porter à 0,7 % ajoute 8,6 Md€, dont deux tiers en crédits budgétaires, soit 5,7 Md€. Nous comptons 5,7 Md€. Autre hypothèse : 9,52 Md€, soit tout l'écart depuis 0,39 % hors coûts de l'asile (0,31 point de RNB x 30,71 Md€). Son document budgétaire compte par ailleurs 7 Md€ pour annuler les coupes subies depuis 2026 dans plusieurs services, dont l'aide au développement : cette enveloppe ramène au niveau d'avant les coupes, d'où part notre repère, et ne couvre pas la marche vers 0,7 %. Historique : mesure absente de la fiche jusqu'au 25/12/2026."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
    }
   ],
   "glucksmann": [
