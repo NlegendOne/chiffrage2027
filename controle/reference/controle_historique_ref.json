@@ -6,6 +6,22 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 25/12/2026, soir | **Marine Le Pen et Bruno Retailleau, mesures sans montant.*",
+"nombres": []
+},
+{
+"section": "## Annexe F. Historique des versions",
+"debut": "| 25/12/2026, suite | **Édouard Philippe, impôt nul après une naissance.** Coût ",
+"nombres": [
+"3",
+"-38,72",
+"-41,72",
+"+148,0",
+"+145,0"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 25/12/2026 | **Signalements d'un lecteur et sources primaires retrouvées.** Co",
 "nombres": [
 "45"
@@ -863,6 +879,18 @@
 "section": "### Résultats qui ont changé",
 "debut": "| 24 novembre 2026 | Marine Le Pen | « Chiffres fiables ? » | trop peu de chiffr",
 "nombres": []
+},
+{
+"section": "### Annonces et programmes des candidats",
+"debut": "*En bref : Le Pen : site de campagne lu en entier, mesures sans montant ajoutées",
+"nombres": []
+},
+{
+"section": "### Annonces et programmes des candidats",
+"debut": "**Marine Le Pen et Bruno Retailleau : mesures sans montant relevées sur leurs si",
+"nombres": [
+"12"
+]
 },
 {
 "section": "### Annonces et programmes des candidats",
@@ -2733,6 +2761,28 @@
 "nombres": [
 "2,5",
 "2,5"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Philippe : l'impôt sur le revenu nul après une naissance coûte 3 Md€ ",
+"nombres": [
+"3",
+"-38,72",
+"-41,72"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Édouard Philippe : le coût de l'impôt nul après une naissance était publié (25",
+"nombres": [
+"3",
+"3000",
+"3000",
+"-38,72",
+"-41,72",
+"+148,0",
+"+145,0"
 ]
 },
 {

@@ -1036,7 +1036,8 @@
           "Incohérences internes au dossier : solde net 2031 de 140,3 par la somme des lignes, 141,7 et 136,2 selon les diapositives ; sous-totaux de la « contribution positive » supérieurs de 1,1 à 2,3 à la somme de leurs composantes.",
           "Lignes retirées par rapport à la version du 16/11/2026 : enveloppes connues par la presse (20 Md€ d'impôts de production, 30 Md€ de baisses, 15 Md€ de droits nouveaux), part non rattachée des 140 Md€, 200 000 postes (compris dans les lignes d'effectifs du dossier, en variante seulement), « priorité nationale » (29) et Union européenne (9), remplacées par les lignes détaillées du dossier.",
           "Le 24/11/2026, la candidate a remplacé la suppression des intercommunalités et des métropoles (1,25 Md€ au dossier du 6 octobre) par la liberté des maires d'y adhérer ou d'en sortir ; la ligne ne compte plus.",
-          "Peines plancher : absentes du dossier chiffré du 6 octobre 2026 ; non comptées faute de source primaire."
+          "Peines plancher : absentes du dossier chiffré du 6 octobre 2026 ; non comptées faute de source primaire.",
+          "Site de campagne de la candidate (marinelepen.com), lu en entier le 25/12/2026 : 21 articles, 11 pages fixes et 17 documents de campagne ; ses vidéos ne sont pas visionnées. Mesures sans montant, non chiffrées (0) : exonération des plus-values immobilières après 15 ans de détention au lieu de 30 (discours de Hénin-Beaumont, 13/09/2026) ; « 100 000 logements sociaux par an », une partie des missions du 1 % logement étant reprise par la Caisse des dépôts (article du 19/11/2026) ; dans le projet de retraites (article du 24/11/2026) : majoration de pension portée de 10 à 12 % pour les mères de trois enfants, exemption de cotisations de retraite et de chômage pour qui a tous ses droits et continue à travailler, indexation de toutes les pensions garantie pendant cinq ans, trimestre validé par un mi-temps de trois mois, cumul emploi-retraite assoupli ; la candidate ne dit pas si le coût brut de 18,6 Md€ annoncé pour ce projet les comprend. Aussi sans montant : règle d'or adoptée par référendum, allocation sociale unique, une infirmière scolaire dans chaque établissement."
         ],
         "documents_lus": [
           "S89",
@@ -1051,7 +1052,9 @@
           "S424",
           "S544",
           "S628",
-          "S629"
+          "S629",
+          "S630",
+          "S631"
         ]
       },
       "lignes_verifiees": [
@@ -5697,7 +5700,8 @@
           "Condition de cinq ans de séjour (3,6 Md€ annoncés, conditionnés au référendum) : confrontée au même repère que chez Lisnard (2,7 après vérification), toujours fragile donc exclue du solde.",
           "Peines planchers pour les violences envers les dépositaires de l'autorité publique : peines minimales ciblées, et non générales, non chiffrées (choix de l'auteur du 27/11/2026).",
           "Site relu le 06/12/2026 (19 thèmes, 144 mesures). Thème « L'enseignement supérieur », publié les 1er et 2 décembre 2026 : droits d'inscription portés à environ 1 000 € en licence et 2 500 € en master pour les résidents, avec des exonérations sans paramètre, recette affectée aux universités et absente du livret des comptes publics, non créditée (méthode, § 2, règle 3) ; bourses relevées « aux trois niveaux » sans montant pour deux d'entre eux, annoncées sans dépense nouvelle, non chiffrées ; INSPE supprimés, mais les deux années de master rémunérées existent déjà depuis la réforme de 2026 (effet nul) ; année de réflexion, universités des métiers et Agence nationale de la recherche renforcée, sans paramètre, non chiffrées ; étudiants étrangers, déjà comptés dans la ligne d'immigration. Mesures d'immigration mises à jour le 30 novembre et d'IA le 23 novembre : ajouts sans montant, montants comptés inchangés.",
-          "Nouveaux réacteurs nucléaires (EPR2) : six EPR2, et huit de plus si l'avancement des six premiers est satisfaisant (site du candidat, mesure mise à jour le 22 septembre 2026). Hors du solde, pour tous les programmes : le financement prévu est un prêt de l'État à EDF, qui pèse sur la dette et non sur le déficit que mesure la grille ; le coût pour l'État de la bonification de ce prêt, qui toucherait le déficit, n'est chiffré par aucune source lue (non trouvé) ; le contrat de prix garanti ne joue qu'après la mise en service, visée en 2038 pour le premier réacteur (EDF, 18 décembre 2025). La Commission européenne examine ces aides depuis le 31 mars 2026. Non vérifié : le traitement, en comptabilité nationale, d'un prêt public dont le remboursement serait jugé incertain."
+          "Nouveaux réacteurs nucléaires (EPR2) : six EPR2, et huit de plus si l'avancement des six premiers est satisfaisant (site du candidat, mesure mise à jour le 22 septembre 2026). Hors du solde, pour tous les programmes : le financement prévu est un prêt de l'État à EDF, qui pèse sur la dette et non sur le déficit que mesure la grille ; le coût pour l'État de la bonification de ce prêt, qui toucherait le déficit, n'est chiffré par aucune source lue (non trouvé) ; le contrat de prix garanti ne joue qu'après la mise en service, visée en 2038 pour le premier réacteur (EDF, 18 décembre 2025). La Commission européenne examine ces aides depuis le 31 mars 2026. Non vérifié : le traitement, en comptabilité nationale, d'un prêt public dont le remboursement serait jugé incertain.",
+          "Pages de mesures relues le 25/12/2026, citées sans rien ajouter au compte. Garde d'enfants (page du 24/09/2026) : plafond d'exonération de l'aide de l'employeur porté de 2 421 à 7 000 € par an et par salarié et crédit d'impôt famille déplafonné, coût « estimé à 800 millions d'euros » ; comme le congé de naissance, il n'est pas ajouté aux 3 Md€ que le livret compte déjà pour « Familles et transmission d'entreprises », sans détail (non trouvé) ; le « bénéfice économique » de 200 millions qu'il en déduit est un retour mécanique, non compté. Friches industrielles (11/09/2026) : malus de 50 à 100 millions d'euros par an affecté à la dépollution et crédit d'impôt d'environ 80 millions, dits « sans coût net pour l'État » : recette affectée, effet nul. Modernisation des fermes (11/09/2026) : « jusqu'à 700 millions d'euros à partir de 2028 » par redéploiement de dispositifs existants, effet nul."
         ],
         "documents_lus": [
           "S221",
@@ -5715,7 +5719,10 @@
           "S419",
           "S420",
           "S575",
-          "S576"
+          "S576",
+          "S632",
+          "S633",
+          "S634"
         ]
       },
       "lignes_verifiees": [
@@ -15299,6 +15306,41 @@
       "auteur": "Marine Le Pen, site de campagne",
       "date": "2026-11-27",
       "url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer"
+    },
+    {
+      "id": "S630",
+      "titre": "« Discours de Marine Le Pen à Hénin-Beaumont » (13 septembre 2026) : logement, exonération des plus-values immobilières après 15 ans de détention",
+      "auteur": "Marine Le Pen, site de campagne",
+      "date": "2026-09-13",
+      "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-henin-beaumont"
+    },
+    {
+      "id": "S631",
+      "titre": "« Libérer la construction » : plan pour le logement présenté au Grand Oral de la Construction (article du 19 novembre 2026), « 100 000 logements sociaux par an »",
+      "auteur": "Marine Le Pen, site de campagne",
+      "date": "2026-11-19",
+      "url": "https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement"
+    },
+    {
+      "id": "S632",
+      "titre": "Mesure « Faire de l'entreprise un acteur de la garde d'enfants » (page mise à jour le 24 septembre 2026) : coût des deux mesures fiscales estimé à 800 millions d'euros",
+      "auteur": "Bruno Retailleau, site de campagne",
+      "date": "2026-09-24",
+      "url": "https://www.avecretailleau.fr/projet/mesure/faire-de-l-entreprise-un-acteur-de-la-garde-d-enfants"
+    },
+    {
+      "id": "S633",
+      "titre": "Mesure « Reconquérir les friches industrielles » (page mise à jour le 11 septembre 2026) : malus et crédit d'impôt, « sans coût net pour l'État »",
+      "auteur": "Bruno Retailleau, site de campagne",
+      "date": "2026-09-11",
+      "url": "https://www.avecretailleau.fr/projet/mesure/reconquerir-les-friches-industrielles"
+    },
+    {
+      "id": "S634",
+      "titre": "Mesure « Financer la modernisation des fermes » (page mise à jour le 11 septembre 2026) : dispositifs existants redéployés, jusqu'à 700 millions d'euros à partir de 2028",
+      "auteur": "Bruno Retailleau, site de campagne",
+      "date": "2026-09-11",
+      "url": "https://www.avecretailleau.fr/projet/mesure/financer-la-modernisation-des-fermes"
     }
   ]
 }
