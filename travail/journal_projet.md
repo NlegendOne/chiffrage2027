@@ -568,3 +568,9 @@ Détail daté des opérations de la mise à jour de novembre. Les décisions cor
 - Erreur de la production relevée : le 18/11/2026, la mesure de Marine Le Pen avait été écartée faute de repère, alors que l'Institut Montaigne l'avait chiffrée deux fois.
 - Critère des 2 % : rempli par Nicolas Dupont-Aignan et Teddy Riner (A-46). Barèmes, § 10 : à jour (A-47).
 - Consignes : aucune ajoutée, aucune retirée.
+
+### 26/12/2026, 17 h 59 (horloge du système) : lot « débats, critère, barèmes », prêt
+
+- Décisions de Nicolas de 17 h 40 saisies (A-2026-12-26-42 et 43). Branche `debats-criteres-2026-12-27`, chaîne complète verte et rejouée sans fichier modifié, datée du 27/12/2026, non fusionnée.
+- Pour la prochaine fenêtre de méthode : écrire au § 2 que le chiffrage d'un tiers se prend dans son édition la plus récente (principe A-2026-12-05-40, au registre seulement).
+- Consignes : aucune ajoutée, aucune retirée.
