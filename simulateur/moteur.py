@@ -399,7 +399,7 @@ def mesures_scenarios(f, e, p=P):
         rf = [(lambda m: (lambda g: variante(g, af_override=m, qf_enfants=False)))(m) for m in ms]
     M["retailleau"] = {"revenu_familial": rf, "cotisations": [pct(500.0 / 12 / 2238.0)],
                        "ria": [lambda g: variante(g, ria=True), lambda g: variante(g, ria=True, ria_socle=True)]}
-    M["philippe"] = {"ir_jeunes_parents": [("ir_red", 2500.0), ("ir_red", 3000.0)] if f["moins3"] else [("direct", 0.0)]}
+    M["philippe"] = {"ir_jeunes_parents": [("ir_red", 3000.0)] if f["moins3"] else [("direct", 0.0)]}
     M["lisnard"] = {"salaire": [pct(0.10), pct(0.16)], "accise_elec": [("direct", LISNARD_ACCISE_ELEC), ("direct", 300.0)]}
     M["villepin"] = {"salaire": [pct(100.0 / 1501.94), pct(200.0 / 2797.0)]}  # programme du 20/11/2026, prop. 106 ; 2 797 € : Insee Première n° 2132
     # R36 (05/12/2026) : brochure du 02/12/2026, CSG supprimée jusqu'à 3 000 € bruts par mois ; l'autre lecture (seulement sous 3 000 € bruts) est retirée le 22/12/2026, le site du candidat l'écartant (A-2026-12-22-25)

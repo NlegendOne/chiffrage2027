@@ -4280,10 +4280,10 @@
           "cas_type": "C2",
           "min": 0,
           "max": 958,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Réduction d'impôt « d'environ 3 000 € » par an pendant les trois premières années de l'enfant, exonération totale si l'impôt est inférieur (S190, S191) : l'impôt du couple (958 €) étant sous le plafond, +958 € seulement si un enfant a moins de 3 ans. Allocation de 350 € dès le premier enfant non chiffrable (barème dégressif non publié).",
-          "source": "S190",
-          "niveau_confiance": "hypothèse de lecture",
-          "niveau_confiance_detail": "Plafond « d'environ 3 000 € » (« 2 500 à 3 000 euros » selon le candidat) ; gain seulement si un enfant a moins de trois ans."
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Réduction d'impôt de 3 000 € par an pendant les trois premières années de l'enfant, exonération totale si l'impôt est inférieur (S626) : l'impôt du couple (958 €) étant sous le plafond, +958 € seulement si un enfant a moins de 3 ans. Allocation de 350 € dès le premier enfant non chiffrable (barème dégressif non publié).",
+          "source": "S626",
+          "niveau_confiance": "paramètres publiés",
+          "niveau_confiance_detail": "Paramètre publié par le candidat appliqué aux barèmes 2026 ; gain seulement si un enfant a moins de trois ans. Annoncé d'abord à l'oral, « 2 500 à 3 000 euros » (S191)."
         },
         {
           "cas_type": "C3",
@@ -5944,7 +5944,7 @@
           "chiffre_candidat_md": 0.0,
           "categorie": "sous-estimé",
           "verdict": "sous-estimé",
-          "repere": "Le candidat (mesures 75 et 76 du site, 12/09/2026) : « réforme à budget constant » ; dispositifs supprimés (allocations familiales, majoration pour âge, complément familial, quotient familial) 41 Md€, coût 40,3 Md€, bonification du troisième enfant « environ 1,5 milliard », gestion 0,6 à 0,8 Md€. Vérification des deux côtés (méthode, § 2) : allocations familiales 13,8 et complément familial 2,6 Md€ en 2025 (DREES) ; quotient familial 16,544 Md€ en 2021 (Cour des comptes, méthode de l'Insee) ou 11,73 Md€ sur les revenus de 2020 (DGFiP, demi-parts des enfants) : de 28,13 à 32,944 Md€ supprimés, et non 41 ; coût 40,3 Md€ (39,94 sur les 13 868 000 mineurs de l'Insee, écart sous 3 %) ; bonification 3,642 Md€ (1 264 600 familles de trois enfants mineurs ou plus, Insee, x 240 € x 12) ; gestion 0,6 Md€, bas de sa fourchette, sans repère. Net vérifié : -10,398 Md€ (-15,212 dans l'autre hypothèse), contre 0 annoncé. En avril, le livret attribuait les mêmes 41 Md€ à douze dispositifs ; les repères datent de 2020 à 2025 et ne sont pas projetés à 2032.",
+          "repere": "Le candidat (mesures « Verser 240 euros par mois par enfant mineur » et « Doubler le revenu familial pour le troisième enfant » de son site, 12/09/2026) : « réforme à budget constant » ; dispositifs supprimés (allocations familiales, majoration pour âge, complément familial, quotient familial) 41 Md€, coût 40,3 Md€, bonification du troisième enfant « environ 1,5 milliard », gestion 0,6 à 0,8 Md€. Vérification des deux côtés (méthode, § 2) : allocations familiales 13,8 et complément familial 2,6 Md€ en 2025 (DREES) ; quotient familial 16,544 Md€ en 2021 (Cour des comptes, méthode de l'Insee) ou 11,73 Md€ sur les revenus de 2020 (DGFiP, demi-parts des enfants) : de 28,13 à 32,944 Md€ supprimés, et non 41 ; coût 40,3 Md€ (39,94 sur les 13 868 000 mineurs de l'Insee, écart sous 3 %) ; bonification 3,642 Md€ (1 264 600 familles de trois enfants mineurs ou plus, Insee, x 240 € x 12) ; gestion 0,6 Md€, bas de sa fourchette, sans repère. Net vérifié : -10,398 Md€ (-15,212 dans l'autre hypothèse), contre 0 annoncé. En avril, le livret attribuait les mêmes 41 Md€ à douze dispositifs ; les repères datent de 2020 à 2025 et ne sont pas projetés à 2032.",
           "origine_comparaison": "données officielles (DREES, Cour des comptes, Insee) ; calcul de l'auteur",
           "annee_comparaison": "2020 à 2025",
           "traitement_solde_2032": "Réforme déclarée à budget constant, vérifiée des deux côtés (méthode, § 2). Dispositifs supprimés (allocations familiales, majoration pour âge, complément familial, quotient familial ; mesures du 12/09/2026) : nous retenons 32,944 Md€ (allocations familiales 13,8 Md€ et complément familial 2,6 Md€ en 2025, DREES ; quotient familial 16,544 Md€ en 2021, Cour des comptes) ; autre hypothèse, 28,13 Md€ (quotient familial 11,73 Md€, revenus de 2020, DGFiP). Coût : 40,3 Md€, chiffre du candidat (39,94 Md€ sur les mineurs de l'Insee, écart sous 3 %). Bonification du troisième enfant : 3,642 Md€ (1 264 600 familles, Insee ; le candidat dit 1,5 Md€). Économie de gestion : 0,6 Md€, bas de sa fourchette, sans repère. Net vérifié : un coût de 10,398 Md€ (15,212 Md€ dans l'autre hypothèse), contre 0 annoncé. Choix de l'auteur du 06/12/2026. Historique : jusqu'au 06/12/2026, le net de ses chiffres, un coût de 1,6 Md€, était compté sans vérification ; jusqu'au 22/12/2026, 10,498 Md€, sur les prestations de 2024.",
@@ -6124,7 +6124,7 @@
           "chiffre_candidat_md": null,
           "categorie": "non vérifiable",
           "verdict": "non vérifiable",
-          "repere": "aucun chiffrage public de ce dispositif ; la page de la mesure 14.01 dit « près de 9 milliards »",
+          "repere": "aucun chiffrage public de ce dispositif ; la page de cette mesure sur son site dit « près de 9 milliards »",
           "origine_comparaison": null,
           "annee_comparaison": null,
           "traitement_solde_2032": "Le candidat donne deux chiffres (12 Md€ dans le livret, « près de 9 » sur la page de la mesure) : nous comptons le moins favorable, 9 Md€. Autre hypothèse : 12 Md€. Cette ligne est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne.",
@@ -8807,7 +8807,8 @@
           "Abolition des impôts de production : comptée (aucun texte ne la dit neutre ou couverte). Bascule des cotisations vers la CSG : comptée zéro, le candidat ne disant pas si elle est neutre pour les finances publiques ; 10 Md€ de coût dans l'autre hypothèse.",
           "mesures aux paramètres précis sans repère trouvé au 23/11/2026, non comptées : Défense à 3,5 % du PIB (prop. 50) : visée par la loi de programmation 2031-2036, niveau de 2032 non dit ; un objectif de 3,5 % du PIB à l'horizon 2035 a été voté à l'article 1er de l'actualisation de la loi de programmation (loi n° 2026-791 du 16/08/2026, art. 1er : au moins 2,5 % du PIB en 2030 et objectif de 3,5 % à l'horizon 2035 ; texte lu le 29/11/2026) : rien ne s'ajoute à la hausse déjà votée, comptée à tous les candidats ; 100 000 places d'EHPAD et de logements intermédiaires sur dix ans (prop. 151) : partage entre les deux types de places non dit ; coût public par place non publié (CNSA, situation budgétaire des EHPAD en 2023, novembre 2025 : 10,75 Md€ de la branche autonomie et 4,05 Md€ des départements pour les EHPAD publics et privés non lucratifs, sans nombre de places) ; non chiffré ; 500 000 logements par an dont 100 000 sociaux, « en réorientant les aides à la pierre » (prop. 107) : financement dit par redéploiement, aucun montant ; Bourses de 400 € par mois pour les 18-25 ans, remboursables à taux zéro (prop. 147) : c'est une avance, le nombre de bénéficiaires et le taux de remboursement ne sont pas dits ; non chiffré ; 15 000 places pour primo-délinquants (prop. 72) : nature des places non dite ; Part du budget de l'État consacrée aux associations portée à 2,5 % (prop. 167) ; 150 000 emplois associatifs au SMIC et chèque de 30 € (prop. 168 et 170), dits financés par le redéploiement des niches ; Revenu garanti de 1 000 € par mois pour les artistes (prop. 246) ; 5 000 artistes résidents (prop. 199) ; Dépense par élève +20 % à dix ans (prop. 188) ; 2 500 contrats CIFRE (prop. 211) ; service militaire volontaire à 5 000 places (prop. 52) ; Contrats pour différence couvrant 95 % de la facture d'électricité (prop. 116 et 236) ; carte mobilité de 100 € (prop. 112) ; Prix du carburant maintenu entre 1,75 et 2,50 € par litre par modulation de l'accise (prop. 4) ; 1 000 fonctionnaires pour 75 brigades spécialisées (prop. 66) : lus comme un redéploiement, les effectifs étant « strictement stabilisés » (prop. 63) ; 0,05 s'ils s'ajoutent",
           "Nouveaux réacteurs nucléaires (EPR2) : poursuivre le programme des six EPR2 (« Réussir à nouveau », chapitre 1). Hors du solde, pour tous les programmes : le financement prévu est un prêt de l'État à EDF, qui pèse sur la dette et non sur le déficit que mesure la grille ; le coût pour l'État de la bonification de ce prêt, qui toucherait le déficit, n'est chiffré par aucune source lue (non trouvé) ; le contrat de prix garanti ne joue qu'après la mise en service, visée en 2038 pour le premier réacteur (EDF, 18 décembre 2025). La Commission européenne examine ces aides depuis le 31 mars 2026. Non vérifié : le traitement, en comptabilité nationale, d'un prêt public dont le remboursement serait jugé incertain.",
-          "Rémunérations publiques indexées sur l'inflation : comptées à coût nul, tous les montants étant en euros constants de 2026 (convention appliquée à tous, méthode, limite 12). Face à un point d'indice gelé jusqu'en 2032, la mesure coûterait 24,8 Md€ : cette autre hypothèse est publiée en variante, hors du solde."
+          "Rémunérations publiques indexées sur l'inflation : comptées à coût nul, tous les montants étant en euros constants de 2026 (convention appliquée à tous, méthode, limite 12). Face à un point d'indice gelé jusqu'en 2032, la mesure coûterait 24,8 Md€ : cette autre hypothèse est publiée en variante, hors du solde.",
+          "Chronique « Canicule » du 23/06/2026 (S651), hors du programme : taxe carbone rendue aux ménages par un « dividende carbone », sans taux ni assiette, non comptée ; 9 milliards d'euros de soutien aux énergies fossiles qu'il économiserait et réinvestirait, par exemple dans la rénovation des écoles (« il faudrait 1,4 milliard annuel jusqu'en 2050 ») : économie réaffectée, neutre, rien n'est compté."
         ],
         "documents_lus": [
           "S329",
@@ -8815,7 +8816,8 @@
           "S232",
           "S373",
           "S402",
-          "S544"
+          "S544",
+          "S651"
         ]
       },
       "lignes_verifiees": [
@@ -13562,14 +13564,14 @@
     },
     {
       "id": "S369",
-      "titre": "Thème : L'enseignement supérieur (11 mesures, n° 134 à 144, publiées les 1er et 2 décembre 2026)",
+      "titre": "Thème : L'enseignement supérieur (11 mesures, publiées les 1er et 2 décembre 2026)",
       "auteur": "Bruno Retailleau, site de campagne",
       "date": "2026-12-02",
       "url": "https://www.avecretailleau.fr/projet/theme/comptes-publics-2"
     },
     {
       "id": "S370",
-      "titre": "Mesure n° 141 : Augmenter les frais d'inscription (environ 1 000 € en licence, 2 500 € en master)",
+      "titre": "Mesure : augmenter les frais d'inscription (environ 1 000 € en licence, 2 500 € en master)",
       "auteur": "Bruno Retailleau, site de campagne",
       "date": "2026-12-01",
       "url": "https://www.avecretailleau.fr/projet/mesure/donner-a-l-universite-les-moyens-de-son-ambition"
@@ -13828,14 +13830,14 @@
     },
     {
       "id": "S407",
-      "titre": "Mesure 75 : verser 240 euros par mois par enfant mineur (dispositifs supprimés, coût, gestion ; mise à jour du 12/09/2026)",
+      "titre": "Mesure : verser 240 euros par mois par enfant mineur (dispositifs supprimés, coût, gestion ; mise à jour du 12/09/2026)",
       "auteur": "Bruno Retailleau, site de campagne",
       "date": "2026-09-12",
       "url": "https://www.avecretailleau.fr/projet/mesure/verser-240-euros-par-mois-par-enfant-mineur"
     },
     {
       "id": "S408",
-      "titre": "Mesure 76 : doubler le revenu familial pour le troisième enfant (mise à jour du 12/09/2026)",
+      "titre": "Mesure : doubler le revenu familial pour le troisième enfant (mise à jour du 12/09/2026)",
       "auteur": "Bruno Retailleau, site de campagne",
       "date": "2026-09-12",
       "url": "https://www.avecretailleau.fr/projet/mesure/doubler-le-revenu-familial-pour-le-troisieme-enfant"
@@ -14052,7 +14054,7 @@
     },
     {
       "id": "S439",
-      "titre": "Mesure n° 79 : prolonger le congé jusqu'aux six mois de l'enfant (indemnisation à 70 % sous plafond ; « environ 700 millions d'euros »)",
+      "titre": "Mesure : prolonger le congé jusqu'aux six mois de l'enfant (indemnisation à 70 % sous plafond ; « environ 700 millions d'euros »)",
       "auteur": "Bruno Retailleau, site de campagne",
       "date": "2026-09-12",
       "url": "https://www.avecretailleau.fr/projet/mesure/prolonger-le-conge-jusqu-aux-six-mois-de-l-enfant"
@@ -14143,7 +14145,7 @@
     },
     {
       "id": "S452",
-      "titre": "Bruno Retailleau, mesure n° 84 : construire les EPR2 (mise à jour du 22/09/2026)",
+      "titre": "Bruno Retailleau, mesure : construire les EPR2 (mise à jour du 22/09/2026)",
       "auteur": "Bruno Retailleau, site de campagne",
       "date": "2026-09-22",
       "url": "https://www.avecretailleau.fr/projet/mesure/construire-les-epr2-dans-les-couts-et-delais-prevus"
@@ -14885,7 +14887,7 @@
     },
     {
       "id": "S558",
-      "titre": "Mesure 15 « Mieux payer les professeurs, sur la fiche de paie » (page mise à jour le 24 septembre 2026 ; l'adresse porte le nom d'une autre mesure)",
+      "titre": "Mesure « Mieux payer les professeurs, sur la fiche de paie » (page mise à jour le 24 septembre 2026 ; l'adresse porte le nom d'une autre mesure)",
       "auteur": "Bruno Retailleau, site de campagne",
       "date": "2026-09-24",
       "url": "https://www.avecretailleau.fr/projet/mesure/concentrer-le-primaire-et-le-college-sur-les-savoirs"
@@ -15449,6 +15451,13 @@
       "auteur": "Caisse nationale des allocations familiales, document hébergé par le Gisti",
       "date": "2016-01",
       "url": "https://www.gisti.org/IMG/pdf/suivi-legislatif-prime-activite-date-juillet-2015.pdf"
+    },
+    {
+      "id": "S651",
+      "titre": "Canicule : et nos villes continuent de brûler (chronique du 23 juin 2026) : taxe carbone et « dividende carbone », prix des carburants entre 1,75 et 2,50 €, 9 milliards d'euros de soutien aux énergies fossiles à réinvestir",
+      "auteur": "Dominique de Villepin, site de campagne",
+      "date": "2026-06-23",
+      "url": "https://lafrancehumaniste.fr/articles/canicule-et-nos-villes.html"
     }
   ]
 }

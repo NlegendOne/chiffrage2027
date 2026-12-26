@@ -912,9 +912,8 @@ def simulate(inp):
     retailleau_ria = [eff(_copy(persons), ria=m) for m in RIA_LECTURES]
 
     # philippe
-    # v4: gain = min(household tax, C), C in {2500, 3000}, only if moins3
-    philippe = ([eff(_copy(persons), ir_reduc=C) for C in (2500.0, 3000.0)]
-                if moins3 else [0.0])
+    # 26/12/2026: gain = min(household tax, 3000), one reading, only if moins3
+    philippe = [eff(_copy(persons), ir_reduc=3000.0) if moins3 else 0.0]
 
     # lisnard (v6.1): pct(0.10), pct(0.16)
     lisnard = [eff(t_pct(persons, k)) for k in (0.10, 0.16)]

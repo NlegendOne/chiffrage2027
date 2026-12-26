@@ -284,7 +284,7 @@ function mesures_scenarios(f, e, p) {
     rf = ms.map(m => g => variante(g, {af_override: m, qf_enfants: false}));
   }
   M["retailleau"] = {revenu_familial: rf, cotisations: [pct(500.0 / 12 / 2238.0)], ria: [g => variante(g, {ria: true}), g => variante(g, {ria: true, ria_socle: true})]};
-  M["philippe"] = {ir_jeunes_parents: f.moins3 ? [["ir_red", 2500.0], ["ir_red", 3000.0]] : [["direct", 0.0]]};
+  M["philippe"] = {ir_jeunes_parents: f.moins3 ? [["ir_red", 3000.0]] : [["direct", 0.0]]};
   M["lisnard"] = {salaire: [pct(0.10), pct(0.16)], accise_elec: [["direct", LISNARD_ACCISE_ELEC], ["direct", 300.0]]};
   M["villepin"] = {salaire: [pct(100.0 / 1501.94), pct(200.0 / 2797.0)]};
   // R36 (05/12/2026) : brochure du 02/12/2026, CSG supprimée jusqu'à 3 000 € bruts par mois (autre lecture retirée le 22/12/2026)

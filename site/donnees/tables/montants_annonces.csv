@@ -25,8 +25,8 @@ a.retailleau.f8-1,retailleau.f8-1,4.5,4.5,4.5,,4.5,non,,S203,"livret « Travail 
 a.retailleau.f8-3,retailleau.f8-3,0.6,0.6,0.6,,0.6,non,,S203,"livret « Travail gagnant » (S203), p. 35 : milieu de la fourchette 0,5 à 0,7 Md€",,,
 a.retailleau.f6-5,retailleau.f6-5,4.3,4.3,4.3,,4.3,non,,S217,"livret du 12/10/2026 (S217), fiche 6, p. 8",,,
 a.retailleau.f8-4,retailleau.f8-4,4.0,4.0,4.0,,4.0,non,,S217,"livret du 12/10/2026 (S217), fiche 8, p. 10",,,retour d'impôt sur les sociétés compté par le candidat
-a.retailleau.f14-c3s,retailleau.f14-c3s,5.3,5.3,5.3,,-5.3,non,,S221,"mesure n° 34 du site (impôts de production), 11/09/2026 ; total de 15 Md€ dans le livret (S217), p. 16",,,
-a.retailleau.f14-cvae,retailleau.f14-cvae,4.3,4.3,4.3,,-4.3,non,,S221,"mesure n° 34 du site (impôts de production), 11/09/2026 ; total de 15 Md€ dans le livret (S217), p. 16",,,
+a.retailleau.f14-c3s,retailleau.f14-c3s,5.3,5.3,5.3,,-5.3,non,,S221,"mesure « impôts de production » du site, 11/09/2026 ; total de 15 Md€ dans le livret (S217), p. 16",,,
+a.retailleau.f14-cvae,retailleau.f14-cvae,4.3,4.3,4.3,,-4.3,non,,S221,"mesure « impôts de production » du site, 11/09/2026 ; total de 15 Md€ dans le livret (S217), p. 16",,,
 a.retailleau.f3-2,retailleau.f3-2,5.0,5.0,5.0,,5.0,non,,S217,"livret du 12/10/2026 (S217), fiche 3, p. 5",,,
 a.retailleau.f3-3b,retailleau.f3-3b,3.5,3.5,3.5,,3.5,non,,S217,"livret du 12/10/2026 (S217), fiche 3, p. 5",,,
 a.retailleau.f3-4,retailleau.f3-4,11.5,11.5,11.5,,11.5,non,,S217,"livret du 12/10/2026 (S217), fiche 3, p. 5",,,
@@ -56,10 +56,10 @@ a.retailleau.f6-3,retailleau.f6-3,7.2,7.2,7.2,,7.2,non,,S217,"livret du 12/10/20
 a.retailleau.f6-4,retailleau.f6-4,6.0,6.0,6.0,,6.0,non,,S217,"livret du 12/10/2026 (S217), fiche 6, p. 8",,,"cotisation de 1 %, comptée par le candidat dans ses économies"
 a.retailleau.f9-sejour,retailleau.f9-sejour,3.6,3.6,3.6,,3.6,non,,S217,"livret du 12/10/2026 (S217), fiche 9, p. 11",,,
 a.retailleau.f9-asile,retailleau.f9-asile,0.9,0.9,0.9,,0.9,non,,S217,"livret du 12/10/2026 (S217), fiche 9, p. 11",,,
-a.retailleau.r-rendus,retailleau.r-rendus,41.4,41.4,41.4,,-41.4,non,,S217,"livret du 12/10/2026 (S217), fiche 14, p. 16 : 51 moins la C3S (5,3) et la CVAE (4,3), détaillées par la mesure n° 34 du site (S221)",,,
+a.retailleau.r-rendus,retailleau.r-rendus,41.4,41.4,41.4,,-41.4,non,,S217,"livret du 12/10/2026 (S217), fiche 14, p. 16 : 51 moins la C3S (5,3) et la CVAE (4,3), détaillées par la mesure « impôts de production » du site (S221)",,,
 a.retailleau.r-seuil0,retailleau.r-seuil0,10,10,10,,0.0,non,,S217,"livret du 12/10/2026 (S217), fiche 14, p. 16",,,« se finance elle-même » selon le candidat
 a.retailleau.r-cee,retailleau.r-cee,4,4,4,,0.0,non,,S217,"livret du 12/10/2026 (S217), fiche 14, p. 16",,,« se finance elle-même » selon le candidat
-a.retailleau.r-rf,retailleau.r-rf,0.0,0.0,0.0,,-0.0,non,,S407,"mesure n° 75 du site (S407), et n° 76 (S408) pour le troisième enfant : réforme dite à budget constant",,,
+a.retailleau.r-rf,retailleau.r-rf,0.0,0.0,0.0,,-0.0,non,,S407,"mesure « Verser 240 euros par mois par enfant mineur » (S407), et mesure « Doubler le revenu familial » (S408) pour le troisième enfant : réforme dite à budget constant",,,
 a.retailleau.r-hors,retailleau.r-hors,4.76,4.76,4.76,,-4.76,non,,S419,"livret Immigration (S419), annexe 2, p. 55, pour les éloignements (de 1,6 à environ 4 Md€) ; intelligence artificielle : mesures du site (S221) ; Fonds France Production : page de mesure (S641), parts de l'État et des régions",,,
 a.retailleau.r-jeunes,retailleau.r-jeunes,2.2,2.2,2.2,,0.0,non,,S648,"page de mesure, « Le financement »",2026-09-24,,"0,8 + 0,6 + 0,8, plafonds ; « intégralement financé » selon le candidat"
 a.lisnard.a6,lisnard.a6,8.0,8.0,8.0,,8.0,non,,S84,réponse « Le programme est-il chiffré ? » (S84),,,
