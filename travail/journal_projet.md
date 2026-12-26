@@ -531,3 +531,14 @@ Détail daté des opérations de la mise à jour de novembre. Les décisions cor
 - Nouvelle conversation de production, ouverte par Nicolas le 26/12/2026 à 14 h 53 ; la précédente (du 25/12, 18 h 41, au 26/12, 13 h 15) est arrêtée. Règles inchangées : tout sur des branches, chaque cas au registre avant calcul, aucune fusion sans son accord sur une question qui nomme la branche.
 - État vérifié sur deux clones neufs : `main` à 79401941, chaîne rejouée sans le site, tous contrôles au vert, relevé des changements vide, aucun fichier modifié. Autres branches : `passation-2026-12-26`, reprise comme base du premier lot, et `regles-b-e-2026-12-22`, mise de côté et non reprise. Dépôt privé des sources : branche principale aux copies de l'après-midi.
 - Programme donné par Nicolas, dans l'ordre : CRDS de la prime d'activité (A-2026-12-26-14), petits restes de la passation, absences relevées par la passe du 25/12/2026.
+
+### 26/12/2026, 15 h 30 (horloge du système) : session de production, CRDS, petits restes et absences
+
+- Quatre branches empilées, non fusionnées, chaîne complète verte et rejouée sans fichier modifié sur chacune : `crds-prime-2026-12-26` (C-2026-12-26-15 ; contient `passation-2026-12-26`), `petits-restes-2026-12-26` (C-16 et 17), `absences-textes-2026-12-26` (C-18), `lisnard-defense-2026-12-26` (C-19). Les trois premières ne changent aucun résultat de la grille.
+- CRDS : trois points de droit établis par l'instruction de la Cnaf (S650) ; second écart corrigé au passage, les allocations familiales avant CRDS dans les ressources de la prime. Second calculateur mis à jour deux fois à l'aveugle, 0 écart sur 606 000 valeurs. `simulateur/valid/officiels.py` entre dans la chaîne ; un écart connu y reste non expliqué (exemple du ministère à 2 020 € net, 70 € contre 68).
+- Erreur trouvée et corrigée : phrase de l'annexe D périmée depuis le 05/12/2026 (28 % au lieu de 52 % de la hausse de salaire repris au SMIC).
+- Absences : trois cas de niveau 2 avec contre-avis concordants (défense de David Lisnard, France Travail, plan agricole de Nicolas Dupont-Aignan), le reste au niveau 1 ; registre A-2026-12-26-32 à 41.
+- `lisnard-defense` : 15,1 Md€ comptés, solde vérifié de -235,09 à -250,19 Md€, aucun mot ne change. À part, parce qu'elle revient sur un choix publié le 19/12/2026 et repose sur un seul compte rendu du mouvement : à Nicolas.
+- Ouverts : troisième rythme de construction de Fabien Roussel, deux relevés à l'aveugle à faire (A-41) ; § 10 des barèmes en retard sur les calculateurs (`travail/dettes.md`) ; critère des 2 % à relire sur trois mois (Nicolas Dupont-Aignan, Teddy Riner).
+- Sources S650 à S658, copies au dépôt privé, branche `copies-2026-12-26-soir`.
+- Consignes : aucune ajoutée, aucune retirée.
