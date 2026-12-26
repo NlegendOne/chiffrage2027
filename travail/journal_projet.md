@@ -554,3 +554,9 @@ Détail daté des opérations de la mise à jour de novembre. Les décisions cor
 - `lisnard-defense-2026-12-26` fusionnée sur `main` (bd53fce0), accord de Nicolas de 16 h 54 ; en ligne et vérifiée. Les quatre lots de l'après-midi sont publiés.
 - Cette entrée et celle du registre sont sur `registre-2026-12-26-soir`, qui part avec le prochain lot.
 - Consignes : aucune ajoutée, aucune retirée.
+
+### 26/12/2026, 17 h 25 (horloge du système) : Fabien Roussel, rythme de construction de logements
+
+- Relevés à l'aveugle acceptés par Nicolas (17 h 20), non lancés : ceux du 21/12/2026 couvraient déjà le cas, écarté au rapprochement. A-2026-12-26-41 clos.
+- Branche `roussel-logement-2026-12-26` (contient `registre-2026-12-26-soir`), non fusionnée : troisième chiffre ajouté au constat de `I-roussel-01`, C-2026-12-26-20. Aucun montant ne change.
+- Consignes : aucune ajoutée, aucune retirée.
