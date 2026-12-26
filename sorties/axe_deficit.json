@@ -270,21 +270,21 @@
   "lisnard": {
    "niveau": "creuse",
    "mot": "Creuse le déficit",
-   "montant_md": 235.1,
-   "montant_texte": "235,1 Md€",
+   "montant_md": 250.2,
+   "montant_texte": "250,2 Md€",
    "part_du_chemin_pct": null,
    "part_du_chemin_texte": null,
-   "libelle": "Creuse le déficit de 235,1 Md€",
-   "libelle_court": "creuse de 235,1 Md€",
-   "libelle_en_phrase": "creuse le déficit de 235,1 Md€",
-   "solde_md": -235.09,
+   "libelle": "Creuse le déficit de 250,2 Md€",
+   "libelle_court": "creuse de 250,2 Md€",
+   "libelle_en_phrase": "creuse le déficit de 250,2 Md€",
+   "solde_md": -250.19,
    "lettre_de_calcul": "D",
    "reserves": [],
    "avec_fragiles": {
     "niveau": "creuse",
-    "libelle": "Creuse le déficit de 232,3 Md€",
-    "libelle_en_phrase": "creuse le déficit de 232,3 Md€",
-    "solde_md": -232.3
+    "libelle": "Creuse le déficit de 247,4 Md€",
+    "libelle_en_phrase": "creuse le déficit de 247,4 Md€",
+    "solde_md": -247.4
    },
    "choix": []
   },

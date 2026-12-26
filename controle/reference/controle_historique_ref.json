@@ -6,6 +6,16 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 26/12/2026, soir, fin | **David Lisnard, défense à 3 % du PIB.** Annoncée par ",
+"nombres": [
+"3",
+"15,1",
+"-235,09",
+"-250,19"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 26/12/2026, soir, fiches | **Mesures relevées sur les sites de campagne.** Nic",
 "nombres": []
 },
@@ -806,6 +816,15 @@
 },
 {
 "section": "### Résultats qui ont changé",
+"debut": "| 26 décembre 2026 | David Lisnard | « Et le déficit ? » | Creuse le déficit de ",
+"nombres": [
+"235,1",
+"250,2",
+"3"
+]
+},
+{
+"section": "### Résultats qui ont changé",
 "debut": "| 26 décembre 2026 | Jean-Luc Mélenchon | « Et le déficit ? » | Creuse le défici",
 "nombres": [
 "247,9",
@@ -1107,6 +1126,28 @@
 "10,1",
 "150000",
 "45"
+]
+},
+{
+"section": "### Annonces et programmes des candidats",
+"debut": "*En bref : Lisnard : défense à 3 % du PIB en trois ans comptée 15,1 Md€ au-delà ",
+"nombres": [
+"3",
+"15,1",
+"-235,09",
+"-250,19"
+]
+},
+{
+"section": "### Annonces et programmes des candidats",
+"debut": "**David Lisnard : la défense à 3 % du PIB est comptée (26 décembre 2026).** Son ",
+"nombres": [
+"3",
+"3",
+"2,5",
+"15,1",
+"-235,1",
+"-250,2"
 ]
 },
 {

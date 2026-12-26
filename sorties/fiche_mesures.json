@@ -6444,6 +6444,25 @@
     "phare": false,
     "hors_annonce": false,
     "hors_mesure": false
+   },
+   {
+    "id": "L-defense",
+    "rang": 32,
+    "theme": "Défense",
+    "libelle": "Part au-delà de la hausse déjà votée",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -15.1,
+    "compte": "-15,1",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le compte rendu du meeting de Lyon publié par son mouvement le 18/12/2026 (S557) écrit que le candidat « a annoncé sa volonté de porter l'effort de défense à 3 % du PIB en trois ans », sans montant. La transcription du discours du 13/12/2026 n'en dit rien. Dans une chronique signée de lui, le 06/03/2026 (S658), il situait ce niveau « autour de 100 milliards d'euros par an », au conditionnel. La loi prévoit déjà 2,5 % : cette part est comptée à tous les candidats, sur la ligne « déjà voté ». Nous comptons ici ce qu'il ajoute, (3 - 2,5) x 30,2 = 15,1 Md€ (calcul de l'auteur), comme pour Gabriel Attal ; le niveau atteint en trois ans est supposé gardé en 2032. Un compte rendu de campagne a déjà fondé une ligne chez un autre candidat, Fabien Roussel. Autre hypothèse, si le candidat ne confirmait pas ce chiffre : rien. Historique : cité sans être compté du 19 au 26/12/2026, tant que le candidat ne l'avait pas dit lui-même ; choix de l'auteur du 26/12/2026."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
    }
   ],
   "zemmour": [
