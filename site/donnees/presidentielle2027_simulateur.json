@@ -6647,10 +6647,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -235.09,
-          "solde_2032_points": -7.78,
-          "solde_avec_fragiles_md": -232.3,
-          "solde_avec_fragiles_points": -7.69,
+          "solde_2032_md": -250.19,
+          "solde_2032_points": -8.28,
+          "solde_avec_fragiles_md": -247.4,
+          "solde_avec_fragiles_points": -8.19,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -6668,7 +6668,7 @@
             "solde_points": 0.13,
             "annonces_chiffrees": 15,
             "mention": null,
-            "ecart_md": 238.89,
+            "ecart_md": 253.99,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -6684,7 +6684,7 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 31.03
+                "montant_md": 46.13
               },
               {
                 "poste": "autres lectures de l'auteur",
@@ -6699,7 +6699,7 @@
             "annonce_globale": null,
             "bilan_candidat": null
           },
-          "solde_strict_md": -238.09,
+          "solde_strict_md": -253.19,
           "credite_au_seul_chiffre_md": 3.0
         },
         "il_dit_vrai": {
@@ -6754,13 +6754,13 @@
           ]
         },
         "remarques": [
-          "Non chiffrées (0) : barème des successions, défense au-delà de la hausse déjà votée, magistrats, médecins, versement automatique des prestations, énergies renouvelables ramenées « dans le droit commun » (sommes réinvesties dans le nucléaire selon le programme ; 6 Md€ d'économies selon sa liste du 20/01/2026 : la moins favorable des deux affectations est retenue), objectif de 40 % des retraites capitalisées (116 Md€, sans calendrier) ; CSG des actifs ramenée de 9,2 % à 6,2 % (Lyon, 13/12/2026), lue comme comprise dans les 120.",
+          "Non chiffrées (0) : barème des successions, magistrats, médecins, versement automatique des prestations, énergies renouvelables ramenées « dans le droit commun » (sommes réinvesties dans le nucléaire selon le programme ; 6 Md€ d'économies selon sa liste du 20/01/2026 : la moins favorable des deux affectations est retenue), objectif de 40 % des retraites capitalisées (116 Md€, sans calendrier) ; CSG des actifs ramenée de 9,2 % à 6,2 % (Lyon, 13/12/2026), lue comme comprise dans les 120.",
           "Condition de cinq ans de résidence (8 Md€ annoncés, 2,7 après vérification) : classée juridiquement fragile, comme chez Retailleau, donc exclue du solde ; son montant reste confronté pour « Chiffres fiables ? ». À Lyon, le 13/12/2026, il a parlé de dix ans, sans montant : la ligne reste lue sur la page de son mouvement.",
           "doublement des procureurs chiffré par l'auteur ; les autres magistrats restent non chiffrés.",
           "Entretien au Figaro Magazine du 26/11/2026 (sécurité, justice, immigration) : aucun montant budgétaire nouveau. Mesures nouvelles sans montant, non chiffrées : réseau d'établissements disciplinaires pour jeunes délinquants, revalorisation financière des enquêteurs, fin de la carte scolaire « au moins en milieu urbain », titres de séjour légaux « en dessous de 100 000 par an ». Économie annoncée sans montant, non créditée : détenus dangereux accueillis dans les prisons de pays partenaires contre « un accord financier inférieur à 130 euros par place ». Les « 30 000 places de prison » qui « manquent » sont un constat : l'engagement compté reste celui de son site, vingt mille places.",
           "Capitalisation des retraites : comptée depuis le 06/12/2026, un point de PIB par an (30,2 Md€), le plus élevé de ses deux chiffres du 22/11/2026 ; trois points de cotisation, environ 22,2 Md€, dans l'autre hypothèse. Les pistes de financement de la transition (désindexation des pensions au-dessus d'au moins 2 000 € et abattement de 10 % « certaines années ») n'ont pas de durée : non créditées.",
           "Nouveaux réacteurs nucléaires (EPR2) : six EPR (site du candidat, page écologie). Hors du solde, pour tous les programmes : le financement prévu est un prêt de l'État à EDF, qui pèse sur la dette et non sur le déficit que mesure la grille ; le coût pour l'État de la bonification de ce prêt, qui toucherait le déficit, n'est chiffré par aucune source lue (non trouvé) ; le contrat de prix garanti ne joue qu'après la mise en service, visée en 2038 pour le premier réacteur (EDF, 18 décembre 2025). La Commission européenne examine ces aides depuis le 31 mars 2026. Non vérifié : le traitement, en comptabilité nationale, d'un prêt public dont le remboursement serait jugé incertain.",
-          "Défense : le compte rendu du meeting de Lyon publié par son mouvement le 18/12/2026 écrit qu'il veut « porter l'effort de défense à 3 % du PIB en trois ans » ; la transcription du discours du 13/12/2026 n'en dit rien. Rien n'est compté sur ce seul compte rendu, tant que le candidat ne le dit pas lui-même (choix de l'auteur du 19/12/2026)."
+          "Défense à 3 % du PIB en trois ans : connue par le seul compte rendu du meeting de Lyon publié par son mouvement le 18/12/2026 ; la transcription du discours du 13/12/2026 n'en dit rien. Citée sans être comptée du 19 au 26/12/2026 ; comptée depuis, sur sa ligne, comme chez Gabriel Attal (choix de l'auteur du 26/12/2026)."
         ],
         "documents_lus": [
           "S224",
@@ -6781,7 +6781,9 @@
           "S542",
           "S543",
           "S547",
-          "S627"
+          "S627",
+          "S658",
+          "S659"
         ]
       },
       "lignes_verifiees": [
@@ -15507,6 +15509,20 @@
       "auteur": "Éric Zemmour, site de campagne",
       "date": "consulté le 2026-12-26",
       "url": "https://www.ericzemmour.fr/simulateur"
+    },
+    {
+      "id": "S658",
+      "titre": "« Dissuasion nucléaire : ce que le discours du président de la République dit et ce qu'il ne dit pas » : chronique pour L'Opinion, reprise par son mouvement (6 mars 2026)",
+      "auteur": "Nouvelle Énergie, site de David Lisnard",
+      "date": "2026-03-06",
+      "url": "https://www.unenouvelleenergie.fr/dissuasion-nucleaire-ce-que-le-discours-du-president-de-la-republique-dit-et-ce-quil-ne-dit-pas/"
+    },
+    {
+      "id": "S659",
+      "titre": "Grand entretien du Diplomate avec David Lisnard : « La souveraineté européenne n'existe pas ! » (22 mars 2025)",
+      "auteur": "Le Diplomate",
+      "date": "2025-03-22",
+      "url": "https://lediplomate.media/david-lisnard-souverainete-europeenne/"
     }
   ]
 }
