@@ -510,6 +510,9 @@ def messages_cles(jeu, G):
         if k in val:
             return val[k]
         src, cid, *reste = k.split(":")
+        if src == "g" and reste[0].startswith("il_dit_vrai.taux") and reste[1] in ("p1", "p2"):   # taux tronqué, comme partout (méthode, § 9, règle 3)
+            dec = int(reste[1][1])
+            return fmt(tronq(_chemin(G[cid], reste[0]) * 100, dec), dec)
         if src == "g":
             return _fmt_code(_chemin(G[cid], reste[0]), reste[1])
         if src == "j":
