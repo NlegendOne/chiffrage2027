@@ -6,6 +6,31 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 26/12/2026, nuit, dernier lot | **David Lisnard, âge légal de 65 ans.** Défend",
+"nombres": [
+"13,7",
+"-248,79",
+"-235,09"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
+"debut": "| 26/12/2026, nuit, fin | **Bruno Retailleau, Fonds France Production.** La part",
+"nombres": [
+"0,2",
+"+31,2",
+"+31,0"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
+"debut": "| 26/12/2026, nuit, suite | **Bruno Retailleau et Raphaël Glucksmann, textes.** ",
+"nombres": [
+"30"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 26/12/2026, nuit | **Raphaël Glucksmann, gain de salaire.** Son « Cahier de No",
 "nombres": [
 "150",
@@ -713,6 +738,14 @@
 "section": "### Résultats qui ont changé",
 "debut": "| Date | Candidat | Axe | Avant | Après | Correction |",
 "nombres": []
+},
+{
+"section": "### Résultats qui ont changé",
+"debut": "| 26 décembre 2026 | David Lisnard | « Et le déficit ? » | Creuse le déficit de ",
+"nombres": [
+"248,8",
+"235,1"
+]
 },
 {
 "section": "### Résultats qui ont changé",
@@ -1763,6 +1796,25 @@
 "debut": "**Ligne ajoutée.** Éric Zemmour annonce la suppression des « principaux impôts d",
 "nombres": [
 "16"
+]
+},
+{
+"section": "### Méthode, choix de calcul et présentation",
+"debut": "*En bref : Lisnard : âge légal de 65 ans compté 13,7 Md€ d'économie, au repère r",
+"nombres": [
+"13,7",
+"-248,79",
+"-235,09"
+]
+},
+{
+"section": "### Méthode, choix de calcul et présentation",
+"debut": "**David Lisnard : l'âge légal de 65 ans est compté, comme chez Édouard Philippe ",
+"nombres": [
+"13,7",
+"200",
+"-248,8",
+"-235,1"
 ]
 },
 {
@@ -2858,6 +2910,45 @@
 "7",
 "-229,65",
 "-235,35"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Retailleau : les 40 Md€ pour les entreprises sont détaillés par son s",
+"nombres": [
+"40"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Bruno Retailleau : les « 40 milliards » pour les entreprises étaient dits à to",
+"nombres": [
+"40",
+"30",
+"40",
+"10"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Retailleau : part des régions du Fonds France Production comptée (0,2",
+"nombres": [
+"0,2",
+"+31,2",
+"+31,0"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Bruno Retailleau : la part des régions dans son Fonds France Production n'étai",
+"nombres": [
+"0,2",
+"+31,2",
+"+31,0",
+"4",
+"2,6",
+"3",
+"6"
 ]
 },
 {

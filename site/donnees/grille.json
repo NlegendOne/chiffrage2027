@@ -4006,7 +4006,7 @@
      "nature": "coût",
      "montant_candidat": 6.0,
      "categorie": "coût du candidat",
-     "traitement": "coût de 6 Md€ avancé par la journaliste et confirmé par le candidat (émission Franc-jeu, France 2 et France Inter, 30/08/2026, non regardée ; rapportée par deux sources de presse indépendantes, Ouest-France le 30/08/2026 et Public Sénat le 31/08/2026 : annonce orale retenue, règle des deux sources remplie), compté en entier (§ 2, règle 5) ; annonce orale ; non confronté : le repère commun (Institut Montaigne, 2022 : près de 3,3 Md€ pour +10 % à tous) ne couvre que le plancher de la mesure, et les paramètres de la part modulée ne sont pas publiés ; R20 (couverture vérifiée le 24/11/2026) ; R30 (sources ouvertes et arbitrages du 28/11/2026) ; R31 (réponses et arbitrages du 28/11/2026, 23 h 47)",
+     "traitement": "coût de 6 Md€ avancé par la journaliste et confirmé par le candidat (émission Franc-jeu, France 2 et France Inter, 30/08/2026, non regardée ; rapportée par deux sources de presse indépendantes, Ouest-France le 30/08/2026 et Public Sénat le 31/08/2026 : annonce orale retenue, règle des deux sources remplie), compté en entier (§ 2, règle 5) ; annonce orale ; non confronté : le repère commun (Institut Montaigne, 2022 : près de 3,3 Md€ pour +10 % à tous) ne couvre que le plancher de la mesure, et les paramètres de la part modulée ne sont pas publiés ; R20 (couverture vérifiée le 24/11/2026) ; R30 (sources ouvertes et arbitrages du 28/11/2026) ; R31 (réponses et arbitrages du 28/11/2026, 23 h 47) ; 26/12/2026 (registre A-2026-12-26-10, contre-avis concordant, 85 %) : le cahier de décembre redit la mesure sans coût, l'annonce d'août reste comptée",
      "retenu": -6.0,
      "favorable": -6.0,
      "defavorable": -6.0,
@@ -4183,7 +4183,7 @@
     "Programme partiel (« première partie » écologique) ; fiscalité, salaires, retraites connus par la presse.",
     "Non chiffrées (0) : pompes à chaleur et pass mobilité à 1 € par jour (coûts), superprofits, kérosène, billets d'avion (recettes sans montant).",
     "Leasing social : 0 retenu (financement par les certificats d'économies d'énergie, hors budget en 2025) ; 1,9 Md€ par an dans l'autre hypothèse (aide maximale de 2026). Sécurité civile : 1 Md€ lu comme ponctuel, -1 Md€ s'il est annuel.",
-    "« Cahier de Noël » de sa campagne (24 pages, décembre 2026), lu le 25/12/2026 : il promet « de 85 à 150 € net de plus par mois pour tous ceux qui gagnent moins de 4000 € net », par la baisse de la CSG ; son simulateur de salaire, dont le barème n'a pas changé, calcule 54,71 € par mois à 4 000 € net (section « Quand un programme se contredit »). Le coût compté pour la baisse de la CSG ne change pas : il repose sur le barème du simulateur. Les autres mesures du cahier ne sont pas encore reprises dans cette fiche."
+    "« Cahier de Noël » de sa campagne (24 pages, décembre 2026), lu le 25/12/2026 : il promet « de 85 à 150 € net de plus par mois pour tous ceux qui gagnent moins de 4000 € net », par la baisse de la CSG ; son simulateur de salaire, dont le barème n'a pas changé, calcule 54,71 € par mois à 4 000 € net (section « Quand un programme se contredit »). Le coût compté pour la baisse de la CSG ne change pas : il repose sur le barème du simulateur. Ses autres mesures, relues le 26/12/2026 : quatorze sont au dossier à l'identique ; le cahier précise le seuil de la contribution sur les héritages (2 M€ par héritier) et écrit celui de la contribution exceptionnelle (patrimoines de plus de 100 millions d'euros) ; il ne donne aucun âge de départ à la retraite, l'annonce orale du 04/10/2026 reste la source de cette ligne ; les 4 000 écoles primaires rénovées chaque année figurent déjà, dans son livret, parmi les emplois des 200 Md€ comptés ; « zéro poste supprimé » dans l'éducation ne crée ni coût ni économie dans nos calculs, et les 100 000 agents « redéployés auprès des usagers » sont un redéploiement, sans effet sur le compte ; treize mesures nouvelles sont sans montant et ne sont pas chiffrées (une colonie de vacances pour chaque enfant, des produits du quotidien à prix coûtant, entre autres). La hausse des enseignants y est redite sans son coût : l'annonce d'août reste comptée. Stages de plus de deux mois payés au moins 1 000 € par mois : la charge pèse sur les employeurs ; la part des employeurs publics n'est pas encore chiffrée. Un point n'est pas encore traité : le chèque énergie, que le cahier dit « relevé » et « élargi », sans dire s'il revient chaque année."
    ],
    "solde_annonce": {
     "solde_md": -46.0,
@@ -5294,9 +5294,9 @@
   },
   "retailleau": {
    "liste_a_part": false,
-   "solde_2032": 31.2,
+   "solde_2032": 31.0,
    "solde_2032_points": 1.03,
-   "solde_avec_fragiles": 34.8,
+   "solde_avec_fragiles": 34.6,
    "solde_avec_fragiles_points": 1.15,
    "ca_tient": "C",
    "ca_tient_avec_fragiles": "C",
@@ -5575,7 +5575,7 @@
      "nature": "économie",
      "montant_candidat": 32,
      "categorie": "non vérifiable précise",
-     "traitement": "enveloppes de coupe créditées (24,1) ; « immigration volet État 3 » retiré car déjà compté dans les lignes de la fiche 9 (le livret fait 200 pour 197) ; « autres 4,9 » traité à part (flou) ; à la lecture étroite de leur assiette, trois enveloppes la dépassent : aide au développement 0,33, MaPrimeRénov' 0,6 à 0,8, emploi et jeunesse 0,47 ; 1,6 à l'autre bout, rien retiré au solde principal ; une assiette est un plafond, pas un repère de la même mesure : ligne non confrontée ; R15 (audit des mesures non chiffrées, versé le 23/11/2026) ; créditée au chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : retirée du solde strict, publié à côté ; R19 (fenêtre de méthode du 24/11/2026)",
+     "traitement": "enveloppes de coupe créditées (24,1) ; « immigration volet État 3 » retiré car déjà compté dans les lignes de la fiche 9 (le livret fait 200 pour 197) ; « autres 4,9 » traité à part (flou) ; à la lecture étroite de leur assiette, trois enveloppes la dépassent : aide au développement 0,33, MaPrimeRénov' 0,6 à 0,8, emploi et jeunesse 0,47 ; 1,6 à l'autre bout, rien retiré au solde principal ; une assiette est un plafond, pas un repère de la même mesure : ligne non confrontée ; R15 (audit des mesures non chiffrées, versé le 23/11/2026) ; créditée au chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : retirée du solde strict, publié à côté ; R19 (fenêtre de méthode du 24/11/2026) ; 26/12/2026 (registre A-2026-12-25-17, contre-avis du 26/12/2026) : économies d'apprentissage des pages du 11/09/2026 (S642, S643) citées, non ajoutées",
      "retenu": 24.1,
      "favorable": 24.1,
      "defavorable": 22.5,
@@ -5976,7 +5976,7 @@
      "nature": "coût",
      "montant_candidat": 41.4,
      "categorie": "enveloppe",
-     "traitement": "baisses décidées : coût certain ; 07/12/2026 (registre A-2026-12-07-32) : mesure n° 79 mentionnée, non ajoutée ; 25/12/2026 (registre A-2026-12-25-15) : garde d'enfants, 0,8 Md€ (page du 24/09/2026, S632), mentionnée, non ajoutée, même précédent",
+     "traitement": "baisses décidées : coût certain ; 07/12/2026 (registre A-2026-12-07-32) : mesure n° 79 mentionnée, non ajoutée ; 25/12/2026 (registre A-2026-12-25-15) : garde d'enfants, 0,8 Md€ (page du 24/09/2026, S632), mentionnée, non ajoutée, même précédent ; 26/12/2026 (registre A-2026-12-26-04) : les 40 Md€ sont détaillés par la page de mesure du 11/09/2026 (S637), l'écart avec les 30 du livret est le seuil zéro cotisation, déjà compté à part ; texte corrigé, aucun montant",
      "retenu": -41.4,
      "favorable": -41.4,
      "defavorable": -41.4,
@@ -6041,17 +6041,17 @@
     {
      "id": "R-hors",
      "mesure_id": "retailleau.r-hors",
-     "libelle": "Coûts chiffrés hors totaux : IA 9,8 sur 5 ans (1,96/an), Fonds France Production 0,2, éloignements 2,4",
+     "libelle": "Coûts chiffrés hors totaux : IA 9,8 sur 5 ans (1,96/an), Fonds France Production 0,4, éloignements 2,4",
      "nature": "coût",
-     "montant_candidat": 4.56,
+     "montant_candidat": 4.76,
      "categorie": "chiffrage du candidat hors total",
-     "traitement": "montants du candidat ; IA : coûts nouveaux chiffrés par les mesures du thème IA du site (mises à jour des 12/09 et 15/10/2026 : formation 1,5, transformation de l'État 5, achats 0,5, défense 0,5, cyber 2,3 Md€ sur cinq ans), 9,8 / 5 = 1,96 par an (calcul de l'auteur) ; le livret IA de juillet 2026 donnait 23 Md€ d'effort brut, dont 11,6 d'investissement nouveau (p. 45 à 47) ; l'écart tient aux espaces de données et surcoûts de souveraineté (0,8), que le site ne chiffre plus, et aux fonds propres de la BPI (0,8), dits récupérables : version la plus récente analysée (§ 2, règle 7, précision (a)) ; éloignements confirmés par le livret « Reprendre le contrôle de l'immigration » (11/11/2026) : moyens portés de 1,6 à environ 4 Md€ par an, « financés par les mesures du livret qui vont au-delà des hypothèses prudentes du chiffrage », sans montant : financement non crédité (§ 2, règle 3) ; R98",
-     "retenu": -4.56,
+     "traitement": "montants du candidat ; IA : coûts nouveaux chiffrés par les mesures du thème IA du site (mises à jour des 12/09 et 15/10/2026 : formation 1,5, transformation de l'État 5, achats 0,5, défense 0,5, cyber 2,3 Md€ sur cinq ans), 9,8 / 5 = 1,96 par an (calcul de l'auteur) ; le livret IA de juillet 2026 donnait 23 Md€ d'effort brut, dont 11,6 d'investissement nouveau (p. 45 à 47) ; l'écart tient aux espaces de données et surcoûts de souveraineté (0,8), que le site ne chiffre plus, et aux fonds propres de la BPI (0,8), dits récupérables : version la plus récente analysée (§ 2, règle 7, précision (a)) ; éloignements confirmés par le livret « Reprendre le contrôle de l'immigration » (11/11/2026) : moyens portés de 1,6 à environ 4 Md€ par an, « financés par les mesures du livret qui vont au-delà des hypothèses prudentes du chiffrage », sans montant : financement non crédité (§ 2, règle 3) ; R98 ; 26/12/2026 (registre A-2026-12-26-07, niveau 2, contre-avis concordant, 65 %) : part des régions du Fonds France Production comptée (0,2 Md€ de plus, page du 11/09/2026, S641), part de l'État seule en autre hypothèse",
+     "retenu": -4.76,
      "favorable": -4.56,
-     "defavorable": -4.56,
-     "milieu": -4.56,
+     "defavorable": -4.76,
+     "milieu": -4.76,
      "fragile": false,
-     "annonce_2032": -4.56,
+     "annonce_2032": -4.76,
      "mesure_type": null,
      "repere": null
     },
@@ -6227,117 +6227,117 @@
    "variantes": [
     {
      "variante": "floues créditées au montant du candidat",
-     "solde": 88.0,
+     "solde": 87.8,
      "lettre": "A",
-     "solde_avec_fragiles": 91.6,
+     "solde_avec_fragiles": 91.4,
      "lettre_avec_fragiles": "A",
      "change_la_lettre": true,
      "change_la_lettre_avec_fragiles": true
     },
     {
      "variante": "totaux non détaillés crédités",
-     "solde": 31.2,
+     "solde": 31.0,
      "lettre": "C",
-     "solde_avec_fragiles": 34.8,
+     "solde_avec_fragiles": 34.6,
      "lettre_avec_fragiles": "C",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
-     "solde": -36.1,
+     "solde": -36.3,
      "lettre": "D",
-     "solde_avec_fragiles": -32.5,
+     "solde_avec_fragiles": -32.7,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": true,
      "change_la_lettre_avec_fragiles": true
     },
     {
      "variante": "floues et totaux non détaillés crédités",
-     "solde": 88.0,
+     "solde": 87.8,
      "lettre": "A",
-     "solde_avec_fragiles": 91.6,
+     "solde_avec_fragiles": 91.4,
      "lettre_avec_fragiles": "A",
      "change_la_lettre": true,
      "change_la_lettre_avec_fragiles": true
     },
     {
      "variante": "écarts confrontés au milieu",
-     "solde": 24.83,
+     "solde": 24.63,
      "lettre": "C",
-     "solde_avec_fragiles": 27.88,
+     "solde_avec_fragiles": 27.68,
      "lettre_avec_fragiles": "C",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "écarts confrontés au maximum",
-     "solde": 18.46,
+     "solde": 18.26,
      "lettre": "C",
-     "solde_avec_fragiles": 20.96,
+     "solde_avec_fragiles": 20.76,
      "lettre_avec_fragiles": "C",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "chiffrages de l'auteur à l'autre bout",
-     "solde": 27.71,
+     "solde": 27.51,
      "lettre": "C",
-     "solde_avec_fragiles": 31.31,
+     "solde_avec_fragiles": 31.11,
      "lettre_avec_fragiles": "C",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "Âge de départ à 12 (livret)",
-     "solde": 34.2,
+     "solde": 34.0,
      "lettre": "C",
-     "solde_avec_fragiles": 37.8,
+     "solde_avec_fragiles": 37.6,
      "lettre_avec_fragiles": "B",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": true
     },
     {
      "variante": "CVAE au coût annoncé (4,3)",
-     "solde": 26.9,
+     "solde": 26.7,
      "lettre": "C",
-     "solde_avec_fragiles": 30.5,
+     "solde_avec_fragiles": 30.3,
      "lettre_avec_fragiles": "C",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "Seuil zéro cotisation autofinancé (0)",
-     "solde": 35.5,
+     "solde": 35.3,
      "lettre": "C",
-     "solde_avec_fragiles": 39.1,
+     "solde_avec_fragiles": 38.9,
      "lettre_avec_fragiles": "B",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": true
     },
     {
      "variante": "9 000 € par logement non comptés",
-     "solde": 33.58,
+     "solde": 33.38,
      "lettre": "C",
-     "solde_avec_fragiles": 37.18,
+     "solde_avec_fragiles": 36.98,
      "lettre_avec_fragiles": "B",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": true
     },
     {
      "variante": "Retour mécanique d'impôt sur les sociétés crédité (3,75)",
-     "solde": 34.95,
+     "solde": 34.75,
      "lettre": "C",
-     "solde_avec_fragiles": 38.55,
+     "solde_avec_fragiles": 38.35,
      "lettre_avec_fragiles": "B",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": true
     },
     {
      "variante": "Sans la hausse de la défense déjà votée",
-     "solde": 39.65,
+     "solde": 39.45,
      "lettre": "B",
-     "solde_avec_fragiles": 43.25,
+     "solde_avec_fragiles": 43.05,
      "lettre_avec_fragiles": "B",
      "change_la_lettre": true,
      "change_la_lettre_avec_fragiles": true
@@ -6351,10 +6351,11 @@
     "Peines planchers pour les violences envers les dépositaires de l'autorité publique : peines minimales ciblées, et non générales, non chiffrées (choix de l'auteur du 27/11/2026).",
     "Site relu le 06/12/2026 (19 thèmes, 144 mesures). Thème « L'enseignement supérieur », publié les 1er et 2 décembre 2026 : droits d'inscription portés à environ 1 000 € en licence et 2 500 € en master pour les résidents, avec des exonérations sans paramètre, recette affectée aux universités et absente du livret des comptes publics, non créditée (méthode, § 2, règle 3) ; bourses relevées « aux trois niveaux » sans montant pour deux d'entre eux, annoncées sans dépense nouvelle, non chiffrées ; INSPE supprimés, mais les deux années de master rémunérées existent déjà depuis la réforme de 2026 (effet nul) ; année de réflexion, universités des métiers et Agence nationale de la recherche renforcée, sans paramètre, non chiffrées ; étudiants étrangers, déjà comptés dans la ligne d'immigration. Mesures d'immigration mises à jour le 30 novembre et d'IA le 23 novembre : ajouts sans montant, montants comptés inchangés.",
     "Nouveaux réacteurs nucléaires (EPR2) : six EPR2, et huit de plus si l'avancement des six premiers est satisfaisant (site du candidat, mesure mise à jour le 22 septembre 2026). Hors du solde, pour tous les programmes : le financement prévu est un prêt de l'État à EDF, qui pèse sur la dette et non sur le déficit que mesure la grille ; le coût pour l'État de la bonification de ce prêt, qui toucherait le déficit, n'est chiffré par aucune source lue (non trouvé) ; le contrat de prix garanti ne joue qu'après la mise en service, visée en 2038 pour le premier réacteur (EDF, 18 décembre 2025). La Commission européenne examine ces aides depuis le 31 mars 2026. Non vérifié : le traitement, en comptabilité nationale, d'un prêt public dont le remboursement serait jugé incertain.",
-    "Pages de mesures relues le 25/12/2026, citées sans rien ajouter au compte. Garde d'enfants (page du 24/09/2026) : plafond d'exonération de l'aide de l'employeur porté de 2 421 à 7 000 € par an et par salarié et crédit d'impôt famille déplafonné, coût « estimé à 800 millions d'euros » ; comme le congé de naissance, il n'est pas ajouté aux 3 Md€ que le livret compte déjà pour « Familles et transmission d'entreprises », sans détail (non trouvé) ; le « bénéfice économique » de 200 millions qu'il en déduit est un retour mécanique, non compté. Friches industrielles (11/09/2026) : malus de 50 à 100 millions d'euros par an affecté à la dépollution et crédit d'impôt d'environ 80 millions, dits « sans coût net pour l'État » : recette affectée, effet nul. Modernisation des fermes (11/09/2026) : « jusqu'à 700 millions d'euros à partir de 2028 » par redéploiement de dispositifs existants, effet nul."
+    "Pages de mesures relues le 25/12/2026, citées sans rien ajouter au compte. Garde d'enfants (page du 24/09/2026) : plafond d'exonération de l'aide de l'employeur porté de 2 421 à 7 000 € par an et par salarié et crédit d'impôt famille déplafonné, coût « estimé à 800 millions d'euros » ; comme le congé de naissance, il n'est pas ajouté aux 3 Md€ que le livret compte déjà pour « Familles et transmission d'entreprises », sans détail (non trouvé) ; le « bénéfice économique » de 200 millions qu'il en déduit est un retour mécanique, non compté. Friches industrielles (11/09/2026) : malus de 50 à 100 millions d'euros par an affecté à la dépollution et crédit d'impôt d'environ 80 millions, dits « sans coût net pour l'État » : recette affectée, effet nul. Modernisation des fermes (11/09/2026) : « jusqu'à 700 millions d'euros à partir de 2028 » par redéploiement de dispositifs existants, effet nul.",
+    "Les 150 pages de mesures de son site relues le 26/12/2026 : celles-ci sont citées sans rien ajouter au compte. Logement social (page du 12/09/2026) : l'exonération d'impôt sur les sociétés des organismes HLM, 350 millions d'euros par an, est supprimée et « intégralement » redistribuée aux bailleurs qui construisent (recette reversée, effet nul) ; 850 millions d'Action Logement sont réorientés vers le logement des salariés (redéploiement, effet nul) ; la fin de l'aide au logement des étudiants étrangers hors Union européenne non boursiers, 200 millions, n'est pas ajoutée au 1,5 Md€ déjà compté pour les étudiants étrangers, faute d'avoir trouvé si elle s'y ajoute ; le recentrage de l'aide des étudiants des familles les plus aisées, 200 à 300 millions, est repris sans montant et comme un redéploiement par son livret sur l'université du 26/11/2026, plus récent : rien n'est compté. Statut du bailleur privé (11/09/2026) : « gain net estimé à 1,9 milliard d'euros », recettes induites comprises ; un gain qui repose sur un effet de comportement n'est pas crédité, et le coût de la seule baisse d'impôt n'est pas publié (non trouvé). Formation à l'IA (15/10/2026) : abondement ciblé du compte personnel de formation, « de l'ordre du milliard d'euros », dit financé par les économies de la réforme de la formation ; il n'est pas ajouté au 1,5 Md€ d'investissement nouveau déjà compté sur cinq ans, faute d'avoir trouvé s'il s'y ajoute. Les économies sur l'apprentissage de deux autres pages sont citées à la ligne des enveloppes de l'État, sans être ajoutées. La part des régions dans le Fonds France Production est comptée depuis le 26/12/2026. Un montant n'est pas encore traité : l'économie de 100 à 150 millions d'euros attendue du non-renouvellement du programme de rénovation urbaine après 2030."
    ],
    "solde_annonce": {
-    "solde_md": 141.54,
+    "solde_md": 141.34,
     "annonces_chiffrees": 41,
     "mention": null,
     "ecart_md": 110.34,
@@ -6371,10 +6372,10 @@
   },
   "lisnard": {
    "liste_a_part": false,
-   "solde_2032": -248.79,
-   "solde_2032_points": -8.24,
-   "solde_avec_fragiles": -246.0,
-   "solde_avec_fragiles_points": -8.15,
+   "solde_2032": -235.09,
+   "solde_2032_points": -7.78,
+   "solde_avec_fragiles": -232.3,
+   "solde_avec_fragiles_points": -7.69,
    "ca_tient": "D",
    "ca_tient_avec_fragiles": "D",
    "composantes": [
@@ -6878,6 +6879,23 @@
      "annonce_2032": 0.0,
      "mesure_type": "defense_votee",
      "repere": "r.defense_votee"
+    },
+    {
+     "id": "L-65",
+     "mesure_id": "lisnard.l-65",
+     "libelle": "Retraites : âge légal de départ porté à 65 ans",
+     "nature": "économie",
+     "montant_candidat": null,
+     "categorie": "chiffrage d'un tiers",
+     "traitement": "A-2026-12-25-21, niveau 2, contre-avis concordant du 25/12/2026 (70 %), instruction du 26/12/2026 : même repère que philippe.a1 (Institut Montaigne 2022, 20,7 - 7 = 13,7 ; autre bout 17 - 7 = 10) ; sans calendrier, supposée en vigueur en 2032 (§ 2, règle 1) ; 43,5 annuités non chiffrées ; aucun document ne range la mesure dans ses 200 Md€ (non trouvé) ; réforme d'ensemble non publiée au 26/12/2026",
+     "retenu": 13.7,
+     "favorable": 13.7,
+     "defavorable": 10.0,
+     "milieu": 13.7,
+     "fragile": false,
+     "annonce_2032": 0.0,
+     "mesure_type": "retraites_recul_age",
+     "repere": "r.retraites_recul_age"
     }
    ],
    "il_dit_vrai": {
@@ -6953,97 +6971,97 @@
    "variantes": [
     {
      "variante": "floues créditées au montant du candidat",
-     "solde": -248.79,
+     "solde": -235.09,
      "lettre": "D",
-     "solde_avec_fragiles": -246.0,
+     "solde_avec_fragiles": -232.3,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "totaux non détaillés crédités",
-     "solde": -111.79,
+     "solde": -98.09,
      "lettre": "D",
-     "solde_avec_fragiles": -109.0,
+     "solde_avec_fragiles": -95.3,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
-     "solde": -251.79,
+     "solde": -238.09,
      "lettre": "D",
-     "solde_avec_fragiles": -249.0,
+     "solde_avec_fragiles": -235.3,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "floues et totaux non détaillés crédités",
-     "solde": -111.79,
+     "solde": -98.09,
      "lettre": "D",
-     "solde_avec_fragiles": -109.0,
+     "solde_avec_fragiles": -95.3,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "écarts confrontés au milieu",
-     "solde": -250.15,
+     "solde": -236.45,
      "lettre": "D",
-     "solde_avec_fragiles": -247.91,
+     "solde_avec_fragiles": -234.21,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "écarts confrontés au maximum",
-     "solde": -251.5,
+     "solde": -237.8,
      "lettre": "D",
-     "solde_avec_fragiles": -249.82,
+     "solde_avec_fragiles": -236.12,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "chiffrages de l'auteur à l'autre bout",
-     "solde": -250.75,
+     "solde": -237.05,
      "lettre": "D",
-     "solde_avec_fragiles": -247.96,
+     "solde_avec_fragiles": -234.26,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "40 Md€ affectés à la dette (FAQ)",
-     "solde": -208.79,
+     "solde": -195.09,
      "lettre": "D",
-     "solde_avec_fragiles": -206.0,
+     "solde_avec_fragiles": -192.3,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "Baisse de trois points de CSG comptée en plus des 120 Md€ de baisse des cotisations (36,09 Md€)",
-     "solde": -284.88,
+     "solde": -271.19,
      "lettre": "D",
-     "solde_avec_fragiles": -282.09,
+     "solde_avec_fragiles": -268.39,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "Sans la hausse de la défense déjà votée",
-     "solde": -240.34,
+     "solde": -226.64,
      "lettre": "D",
-     "solde_avec_fragiles": -237.54,
+     "solde_avec_fragiles": -223.84,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     }
    ],
    "remarques": [
-    "Non chiffrées (0) : âge légal de départ à 65 ans (ni calendrier ni montant ; le passage de 64 à 65 ans vaut 10 à 13,7 Md€ en 2032 selon l'Institut Montaigne, 2022, repère compté chez Édouard Philippe, qui donne un horizon), barème des successions, défense au-delà de la hausse déjà votée, magistrats, médecins, versement automatique des prestations, énergies renouvelables ramenées « dans le droit commun » (sommes réinvesties dans le nucléaire selon le programme ; 6 Md€ d'économies selon sa liste du 20/01/2026 : la moins favorable des deux affectations est retenue), objectif de 40 % des retraites capitalisées (116 Md€, sans calendrier) ; CSG des actifs ramenée de 9,2 % à 6,2 % (Lyon, 13/12/2026), lue comme comprise dans les 120.",
+    "Non chiffrées (0) : barème des successions, défense au-delà de la hausse déjà votée, magistrats, médecins, versement automatique des prestations, énergies renouvelables ramenées « dans le droit commun » (sommes réinvesties dans le nucléaire selon le programme ; 6 Md€ d'économies selon sa liste du 20/01/2026 : la moins favorable des deux affectations est retenue), objectif de 40 % des retraites capitalisées (116 Md€, sans calendrier) ; CSG des actifs ramenée de 9,2 % à 6,2 % (Lyon, 13/12/2026), lue comme comprise dans les 120.",
     "Condition de cinq ans de résidence (8 Md€ annoncés, 2,7 après vérification) : classée juridiquement fragile, comme chez Retailleau, donc exclue du solde ; son montant reste confronté pour « Chiffres fiables ? ». À Lyon, le 13/12/2026, il a parlé de dix ans, sans montant : la ligne reste lue sur la page de son mouvement.",
     "doublement des procureurs chiffré par l'auteur ; les autres magistrats restent non chiffrés.",
     "Entretien au Figaro Magazine du 26/11/2026 (sécurité, justice, immigration) : aucun montant budgétaire nouveau. Mesures nouvelles sans montant, non chiffrées : réseau d'établissements disciplinaires pour jeunes délinquants, revalorisation financière des enquêteurs, fin de la carte scolaire « au moins en milieu urbain », titres de séjour légaux « en dessous de 100 000 par an ». Économie annoncée sans montant, non créditée : détenus dangereux accueillis dans les prisons de pays partenaires contre « un accord financier inférieur à 130 euros par place ». Les « 30 000 places de prison » qui « manquent » sont un constat : l'engagement compté reste celui de son site, vingt mille places.",
@@ -7055,12 +7073,12 @@
     "solde_md": 3.8,
     "annonces_chiffrees": 15,
     "mention": null,
-    "ecart_md": 252.59,
+    "ecart_md": 238.89,
     "postes": {
      "économies et recettes non détaillées ou non créditées": 137.0,
      "mesures juridiquement fragiles": 9.0,
      "chiffres corrigés par un repère": 12.41,
-     "mesures que le candidat ne chiffre pas": 44.73,
+     "mesures que le candidat ne chiffre pas": 31.03,
      "autres lectures de l'auteur": 41.0,
      "hausse déjà votée, commune à tous": 8.46
     },
