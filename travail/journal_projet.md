@@ -525,3 +525,9 @@ Détail daté des opérations de la mise à jour de novembre. Les décisions cor
 - Affichage : les messages clés du rapport arrondissaient encore la part des montants enjolivés, contre la règle 3 du § 9 de la méthode (décimale tronquée) ; corrigé, première occurrence à cet endroit, aucune consigne ajoutée.
 - Gel de la semaine des scrutins redaté par Nicolas (12 h 35) : 10-11 avril et 24-25 avril 2027.
 - Consignes : aucune ajoutée, aucune retirée.
+
+### 26/12/2026, 14 h 58 (horloge du système) : passation
+
+- Nouvelle conversation de production, ouverte par Nicolas le 26/12/2026 à 14 h 53 ; la précédente (du 25/12, 18 h 41, au 26/12, 13 h 15) est arrêtée. Règles inchangées : tout sur des branches, chaque cas au registre avant calcul, aucune fusion sans son accord sur une question qui nomme la branche.
+- État vérifié sur deux clones neufs : `main` à 79401941, chaîne rejouée sans le site, tous contrôles au vert, relevé des changements vide, aucun fichier modifié. Autres branches : `passation-2026-12-26`, reprise comme base du premier lot, et `regles-b-e-2026-12-22`, mise de côté et non reprise. Dépôt privé des sources : branche principale aux copies de l'après-midi.
+- Programme donné par Nicolas, dans l'ordre : CRDS de la prime d'activité (A-2026-12-26-14), petits restes de la passation, absences relevées par la passe du 25/12/2026.
