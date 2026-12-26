@@ -792,7 +792,7 @@ Aucune incohérence retenue dans les documents lus.
 
 ### Fabien Roussel
 
-- **Construction de logements** (deux montants). Le résumé du Plan Climat écrit 300 000 logements neufs par an à partir de 2030 ; le compte rendu du grand oral de la FNAIM, comme l'index des propositions, écrit deux millions de logements en cinq ans.
+- **Construction de logements** (deux montants). Le résumé du Plan Climat écrit 300 000 logements neufs par an à partir de 2030 ; le compte rendu du grand oral de la FNAIM, comme l'index des propositions, écrit deux millions de logements en cinq ans. Au grand oral de la Fédération française du bâtiment, le 19 novembre 2026, le compte rendu de sa campagne donnait « entre 400 000 et 500 000 logements » par an : le bas de cette fourchette correspond aux deux millions en cinq ans.
   - « 300 000 logements neufs seront construits chaque année dès 2030 pour répondre à l’actuelle crise d’accès. » (S560, p. 4, « Bâtiment »)
   - « Il propose deux millions de logements en cinq ans, un million dans le parc social et un million dans le privé » (S566, compte rendu du grand oral de la FNAIM (8 décembre 2026))
 - **Rénovation des collèges, des lycées et des écoles** (deux montants). Le Plan Jeunesse chiffre la rénovation des collèges et des lycées à 5 Md€ par an de prêts à taux zéro ; le résumé du Plan Climat porte à 10 Md€ par an la part du Fonds vert pour les écoles, les collèges et les lycées, sans dire qu'il remplace le premier.
@@ -4116,6 +4116,12 @@ Les changements de résultat de la grille que les corrections ci-dessous décriv
 *En bref : Lisnard : défense à 3 % du PIB en trois ans comptée 15,1 Md€ au-delà de la hausse déjà votée, comme chez Attal. Solde vérifié de -235,09 à -250,19 Md€ ; aucun mot ne change.*
 
 **David Lisnard : la défense à 3 % du PIB est comptée (26 décembre 2026).** Son mouvement écrit, dans son compte rendu du meeting de Lyon publié le 18 décembre 2026, que le candidat « a annoncé sa volonté de porter l'effort de défense à 3 % du PIB en trois ans ». La transcription du discours ne contient pas ce chiffre, et nous ne comptions donc rien depuis le 19 décembre. Trois faits changent ce choix : dans un entretien du 22 mars 2025, il demandait déjà de porter la défense « à 3,5 % du PIB », sans échéance ; une chronique signée de lui, le 6 mars 2026, donne l'ordre de grandeur de ce niveau, au conditionnel ; et une ligne d'un autre candidat, Fabien Roussel, est déjà comptée sur le seul compte rendu de sa campagne. La loi votée en août 2026 porte la défense à 2,5 % du PIB, une hausse comptée à tous : nous comptons ce que David Lisnard y ajoute, 15,1 Md€, le même calcul que pour Gabriel Attal. Son solde vérifié passe de -235,1 à -250,2 Md€ ; aucun mot ne change. Si le candidat ne confirmait pas ce chiffre, la ligne serait retirée. Choix de l'auteur du 26/12/2026.
+
+<!--c:C-2026-12-26-20-->
+
+*En bref : Roussel : « entre 400 000 et 500 000 logements » par an (19/11/2026) ajouté au constat sur la construction de logements. Aucun montant ne change.*
+
+**Fabien Roussel, construction de logements (26 décembre 2026).** Un troisième chiffre est ajouté au constat déjà publié : au grand oral de la Fédération française du bâtiment, le 19 novembre 2026, il a fixé l'objectif de « construire entre 400 000 et 500 000 logements » par an, selon le compte rendu de sa campagne. Le bas de cette fourchette correspond aux deux millions de logements en cinq ans de son site ; le Plan Climat écrit toujours 300 000 par an. Aucun montant ne change : nous comptons les 15 milliards d'euros d'aides par an qu'il annonce.
 
 #### 23 décembre 2026
 
