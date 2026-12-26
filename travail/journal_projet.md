@@ -574,3 +574,6 @@ Détail daté des opérations de la mise à jour de novembre. Les décisions cor
 - Décisions de Nicolas de 17 h 40 saisies (A-2026-12-26-42 et 43). Branche `debats-criteres-2026-12-27`, chaîne complète verte et rejouée sans fichier modifié, datée du 27/12/2026, non fusionnée.
 - Pour la prochaine fenêtre de méthode : écrire au § 2 que le chiffrage d'un tiers se prend dans son édition la plus récente (principe A-2026-12-05-40, au registre seulement).
 - Consignes : aucune ajoutée, aucune retirée.
+- 27/12/2026, 00 h 08 (horloge lue avant d'écrire). Branche `chiffrages-tiers-2026-12-28`, partie du lot du 27/12, datée du 28/12 : passe sur les chiffrages de l'Institut Montaigne de 2022 et de 2024 pour tous les candidats (registre A-2026-12-26-48 à 66, écrites avant calcul ; contre-avis à l'aveugle sur douze cas). Sept cas concordants saisis, deux cités sans être comptés, trois laissés à Nicolas. Extraits : dépôt privé, branche `copies-2026-12-27`. Rien n'est fusionné.
+- Pour la prochaine fenêtre de méthode : la règle 17 d, lue à la lettre, contredit l'usage qui prend l'estimation basse et l'estimation haute d'un même tiers ; et rien n'écrit quand une recette précise se crédite alors que sa contrepartie est sans montant (quotient conjugal de Jean-Luc Mélenchon ; quotient familial de David Lisnard).
+
