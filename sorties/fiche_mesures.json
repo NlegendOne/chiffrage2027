@@ -6330,6 +6330,25 @@
     "phare": false,
     "hors_annonce": false,
     "hors_mesure": false
+   },
+   {
+    "id": "L-65",
+    "rang": 31,
+    "theme": "Retraites",
+    "libelle": "Âge légal de départ porté à 65 ans",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 13.7,
+    "compte": "+13,7",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le candidat défend un âge légal de départ à 65 ans, à décider avant toute réforme d'ensemble des retraites (pages de son mouvement, mises à jour les 27/11 et 17/12/2026) ; il ne donne ni calendrier ni montant, et la réforme d'ensemble qu'il annonce n'est pas publiée au 26/12/2026. Même repère que pour Édouard Philippe : 20,7 Md€ à l'horizon 2032 pour le report de 62 à 65 ans, moins environ 7 Md€ déjà acquis à 64 ans (Institut Montaigne, 2022). Nous comptons 13,7 Md€ : une mesure sans calendrier est supposée en vigueur en 2032, et notre incertitude profite au candidat (méthode, § 2). Autre hypothèse : 17 - 7 = 10 Md€ (même source). Les 43,5 années de cotisation citées par deux comptes rendus de son mouvement ne sont pas chiffrées : le repère ne porte que sur l'âge. Rien n'indique que ses 200 Md€ d'économies comprennent cette mesure : la liste qui en fonde la première tranche ne porte ni sur les pensions ni sur l'âge. Historique : jusqu'au 26/12/2026, la mesure était citée sans être comptée, faute de calendrier ; choix de l'auteur du 26/12/2026, pour la traiter comme chez Édouard Philippe."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
    }
   ],
   "zemmour": [

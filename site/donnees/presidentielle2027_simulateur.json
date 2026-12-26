@@ -6661,10 +6661,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -248.79,
-          "solde_2032_points": -8.24,
-          "solde_avec_fragiles_md": -246.0,
-          "solde_avec_fragiles_points": -8.15,
+          "solde_2032_md": -235.09,
+          "solde_2032_points": -7.78,
+          "solde_avec_fragiles_md": -232.3,
+          "solde_avec_fragiles_points": -7.69,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -6682,7 +6682,7 @@
             "solde_points": 0.13,
             "annonces_chiffrees": 15,
             "mention": null,
-            "ecart_md": 252.59,
+            "ecart_md": 238.89,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -6698,7 +6698,7 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 44.73
+                "montant_md": 31.03
               },
               {
                 "poste": "autres lectures de l'auteur",
@@ -6713,7 +6713,7 @@
             "annonce_globale": null,
             "bilan_candidat": null
           },
-          "solde_strict_md": -251.79,
+          "solde_strict_md": -238.09,
           "credite_au_seul_chiffre_md": 3.0
         },
         "il_dit_vrai": {
@@ -6768,7 +6768,7 @@
           ]
         },
         "remarques": [
-          "Non chiffrées (0) : âge légal de départ à 65 ans (ni calendrier ni montant ; le passage de 64 à 65 ans vaut 10 à 13,7 Md€ en 2032 selon l'Institut Montaigne, 2022, repère compté chez Édouard Philippe, qui donne un horizon), barème des successions, défense au-delà de la hausse déjà votée, magistrats, médecins, versement automatique des prestations, énergies renouvelables ramenées « dans le droit commun » (sommes réinvesties dans le nucléaire selon le programme ; 6 Md€ d'économies selon sa liste du 20/01/2026 : la moins favorable des deux affectations est retenue), objectif de 40 % des retraites capitalisées (116 Md€, sans calendrier) ; CSG des actifs ramenée de 9,2 % à 6,2 % (Lyon, 13/12/2026), lue comme comprise dans les 120.",
+          "Non chiffrées (0) : barème des successions, défense au-delà de la hausse déjà votée, magistrats, médecins, versement automatique des prestations, énergies renouvelables ramenées « dans le droit commun » (sommes réinvesties dans le nucléaire selon le programme ; 6 Md€ d'économies selon sa liste du 20/01/2026 : la moins favorable des deux affectations est retenue), objectif de 40 % des retraites capitalisées (116 Md€, sans calendrier) ; CSG des actifs ramenée de 9,2 % à 6,2 % (Lyon, 13/12/2026), lue comme comprise dans les 120.",
           "Condition de cinq ans de résidence (8 Md€ annoncés, 2,7 après vérification) : classée juridiquement fragile, comme chez Retailleau, donc exclue du solde ; son montant reste confronté pour « Chiffres fiables ? ». À Lyon, le 13/12/2026, il a parlé de dix ans, sans montant : la ligne reste lue sur la page de son mouvement.",
           "doublement des procureurs chiffré par l'auteur ; les autres magistrats restent non chiffrés.",
           "Entretien au Figaro Magazine du 26/11/2026 (sécurité, justice, immigration) : aucun montant budgétaire nouveau. Mesures nouvelles sans montant, non chiffrées : réseau d'établissements disciplinaires pour jeunes délinquants, revalorisation financière des enquêteurs, fin de la carte scolaire « au moins en milieu urbain », titres de séjour légaux « en dessous de 100 000 par an ». Économie annoncée sans montant, non créditée : détenus dangereux accueillis dans les prisons de pays partenaires contre « un accord financier inférieur à 130 euros par place ». Les « 30 000 places de prison » qui « manquent » sont un constat : l'engagement compté reste celui de son site, vingt mille places.",
