@@ -548,3 +548,9 @@ Détail daté des opérations de la mise à jour de novembre. Les décisions cor
 - Fusion sur `main` (d850fb52) de `crds-prime-2026-12-26`, `petits-restes-2026-12-26` et `absences-textes-2026-12-26`, accord de Nicolas du 26/12/2026, 15 h 39. En ligne et vérifiée à 15 h 43.
 - `lisnard-defense-2026-12-26` : Nicolas penche pour la ligne, s'il existe au moins une citation du candidat. Trouvée dans un entretien au Diplomate du 22/03/2025 (S659, 3,5 % du PIB, sans échéance) ; aucun chiffre dans les discours de Lyon et de La Gagne. Source ajoutée à la ligne et à la fiche, montant inchangé. Fusion : à Nicolas.
 - Consignes : aucune ajoutée, aucune retirée.
+
+### 26/12/2026, 16 h 57 (horloge du système) : défense de David Lisnard fusionnée
+
+- `lisnard-defense-2026-12-26` fusionnée sur `main` (bd53fce0), accord de Nicolas de 16 h 54 ; en ligne et vérifiée. Les quatre lots de l'après-midi sont publiés.
+- Cette entrée et celle du registre sont sur `registre-2026-12-26-soir`, qui part avec le prochain lot.
+- Consignes : aucune ajoutée, aucune retirée.
