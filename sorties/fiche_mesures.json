@@ -2758,7 +2758,7 @@
     "facon": "non",
     "verdict": null,
     "detail": [
-     "Le candidat chiffre à 22 Md€ le « rabotage et la suppression des niches fiscales et sociales les plus injustes ». Les niches ont été nommées en conférence de presse le 14 octobre 2026 (S446, à 50 min 42 : crédit d'impôt recherche, pacte Dutreil, crédit d'impôt pour l'emploi à domicile, niche Copé, « retraite et épargne salariale » (transcription automatique, peu claire à cet endroit), cotisations patronales sur les heures supplémentaires, exonérations ramenées de 3 à 2 SMIC, assurance-vie, démembrement, « et cetera »), à « raboter », sans taux ni montant par niche, et sans dire lesquelles seraient supprimées. Un rabot sans taille ne se chiffre pas sur une donnée officielle ; le seul élément qui a une taille, les exonérations ramenées à 2 SMIC, est compté sur sa propre ligne. Nous ne comptons rien ici (méthode, § 2, règle 19). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : jusqu'au 7 décembre 2026, la ligne n'était pas comptée, faute de liste dans le document écrit ; du 7 au 11 décembre 2026, elle était comptée au chiffre du candidat, la liste étant connue (choix de l'auteur du 11/12/2026)."
+     "Le candidat chiffre à 22 Md€ le « rabotage et la suppression des niches fiscales et sociales les plus injustes ». Les niches ont été nommées en conférence de presse le 14 octobre 2026 (S446, à 50 min 42 : crédit d'impôt recherche, pacte Dutreil, crédit d'impôt pour l'emploi à domicile, niche Copé, « retraite et épargne salariale » (transcription automatique, peu claire à cet endroit), cotisations patronales sur les heures supplémentaires, exonérations ramenées de 3 à 2 SMIC, assurance-vie, démembrement, « et cetera »), à « raboter », sans taux ni montant par niche. Un rabot sans taille ne se chiffre pas sur une donnée officielle. Deux éléments ont une taille et sont comptés sur leur propre ligne : les exonérations ramenées à 2 SMIC, et le crédit d'impôt recherche, que son plan sur l'enseignement supérieur supprime. Nous ne comptons rien d'autre ici (méthode, § 2, règle 19). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : jusqu'au 7 décembre 2026, la ligne n'était pas comptée, faute de liste dans le document écrit ; du 7 au 11 décembre 2026, elle était comptée au chiffre du candidat, la liste étant connue (choix de l'auteur du 11/12/2026)."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -3721,6 +3721,44 @@
     "phare": false,
     "hors_annonce": false,
     "hors_mesure": false
+   },
+   {
+    "id": "M-recherche",
+    "rang": 61,
+    "theme": null,
+    "libelle": "Recherche : part publique portée à 1,5 % du PIB en 2032",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -16.61,
+    "compte": "-16,6",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le candidat écrit : « Nous porterons l'effort de recherche et développement (R&D) à au moins 3 % du PIB, dont 1,5 % pour le secteur public en 2032 » (plan « Enseignement supérieur et recherche »). Il ne donne aucun coût : la part publique, qui a une cible et une année, est chiffrée par l'auteur, comme la culture à 1 % du PIB. Niveau actuel : les administrations financent 27,8 Md€ de recherche, 0,95 % du PIB en 2024 (service statistique du ministère chargé de la recherche, novembre 2026). L'écart à 1,5 %, 0,55 point, x 30,2 Md€ le point (valeur du point de PIB dans tout le rapport) = 16,61 Md€. Le plan ne dit pas si la part « pour le secteur public » est celle qu'il finance ou celle qu'il réalise : nous retenons la première, la plus favorable au candidat. Autre hypothèse, la recherche réalisée par les administrations (22,1 Md€, 0,75 %) : 0,75 point, soit 22,65 Md€. Les « dotations récurrentes » promises aux universités et aux instituts sont lues comme comprises dans cet effort. Une petite part peut recouper d'autres lignes (places d'université, point d'indice, recherche des plans automobile et textile), sans que rien ne permette de la mesurer. La part des entreprises n'est pas une dépense publique : elle n'est pas comptée. Nicolas Dupont-Aignan et Natacha Polony ont le même objectif de 3 % sans dire la part publique : rien n'est compté chez eux. Deux calculs indépendants donnent le même résultat. Historique : mesure relevée le 25/12/2026 ; choix de l'auteur du 26/12/2026."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "M-cir",
+    "rang": 62,
+    "theme": null,
+    "libelle": "Suppression du crédit d'impôt recherche",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 7.382,
+    "compte": "+7,4",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le candidat écrit : « Nous supprimerons le Crédit d'impôt recherche au profit de dotations récurrentes à hauteur des besoins pour les universités et instituts de recherche » (plan « Enseignement supérieur et recherche »). Il ne donne pas la recette. Une niche nommée et supprimée vaut son coût officiel (méthode, § 2) : 7,382 Md€ en 2027 (annexe du projet de loi de finances pour 2027, dépense fiscale n° 200302, sans le crédit d'impôt innovation). Nous comptons cette recette ; les dotations qu'elle finance sont comptées avec l'effort public de recherche, sur sa ligne. Elle fait partie des 22 Md€ de niches que le candidat annonce : son total annoncé ne change pas. En régime de croisière : les crédits d'impôt déjà acquis resteraient à payer les premières années. Historique : jusqu'au 26/12/2026, seule la liste dite en conférence de presse était connue, où ce crédit d'impôt est « à raboter » ; choix de l'auteur du 26/12/2026."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
    }
   ],
   "glucksmann": [
@@ -4546,7 +4584,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "La brochure du 2 décembre 2026 (p. 13) donne le coût : 2,5 Md€ par an, « entièrement financés par la baisse du nombre d'élèves dans les classes ces prochaines années, qui dégagera 4 Mds€ d'économies », sans dire sur quelle période. Une baisse d'effectifs ne donne pas d'économie dans nos calculs, pour tous les candidats : ce financement n'est pas crédité. Nous comptons 2,5 Md€ : un coût annoncé est compté en entier (méthode, § 2). Comme la mesure de même forme de Raphaël Glucksmann, il n'est pas confronté à un repère : le repère commun (Institut Montaigne, 2022, même repère que pour Édouard Philippe et David Lisnard) chiffre une hausse en pourcentage pour tous et ne couvre que le plancher de 200 €. La répartition de la part qui monte jusqu'à 500 € n'est pas publiée. Historique : jusqu'au 26/12/2026, le texte attribuait ce coût à l'entourage du candidat, cité par la presse en août 2026 (même montant), et citait le financement annoncé le 1er septembre 2026, « notamment par des économies sur les dépenses sociales »."
+     "La brochure du 2 décembre 2026 (p. 13) donne le coût : 2,5 Md€ par an, « entièrement financés par la baisse du nombre d'élèves dans les classes ces prochaines années, qui dégagera 4 Mds€ d'économies », sans dire sur quelle période. Une baisse d'effectifs ne donne pas d'économie dans nos calculs, pour tous les candidats : ce financement n'est pas crédité. Nous comptons 2,5 Md€ : un coût annoncé est compté en entier (méthode, § 2). Comme la mesure de même forme de Raphaël Glucksmann, il n'est pas confronté à un repère : le repère commun (Institut Montaigne, 2022, même repère que pour Édouard Philippe et David Lisnard) chiffre une hausse en pourcentage pour tous et ne couvre que le plancher de 200 €. La répartition de la part qui monte jusqu'à 500 € n'est pas publiée. À titre de comparaison, au calcul fait pour Bruno Retailleau, le seul plancher de 200 € nets pour tous vaut 2,16 Md€, avant cotisations (898 400 enseignants x 200 € x 12). L'économie de 4 Md€ a sa propre ligne : elle entre dans le total annoncé, pas dans le solde vérifié. Historique : jusqu'au 26/12/2026, le texte attribuait ce coût à l'entourage du candidat, cité par la presse en août 2026 (même montant), et citait le financement annoncé le 1er septembre 2026, « notamment par des économies sur les dépenses sociales »."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -4855,6 +4893,25 @@
     "phare": false,
     "hors_annonce": false,
     "hors_mesure": true
+   },
+   {
+    "id": "A-eleves",
+    "rang": 26,
+    "theme": null,
+    "libelle": "Baisse du nombre d'élèves, dite financer la hausse des professeurs : 4 Md€ d'économies",
+    "annonce_md": 4.0,
+    "annonce": "+4,0",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "non",
+    "verdict": null,
+    "detail": [
+     "La brochure du 2 décembre 2026 (p. 13) écrit que la baisse du nombre d'élèves « dégagera 4 Mds€ d'économies » et finance entièrement la hausse des professeurs. Cette économie n'est pas dans son tableau de 150 Md€ : elle entre dans ce que son programme annonce, à côté du coût de 2,5 Md€ qu'elle finance, soit un net annoncé de +1,5 Md€. La période n'est pas dite : le montant est lu comme annuel, en 2032. Nous n'en comptons rien dans le solde vérifié : une baisse d'effectifs ne donne pas d'économie dans nos calculs, pour tous les candidats. Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : jusqu'au 26/12/2026, son total annoncé portait le coût sans l'économie ; choix de l'auteur du 26/12/2026."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
    }
   ],
   "retailleau": [
@@ -5724,7 +5781,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat ne chiffre pas la mesure. Il la dit financée par la baisse du nombre d'élèves : « à taux d'encadrement constant, ce recul libère plus de 3 milliards d'euros par an en fin de quinquennat », ces moyens allant « jusqu'au dernier euro » aux rémunérations (mesure 15 de son site, S558). Une baisse d'effectifs ne donne pas d'économie dans nos calculs, pour tous les candidats : ce financement n'est pas crédité. Nous comptons le bas de sa fourchette : 898 400 enseignants (Institut Montaigne, 2022, effectifs de 2020) x 135 € x 12 = 1,46 Md€. Autre hypothèse, à 300 € : 3,23 Md€. Historique : jusqu'au 19/12/2026, le texte ne citait pas ce financement."
+     "Le candidat ne chiffre pas la mesure. Il la dit financée par la baisse du nombre d'élèves : « à taux d'encadrement constant, ce recul libère plus de 3 milliards d'euros par an en fin de quinquennat », ces moyens allant « jusqu'au dernier euro » aux rémunérations (mesure 15 de son site, S558). Une baisse d'effectifs ne donne pas d'économie dans nos calculs, pour tous les candidats : ce financement n'est pas crédité. Tout étant réaffecté, le net qu'il annonce est nul : rien n'entre dans son total annoncé, ni le coût, qu'il ne chiffre pas, ni l'économie. Nous comptons le bas de sa fourchette : 898 400 enseignants (Institut Montaigne, 2022, effectifs de 2020) x 135 € x 12 = 1,46 Md€. Autre hypothèse, à 300 € : 3,23 Md€. Historique : jusqu'au 19/12/2026, le texte ne citait pas ce financement."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -5767,6 +5824,25 @@
     "phare": false,
     "hors_annonce": false,
     "hors_mesure": false
+   },
+   {
+    "id": "R-jeunes",
+    "rang": 47,
+    "theme": null,
+    "libelle": "Jeunes sans activité : revenu d'engagement, sas de pré-apprentissage, prime à l'embauche (dits financés)",
+    "annonce_md": 0.0,
+    "annonce": "0,0",
+    "compte_md": -2.2,
+    "compte": "-2,2",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "La page de mesure (mise à jour le 24/09/2026) chiffre trois dépenses : « Le revenu d'engagement coûte au plus 0,8 milliard d'euros, le sas de pré-apprentissage 0,6, la prime à l'embauche de 7 000 euros versée à la sortie du parcours 0,8 au maximum. » Nous comptons 2,2 Md€, les trois plafonds : un coût annoncé est compté en entier (méthode, § 2). Le candidat dit l'ensemble « intégralement financé par le recentrage des aides versées aux moins de 25 ans, 5 milliards d'euros » : il ne nomme pas les aides supprimées, ce financement n'est donc pas crédité, comme pour les autres candidats. Son net annoncé étant nul, la mesure entre pour zéro dans son total annoncé. Son livret, plus récent, ne cite ni ces dépenses ni ces 5 Md€ ; il pose le même principe (« avant 25 ans, aucun revenu public sans formation, travail ou service ») à côté d'un compte social unique déjà compté 10 Md€ : les 5 Md€ peuvent y être en partie compris. Autre hypothèse, la plus favorable au candidat : 0, comme il le dit. Historique : mesure relevée le 25/12/2026 ; choix de l'auteur du 26/12/2026."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
    }
   ],
   "lisnard": [
@@ -5795,15 +5871,15 @@
     "rang": 1,
     "theme": null,
     "libelle": "200 Md€ d'économies « documentées » : part sans mesure nommée (hors lignes comptées à part)",
-    "annonce_md": 128,
-    "annonce": "+128,0",
+    "annonce_md": 95.5,
+    "annonce": "+95,5",
     "compte_md": 0,
     "compte": "0,0",
     "fragile": false,
     "facon": "non",
     "verdict": null,
     "detail": [
-     "Le candidat annonce 200 Md€ d'économies par an en fin de quinquennat, dont 80 Md€ dès la première année. Une liste projetée le 20 janvier 2026 nomme dix économies, pour 53 à 65 Md€ ; avec les agents publics en moins, chiffrés à Lyon le 13 décembre 2026, elles ont chacune leur ligne. Restent 128 Md€ sans mesure nommée : ils ne sont pas comptés. Autre hypothèse, la plus favorable au candidat : ces 128 Md€ sont comptés. Historique : 192 Md€ non détaillés jusqu'au 14/12/2026, la liste du 20 janvier 2026 n'ayant pas été lue jusque-là."
+     "Le candidat annonce 200 Md€ d'économies par an en fin de quinquennat, dont 80 Md€ dès la première année. Une liste projetée le 20 janvier 2026 nomme dix économies, pour 53 à 65 Md€ ; avec les agents publics en moins, chiffrés à Lyon le 13 décembre 2026, elles ont chacune leur ligne. Restent 95,5 Md€ sans mesure nommée : ils ne sont pas comptés. Autre hypothèse, la plus favorable au candidat : ces 95,5 Md€ sont comptés. Historique : 128 Md€ non détaillés du 14 au 26/12/2026, avant que ses 45 Md€ sur les organismes d'État remplacent les 10 à 15 de la liste de janvier ; 192 Md€ non détaillés jusqu'au 14/12/2026, la liste du 20 janvier 2026 n'ayant pas été lue jusque-là."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -5900,7 +5976,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Mesure précise (hausse de 20 % des rémunérations enseignantes, sur cinq ans), que le candidat ne chiffre pas. Il la dit financée en partie par la baisse du nombre d'élèves : « 6 milliards d'euros d'économies attendues de la baisse démographique, à encadrement constant », dont « au moins deux milliards au reste de la réforme, notamment aux rémunérations » (entretien à Valeurs actuelles, repris par son mouvement le 18/12/2026, S555). Une baisse d'effectifs ne donne pas d'économie dans nos calculs, pour tous les candidats : ce financement n'est pas crédité, et la hausse est comptée en entier. Chiffrage d'un tiers (Institut Montaigne, 2022) : 6,67 Md€ pour +20 % à tous les enseignants en activité du primaire et du secondaire. Nous comptons 6,67 Md€. Autre hypothèse : 7,3 Md€, supérieur compris. Même repère que pour Édouard Philippe. Historique : jusqu'au 19/12/2026, le texte disait que le candidat ne donnait pas le financement ; jusqu'au 16/12/2026, rien n'était compté, la hausse étant lue comme comprise dans les 40 Md€ de « modernisation » ; aucune source ne dit que ces 40 Md€ financent des hausses de rémunération. Jusqu'au 6 décembre 2026, 5,1 Md€, estimation faite pour une hausse concentrée sur les débuts et milieux de carrière, que le candidat n'annonce pas."
+     "Mesure précise (hausse de 20 % des rémunérations enseignantes, sur cinq ans), que le candidat ne chiffre pas. Il la dit financée en partie par la baisse du nombre d'élèves : « 6 milliards d'euros d'économies attendues de la baisse démographique, à encadrement constant », dont « au moins deux milliards au reste de la réforme, notamment aux rémunérations » (entretien à Valeurs actuelles, repris par son mouvement le 18/12/2026, S555). Une baisse d'effectifs ne donne pas d'économie dans nos calculs, pour tous les candidats : ce financement n'est pas crédité, et la hausse est comptée en entier. Ces 6 Md€ n'entrent pas non plus dans son total annoncé : rien ne dit qu'ils s'ajoutent à ses 200 Md€ d'économies, qui portent sur toute la dépense publique (pas de double compte, méthode, § 2). Chiffrage d'un tiers (Institut Montaigne, 2022) : 6,67 Md€ pour +20 % à tous les enseignants en activité du primaire et du secondaire. Nous comptons 6,67 Md€. Autre hypothèse : 7,3 Md€, supérieur compris. Même repère que pour Édouard Philippe. Historique : jusqu'au 19/12/2026, le texte disait que le candidat ne donnait pas le financement ; jusqu'au 16/12/2026, rien n'était compté, la hausse étant lue comme comprise dans les 40 Md€ de « modernisation » ; aucune source ne dit que ces 40 Md€ financent des hausses de rémunération. Jusqu'au 6 décembre 2026, 5,1 Md€, estimation faite pour une hausse concentrée sur les débuts et milieux de carrière, que le candidat n'annonce pas."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -6093,7 +6169,7 @@
      "59 700 € par poste (calcul de l'auteur, méthode, § 2 : rémunération des salariés des administrations publiques en 2025, cotisations employeur comprises, divisée par leur emploi en équivalent temps plein, Insee, comptes nationaux ; même coût par poste pour tous les candidats) ; 450 000 postes = 26,87 Origine : calcul de l'auteur à partir de données officielles (Insee), 2025.",
      "Dans le solde de 2032 : Le candidat annonce un objectif de 450 000 postes d'agents publics en moins « à la fin du quinquennat », pour « une économie de 30 milliards d'euros par an » (discours de Lyon du 13/12/2026, lu par sa transcription, qui écrit « 4500 postes » par erreur). Repère : 450 000 x 59 700 € par poste (méthode, § 2) = 26,87 Md€, le même coût par poste que pour tous les candidats. Nous comptons 26,87 Md€, le repère : le montant annoncé le dépasse de 3,13 Md€. Même traitement que la ligne des 400 000 départs non remplacés de Bruno Retailleau. Ces postes font partie de ses 200 Md€ d'économies, dont la part non détaillée est réduite d'autant. Le candidat veut aussi des fonctionnaires « bien mieux payés » et décrit, pour la mairie de Cannes, un partage des économies de non-remplacement dont une moitié revient aux agents (discours de la Mutualité du 20/01/2026) ; il ne donne aucune part pour l'État : rien n'est déduit de ces 26,87 Md€. Historique : jusqu'au 14/12/2026, la ligne portait « 400 000 à 450 000 » agents en moins, sans montant du candidat (page de son mouvement du 27/11/2026), et l'auteur comptait 400 000 x 59 700 € = 23,88 Md€."
     ],
-    "phare": true,
+    "phare": false,
     "hors_annonce": false,
     "hors_mesure": false
    },
@@ -6178,20 +6254,20 @@
     "id": "L-agences",
     "rang": 22,
     "theme": null,
-    "libelle": "Suppression et fusion des agences et opérateurs",
-    "annonce_md": 12.5,
-    "annonce": "+12,5",
+    "libelle": "Organismes d'État : suppression et fusion des agences et opérateurs",
+    "annonce_md": 45,
+    "annonce": "+45,0",
     "compte_md": 3.0,
     "compte": "+3,0",
     "fragile": false,
     "facon": "confrontee",
     "verdict": "Surestimé",
     "detail": [
-     "Verdict : surestimé (écart de 9,5 à 10,5 Md€).",
-     "Gouvernement : 2 à 3 Md€ pour des suppressions ou fusions d'agences (ministre des Comptes publics, juillet 2025, d'après Public Sénat). Les 86 à 110 Md€ que cite le candidat sont pour l'essentiel des budgets d'intervention, qui ne disparaissent pas avec les structures. Écart : de 9,5 à 10,5 Md€ (12,5 - 3 ; 12,5 - 2). Origine : chiffrage d'un promoteur (gouvernement), 2025.",
-     "Dans le solde de 2032 : Le candidat annonce 10 à 15 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Montant confronté : 12,5 Md€, le milieu de sa fourchette. Repère : même repère que pour Bruno Retailleau et Nicolas Dupont-Aignan, le chiffre du gouvernement pour des suppressions ou fusions d'agences, 2 à 3 Md€ ; les budgets d'intervention de ces agences (86 à 110 Md€ selon le candidat) ne disparaissent pas avec leurs structures. Nous comptons 3 Md€, avec le plus petit écart de nos fourchettes (9,5 Md€) : notre incertitude profite au candidat. Autre hypothèse : 2 Md€ (écart de 10,5 Md€). La page de questions de son mouvement (mise à jour le 27/11/2026) rapporte un autre montant, dit à Saint-Raphaël le 3 juillet 2026 : « un point et demi de PIB, soit au moins 45 milliards d'euros » attendus de 1 153 organismes d'État, sans horizon. Il n'est pas confronté à ce jour : on ne sait pas s'il vaut pour 2032, ni s'il recoupe les 450 000 postes en moins, comptés à part. Historique : ligne entrée le 14/12/2026, à la lecture de la liste projetée le 20/01/2026 ; jusque-là, cette économie était comprise dans le total non détaillé."
+     "Verdict : surestimé (écart de 42 à 43 Md€).",
+     "Gouvernement : 2 à 3 Md€ pour des suppressions ou fusions d'agences (ministre des Comptes publics, juillet 2025, d'après Public Sénat). Les 86 à 110 Md€ que cite le candidat sont pour l'essentiel des budgets d'intervention, qui ne disparaissent pas avec les structures. Écart : de 42 à 43 Md€ (45 - 3 ; 45 - 2). Origine : chiffrage d'un promoteur (gouvernement), 2025.",
+     "Dans le solde de 2032 : Le candidat annonce « au moins » 45 Md€, un point et demi de PIB, à propos des 1 153 organismes d'État (discours de Saint-Raphaël du 3 juillet 2026, passage écouté par l'auteur le 26/12/2026, montant repris par une page de son mouvement mise à jour le 27/11/2026). Il ne donne pas d'horizon : la mesure est supposée en vigueur en 2032 (méthode, § 2). Montant confronté : 45 Md€. Repère : même repère que pour Bruno Retailleau et Nicolas Dupont-Aignan, le chiffre du gouvernement pour des suppressions ou fusions d'agences, 2 à 3 Md€ ; les budgets d'intervention de ces agences (86 à 110 Md€ selon le candidat) ne disparaissent pas avec leurs structures. Nous comptons 3 Md€, avec le plus petit écart de nos fourchettes (42 Md€) : notre incertitude profite au candidat. Autre hypothèse : 2 Md€ (écart de 43 Md€). Recoupement possible avec ses 450 000 postes en moins, 30 Md€ comptés et confrontés à part : l'exemple qu'il donne dans ce discours est la suppression de 4 000 agents sur 8 000 dans les agences régionales de santé, mais il annonce ces postes sur les trois fonctions publiques et ne publie pas la part commune (non trouvé). Si les 30 Md€ étaient tous dans les 45, il en resterait 15 à confronter, et l'écart serait de 12 Md€. Ce montant fait partie de ses 200 Md€ d'économies, dont la part non détaillée est réduite d'autant. Historique : du 14 au 26/12/2026, la ligne confrontait 12,5 Md€, le milieu des 10 à 15 Md€ d'une liste projetée le 20/01/2026 pour la première année ; choix de l'auteur du 26/12/2026."
     ],
-    "phare": false,
+    "phare": true,
     "hors_annonce": false,
     "hors_mesure": false
    },
