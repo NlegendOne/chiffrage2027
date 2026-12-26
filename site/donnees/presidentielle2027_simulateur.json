@@ -1,6 +1,6 @@
 {
   "meta": {
-    "date_recherche": "2026-12-26",
+    "date_recherche": "2026-12-27",
     "version": "données du 12/12/2026 (méthode gelée le 15/11/2026 ; corrections du 29 novembre et du 5 décembre 2026 : dernières sources relues sur les documents, agrégateurs retirés, six cas laissés ouverts tranchés ; une erreur d'attribution corrigée et un repère introuvable retiré ; fiche de Gabriel Attal refaite sur sa brochure du 2 décembre 2026 ; précisions de méthode du 5 décembre 2026, dont un seuil de 3 % sous lequel un écart est tenu pour nul ; soldes modifiés pour Gabriel Attal, David Lisnard, Jean-Luc Mélenchon, Édouard Philippe, Bruno Retailleau, Marine Tondelier et Éric Zemmour ; une lettre modifiée, « Chiffres fiables ? » de Gabriel Attal, de D à C ; variantes de calcul et libellés de cinq verdicts corrigés le 6 décembre 2026, sans solde ni lettre modifiés ; précédente version publiée : données du 28/11/2026)",
     "perimetre": "Élection présidentielle française des 11 et 25 avril 2027. Depuis le 10/12/2026, le dossier analyse les candidats déclarés qui obtiennent au moins 2 % des suffrages exprimés dans au moins une hypothèse de premier tour d'un sondage d'intentions de vote publié dans les trois derniers mois, dont la notice est déposée à la Commission des sondages (méthode, § 1). Jusque-là, il analysait les candidats au-dessus de 3 % de moyenne des sondages et des candidats ajoutés par l'auteur (liste du 15/11/2026). Un candidat qui ne remplit plus le critère garde sa fiche, hors grille, avec son statut daté.",
     "reference_pib": {
@@ -184,7 +184,7 @@
       "S326",
       "S327"
     ],
-    "date_mise_a_jour": "2026-12-26",
+    "date_mise_a_jour": "2026-12-27",
     "sources_lot_correctif_r32": [
       "S345",
       "S346",
@@ -887,10 +887,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -97.38,
-          "solde_2032_points": -3.22,
-          "solde_avec_fragiles_md": -84.26,
-          "solde_avec_fragiles_points": -2.79,
+          "solde_2032_md": -112.38,
+          "solde_2032_points": -3.72,
+          "solde_avec_fragiles_md": -99.26,
+          "solde_avec_fragiles_points": -3.29,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -925,17 +925,17 @@
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "floues créditées au montant du candidat",
-              "solde_md": 26.45,
+              "solde_md": 11.45,
               "lettre": "C",
-              "solde_avec_fragiles_md": 39.57,
-              "lettre_avec_fragiles": "B"
+              "solde_avec_fragiles_md": 24.57,
+              "lettre_avec_fragiles": "C"
             },
             {
               "variante": "floues et totaux non détaillés crédités",
-              "solde_md": 30.05,
+              "solde_md": 15.05,
               "lettre": "C",
-              "solde_avec_fragiles_md": 43.17,
-              "lettre_avec_fragiles": "B"
+              "solde_avec_fragiles_md": 28.17,
+              "lettre_avec_fragiles": "C"
             }
           ],
           "annonce": {
@@ -943,7 +943,7 @@
             "solde_points": 3.49,
             "annonces_chiffrees": 123,
             "mention": null,
-            "ecart_md": 202.65,
+            "ecart_md": 217.65,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -956,6 +956,10 @@
               {
                 "poste": "chiffres corrigés par un repère",
                 "montant_md": 1.39
+              },
+              {
+                "poste": "mesures que le candidat ne chiffre pas",
+                "montant_md": 15.0
               },
               {
                 "poste": "autres lectures de l'auteur",
@@ -976,7 +980,7 @@
               "pourquoi": "les retraites du dossier d'octobre (+5,5 net) sont remplacées par le projet du 17/11/2026 (-10,1), les 12 Md€ par an réaffectés au fonds de capitalisation sortent des comptes publics (-12), la suppression des intercommunalités et des métropoles (1,25) a été abandonnée le 24/11/2026 et la baisse de l'impôt sur les sociétés des TPE et PME annoncée le 25/11/2026 coûte 6,2"
             }
           },
-          "solde_strict_md": -118.92,
+          "solde_strict_md": -133.92,
           "credite_au_seul_chiffre_md": 21.54
         },
         "il_dit_vrai": {
@@ -1037,7 +1041,7 @@
           "Lignes retirées par rapport à la version du 16/11/2026 : enveloppes connues par la presse (20 Md€ d'impôts de production, 30 Md€ de baisses, 15 Md€ de droits nouveaux), part non rattachée des 140 Md€, 200 000 postes (compris dans les lignes d'effectifs du dossier, en variante seulement), « priorité nationale » (29) et Union européenne (9), remplacées par les lignes détaillées du dossier.",
           "Le 24/11/2026, la candidate a remplacé la suppression des intercommunalités et des métropoles (1,25 Md€ au dossier du 6 octobre) par la liberté des maires d'y adhérer ou d'en sortir ; la ligne ne compte plus.",
           "Peines plancher : absentes du dossier chiffré du 6 octobre 2026 ; non comptées faute de source primaire.",
-          "Site de campagne de la candidate (marinelepen.com), lu en entier le 25/12/2026 : 21 articles, 11 pages fixes et 17 documents de campagne ; ses vidéos ne sont pas visionnées. Mesures sans montant, non chiffrées (0) : exonération des plus-values immobilières après 15 ans de détention au lieu de 30 (discours de Hénin-Beaumont, 13/09/2026) ; « 100 000 logements sociaux par an », une partie des missions du 1 % logement étant reprise par la Caisse des dépôts (article du 19/11/2026) ; dans le projet de retraites (article du 24/11/2026) : majoration de pension portée de 10 à 12 % pour les mères de trois enfants, exemption de cotisations de retraite et de chômage pour qui a tous ses droits et continue à travailler, indexation de toutes les pensions garantie pendant cinq ans, trimestre validé par un mi-temps de trois mois, cumul emploi-retraite assoupli ; la candidate ne dit pas si le coût brut de 18,6 Md€ annoncé pour ce projet les comprend. Aussi sans montant : règle d'or adoptée par référendum, allocation sociale unique, une infirmière scolaire dans chaque établissement."
+          "Site de campagne de la candidate (marinelepen.com), lu en entier le 25/12/2026 : 21 articles, 11 pages fixes et 17 documents de campagne ; ses vidéos ne sont pas visionnées. Mesures sans montant, non chiffrées (0) : exonération des plus-values immobilières après 15 ans de détention au lieu de 30 (discours de Hénin-Beaumont, 13/09/2026) ; « 100 000 logements sociaux par an », une partie des missions du 1 % logement étant reprise par la Caisse des dépôts (article du 19/11/2026) ; dans le projet de retraites (article du 24/11/2026) : majoration de pension portée de 10 à 12 % pour les mères de trois enfants, exemption de cotisations de retraite et de chômage pour qui a tous ses droits et continue à travailler, indexation de toutes les pensions garantie pendant cinq ans, trimestre validé par un mi-temps de trois mois, cumul emploi-retraite assoupli ; la candidate ne dit pas si le coût brut de 18,6 Md€ annoncé pour ce projet les comprend. Aussi sans montant : règle d'or adoptée par référendum, allocation sociale unique, une infirmière scolaire dans chaque établissement. Débat télévisé du 16/11/2026 (S660), deux mesures non chiffrées (0) : revenu des apprentis et alternants relevé de 230 à 330 € selon l'âge, sans dire qui paie de l'employeur ou de l'État ; trains gratuits pour les jeunes aux heures creuses, sans âge ni coût."
         ],
         "documents_lus": [
           "S89",
@@ -1054,7 +1058,8 @@
           "S628",
           "S629",
           "S630",
-          "S631"
+          "S631",
+          "S660"
         ]
       },
       "lignes_verifiees": [
@@ -4554,7 +4559,7 @@
           ]
         },
         "remarques": [
-          "Mesures précises non chiffrées faute de donnée (comptées 0, ce qui flatte le solde) : donations, défense au-delà de la hausse déjà votée ; depuis la relecture du site du 06/12/2026 (18 pages) : premier achat des moins de 35 ans sans droits de mutation, prélèvement forfaitaire unique sur les loyers de location longue durée, IFI supprimé sur les logements loués en longue durée (ajouté le 7 décembre 2026 ; aucun chiffrage de cette seule exclusion trouvé), prêt à taux zéro à chaque naissance, temps partiel parental payé en entier pendant deux mois, répit de 15 jours par an pour les aidants, cumul de l'AAH et d'un salaire pendant un an, 100 000 places d'habitat inclusif d'ici 2035, 14 000 médecins formés par an, 20 000 assistants médicaux et 10 000 infirmiers en pratique avancée, 100 000 ingénieurs par an. La TVA des logements neufs reversée aux maires est un transfert entre administrations, sans effet sur le solde.",
+          "Mesures précises non chiffrées faute de donnée (comptées 0, ce qui flatte le solde) : donations, défense au-delà de la hausse déjà votée ; depuis la relecture du site du 06/12/2026 (18 pages) : premier achat des moins de 35 ans sans droits de mutation, prélèvement forfaitaire unique sur les loyers de location longue durée, IFI supprimé sur les logements loués en longue durée (ajouté le 7 décembre 2026 ; aucun chiffrage de cette seule exclusion trouvé), prêt à taux zéro à chaque naissance, temps partiel parental payé en entier pendant deux mois, répit de 15 jours par an pour les aidants, cumul de l'AAH et d'un salaire pendant un an, 100 000 places d'habitat inclusif d'ici 2035, 14 000 médecins formés par an, 20 000 assistants médicaux et 10 000 infirmiers en pratique avancée, 100 000 ingénieurs par an. La TVA des logements neufs reversée aux maires est un transfert entre administrations, sans effet sur le solde. Fin de la surtaxe d'impôt sur les sociétés des grandes entreprises (débat du Medef, 27/08/2026, S661) : cet impôt est temporaire en droit actuel, sa fin ne coûte rien en 2032, comme chez Marine Le Pen.",
           "Allocation familiale unique de 350 € par mois dès le premier enfant : le candidat la dit « à coût constant en rationalisant les dispositifs existants (allocations familiales, supplément familial de traitement, prime de naissance…) » (article de son site du 08/10/2026), sans chiffrer l'allocation ni les prestations fusionnées, dont la liste reste ouverte ; barème dégressif non publié : non chiffrée, non trouvé (le « milliard » compté jusqu'au 29/11/2026 était le chiffre d'un autre candidat pour une autre mesure, correction du 05/12/2026 ; jusqu'au 26/12/2026, le texte disait les prestations fusionnées non publiées). Heures exonérées (impôt et cotisations salariales au-delà de 35 heures, cotisations patronales au-delà de la 37e heure) : comptées 0 faute de repère daté.",
           "500 € au premier emploi, trois jours de carence, réservistes et chômage limité à douze mois avant 50 ans chiffrés par l'auteur ; le service militaire volontaire de 50 000 jeunes est remplacé, sur le site du 18/11/2026, par un service national obligatoire et universel sans durée publiée, chiffré au repère d'une mesure voisine (Cour des comptes, 2024).",
           "Nouveaux réacteurs nucléaires (EPR2) : huit EPR de plus que les six prévus (site du candidat, page énergie). Hors du solde, pour tous les programmes : le financement prévu est un prêt de l'État à EDF, qui pèse sur la dette et non sur le déficit que mesure la grille ; le coût pour l'État de la bonification de ce prêt, qui toucherait le déficit, n'est chiffré par aucune source lue (non trouvé) ; le contrat de prix garanti ne joue qu'après la mise en service, visée en 2038 pour le premier réacteur (EDF, 18 décembre 2025). La Commission européenne examine ces aides depuis le 31 mars 2026. Non vérifié : le traitement, en comptabilité nationale, d'un prêt public dont le remboursement serait jugé incertain."
@@ -4564,7 +4569,8 @@
           "S212",
           "S213",
           "S356",
-          "S626"
+          "S626",
+          "S661"
         ]
       },
       "lignes_verifiees": [
@@ -7634,7 +7640,7 @@
         "remarques": [
           "Plan d'économies de Sarah Knafo (Reconquête), repris à son compte par le candidat à Toulon le 21 novembre 2026 ; aucun programme écrit publié par le candidat.",
           "Le plan refait (budget2027.fr, relevé le 12/12/2026) rattache les 280 Md€ annoncés à 20 mesures, qui font 312 Md€ d'économies, et à 32 Md€ de dépenses nouvelles. La plupart des mesures n'ont qu'un intitulé et un montant, sans levier : non créditées, variante publiée.",
-          "Non chiffrées (0) : baisse des taxes sur l'électricité, citée par son simulateur de pouvoir d'achat sans taux ni coût (S657), remigration, logement social réservé, déserts médicaux, suppression des « principaux impôts de production » (sans liste ni montant). Les promesses du site sur l'école ne sont pas chiffrées une à une ; le plan refait leur réserve 3 Md€ de dépenses nouvelles, comptés. Retraites : 13 Md€ dans le plan refait, sans paramètre, non crédités (64 ans puis 65 ans, capitalisation : une seule source de presse).",
+          "Non chiffrées (0) : baisse des taxes sur l'électricité, citée par son simulateur de pouvoir d'achat sans taux ni coût (S657), remigration, logement social réservé, déserts médicaux, suppression des « principaux impôts de production » (sans liste ni montant). Les promesses du site sur l'école ne sont pas chiffrées une à une ; le plan refait leur réserve 3 Md€ de dépenses nouvelles, comptés. Retraites : 13 Md€ dans le plan refait, sans paramètre, non crédités (64 ans puis 65 ans, capitalisation : une seule source de presse). Universalité des allocations familiales (sa chaîne, 10/11/2026, S664) : « On pourra remettre l'universalité des allocations familiales. Très bien, on le fera » ; dite une fois, absente de son site et de son plan écrit : citée, non comptée. L'Institut Montaigne chiffrait la même mesure à 0,8 Md€ par an en 2022 (S665).",
           "L'effet de la suppression de la CSG déductible sur l'impôt sur le revenu n'est pas compté, comme tout effet mécanique sur une autre assiette (méthode, § 2, règle 11) ; le compter réduirait le coût de la mesure (montant non trouvé).",
           "Limitation du RSA à trois ans (6 Md€) : non classée fragile, faute d'obstacle juridique documenté (même traitement que chez Philippe) ; comptée dans le solde, non vérifiable faute de repère de tiers."
         ],
@@ -7647,7 +7653,8 @@
           "S405",
           "S406",
           "S507",
-          "S657"
+          "S657",
+          "S664"
         ]
       },
       "lignes_verifiees": [
@@ -15523,6 +15530,48 @@
       "auteur": "Le Diplomate",
       "date": "2025-03-22",
       "url": "https://lediplomate.media/david-lisnard-souverainete-europeenne/"
+    },
+    {
+      "id": "S660",
+      "titre": "« Quelle société pour demain ? Le Grand Débat », TF1 et LCI (vidéo, 16 novembre 2026)",
+      "auteur": "Marine Le Pen, débat TF1-LCI",
+      "date": "2026-11-16",
+      "url": "https://www.youtube.com/watch?v=omQ6RQwV_vo"
+    },
+    {
+      "id": "S661",
+      "titre": "« Sept candidats face aux patrons », débat du Medef sur LCI (vidéo, 27 août 2026)",
+      "auteur": "Édouard Philippe, débat du Medef sur LCI",
+      "date": "2026-08-27",
+      "url": "https://www.youtube.com/watch?v=rpURHoN54bQ"
+    },
+    {
+      "id": "S662",
+      "titre": "Législatives 2024, Rassemblement national : exonérer de cotisations patronales les hausses de salaire de 10 % jusqu'à 3 SMIC (15 Md€ bruts et 12 nets la cinquième année)",
+      "auteur": "Institut Montaigne",
+      "date": "2024",
+      "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/exonerer-les-entreprises-des-cotisations-patronales-sur-les-hausses-de-10-des-grilles-de-salaires-pour-tous-les-salaries-sous-3-smic/"
+    },
+    {
+      "id": "S663",
+      "titre": "Présidentielle 2022, Le Pen : exonérer de cotisations patronales les hausses de 10 % des salaires inférieurs à 3 SMIC (de 9 à 12 Md€ bruts la cinquième année)",
+      "auteur": "Institut Montaigne",
+      "date": "2022",
+      "url": "https://www.institutmontaigne.org/presidentielle-2022/marine-le-pen/exonerer-de-cotisations-patronales-les-hausses-de-10-des-salaires-inferieurs-a-3-smic/"
+    },
+    {
+      "id": "S664",
+      "titre": "« Zemmour face aux voix d'internet » (vidéo, 10 novembre 2026)",
+      "auteur": "Éric Zemmour, chaîne YouTube du candidat",
+      "date": "2026-11-10",
+      "url": "https://www.youtube.com/watch?v=ntOjSe5GkSo"
+    },
+    {
+      "id": "S665",
+      "titre": "Présidentielle 2022, Zemmour : revenir à l'universalité des allocations familiales (0,8 Md€ par an)",
+      "auteur": "Institut Montaigne",
+      "date": "2022",
+      "url": "https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour/revenir-a-luniversalite-des-allocations-familiales/"
     }
   ]
 }

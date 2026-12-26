@@ -182,3 +182,4 @@ r.assistants_medicaux.2,assistants_medicaux,"20 000 assistants médicaux recrut�
 r.plus_values_immobilieres,plus_values_immobilieres,"exonération de deux ans, terminée avant 2032",0,0,Md€,,,,,calcul de l'auteur,calcul de l'auteur,2032,mesure temporaire : 0 en 2032,S596,p. 39 du PDF,2026-12-22,
 r.recherche_publique,recherche_publique,"Recherche publique portée à 1,5 % du PIB (0,95 % financé par les administrations en 2024 ; 0,75 % exécuté)",16.61,22.65,Md€,,,,,calcul de l'auteur,,,,S649,,,
 r.cir_suppression,cir_suppression,"Crédit d'impôt recherche, dépense fiscale n° 200302, 2027 (hors crédit d'impôt innovation)",7.382,7.382,Md€,,,,,donnée officielle,,2027,,S458,17,,
+r.hausses_salaires_10_exonerees,hausses_salaires_10_exonerees,"hausses de 10 % jusqu'à 3 SMIC, cinquième année : manque à gagner brut (15), net du retour d'impôt sur les sociétés (12)",12.0,15.0,Md€,,,,,tiers,chiffrage d'un tiers (Institut Montaigne),2024,,S662,analyse synthétique,2026-12-27,

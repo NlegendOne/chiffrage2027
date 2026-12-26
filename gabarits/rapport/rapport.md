@@ -25,7 +25,7 @@
 
 Ce que coûtent les programmes des candidats, ce qui en est vérifiable, et ce que cela change pour un ménage, avec les mêmes règles pour tous.
 
-État au 26 décembre 2026. Pages interactives : [Le budget](https://chiffrage2027.fr/le-budget/) · [Et pour moi ?](https://chiffrage2027.fr/et-pour-moi/).
+État au 27 décembre 2026. Pages interactives : [Le budget](https://chiffrage2027.fr/le-budget/) · [Et pour moi ?](https://chiffrage2027.fr/et-pour-moi/).
 
 [[essentiel]]
 
@@ -206,7 +206,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 - Prestations de solidarité réservées aux étrangers ayant cinq ans d'emploi : 12,2 Md€ annoncés ; 2,6 Md€ pour la même mesure, entre 0,6 et 3,0 (Institut Montaigne, 2024). Surestimé de 9,2 à 11,6 Md€ ; juridiquement fragile.
 - TVA à 5,5 % sur les énergies : coût de 12,2 Md€ annoncé ; 12 à 17 Md€ (Terra Nova, 2026 ; gouvernement). Sous-estimé de 0 à 4,8 Md€ ; juridiquement fragile.
 
-**Ce que nous en tirons (calcul de l'auteur).** Comptés : 33,8 Md€ d'économies et de recettes, contre 131,1 Md€ de coûts, dont la hausse de la défense déjà votée, comptée à tous (-8,46), les retraites (-18,6, son chiffre), l'enveloppe de mesures sectorielles (-15), le fonds de capitalisation (-12) et la baisse de l'impôt sur les sociétés des TPE et des PME annoncée le 25 novembre (-6,2, son chiffre ; la compensation « à enveloppe constante » par les plus grandes entreprises n'a ni taux ni seuil publiés, elle n'est pas créditée). La suppression des intercommunalités et des métropoles, abandonnée le 24 novembre, ne compte plus. Ce fonds prend des cotisations qui financent aujourd'hui des administrations publiques pour les verser sur des comptes individuels : la dépense de logement et de formation reste, la recette part (autre lecture, un fonds collectif garanti par l'État : 0). Non crédités : les lignes floues (prix de l'électricité, dépenses indues, coûts hospitaliers, réinternalisations) et la TVA à la source. Solde strict, sans les économies créditées à son seul chiffre : -118,9 Md€. Deux choix changeraient le résultat : en créditant les lignes floues, le solde serait de +26,4 Md€ (moins de la moitié du chemin vers 3 %) ; en créditant aussi les totaux non détaillés, de +30,1 Md€ (moins de la moitié du chemin vers 3 %).
+**Ce que nous en tirons (calcul de l'auteur).** Comptés : 33,8 Md€ d'économies et de recettes, contre 146,1 Md€ de coûts, dont la hausse de la défense déjà votée, comptée à tous (-8,46), les retraites (-18,6, son chiffre), l'enveloppe de mesures sectorielles (-15), le fonds de capitalisation (-12) et la baisse de l'impôt sur les sociétés des TPE et des PME annoncée le 25 novembre (-6,2, son chiffre ; la compensation « à enveloppe constante » par les plus grandes entreprises n'a ni taux ni seuil publiés, elle n'est pas créditée). S'y ajoutent les hausses de salaire de 10 % exonérées de cotisations patronales (-15, Institut Montaigne, 2024), proposées en débat le 16 novembre et absentes du dossier. La suppression des intercommunalités et des métropoles, abandonnée le 24 novembre, ne compte plus. Ce fonds prend des cotisations qui financent aujourd'hui des administrations publiques pour les verser sur des comptes individuels : la dépense de logement et de formation reste, la recette part (autre lecture, un fonds collectif garanti par l'État : 0). Non crédités : les lignes floues (prix de l'électricité, dépenses indues, coûts hospitaliers, réinternalisations) et la TVA à la source. Solde strict, sans les économies créditées à son seul chiffre : -133,9 Md€. Deux choix changeraient le résultat : en créditant les lignes floues, le solde serait de +11,5 Md€ (moins de la moitié du chemin vers 3 %) ; en créditant aussi les totaux non détaillés, de +15,1 Md€ (moins de la moitié du chemin vers 3 %).
 
 **À savoir.** Juridiquement fragiles : prestations de solidarité et prestations familiales réservées (3,0 et 3,9 Md€ retenus après confrontation), taxe sur les transferts d'argent (1,9), baisse de la contribution à l'UE et mesures voisines (16,5), TVA sur les énergies (coût de 12,2). Dans l'autre hypothèse de nos fourchettes, 55,8 % des montants confrontés enjolivent le programme (« très enjolivés ») : le prêt aux jeunes ménages, dont le dossier ne publie ni le montant ni la durée, y compte pour 4,4 Md€ (haut de la fourchette de sa version de 2022, Institut Montaigne, hors effet sur les taux d'intérêt). Le dossier est hébergé par un tiers : nous le traitons comme le document de la candidate, avec cette réserve. Le projet de retraites n'a pas de document publié. Les 200 000 postes en moins cités par la presse d'octobre ne figurent pas tels quels dans le dossier : non ajoutés.
 
@@ -1007,6 +1007,7 @@ Colonnes « retenu » : ce que notre calcul garde de ces lignes dans le solde 20
 
 Le dossier chiffre toutes ses lignes ; il reste peu à chiffrer de notre côté.
 
+- Hausses de salaire de 10 % exonérées de cotisations patronales pendant cinq ans, jusqu'à 3 SMIC (débat télévisé du 16/11/2026, S660), absentes du dossier : coût de 15 Md€, chiffrage d'un tiers, la cinquième année (Institut Montaigne, 2024, S662) ; 12 dans l'autre hypothèse, après le retour d'impôt sur les sociétés. Une étude de 2022 du même institut donnait de 9 à 12 Md€ (S663).
 - Hors de ses mesures, « déjà voté » : la hausse de la défense prévue par la loi du 16 août 2026, coût de 8,46 Md€, compté à tous les candidats sauf à celui qui la gèle (annexe B, règle 11).
 - Retour de la TICPE au niveau de 2017 : le dossier donne 3,9 Md€ pour 2027 seulement ; la mesure est tenue pour en vigueur en 2032 (-3,9 Md€ ; 0 dans l'autre hypothèse).
 - Fonds de capitalisation : -12 Md€ (0 dans l'autre hypothèse). Les trois prélèvements réaffectés vont aujourd'hui à des administrations publiques (Action Logement Services, reclassée par l'Insee en 2022 ; fonds d'aide au logement ; France compétences). Versés sur des comptes individuels, ils quittent les comptes publics alors que la dépense reste (annexe B, règle 8). Lu comme un fonds collectif garanti par l'État, l'effet serait nul.
@@ -2374,7 +2375,7 @@ Ces candidatures ont été relevées au 14/11/2026 ; Xavier Bertrand, Nathalie A
 [[historique:annonces_modifiees]]
 ## Corrections
 
-Cette section date chaque correction apportée au rapport après sa première publication. Dernière mise à jour : 26 décembre 2026 (données au 26 décembre 2026).
+Cette section date chaque correction apportée au rapport après sa première publication. Dernière mise à jour : 27 décembre 2026 (données au 27 décembre 2026).
 
 Les corrections sont rangées en trois rubriques, la plus récente d'abord dans chacune : annonces et programmes des candidats ; méthode, choix de calcul et présentation ; erreurs corrigées et données mises à jour. Le tableau qui ouvre la section reprend les résultats de la grille qui ont changé.
 
@@ -3017,6 +3018,10 @@ Les pages ont été consultées entre le 13 et le 15 novembre 2026, du 23 au 24 
 | S659 | [Grand entretien du Diplomate avec David Lisnard : « La souveraineté européenne n'existe pas ! » (22 mars 2025)](https://lediplomate.media/david-lisnard-souverainete-europeenne/) | Le Diplomate ; lu le 26/12/2026 | 2025-03-22 |
 | S660 | [« Quelle société pour demain ? Le Grand Débat », TF1 et LCI (vidéo, 16 novembre 2026)](https://www.youtube.com/watch?v=omQ6RQwV_vo) | YouTube, chaîne de LCI ; lu le 26/12/2026 par la transcription automatique | 2026-11-16 |
 | S661 | [« Sept candidats face aux patrons », débat du Medef sur LCI (vidéo, 27 août 2026)](https://www.youtube.com/watch?v=rpURHoN54bQ) | YouTube, chaîne de LCI ; lu le 26/12/2026 par la transcription automatique | 2026-08-27 |
+| S662 | [Législatives 2024, Rassemblement national : exonérer de cotisations patronales les hausses de salaire de 10 % jusqu'à 3 SMIC (15 Md€ bruts et 12 nets la cinquième année)](https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/exonerer-les-entreprises-des-cotisations-patronales-sur-les-hausses-de-10-des-grilles-de-salaires-pour-tous-les-salaries-sous-3-smic/) | Institut Montaigne ; lu le 26/12/2026 | 2024 |
+| S663 | [Présidentielle 2022, Le Pen : exonérer de cotisations patronales les hausses de 10 % des salaires inférieurs à 3 SMIC (de 9 à 12 Md€ bruts la cinquième année)](https://www.institutmontaigne.org/presidentielle-2022/marine-le-pen/exonerer-de-cotisations-patronales-les-hausses-de-10-des-salaires-inferieurs-a-3-smic/) | Institut Montaigne ; lu le 26/12/2026 | 2022 |
+| S664 | [« Zemmour face aux voix d'internet » (vidéo, 10 novembre 2026)](https://www.youtube.com/watch?v=ntOjSe5GkSo) | YouTube, chaîne du candidat ; lu le 26/12/2026 par la transcription automatique | 2026-11-10 |
+| S665 | [Présidentielle 2022, Zemmour : revenir à l'universalité des allocations familiales (0,8 Md€ par an)](https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour/revenir-a-luniversalite-des-allocations-familiales/) | Institut Montaigne ; lu le 26/12/2026 | 2022 |
 
 ### Documents cités sans identifiant
 

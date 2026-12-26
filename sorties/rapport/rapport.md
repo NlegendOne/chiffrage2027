@@ -25,7 +25,7 @@
 
 Ce que coûtent les programmes des candidats, ce qui en est vérifiable, et ce que cela change pour un ménage, avec les mêmes règles pour tous.
 
-État au 26 décembre 2026. Pages interactives : [Le budget](https://chiffrage2027.fr/le-budget/) · [Et pour moi ?](https://chiffrage2027.fr/et-pour-moi/).
+État au 27 décembre 2026. Pages interactives : [Le budget](https://chiffrage2027.fr/le-budget/) · [Et pour moi ?](https://chiffrage2027.fr/et-pour-moi/).
 
 Sur leurs propres chiffres, cinq programmes ramèneraient le déficit sous 3 % du PIB en 2032. Après vérification mesure par mesure, aucun ne le ramène : un seul le réduit et onze le creusent (calcul de l'auteur). Chez huit des douze programmes comparables, la plus grosse part de l'écart vient d'économies et de recettes annoncées sans le détail qui permettrait de les vérifier. Le résultat « Et le déficit ? » décrit ce qui est documenté à ce jour, pas l'effet certain d'un programme : un candidat qui publie le détail de ses économies voit son solde vérifié évoluer.
 
@@ -46,7 +46,7 @@ Dans chaque case, les noms sont rangés par ordre alphabétique. Première ligne
 | Gabriel Attal | +29,7 | -87,7 | 117,3 | non détaillé ou non crédité -57,8 |
 | Nicolas Dupont-Aignan | +102,0 | -94,5 | 196,5 | non détaillé ou non crédité -130,0 |
 | Raphaël Glucksmann | -46,0 | -98,9 | 52,9 | non chiffré par le candidat -44,4 |
-| Marine Le Pen | +105,3 | -97,4 | 202,7 | non détaillé ou non crédité -153,5 |
+| Marine Le Pen | +105,3 | -112,4 | 217,7 | non détaillé ou non crédité -153,5 |
 | David Lisnard | +3,8 | -250,2 | 254,0 | non détaillé ou non crédité -104,5 |
 | Jean-Luc Mélenchon | +16,4 | -257,1 | 273,5 | non chiffré par le candidat -139,9 |
 | Édouard Philippe | +145,0 | -41,7 | 186,7 | non détaillé ou non crédité -170,0 |
@@ -64,7 +64,7 @@ Hors de la grille, sur la liste à part (signe du solde non établi) : Riner. Fa
 
 1. **Un seul programme réduit le déficit, de moins de la moitié du chemin vers 3 %, et grâce à des économies comptées à son seul chiffre.** Bruno Retailleau fait 40 % du chemin vers 3 % (+28,8 Md€ en 2032) ; il en ferait plus de la moitié sans la hausse de la défense déjà votée, comptée à tous. C'est aussi le seul plan qui remplit les sept critères de transparence. Mais 67,3 Md€ de ses économies sont précises sans être vérifiables : ni repère, ni chiffrage d'un tiers, ni calcul possible de notre côté. Sans elles, son solde tombe à -38,5 Md€ (message 3).
 2. **Onze programmes creusent le déficit**, de -21,3 Md€ (Villepin) à -257,1 Md€ (Mélenchon). Deux raisons dominent. Des coûts annoncés sans financement sont comptés en entier. Des économies annoncées sans les mesures qui les portent ne sont pas créditées. Exemples : 95,5 des 200 Md€ de David Lisnard ; douze des dix-sept lignes d'économies de Gabriel Attal ; les 50 Md€ d'aides aux entreprises d'Édouard Philippe ; douze des vingt mesures du plan d'Éric Zemmour.
-3. **À côté du solde, un « solde strict » dit ce qui repose sur la parole du candidat.** Le solde crédite une économie précise au chiffre du candidat, même quand personne ne peut la vérifier. Le solde strict la retire. Il s'écarte du solde chez cinq candidats : Gabriel Attal (de -87,7 à -97,7 Md€), David Lisnard (de -250,2 à -253,2 Md€), Marine Le Pen (de -97,4 à -118,9 Md€), Bruno Retailleau (de +28,8 à -38,5 Md€) et Éric Zemmour (de -66,0 à -102,0 Md€). Il n'entre pas dans la grille : il dépend en partie des calculs que nous avons pu faire, et il y reviendra quand les programmes seront plus précis (annexe C).
+3. **À côté du solde, un « solde strict » dit ce qui repose sur la parole du candidat.** Le solde crédite une économie précise au chiffre du candidat, même quand personne ne peut la vérifier. Le solde strict la retire. Il s'écarte du solde chez cinq candidats : Gabriel Attal (de -87,7 à -97,7 Md€), David Lisnard (de -250,2 à -253,2 Md€), Marine Le Pen (de -112,4 à -133,9 Md€), Bruno Retailleau (de +28,8 à -38,5 Md€) et Éric Zemmour (de -66,0 à -102,0 Md€). Il n'entre pas dans la grille : il dépend en partie des calculs que nous avons pu faire, et il y reviendra quand les programmes seront plus précis (annexe C).
 4. **La grille mesure ce qui est écrit, pas ce qui est promis.** En créditant les totaux non détaillés et les lignes floues, les programmes d'Édouard Philippe, de Bruno Retailleau et d'Éric Zemmour ramèneraient le déficit sous 3 %. Ceux de Marine Le Pen et de Natacha Polony réduiraient le déficit au lieu de le creuser, sans faire la moitié du chemin. Celui de Gabriel Attal creuserait encore le déficit ; il ferait plus de la moitié du chemin si les trois étages de son tableau étaient lus comme des niveaux annuels. Ces résultats supposent que des économies sans contenu publié seront trouvées. La taxe Zucman, juridiquement fragile, ne fait plus franchir aucun seuil.
 5. **« Chiffres fiables ? » tient parfois à une ligne.** Gabriel Attal chiffre la suppression de la CSG, pour tous les salariés sur les 3 000 premiers euros bruts du salaire, à « environ 40 Mds€ ». Elle coûte 67,8 Md€ (calcul de l'auteur sur les recettes de 2025), et cette seule ligne rend ses chiffres « très enjolivés » (53,3 % des montants confrontés, juste au-dessus du seuil de 50 %). Ailleurs, « Chiffres fiables ? » reste sensible aux fourchettes : les chiffres de Marine Le Pen sont « plutôt fiables » au bas des nôtres (20,1 %) et « très enjolivés » dans l'autre hypothèse (55,7 %) ; ceux de Jean-Luc Mélenchon sont « très enjolivés » d'un bout à l'autre, juste au-dessus du seuil au bas (51,7 %) ; ceux d'Éric Zemmour, « plutôt fiables » au bas (23,9 %), sont « enjolivés » au milieu (26 %) et dans l'autre hypothèse (28 %) ; ceux de Bruno Retailleau restent « enjolivés » d'un bout à l'autre (33,3 à 47,6 %) ; ceux de David Lisnard sont « très enjolivés » de justesse (50,2 %), pour une seule ligne, les 45 Md€ qu'il attend des organismes d'État ; ceux de Fabien Roussel sont « fiables » de justesse (9,95 %, juste sous le seuil de 10 %), dans les deux hypothèses. Quatre programmes comptent moins de trois montants confrontés : « trop peu de chiffres vérifiables » signale un programme peu chiffré, pas un programme exact.
 6. **Pour les ménages, un gain affiché n'arrive jamais entier.** Au SMIC, un salaire porté à 1 700 € net (Mélenchon) rapporte +1 500 € par an et non +2 377 € (calcul de l'auteur, sur le SMIC du 1er décembre 2026). La prime d'activité baisse et l'impôt apparaît. Et un programme qui creuse le déficit se paiera plus tard, par l'impôt, des économies ou la dette.
@@ -210,14 +210,14 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 *Candidate du Rassemblement national, déclarée le 7 juillet 2026. Programme analysé : dossier chiffré du RN daté du 6 octobre 2026 (125 lignes de mesures, année par année de 2027 à 2031), en ligne chez un tiers et non sur les sites du parti, lu le 23/11/2026 ; projet de réforme des retraites présenté le 17 novembre 2026, connu par la presse.*
 
-**En une phrase.** Après vérification, le programme creuse le déficit de 97,4 Md€ ; les montants vérifiés sont enjolivés de 20,1 % (55,7 % à l'autre bout de nos fourchettes) ; selon d'autres lectures publiées, le programme ferait moins de la moitié du chemin vers 3 %.
+**En une phrase.** Après vérification, le programme creuse le déficit de 112,4 Md€ ; les montants vérifiés sont enjolivés de 20,1 % (55,7 % à l'autre bout de nos fourchettes) ; selon d'autres lectures publiées, le programme ferait moins de la moitié du chemin vers 3 %.
 
 | Repère | Résultat (calcul de l'auteur) |
 | --- | --- |
 | Ce que le programme annonce | +105,3 Md€ en 2032 (total des 123 annonces chiffrées du candidat, calcul de l'auteur) |
-| Et le déficit ? | **Creuse le déficit de 97,4 Md€** en 2032 (-3,2 points de PIB). |
-| Avec les mesures juridiquement fragiles | **Creuse le déficit de 84,3 Md€** en 2032 |
-| Solde strict | -118,9 Md€ : sans les 21,5 Md€ d'économies et de recettes créditées au seul chiffre du candidat |
+| Et le déficit ? | **Creuse le déficit de 112,4 Md€** en 2032 (-3,7 points de PIB). |
+| Avec les mesures juridiquement fragiles | **Creuse le déficit de 99,3 Md€** en 2032 |
+| Solde strict | -133,9 Md€ : sans les 21,5 Md€ d'économies et de recettes créditées au seul chiffre du candidat |
 | Chiffres fiables ? | **Plutôt fiables** : 20,1 % (19,63 Md€ d'écarts sur 97,5 Md€ confrontés, 22 montants) |
 | Transparence | 5 critères sur 7 |
 
@@ -229,7 +229,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 - Prestations de solidarité réservées aux étrangers ayant cinq ans d'emploi : 12,2 Md€ annoncés ; 2,6 Md€ pour la même mesure, entre 0,6 et 3,0 (Institut Montaigne, 2024). Surestimé de 9,2 à 11,6 Md€ ; juridiquement fragile.
 - TVA à 5,5 % sur les énergies : coût de 12,2 Md€ annoncé ; 12 à 17 Md€ (Terra Nova, 2026 ; gouvernement). Sous-estimé de 0 à 4,8 Md€ ; juridiquement fragile.
 
-**Ce que nous en tirons (calcul de l'auteur).** Comptés : 33,8 Md€ d'économies et de recettes, contre 131,1 Md€ de coûts, dont la hausse de la défense déjà votée, comptée à tous (-8,46), les retraites (-18,6, son chiffre), l'enveloppe de mesures sectorielles (-15), le fonds de capitalisation (-12) et la baisse de l'impôt sur les sociétés des TPE et des PME annoncée le 25 novembre (-6,2, son chiffre ; la compensation « à enveloppe constante » par les plus grandes entreprises n'a ni taux ni seuil publiés, elle n'est pas créditée). La suppression des intercommunalités et des métropoles, abandonnée le 24 novembre, ne compte plus. Ce fonds prend des cotisations qui financent aujourd'hui des administrations publiques pour les verser sur des comptes individuels : la dépense de logement et de formation reste, la recette part (autre lecture, un fonds collectif garanti par l'État : 0). Non crédités : les lignes floues (prix de l'électricité, dépenses indues, coûts hospitaliers, réinternalisations) et la TVA à la source. Solde strict, sans les économies créditées à son seul chiffre : -118,9 Md€. Deux choix changeraient le résultat : en créditant les lignes floues, le solde serait de +26,4 Md€ (moins de la moitié du chemin vers 3 %) ; en créditant aussi les totaux non détaillés, de +30,1 Md€ (moins de la moitié du chemin vers 3 %).
+**Ce que nous en tirons (calcul de l'auteur).** Comptés : 33,8 Md€ d'économies et de recettes, contre 146,1 Md€ de coûts, dont la hausse de la défense déjà votée, comptée à tous (-8,46), les retraites (-18,6, son chiffre), l'enveloppe de mesures sectorielles (-15), le fonds de capitalisation (-12) et la baisse de l'impôt sur les sociétés des TPE et des PME annoncée le 25 novembre (-6,2, son chiffre ; la compensation « à enveloppe constante » par les plus grandes entreprises n'a ni taux ni seuil publiés, elle n'est pas créditée). S'y ajoutent les hausses de salaire de 10 % exonérées de cotisations patronales (-15, Institut Montaigne, 2024), proposées en débat le 16 novembre et absentes du dossier. La suppression des intercommunalités et des métropoles, abandonnée le 24 novembre, ne compte plus. Ce fonds prend des cotisations qui financent aujourd'hui des administrations publiques pour les verser sur des comptes individuels : la dépense de logement et de formation reste, la recette part (autre lecture, un fonds collectif garanti par l'État : 0). Non crédités : les lignes floues (prix de l'électricité, dépenses indues, coûts hospitaliers, réinternalisations) et la TVA à la source. Solde strict, sans les économies créditées à son seul chiffre : -133,9 Md€. Deux choix changeraient le résultat : en créditant les lignes floues, le solde serait de +11,5 Md€ (moins de la moitié du chemin vers 3 %) ; en créditant aussi les totaux non détaillés, de +15,1 Md€ (moins de la moitié du chemin vers 3 %).
 
 **À savoir.** Juridiquement fragiles : prestations de solidarité et prestations familiales réservées (3,0 et 3,9 Md€ retenus après confrontation), taxe sur les transferts d'argent (1,9), baisse de la contribution à l'UE et mesures voisines (16,5), TVA sur les énergies (coût de 12,2). Dans l'autre hypothèse de nos fourchettes, 55,8 % des montants confrontés enjolivent le programme (« très enjolivés ») : le prêt aux jeunes ménages, dont le dossier ne publie ni le montant ni la durée, y compte pour 4,4 Md€ (haut de la fourchette de sa version de 2022, Institut Montaigne, hors effet sur les taux d'intérêt). Le dossier est hébergé par un tiers : nous le traitons comme le document de la candidate, avec cette réserve. Le projet de retraites n'a pas de document publié. Les 200 000 postes en moins cités par la presse d'octobre ne figurent pas tels quels dans le dossier : non ajoutés.
 
@@ -841,7 +841,7 @@ Solde 2032 vérifié sans les mesures fragiles, en Md€ et en points de PIB (ca
 | Raphaël Glucksmann | -98,9 Md€ (-3,27 pt) | Creuse le déficit | Creuse le déficit de 78,9 Md€ | trop peu de chiffres vérifiables (2 montants confrontés) | 2/7 | aucun |
 | David Lisnard | -250,2 Md€ (-8,28 pt) | Creuse le déficit | Creuse le déficit de 247,4 Md€ | très enjolivés (50,2 % : 54,63 Md€ sur 108,7, 9 montants) | 3/7 | aucun |
 | Jean-Luc Mélenchon | -257,1 Md€ (-8,51 pt) | Creuse le déficit | Creuse le déficit de 242,1 Md€ | très enjolivés (51,7 % : 61,59 Md€ sur 119,0, 16 montants) | 4/7 | aucun |
-| Marine Le Pen | -97,4 Md€ (-3,22 pt) | Creuse le déficit | Creuse le déficit de 84,3 Md€ | plutôt fiables (20,1 % : 19,63 Md€ sur 97,5, 22 montants) | 5/7 | lignes floues créditées au montant du candidat : réduit le déficit de 26,5 Md€, soit 36 % du chemin vers 3 % ; lignes floues et totaux non détaillés crédités : réduit le déficit de 30,1 Md€, soit 41 % du chemin vers 3 % |
+| Marine Le Pen | -112,4 Md€ (-3,72 pt) | Creuse le déficit | Creuse le déficit de 99,3 Md€ | plutôt fiables (20,1 % : 19,63 Md€ sur 97,5, 22 montants) | 5/7 | lignes floues créditées au montant du candidat : réduit le déficit de 11,5 Md€, soit 16 % du chemin vers 3 % ; lignes floues et totaux non détaillés crédités : réduit le déficit de 15,1 Md€, soit 21 % du chemin vers 3 % |
 | Édouard Philippe | -41,7 Md€ (-1,38 pt) | Creuse le déficit | aucune mesure fragile | trop peu de chiffres vérifiables (0 montant confronté) | 4/7 | totaux non détaillés crédités : ramène le déficit sous 3 % : le réduit de 86,5 Md€ ; lignes floues et totaux non détaillés crédités : ramène le déficit sous 3 % : le réduit de 86,5 Md€ |
 | Natacha Polony | -28,5 Md€ (-0,94 pt) | Creuse le déficit | aucune mesure fragile | trop peu de chiffres vérifiables (0 montant confronté) | 2/7 | lignes floues créditées au montant du candidat : réduit le déficit de 6,5 Md€, soit 9 % du chemin vers 3 % ; lignes floues et totaux non détaillés crédités : réduit le déficit de 6,5 Md€, soit 9 % du chemin vers 3 % |
 | Bruno Retailleau | +28,8 Md€ (+0,95 pt) | Réduit le déficit | Réduit le déficit de 32,4 Md€, soit 45 % du chemin vers 3 % | enjolivés (33,3 % : 22,44 Md€ sur 67,2, 14 montants) | 7/7 | lignes floues créditées au montant du candidat : ramène le déficit sous 3 % : le réduit de 85,6 Md€ ; lignes floues et totaux non détaillés crédités : ramène le déficit sous 3 % : le réduit de 85,6 Md€ ; seuil zéro cotisation autofinancé (0) : réduit le déficit de 33,1 Md€, soit 46 % du chemin vers 3 % (avec les mesures fragiles : réduit le déficit de 36,7 Md€, soit 51 % du chemin vers 3 %) ; sans la hausse de la défense déjà votée : réduit le déficit de 37,3 Md€, soit 51 % du chemin vers 3 % |
@@ -859,7 +859,7 @@ Solde 2032 vérifié sans les mesures fragiles, en Md€ et en points de PIB (ca
 | Gabriel Attal | +29,7 | 10 | -57,8 | 0,0 | -28,7 | -22,5 | 0,0 | -8,5 | -87,7 | -97,7 |
 | Nicolas Dupont-Aignan | +102,0 | 71 | -130,0 | -36,0 | -21,0 | -0,4 | -0,6 | -8,5 | -94,5 | -94,5 |
 | Raphaël Glucksmann | -46,0 | 5 | 0,0 | 0,0 | 0,0 | -44,4 | 0,0 | -8,5 | -98,9 | -98,9 |
-| Marine Le Pen | +105,3 | 123 | -153,5 | -24,3 | -1,4 | 0,0 | -15,0 | -8,5 | -97,4 | -118,9 |
+| Marine Le Pen | +105,3 | 123 | -153,5 | -24,3 | -1,4 | -15,0 | -15,0 | -8,5 | -112,4 | -133,9 |
 | David Lisnard | +3,8 | 15 | -104,5 | -9,0 | -44,9 | -46,1 | -41,0 | -8,5 | -250,2 | -253,2 |
 | Jean-Luc Mélenchon | +16,4 | 34 | -48,5 | -15,0 | -61,6 | -139,9 | 0,0 | -8,5 | -257,1 | -257,1 |
 | Édouard Philippe | +145,0 | 6 | -170,0 | 0,0 | -16,3 | +6,7 | +1,3 | -8,5 | -41,7 | -41,7 |
@@ -1624,6 +1624,7 @@ Autres lignes, non comptées dans « Chiffres fiables ? » (juridiquement fragil
 
 Le dossier chiffre toutes ses lignes ; il reste peu à chiffrer de notre côté.
 
+- Hausses de salaire de 10 % exonérées de cotisations patronales pendant cinq ans, jusqu'à 3 SMIC (débat télévisé du 16/11/2026, S660), absentes du dossier : coût de 15 Md€, chiffrage d'un tiers, la cinquième année (Institut Montaigne, 2024, S662) ; 12 dans l'autre hypothèse, après le retour d'impôt sur les sociétés. Une étude de 2022 du même institut donnait de 9 à 12 Md€ (S663).
 - Hors de ses mesures, « déjà voté » : la hausse de la défense prévue par la loi du 16 août 2026, coût de 8,46 Md€, compté à tous les candidats sauf à celui qui la gèle (annexe B, règle 11).
 - Retour de la TICPE au niveau de 2017 : le dossier donne 3,9 Md€ pour 2027 seulement ; la mesure est tenue pour en vigueur en 2032 (-3,9 Md€ ; 0 dans l'autre hypothèse).
 - Fonds de capitalisation : -12 Md€ (0 dans l'autre hypothèse). Les trois prélèvements réaffectés vont aujourd'hui à des administrations publiques (Action Logement Services, reclassée par l'Insee en 2022 ; fonds d'aide au logement ; France compétences). Versés sur des comptes individuels, ils quittent les comptes publics alors que la dépense reste (annexe B, règle 8). Lu comme un fonds collectif garanti par l'État, l'effet serait nul.
@@ -1633,7 +1634,7 @@ Non ajoutés : les 200 000 postes en moins cités par la presse d'octobre, absen
 
 #### 6. Solde 2032 après vérification
 
-**Solde après vérification en 2032 : -97,4 Md€, soit -3,2 points de PIB, sans les mesures juridiquement fragiles ; -84,3 Md€ (-2,8 points) avec elles.** Calcul de l'auteur, poste par poste :
+**Solde après vérification en 2032 : -112,4 Md€, soit -3,7 points de PIB, sans les mesures juridiquement fragiles ; -99,3 Md€ (-3,3 points) avec elles.** Calcul de l'auteur, poste par poste :
 
 | Poste | Md€ | Règle appliquée | Traitement |
 | --- | --- | --- | --- |
@@ -1700,7 +1701,8 @@ Non ajoutés : les 200 000 postes en moins cités par la presse d'octobre, absen
 | Fonds de capitalisation, 12 Md€ par an réaffectés (1 % logement, FNAL, formation) | -12,0 | Chiffrée par l'auteur, valeur retenue et autre hypothèse dans le détail (méthode, § 2) | Le RN réaffecte 12 Md€ par an de prélèvements existants à des comptes de capitalisation : 1 % logement (plus de 2,5 Md€), cotisation au Fonds national d'aide au logement (3 Md€), moitié des contributions à la formation professionnelle (environ 13 Md€ au total). La présentation du 17/11/2026 est connue par la presse (LCP, CNews, BFMTV repris par Quartz). Les trois affectataires sont dans les administrations publiques : Action Logement Services (reclassée par l'Insee le 31/08/2022, recours rejeté), le fonds d'aide au logement, France compétences (organisme divers d'administration centrale). Des prélèvements affectés à une administration publique et versés sur des comptes individuels creusent le solde de leur montant, la dépense qu'ils finançaient étant supposée maintenue (méthode, § 2). Les politiques du logement passeraient au budget général, « gagées sur des économies » non détaillées, qui ne sont pas comptées. Le texte se lit de deux façons. La première, des « comptes individuels » (CNews ; « compte de capitalisation » de chaque actif, LCP), est retenue : c'est la moins favorable au solde. La seconde, un fonds collectif géré par la Caisse des dépôts, à « capital garanti », resterait dans les administrations publiques : elle serait neutre, d'où une autre hypothèse à 0. La dotation initiale d'une vingtaine de Md€ du Fonds de réserve pour les retraites est ponctuelle : elle vaut zéro en 2032. |
 | Impôt sur les sociétés progressif à cinq tranches : TPE de 14 à 10,8 Md€, PME de 19,2 à 16,2 Md€ | -6,2 | Coût compté au chiffre du candidat, autofinancement annoncé non crédité (méthode, § 2) | La candidate annonce un coût de 6,2 Md€ (3,2 Md€ pour les TPE, 3,0 Md€ pour les PME ; annonce orale, deux sources indépendantes), compté en entier (méthode, § 2). La réforme est « à enveloppe constante » selon la candidate (Les Echos) : la tranche supérieure serait plus haute pour les plus grandes entreprises, sans taux ni seuil publiés. Cette compensation n'est pas comptée (méthode, § 2), comme pour le seuil « zéro cotisation » de Bruno Retailleau. La surtaxe d'impôt sur les sociétés des grands groupes, qu'elle supprimerait, est temporaire en droit actuel : elle ne coûte rien en 2032. |
 | Déjà voté : hausse du budget de la défense | -8,5 | Déjà votée : comptée de la même façon à tous les candidats (méthode, § 2, règle 21) | Ligne commune à tous les candidats qui ne renoncent pas à cette hausse : ce n'est pas une mesure de ce programme. La loi du 16 août 2026 porte l'effort national de défense à 2,5 % du PIB au minimum en 2030, avec des crédits fixés année par année. En 2026, il est de 2,22 % (estimation de l'OTAN du 7 juillet 2026, pensions comprises). La hausse vaut (2,5 - 2,22) x 30,2 = 8,46 Md€ (calcul de l'auteur). La loi ne fixe rien pour 2032 : nous supposons, par convention, le niveau de 2030 maintenu. L'objectif de 3,5 % en 2035 n'a pas de crédits : il n'est pas compté. |
-| **Solde sans les mesures juridiquement fragiles** | **-97,4** |  |  |
+| Hausses de salaire de 10 % exonérées de cotisations patronales pendant cinq ans, jusqu'à 3 SMIC | -15,0 | Chiffrée par un tiers, valeur retenue et autre hypothèse dans le détail (méthode, § 2) | « Si vous augmentez les salaires de 10 % jusqu'à trois fois le SMIC, pendant 5 ans, vous ne serez pas obligé de payer les charges afférentes à cette augmentation » (débat télévisé du 16/11/2026). La candidate ne donne pas de coût et son dossier chiffré n'en parle pas. L'Institut Montaigne a chiffré la même mesure de son parti en 2024 : 15 Md€ de cotisations perdues la cinquième année, 12 Md€ après le retour d'impôt sur les sociétés. Nous comptons 15 Md€ (chiffrage d'un tiers) ; autre hypothèse : 12 Md€. Ce chiffrage suppose que les entreprises auraient accordé ces hausses de toute façon. L'équipe de la candidate le contestait en 2022 et en 2024 : pour elle, ces cotisations n'existeraient pas sans la mesure. Une étude précédente du même institut (2022) donnait de 9 à 12 Md€ ; nous retenons la plus récente. Comptée depuis le 27/12/2026. |
+| **Solde sans les mesures juridiquement fragiles** | **-112,4** |  |  |
 | Réserver les prestations de solidarité aux étrangers ayant au moins 5 ans ETP travaillés en France | +3,0 | Montant du candidat confronté à un repère de la même mesure (méthode, § 3) ; juridiquement fragile, hors du solde principal | Le dossier réserve les prestations de solidarité aux étrangers qui ont travaillé cinq ans en France. L'Institut Montaigne a chiffré la même mesure (législatives 2024) : 2,6 Md€ (de 0,6 à 3,0 Md€) ; la ligne est confrontée. Nous comptons 3,0 Md€, la valeur sourcée la plus favorable à la candidate, mais seulement avec les mesures fragiles : la condition de cinq ans (ici d'emploi) avant les prestations de solidarité est juridiquement fragile pour tous les candidats (méthode, § 1). Autre hypothèse : 0,6 Md€. Historique : jusqu'au 04/12/2026, le repère était celui de mesures voisines (1,6 à 6,7 Md€) ; correction du 05/12/2026. |
 | Réserver les prestations familiales aux foyer dont au moins un des parents est français | +3,9 | Montant du candidat confronté à un repère de la même mesure (méthode, § 3) ; juridiquement fragile, hors du solde principal | Le dossier réserve les prestations familiales aux foyers dont au moins un des parents est français. L'Institut Montaigne a chiffré la même mesure (législatives 2024, S359) : 3,8 Md€ (de 2,6 à 3,9 Md€) ; la ligne est confrontée. Nous comptons 3,9 Md€, la valeur sourcée la plus favorable à la candidate, mais seulement avec les mesures fragiles : réserver des prestations selon la nationalité se heurte à un obstacle constitutionnel documenté, comme pour le programme d'Éric Zemmour (méthode, § 1). Autre hypothèse : 2,6 Md€. Historique : ligne confrontée depuis le 07/12/2026 (jusque-là, le chiffrage était cité pour mémoire). |
 | Taxation à 14 % des transferts d'argent vers les pays tiers | +1,9 | Comptée au chiffre du candidat (méthode, § 2) ; juridiquement fragile, hors du solde principal | Le dossier annonce 1,92 Md€, comptés seulement avec les mesures fragiles. Base de la fragilité : l'article 63 du traité sur le fonctionnement de l'Union européenne interdit les restrictions aux mouvements de capitaux et aux paiements vers les pays tiers. L'obstacle documenté est ce principe général du traité : aucune décision ni analyse portant sur cette taxe n'a été trouvée (recherche du 23/11/2026). Il n'existe aucun repère de la même mesure. |
@@ -1708,7 +1710,7 @@ Non ajoutés : les 200 000 postes en moins cités par la presse d'octobre, absen
 | Instauration d'une pondération climatique dans la contribution à l'UE | +1,2 | Comptée au chiffre du candidat (méthode, § 2) ; juridiquement fragile, hors du solde principal | La candidate chiffre la mesure à 1,18 Md€. Nous comptons ce montant tel quel, 1,18 Md€, mais seulement avec les mesures fragiles : la contribution au budget de l'UE est fixée par la décision ressources propres. L'obstacle est documenté, comme pour le retour au budget européen d'avant le Covid du plan repris par Éric Zemmour. |
 | Baisse de la contribution de la France à l'Union européenne | +13,1 | Comptée au chiffre du candidat (méthode, § 2) ; juridiquement fragile, hors du solde principal | La candidate chiffre la mesure à 13,12 Md€. Nous comptons ce montant tel quel, 13,12 Md€, mais seulement avec les mesures fragiles : la contribution au budget de l'UE est fixée par la décision ressources propres, adoptée à l'unanimité des États membres. L'obstacle est documenté, pour le même motif que la pondération climatique de la contribution française. |
 | Rendre à la France sa part des droits de douane collectés par l'UE | +2,2 | Montant du candidat confronté à un repère de la même mesure (méthode, § 3) ; juridiquement fragile, hors du solde principal | La candidate chiffre la mesure à 2,2 Md€. Droits versés par la France au budget de l'Union, nets des frais de perception : 2,132 Md€ en 2025 (annexe au PLF 2027), 2,237 Md€ prévus pour 2027 (projet de budget de l'Union). Le montant annoncé est dans cette fourchette. Nous comptons 2,2 Md€, mais seulement avec les mesures fragiles : la part des droits de douane est fixée par la décision ressources propres, et la mesure est juridiquement fragile (méthode, § 1). Historique : ligne confrontée depuis le 07/12/2026. |
-| Solde avec elles | -84,3 |  |  |
+| Solde avec elles | -99,3 |  |  |
 
 Lignes annoncées avec un montant et non comptées dans le solde :
 
@@ -1776,8 +1778,8 @@ Lignes annoncées avec un montant et non comptées dans le solde :
 
 Choix de calcul qui changeraient le résultat :
 
-- Floues créditées au montant du candidat : réduit le déficit de 26,5 Md€, soit 36 % du chemin vers 3 %.
-- Floues et totaux non détaillés crédités : réduit le déficit de 30,1 Md€, soit 41 % du chemin vers 3 %.
+- Floues créditées au montant du candidat : réduit le déficit de 11,5 Md€, soit 16 % du chemin vers 3 %.
+- Floues et totaux non détaillés crédités : réduit le déficit de 15,1 Md€, soit 21 % du chemin vers 3 %.
 
 Remarques de calcul :
 
@@ -3420,7 +3422,7 @@ Remarques de calcul :
 
 - Plan d'économies de Sarah Knafo (Reconquête), repris à son compte par le candidat à Toulon le 21 novembre 2026 ; aucun programme écrit publié par le candidat.
 - Le plan refait (budget2027.fr, relevé le 12/12/2026) rattache les 280 Md€ annoncés à 20 mesures, qui font 312 Md€ d'économies, et à 32 Md€ de dépenses nouvelles. La plupart des mesures n'ont qu'un intitulé et un montant, sans levier : non créditées, variante publiée.
-- Non chiffrées (0) : baisse des taxes sur l'électricité, citée par son simulateur de pouvoir d'achat sans taux ni coût (S657), remigration, logement social réservé, déserts médicaux, suppression des « principaux impôts de production » (sans liste ni montant). Les promesses du site sur l'école ne sont pas chiffrées une à une ; le plan refait leur réserve 3 Md€ de dépenses nouvelles, comptés. Retraites : 13 Md€ dans le plan refait, sans paramètre, non crédités (64 ans puis 65 ans, capitalisation : une seule source de presse).
+- Non chiffrées (0) : baisse des taxes sur l'électricité, citée par son simulateur de pouvoir d'achat sans taux ni coût (S657), remigration, logement social réservé, déserts médicaux, suppression des « principaux impôts de production » (sans liste ni montant). Les promesses du site sur l'école ne sont pas chiffrées une à une ; le plan refait leur réserve 3 Md€ de dépenses nouvelles, comptés. Retraites : 13 Md€ dans le plan refait, sans paramètre, non crédités (64 ans puis 65 ans, capitalisation : une seule source de presse). Universalité des allocations familiales (sa chaîne, 10/11/2026, S664) : « On pourra remettre l'universalité des allocations familiales. Très bien, on le fera » ; dite une fois, absente de son site et de son plan écrit : citée, non comptée. L'Institut Montaigne chiffrait la même mesure à 0,8 Md€ par an en 2022 (S665).
 - L'effet de la suppression de la CSG déductible sur l'impôt sur le revenu n'est pas compté, comme tout effet mécanique sur une autre assiette (méthode, § 2, règle 11) ; le compter réduirait le coût de la mesure (montant non trouvé).
 - Limitation du RSA à trois ans (6 Md€) : non classée fragile, faute d'obstacle juridique documenté (même traitement que chez Philippe) ; comptée dans le solde, non vérifiable faute de repère de tiers.
 
@@ -3734,7 +3736,7 @@ Le gain d'un ménage ne dit rien de qui paiera ensuite. Ramené à un ménage (3
 | Raphaël Glucksmann | -98,9 Md€ | -3 096 € | -2 470 € |
 | David Lisnard | -250,2 Md€ | -7 836 € | -7 748 € |
 | Jean-Luc Mélenchon | -257,1 Md€ | -8 052 € | -7 582 € |
-| Marine Le Pen | -97,4 Md€ | -3 050 € | -2 639 € |
+| Marine Le Pen | -112,4 Md€ | -3 520 € | -3 109 € |
 | Édouard Philippe | -41,7 Md€ | -1 307 € | identique |
 | Natacha Polony | -28,5 Md€ | -891 € | identique |
 | Bruno Retailleau | +28,8 Md€ | +902 € | +1 015 € |
@@ -3918,6 +3920,8 @@ Le rapport a été publié puis révisé les 14, 15 et 16 novembre 2026, mis à 
 
 | Date | Ce qui a changé |
 | --- | --- |
+| 27/12/2026 | **Marine Le Pen, hausses de salaire de 10 % sans cotisations patronales.** Relevée en novembre et écartée à tort faute de repère : comptée 15 Md€ (Institut Montaigne, 2024, cinquième année), 12 dans l'autre hypothèse. Son solde vérifié passe de -97,38 à -112,38 Md€ ; aucun mot ne change. |
+| 27/12/2026, suite | **Mesures dites en débat.** Édouard Philippe, Marine Le Pen et Éric Zemmour : quatre mesures citées sans être comptées, avec la raison. Aucun montant ne change. |
 | 26/12/2026, soir, fin | **David Lisnard, défense à 3 % du PIB.** Annoncée par le compte rendu de son mouvement après le meeting de Lyon, elle était citée sans être comptée : comptée 15,1 Md€ au-delà de la hausse déjà votée, comme chez Gabriel Attal (calcul de l'auteur). Son solde vérifié passe de -235,09 à -250,19 Md€ ; aucun mot ne change. |
 | 26/12/2026, soir, fiches | **Mesures relevées sur les sites de campagne.** Nicolas Dupont-Aignan, Jean-Luc Mélenchon, David Lisnard, Éric Zemmour et Gabriel Attal : annonces manquantes citées sur leurs fiches, avec la raison pour laquelle elles ne sont pas comptées. Aucun montant compté ne change. |
 | 26/12/2026, soir, suite des ménages | **Édouard Philippe, Dominique de Villepin, Bruno Retailleau.** « Et pour moi ? » : réduction d'impôt d'Édouard Philippe après une naissance à 3 000 €, d'après son site, au lieu de 2 500 à 3 000 €. Chronique « Canicule » de Dominique de Villepin citée sans rien compter ; mesures de Bruno Retailleau citées par leur titre. Aucun résultat de la grille ne change. |
@@ -4030,7 +4034,7 @@ Quand un candidat change un objectif, une mesure ou un chiffre, sa version la pl
 
 ## Corrections
 
-Cette section date chaque correction apportée au rapport après sa première publication. Dernière mise à jour : 26 décembre 2026 (données au 26 décembre 2026).
+Cette section date chaque correction apportée au rapport après sa première publication. Dernière mise à jour : 27 décembre 2026 (données au 27 décembre 2026).
 
 Les corrections sont rangées en trois rubriques, la plus récente d'abord dans chacune : annonces et programmes des candidats ; méthode, choix de calcul et présentation ; erreurs corrigées et données mises à jour. Le tableau qui ouvre la section reprend les résultats de la grille qui ont changé.
 
@@ -4042,6 +4046,7 @@ Les changements de résultat de la grille que les corrections ci-dessous décriv
 
 | Date | Candidat | Axe | Avant | Après | Correction |
 | --- | --- | --- | --- | --- | --- |
+| 27 décembre 2026 | Marine Le Pen | « Et le déficit ? » | Creuse le déficit de 97,4 Md€ | Creuse le déficit de 112,4 Md€ | « Marine Le Pen : hausses de salaire de 10 % sans cotisations patronales, une mesure écartée à tort (27 décembre 2026) » (erreurs corrigées et données mises à jour) |
 | 26 décembre 2026 | David Lisnard | « Et le déficit ? » | Creuse le déficit de 235,1 Md€ | Creuse le déficit de 250,2 Md€ | « David Lisnard : la défense à 3 % du PIB est comptée (26 décembre 2026) » (annonces et programmes des candidats) |
 | 26 décembre 2026 | Jean-Luc Mélenchon | « Et le déficit ? » | Creuse le déficit de 247,9 Md€ | Creuse le déficit de 257,1 Md€ | « Jean-Luc Mélenchon : la recherche publique à 1,5 % du PIB et la fin du crédit d'impôt recherche n'étaient pas comptées (26 décembre 2026) » (erreurs corrigées et données mises à jour) |
 | 26 décembre 2026 | David Lisnard | « Chiffres fiables ? » | enjolivés | très enjolivés | « David Lisnard : 45 Md€ attendus des organismes d'État, et non 12,5 (26 décembre 2026) » (erreurs corrigées et données mises à jour) |
@@ -4078,6 +4083,14 @@ Les changements de résultat de la grille que les corrections ci-dessous décriv
 | 24 novembre 2026 | Marine Le Pen | « Chiffres fiables ? » | trop peu de chiffres vérifiables | B, plutôt fiables | « Ce qui change dans les résultats » (erreurs corrigées et données mises à jour) |
 
 ### Annonces et programmes des candidats
+
+#### 27 décembre 2026
+
+<!--c:C-2026-12-27-02-->
+
+*En bref : Philippe (surtaxe), Le Pen (apprentis, trains), Zemmour (allocations familiales) : mesures dites en débat, citées sans être comptées. Aucun montant ne change.*
+
+**Mesures dites en débat, citées sans changer aucun montant (27 décembre 2026).** Trois émissions relues par leur transcription automatique, pour tous leurs participants : le débat TF1-LCI du 16 novembre, celui du Medef du 27 août et une émission d'Éric Zemmour du 10 novembre. Édouard Philippe : fin de la surtaxe d'impôt sur les sociétés des grandes entreprises, impôt temporaire en droit actuel, donc sans coût en 2032. Marine Le Pen : revenu des apprentis relevé de 230 à 330 € et trains gratuits pour les jeunes aux heures creuses, sans paramètre suffisant. Éric Zemmour : retour des allocations familiales au même montant pour toutes les familles, dit une seule fois et absent de son plan écrit ; 0,8 Md€ par an selon l'Institut Montaigne (2022), non comptés.
 
 #### 26 décembre 2026
 
@@ -4878,6 +4891,14 @@ Effets : toutes les lignes de postes et de places de prison sont recalculées. T
 **Ce qui change dans la méthode.** Un « solde strict » est publié à côté du solde, sans lettre (annexe B, règle 2). Une règle unique traite la retraite par capitalisation (annexe B, règle 8). Les choix faits en connaissant leur effet sont listés en annexe C.
 
 ### Erreurs corrigées et données mises à jour
+
+#### 27 décembre 2026
+
+<!--c:C-2026-12-27-01-->
+
+*En bref : Le Pen : exonération des hausses de salaire de 10 % comptée 15 Md€ (Institut Montaigne, 2024), écartée à tort en novembre. Solde vérifié de -97,38 à -112,38 Md€ ; aucun mot ne change.*
+
+**Marine Le Pen : hausses de salaire de 10 % sans cotisations patronales, une mesure écartée à tort (27 décembre 2026).** La candidate propose que les entreprises qui augmentent les salaires de 10 %, jusqu'à trois SMIC, ne paient pas pendant cinq ans les cotisations patronales sur cette hausse. Nous l'avions relevée en novembre et laissée de côté, faute d'avoir trouvé un chiffrage. Il en existait deux, de l'Institut Montaigne. Nous retenons le plus récent (2024) : 15 Md€ de cotisations perdues la cinquième année ; 12 Md€ après le retour d'impôt sur les sociétés, dans l'autre hypothèse. L'équipe de la candidate conteste ce type de chiffrage : pour elle, ces cotisations n'existeraient pas sans la mesure. Son solde vérifié passe de -97,4 à -112,4 Md€ ; aucun mot ne change.
 
 #### 26 décembre 2026
 
@@ -6200,6 +6221,10 @@ Les pages ont été consultées entre le 13 et le 15 novembre 2026, du 23 au 24 
 | S659 | [Grand entretien du Diplomate avec David Lisnard : « La souveraineté européenne n'existe pas ! » (22 mars 2025)](https://lediplomate.media/david-lisnard-souverainete-europeenne/) | Le Diplomate ; lu le 26/12/2026 | 2025-03-22 |
 | S660 | [« Quelle société pour demain ? Le Grand Débat », TF1 et LCI (vidéo, 16 novembre 2026)](https://www.youtube.com/watch?v=omQ6RQwV_vo) | YouTube, chaîne de LCI ; lu le 26/12/2026 par la transcription automatique | 2026-11-16 |
 | S661 | [« Sept candidats face aux patrons », débat du Medef sur LCI (vidéo, 27 août 2026)](https://www.youtube.com/watch?v=rpURHoN54bQ) | YouTube, chaîne de LCI ; lu le 26/12/2026 par la transcription automatique | 2026-08-27 |
+| S662 | [Législatives 2024, Rassemblement national : exonérer de cotisations patronales les hausses de salaire de 10 % jusqu'à 3 SMIC (15 Md€ bruts et 12 nets la cinquième année)](https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/exonerer-les-entreprises-des-cotisations-patronales-sur-les-hausses-de-10-des-grilles-de-salaires-pour-tous-les-salaries-sous-3-smic/) | Institut Montaigne ; lu le 26/12/2026 | 2024 |
+| S663 | [Présidentielle 2022, Le Pen : exonérer de cotisations patronales les hausses de 10 % des salaires inférieurs à 3 SMIC (de 9 à 12 Md€ bruts la cinquième année)](https://www.institutmontaigne.org/presidentielle-2022/marine-le-pen/exonerer-de-cotisations-patronales-les-hausses-de-10-des-salaires-inferieurs-a-3-smic/) | Institut Montaigne ; lu le 26/12/2026 | 2022 |
+| S664 | [« Zemmour face aux voix d'internet » (vidéo, 10 novembre 2026)](https://www.youtube.com/watch?v=ntOjSe5GkSo) | YouTube, chaîne du candidat ; lu le 26/12/2026 par la transcription automatique | 2026-11-10 |
+| S665 | [Présidentielle 2022, Zemmour : revenir à l'universalité des allocations familiales (0,8 Md€ par an)](https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour/revenir-a-luniversalite-des-allocations-familiales/) | Institut Montaigne ; lu le 26/12/2026 | 2022 |
 
 ### Documents cités sans identifiant
 

@@ -1,16 +1,16 @@
 {
  "meta": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "pib_point_md": 30.2,
   "reference_md": 72.48
  },
  "candidats": {
   "le-pen": {
    "liste_a_part": false,
-   "solde_2032": -97.38,
-   "solde_2032_points": -3.22,
-   "solde_avec_fragiles": -84.26,
-   "solde_avec_fragiles_points": -2.79,
+   "solde_2032": -112.38,
+   "solde_2032_points": -3.72,
+   "solde_avec_fragiles": -99.26,
+   "solde_avec_fragiles_points": -3.29,
    "ca_tient": "D",
    "ca_tient_avec_fragiles": "D",
    "composantes": [
@@ -2265,6 +2265,23 @@
      "annonce_2032": 0.0,
      "mesure_type": "defense_votee",
      "repere": "r.defense_votee"
+    },
+    {
+     "id": "LP-SALAIRES10",
+     "mesure_id": "le-pen.lp-salaires10",
+     "libelle": "Hausses de salaire de 10 % exonérées de cotisations patronales pendant cinq ans, jusqu'à 3 SMIC",
+     "nature": "coût",
+     "montant_candidat": null,
+     "categorie": "chiffrage d'un tiers",
+     "traitement": "A-2026-12-26-42, niveau 2, contre-avis concordant sur le principe, valeurs tranchées par Nicolas le 26/12/2026 (option B) : mesure précise non chiffrée par la candidate, repère d'un tiers (§ 2, règle 5) dans son édition la plus récente (A-2026-12-05-40) ; brut au solde, net à l'autre bout (§ 2, règle 17 c) ; cinquième année du chiffrage tenue pour le niveau de 2032 ; relevée le 18/11/2026 et laissée de côté à tort, faute de repère trouvé",
+     "retenu": -15,
+     "favorable": -12.0,
+     "defavorable": -15.0,
+     "milieu": -15,
+     "fragile": false,
+     "annonce_2032": 0.0,
+     "mesure_type": "hausses_salaires_10_exonerees",
+     "repere": "r.hausses_salaires_10_exonerees"
     }
    ],
    "il_dit_vrai": {
@@ -2418,60 +2435,78 @@
    "variantes": [
     {
      "variante": "floues créditées au montant du candidat",
-     "solde": 26.45,
+     "solde": 11.45,
      "lettre": "C",
-     "solde_avec_fragiles": 39.57,
-     "lettre_avec_fragiles": "B",
+     "solde_avec_fragiles": 24.57,
+     "lettre_avec_fragiles": "C",
      "change_la_lettre": true,
      "change_la_lettre_avec_fragiles": true
     },
     {
      "variante": "totaux non détaillés crédités",
-     "solde": -93.78,
+     "solde": -108.78,
      "lettre": "D",
-     "solde_avec_fragiles": -80.66,
+     "solde_avec_fragiles": -95.66,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
-     "solde": -118.92,
+     "solde": -133.92,
      "lettre": "D",
-     "solde_avec_fragiles": -107.72,
+     "solde_avec_fragiles": -122.72,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "floues et totaux non détaillés crédités",
-     "solde": 30.05,
+     "solde": 15.05,
      "lettre": "C",
-     "solde_avec_fragiles": 43.17,
-     "lettre_avec_fragiles": "B",
+     "solde_avec_fragiles": 28.17,
+     "lettre_avec_fragiles": "C",
      "change_la_lettre": true,
      "change_la_lettre_avec_fragiles": true
     },
     {
      "variante": "écarts confrontés au milieu",
-     "solde": -107.35,
+     "solde": -122.35,
      "lettre": "D",
-     "solde_avec_fragiles": -98.52,
+     "solde_avec_fragiles": -113.52,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "écarts confrontés au maximum",
-     "solde": -117.32,
+     "solde": -132.32,
      "lettre": "D",
-     "solde_avec_fragiles": -112.77,
+     "solde_avec_fragiles": -127.77,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "chiffrages de l'auteur à l'autre bout",
+     "solde": -112.38,
+     "lettre": "D",
+     "solde_avec_fragiles": -99.26,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "Retraites au repère de la mesure voisine (Institut Montaigne, 31,5)",
+     "solde": -125.28,
+     "lettre": "D",
+     "solde_avec_fragiles": -112.16,
+     "lettre_avec_fragiles": "D",
+     "change_la_lettre": false,
+     "change_la_lettre_avec_fragiles": false
+    },
+    {
+     "variante": "TVA prélevée à la source créditée 15 (fraude totale à la TVA, Cour des comptes, 2019)",
      "solde": -97.38,
      "lettre": "D",
      "solde_avec_fragiles": -84.26,
@@ -2480,55 +2515,37 @@
      "change_la_lettre_avec_fragiles": false
     },
     {
-     "variante": "Retraites au repère de la mesure voisine (Institut Montaigne, 31,5)",
-     "solde": -110.28,
-     "lettre": "D",
-     "solde_avec_fragiles": -97.16,
-     "lettre_avec_fragiles": "D",
-     "change_la_lettre": false,
-     "change_la_lettre_avec_fragiles": false
-    },
-    {
-     "variante": "TVA prélevée à la source créditée 15 (fraude totale à la TVA, Cour des comptes, 2019)",
-     "solde": -82.38,
-     "lettre": "D",
-     "solde_avec_fragiles": -69.26,
-     "lettre_avec_fragiles": "D",
-     "change_la_lettre": false,
-     "change_la_lettre_avec_fragiles": false
-    },
-    {
      "variante": "TVA prélevée à la source créditée 10 (DGFiP, 2024)",
-     "solde": -87.38,
+     "solde": -102.38,
      "lettre": "D",
-     "solde_avec_fragiles": -74.26,
+     "solde_avec_fragiles": -89.26,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "retour de la TICPE au niveau de 2017 ponctuel, comme le tableau du RN (0)",
-     "solde": -93.48,
+     "solde": -108.48,
      "lettre": "D",
-     "solde_avec_fragiles": -80.36,
+     "solde_avec_fragiles": -95.36,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "200 000 postes ajoutés aux lignes du dossier (double compte probable, 11,94)",
-     "solde": -85.44,
+     "solde": -100.44,
      "lettre": "D",
-     "solde_avec_fragiles": -72.32,
+     "solde_avec_fragiles": -87.32,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "Sans la hausse de la défense déjà votée",
-     "solde": -88.92,
+     "solde": -103.92,
      "lettre": "D",
-     "solde_avec_fragiles": -75.8,
+     "solde_avec_fragiles": -90.8,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
@@ -2547,12 +2564,12 @@
     "solde_md": 105.27,
     "annonces_chiffrees": 123,
     "mention": null,
-    "ecart_md": 202.65,
+    "ecart_md": 217.65,
     "postes": {
      "économies et recettes non détaillées ou non créditées": 153.53,
      "mesures juridiquement fragiles": 24.32,
      "chiffres corrigés par un repère": 1.39,
-     "mesures que le candidat ne chiffre pas": 0.0,
+     "mesures que le candidat ne chiffre pas": 15.0,
      "autres lectures de l'auteur": 14.95,
      "hausse déjà votée, commune à tous": 8.46
     },
@@ -8199,7 +8216,7 @@
    "remarques": [
     "Plan d'économies de Sarah Knafo (Reconquête), repris à son compte par le candidat à Toulon le 21 novembre 2026 ; aucun programme écrit publié par le candidat.",
     "Le plan refait (budget2027.fr, relevé le 12/12/2026) rattache les 280 Md€ annoncés à 20 mesures, qui font 312 Md€ d'économies, et à 32 Md€ de dépenses nouvelles. La plupart des mesures n'ont qu'un intitulé et un montant, sans levier : non créditées, variante publiée.",
-    "Non chiffrées (0) : baisse des taxes sur l'électricité, citée par son simulateur de pouvoir d'achat sans taux ni coût (S657), remigration, logement social réservé, déserts médicaux, suppression des « principaux impôts de production » (sans liste ni montant). Les promesses du site sur l'école ne sont pas chiffrées une à une ; le plan refait leur réserve 3 Md€ de dépenses nouvelles, comptés. Retraites : 13 Md€ dans le plan refait, sans paramètre, non crédités (64 ans puis 65 ans, capitalisation : une seule source de presse).",
+    "Non chiffrées (0) : baisse des taxes sur l'électricité, citée par son simulateur de pouvoir d'achat sans taux ni coût (S657), remigration, logement social réservé, déserts médicaux, suppression des « principaux impôts de production » (sans liste ni montant). Les promesses du site sur l'école ne sont pas chiffrées une à une ; le plan refait leur réserve 3 Md€ de dépenses nouvelles, comptés. Retraites : 13 Md€ dans le plan refait, sans paramètre, non crédités (64 ans puis 65 ans, capitalisation : une seule source de presse). Universalité des allocations familiales (sa chaîne, 10/11/2026, S664) : « On pourra remettre l'universalité des allocations familiales. Très bien, on le fera » ; dite une fois, absente de son site et de son plan écrit : citée, non comptée. L'Institut Montaigne chiffrait la même mesure à 0,8 Md€ par an en 2022 (S665).",
     "L'effet de la suppression de la CSG déductible sur l'impôt sur le revenu n'est pas compté, comme tout effet mécanique sur une autre assiette (méthode, § 2, règle 11) ; le compter réduirait le coût de la mesure (montant non trouvé).",
     "Limitation du RSA à trois ans (6 Md€) : non classée fragile, faute d'obstacle juridique documenté (même traitement que chez Philippe) ; comptée dans le solde, non vérifiable faute de repère de tiers."
    ],
