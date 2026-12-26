@@ -219,6 +219,15 @@ for c in jeu["candidats"]:
         for n, (x, tres) in lect.items():
             if gr[cid]["il_dit_vrai"]["taux"] < 0.5 or not bloc or f"({x} %)" not in bloc.group(2 if tres else 1):
                 ecarts_lect.append((n, x, "très enjolivés" if tres else "enjolivés"))
+    if cid == "lisnard":                                    # registre, A-2026-12-26-24 : les 30 Md€ des postes retirés en entier des organismes d'État
+        v = gr[cid]["il_dit_vrai"]
+        li = {x["id"]: x for x in v["lignes"]}
+        x = (v["ecarts_min"] - li["L-fonct"]["montant"]) / (v["montant_confronte"] - li["L-fonct"]["montant"])
+        n = f"{int(x * 1000) / 10:.1f}".replace(".", ",")
+        ref_p.add(n)
+        corps = " ".join(l for _, l in phrases)
+        if f"elle serait de {n} % et ses chiffres seraient « {'enjolivés' if x < 0.5 else 'très enjolivés'} »" not in corps:
+            ecarts_lect.append(("postes compris dans les organismes d'État", n, "enjolivés" if x < 0.5 else "très enjolivés"))
     # Axe « Et le déficit ? » (08/12/2026) : la part du chemin vers 3 % d'un solde publié de la grille (solde retenu, solde avec les mesures
     # fragiles, solde de chaque choix de calcul) est recalculée ici, avec la règle d'arrondi du registre (sans décimale, 99 au plus).
     _ref = json.load(open(gr_p, encoding="utf-8"))["meta"]["reference_md"]
@@ -331,7 +340,7 @@ for nom, k, x, ctx in ecarts:
 print(f"contrôle des pourcentages et des euros des phrases rédigées : {lus_pe} lus, {len(ecarts_pe)} introuvable(s), {len(vus_pe)} admis avec motif")
 for nom, k, x, u, ctx in ecarts_pe:
     print(f"  INTROUVABLE {nom}, ligne {k} : {x} {u} | … {ctx} …")
-print(f"contrôle des autres lectures de « Chiffres fiables ? » (Jean-Luc Mélenchon) : 4 recalculées, {len(ecarts_lect)} en écart avec la phrase")
+print(f"contrôle des autres lectures de « Chiffres fiables ? » (Jean-Luc Mélenchon, David Lisnard) : 5 recalculées, {len(ecarts_lect)} en écart avec la phrase")
 for n, x, mot in ecarts_lect:
     print(f"  LECTURE {n} : {x} %, « {mot} », absente ou mal rangée dans la fiche")
 print(f"contrôle des montants écrits après le nom d'une ligne : {lus_l} lus, {len(ecarts_l)} incohérent(s)")

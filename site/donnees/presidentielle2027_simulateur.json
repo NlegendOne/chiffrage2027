@@ -6667,7 +6667,7 @@
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
-                "montant_md": 137.0
+                "montant_md": 104.5
               },
               {
                 "poste": "mesures juridiquement fragiles",
@@ -6675,7 +6675,7 @@
               },
               {
                 "poste": "chiffres corrigés par un repère",
-                "montant_md": 12.41
+                "montant_md": 44.91
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
@@ -6698,14 +6698,14 @@
           "credite_au_seul_chiffre_md": 3.0
         },
         "il_dit_vrai": {
-          "lettre": "C",
+          "lettre": "D",
           "rien_a_verifier": false,
           "lignes_confrontees": 9,
           "mention": null,
-          "montant_confronte_md": 76.2,
-          "ecarts_md": 22.134,
-          "taux": 0.29047,
-          "calcul": "22,134 ÷ 76,2 = 29,0 %"
+          "montant_confronte_md": 108.7,
+          "ecarts_md": 54.634,
+          "taux": 0.50261,
+          "calcul": "54,634 ÷ 108,7 = 50,3 %"
         },
         "transparence": {
           "oui": 3,
@@ -6872,19 +6872,19 @@
         },
         {
           "id": "L-agences",
-          "mesure": "Suppression et fusion des agences et opérateurs",
+          "mesure": "Organismes d'État : suppression et fusion des agences et opérateurs",
           "nature": "économie",
-          "chiffre_candidat_md": 12.5,
+          "chiffre_candidat_md": 45,
           "categorie": "surestimé",
-          "verdict": "surestimé (écart de 9,5 à 10,5 Md€)",
-          "repere": "Gouvernement : 2 à 3 Md€ pour des suppressions ou fusions d'agences (ministre des Comptes publics, juillet 2025, d'après Public Sénat). Les 86 à 110 Md€ que cite le candidat sont pour l'essentiel des budgets d'intervention, qui ne disparaissent pas avec les structures. Écart : de 9,5 à 10,5 Md€ (12,5 - 3 ; 12,5 - 2).",
+          "verdict": "surestimé (écart de 42 à 43 Md€)",
+          "repere": "Gouvernement : 2 à 3 Md€ pour des suppressions ou fusions d'agences (ministre des Comptes publics, juillet 2025, d'après Public Sénat). Les 86 à 110 Md€ que cite le candidat sont pour l'essentiel des budgets d'intervention, qui ne disparaissent pas avec les structures. Écart : de 42 à 43 Md€ (45 - 3 ; 45 - 2).",
           "origine_comparaison": "chiffrage d'un promoteur (gouvernement)",
           "annee_comparaison": "2025",
-          "traitement_solde_2032": "Le candidat annonce 10 à 15 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Montant confronté : 12,5 Md€, le milieu de sa fourchette. Repère : même repère que pour Bruno Retailleau et Nicolas Dupont-Aignan, le chiffre du gouvernement pour des suppressions ou fusions d'agences, 2 à 3 Md€ ; les budgets d'intervention de ces agences (86 à 110 Md€ selon le candidat) ne disparaissent pas avec leurs structures. Nous comptons 3 Md€, avec le plus petit écart de nos fourchettes (9,5 Md€) : notre incertitude profite au candidat. Autre hypothèse : 2 Md€ (écart de 10,5 Md€). La page de questions de son mouvement (mise à jour le 27/11/2026) rapporte un autre montant, dit à Saint-Raphaël le 3 juillet 2026 : « un point et demi de PIB, soit au moins 45 milliards d'euros » attendus de 1 153 organismes d'État, sans horizon. Il n'est pas confronté à ce jour : on ne sait pas s'il vaut pour 2032, ni s'il recoupe les 450 000 postes en moins, comptés à part. Historique : ligne entrée le 14/12/2026, à la lecture de la liste projetée le 20/01/2026 ; jusque-là, cette économie était comprise dans le total non détaillé.",
+          "traitement_solde_2032": "Le candidat annonce « au moins » 45 Md€, un point et demi de PIB, à propos des 1 153 organismes d'État (discours de Saint-Raphaël du 3 juillet 2026, passage écouté par l'auteur le 26/12/2026, montant repris par une page de son mouvement mise à jour le 27/11/2026). Il ne donne pas d'horizon : la mesure est supposée en vigueur en 2032 (méthode, § 2). Montant confronté : 45 Md€. Repère : même repère que pour Bruno Retailleau et Nicolas Dupont-Aignan, le chiffre du gouvernement pour des suppressions ou fusions d'agences, 2 à 3 Md€ ; les budgets d'intervention de ces agences (86 à 110 Md€ selon le candidat) ne disparaissent pas avec leurs structures. Nous comptons 3 Md€, avec le plus petit écart de nos fourchettes (42 Md€) : notre incertitude profite au candidat. Autre hypothèse : 2 Md€ (écart de 43 Md€). Recoupement possible avec ses 450 000 postes en moins, 30 Md€ comptés et confrontés à part : l'exemple qu'il donne dans ce discours est la suppression de 4 000 agents sur 8 000 dans les agences régionales de santé, mais il annonce ces postes sur les trois fonctions publiques et ne publie pas la part commune (non trouvé). Si les 30 Md€ étaient tous dans les 45, il en resterait 15 à confronter, et l'écart serait de 12 Md€. Ce montant fait partie de ses 200 Md€ d'économies, dont la part non détaillée est réduite d'autant. Historique : du 14 au 26/12/2026, la ligne confrontait 12,5 Md€, le milieu des 10 à 15 Md€ d'une liste projetée le 20/01/2026 pour la première année ; choix de l'auteur du 26/12/2026.",
           "fragile": false,
           "compte_pour_il_dit_vrai": true,
-          "ecart_min_md": 9.5,
-          "ecart_max_md": 10.5,
+          "ecart_min_md": 42.0,
+          "ecart_max_md": 43.0,
           "repere_min_md": 0.54,
           "repere_max_md": 3.0
         },

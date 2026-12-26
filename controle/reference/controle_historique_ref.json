@@ -6,6 +6,16 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 26/12/2026, après-midi, suite | **David Lisnard, organismes d'État.** Le monta",
+"nombres": [
+"12,5",
+"45",
+"42",
+"50"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 26/12/2026, après-midi | **Gabriel Attal et Bruno Retailleau.** Les 4 Md€ d'éc",
 "nombres": [
 "4",
@@ -760,6 +770,14 @@
 "section": "### Résultats qui ont changé",
 "debut": "| Date | Candidat | Axe | Avant | Après | Correction |",
 "nombres": []
+},
+{
+"section": "### Résultats qui ont changé",
+"debut": "| 26 décembre 2026 | David Lisnard | « Chiffres fiables ? » | enjolivés | très e",
+"nombres": [
+"45",
+"12,5"
+]
 },
 {
 "section": "### Résultats qui ont changé",
@@ -3053,6 +3071,31 @@
 "2,2",
 "+31,0",
 "+28,8"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Lisnard : organismes d'État confrontés à 45 Md€ (Saint-Raphaël, 03/07",
+"nombres": [
+"45",
+"12,5"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**David Lisnard : 45 Md€ attendus des organismes d'État, et non 12,5 (26 décembr",
+"nombres": [
+"45",
+"12,5",
+"12,5",
+"15",
+"45",
+"3",
+"9,5",
+"42",
+"50",
+"30",
+"45"
 ]
 },
 {

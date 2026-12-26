@@ -64,7 +64,8 @@ a.retailleau.r-hors,retailleau.r-hors,4.76,4.76,4.76,,-4.76,non,,S419,"livret Im
 a.retailleau.r-jeunes,retailleau.r-jeunes,2.2,2.2,2.2,,0.0,non,,S648,"page de mesure, « Le financement »",2026-09-24,,"0,8 + 0,6 + 0,8, plafonds ; « intégralement financé » selon le candidat"
 a.lisnard.a6,lisnard.a6,8.0,8.0,8.0,,8.0,non,,S84,réponse « Le programme est-il chiffré ? » (S84),,,
 a.lisnard.a1,lisnard.a1,192,192,192,,192,non,,,,,a.lisnard.a1.2,
-a.lisnard.a1.2,lisnard.a1,128,128,128,,128,non,,S84,"réponse « Le programme est-il chiffré ? » (S84) : 200 Md€, moins les lignes comptées à part",2026-12-13,,"200 Md€ moins les montants annoncés des lignes qui ont leur ligne propre : prestations sous condition de résidence (8), agents publics (30, Lyon, 13/12/2026), et six lignes de la liste du 20/01/2026 (agences 12,5 ; aides aux entreprises 9 ; politique de la ville 5 ; aide au développement 4 ; audiovisuel public 2,5 ; CESE et CESER 1)"
+a.lisnard.a1.2,lisnard.a1,128,128,128,,128,non,,S84,"réponse « Le programme est-il chiffré ? » (S84) : 200 Md€, moins les lignes comptées à part",2026-12-13,a.lisnard.a1.3,"200 Md€ moins les montants annoncés des lignes qui ont leur ligne propre : prestations sous condition de résidence (8), agents publics (30, Lyon, 13/12/2026), et six lignes de la liste du 20/01/2026 (agences 12,5 ; aides aux entreprises 9 ; politique de la ville 5 ; aide au développement 4 ; audiovisuel public 2,5 ; CESE et CESER 1)"
+a.lisnard.a1.3,lisnard.a1,95.5,95.5,95.5,,95.5,non,,S84,"réponse « Le programme est-il chiffré ? » (S84) : 200 Md€, moins les lignes comptées à part",2026-12-13,,"200 Md€ moins les montants annoncés des lignes qui ont leur ligne propre : prestations sous condition de résidence (8), agents publics (30, Lyon, 13/12/2026), organismes d'État (45, Saint-Raphaël, 03/07/2026), et cinq lignes de la liste du 20/01/2026 ( aides aux entreprises 9 ; politique de la ville 5 ; aide au développement 4 ; audiovisuel public 2,5 ; CESE et CESER 1)"
 a.lisnard.a7,lisnard.a7,0.7,0.7,0.7,,0.0,non,,S590,page « Immigration » (S590) : 700 millions d'euros,,,économie « réaffectée intégralement » selon le candidat
 a.lisnard.a3,lisnard.a3,120,120,120,,-120,non,,S85,réponse « Que ferait David Lisnard des 200 milliards ? » (S85),,,
 a.lisnard.a4,lisnard.a4,40,40,40,,-40,non,,S85,réponse « Que ferait David Lisnard des 200 milliards ? » (S85),,,
@@ -72,7 +73,8 @@ a.lisnard.a5,lisnard.a5,40,40,40,,0.0,non,,S85,réponse « Que ferait David Lisn
 a.lisnard.l-capi,lisnard.l-capi,30.2,30.2,30.2,,-30.2,non,,S388,"réponse « Quel candidat propose la retraite par capitalisation ? » (S388) : « un point de PIB par an », converti par l'auteur",,,
 a.lisnard.l-fonct,lisnard.l-fonct,30.0,30.0,30.0,,30.0,non,fin du quinquennat,S518,1 h 18 min 31,2026-12-13,,
 a.lisnard.l-accise,lisnard.l-accise,5.0,5.0,5.0,"2,5 Md€ pour les entreprises et « quasiment autant » pour les ménages",-5.0,non,,S518,1 h 00 min 30,2026-12-13,,
-a.lisnard.l-agences,lisnard.l-agences,10,15,12.5,10 à 15 Md€,12.5,non,première année,S521,diapositive du 20/01/2026,2026-01-20,,
+a.lisnard.l-agences,lisnard.l-agences,10,15,12.5,10 à 15 Md€,12.5,non,première année,S521,diapositive du 20/01/2026,2026-01-20,a.lisnard.l-agences.2,
+a.lisnard.l-agences.2,lisnard.l-agences,45,45,45,au moins 45 Md€,45,non,non dit,S525,"vidéo, vers 49 min 15 s ; montant repris par la page de questions du mouvement (S627)",2026-07-03,,"« un point et demi de PIB, soit au moins 45 milliards d'euros » (S627) ; phrase écoutée par l'auteur le 26/12/2026"
 a.lisnard.l-aidesent,lisnard.l-aidesent,8,10,9,8 à 10 Md€,9,non,première année,S521,diapositive du 20/01/2026,2026-01-20,,
 a.lisnard.l-enr,lisnard.l-enr,6,6,6,,0,non,première année,S521,diapositive du 20/01/2026,2026-01-20,,
 a.lisnard.l-ville,lisnard.l-ville,5,5,5,,5,non,première année,S521,diapositive du 20/01/2026,2026-01-20,,

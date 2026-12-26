@@ -2813,7 +2813,7 @@
     },
     "A1": {
      "retenu": 0.0,
-     "favorable": 128.0,
+     "favorable": 95.5,
      "defavorable": 0.0,
      "ecart_min": null,
      "ecart_max": null
@@ -2962,8 +2962,8 @@
      "retenu": 3.0,
      "favorable": 3.0,
      "defavorable": 2.0,
-     "ecart_min": 9.5,
-     "ecart_max": 10.5
+     "ecart_min": 42.0,
+     "ecart_max": 43.0
     },
     "L-aidesent": {
      "retenu": 0.0,
@@ -3031,25 +3031,25 @@
    },
    "il_dit_vrai": {
     "lignes_confrontees": 9,
-    "lettre": "C",
-    "montant_confronte": 76.2,
-    "ecarts_min": 22.134,
-    "ecarts_milieu": 24.293,
-    "ecarts_max": 26.451,
-    "taux": 0.29047,
-    "taux_milieu": 0.31881,
-    "taux_max": 0.34713,
-    "lettre_milieu": "C",
-    "lettre_max": "C"
+    "lettre": "D",
+    "montant_confronte": 108.7,
+    "ecarts_min": 54.634,
+    "ecarts_milieu": 56.793,
+    "ecarts_max": 58.951,
+    "taux": 0.50261,
+    "taux_milieu": 0.52247,
+    "taux_max": 0.54233,
+    "lettre_milieu": "D",
+    "lettre_max": "D"
    },
    "solde_annonce": {
     "solde_md": 3.8,
     "annonces_chiffrees": 15,
     "ecart_md": 238.9,
     "postes": {
-     "économies et recettes non détaillées ou non créditées": 137.0,
+     "économies et recettes non détaillées ou non créditées": 104.5,
      "mesures juridiquement fragiles": 9.0,
-     "chiffres corrigés par un repère": 12.41,
+     "chiffres corrigés par un repère": 44.91,
      "mesures que le candidat ne chiffre pas": 31.03,
      "autres lectures de l'auteur": 41.0,
      "hausse déjà votée, commune à tous": 8.46
@@ -3066,9 +3066,9 @@
     },
     {
      "variante": "totaux non détaillés crédités",
-     "solde": -98.1,
+     "solde": -130.6,
      "lettre": "D",
-     "solde_avec_fragiles": -95.31,
+     "solde_avec_fragiles": -127.81,
      "lettre_avec_fragiles": "D"
     },
     {
@@ -3080,9 +3080,9 @@
     },
     {
      "variante": "floues et totaux non détaillés crédités",
-     "solde": -98.1,
+     "solde": -130.6,
      "lettre": "D",
-     "solde_avec_fragiles": -95.31,
+     "solde_avec_fragiles": -127.81,
      "lettre_avec_fragiles": "D"
     },
     {

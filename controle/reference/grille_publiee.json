@@ -6453,15 +6453,15 @@
      "mesure_id": "lisnard.a1",
      "libelle": "200 Md€ d'économies « documentées » : part sans mesure nommée (hors lignes comptées à part)",
      "nature": "économie",
-     "montant_candidat": 128,
+     "montant_candidat": 95.5,
      "categorie": "non rattaché",
      "traitement": "total annoncé, part sans mesure nommée (128 sur 200) : non créditée ; créditée dans l'autre hypothèse ; depuis le 14/12/2026, les agents publics (30, Lyon) et six lignes de la liste du 20/01/2026 ont leur ligne et sortent de ce total (A-2026-12-14-51 et 68)",
      "retenu": 0,
-     "favorable": 128,
+     "favorable": 95.5,
      "defavorable": 0,
      "milieu": 0,
      "fragile": false,
-     "annonce_2032": 128,
+     "annonce_2032": 95.5,
      "mesure_type": null,
      "repere": null
     },
@@ -6776,17 +6776,17 @@
     {
      "id": "L-agences",
      "mesure_id": "lisnard.l-agences",
-     "libelle": "Suppression et fusion des agences et opérateurs",
+     "libelle": "Organismes d'État : suppression et fusion des agences et opérateurs",
      "nature": "économie",
-     "montant_candidat": 12.5,
+     "montant_candidat": 45,
      "categorie": "confrontée",
-     "traitement": "A-2026-12-14-58, niveau 1 : même mesure, même repère (structures, 2 à 3 Md€) ; milieu de la fourchette du candidat (12,5) confronté ; A-2026-12-25-02, niveau 1 : « au moins 45 milliards d'euros » (Saint-Raphaël, 03/07/2026, rapporté par la page de questions du mouvement, S627) cité sans être confronté ; passage de la vidéo S525 non écouté",
+     "traitement": "A-2026-12-14-58, niveau 1 : même mesure, même repère (structures, 2 à 3 Md€) ; milieu de la fourchette du candidat (12,5) confronté ; A-2026-12-25-02, niveau 1 : « au moins 45 milliards d'euros » (Saint-Raphaël, 03/07/2026, rapporté par la page de questions du mouvement, S627) cité sans être confronté ; passage de la vidéo S525 non écouté ; 26/12/2026 (registre A-2026-12-25-20 et A-2026-12-26-24, contre-avis concordant, 65 %) : 45 Md€ confrontés (Saint-Raphaël, 03/07/2026, S525 et S627), recoupement avec l-fonct dit, 15 en autre lecture",
      "retenu": 3.0,
      "favorable": 3.0,
      "defavorable": 2.0,
      "milieu": 2.5,
      "fragile": false,
-     "annonce_2032": 12.5,
+     "annonce_2032": 45,
      "mesure_type": "agences_operateurs",
      "repere": "r.agences_operateurs",
      "ecart_max_applique": 2.0
@@ -6984,9 +6984,9 @@
      },
      {
       "id": "L-agences",
-      "montant": 12.5,
-      "ecart_min": 9.5,
-      "ecart_max": 10.5
+      "montant": 45,
+      "ecart_min": 42.0,
+      "ecart_max": 43.0
      },
      {
       "id": "L-ville",
@@ -7007,16 +7007,16 @@
       "ecart_max": 0.916
      }
     ],
-    "montant_confronte": 76.2,
-    "ecarts_min": 22.134,
-    "ecarts_milieu": 24.293,
-    "ecarts_max": 26.451,
-    "taux": 0.29047,
-    "lettre": "C",
-    "taux_milieu": 0.31881,
-    "lettre_milieu": "C",
-    "taux_max": 0.34713,
-    "lettre_max": "C",
+    "montant_confronte": 108.7,
+    "ecarts_min": 54.634,
+    "ecarts_milieu": 56.793,
+    "ecarts_max": 58.951,
+    "taux": 0.50261,
+    "lettre": "D",
+    "taux_milieu": 0.52247,
+    "lettre_milieu": "D",
+    "taux_max": 0.54233,
+    "lettre_max": "D",
     "mention": null
    },
    "variantes": [
@@ -7031,9 +7031,9 @@
     },
     {
      "variante": "totaux non détaillés crédités",
-     "solde": -98.09,
+     "solde": -130.59,
      "lettre": "D",
-     "solde_avec_fragiles": -95.3,
+     "solde_avec_fragiles": -127.8,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
@@ -7049,9 +7049,9 @@
     },
     {
      "variante": "floues et totaux non détaillés crédités",
-     "solde": -98.09,
+     "solde": -130.59,
      "lettre": "D",
-     "solde_avec_fragiles": -95.3,
+     "solde_avec_fragiles": -127.8,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
@@ -7126,9 +7126,9 @@
     "mention": null,
     "ecart_md": 238.89,
     "postes": {
-     "économies et recettes non détaillées ou non créditées": 137.0,
+     "économies et recettes non détaillées ou non créditées": 104.5,
      "mesures juridiquement fragiles": 9.0,
-     "chiffres corrigés par un repère": 12.41,
+     "chiffres corrigés par un repère": 44.91,
      "mesures que le candidat ne chiffre pas": 31.03,
      "autres lectures de l'auteur": 41.0,
      "hausse déjà votée, commune à tous": 8.46

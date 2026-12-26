@@ -494,7 +494,7 @@ def messages_cles(jeu, G):
     verifie((g("melenchon")["lettre"], g("melenchon")["lettre_milieu"], g("melenchon")["lettre_max"]) == ("D", "D", "D") and 0.50 <= g("melenchon")["taux"] < 0.55, "Jean-Luc Mélenchon « très enjolivé » d'un bout à l'autre, juste au-dessus du seuil au bas")
     verifie(all((g(c)["lettre"], g(c)["lettre_milieu"], g(c)["lettre_max"]) == ("B", "C", "C") for c in ("zemmour",)), "Éric Zemmour")
     verifie((g("retailleau")["lettre"], g("retailleau")["lettre_milieu"], g("retailleau")["lettre_max"]) == ("C", "C", "C"), "Bruno Retailleau « enjolivé » d'un bout à l'autre")
-    verifie(g("lisnard")["lettre"] == "C" and 0.25 <= g("lisnard")["taux"] < 0.30, "David Lisnard juste au-dessus du seuil")
+    verifie(g("lisnard")["lettre"] == "D" and 0.50 <= g("lisnard")["taux"] < 0.55, "David Lisnard « très enjolivé », juste au-dessus du seuil")
     # valeurs
     creusent = sorted((c for c in grille if ct[c["id"]]["solde_2032_md"] < 0), key=lambda c: -ct[c["id"]]["solde_2032_md"])
     stricts = [c for c in grille if ct[c["id"]].get("credite_au_seul_chiffre_md")]
