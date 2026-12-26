@@ -2397,3 +2397,9 @@ Branche `travail-2026-12-26-apm`. Demande : « tu peux lancer ici et d'un coup l
 - Pas de double compte entre les deux : la dépense financée par les administrations exclut le crédit d'impôt recherche (définition de la note). Les « dotations récurrentes » du plan sont lues comme comprises dans l'effort public de recherche : pas de troisième ligne. Dans la variante qui crédite les lignes floues au montant du candidat, le crédit d'impôt est déjà dans les 22 Md€ de niches : compté zéro (précédent `melenchon.m-exo2smic`).
 - Recoupement dit, non mesuré : places d'université, point d'indice et recherche des plans automobile et textile (0,05 et 0,06 Md€), comptés sur leurs lignes.
 - Relevé en chemin, niveau 1 : le détail du solde du rapport écrivait encore que l'arrêt des exonérations au-dessus de 2 SMIC est « compté zéro » ; il est compté 8 Md€ depuis le 11/12/2026. Texte à corriger, aucun montant.
+
+### 26/12/2026, 13 h 14 (horloge du système) : fusion de 13 h 11 vérifiée en ligne
+
+- Accord de Nicolas de 13 h 09 (« Oui »), sur une question qui nommait les trois branches et énonçait leurs effets : `total-annonce-2026-12-26`, `lisnard-organismes-2026-12-26` et `melenchon-recherche-2026-12-26` fusionnées (79401941), chaîne complète verte sur l'arbre fusionné, aucun fichier modifié. Il a vu avant l'accord que le niveau de « Chiffres fiables ? » de David Lisnard tient à une lecture, et que le cas A-2026-12-26-23 s'écarte de la lettre de sa décision de 9 h 50.
+- Vérifiées en ligne : fiches de David Lisnard (page ouverte dans son navigateur, titre lu), de Bruno Retailleau, de Jean-Luc Mélenchon et de Gabriel Attal, page Corrections, par requête sans cache.
+- Dépôt privé des sources : branche principale avancée sans réécriture jusqu'aux copies de l'après-midi, même accord.
