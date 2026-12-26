@@ -335,7 +335,7 @@
     {
       "id": "C1",
       "libelle": "Personne seule au SMIC, locataire",
-      "description": "Salarié à temps plein au SMIC officiel du 1er décembre 2026 (12,51 €/h, 1 897,35 € brut et 1 501,94 € net par mois, décret n° 2026-1082 du 25/11/2026, S338), locataire, sans enfant. APL nulle à ce revenu selon les simulateurs (S163) ; une APL inférieure à 76,59 € par mois ne changerait rien au revenu disponible, car elle est retirée à l'euro près de la prime d'activité (S165). Référence : 18 023 € nets + 2 655 € de prime d'activité (bonification entre 59 et 138 fois le SMIC horaire, soit 738,09 et 1 726,38 €), impôt nul, soit 20 678 € par an. Jusqu'au 27/11/2026, ce cas-type reposait sur le SMIC de juin 2026 (1 477,93 € net, S172) : les gains liés aux hausses de SMIC y étaient plus élevés d'environ 250 € par an. Depuis le 05/12/2026, quand un candidat relève le SMIC, les deux seuils de la bonification suivent son SMIC, comme le prévoit le droit : pour un SMIC porté à 1 700 € net, le gain passe de 1 712 € à 1 134 € par an (calcul de l'auteur)."
+      "description": "Salarié à temps plein au SMIC officiel du 1er décembre 2026 (12,51 €/h, 1 897,35 € brut et 1 501,94 € net par mois, décret n° 2026-1082 du 25/11/2026, S338), locataire, sans enfant. APL nulle à ce revenu selon les simulateurs (S163) ; une APL inférieure à 76,59 € par mois ne changerait rien au revenu disponible, car elle est retirée à l'euro près de la prime d'activité (S165). Référence : 18 023 € nets + 2 642 € de prime d'activité, nette de la CRDS de 0,5 % (S650 ; bonification entre 59 et 138 fois le SMIC horaire, soit 738,09 et 1 726,38 €), impôt nul, soit 20 665 € par an. Jusqu'au 27/11/2026, ce cas-type reposait sur le SMIC de juin 2026 (1 477,93 € net, S172) : les gains liés aux hausses de SMIC y étaient plus élevés d'environ 250 € par an. Depuis le 05/12/2026, quand un candidat relève le SMIC, les deux seuils de la bonification suivent son SMIC, comme le prévoit le droit : pour un SMIC porté à 1 700 € net, le gain passe de 1 712 € à 1 134 € par an (calcul de l'auteur). Depuis le 26/12/2026, la CRDS est retirée de la prime d'activité : la référence baisse de 13 € par an, et ce gain est de 1 139 €."
     },
     {
       "id": "C2",
@@ -2882,9 +2882,9 @@
       "impact_cas_types": [
         {
           "cas_type": "C1",
-          "min": 1495,
-          "max": 1495,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC à 1 700 € net : +2 377 € de salaire net, -954 € de prime d'activité, -289 € d'impôt sur le revenu (le foyer devient imposable) = +1 134 € par an. APL +10 % sans effet (pas d'APL supposée). Les seuils de la bonification de la prime d'activité, fixés par le droit en multiples du SMIC horaire, suivent le SMIC du candidat (article D. 843-2 du code de la sécurité sociale). Carburant bloqué à 1,70 € le litre (S83) : 1 004 litres par an (SDES 2024, S157) x l'écart entre le prix moyen du gazole en 2026 (2,06 €, S366) et 1,70 € = 361 € par an, blocage supposé appliqué toute l'année ; le calcul ne dit pas qui en supporte le coût. Total : +1 495 € par an.",
+          "min": 1500,
+          "max": 1500,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC à 1 700 € net : +2 377 € de salaire net, -949 € de prime d'activité, -289 € d'impôt sur le revenu (le foyer devient imposable) = +1 139 € par an. APL +10 % sans effet (pas d'APL supposée). Les seuils de la bonification de la prime d'activité, fixés par le droit en multiples du SMIC horaire, suivent le SMIC du candidat (article D. 843-2 du code de la sécurité sociale). Carburant bloqué à 1,70 € le litre (S83) : 1 004 litres par an (SDES 2024, S157) x l'écart entre le prix moyen du gazole en 2026 (2,06 €, S366) et 1,70 € = 361 € par an, blocage supposé appliqué toute l'année ; le calcul ne dit pas qui en supporte le coût. Total : +1 500 € par an.",
           "source": "S150",
           "niveau_confiance": "paramètres publiés",
           "niveau_confiance_detail": "Paramètre publié par le candidat appliqué aux barèmes 2026."
@@ -3175,7 +3175,8 @@
           "Interdiction des aides publiques aux crèches privées lucratives, « réorientées » vers les places publiques (programme, partie 3, chapitre 3) : 0,52 Md€ d'économie comptés depuis le 06/12/2026, prestation de service unique et financements associés versés à ces crèches en 2023 (Cnaf, rapport n° 2660 de l'Assemblée nationale, mai 2024), au périmètre le plus étroit du texte ; autre hypothèse non trouvée.",
           "Plans thématiques et d'investissement du site (douze documents, septembre à décembre 2026) lus le 06/12/2026 : AAH portée au SMIC, congé d'accueil de 20 semaines par parent, majoration des allocations familiales dès 14 ans, AESH fonctionnaires, CVEC et postes de la PJJ, comptés depuis cette date ; juges des enfants et psychologues comptés 0, car ils peuvent relever d'enveloppes déjà comptées (violences faites aux enfants, hôpital). Non chiffrées faute de paramètre ou de donnée : pensions d'invalidité au SMIC, 100 000 soignants à l'hôpital et 300 000 dans le médico-social (horizon non publié), 360 lits de pédopsychiatrie, 8 000 contrats doctoraux par an, revalorisation de la PreParE, suppression du quotient conjugal (avec le crédit d'impôt par enfant, sans montant), gratuité de l'enseignement supérieur hors CVEC, repas à 1 € au Crous, 30 000 logements étudiants par an, contrats d'engagement de service public, contrats d'études paramédicaux, protections périodiques, contraception et traitement de la ménopause remboursés, redevances des agences de l'eau. Les plans d'investissement (logement et bâtiment, automobile, textile) et le plan mer remplacent depuis le 06/12/2026 l'enveloppe de planification écologique du document budgétaire ; les rénovations, que le plan logement chiffre, sont confrontées au repère, et depuis le même jour, comme chez Marine Tondelier, la sortie des chaudières (plan logement) et la location abordable (plan automobile).",
           "Nouveaux réacteurs nucléaires (EPR2) : arrêter le programme de nouveau nucléaire (L'Avenir en commun, page lue le 7 décembre 2026). Hors du solde, pour tous les programmes : le financement prévu est un prêt de l'État à EDF, qui pèse sur la dette et non sur le déficit que mesure la grille ; le coût pour l'État de la bonification de ce prêt, qui toucherait le déficit, n'est chiffré par aucune source lue (non trouvé) ; le contrat de prix garanti ne joue qu'après la mise en service, visée en 2038 pour le premier réacteur (EDF, 18 décembre 2025). La Commission européenne examine ces aides depuis le 31 mars 2026. Non vérifié : le traitement, en comptabilité nationale, d'un prêt public dont le remboursement serait jugé incertain.",
-          "Rémunérations publiques indexées sur l'inflation : comptées à coût nul, tous les montants étant en euros constants de 2026 (convention appliquée à tous, méthode, limite 12). Face à un point d'indice gelé jusqu'en 2032, la mesure coûterait 27,2 Md€ : cette autre hypothèse est publiée en variante, hors du solde."
+          "Rémunérations publiques indexées sur l'inflation : comptées à coût nul, tous les montants étant en euros constants de 2026 (convention appliquée à tous, méthode, limite 12). Face à un point d'indice gelé jusqu'en 2032, la mesure coûterait 27,2 Md€ : cette autre hypothèse est publiée en variante, hors du solde.",
+          "Mesures relevées sur son site le 26/12/2026, comptées zéro. Réforme de la Caisse d'amortissement de la dette sociale, « qui prive la Sécurité sociale de 19 milliards d'euros par an » (S449) : la caisse est une administration publique, lui retirer ses recettes au profit de la Sécurité sociale ne change pas le déficit public. Pôle public bancaire (S656) : 200 milliards d'euros par an injectés dans l'économie au lieu de 100, « sans peser sur le budget de l'État », hors dépense publique. Non chiffrées, sans montant : aides à la pierre qui compenseraient la hausse du taux du livret A, « livret B » défiscalisé, suppression de la contribution de 50 € pour saisir la justice (S451)."
         ],
         "documents_lus": [
           "S83",
@@ -3215,7 +3216,8 @@
           "S635",
           "S644",
           "S458",
-          "S649"
+          "S649",
+          "S656"
         ]
       },
       "lignes_verifiees": [
@@ -3283,7 +3285,7 @@
           "repere": "Scénarios de réforme de l'assiette et du barème des transmissions : 9 à 19 Md€ (CAE, 2021, rapportés par l'Institut Avant-garde, S119) ; réforme voisine du NFP au même plafond de 12 M€ : 9 Md€ (Institut Montaigne, 2024). L'ensemble des droits de mutation à titre gratuit rapportait 21,2 Md€ en 2025 (« Voies et moyens » du PLF 2027, tome I).",
           "origine_comparaison": "chiffrage d'un tiers (CAE ; Institut Montaigne)",
           "annee_comparaison": "2021 et 2024",
-          "traitement_solde_2032": "Le candidat annonce 20 Md€. Nous comptons 19 Md€, avec le plus petit écart de nos fourchettes (1 Md€) : notre incertitude profite au candidat. Autre hypothèse : 9 Md€ (écart de 11 Md€). Second repère : scénarios du CAE, de 9 à 19 Md€ (S119).",
+          "traitement_solde_2032": "Le candidat annonce 20 Md€. Nous comptons 19 Md€, avec le plus petit écart de nos fourchettes (1 Md€) : notre incertitude profite au candidat. Autre hypothèse : 9 Md€ (écart de 11 Md€). Second repère : scénarios du CAE, de 9 à 19 Md€ (S119). Le livre-programme exonère aussi les héritages de moins de 150 000 € (S219) : cette baisse est lue comme comprise dans le produit qu'il annonce.",
           "fragile": false,
           "compte_pour_il_dit_vrai": true,
           "ecart_min_md": 1.0,
@@ -3796,9 +3798,9 @@
       "impact_cas_types": [
         {
           "cas_type": "C1",
-          "min": 1366,
-          "max": 1366,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC porté à 2 040,65 € brut au 1er septembre 2027 et, jusqu'à 4 000 € net par mois, part de 6,8 % de la CSG remplacée par un barème par tranches (2,6 % jusqu'à 1,4 SMIC, puis 8,1 %, 9,1 % et 9,3 %), simulateur du candidat lu le 28/11/2026. Prime d'activité « recalibrée avec un objectif de coût global constant », barème non publié : barème actuel appliqué. Net mensuel de 1 700 € au lieu de 1 502 € (le simulateur affiche 1 700 €, avec ses propres taux de cotisation). Après prime d'activité et impôt : +1 366 € par an. Les seuils de la bonification de la prime d'activité, fixés par le droit en multiples du SMIC horaire, suivent le SMIC du candidat (article D. 843-2 du code de la sécurité sociale).",
+          "min": 1369,
+          "max": 1369,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC porté à 2 040,65 € brut au 1er septembre 2027 et, jusqu'à 4 000 € net par mois, part de 6,8 % de la CSG remplacée par un barème par tranches (2,6 % jusqu'à 1,4 SMIC, puis 8,1 %, 9,1 % et 9,3 %), simulateur du candidat lu le 28/11/2026. Prime d'activité « recalibrée avec un objectif de coût global constant », barème non publié : barème actuel appliqué. Net mensuel de 1 700 € au lieu de 1 502 € (le simulateur affiche 1 700 €, avec ses propres taux de cotisation). Après prime d'activité et impôt : +1 369 € par an. Les seuils de la bonification de la prime d'activité, fixés par le droit en multiples du SMIC horaire, suivent le SMIC du candidat (article D. 843-2 du code de la sécurité sociale).",
           "source": "S342",
           "niveau_confiance": "paramètres publiés",
           "niveau_confiance_detail": "Paramètre publié par le candidat appliqué aux barèmes 2026."
@@ -4280,10 +4282,10 @@
           "cas_type": "C2",
           "min": 0,
           "max": 958,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Réduction d'impôt « d'environ 3 000 € » par an pendant les trois premières années de l'enfant, exonération totale si l'impôt est inférieur (S190, S191) : l'impôt du couple (958 €) étant sous le plafond, +958 € seulement si un enfant a moins de 3 ans. Allocation de 350 € dès le premier enfant non chiffrable (barème dégressif non publié).",
-          "source": "S190",
-          "niveau_confiance": "hypothèse de lecture",
-          "niveau_confiance_detail": "Plafond « d'environ 3 000 € » (« 2 500 à 3 000 euros » selon le candidat) ; gain seulement si un enfant a moins de trois ans."
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Réduction d'impôt de 3 000 € par an pendant les trois premières années de l'enfant, exonération totale si l'impôt est inférieur (S626) : l'impôt du couple (958 €) étant sous le plafond, +958 € seulement si un enfant a moins de 3 ans. Allocation de 350 € dès le premier enfant non chiffrable (barème dégressif non publié).",
+          "source": "S626",
+          "niveau_confiance": "paramètres publiés",
+          "niveau_confiance_detail": "Paramètre publié par le candidat appliqué aux barèmes 2026 ; gain seulement si un enfant a moins de trois ans. Annoncé d'abord à l'oral, « 2 500 à 3 000 euros » (S191)."
         },
         {
           "cas_type": "C3",
@@ -4757,9 +4759,9 @@
       "impact_cas_types": [
         {
           "cas_type": "C1",
-          "min": 1480,
-          "max": 1480,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Droit au brut : « jusqu'à 270 € d'augmentation nette par mois pour tous les salariés, en supprimant la CSG sur les revenus d'activité » (brochure du 02/12/2026). Calcul de l'auteur : CSG de 9,2 % sur 98,25 % du salaire brut, supprimée pour tous les salariés sur les 3 000 premiers euros bruts par mois, comme le précise son site (page mise à jour le 19/12/2026). Effet après prime d'activité et impôt : +1 579 €. Année blanche 2028 appliquée à la prime d'activité, inflation de 1,8 % : -99 €. Total : +1 480 € par an. Financement : « aucune hausse d'impôts » sur le site ; TVA sociale évoquée dans la presse.",
+          "min": 1483,
+          "max": 1483,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Droit au brut : « jusqu'à 270 € d'augmentation nette par mois pour tous les salariés, en supprimant la CSG sur les revenus d'activité » (brochure du 02/12/2026). Calcul de l'auteur : CSG de 9,2 % sur 98,25 % du salaire brut, supprimée pour tous les salariés sur les 3 000 premiers euros bruts par mois, comme le précise son site (page mise à jour le 19/12/2026). Effet après prime d'activité et impôt : +1 581 €. Année blanche 2028 appliquée à la prime d'activité, inflation de 1,8 % : -99 €. Total : +1 483 € par an. Financement : « aucune hausse d'impôts » sur le site ; TVA sociale évoquée dans la presse.",
           "source": "S355",
           "niveau_confiance": "hypothèse de lecture",
           "niveau_confiance_detail": null
@@ -5014,7 +5016,8 @@
           "S95",
           "S51",
           "S417",
-          "S418"
+          "S418",
+          "S652"
         ]
       },
       "lignes_verifiees": [
@@ -5332,9 +5335,9 @@
       "impact_cas_types": [
         {
           "cas_type": "C1",
-          "min": -1228,
-          "max": -1228,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Baisse des cotisations salariales : « environ 500 euros par an pour un salarié au salaire médian » (livret Travail), étendue aux autres salaires en proportion du net (lecture de l'auteur, médian de 2 238 € nets, Insee 2025, S330). Effet : +283 €. Revenu d'incitation à l'activité à la place de la prime d'activité : pour un actif, RIA Socle et RIA Insertion (300 + 250 € par mois) moins 30 % du salaire, nul au-delà de 1 833 € (livret Travail, p. 23 et 24), soit 0,30 x (1 833 - salaire net mensuel) par mois et par actif ; seconde lecture, 300 € par mois en plus pour un conjoint sans revenu d'activité, le RIA ne dépendant pas de la situation familiale (lecture ajoutée le 6 décembre 2026). Au SMIC net, 99 € par mois au lieu de la prime d'activité actuelle : -1 463 €. Total : -1 228 € par an ; les deux effets, mesurés chacun seul, ne s'additionnent pas, le revenu d'incitation à l'activité reprenant 30 % du gain de salaire. Seuil « zéro cotisation » au-delà de 1 623 heures par an : sans effet pour un temps plein de 35 heures.",
+          "min": -1215,
+          "max": -1215,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Baisse des cotisations salariales : « environ 500 euros par an pour un salarié au salaire médian » (livret Travail), étendue aux autres salaires en proportion du net (lecture de l'auteur, médian de 2 238 € nets, Insee 2025, S330). Effet : +283 €. Revenu d'incitation à l'activité à la place de la prime d'activité : pour un actif, RIA Socle et RIA Insertion (300 + 250 € par mois) moins 30 % du salaire, nul au-delà de 1 833 € (livret Travail, p. 23 et 24), soit 0,30 x (1 833 - salaire net mensuel) par mois et par actif ; seconde lecture, 300 € par mois en plus pour un conjoint sans revenu d'activité, le RIA ne dépendant pas de la situation familiale (lecture ajoutée le 6 décembre 2026). Au SMIC net, 99 € par mois au lieu de la prime d'activité actuelle : -1 450 €. Total : -1 215 € par an ; les deux effets, mesurés chacun seul, ne s'additionnent pas, le revenu d'incitation à l'activité reprenant 30 % du gain de salaire. Seuil « zéro cotisation » au-delà de 1 623 heures par an : sans effet pour un temps plein de 35 heures.",
           "source": "S203",
           "niveau_confiance": "hypothèse de lecture",
           "niveau_confiance_detail": null
@@ -5944,7 +5947,7 @@
           "chiffre_candidat_md": 0.0,
           "categorie": "sous-estimé",
           "verdict": "sous-estimé",
-          "repere": "Le candidat (mesures 75 et 76 du site, 12/09/2026) : « réforme à budget constant » ; dispositifs supprimés (allocations familiales, majoration pour âge, complément familial, quotient familial) 41 Md€, coût 40,3 Md€, bonification du troisième enfant « environ 1,5 milliard », gestion 0,6 à 0,8 Md€. Vérification des deux côtés (méthode, § 2) : allocations familiales 13,8 et complément familial 2,6 Md€ en 2025 (DREES) ; quotient familial 16,544 Md€ en 2021 (Cour des comptes, méthode de l'Insee) ou 11,73 Md€ sur les revenus de 2020 (DGFiP, demi-parts des enfants) : de 28,13 à 32,944 Md€ supprimés, et non 41 ; coût 40,3 Md€ (39,94 sur les 13 868 000 mineurs de l'Insee, écart sous 3 %) ; bonification 3,642 Md€ (1 264 600 familles de trois enfants mineurs ou plus, Insee, x 240 € x 12) ; gestion 0,6 Md€, bas de sa fourchette, sans repère. Net vérifié : -10,398 Md€ (-15,212 dans l'autre hypothèse), contre 0 annoncé. En avril, le livret attribuait les mêmes 41 Md€ à douze dispositifs ; les repères datent de 2020 à 2025 et ne sont pas projetés à 2032.",
+          "repere": "Le candidat (mesures « Verser 240 euros par mois par enfant mineur » et « Doubler le revenu familial pour le troisième enfant » de son site, 12/09/2026) : « réforme à budget constant » ; dispositifs supprimés (allocations familiales, majoration pour âge, complément familial, quotient familial) 41 Md€, coût 40,3 Md€, bonification du troisième enfant « environ 1,5 milliard », gestion 0,6 à 0,8 Md€. Vérification des deux côtés (méthode, § 2) : allocations familiales 13,8 et complément familial 2,6 Md€ en 2025 (DREES) ; quotient familial 16,544 Md€ en 2021 (Cour des comptes, méthode de l'Insee) ou 11,73 Md€ sur les revenus de 2020 (DGFiP, demi-parts des enfants) : de 28,13 à 32,944 Md€ supprimés, et non 41 ; coût 40,3 Md€ (39,94 sur les 13 868 000 mineurs de l'Insee, écart sous 3 %) ; bonification 3,642 Md€ (1 264 600 familles de trois enfants mineurs ou plus, Insee, x 240 € x 12) ; gestion 0,6 Md€, bas de sa fourchette, sans repère. Net vérifié : -10,398 Md€ (-15,212 dans l'autre hypothèse), contre 0 annoncé. En avril, le livret attribuait les mêmes 41 Md€ à douze dispositifs ; les repères datent de 2020 à 2025 et ne sont pas projetés à 2032.",
           "origine_comparaison": "données officielles (DREES, Cour des comptes, Insee) ; calcul de l'auteur",
           "annee_comparaison": "2020 à 2025",
           "traitement_solde_2032": "Réforme déclarée à budget constant, vérifiée des deux côtés (méthode, § 2). Dispositifs supprimés (allocations familiales, majoration pour âge, complément familial, quotient familial ; mesures du 12/09/2026) : nous retenons 32,944 Md€ (allocations familiales 13,8 Md€ et complément familial 2,6 Md€ en 2025, DREES ; quotient familial 16,544 Md€ en 2021, Cour des comptes) ; autre hypothèse, 28,13 Md€ (quotient familial 11,73 Md€, revenus de 2020, DGFiP). Coût : 40,3 Md€, chiffre du candidat (39,94 Md€ sur les mineurs de l'Insee, écart sous 3 %). Bonification du troisième enfant : 3,642 Md€ (1 264 600 familles, Insee ; le candidat dit 1,5 Md€). Économie de gestion : 0,6 Md€, bas de sa fourchette, sans repère. Net vérifié : un coût de 10,398 Md€ (15,212 Md€ dans l'autre hypothèse), contre 0 annoncé. Choix de l'auteur du 06/12/2026. Historique : jusqu'au 06/12/2026, le net de ses chiffres, un coût de 1,6 Md€, était compté sans vérification ; jusqu'au 22/12/2026, 10,498 Md€, sur les prestations de 2024.",
@@ -6124,7 +6127,7 @@
           "chiffre_candidat_md": null,
           "categorie": "non vérifiable",
           "verdict": "non vérifiable",
-          "repere": "aucun chiffrage public de ce dispositif ; la page de la mesure 14.01 dit « près de 9 milliards »",
+          "repere": "aucun chiffrage public de ce dispositif ; la page de cette mesure sur son site dit « près de 9 milliards »",
           "origine_comparaison": null,
           "annee_comparaison": null,
           "traitement_solde_2032": "Le candidat donne deux chiffres (12 Md€ dans le livret, « près de 9 » sur la page de la mesure) : nous comptons le moins favorable, 9 Md€. Autre hypothèse : 12 Md€. Cette ligne est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne.",
@@ -6473,9 +6476,9 @@
       "impact_cas_types": [
         {
           "cas_type": "C1",
-          "min": 1402,
-          "max": 2332,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Hausse du salaire net par baisse des cotisations : « 250 € nets par mois sur un revenu médian de 2 500 € », soit 10 % du net, et jusqu'à « près de 400 euros » selon les interventions (16 % à 2 500 €), appliqués en proportion du net (S84). Après prime d'activité et impôt : +1 324 € à +2 032 € par an. Part de l'État dans l'accise sur l'électricité supprimée (discours de Lyon du 13/12/2026, S518), le même montant pour tous les foyers, faute de consommation saisie, en deux lectures : +78 € par an, calcul de l'auteur (consommation moyenne d'un site résidentiel, CRE, 2e trimestre 2026, S548, au tarif des ménages du 1er août 2026, 30,62 €/MWh, S549, part de l'État prise égale à sa part dans l'accise brute prévue en 2027, PLF 2027, S356, TVA comprise) ; +300 € par an, chiffre du candidat (« 300 € d'économie annuelle moyenne »). Ce chiffre est plus que toute l'accise, part des collectivités comprise, payée par un site moyen ; sur l'ensemble des sites résidentiels, ce serait plus que toute la part de l'État dans l'accise, et plus que les « quasiment autant » de 2,5 Md€ qu'il annonce lui-même pour les Français (calcul de l'auteur). Total : +1 402 € à +2 332 € par an.",
+          "min": 1403,
+          "max": 2335,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Hausse du salaire net par baisse des cotisations : « 250 € nets par mois sur un revenu médian de 2 500 € », soit 10 % du net, et jusqu'à « près de 400 euros » selon les interventions (16 % à 2 500 €), appliqués en proportion du net (S84). Après prime d'activité et impôt : +1 325 € à +2 035 € par an. Part de l'État dans l'accise sur l'électricité supprimée (discours de Lyon du 13/12/2026, S518), le même montant pour tous les foyers, faute de consommation saisie, en deux lectures : +78 € par an, calcul de l'auteur (consommation moyenne d'un site résidentiel, CRE, 2e trimestre 2026, S548, au tarif des ménages du 1er août 2026, 30,62 €/MWh, S549, part de l'État prise égale à sa part dans l'accise brute prévue en 2027, PLF 2027, S356, TVA comprise) ; +300 € par an, chiffre du candidat (« 300 € d'économie annuelle moyenne »). Ce chiffre est plus que toute l'accise, part des collectivités comprise, payée par un site moyen ; sur l'ensemble des sites résidentiels, ce serait plus que toute la part de l'État dans l'accise, et plus que les « quasiment autant » de 2,5 Md€ qu'il annonce lui-même pour les Français (calcul de l'auteur). Total : +1 403 € à +2 335 € par an.",
           "source": "S84",
           "niveau_confiance": "hypothèse de lecture",
           "niveau_confiance_detail": "Gain annoncé pour un seul salaire de référence (250 € à 2 500 € nets), appliqué aux autres salaires en proportion du net ; borne haute tirée de son chiffre de 400 €. Accise sur l'électricité : part de l'État dans le tarif des ménages supposée égale à sa part dans l'accise brute prévue en 2027 ; consommation moyenne d'un site résidentiel, résidences secondaires comprises, la même pour tous les foyers. Autre lecture : le chiffre du candidat, 300 € par an."
@@ -6882,7 +6885,7 @@
           "repere": "Gouvernement : 2 à 3 Md€ pour des suppressions ou fusions d'agences (ministre des Comptes publics, juillet 2025, d'après Public Sénat). Les 86 à 110 Md€ que cite le candidat sont pour l'essentiel des budgets d'intervention, qui ne disparaissent pas avec les structures. Écart : de 42 à 43 Md€ (45 - 3 ; 45 - 2).",
           "origine_comparaison": "chiffrage d'un promoteur (gouvernement)",
           "annee_comparaison": "2025",
-          "traitement_solde_2032": "Le candidat annonce « au moins » 45 Md€, un point et demi de PIB, à propos des 1 153 organismes d'État (discours de Saint-Raphaël du 3 juillet 2026, passage écouté par l'auteur le 26/12/2026, montant repris par une page de son mouvement mise à jour le 27/11/2026). Il ne donne pas d'horizon : la mesure est supposée en vigueur en 2032 (méthode, § 2). Montant confronté : 45 Md€. Repère : même repère que pour Bruno Retailleau et Nicolas Dupont-Aignan, le chiffre du gouvernement pour des suppressions ou fusions d'agences, 2 à 3 Md€ ; les budgets d'intervention de ces agences (86 à 110 Md€ selon le candidat) ne disparaissent pas avec leurs structures. Nous comptons 3 Md€, avec le plus petit écart de nos fourchettes (42 Md€) : notre incertitude profite au candidat. Autre hypothèse : 2 Md€ (écart de 43 Md€). Recoupement possible avec ses 450 000 postes en moins, 30 Md€ comptés et confrontés à part : l'exemple qu'il donne dans ce discours est la suppression de 4 000 agents sur 8 000 dans les agences régionales de santé, mais il annonce ces postes sur les trois fonctions publiques et ne publie pas la part commune (non trouvé). Si les 30 Md€ étaient tous dans les 45, il en resterait 15 à confronter, et l'écart serait de 12 Md€. Ce montant fait partie de ses 200 Md€ d'économies, dont la part non détaillée est réduite d'autant. Historique : du 14 au 26/12/2026, la ligne confrontait 12,5 Md€, le milieu des 10 à 15 Md€ d'une liste projetée le 20/01/2026 pour la première année ; choix de l'auteur du 26/12/2026.",
+          "traitement_solde_2032": "Le candidat annonce « au moins » 45 Md€, un point et demi de PIB, à propos des 1 153 organismes d'État (discours de Saint-Raphaël du 3 juillet 2026, passage écouté par l'auteur le 26/12/2026, montant repris par une page de son mouvement mise à jour le 27/11/2026). Il ne donne pas d'horizon : la mesure est supposée en vigueur en 2032 (méthode, § 2). Montant confronté : 45 Md€. Repère : même repère que pour Bruno Retailleau et Nicolas Dupont-Aignan, le chiffre du gouvernement pour des suppressions ou fusions d'agences, 2 à 3 Md€ ; les budgets d'intervention de ces agences (86 à 110 Md€ selon le candidat) ne disparaissent pas avec leurs structures. Nous comptons 3 Md€, avec le plus petit écart de nos fourchettes (42 Md€) : notre incertitude profite au candidat. Autre hypothèse : 2 Md€ (écart de 43 Md€). Recoupement possible avec ses 450 000 postes en moins, 30 Md€ comptés et confrontés à part : l'exemple qu'il donne dans ce discours est la suppression de 4 000 agents sur 8 000 dans les agences régionales de santé, mais il annonce ces postes sur les trois fonctions publiques et ne publie pas la part commune (non trouvé). Si les 30 Md€ étaient tous dans les 45, il en resterait 15 à confronter, et l'écart serait de 12 Md€. Ce montant fait partie de ses 200 Md€ d'économies, dont la part non détaillée est réduite d'autant. France Travail : « l'automatisation permettrait [...] d'économiser plus d'un milliard en dix-huit mois » (entretien repris par son mouvement le 18/12/2026, S555). Cet opérateur fait partie des organismes visés ici : l'économie n'est pas ajoutée, pour ne pas compter deux fois. Historique : du 14 au 26/12/2026, la ligne confrontait 12,5 Md€, le milieu des 10 à 15 Md€ d'une liste projetée le 20/01/2026 pour la première année ; choix de l'auteur du 26/12/2026.",
           "fragile": false,
           "compte_pour_il_dit_vrai": true,
           "ecart_min_md": 42.0,
@@ -7306,9 +7309,9 @@
       "impact_cas_types": [
         {
           "cas_type": "C1",
-          "min": 1579,
-          "max": 1981,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Suppression de la CSG sur les salaires : +2 058 € de net, -325 € de prime d'activité, -153 € d'impôt (la CSG déductible devient imposable) = +1 579 € ; avec les carburants +1 981 €. Carburants : 40 centimes de moins par litre x 1 004 litres par an pour un ménage moyen (610 € de taxes énergétiques, SDES 2024, S157, divisés par l'accise du gazole, 0,6075 €/L, S194) = 402 € par an, si la baisse est répercutée.",
+          "min": 1581,
+          "max": 1983,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Suppression de la CSG sur les salaires : +2 058 € de net, -324 € de prime d'activité, -153 € d'impôt (la CSG déductible devient imposable) = +1 581 € ; avec les carburants +1 983 €. Carburants : 40 centimes de moins par litre x 1 004 litres par an pour un ménage moyen (610 € de taxes énergétiques, SDES 2024, S157, divisés par l'accise du gazole, 0,6075 €/L, S194) = 402 € par an, si la baisse est répercutée.",
           "source": "S150",
           "niveau_confiance": "paramètres publiés",
           "niveau_confiance_detail": "Suppression de la CSG sur les revenus d'activité ; borne haute avec 40 centimes de moins par litre pour un ménage moyen."
@@ -7629,7 +7632,7 @@
         "remarques": [
           "Plan d'économies de Sarah Knafo (Reconquête), repris à son compte par le candidat à Toulon le 21 novembre 2026 ; aucun programme écrit publié par le candidat.",
           "Le plan refait (budget2027.fr, relevé le 12/12/2026) rattache les 280 Md€ annoncés à 20 mesures, qui font 312 Md€ d'économies, et à 32 Md€ de dépenses nouvelles. La plupart des mesures n'ont qu'un intitulé et un montant, sans levier : non créditées, variante publiée.",
-          "Non chiffrées (0) : remigration, logement social réservé, déserts médicaux, suppression des « principaux impôts de production » (sans liste ni montant). Les promesses du site sur l'école ne sont pas chiffrées une à une ; le plan refait leur réserve 3 Md€ de dépenses nouvelles, comptés. Retraites : 13 Md€ dans le plan refait, sans paramètre, non crédités (64 ans puis 65 ans, capitalisation : une seule source de presse).",
+          "Non chiffrées (0) : baisse des taxes sur l'électricité, citée par son simulateur de pouvoir d'achat sans taux ni coût (S657), remigration, logement social réservé, déserts médicaux, suppression des « principaux impôts de production » (sans liste ni montant). Les promesses du site sur l'école ne sont pas chiffrées une à une ; le plan refait leur réserve 3 Md€ de dépenses nouvelles, comptés. Retraites : 13 Md€ dans le plan refait, sans paramètre, non crédités (64 ans puis 65 ans, capitalisation : une seule source de presse).",
           "L'effet de la suppression de la CSG déductible sur l'impôt sur le revenu n'est pas compté, comme tout effet mécanique sur une autre assiette (méthode, § 2, règle 11) ; le compter réduirait le coût de la mesure (montant non trouvé).",
           "Limitation du RSA à trois ans (6 Md€) : non classée fragile, faute d'obstacle juridique documenté (même traitement que chez Philippe) ; comptée dans le solde, non vérifiable faute de repère de tiers."
         ],
@@ -7641,7 +7644,8 @@
           "S404",
           "S405",
           "S406",
-          "S507"
+          "S507",
+          "S657"
         ]
       },
       "lignes_verifiees": [
@@ -8053,9 +8057,9 @@
       "impact_cas_types": [
         {
           "cas_type": "C1",
-          "min": 504,
-          "max": 504,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC à 2 000 € brut dès 2027 (programme de juillet 2026, p. 55), soit 1 583 € nets par mois : +504 € par an après prime d'activité et impôt. Hausse de la CSG d'un point « progressive » et cotisation retraite +1 point : répartition non publiée, non chiffrées. Les seuils de la bonification de la prime d'activité, fixés par le droit en multiples du SMIC horaire, suivent le SMIC du candidat (article D. 843-2 du code de la sécurité sociale).",
+          "min": 506,
+          "max": 506,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC à 2 000 € brut dès 2027 (programme de juillet 2026, p. 55), soit 1 583 € nets par mois : +506 € par an après prime d'activité et impôt. Hausse de la CSG d'un point « progressive » et cotisation retraite +1 point : répartition non publiée, non chiffrées. Les seuils de la bonification de la prime d'activité, fixés par le droit en multiples du SMIC horaire, suivent le SMIC du candidat (article D. 843-2 du code de la sécurité sociale).",
           "source": "S341",
           "niveau_confiance": "paramètres publiés",
           "niveau_confiance_detail": "Paramètre publié par le candidat appliqué aux barèmes 2026."
@@ -8317,9 +8321,9 @@
       "impact_cas_types": [
         {
           "cas_type": "C1",
-          "min": 594,
-          "max": 594,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC à 1 600 € net (lecture de l'auteur, voir les paramètres) : +594 € par an. Les seuils de la bonification de la prime d'activité, fixés par le droit en multiples du SMIC horaire, suivent le SMIC du candidat (article D. 843-2 du code de la sécurité sociale).",
+          "min": 597,
+          "max": 597,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC à 1 600 € net (lecture de l'auteur, voir les paramètres) : +597 € par an. Les seuils de la bonification de la prime d'activité, fixés par le droit en multiples du SMIC horaire, suivent le SMIC du candidat (article D. 843-2 du code de la sécurité sociale).",
           "source": "S150",
           "niveau_confiance": "paramètres publiés",
           "niveau_confiance_detail": "Paramètre publié par le candidat appliqué aux barèmes 2026."
@@ -8574,9 +8578,9 @@
       "impact_cas_types": [
         {
           "cas_type": "C1",
-          "min": 903,
-          "max": 965,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Bascule de plus de 200 Md€ de cotisations vers la CSG « sur une période de dix ans » (proposition 106) : à terme, « 200 euros » de plus sur les salaires mensuels nets moyens et « plus de 100 euros » au salaire minimum. Lecture de l'auteur pour les autres salaires : gain en proportion du net, entre le rapport au SMIC (100 € pour 1 502 € nets, SMIC du 1er décembre 2026) et le rapport au salaire net moyen du secteur privé (200 € pour 2 797 € nets en 2025, Insee, S330). Effet à terme, au-delà de 2032. Total après prime d'activité et impôt : +903 € à +965 € par an.",
+          "min": 904,
+          "max": 966,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Bascule de plus de 200 Md€ de cotisations vers la CSG « sur une période de dix ans » (proposition 106) : à terme, « 200 euros » de plus sur les salaires mensuels nets moyens et « plus de 100 euros » au salaire minimum. Lecture de l'auteur pour les autres salaires : gain en proportion du net, entre le rapport au SMIC (100 € pour 1 502 € nets, SMIC du 1er décembre 2026) et le rapport au salaire net moyen du secteur privé (200 € pour 2 797 € nets en 2025, Insee, S330). Effet à terme, au-delà de 2032. Total après prime d'activité et impôt : +904 € à +966 € par an.",
           "source": "S329",
           "niveau_confiance": "hypothèse de lecture",
           "niveau_confiance_detail": null
@@ -8807,7 +8811,8 @@
           "Abolition des impôts de production : comptée (aucun texte ne la dit neutre ou couverte). Bascule des cotisations vers la CSG : comptée zéro, le candidat ne disant pas si elle est neutre pour les finances publiques ; 10 Md€ de coût dans l'autre hypothèse.",
           "mesures aux paramètres précis sans repère trouvé au 23/11/2026, non comptées : Défense à 3,5 % du PIB (prop. 50) : visée par la loi de programmation 2031-2036, niveau de 2032 non dit ; un objectif de 3,5 % du PIB à l'horizon 2035 a été voté à l'article 1er de l'actualisation de la loi de programmation (loi n° 2026-791 du 16/08/2026, art. 1er : au moins 2,5 % du PIB en 2030 et objectif de 3,5 % à l'horizon 2035 ; texte lu le 29/11/2026) : rien ne s'ajoute à la hausse déjà votée, comptée à tous les candidats ; 100 000 places d'EHPAD et de logements intermédiaires sur dix ans (prop. 151) : partage entre les deux types de places non dit ; coût public par place non publié (CNSA, situation budgétaire des EHPAD en 2023, novembre 2025 : 10,75 Md€ de la branche autonomie et 4,05 Md€ des départements pour les EHPAD publics et privés non lucratifs, sans nombre de places) ; non chiffré ; 500 000 logements par an dont 100 000 sociaux, « en réorientant les aides à la pierre » (prop. 107) : financement dit par redéploiement, aucun montant ; Bourses de 400 € par mois pour les 18-25 ans, remboursables à taux zéro (prop. 147) : c'est une avance, le nombre de bénéficiaires et le taux de remboursement ne sont pas dits ; non chiffré ; 15 000 places pour primo-délinquants (prop. 72) : nature des places non dite ; Part du budget de l'État consacrée aux associations portée à 2,5 % (prop. 167) ; 150 000 emplois associatifs au SMIC et chèque de 30 € (prop. 168 et 170), dits financés par le redéploiement des niches ; Revenu garanti de 1 000 € par mois pour les artistes (prop. 246) ; 5 000 artistes résidents (prop. 199) ; Dépense par élève +20 % à dix ans (prop. 188) ; 2 500 contrats CIFRE (prop. 211) ; service militaire volontaire à 5 000 places (prop. 52) ; Contrats pour différence couvrant 95 % de la facture d'électricité (prop. 116 et 236) ; carte mobilité de 100 € (prop. 112) ; Prix du carburant maintenu entre 1,75 et 2,50 € par litre par modulation de l'accise (prop. 4) ; 1 000 fonctionnaires pour 75 brigades spécialisées (prop. 66) : lus comme un redéploiement, les effectifs étant « strictement stabilisés » (prop. 63) ; 0,05 s'ils s'ajoutent",
           "Nouveaux réacteurs nucléaires (EPR2) : poursuivre le programme des six EPR2 (« Réussir à nouveau », chapitre 1). Hors du solde, pour tous les programmes : le financement prévu est un prêt de l'État à EDF, qui pèse sur la dette et non sur le déficit que mesure la grille ; le coût pour l'État de la bonification de ce prêt, qui toucherait le déficit, n'est chiffré par aucune source lue (non trouvé) ; le contrat de prix garanti ne joue qu'après la mise en service, visée en 2038 pour le premier réacteur (EDF, 18 décembre 2025). La Commission européenne examine ces aides depuis le 31 mars 2026. Non vérifié : le traitement, en comptabilité nationale, d'un prêt public dont le remboursement serait jugé incertain.",
-          "Rémunérations publiques indexées sur l'inflation : comptées à coût nul, tous les montants étant en euros constants de 2026 (convention appliquée à tous, méthode, limite 12). Face à un point d'indice gelé jusqu'en 2032, la mesure coûterait 24,8 Md€ : cette autre hypothèse est publiée en variante, hors du solde."
+          "Rémunérations publiques indexées sur l'inflation : comptées à coût nul, tous les montants étant en euros constants de 2026 (convention appliquée à tous, méthode, limite 12). Face à un point d'indice gelé jusqu'en 2032, la mesure coûterait 24,8 Md€ : cette autre hypothèse est publiée en variante, hors du solde.",
+          "Chronique « Canicule » du 23/06/2026 (S651), hors du programme : taxe carbone rendue aux ménages par un « dividende carbone », sans taux ni assiette, non comptée ; 9 milliards d'euros de soutien aux énergies fossiles qu'il économiserait et réinvestirait, par exemple dans la rénovation des écoles (« il faudrait 1,4 milliard annuel jusqu'en 2050 ») : économie réaffectée, neutre, rien n'est compté."
         ],
         "documents_lus": [
           "S329",
@@ -8815,7 +8820,8 @@
           "S232",
           "S373",
           "S402",
-          "S544"
+          "S544",
+          "S651"
         ]
       },
       "lignes_verifiees": [
@@ -8978,9 +8984,9 @@
       "impact_cas_types": [
         {
           "cas_type": "C1",
-          "min": 2085,
-          "max": 2085,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Salaire net augmenté de 250 € par mois « jusqu'à 4 500 € brut » par une bascule de cotisations vers une CSG à assiette élargie (« 15 mesures », 11/12/2026, S508, p. 4), appliqué à brut inchangé : +3 000 € de net, -549 € de prime d'activité, -366 € d'impôt = +2 085 € par an. La hausse de CSG qui la finance n'a ni taux ni assiette publiés : elle n'est pas chiffrée (voir les effets non chiffrables). Calendrier non publié (basculement « progressif », p. 19).",
+          "min": 2088,
+          "max": 2088,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Salaire net augmenté de 250 € par mois « jusqu'à 4 500 € brut » par une bascule de cotisations vers une CSG à assiette élargie (« 15 mesures », 11/12/2026, S508, p. 4), appliqué à brut inchangé : +3 000 € de net, -546 € de prime d'activité, -366 € d'impôt = +2 088 € par an. La hausse de CSG qui la finance n'a ni taux ni assiette publiés : elle n'est pas chiffrée (voir les effets non chiffrables). Calendrier non publié (basculement « progressif », p. 19).",
           "source": "S508",
           "niveau_confiance": "paramètres publiés",
           "niveau_confiance_detail": "Paramètres publiés par la candidate appliqués aux barèmes 2026 ; hausse de CSG qui finance la mesure non publiée."
@@ -9640,9 +9646,9 @@
       "impact_cas_types": [
         {
           "cas_type": "C1",
-          "min": 2047,
-          "max": 2384,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC à 2 200 € brut par mois (S559), soit 1 742 € nets : +1 358 € par an après prime d'activité et impôt. TVA sur le gaz et l'électricité ramenée de 20 % à 5,5 % (compte rendu de la campagne du 07/12/2026, S563) : 14,5 % x 1 567 € de facture hors TVA d'un ménage moyen (SDES 2024, S157) = 227 € par an, répercussion intégrale supposée. Le candidat vise une baisse de 30 % des prix du gaz et de l'électricité, par la TVA, la sortie du marché européen de l'électricité et un pôle public de l'énergie (S559) : 30 % x 1 880 € de facture = 564 € par an, chiffre du candidat ; seule la TVA a un paramètre publié. Carburant plafonné à 1,60 € le litre (S559) : 1 004 litres par an (SDES 2024, S157) x l'écart entre le prix moyen du gazole en 2026 (2,06 €, S366) et 1,60 € = 462 € par an, plafond supposé appliqué toute l'année. La mesure est annoncée face à une flambée des prix : une moyenne annuelle décrit mal un plafond, et le calcul ne dit pas qui en supporte le coût. Total : +2 047 € à +2 384 € par an. Les seuils de la bonification de la prime d'activité, fixés par le droit en multiples du SMIC horaire, suivent le SMIC du candidat (article D. 843-2 du code de la sécurité sociale).",
+          "min": 2053,
+          "max": 2389,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC à 2 200 € brut par mois (S559), soit 1 742 € nets : +1 364 € par an après prime d'activité et impôt. TVA sur le gaz et l'électricité ramenée de 20 % à 5,5 % (compte rendu de la campagne du 07/12/2026, S563) : 14,5 % x 1 567 € de facture hors TVA d'un ménage moyen (SDES 2024, S157) = 227 € par an, répercussion intégrale supposée. Le candidat vise une baisse de 30 % des prix du gaz et de l'électricité, par la TVA, la sortie du marché européen de l'électricité et un pôle public de l'énergie (S559) : 30 % x 1 880 € de facture = 564 € par an, chiffre du candidat ; seule la TVA a un paramètre publié. Carburant plafonné à 1,60 € le litre (S559) : 1 004 litres par an (SDES 2024, S157) x l'écart entre le prix moyen du gazole en 2026 (2,06 €, S366) et 1,60 € = 462 € par an, plafond supposé appliqué toute l'année. La mesure est annoncée face à une flambée des prix : une moyenne annuelle décrit mal un plafond, et le calcul ne dit pas qui en supporte le coût. Total : +2 053 € à +2 389 € par an. Les seuils de la bonification de la prime d'activité, fixés par le droit en multiples du SMIC horaire, suivent le SMIC du candidat (article D. 843-2 du code de la sécurité sociale).",
           "source": "S559",
           "niveau_confiance": "hypothèse de lecture",
           "niveau_confiance_detail": "SMIC et plafond du carburant : paramètres publiés par le candidat. Électricité et gaz : deux lectures, la baisse de TVA seule (calcul de l'auteur) et l'objectif de 30 % du candidat ; dépenses d'un ménage moyen."
@@ -10424,9 +10430,9 @@
       "impact_cas_types": [
         {
           "cas_type": "C1",
-          "min": 1385,
+          "min": 1386,
           "max": 2229,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC à 1 600 € net par une baisse des cotisations salariales, brut inchangé (plan du 16/11/2026, S466) : +1 177 € de net, -186 € de prime d'activité, -104 € d'impôt = +887 € par an. Carburants (plan du 16/11/2026, S466), deux lectures : TVA supprimée sur l'accise seule, calcul de l'auteur, 20 % de l'accise du gazole (0,6075 €/L, S194) x 1 004 litres par an pour un ménage moyen (SDES 2024, S157) = 122 € ; « 40 centimes » par litre, chiffre du candidat repris sans vérification = 402 €. Les 17 centimes des certificats d'économies d'énergie et les 10 centimes des marges sont ses chiffres : le minimum ne les compte pas, ce qui ne veut pas dire que leur effet est nul. Électricité divisée par deux et gaz 20 % moins cher (S466), chiffres du candidat, non vérifiés, sur une facture de 1 880 € par an (SDES 2024, S157) : 376 € si elle est tout en gaz, 940 € si elle est tout électrique ; la répartition entre les deux n'est pas connue, aucun calcul de l'auteur. Le coût de cette mesure n'est compté nulle part, EDF étant hors des administrations publiques. Total : +1 385 € à +2 229 € par an.",
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC à 1 600 € net par une baisse des cotisations salariales, brut inchangé (plan du 16/11/2026, S466) : +1 177 € de net, -185 € de prime d'activité, -104 € d'impôt = +888 € par an. Carburants (plan du 16/11/2026, S466), deux lectures : TVA supprimée sur l'accise seule, calcul de l'auteur, 20 % de l'accise du gazole (0,6075 €/L, S194) x 1 004 litres par an pour un ménage moyen (SDES 2024, S157) = 122 € ; « 40 centimes » par litre, chiffre du candidat repris sans vérification = 402 €. Les 17 centimes des certificats d'économies d'énergie et les 10 centimes des marges sont ses chiffres : le minimum ne les compte pas, ce qui ne veut pas dire que leur effet est nul. Électricité divisée par deux et gaz 20 % moins cher (S466), chiffres du candidat, non vérifiés, sur une facture de 1 880 € par an (SDES 2024, S157) : 376 € si elle est tout en gaz, 940 € si elle est tout électrique ; la répartition entre les deux n'est pas connue, aucun calcul de l'auteur. Le coût de cette mesure n'est compté nulle part, EDF étant hors des administrations publiques. Total : +1 386 € à +2 229 € par an.",
           "source": "S466",
           "niveau_confiance": "hypothèse de lecture",
           "niveau_confiance_detail": "SMIC : paramètre publié par le candidat ; au-dessus de 1 600 € net, baisse dégressive des cotisations non publiée. Carburants : la TVA sur l'accise seule (calcul de l'auteur) ou les 40 centimes du candidat. Électricité et gaz : chiffres du candidat, fourchette due à la répartition inconnue de la facture ; dépenses d'un ménage moyen."
@@ -10777,7 +10783,7 @@
           "Plan de financement du 16/11/2026 (20 p.), lu en entier et relevé deux fois, la seconde sans voir la première ; les montants des tableaux concordent. Les colonnes « 2027-28 » à « 2031-32 » ne sont pas définies : la dernière est lue comme 2032.",
           "Incohérences internes du plan : total du bloc « services publics » différent de la somme de ses lignes (de 0,1 à 0,4 Md€ selon l'année, juste en 2031-32) ; tableau p. 18, déficit de 2031 et dette de 2029 décalés d'1 Md€ ; graphiques qui ne concordent pas avec les tableaux (p. 20 : dette plus basse et déficit plus élevé que dans le tableau de la p. 18 ; p. 19 : ressources de la première année plus basses que dans le tableau de la même page) ; PIB en euros qui croît exactement comme la croissance en volume, sans inflation.",
           "Pages du projet qui disent autre chose que le plan : contribution nette à l'UE de 10 ou 10,7 Md€ (15 au plan) ; défense à 2,5 % du PIB, le niveau déjà voté (2,3 % au plan) ; 10 000 policiers et gendarmes et 10 000 agents aux frontières (le plan : 30 000 membres des forces de l'ordre et 10 000 personnels administratifs) ; congé parental à 75 % du SMIC pendant trois ans ; justice de 10,1 à 15 Md€ (+6 au plan). Règle appliquée : le chiffre le moins favorable au solde, ou la version la plus récente quand elle est datée (méthode, § 2).",
-          "Mesures précises non chiffrées (0) : âge de départ maintenu à 62 ans et 9 mois (chiffrage d'un tiers non trouvé), prix de l'électricité et du gaz, commande publique réservée, Livret A, grand emprunt national, autoroutes et péages, logement, billets vers l'outre-mer."
+          "Mesures précises non chiffrées (0) : âge de départ maintenu à 62 ans et 9 mois (chiffrage d'un tiers non trouvé), prix de l'électricité et du gaz, commande publique réservée, Livret A, grand emprunt national, autoroutes et péages, logement, billets vers l'outre-mer, « droit de timbre » de 150 à 500 € par condamnation (page « Sécurité », S469 ; aucune recette annoncée)."
         ],
         "documents_lus": [
           "S466",
@@ -10796,7 +10802,10 @@
           "S482",
           "S483",
           "S484",
-          "S618"
+          "S618",
+          "S653",
+          "S654",
+          "S655"
         ]
       },
       "lignes_verifiees": [
@@ -13562,14 +13571,14 @@
     },
     {
       "id": "S369",
-      "titre": "Thème : L'enseignement supérieur (11 mesures, n° 134 à 144, publiées les 1er et 2 décembre 2026)",
+      "titre": "Thème : L'enseignement supérieur (11 mesures, publiées les 1er et 2 décembre 2026)",
       "auteur": "Bruno Retailleau, site de campagne",
       "date": "2026-12-02",
       "url": "https://www.avecretailleau.fr/projet/theme/comptes-publics-2"
     },
     {
       "id": "S370",
-      "titre": "Mesure n° 141 : Augmenter les frais d'inscription (environ 1 000 € en licence, 2 500 € en master)",
+      "titre": "Mesure : augmenter les frais d'inscription (environ 1 000 € en licence, 2 500 € en master)",
       "auteur": "Bruno Retailleau, site de campagne",
       "date": "2026-12-01",
       "url": "https://www.avecretailleau.fr/projet/mesure/donner-a-l-universite-les-moyens-de-son-ambition"
@@ -13828,14 +13837,14 @@
     },
     {
       "id": "S407",
-      "titre": "Mesure 75 : verser 240 euros par mois par enfant mineur (dispositifs supprimés, coût, gestion ; mise à jour du 12/09/2026)",
+      "titre": "Mesure : verser 240 euros par mois par enfant mineur (dispositifs supprimés, coût, gestion ; mise à jour du 12/09/2026)",
       "auteur": "Bruno Retailleau, site de campagne",
       "date": "2026-09-12",
       "url": "https://www.avecretailleau.fr/projet/mesure/verser-240-euros-par-mois-par-enfant-mineur"
     },
     {
       "id": "S408",
-      "titre": "Mesure 76 : doubler le revenu familial pour le troisième enfant (mise à jour du 12/09/2026)",
+      "titre": "Mesure : doubler le revenu familial pour le troisième enfant (mise à jour du 12/09/2026)",
       "auteur": "Bruno Retailleau, site de campagne",
       "date": "2026-09-12",
       "url": "https://www.avecretailleau.fr/projet/mesure/doubler-le-revenu-familial-pour-le-troisieme-enfant"
@@ -14052,7 +14061,7 @@
     },
     {
       "id": "S439",
-      "titre": "Mesure n° 79 : prolonger le congé jusqu'aux six mois de l'enfant (indemnisation à 70 % sous plafond ; « environ 700 millions d'euros »)",
+      "titre": "Mesure : prolonger le congé jusqu'aux six mois de l'enfant (indemnisation à 70 % sous plafond ; « environ 700 millions d'euros »)",
       "auteur": "Bruno Retailleau, site de campagne",
       "date": "2026-09-12",
       "url": "https://www.avecretailleau.fr/projet/mesure/prolonger-le-conge-jusqu-aux-six-mois-de-l-enfant"
@@ -14143,7 +14152,7 @@
     },
     {
       "id": "S452",
-      "titre": "Bruno Retailleau, mesure n° 84 : construire les EPR2 (mise à jour du 22/09/2026)",
+      "titre": "Bruno Retailleau, mesure : construire les EPR2 (mise à jour du 22/09/2026)",
       "auteur": "Bruno Retailleau, site de campagne",
       "date": "2026-09-22",
       "url": "https://www.avecretailleau.fr/projet/mesure/construire-les-epr2-dans-les-couts-et-delais-prevus"
@@ -14885,7 +14894,7 @@
     },
     {
       "id": "S558",
-      "titre": "Mesure 15 « Mieux payer les professeurs, sur la fiche de paie » (page mise à jour le 24 septembre 2026 ; l'adresse porte le nom d'une autre mesure)",
+      "titre": "Mesure « Mieux payer les professeurs, sur la fiche de paie » (page mise à jour le 24 septembre 2026 ; l'adresse porte le nom d'une autre mesure)",
       "auteur": "Bruno Retailleau, site de campagne",
       "date": "2026-09-24",
       "url": "https://www.avecretailleau.fr/projet/mesure/concentrer-le-primaire-et-le-college-sur-les-savoirs"
@@ -15442,6 +15451,62 @@
       "auteur": "Ministère chargé de la recherche (SIES)",
       "date": "2026-11-17",
       "url": "https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2026-11/Gouv_Note_182_06_OK.pdf"
+    },
+    {
+      "id": "S650",
+      "titre": "Suivi législatif « Prime d'activité », instruction aux caisses d'allocations familiales (version de janvier 2016) : seuil de versement de 15 € avant CRDS, prime soumise à la CRDS, prestations familiales avant CRDS dans les ressources",
+      "auteur": "Caisse nationale des allocations familiales, document hébergé par le Gisti",
+      "date": "2016-01",
+      "url": "https://www.gisti.org/IMG/pdf/suivi-legislatif-prime-activite-date-juillet-2015.pdf"
+    },
+    {
+      "id": "S651",
+      "titre": "Canicule : et nos villes continuent de brûler (chronique du 23 juin 2026) : taxe carbone et « dividende carbone », prix des carburants entre 1,75 et 2,50 €, 9 milliards d'euros de soutien aux énergies fossiles à réinvestir",
+      "auteur": "Dominique de Villepin, site de campagne",
+      "date": "2026-06-23",
+      "url": "https://lafrancehumaniste.fr/articles/canicule-et-nos-villes.html"
+    },
+    {
+      "id": "S652",
+      "titre": "« Vision économique : libérer, innover, indépendance de la France » (actualité du 28 octobre 2026) : 1 000 € à chaque naissance, 660 millions d'euros par an",
+      "auteur": "Gabriel Attal, site de campagne",
+      "date": "2026-10-28",
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-vision-economique-liberer-innover-independance-france"
+    },
+    {
+      "id": "S653",
+      "titre": "Communiqué : plan de sauvetage pour notre agriculture (19 novembre 2026), 2,1 milliards d'euros par an pour l'État",
+      "auteur": "Debout la France, site de Nicolas Dupont-Aignan",
+      "date": "2026-11-19",
+      "url": "https://www.debout-la-france.fr/actualite/communique-plan-de-sauvetage-pour-notre-agriculture/"
+    },
+    {
+      "id": "S654",
+      "titre": "Livret « Justice » (décembre 2026, 5 p.) : budget porté de 12,9 à 15 milliards d'euros",
+      "auteur": "Debout la France, site de Nicolas Dupont-Aignan",
+      "date": "2026-12-15",
+      "url": "https://www.debout-la-france.fr/wp-content/uploads/2026/12/Justice-2026_12-10_Livret.pdf"
+    },
+    {
+      "id": "S655",
+      "titre": "Livret « Logement » (décembre 2026, 6 p.) : résidence principale exonérée de droits de succession jusqu'à un million d'euros",
+      "auteur": "Debout la France, site de Nicolas Dupont-Aignan",
+      "date": "2026-12-17",
+      "url": "https://www.debout-la-france.fr/wp-content/uploads/2026/12/Logement-2026_12-10_Livret.pdf"
+    },
+    {
+      "id": "S656",
+      "titre": "Dossier de presse « Pour un pôle public bancaire au service des besoins » (octobre 2026, 16 p.)",
+      "auteur": "Jean-Luc Mélenchon, site de campagne",
+      "date": "2026-10-27",
+      "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/DP-POLE-PUBLIC-BANCAIRE_ST-1.pdf"
+    },
+    {
+      "id": "S657",
+      "titre": "Simulateur de pouvoir d'achat (page non datée) : CSG, taxes sur le carburant et sur l'électricité",
+      "auteur": "Éric Zemmour, site de campagne",
+      "date": "consulté le 2026-12-26",
+      "url": "https://www.ericzemmour.fr/simulateur"
     }
   ]
 }

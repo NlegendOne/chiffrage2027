@@ -311,16 +311,33 @@ def bonification(r, smic_h):
     return 240.63 * (r - lo) / (hi - lo)
 
 
-def prime_activite(couple, enfants, revs, af_m, smic_h):
-    """revs: list of individual monthly activity revenues."""
+# CRDS sur les prestations familiales et la prime d'activité (§ 7, 26/12/2026)
+TAUX_CRDS_PREST = 0.005
+
+
+def af_avant_crds(af_m):
+    """Allocations familiales mensuelles avant CRDS, à partir du montant net
+    (§ 6) : c'est ce montant qui compte dans les ressources de la prime."""
+    return af_m / (1.0 - TAUX_CRDS_PREST)
+
+
+def prime_activite(couple, enfants, revs, prest_m, smic_h):
+    """Prime d'activité mensuelle VERSÉE (nette de CRDS), sans arrondi.
+
+    revs: list of individual monthly activity revenues.
+    prest_m: prestations comptées dans les ressources, au montant à y porter :
+        allocations familiales avant CRDS (af_avant_crds) ou prestation
+        nouvelle d'un candidat à son montant annoncé.
+    Le seuil de 15 EUR s'apprécie avant CRDS.
+    """
     forfait = 638.28 * coef_pa(couple, enfants)
     act = sum(revs)
     bon = sum(bonification(r, smic_h) for r in revs)
-    ress = act + af_m
+    ress = act + prest_m
     prime = forfait + 0.5985 * act + bon - max(forfait, ress)
     if prime < 15.0:
         prime = 0.0
-    return prime
+    return prime * (1.0 - TAUX_CRDS_PREST)
 
 
 # ---------------------------------------------------------------------------
@@ -388,8 +405,11 @@ def household(ctx, persons, af_mult=1.0, af_override=None,
         famille (PLAFOND_QF par défaut ; dupont-aignan : 2 336 ou 3 000 EUR).
     af_non_modulees: allocations familiales versées au montant plein de la
         première tranche de ressources, quel que soit le revenu (dupont-aignan).
-        Elles entrent comme d'habitude dans les ressources de la prime
-        d'activité.
+        Elles entrent comme d'habitude (avant CRDS) dans les ressources de la
+        prime d'activité.
+    af_override: prestation nouvelle qui remplace les allocations familiales
+        (revenu familial de retailleau) : pas de CRDS, versée et comptée dans
+        les ressources de la prime au montant annoncé, sans division.
     """
     couple = ctx["couple"]
     enfants = ctx["enfants"]
@@ -473,18 +493,21 @@ def household(ctx, persons, af_mult=1.0, af_override=None,
 
     if af_override is not None:
         af_m = af_override
+        prest_ress_m = af_override             # montant annoncé, sans division
     elif af_non_modulees:
         af_m = alloc_fam_pleine(enfants) * af_mult
+        prest_ress_m = af_avant_crds(af_m)
     else:
         af_m = alloc_fam(enfants, rni) * af_mult
+        prest_ress_m = af_avant_crds(af_m)
 
     revs = [r for r in (_pa_revenue(p) for p in persons) if r is not None]
     if ria:
-        pa_m = ria_mensuel(revs)
+        pa_m = ria_mensuel(revs)               # montant annoncé, sans CRDS (§ 7)
         if ria == "b":
             pa_m += RIA_SOCLE * ria_socle_adultes(ctx, persons)
     else:
-        pa_m = prime_activite(couple, enfants, revs, af_m, smic_h)
+        pa_m = prime_activite(couple, enfants, revs, prest_ress_m, smic_h)
 
     net = net_other + pnet
     dispo = net + 12.0 * pa_m + 12.0 * af_m - ir
@@ -492,6 +515,7 @@ def household(ctx, persons, af_mult=1.0, af_override=None,
         "net": net, "pa": 12.0 * pa_m, "af": 12.0 * af_m, "ir": ir,
         "dispo": dispo, "parts": parts, "rni": rni, "rfr": rfr,
         "_pa_m": pa_m, "_af_m": af_m, "_revs": revs, "_taux": rate,
+        "_prest_ress_m": prest_ress_m,
     }
 
 
@@ -856,9 +880,11 @@ def simulate(inp):
     ir_moins30 = [eff(_copy(persons), exo_moins30=m) for m in EXO_MODES]
     part_entiere = [eff(_copy(persons), part_entiere=True)]
 
-    # attal
+    # attal : prime versée (nette de CRDS) dans les deux termes, seuil de 15 EUR
+    # apprécié avant CRDS
     revs_up = [r * (1.0 + INFLATION) for r in base["_revs"]]
-    pa_up = prime_activite(couple, enfants, revs_up, base["_af_m"], smic_h)
+    pa_up = prime_activite(couple, enfants, revs_up,
+                           base["_prest_ress_m"], smic_h)
     attal_pa = [12.0 * (pa_up - (1.0 + INFLATION) * base["_pa_m"])]
     attal_af = [-INFLATION * base["af"]]
     attal_pens = [D0 - household(ctx, t_pensions(persons, 1.0 + INFLATION))["dispo"],
@@ -869,7 +895,8 @@ def simulate(inp):
 
     # retailleau (v6.1)
     # revenu_familial: m = 240 x n ; second reading m = 1000 if n >= 3 and
-    # 1000 > 240 n. AF replaced by m (non taxable, AF in PA/RIA resources),
+    # 1000 > 240 n. AF replaced by m (non taxable, counted in the
+    # PA resources at its announced amount, without the CRDS division),
     # children give no more quotient familial parts.
     if enfants >= 1:
         Ms = [240.0 * enfants]
@@ -885,9 +912,8 @@ def simulate(inp):
     retailleau_ria = [eff(_copy(persons), ria=m) for m in RIA_LECTURES]
 
     # philippe
-    # v4: gain = min(household tax, C), C in {2500, 3000}, only if moins3
-    philippe = ([eff(_copy(persons), ir_reduc=C) for C in (2500.0, 3000.0)]
-                if moins3 else [0.0])
+    # 26/12/2026: gain = min(household tax, 3000), one reading, only if moins3
+    philippe = [eff(_copy(persons), ir_reduc=3000.0) if moins3 else 0.0]
 
     # lisnard (v6.1): pct(0.10), pct(0.16)
     lisnard = [eff(t_pct(persons, k)) for k in (0.10, 0.16)]

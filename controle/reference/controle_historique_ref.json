@@ -6,6 +6,28 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 26/12/2026, soir, fiches | **Mesures relevées sur les sites de campagne.** Nic",
+"nombres": []
+},
+{
+"section": "## Annexe F. Historique des versions",
+"debut": "| 26/12/2026, soir, suite des ménages | **Édouard Philippe, Dominique de Villepi",
+"nombres": [
+"3000",
+"3000"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
+"debut": "| 26/12/2026, soir, « Et pour moi ? » | **Prime d'activité nette de CRDS.** La c",
+"nombres": [
+"0,5",
+"13",
+"14"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 26/12/2026, après-midi, fin | **Jean-Luc Mélenchon, recherche.** La part publi",
 "nombres": [
 "1,5",
@@ -1056,6 +1078,35 @@
 "nombres": [
 "20",
 "1,5"
+]
+},
+{
+"section": "### Annonces et programmes des candidats",
+"debut": "*En bref : Villepin : chronique « Canicule » (taxe carbone sans taux, 9 Md€ réin",
+"nombres": [
+"9"
+]
+},
+{
+"section": "### Annonces et programmes des candidats",
+"debut": "**Dominique de Villepin et Bruno Retailleau, textes (26 décembre 2026).** Domini",
+"nombres": []
+},
+{
+"section": "### Annonces et programmes des candidats",
+"debut": "*En bref : Dupont-Aignan (agriculture, justice, logement), Mélenchon (Cades, pôl",
+"nombres": []
+},
+{
+"section": "### Annonces et programmes des candidats",
+"debut": "**Mesures relevées sur les sites de campagne, citées sans changer aucun montant ",
+"nombres": [
+"2,1",
+"2,1",
+"12,9",
+"10,1",
+"150000",
+"45"
 ]
 },
 {
@@ -3146,6 +3197,48 @@
 "-257,1",
 "3",
 "8"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : « Et pour moi ? » : prime d'activité comptée nette de la CRDS de 0,5 ",
+"nombres": [
+"0,5",
+"13",
+"14"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**« Et pour moi ? » : la prime d'activité est comptée nette de CRDS (26 décembre",
+"nombres": [
+"0,5",
+"20665",
+"14",
+"73",
+"2377",
+"52",
+"28"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : « Et pour moi ? » : réduction d'impôt d'Édouard Philippe après une na",
+"nombres": [
+"3000",
+"3000"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**« Et pour moi ? », Édouard Philippe : une réduction d'impôt de 3 000 €, et non",
+"nombres": [
+"3000",
+"3000",
+"3000",
+"2500",
+"2500",
+"3"
 ]
 },
 {
