@@ -19,6 +19,7 @@ python3 generation/axe_deficit.py
 python3 controle/controle_axe_deficit.py $S/axe_deficit.json $S/grille.json
 echo "== 3. Ménages : cas-types, puis trois calculateurs à 1 euro près sur la grille de situations"
 python3 simulateur/valid_castypes.py $J
+python3 simulateur/valid/officiels.py
 python3 simulateur/valid/grille.py > $S/controles/menages_grille.txt || { head -45 $S/controles/menages_grille.txt; exit 1; }; tail -3 $S/controles/menages_grille.txt
 echo "== 4. Pages « Le budget » et « Et pour moi ? »"
 python3 generation/pages/build_budget.py $J gabarits/pages_config.json $S/pages_base/le-budget.html > /dev/null

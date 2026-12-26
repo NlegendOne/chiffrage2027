@@ -335,7 +335,7 @@
     {
       "id": "C1",
       "libelle": "Personne seule au SMIC, locataire",
-      "description": "Salarié à temps plein au SMIC officiel du 1er décembre 2026 (12,51 €/h, 1 897,35 € brut et 1 501,94 € net par mois, décret n° 2026-1082 du 25/11/2026, S338), locataire, sans enfant. APL nulle à ce revenu selon les simulateurs (S163) ; une APL inférieure à 76,59 € par mois ne changerait rien au revenu disponible, car elle est retirée à l'euro près de la prime d'activité (S165). Référence : 18 023 € nets + 2 655 € de prime d'activité (bonification entre 59 et 138 fois le SMIC horaire, soit 738,09 et 1 726,38 €), impôt nul, soit 20 678 € par an. Jusqu'au 27/11/2026, ce cas-type reposait sur le SMIC de juin 2026 (1 477,93 € net, S172) : les gains liés aux hausses de SMIC y étaient plus élevés d'environ 250 € par an. Depuis le 05/12/2026, quand un candidat relève le SMIC, les deux seuils de la bonification suivent son SMIC, comme le prévoit le droit : pour un SMIC porté à 1 700 € net, le gain passe de 1 712 € à 1 134 € par an (calcul de l'auteur)."
+      "description": "Salarié à temps plein au SMIC officiel du 1er décembre 2026 (12,51 €/h, 1 897,35 € brut et 1 501,94 € net par mois, décret n° 2026-1082 du 25/11/2026, S338), locataire, sans enfant. APL nulle à ce revenu selon les simulateurs (S163) ; une APL inférieure à 76,59 € par mois ne changerait rien au revenu disponible, car elle est retirée à l'euro près de la prime d'activité (S165). Référence : 18 023 € nets + 2 642 € de prime d'activité, nette de la CRDS de 0,5 % (S650 ; bonification entre 59 et 138 fois le SMIC horaire, soit 738,09 et 1 726,38 €), impôt nul, soit 20 665 € par an. Jusqu'au 27/11/2026, ce cas-type reposait sur le SMIC de juin 2026 (1 477,93 € net, S172) : les gains liés aux hausses de SMIC y étaient plus élevés d'environ 250 € par an. Depuis le 05/12/2026, quand un candidat relève le SMIC, les deux seuils de la bonification suivent son SMIC, comme le prévoit le droit : pour un SMIC porté à 1 700 € net, le gain passe de 1 712 € à 1 134 € par an (calcul de l'auteur). Depuis le 26/12/2026, la CRDS est retirée de la prime d'activité : la référence baisse de 13 € par an, et ce gain est de 1 139 €."
     },
     {
       "id": "C2",
@@ -2882,9 +2882,9 @@
       "impact_cas_types": [
         {
           "cas_type": "C1",
-          "min": 1495,
-          "max": 1495,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC à 1 700 € net : +2 377 € de salaire net, -954 € de prime d'activité, -289 € d'impôt sur le revenu (le foyer devient imposable) = +1 134 € par an. APL +10 % sans effet (pas d'APL supposée). Les seuils de la bonification de la prime d'activité, fixés par le droit en multiples du SMIC horaire, suivent le SMIC du candidat (article D. 843-2 du code de la sécurité sociale). Carburant bloqué à 1,70 € le litre (S83) : 1 004 litres par an (SDES 2024, S157) x l'écart entre le prix moyen du gazole en 2026 (2,06 €, S366) et 1,70 € = 361 € par an, blocage supposé appliqué toute l'année ; le calcul ne dit pas qui en supporte le coût. Total : +1 495 € par an.",
+          "min": 1500,
+          "max": 1500,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC à 1 700 € net : +2 377 € de salaire net, -949 € de prime d'activité, -289 € d'impôt sur le revenu (le foyer devient imposable) = +1 139 € par an. APL +10 % sans effet (pas d'APL supposée). Les seuils de la bonification de la prime d'activité, fixés par le droit en multiples du SMIC horaire, suivent le SMIC du candidat (article D. 843-2 du code de la sécurité sociale). Carburant bloqué à 1,70 € le litre (S83) : 1 004 litres par an (SDES 2024, S157) x l'écart entre le prix moyen du gazole en 2026 (2,06 €, S366) et 1,70 € = 361 € par an, blocage supposé appliqué toute l'année ; le calcul ne dit pas qui en supporte le coût. Total : +1 500 € par an.",
           "source": "S150",
           "niveau_confiance": "paramètres publiés",
           "niveau_confiance_detail": "Paramètre publié par le candidat appliqué aux barèmes 2026."
@@ -3796,9 +3796,9 @@
       "impact_cas_types": [
         {
           "cas_type": "C1",
-          "min": 1366,
-          "max": 1366,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC porté à 2 040,65 € brut au 1er septembre 2027 et, jusqu'à 4 000 € net par mois, part de 6,8 % de la CSG remplacée par un barème par tranches (2,6 % jusqu'à 1,4 SMIC, puis 8,1 %, 9,1 % et 9,3 %), simulateur du candidat lu le 28/11/2026. Prime d'activité « recalibrée avec un objectif de coût global constant », barème non publié : barème actuel appliqué. Net mensuel de 1 700 € au lieu de 1 502 € (le simulateur affiche 1 700 €, avec ses propres taux de cotisation). Après prime d'activité et impôt : +1 366 € par an. Les seuils de la bonification de la prime d'activité, fixés par le droit en multiples du SMIC horaire, suivent le SMIC du candidat (article D. 843-2 du code de la sécurité sociale).",
+          "min": 1369,
+          "max": 1369,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC porté à 2 040,65 € brut au 1er septembre 2027 et, jusqu'à 4 000 € net par mois, part de 6,8 % de la CSG remplacée par un barème par tranches (2,6 % jusqu'à 1,4 SMIC, puis 8,1 %, 9,1 % et 9,3 %), simulateur du candidat lu le 28/11/2026. Prime d'activité « recalibrée avec un objectif de coût global constant », barème non publié : barème actuel appliqué. Net mensuel de 1 700 € au lieu de 1 502 € (le simulateur affiche 1 700 €, avec ses propres taux de cotisation). Après prime d'activité et impôt : +1 369 € par an. Les seuils de la bonification de la prime d'activité, fixés par le droit en multiples du SMIC horaire, suivent le SMIC du candidat (article D. 843-2 du code de la sécurité sociale).",
           "source": "S342",
           "niveau_confiance": "paramètres publiés",
           "niveau_confiance_detail": "Paramètre publié par le candidat appliqué aux barèmes 2026."
@@ -4757,9 +4757,9 @@
       "impact_cas_types": [
         {
           "cas_type": "C1",
-          "min": 1480,
-          "max": 1480,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Droit au brut : « jusqu'à 270 € d'augmentation nette par mois pour tous les salariés, en supprimant la CSG sur les revenus d'activité » (brochure du 02/12/2026). Calcul de l'auteur : CSG de 9,2 % sur 98,25 % du salaire brut, supprimée pour tous les salariés sur les 3 000 premiers euros bruts par mois, comme le précise son site (page mise à jour le 19/12/2026). Effet après prime d'activité et impôt : +1 579 €. Année blanche 2028 appliquée à la prime d'activité, inflation de 1,8 % : -99 €. Total : +1 480 € par an. Financement : « aucune hausse d'impôts » sur le site ; TVA sociale évoquée dans la presse.",
+          "min": 1483,
+          "max": 1483,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Droit au brut : « jusqu'à 270 € d'augmentation nette par mois pour tous les salariés, en supprimant la CSG sur les revenus d'activité » (brochure du 02/12/2026). Calcul de l'auteur : CSG de 9,2 % sur 98,25 % du salaire brut, supprimée pour tous les salariés sur les 3 000 premiers euros bruts par mois, comme le précise son site (page mise à jour le 19/12/2026). Effet après prime d'activité et impôt : +1 581 €. Année blanche 2028 appliquée à la prime d'activité, inflation de 1,8 % : -99 €. Total : +1 483 € par an. Financement : « aucune hausse d'impôts » sur le site ; TVA sociale évoquée dans la presse.",
           "source": "S355",
           "niveau_confiance": "hypothèse de lecture",
           "niveau_confiance_detail": null
@@ -5332,9 +5332,9 @@
       "impact_cas_types": [
         {
           "cas_type": "C1",
-          "min": -1228,
-          "max": -1228,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Baisse des cotisations salariales : « environ 500 euros par an pour un salarié au salaire médian » (livret Travail), étendue aux autres salaires en proportion du net (lecture de l'auteur, médian de 2 238 € nets, Insee 2025, S330). Effet : +283 €. Revenu d'incitation à l'activité à la place de la prime d'activité : pour un actif, RIA Socle et RIA Insertion (300 + 250 € par mois) moins 30 % du salaire, nul au-delà de 1 833 € (livret Travail, p. 23 et 24), soit 0,30 x (1 833 - salaire net mensuel) par mois et par actif ; seconde lecture, 300 € par mois en plus pour un conjoint sans revenu d'activité, le RIA ne dépendant pas de la situation familiale (lecture ajoutée le 6 décembre 2026). Au SMIC net, 99 € par mois au lieu de la prime d'activité actuelle : -1 463 €. Total : -1 228 € par an ; les deux effets, mesurés chacun seul, ne s'additionnent pas, le revenu d'incitation à l'activité reprenant 30 % du gain de salaire. Seuil « zéro cotisation » au-delà de 1 623 heures par an : sans effet pour un temps plein de 35 heures.",
+          "min": -1215,
+          "max": -1215,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Baisse des cotisations salariales : « environ 500 euros par an pour un salarié au salaire médian » (livret Travail), étendue aux autres salaires en proportion du net (lecture de l'auteur, médian de 2 238 € nets, Insee 2025, S330). Effet : +283 €. Revenu d'incitation à l'activité à la place de la prime d'activité : pour un actif, RIA Socle et RIA Insertion (300 + 250 € par mois) moins 30 % du salaire, nul au-delà de 1 833 € (livret Travail, p. 23 et 24), soit 0,30 x (1 833 - salaire net mensuel) par mois et par actif ; seconde lecture, 300 € par mois en plus pour un conjoint sans revenu d'activité, le RIA ne dépendant pas de la situation familiale (lecture ajoutée le 6 décembre 2026). Au SMIC net, 99 € par mois au lieu de la prime d'activité actuelle : -1 450 €. Total : -1 215 € par an ; les deux effets, mesurés chacun seul, ne s'additionnent pas, le revenu d'incitation à l'activité reprenant 30 % du gain de salaire. Seuil « zéro cotisation » au-delà de 1 623 heures par an : sans effet pour un temps plein de 35 heures.",
           "source": "S203",
           "niveau_confiance": "hypothèse de lecture",
           "niveau_confiance_detail": null
@@ -6473,9 +6473,9 @@
       "impact_cas_types": [
         {
           "cas_type": "C1",
-          "min": 1402,
-          "max": 2332,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Hausse du salaire net par baisse des cotisations : « 250 € nets par mois sur un revenu médian de 2 500 € », soit 10 % du net, et jusqu'à « près de 400 euros » selon les interventions (16 % à 2 500 €), appliqués en proportion du net (S84). Après prime d'activité et impôt : +1 324 € à +2 032 € par an. Part de l'État dans l'accise sur l'électricité supprimée (discours de Lyon du 13/12/2026, S518), le même montant pour tous les foyers, faute de consommation saisie, en deux lectures : +78 € par an, calcul de l'auteur (consommation moyenne d'un site résidentiel, CRE, 2e trimestre 2026, S548, au tarif des ménages du 1er août 2026, 30,62 €/MWh, S549, part de l'État prise égale à sa part dans l'accise brute prévue en 2027, PLF 2027, S356, TVA comprise) ; +300 € par an, chiffre du candidat (« 300 € d'économie annuelle moyenne »). Ce chiffre est plus que toute l'accise, part des collectivités comprise, payée par un site moyen ; sur l'ensemble des sites résidentiels, ce serait plus que toute la part de l'État dans l'accise, et plus que les « quasiment autant » de 2,5 Md€ qu'il annonce lui-même pour les Français (calcul de l'auteur). Total : +1 402 € à +2 332 € par an.",
+          "min": 1403,
+          "max": 2335,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Hausse du salaire net par baisse des cotisations : « 250 € nets par mois sur un revenu médian de 2 500 € », soit 10 % du net, et jusqu'à « près de 400 euros » selon les interventions (16 % à 2 500 €), appliqués en proportion du net (S84). Après prime d'activité et impôt : +1 325 € à +2 035 € par an. Part de l'État dans l'accise sur l'électricité supprimée (discours de Lyon du 13/12/2026, S518), le même montant pour tous les foyers, faute de consommation saisie, en deux lectures : +78 € par an, calcul de l'auteur (consommation moyenne d'un site résidentiel, CRE, 2e trimestre 2026, S548, au tarif des ménages du 1er août 2026, 30,62 €/MWh, S549, part de l'État prise égale à sa part dans l'accise brute prévue en 2027, PLF 2027, S356, TVA comprise) ; +300 € par an, chiffre du candidat (« 300 € d'économie annuelle moyenne »). Ce chiffre est plus que toute l'accise, part des collectivités comprise, payée par un site moyen ; sur l'ensemble des sites résidentiels, ce serait plus que toute la part de l'État dans l'accise, et plus que les « quasiment autant » de 2,5 Md€ qu'il annonce lui-même pour les Français (calcul de l'auteur). Total : +1 403 € à +2 335 € par an.",
           "source": "S84",
           "niveau_confiance": "hypothèse de lecture",
           "niveau_confiance_detail": "Gain annoncé pour un seul salaire de référence (250 € à 2 500 € nets), appliqué aux autres salaires en proportion du net ; borne haute tirée de son chiffre de 400 €. Accise sur l'électricité : part de l'État dans le tarif des ménages supposée égale à sa part dans l'accise brute prévue en 2027 ; consommation moyenne d'un site résidentiel, résidences secondaires comprises, la même pour tous les foyers. Autre lecture : le chiffre du candidat, 300 € par an."
@@ -7306,9 +7306,9 @@
       "impact_cas_types": [
         {
           "cas_type": "C1",
-          "min": 1579,
-          "max": 1981,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Suppression de la CSG sur les salaires : +2 058 € de net, -325 € de prime d'activité, -153 € d'impôt (la CSG déductible devient imposable) = +1 579 € ; avec les carburants +1 981 €. Carburants : 40 centimes de moins par litre x 1 004 litres par an pour un ménage moyen (610 € de taxes énergétiques, SDES 2024, S157, divisés par l'accise du gazole, 0,6075 €/L, S194) = 402 € par an, si la baisse est répercutée.",
+          "min": 1581,
+          "max": 1983,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Suppression de la CSG sur les salaires : +2 058 € de net, -324 € de prime d'activité, -153 € d'impôt (la CSG déductible devient imposable) = +1 581 € ; avec les carburants +1 983 €. Carburants : 40 centimes de moins par litre x 1 004 litres par an pour un ménage moyen (610 € de taxes énergétiques, SDES 2024, S157, divisés par l'accise du gazole, 0,6075 €/L, S194) = 402 € par an, si la baisse est répercutée.",
           "source": "S150",
           "niveau_confiance": "paramètres publiés",
           "niveau_confiance_detail": "Suppression de la CSG sur les revenus d'activité ; borne haute avec 40 centimes de moins par litre pour un ménage moyen."
@@ -8053,9 +8053,9 @@
       "impact_cas_types": [
         {
           "cas_type": "C1",
-          "min": 504,
-          "max": 504,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC à 2 000 € brut dès 2027 (programme de juillet 2026, p. 55), soit 1 583 € nets par mois : +504 € par an après prime d'activité et impôt. Hausse de la CSG d'un point « progressive » et cotisation retraite +1 point : répartition non publiée, non chiffrées. Les seuils de la bonification de la prime d'activité, fixés par le droit en multiples du SMIC horaire, suivent le SMIC du candidat (article D. 843-2 du code de la sécurité sociale).",
+          "min": 506,
+          "max": 506,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC à 2 000 € brut dès 2027 (programme de juillet 2026, p. 55), soit 1 583 € nets par mois : +506 € par an après prime d'activité et impôt. Hausse de la CSG d'un point « progressive » et cotisation retraite +1 point : répartition non publiée, non chiffrées. Les seuils de la bonification de la prime d'activité, fixés par le droit en multiples du SMIC horaire, suivent le SMIC du candidat (article D. 843-2 du code de la sécurité sociale).",
           "source": "S341",
           "niveau_confiance": "paramètres publiés",
           "niveau_confiance_detail": "Paramètre publié par le candidat appliqué aux barèmes 2026."
@@ -8317,9 +8317,9 @@
       "impact_cas_types": [
         {
           "cas_type": "C1",
-          "min": 594,
-          "max": 594,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC à 1 600 € net (lecture de l'auteur, voir les paramètres) : +594 € par an. Les seuils de la bonification de la prime d'activité, fixés par le droit en multiples du SMIC horaire, suivent le SMIC du candidat (article D. 843-2 du code de la sécurité sociale).",
+          "min": 597,
+          "max": 597,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC à 1 600 € net (lecture de l'auteur, voir les paramètres) : +597 € par an. Les seuils de la bonification de la prime d'activité, fixés par le droit en multiples du SMIC horaire, suivent le SMIC du candidat (article D. 843-2 du code de la sécurité sociale).",
           "source": "S150",
           "niveau_confiance": "paramètres publiés",
           "niveau_confiance_detail": "Paramètre publié par le candidat appliqué aux barèmes 2026."
@@ -8574,9 +8574,9 @@
       "impact_cas_types": [
         {
           "cas_type": "C1",
-          "min": 903,
-          "max": 965,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Bascule de plus de 200 Md€ de cotisations vers la CSG « sur une période de dix ans » (proposition 106) : à terme, « 200 euros » de plus sur les salaires mensuels nets moyens et « plus de 100 euros » au salaire minimum. Lecture de l'auteur pour les autres salaires : gain en proportion du net, entre le rapport au SMIC (100 € pour 1 502 € nets, SMIC du 1er décembre 2026) et le rapport au salaire net moyen du secteur privé (200 € pour 2 797 € nets en 2025, Insee, S330). Effet à terme, au-delà de 2032. Total après prime d'activité et impôt : +903 € à +965 € par an.",
+          "min": 904,
+          "max": 966,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Bascule de plus de 200 Md€ de cotisations vers la CSG « sur une période de dix ans » (proposition 106) : à terme, « 200 euros » de plus sur les salaires mensuels nets moyens et « plus de 100 euros » au salaire minimum. Lecture de l'auteur pour les autres salaires : gain en proportion du net, entre le rapport au SMIC (100 € pour 1 502 € nets, SMIC du 1er décembre 2026) et le rapport au salaire net moyen du secteur privé (200 € pour 2 797 € nets en 2025, Insee, S330). Effet à terme, au-delà de 2032. Total après prime d'activité et impôt : +904 € à +966 € par an.",
           "source": "S329",
           "niveau_confiance": "hypothèse de lecture",
           "niveau_confiance_detail": null
@@ -8978,9 +8978,9 @@
       "impact_cas_types": [
         {
           "cas_type": "C1",
-          "min": 2085,
-          "max": 2085,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Salaire net augmenté de 250 € par mois « jusqu'à 4 500 € brut » par une bascule de cotisations vers une CSG à assiette élargie (« 15 mesures », 11/12/2026, S508, p. 4), appliqué à brut inchangé : +3 000 € de net, -549 € de prime d'activité, -366 € d'impôt = +2 085 € par an. La hausse de CSG qui la finance n'a ni taux ni assiette publiés : elle n'est pas chiffrée (voir les effets non chiffrables). Calendrier non publié (basculement « progressif », p. 19).",
+          "min": 2088,
+          "max": 2088,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. Salaire net augmenté de 250 € par mois « jusqu'à 4 500 € brut » par une bascule de cotisations vers une CSG à assiette élargie (« 15 mesures », 11/12/2026, S508, p. 4), appliqué à brut inchangé : +3 000 € de net, -546 € de prime d'activité, -366 € d'impôt = +2 088 € par an. La hausse de CSG qui la finance n'a ni taux ni assiette publiés : elle n'est pas chiffrée (voir les effets non chiffrables). Calendrier non publié (basculement « progressif », p. 19).",
           "source": "S508",
           "niveau_confiance": "paramètres publiés",
           "niveau_confiance_detail": "Paramètres publiés par la candidate appliqués aux barèmes 2026 ; hausse de CSG qui finance la mesure non publiée."
@@ -9640,9 +9640,9 @@
       "impact_cas_types": [
         {
           "cas_type": "C1",
-          "min": 2047,
-          "max": 2384,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC à 2 200 € brut par mois (S559), soit 1 742 € nets : +1 358 € par an après prime d'activité et impôt. TVA sur le gaz et l'électricité ramenée de 20 % à 5,5 % (compte rendu de la campagne du 07/12/2026, S563) : 14,5 % x 1 567 € de facture hors TVA d'un ménage moyen (SDES 2024, S157) = 227 € par an, répercussion intégrale supposée. Le candidat vise une baisse de 30 % des prix du gaz et de l'électricité, par la TVA, la sortie du marché européen de l'électricité et un pôle public de l'énergie (S559) : 30 % x 1 880 € de facture = 564 € par an, chiffre du candidat ; seule la TVA a un paramètre publié. Carburant plafonné à 1,60 € le litre (S559) : 1 004 litres par an (SDES 2024, S157) x l'écart entre le prix moyen du gazole en 2026 (2,06 €, S366) et 1,60 € = 462 € par an, plafond supposé appliqué toute l'année. La mesure est annoncée face à une flambée des prix : une moyenne annuelle décrit mal un plafond, et le calcul ne dit pas qui en supporte le coût. Total : +2 047 € à +2 384 € par an. Les seuils de la bonification de la prime d'activité, fixés par le droit en multiples du SMIC horaire, suivent le SMIC du candidat (article D. 843-2 du code de la sécurité sociale).",
+          "min": 2053,
+          "max": 2389,
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC à 2 200 € brut par mois (S559), soit 1 742 € nets : +1 364 € par an après prime d'activité et impôt. TVA sur le gaz et l'électricité ramenée de 20 % à 5,5 % (compte rendu de la campagne du 07/12/2026, S563) : 14,5 % x 1 567 € de facture hors TVA d'un ménage moyen (SDES 2024, S157) = 227 € par an, répercussion intégrale supposée. Le candidat vise une baisse de 30 % des prix du gaz et de l'électricité, par la TVA, la sortie du marché européen de l'électricité et un pôle public de l'énergie (S559) : 30 % x 1 880 € de facture = 564 € par an, chiffre du candidat ; seule la TVA a un paramètre publié. Carburant plafonné à 1,60 € le litre (S559) : 1 004 litres par an (SDES 2024, S157) x l'écart entre le prix moyen du gazole en 2026 (2,06 €, S366) et 1,60 € = 462 € par an, plafond supposé appliqué toute l'année. La mesure est annoncée face à une flambée des prix : une moyenne annuelle décrit mal un plafond, et le calcul ne dit pas qui en supporte le coût. Total : +2 053 € à +2 389 € par an. Les seuils de la bonification de la prime d'activité, fixés par le droit en multiples du SMIC horaire, suivent le SMIC du candidat (article D. 843-2 du code de la sécurité sociale).",
           "source": "S559",
           "niveau_confiance": "hypothèse de lecture",
           "niveau_confiance_detail": "SMIC et plafond du carburant : paramètres publiés par le candidat. Électricité et gaz : deux lectures, la baisse de TVA seule (calcul de l'auteur) et l'objectif de 30 % du candidat ; dépenses d'un ménage moyen."
@@ -10424,9 +10424,9 @@
       "impact_cas_types": [
         {
           "cas_type": "C1",
-          "min": 1385,
+          "min": 1386,
           "max": 2229,
-          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC à 1 600 € net par une baisse des cotisations salariales, brut inchangé (plan du 16/11/2026, S466) : +1 177 € de net, -186 € de prime d'activité, -104 € d'impôt = +887 € par an. Carburants (plan du 16/11/2026, S466), deux lectures : TVA supprimée sur l'accise seule, calcul de l'auteur, 20 % de l'accise du gazole (0,6075 €/L, S194) x 1 004 litres par an pour un ménage moyen (SDES 2024, S157) = 122 € ; « 40 centimes » par litre, chiffre du candidat repris sans vérification = 402 €. Les 17 centimes des certificats d'économies d'énergie et les 10 centimes des marges sont ses chiffres : le minimum ne les compte pas, ce qui ne veut pas dire que leur effet est nul. Électricité divisée par deux et gaz 20 % moins cher (S466), chiffres du candidat, non vérifiés, sur une facture de 1 880 € par an (SDES 2024, S157) : 376 € si elle est tout en gaz, 940 € si elle est tout électrique ; la répartition entre les deux n'est pas connue, aucun calcul de l'auteur. Le coût de cette mesure n'est compté nulle part, EDF étant hors des administrations publiques. Total : +1 385 € à +2 229 € par an.",
+          "hypotheses": "Calcul de l'auteur, statique et en année pleine, sur les barèmes 2026 (impôt sur le revenu, prime d'activité, cotisations, CSG, allocations familiales), sans effet sur l'emploi ni sur les prix. SMIC à 1 600 € net par une baisse des cotisations salariales, brut inchangé (plan du 16/11/2026, S466) : +1 177 € de net, -185 € de prime d'activité, -104 € d'impôt = +888 € par an. Carburants (plan du 16/11/2026, S466), deux lectures : TVA supprimée sur l'accise seule, calcul de l'auteur, 20 % de l'accise du gazole (0,6075 €/L, S194) x 1 004 litres par an pour un ménage moyen (SDES 2024, S157) = 122 € ; « 40 centimes » par litre, chiffre du candidat repris sans vérification = 402 €. Les 17 centimes des certificats d'économies d'énergie et les 10 centimes des marges sont ses chiffres : le minimum ne les compte pas, ce qui ne veut pas dire que leur effet est nul. Électricité divisée par deux et gaz 20 % moins cher (S466), chiffres du candidat, non vérifiés, sur une facture de 1 880 € par an (SDES 2024, S157) : 376 € si elle est tout en gaz, 940 € si elle est tout électrique ; la répartition entre les deux n'est pas connue, aucun calcul de l'auteur. Le coût de cette mesure n'est compté nulle part, EDF étant hors des administrations publiques. Total : +1 386 € à +2 229 € par an.",
           "source": "S466",
           "niveau_confiance": "hypothèse de lecture",
           "niveau_confiance_detail": "SMIC : paramètre publié par le candidat ; au-dessus de 1 600 € net, baisse dégressive des cotisations non publiée. Carburants : la TVA sur l'accise seule (calcul de l'auteur) ou les 40 centimes du candidat. Électricité et gaz : chiffres du candidat, fourchette due à la répartition inconnue de la facture ; dépenses d'un ménage moyen."
@@ -15442,6 +15442,13 @@
       "auteur": "Ministère chargé de la recherche (SIES)",
       "date": "2026-11-17",
       "url": "https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2026-11/Gouv_Note_182_06_OK.pdf"
+    },
+    {
+      "id": "S650",
+      "titre": "Suivi législatif « Prime d'activité », instruction aux caisses d'allocations familiales (version de janvier 2016) : seuil de versement de 15 € avant CRDS, prime soumise à la CRDS, prestations familiales avant CRDS dans les ressources",
+      "auteur": "Caisse nationale des allocations familiales, document hébergé par le Gisti",
+      "date": "2016-01",
+      "url": "https://www.gisti.org/IMG/pdf/suivi-legislatif-prime-activite-date-juillet-2015.pdf"
     }
   ]
 }

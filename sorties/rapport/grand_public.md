@@ -15,7 +15,7 @@ Sur cette page : [Les 10 choses à retenir](#les-10-choses-à-retenir) · [La gr
 7. La raison principale de l'écart : beaucoup de candidats annoncent des dizaines de milliards d'économies sans dire lesquelles. Nous ne comptons que ce qui est écrit. Un candidat qui publie le détail de ses économies verra son résultat évoluer.
 8. Les chiffres annoncés sont souvent enjolivés : sur ce que nous avons pu vérifier, de 9,9 % (Fabien Roussel) à 66,9 % (Nicolas Dupont-Aignan), avec les estimations les plus favorables aux candidats. Quatre programmes donnent trop peu de chiffres pour être vérifiés.
 9. Les retraites divisent le plus : retour à 60 ou 62 ans pour les uns, 64 ou 65 ans pour les autres.
-10. Pour votre budget, un gain affiché n'arrive jamais entier. Au SMIC, une hausse à 1 700 € net rapporterait +1 134 € par an et non +2 377 €, car la prime d'activité baisse et l'impôt apparaît. Et un programme qui creuse le déficit se paiera plus tard, par l'impôt, des économies ou la dette.
+10. Pour votre budget, un gain affiché n'arrive jamais entier. Au SMIC, une hausse à 1 700 € net rapporterait +1 139 € par an et non +2 377 €, car la prime d'activité baisse et l'impôt apparaît. Et un programme qui creuse le déficit se paiera plus tard, par l'impôt, des économies ou la dette.
 
 ## La grille en un tableau
 

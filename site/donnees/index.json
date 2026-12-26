@@ -40,10 +40,10 @@
    "fichier": "tables/sources.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Sources citées. Un identifiant n'est jamais réattribué. archive et empreinte : copie dans le dépôt privé presidentielle-2027-sources.",
-   "lignes": 615,
+   "lignes": 616,
    "depot": "donnees/sources.csv",
-   "octets": 233184,
-   "sha256": "259363b4fe895f45b32a5af988873dba2c5011e23b1ba537d0e1f5ff9af54da5",
+   "octets": 233920,
+   "sha256": "cfe10dc78753ec770be9fe993f577ab00a03692561f25db254ce861450228842",
    "adresse": "https://chiffrage2027.fr/donnees/tables/sources.csv"
   },
   {
@@ -192,8 +192,8 @@
    "description": "Cas-types de « Et pour moi ? » et leurs variantes de calcul. simulation : paramètres passés au simulateur (revenus nets mensuels, situation) ; affiche : cas-type publié.",
    "lignes": 8,
    "depot": "donnees/menages_profils.csv",
-   "octets": 3938,
-   "sha256": "a308352eb7ba3acbc0394604b4bcf826bdc67adf51a21b00297f1a319a05a112",
+   "octets": 4110,
+   "sha256": "d501b7c7b057ad2a412d3b32d152eab98b7186048f57670ce6618397c1f9bbb1",
    "adresse": "https://chiffrage2027.fr/donnees/tables/menages_profils.csv"
   },
   {
@@ -213,7 +213,7 @@
    "lignes": 96,
    "depot": "donnees/menages_effets.csv",
    "octets": 62138,
-   "sha256": "75df92731b51787963e75ac3f54546c0635ad6db7c80d6d23b5b619ae975794c",
+   "sha256": "9cfc4f16f4c5ef168fef5a047adeb8efccdf476a6ff8b0fcd1c0b21817d900df",
    "adresse": "https://chiffrage2027.fr/donnees/tables/menages_effets.csv"
   },
   {
@@ -280,20 +280,20 @@
    "fichier": "tables/historique.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Sections datées du rapport (annexe F, annonces modifiées par les candidats ; les corrections sont dans la table corrections depuis le 07/12/2026) : une ligne garde la valeur de sa date, elle n'est jamais recalculée depuis le jeu du jour. Table d'ajout : on ajoute des lignes, on ne réécrit pas les anciennes.",
-   "lignes": 110,
+   "lignes": 111,
    "depot": "donnees/historique.csv",
-   "octets": 43088,
-   "sha256": "87be2f554c6ae3df26e2435284ade507f4086d76c8ee0ff6f4f67178815b5704",
+   "octets": 43515,
+   "sha256": "8b0b86cbca976a1e99a004acb28a2eebdbca46b9e67839f43c0b5b3dd69471c9",
    "adresse": "https://chiffrage2027.fr/donnees/tables/historique.csv"
   },
   {
    "fichier": "tables/corrections.csv",
    "format": "CSV (UTF-8, virgule, première ligne : noms des colonnes)",
    "description": "Section « Corrections » du rapport et page /corrections/ (depuis le 07/12/2026 ; avant, dans la table historique). Une ligne par paragraphe, ligne de tableau ou point de liste d'une correction, dans l'ordre (ligne). date : jour de la correction ; rubrique : erreur (erreur, oubli ou texte inexact corrigé, données de contexte mises à jour), annonce (document ou annonce d'un candidat lu, candidatures), methode (règle, repère, choix de calcul, présentation). resume : une phrase « ce qui change pour le lecteur », sur la première ligne de la correction, obligatoire après le 07/12/2026. Table d'ajout : une ligne datée n'est jamais réécrite.",
-   "lignes": 357,
+   "lignes": 358,
    "depot": "donnees/corrections.csv",
-   "octets": 254004,
-   "sha256": "6773bbd296bd7a6b445efd19608813b698656b48470542aec9c71e60a6345510",
+   "octets": 255677,
+   "sha256": "5fcf5c708d50869b645485ac0c22386e103128eb4406d159860763b4ac0e2ebc",
    "adresse": "https://chiffrage2027.fr/donnees/tables/corrections.csv"
   },
   {
@@ -387,8 +387,8 @@
    "format": "JSON",
    "description": "Le jeu publié, celui que les pages « Le budget » et « Et pour moi ? » embarquent : candidats, mesures, budget, ménages, textes de méthode.",
    "depot": "sorties/presidentielle2027_simulateur.json",
-   "octets": 854867,
-   "sha256": "e2ec6c9059adc5608853562abd22c327c86b69d260313bb1b301b93582dac7ea",
+   "octets": 855551,
+   "sha256": "cca01a9da29180876290bcbd4711cffa04c30ac5fdbdfe847ef896c8b9636d08",
    "adresse": "https://chiffrage2027.fr/donnees/presidentielle2027_simulateur.json"
   }
  ]
