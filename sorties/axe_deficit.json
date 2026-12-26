@@ -58,21 +58,21 @@
   "melenchon": {
    "niveau": "creuse",
    "mot": "Creuse le déficit",
-   "montant_md": 273.0,
-   "montant_texte": "273,0 Md€",
+   "montant_md": 279.6,
+   "montant_texte": "279,6 Md€",
    "part_du_chemin_pct": null,
    "part_du_chemin_texte": null,
-   "libelle": "Creuse le déficit de 273,0 Md€",
-   "libelle_court": "creuse de 273,0 Md€",
-   "libelle_en_phrase": "creuse le déficit de 273,0 Md€",
-   "solde_md": -273.03,
+   "libelle": "Creuse le déficit de 279,6 Md€",
+   "libelle_court": "creuse de 279,6 Md€",
+   "libelle_en_phrase": "creuse le déficit de 279,6 Md€",
+   "solde_md": -279.55,
    "lettre_de_calcul": "D",
    "reserves": [],
    "avec_fragiles": {
     "niveau": "creuse",
-    "libelle": "Creuse le déficit de 258,0 Md€",
-    "libelle_en_phrase": "creuse le déficit de 258,0 Md€",
-    "solde_md": -258.03
+    "libelle": "Creuse le déficit de 264,6 Md€",
+    "libelle_en_phrase": "creuse le déficit de 264,6 Md€",
+    "solde_md": -264.55
    },
    "choix": []
   },

@@ -946,7 +946,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Annonce de la candidate au niveau de 2032 : 3,5 Md€. Nous comptons 3,5 Md€ : un coût annoncé est compté en entier (méthode, § 2)."
+     "Annonce de la candidate au niveau de 2032 : 3,5 Md€. Nous comptons 3,5 Md€, son chiffre, tant que la liste des 100 produits n'est pas publiée. En 2024, l'Institut Montaigne chiffrait la même mesure de son parti de 4,7 Md€ par an, pour une liste courte de produits alimentaires et d'hygiène, à 8,8 Md€, pour une liste plus large. Autre hypothèse : 8,8 Md€."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3162,7 +3162,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Mesure précise de L'Avenir en commun, absente du budget 2027. Chiffrage d'un tiers (Institut Montaigne, 2024) : 49 Md€ en estimation basse, moins les 8,2 Md€ de l'abrogation de la réforme de 2023 selon le même institut, mesure comptée à part, soit 40,8 Md€. Nous comptons 40,8 Md€. L'abrogation est comptée à sa propre ligne au chiffre du candidat, 9 Md€, qui est dans la fourchette du repère, et non à 8,2 Md€ : les deux lignes ensemble dépassent donc de cette différence le chiffrage de l'institut pour la mesure entière. Ce n'est pas un double compte : chaque part est comptée une fois, l'une au chiffre du candidat, l'autre au chiffrage du tiers. Autre hypothèse : 58,8 Md€. Ce chiffrage est un minimum : il suppose un SMIC à 1 600 € net, pas 1 700 ; il relève le minimum contributif, pas toutes les pensions d'une carrière complète ; il ne compte pas la fin de la décote, que le même institut chiffrait à part en 2022, à environ 1 Md€ par an. À l'inverse, une pension relevée au SMIC absorberait une partie de la hausse de 10 % des pensions, comptée à sa ligne : cette part n'est pas chiffrée (non trouvé)."
+     "Mesure précise de L'Avenir en commun, absente du budget 2027. Chiffrage d'un tiers (Institut Montaigne, 2024) : 49 Md€ en estimation basse, moins les 8,2 Md€ de l'abrogation de la réforme de 2023 selon le même institut, mesure comptée à part, soit 40,8 Md€. Nous comptons 40,8 Md€. L'abrogation est comptée à sa propre ligne au chiffre du candidat, 9 Md€, qui est dans la fourchette du repère, et non à 8,2 Md€ : les deux lignes ensemble dépassent donc de cette différence le chiffrage de l'institut pour la mesure entière. Ce n'est pas un double compte : chaque part est comptée une fois, l'une au chiffre du candidat, l'autre au chiffrage du tiers. Autre hypothèse : 58,8 Md€. Ce chiffrage est un minimum : il suppose un SMIC à 1 600 € net, pas 1 700 ; il relève le minimum contributif, pas toutes les pensions d'une carrière complète ; il ne compte pas la fin de la décote, comptée à sa propre ligne. À l'inverse, une pension relevée au SMIC absorberait une partie de la hausse de 10 % des pensions, comptée à sa ligne : cette part n'est pas chiffrée (non trouvé)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3749,13 +3749,13 @@
     "libelle": "Service citoyen obligatoire de neuf mois, rémunéré au SMIC du candidat",
     "annonce_md": null,
     "annonce": "non chiffré",
-    "compte_md": -12.524,
-    "compte": "-12,5",
+    "compte_md": -18.0,
+    "compte": "-18,0",
     "fragile": false,
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat écrit : « un service citoyen obligatoire avant l'âge de 25 ans, rémunéré au SMIC revalorisé pendant neuf mois », avec une formation militaire initiale (objection de conscience possible), un bilan de santé et le permis de conduire (livre-programme, « Le goût du futur », chapitre 2). Il ne donne ni nombre de jeunes ni coût. Le repère commun aux autres candidats (3,5 à 5 Md€, fonctionnement d'un service d'un mois environ, Cour des comptes, 2024) ne porte pas sur un service rémunéré de neuf mois : la mesure est chiffrée par l'auteur sur les paramètres publiés. Une classe d'âge (818 565 naissances en 2014, Insee : les jeunes de 18 ans en 2032) x 9 mois x 1 700 € net, le SMIC du même programme. Nous comptons 12,5 Md€ pour la seule rémunération, lue comme un net versé : notre incertitude profite au candidat. Autre hypothèse, la même rémunération au salaire brut (2 147,55 € par mois) : 15,8 Md€ ; avec la population de cette génération recensée en 2020 (795 049), la rémunération nette ferait 12,2 Md€. Ne sont pas chiffrés : l'encadrement, l'hébergement, la formation, le bilan de santé, le permis, les exemptions (non trouvé). Deux calculs indépendants donnent le même résultat. Les autres candidats qui proposent un service obligatoire ne publient ni durée et rémunération à la fois : ils restent au repère commun. Historique : mesure du livre-programme relevée le 25/12/2026 sur le signalement d'un lecteur ; choix de l'auteur du 26/12/2026 entre le repère commun et ce calcul."
+     "Le candidat écrit : « un service citoyen obligatoire avant l'âge de 25 ans, rémunéré au SMIC revalorisé pendant neuf mois », avec une formation militaire initiale (objection de conscience possible), un bilan de santé et le permis de conduire (livre-programme, « Le goût du futur », chapitre 2). Il ne donne ni nombre de jeunes ni coût. L'Institut Montaigne a chiffré la même mesure du candidat en 2022, encadrement, formation, permis et bilan de santé compris : de 18 à 19,5 Md€ par an, pour 680 000 jeunes. Nous comptons 18 Md€. Autre hypothèse : 19,5 Md€. Deux réserves, de sens contraires. Le SMIC promis en 2022 était plus bas, 1 400 € net au lieu de 1 700. Et l'institut suppose des jeunes logés, nourris et transportés, ce que le candidat n'écrit pas. Les autres candidats qui proposent un service obligatoire (Édouard Philippe, Raphaël Glucksmann, Gabriel Attal, Nicolas Dupont-Aignan) ne disent pas si les jeunes seraient payés : ils restent au repère commun, 3,5 à 5 Md€, le fonctionnement d'un service d'un mois environ (Cour des comptes, 2024). Historique : mesure relevée le 25/12/2026 sur le signalement d'un lecteur ; du 26 au 28/12/2026, nous comptions 12,5 Md€, la seule rémunération d'une classe d'âge (calcul de l'auteur)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3889,6 +3889,25 @@
     "verdict": null,
     "detail": [
      "Le candidat écrit : « Mettre en place une garantie universelle des loyers créant un filet de sécurité contre les impayés de loyers pour les locataires comme pour les propriétaires » (livre-programme, partie 5, chapitre 3). Le candidat ne donne pas de coût. L'Institut Montaigne a chiffré la même mesure en 2022 pour tous les loyers, parc social compris : de 1,8 à 2,7 Md€ par an. Nous comptons 1,8 Md€. Autre hypothèse : 2,7 Md€. Une cotisation des propriétaires pourrait la financer : le candidat n'en annonce pas. Le titre de la page de l'institut parle d'une « économie » ; son texte décrit bien un coût. Comptée depuis le 28/12/2026."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "M-decote",
+    "rang": 68,
+    "theme": null,
+    "libelle": "Suppression de la décote",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -1.04,
+    "compte": "-1,0",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le candidat écrit : « Supprimer la décote, qui représente une double peine pour les retraités » (livre-programme, partie 3, chapitre 1). La décote est la baisse de pension de ceux qui partent sans tous leurs trimestres. Le candidat ne donne pas de coût. Le chiffrage de la retraite à 60 ans que nous comptons (Institut Montaigne, 2024) ne la comprend pas. Le même institut l'avait chiffrée à part en 2022 : 1,04 Md€ par an, tous régimes. Nous comptons 1,04 Md€. Aucune autre hypothèse trouvée. L'effet combiné avec le départ à 60 ans n'est pas mesuré. Comptée depuis le 28/12/2026."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -9867,7 +9886,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Annonce du candidat au niveau de 2032 : 3,5 Md€. Nous comptons 3,5 Md€ : un coût annoncé est compté en entier (méthode, § 2). Même traitement que la TVA à 0 % de Marine Le Pen sur 100 produits."
+     "Annonce du candidat au niveau de 2032 : 3,5 Md€. Nous comptons 3,5 Md€, son chiffre, tant que la liste des 50 produits n'est pas publiée. Même règle que pour la TVA à 0 % de Marine Le Pen sur 100 produits, que l'Institut Montaigne chiffrait en 2024 de 4,7 à 8,8 Md€ par an selon la liste ; aucun chiffrage trouvé pour 50 produits."
     ],
     "phare": false,
     "hors_annonce": false,

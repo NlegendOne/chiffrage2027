@@ -6,7 +6,7 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
-"debut": "| 28/12/2026 | **Jean-Luc Mélenchon, cinq mesures chiffrées par l'Institut Monta",
+"debut": "| 28/12/2026 | **Jean-Luc Mélenchon, chiffrages de l'Institut Montaigne de 2022.",
 "nombres": [
 "10",
 "2,3",
@@ -14,9 +14,12 @@
 "2,7",
 "1,6",
 "2,4",
+"1,04",
 "0,23",
+"19,5",
+"12,5",
 "-257,10",
-"-273,03"
+"-279,55"
 ]
 },
 {
@@ -28,6 +31,7 @@
 "2,5",
 "4,5",
 "0,5",
+"0",
 "-112,38",
 "-114,88"
 ]
@@ -862,7 +866,7 @@
 "debut": "| 28 décembre 2026 | Jean-Luc Mélenchon | « Et le déficit ? » | Creuse le défici",
 "nombres": [
 "257,1",
-"273,0"
+"279,6"
 ]
 },
 {
@@ -3111,22 +3115,25 @@
 },
 {
 "section": "### Erreurs corrigées et données mises à jour",
-"debut": "*En bref : Mélenchon : cinq mesures du livre-programme comptées*",
+"debut": "*En bref : Mélenchon : six mesures du livre-programme comptées, service citoyen ",
 "nombres": []
 },
 {
 "section": "### Erreurs corrigées et données mises à jour",
-"debut": "**Jean-Luc Mélenchon : cinq mesures de son livre-programme n'étaient pas comptée",
+"debut": "**Jean-Luc Mélenchon : six mesures de son livre-programme n'étaient pas comptées",
 "nombres": [
 "10",
 "100",
 "2,3",
 "1,8",
 "1,6",
+"1,04",
 "0,23",
+"12,5",
+"18",
 "10",
 "-257,1",
-"-273,0"
+"-279,6"
 ]
 },
 {
@@ -3144,6 +3151,10 @@
 "2,5",
 "2,5",
 "0,5",
+"0",
+"3,5",
+"4,7",
+"8,8",
 "-112,4",
 "-114,9"
 ]
