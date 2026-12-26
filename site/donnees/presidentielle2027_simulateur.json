@@ -2,7 +2,7 @@
   "meta": {
     "date_recherche": "2026-12-26",
     "version": "données du 12/12/2026 (méthode gelée le 15/11/2026 ; corrections du 29 novembre et du 5 décembre 2026 : dernières sources relues sur les documents, agrégateurs retirés, six cas laissés ouverts tranchés ; une erreur d'attribution corrigée et un repère introuvable retiré ; fiche de Gabriel Attal refaite sur sa brochure du 2 décembre 2026 ; précisions de méthode du 5 décembre 2026, dont un seuil de 3 % sous lequel un écart est tenu pour nul ; soldes modifiés pour Gabriel Attal, David Lisnard, Jean-Luc Mélenchon, Édouard Philippe, Bruno Retailleau, Marine Tondelier et Éric Zemmour ; une lettre modifiée, « Chiffres fiables ? » de Gabriel Attal, de D à C ; variantes de calcul et libellés de cinq verdicts corrigés le 6 décembre 2026, sans solde ni lettre modifiés ; précédente version publiée : données du 28/11/2026)",
-    "perimetre": "Élection présidentielle française des 18 avril et 2 mai 2027. Depuis le 10/12/2026, le dossier analyse les candidats déclarés qui obtiennent au moins 2 % des suffrages exprimés dans au moins une hypothèse de premier tour d'un sondage d'intentions de vote publié dans les trois derniers mois, dont la notice est déposée à la Commission des sondages (méthode, § 1). Jusque-là, il analysait les candidats au-dessus de 3 % de moyenne des sondages et des candidats ajoutés par l'auteur (liste du 15/11/2026). Un candidat qui ne remplit plus le critère garde sa fiche, hors grille, avec son statut daté.",
+    "perimetre": "Élection présidentielle française des 11 et 25 avril 2027. Depuis le 10/12/2026, le dossier analyse les candidats déclarés qui obtiennent au moins 2 % des suffrages exprimés dans au moins une hypothèse de premier tour d'un sondage d'intentions de vote publié dans les trois derniers mois, dont la notice est déposée à la Commission des sondages (méthode, § 1). Jusque-là, il analysait les candidats au-dessus de 3 % de moyenne des sondages et des candidats ajoutés par l'auteur (liste du 15/11/2026). Un candidat qui ne remplit plus le critère garde sa fiche, hors grille, avec son statut daté.",
     "reference_pib": {
       "valeur_md": 3020,
       "annee": 2026,
@@ -9222,10 +9222,10 @@
           ]
         },
         "remarques": [
-          "« 15 mesures pour changer la France » (fichier du 11/12/2026, 20 p.), lu en entier et relevé deux fois, la seconde sans voir la première ; aucun écart de montant. Lus en entier le 14/12/2026 : les livres « Outre-mer » et « Handicap », les quinze autres propositions du site et le discours du 12/12/2026. Le document dit ses mesures « non exhaustives » et annonce pour janvier 2027 un programme « intégralement chiffré », avec sa trajectoire budgétaire : la fiche sera relue à sa publication.",
+          "« 15 mesures pour changer la France » (fichier du 11/12/2026, 20 p.), lu en entier et relevé deux fois, la seconde sans voir la première ; aucun écart de montant. Lus en entier le 14/12/2026 : les livres « Outre-mer » et « Handicap », les quinze autres propositions du site et le discours du 12/12/2026. Lu en entier le 26/12/2026 : le livret « École » du 21/12/2026 (32 p.), qui ne donne ni coût total ni financement. Le document dit ses mesures « non exhaustives » et annonce pour janvier 2027 un programme « intégralement chiffré », avec sa trajectoire budgétaire : la fiche sera relue à sa publication.",
           "La candidate chiffre deux dépenses : 495 M€ par an de mesures nouvelles pour l'outre-mer et au moins 2 Md€ pour le fret ferroviaire. Cinq mesures qu'elle ne chiffre pas sont chiffrées par l'auteur sur des repères publics : la rémunération des professeurs, le statut de fonctionnaire des AESH, les places d'accueil des jeunes enfants, la rémunération des internes et les places en médecine. Ses deux financements (30 Md€ sur les niches fiscales, 5 Md€ sur les très hauts patrimoines et les héritages) n'ont ni liste ni taux : ils ne sont pas comptés.",
-          "Mesures précises non chiffrées (0) : peines planchers dès la première condamnation (durée non dite, aucun chiffrage de la même mesure trouvé), service territorial obligatoire des nouveaux médecins, hausse des consultations des généralistes, 500 maisons de santé créées ou labellisées, congé handicap de 16 semaines, bilans de dépistage remboursés à 100 %, fonds national handicap, revenu agricole minimum, taxe flottante sur les carburants, recherche à 3 % du PIB, nouvelles tranches d'impôt sur le revenu, économies sur les aides aux entreprises, désindexation des pensions supérieures à 2 500 € par mois, contribution sur les gains de l'intelligence artificielle, incitations fiscales du fonds souverain, plan d'urgence pour l'eau outre-mer, réforme de l'État.",
-          "Mesures sans effet budgétaire chiffrable, citées sans ligne : priorité à la production française dans la commande publique, encadrement national des loyers, certifications nationales de la sixième à la terminale, places des filières de formation, référendum d'initiative citoyenne, plan immigration (regroupement familial après cinq ans de résidence et 2 SMIC bruts de revenus), protection de l'enfance."
+          "Mesures précises non chiffrées (0) : peines planchers dès la première condamnation (durée non dite, aucun chiffrage de la même mesure trouvé), service territorial obligatoire des nouveaux médecins, hausse des consultations des généralistes, 500 maisons de santé créées ou labellisées, congé handicap de 16 semaines, bilans de dépistage remboursés à 100 %, fonds national handicap, revenu agricole minimum, taxe flottante sur les carburants, recherche à 3 % du PIB, nouvelles tranches d'impôt sur le revenu, économies sur les aides aux entreprises, désindexation des pensions supérieures à 2 500 € par mois, contribution sur les gains de l'intelligence artificielle, incitations fiscales du fonds souverain, plan d'urgence pour l'eau outre-mer, réforme de l'État ; et, dans le livret « École » du 21/12/2026 : formation continue des professeurs portée à 100 heures par an, Écoles normales recréées avec des études rémunérées, baisse du nombre d'élèves par classe en primaire, statut d'assistant pédagogique pour les AED et les AESH, bourses renforcées, moratoire sur les fermetures d'écoles rurales. Le même livret propose de remplacer le baccalauréat et le brevet par des certifications nationales : il cite pour le baccalauréat « un coût estimé à 1,5 Mds d'euros chaque année » (p. 23) et le réemploi possible de ces moyens, sans chiffrer ni les certifications ni l'économie nette ; un coût cité n'est pas une économie annoncée, rien n'est compté.",
+          "Mesures sans effet budgétaire chiffrable, citées sans ligne : priorité à la production française dans la commande publique, encadrement national des loyers, places des filières de formation, suppression des voies technologiques du baccalauréat, statut des directeurs d'école, référendum d'initiative citoyenne, plan immigration (regroupement familial après cinq ans de résidence et 2 SMIC bruts de revenus), protection de l'enfance."
         ],
         "documents_lus": [
           "S508",
@@ -9238,7 +9238,8 @@
           "S351",
           "S70",
           "S624",
-          "S625"
+          "S625",
+          "S645"
         ]
       },
       "lignes_verifiees": [
@@ -15416,6 +15417,27 @@
       "auteur": "Bruno Retailleau, site de campagne",
       "date": "2026-09-11",
       "url": "https://www.avecretailleau.fr/projet/mesure/financer-l-apprentissage-sur-ses-resultats"
+    },
+    {
+      "id": "S645",
+      "titre": "Livret « École : refonder un système éducatif qui garantit la promesse républicaine » (21 décembre 2026, 32 p.) : six propositions, dont le remplacement du baccalauréat et du brevet par des certifications nationales",
+      "auteur": "Natacha Polony, site de campagne",
+      "date": "2026-12-21",
+      "url": "https://www.npolony.fr/projet/ecole/programme-ecole.pdf"
+    },
+    {
+      "id": "S646",
+      "titre": "Présidentielle 2027 : les dates officielles",
+      "auteur": "Gouvernement, info.gouv.fr",
+      "date": "2026-12-23",
+      "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles"
+    },
+    {
+      "id": "S647",
+      "titre": "Présidentielle 2027 : l'élection avancée d'une semaine se tiendra les 11 et 25 avril",
+      "auteur": "Toute l'Europe",
+      "date": "2026-12-24",
+      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-fin-des-incertitudes-sur-le-calendrier-le-scrutin-se-tiendra-les-11-et-25-avril/"
     }
   ]
 }
