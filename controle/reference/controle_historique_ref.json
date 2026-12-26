@@ -6,6 +6,17 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 26/12/2026, après-midi, fin | **Jean-Luc Mélenchon, recherche.** La part publi",
+"nombres": [
+"1,5",
+"16,61",
+"7,382",
+"-247,88",
+"-257,10"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 26/12/2026, après-midi, suite | **David Lisnard, organismes d'État.** Le monta",
 "nombres": [
 "12,5",
@@ -770,6 +781,15 @@
 "section": "### Résultats qui ont changé",
 "debut": "| Date | Candidat | Axe | Avant | Après | Correction |",
 "nombres": []
+},
+{
+"section": "### Résultats qui ont changé",
+"debut": "| 26 décembre 2026 | Jean-Luc Mélenchon | « Et le déficit ? » | Creuse le défici",
+"nombres": [
+"247,9",
+"257,1",
+"1,5"
+]
 },
 {
 "section": "### Résultats qui ont changé",
@@ -3096,6 +3116,36 @@
 "50",
 "30",
 "45"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Mélenchon : recherche publique à 1,5 % du PIB comptée 16,61 Md€ de co",
+"nombres": [
+"1,5",
+"16,61",
+"7,382",
+"-247,88",
+"-257,10"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Jean-Luc Mélenchon : la recherche publique à 1,5 % du PIB et la fin du crédit ",
+"nombres": [
+"1,5",
+"3",
+"1,5",
+"0,95",
+"1,5",
+"16,61",
+"22,65",
+"7,382",
+"22",
+"-247,9",
+"-257,1",
+"3",
+"8"
 ]
 },
 {

@@ -3068,10 +3068,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -247.88,
-          "solde_2032_points": -8.21,
-          "solde_avec_fragiles_md": -232.88,
-          "solde_avec_fragiles_points": -7.71,
+          "solde_2032_md": -257.1,
+          "solde_2032_points": -8.51,
+          "solde_avec_fragiles_md": -242.1,
+          "solde_avec_fragiles_points": -8.02,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -3085,7 +3085,7 @@
             "solde_points": 0.54,
             "annonces_chiffrees": 34,
             "mention": null,
-            "ecart_md": 264.23,
+            "ecart_md": 273.45,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -3101,7 +3101,7 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 130.68
+                "montant_md": 139.91
               },
               {
                 "poste": "hausse déjà votée, commune à tous",
@@ -3112,7 +3112,7 @@
             "annonce_globale": null,
             "bilan_candidat": null
           },
-          "solde_strict_md": -247.88,
+          "solde_strict_md": -257.1,
           "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
@@ -3213,7 +3213,9 @@
           "S545",
           "S546",
           "S635",
-          "S644"
+          "S644",
+          "S458",
+          "S649"
         ]
       },
       "lignes_verifiees": [
@@ -3531,7 +3533,7 @@
           "repere": "« Rabotage et suppression des niches fiscales et sociales les plus injustes », sans liste dans le document du 14 octobre 2026 (p. 13, S83). La liste est dite le même jour en conférence de presse (S446, à 50 min 42) : crédit d'impôt recherche, pacte Dutreil, crédit d'impôt pour l'emploi à domicile, niche Copé, « retraite et épargne salariale » (transcription automatique, peu claire à cet endroit), cotisations patronales sur les heures supplémentaires, exonérations ramenées de 3 à 2 SMIC, assurance-vie, démembrement, « et cetera ». Aucun taux de rabot ni montant par niche : le total ne peut pas être vérifié. Le crédit d'impôt recherche et le pacte Dutreil pèsent ensemble 13,3 Md€ s'ils sont supprimés en entier (Cour des comptes 2025 ; PLF 2026).",
           "origine_comparaison": "aucun chiffre de comparaison",
           "annee_comparaison": null,
-          "traitement_solde_2032": "Le candidat chiffre à 22 Md€ le « rabotage et la suppression des niches fiscales et sociales les plus injustes ». Les niches ont été nommées en conférence de presse le 14 octobre 2026 (S446, à 50 min 42 : crédit d'impôt recherche, pacte Dutreil, crédit d'impôt pour l'emploi à domicile, niche Copé, « retraite et épargne salariale » (transcription automatique, peu claire à cet endroit), cotisations patronales sur les heures supplémentaires, exonérations ramenées de 3 à 2 SMIC, assurance-vie, démembrement, « et cetera »), à « raboter », sans taux ni montant par niche, et sans dire lesquelles seraient supprimées. Un rabot sans taille ne se chiffre pas sur une donnée officielle ; le seul élément qui a une taille, les exonérations ramenées à 2 SMIC, est compté sur sa propre ligne. Nous ne comptons rien ici (méthode, § 2, règle 19). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : jusqu'au 7 décembre 2026, la ligne n'était pas comptée, faute de liste dans le document écrit ; du 7 au 11 décembre 2026, elle était comptée au chiffre du candidat, la liste étant connue (choix de l'auteur du 11/12/2026).",
+          "traitement_solde_2032": "Le candidat chiffre à 22 Md€ le « rabotage et la suppression des niches fiscales et sociales les plus injustes ». Les niches ont été nommées en conférence de presse le 14 octobre 2026 (S446, à 50 min 42 : crédit d'impôt recherche, pacte Dutreil, crédit d'impôt pour l'emploi à domicile, niche Copé, « retraite et épargne salariale » (transcription automatique, peu claire à cet endroit), cotisations patronales sur les heures supplémentaires, exonérations ramenées de 3 à 2 SMIC, assurance-vie, démembrement, « et cetera »), à « raboter », sans taux ni montant par niche. Un rabot sans taille ne se chiffre pas sur une donnée officielle. Deux éléments ont une taille et sont comptés sur leur propre ligne : les exonérations ramenées à 2 SMIC, et le crédit d'impôt recherche, que son plan sur l'enseignement supérieur supprime. Nous ne comptons rien d'autre ici (méthode, § 2, règle 19). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : jusqu'au 7 décembre 2026, la ligne n'était pas comptée, faute de liste dans le document écrit ; du 7 au 11 décembre 2026, elle était comptée au chiffre du candidat, la liste étant connue (choix de l'auteur du 11/12/2026).",
           "fragile": false,
           "compte_pour_il_dit_vrai": false,
           "repere_min_md": null,
@@ -15433,6 +15435,13 @@
       "auteur": "Bruno Retailleau, site de campagne",
       "date": "2026-09-24",
       "url": "https://www.avecretailleau.fr/projet/mesure/ne-laisser-aucun-jeune-hors-radar"
+    },
+    {
+      "id": "S649",
+      "titre": "Dépenses de recherche et développement expérimental en France, résultats détaillés pour 2024 et premières estimations pour 2025 (note d'information de novembre 2026)",
+      "auteur": "Ministère chargé de la recherche (SIES)",
+      "date": "2026-11-17",
+      "url": "https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2026-11/Gouv_Note_182_06_OK.pdf"
     }
   ]
 }

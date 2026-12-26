@@ -2758,7 +2758,7 @@
     "facon": "non",
     "verdict": null,
     "detail": [
-     "Le candidat chiffre à 22 Md€ le « rabotage et la suppression des niches fiscales et sociales les plus injustes ». Les niches ont été nommées en conférence de presse le 14 octobre 2026 (S446, à 50 min 42 : crédit d'impôt recherche, pacte Dutreil, crédit d'impôt pour l'emploi à domicile, niche Copé, « retraite et épargne salariale » (transcription automatique, peu claire à cet endroit), cotisations patronales sur les heures supplémentaires, exonérations ramenées de 3 à 2 SMIC, assurance-vie, démembrement, « et cetera »), à « raboter », sans taux ni montant par niche, et sans dire lesquelles seraient supprimées. Un rabot sans taille ne se chiffre pas sur une donnée officielle ; le seul élément qui a une taille, les exonérations ramenées à 2 SMIC, est compté sur sa propre ligne. Nous ne comptons rien ici (méthode, § 2, règle 19). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : jusqu'au 7 décembre 2026, la ligne n'était pas comptée, faute de liste dans le document écrit ; du 7 au 11 décembre 2026, elle était comptée au chiffre du candidat, la liste étant connue (choix de l'auteur du 11/12/2026)."
+     "Le candidat chiffre à 22 Md€ le « rabotage et la suppression des niches fiscales et sociales les plus injustes ». Les niches ont été nommées en conférence de presse le 14 octobre 2026 (S446, à 50 min 42 : crédit d'impôt recherche, pacte Dutreil, crédit d'impôt pour l'emploi à domicile, niche Copé, « retraite et épargne salariale » (transcription automatique, peu claire à cet endroit), cotisations patronales sur les heures supplémentaires, exonérations ramenées de 3 à 2 SMIC, assurance-vie, démembrement, « et cetera »), à « raboter », sans taux ni montant par niche. Un rabot sans taille ne se chiffre pas sur une donnée officielle. Deux éléments ont une taille et sont comptés sur leur propre ligne : les exonérations ramenées à 2 SMIC, et le crédit d'impôt recherche, que son plan sur l'enseignement supérieur supprime. Nous ne comptons rien d'autre ici (méthode, § 2, règle 19). Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : jusqu'au 7 décembre 2026, la ligne n'était pas comptée, faute de liste dans le document écrit ; du 7 au 11 décembre 2026, elle était comptée au chiffre du candidat, la liste étant connue (choix de l'auteur du 11/12/2026)."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -3717,6 +3717,44 @@
     "verdict": null,
     "detail": [
      "Le candidat écrit : « un service citoyen obligatoire avant l'âge de 25 ans, rémunéré au SMIC revalorisé pendant neuf mois », avec formation, bilan de santé et permis de conduire (livre-programme, « Le goût du futur », chapitre 2). Il ne donne ni nombre de jeunes ni coût. Le repère commun aux autres candidats (3,5 à 5 Md€, fonctionnement d'un service d'un mois environ, Cour des comptes, 2024) ne porte pas sur un service rémunéré de neuf mois : la mesure est chiffrée par l'auteur sur les paramètres publiés. Une classe d'âge (818 565 naissances en 2014, Insee : les jeunes de 18 ans en 2032) x 9 mois x 1 700 € net, le SMIC du même programme. Nous comptons 12,5 Md€ pour la seule rémunération, lue comme un net versé : notre incertitude profite au candidat. Autre hypothèse, la même rémunération au salaire brut (2 147,55 € par mois) : 15,8 Md€ ; avec la population de cette génération recensée en 2020 (795 049), la rémunération nette ferait 12,2 Md€. Ne sont pas chiffrés : l'encadrement, l'hébergement, la formation, le bilan de santé, le permis, les exemptions (non trouvé). Deux calculs indépendants donnent le même résultat. Les autres candidats qui proposent un service obligatoire ne publient ni durée et rémunération à la fois : ils restent au repère commun. Historique : mesure du livre-programme relevée le 25/12/2026 sur le signalement d'un lecteur ; choix de l'auteur du 26/12/2026 entre le repère commun et ce calcul."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "M-recherche",
+    "rang": 61,
+    "theme": null,
+    "libelle": "Recherche : part publique portée à 1,5 % du PIB en 2032",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -16.61,
+    "compte": "-16,6",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le candidat écrit : « Nous porterons l'effort de recherche et développement (R&D) à au moins 3 % du PIB, dont 1,5 % pour le secteur public en 2032 » (plan « Enseignement supérieur et recherche »). Il ne donne aucun coût : la part publique, qui a une cible et une année, est chiffrée par l'auteur, comme la culture à 1 % du PIB. Niveau actuel : les administrations financent 27,8 Md€ de recherche, 0,95 % du PIB en 2024 (service statistique du ministère chargé de la recherche, novembre 2026). L'écart à 1,5 %, 0,55 point, x 30,2 Md€ le point (valeur du point de PIB dans tout le rapport) = 16,61 Md€. Le plan ne dit pas si la part « pour le secteur public » est celle qu'il finance ou celle qu'il réalise : nous retenons la première, la plus favorable au candidat. Autre hypothèse, la recherche réalisée par les administrations (22,1 Md€, 0,75 %) : 0,75 point, soit 22,65 Md€. Les « dotations récurrentes » promises aux universités et aux instituts sont lues comme comprises dans cet effort. Une petite part peut recouper d'autres lignes (places d'université, point d'indice, recherche des plans automobile et textile), sans que rien ne permette de la mesurer. La part des entreprises n'est pas une dépense publique : elle n'est pas comptée. Nicolas Dupont-Aignan et Natacha Polony ont le même objectif de 3 % sans dire la part publique : rien n'est compté chez eux. Deux calculs indépendants donnent le même résultat. Historique : mesure relevée le 25/12/2026 ; choix de l'auteur du 26/12/2026."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "M-cir",
+    "rang": 62,
+    "theme": null,
+    "libelle": "Suppression du crédit d'impôt recherche",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 7.382,
+    "compte": "+7,4",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le candidat écrit : « Nous supprimerons le Crédit d'impôt recherche au profit de dotations récurrentes à hauteur des besoins pour les universités et instituts de recherche » (plan « Enseignement supérieur et recherche »). Il ne donne pas la recette. Une niche nommée et supprimée vaut son coût officiel (méthode, § 2) : 7,382 Md€ en 2027 (annexe du projet de loi de finances pour 2027, dépense fiscale n° 200302, sans le crédit d'impôt innovation). Nous comptons cette recette ; les dotations qu'elle finance sont comptées avec l'effort public de recherche, sur sa ligne. Elle fait partie des 22 Md€ de niches que le candidat annonce : son total annoncé ne change pas. En régime de croisière : les crédits d'impôt déjà acquis resteraient à payer les premières années. Historique : jusqu'au 26/12/2026, seule la liste dite en conférence de presse était connue, où ce crédit d'impôt est « à raboter » ; choix de l'auteur du 26/12/2026."
     ],
     "phare": false,
     "hors_annonce": false,
