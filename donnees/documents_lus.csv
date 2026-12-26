@@ -55,6 +55,7 @@ attal,2,S95
 attal,3,S51
 attal,4,S417
 attal,5,S418
+attal,6,S652
 retailleau,1,S221
 retailleau,2,S222
 retailleau,3,S223
@@ -97,6 +98,7 @@ zemmour,5,S404
 zemmour,6,S405
 zemmour,7,S406
 zemmour,8,S507
+zemmour,9,S657
 tondelier,1,S341
 tondelier,2,S228
 tondelier,3,S229
@@ -156,6 +158,9 @@ dupont-aignan,14,S482
 dupont-aignan,15,S483
 dupont-aignan,16,S484
 dupont-aignan,17,S618
+dupont-aignan,18,S653
+dupont-aignan,19,S654
+dupont-aignan,20,S655
 polony,1,S508
 polony,2,S509
 polony,3,S517
@@ -194,3 +199,4 @@ melenchon,36,S644
 retailleau,27,S648
 melenchon,37,S458
 melenchon,38,S649
+melenchon,39,S656
