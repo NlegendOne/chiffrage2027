@@ -3892,7 +3892,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Coût de 6 Md€ avancé par la journaliste et confirmé par le candidat (émission Franc-jeu, France 2 et France Inter, 30/08/2026, non regardée ; rapportée par deux sources de presse indépendantes, Ouest-France le 30/08/2026 et Public Sénat le 31/08/2026). C'est une annonce orale, retenue parce que deux sources la rapportent. Le coût est compté en entier (méthode, § 2). Il n'est pas confronté à un repère : le repère commun (Institut Montaigne, 2022 : près de 3,3 Md€ pour +10 % à tous) ne couvre que le plancher de la mesure, et les paramètres de la part modulée ne sont pas publiés."
+     "Coût de 6 Md€ avancé par la journaliste et confirmé par le candidat (émission Franc-jeu, France 2 et France Inter, 30/08/2026, non regardée ; rapportée par deux sources de presse indépendantes, Ouest-France le 30/08/2026 et Public Sénat le 31/08/2026). C'est une annonce orale, retenue parce que deux sources la rapportent. Le coût est compté en entier (méthode, § 2). Il n'est pas confronté à un repère : le repère commun (Institut Montaigne, 2022 : près de 3,3 Md€ pour +10 % à tous) ne couvre que le plancher de la mesure, et les paramètres de la part modulée ne sont pas publiés. Le « Cahier de Noël » de décembre 2026 redit la mesure (« jusqu'à +25 % en milieu de carrière ») et donne un exemple, +600 € net par mois pour une professeure des écoles à 16 ans de métier ; il ne reprend ni le plancher de 10 % ni le coût : l'annonce d'août reste comptée."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -5151,7 +5151,7 @@
     "facon": "creditee",
     "verdict": null,
     "detail": [
-     "Le livret donne des enveloppes de coupe : nous comptons leur montant, 24,1 Md€. La ligne « immigration volet État » (3 Md€) est retirée, car elle est déjà comptée dans les lignes de la fiche 9 du livret ; la ligne « autres » (4,9 Md€), floue, est traitée à part. Trois coupes dépassent la dépense qu'elles visent, lue au plus étroit : aide au développement (0,33 Md€), MaPrimeRénov' (0,6 à 0,8 Md€), emploi et jeunesse (0,47 Md€), soit 1,4 à 1,6 Md€ au total. Autre hypothèse : 1,6 Md€ de moins ; rien n'est retiré au solde principal. Une assiette est un plafond, pas un repère de la même mesure : la ligne n'est pas confrontée. Cette ligne est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
+     "Le livret donne des enveloppes de coupe : nous comptons leur montant, 24,1 Md€. La ligne « immigration volet État » (3 Md€) est retirée, car elle est déjà comptée dans les lignes de la fiche 9 du livret ; la ligne « autres » (4,9 Md€), floue, est traitée à part. Trois coupes dépassent la dépense qu'elles visent, lue au plus étroit : aide au développement (0,33 Md€), MaPrimeRénov' (0,6 à 0,8 Md€), emploi et jeunesse (0,47 Md€), soit 1,4 à 1,6 Md€ au total. Autre hypothèse : 1,6 Md€ de moins ; rien n'est retiré au solde principal. Pour la formation (6 Md€), deux pages de mesures de son site, mises à jour le 11/09/2026, donnent des leviers sur l'apprentissage : aides et prises en charge du supérieur tertiaire éteintes (« 4 milliards d'euros de gains », dont 2,6 réaffectés), référentiel national des coûts (« 2 à 3 milliards d'euros d'économies par an »). Le livret, postérieur et que le site dit faire foi, ne dit pas si ces économies y sont comprises : elles sont citées sans être ajoutées (méthode, § 2). Une assiette est un plafond, pas un repère de la même mesure : la ligne n'est pas confrontée. Cette ligne est comptée au seul chiffre du candidat, sans repère, chiffrage d'un tiers ni calcul de l'auteur : le solde strict, publié à côté, ne compte pas cette ligne."
     ],
     "phare": true,
     "hors_annonce": false,
@@ -5658,16 +5658,16 @@
     "id": "R-hors",
     "rang": 42,
     "theme": null,
-    "libelle": "Coûts chiffrés hors totaux : IA 9,8 sur 5 ans (1,96/an), Fonds France Production 0,2, éloignements 2,4",
-    "annonce_md": -4.56,
-    "annonce": "-4,6",
-    "compte_md": -4.56,
-    "compte": "-4,6",
+    "libelle": "Coûts chiffrés hors totaux : IA 9,8 sur 5 ans (1,96/an), Fonds France Production 0,4, éloignements 2,4",
+    "annonce_md": -4.76,
+    "annonce": "-4,8",
+    "compte_md": -4.76,
+    "compte": "-4,8",
     "fragile": false,
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "Montants du candidat. IA : les coûts nouveaux sont chiffrés par les mesures du thème IA du site (mises à jour des 12/09 et 15/10/2026 : formation 1,5 Md€, transformation de l'État 5 Md€, achats 0,5 Md€, défense 0,5 Md€, cyber 2,3 Md€ sur cinq ans), soit 9,8 / 5 = 1,96 Md€ par an (calcul de l'auteur). Le livret IA de juillet 2026 donnait 23 Md€ d'effort brut, dont 11,6 Md€ d'investissement nouveau (p. 45 à 47) ; l'écart tient aux espaces de données et surcoûts de souveraineté (0,8 Md€), que le site ne chiffre plus, et aux fonds propres de la BPI (0,8 Md€), dits récupérables : la version la plus récente est analysée (méthode, § 2). Éloignements : coût confirmé par le livret « Reprendre le contrôle de l'immigration » (11/11/2026), qui porte les moyens de 1,6 à environ 4 Md€ par an, « financés par les mesures du livret qui vont au-delà des hypothèses prudentes du chiffrage », sans montant : ce financement n'est pas compté (méthode, § 2)."
+     "Montants du candidat. IA : les coûts nouveaux sont chiffrés par les mesures du thème IA du site (mises à jour des 12/09 et 15/10/2026 : formation 1,5 Md€, transformation de l'État 5 Md€, achats 0,5 Md€, défense 0,5 Md€, cyber 2,3 Md€ sur cinq ans), soit 9,8 / 5 = 1,96 Md€ par an (calcul de l'auteur). Le livret IA de juillet 2026 donnait 23 Md€ d'effort brut, dont 11,6 Md€ d'investissement nouveau (p. 45 à 47) ; l'écart tient aux espaces de données et surcoûts de souveraineté (0,8 Md€), que le site ne chiffre plus, et aux fonds propres de la BPI (0,8 Md€), dits récupérables : la version la plus récente est analysée (méthode, § 2). Fonds France Production (page de mesure mise à jour le 11/09/2026) : « doté de 600 millions d'euros par an », dont 200 de l'État, 200 des régions et 200 de fonds européens. Nous comptons les deux parts publiques françaises, 0,4 Md€ : la dépense des régions est une dépense publique, comme celle de l'État. Autre hypothèse : la part de l'État seule, 0,2 Md€. Éloignements : coût confirmé par le livret « Reprendre le contrôle de l'immigration » (11/11/2026), qui porte les moyens de 1,6 à environ 4 Md€ par an, « financés par les mesures du livret qui vont au-delà des hypothèses prudentes du chiffrage », sans montant : ce financement n'est pas compté (méthode, § 2). Historique : jusqu'au 26/12/2026, seule la part de l'État du Fonds France Production était comptée (0,2 Md€)."
     ],
     "phare": false,
     "hors_annonce": false,

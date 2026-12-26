@@ -2317,9 +2317,9 @@
    ]
   },
   "retailleau": {
-   "solde_2032": 31.2,
+   "solde_2032": 31.0,
    "solde_2032_points": 1.03,
-   "solde_avec_fragiles": 34.8,
+   "solde_avec_fragiles": 34.6,
    "solde_avec_fragiles_points": 1.15,
    "ca_tient": "C",
    "ca_tient_avec_fragiles": "C",
@@ -2619,9 +2619,9 @@
      "ecart_max": 15.212
     },
     "R-hors": {
-     "retenu": -4.56,
+     "retenu": -4.76,
      "favorable": -4.56,
-     "defavorable": -4.56,
+     "defavorable": -4.76,
      "ecart_min": null,
      "ecart_max": null
     },
@@ -2668,7 +2668,7 @@
     "lettre_max": "C"
    },
    "solde_annonce": {
-    "solde_md": 141.54,
+    "solde_md": 141.34,
     "annonces_chiffrees": 41,
     "ecart_md": 110.34,
     "postes": {
@@ -2680,97 +2680,97 @@
      "hausse déjà votée, commune à tous": 8.46
     }
    },
-   "solde_strict": -36.1,
+   "solde_strict": -36.3,
    "variantes": [
     {
      "variante": "floues créditées au montant du candidat",
-     "solde": 88.0,
+     "solde": 87.8,
      "lettre": "A",
-     "solde_avec_fragiles": 91.6,
+     "solde_avec_fragiles": 91.4,
      "lettre_avec_fragiles": "A"
     },
     {
      "variante": "totaux non détaillés crédités",
-     "solde": 31.2,
+     "solde": 31.0,
      "lettre": "C",
-     "solde_avec_fragiles": 34.8,
+     "solde_avec_fragiles": 34.6,
      "lettre_avec_fragiles": "C"
     },
     {
      "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
-     "solde": -36.1,
+     "solde": -36.3,
      "lettre": "D",
-     "solde_avec_fragiles": -32.5,
+     "solde_avec_fragiles": -32.7,
      "lettre_avec_fragiles": "D"
     },
     {
      "variante": "floues et totaux non détaillés crédités",
-     "solde": 88.0,
+     "solde": 87.8,
      "lettre": "A",
-     "solde_avec_fragiles": 91.6,
+     "solde_avec_fragiles": 91.4,
      "lettre_avec_fragiles": "A"
     },
     {
      "variante": "écarts confrontés au milieu",
-     "solde": 24.83,
+     "solde": 24.63,
      "lettre": "C",
-     "solde_avec_fragiles": 27.88,
+     "solde_avec_fragiles": 27.68,
      "lettre_avec_fragiles": "C"
     },
     {
      "variante": "écarts confrontés au maximum",
-     "solde": 18.46,
+     "solde": 18.26,
      "lettre": "C",
-     "solde_avec_fragiles": 20.96,
+     "solde_avec_fragiles": 20.76,
      "lettre_avec_fragiles": "C"
     },
     {
      "variante": "chiffrages de l'auteur à l'autre bout",
-     "solde": 27.71,
+     "solde": 27.51,
      "lettre": "C",
-     "solde_avec_fragiles": 31.31,
+     "solde_avec_fragiles": 31.11,
      "lettre_avec_fragiles": "C"
     },
     {
      "variante": "Âge de départ à 12 (livret)",
-     "solde": 34.2,
+     "solde": 34.0,
      "lettre": "C",
-     "solde_avec_fragiles": 37.8,
+     "solde_avec_fragiles": 37.6,
      "lettre_avec_fragiles": "B"
     },
     {
      "variante": "CVAE au coût annoncé (4,3)",
-     "solde": 26.9,
+     "solde": 26.7,
      "lettre": "C",
-     "solde_avec_fragiles": 30.5,
+     "solde_avec_fragiles": 30.3,
      "lettre_avec_fragiles": "C"
     },
     {
      "variante": "Seuil zéro cotisation autofinancé (0)",
-     "solde": 35.5,
+     "solde": 35.3,
      "lettre": "C",
-     "solde_avec_fragiles": 39.1,
+     "solde_avec_fragiles": 38.9,
      "lettre_avec_fragiles": "B"
     },
     {
      "variante": "9 000 € par logement non comptés",
-     "solde": 33.58,
+     "solde": 33.38,
      "lettre": "C",
-     "solde_avec_fragiles": 37.18,
+     "solde_avec_fragiles": 36.98,
      "lettre_avec_fragiles": "B"
     },
     {
      "variante": "Retour mécanique d'impôt sur les sociétés crédité (3,75)",
-     "solde": 34.95,
+     "solde": 34.75,
      "lettre": "C",
-     "solde_avec_fragiles": 38.55,
+     "solde_avec_fragiles": 38.35,
      "lettre_avec_fragiles": "B"
     },
     {
      "variante": "Sans la hausse de la défense déjà votée",
-     "solde": 39.65,
+     "solde": 39.45,
      "lettre": "B",
-     "solde_avec_fragiles": 43.25,
+     "solde_avec_fragiles": 43.05,
      "lettre_avec_fragiles": "B"
     }
    ]

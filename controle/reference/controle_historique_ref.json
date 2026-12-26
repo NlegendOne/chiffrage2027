@@ -6,6 +6,15 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 26/12/2026, nuit, fin | **Bruno Retailleau, Fonds France Production.** La part",
+"nombres": [
+"0,2",
+"+31,2",
+"+31,0"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 26/12/2026, nuit, suite | **Bruno Retailleau et Raphaël Glucksmann, textes.** ",
 "nombres": [
 "30"
@@ -2882,6 +2891,28 @@
 "30",
 "40",
 "10"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Retailleau : part des régions du Fonds France Production comptée (0,2",
+"nombres": [
+"0,2",
+"+31,2",
+"+31,0"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Bruno Retailleau : la part des régions dans son Fonds France Production n'étai",
+"nombres": [
+"0,2",
+"+31,2",
+"+31,0",
+"4",
+"2,6",
+"3",
+"6"
 ]
 },
 {
