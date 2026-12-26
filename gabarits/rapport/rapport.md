@@ -2343,7 +2343,7 @@ Chaque site de campagne ou de parti a été consulté directement les 14 et 15/1
 | Olivier Becht | Apparenté au groupe Ensemble pour la République | « Projet France » présenté comme son programme ([Sud Radio, 11/10/2026](https://www.sudradio.fr/politique/olivier-becht-je-suis-candidat-a-lelection-presidentielle-et-jirai-jusquau-bout)), aucun montant dans l'entretien ; document toujours introuvable en ligne au 06/12/2026 | non trouvé |
 | Karim Bouamrane, Delphine Batho, Florian Philippot, François Asselineau, Clara Egger, Mira Markovic, Antoine Mikolajczak, Anasse Kazib, Selma Labib, Juan Branco, Benoît Mathieu, Francis Lalanne | Divers | non analysé | non trouvé |
 
-Ces candidatures ont été relevées au 14/11/2026 ; Xavier Bertrand, Nathalie Arthaud et Olivier Becht ont été revérifiés le 06/12/2026 ; Nicolas Dupont-Aignan, analysé depuis le 10/12/2026, a sa fiche, les autres noms ne l'ont pas été. Elles sont toutes subordonnées à la collecte de 500 parrainages, transmis au Conseil constitutionnel au plus tard le 12 mars 2027 à 18 heures (premier tour le 18 avril 2027). Fabien Roussel et Teddy Riner ont leur propre fiche : « Fabien Roussel (PCF) » et « Teddy Riner (sans étiquette) ».
+Ces candidatures ont été relevées au 14/11/2026 ; Xavier Bertrand, Nathalie Arthaud et Olivier Becht ont été revérifiés le 06/12/2026 ; Nicolas Dupont-Aignan, analysé depuis le 10/12/2026, a sa fiche, les autres noms ne l'ont pas été. Elles sont toutes subordonnées à la collecte de 500 parrainages, transmis au Conseil constitutionnel au plus tard le 5 mars 2027 à 18 heures (premier tour le 11 avril 2027). Fabien Roussel et Teddy Riner ont leur propre fiche : « Fabien Roussel (PCF) » et « Teddy Riner (sans étiquette) ».
 
 ### Échéances à surveiller
 
