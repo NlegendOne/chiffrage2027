@@ -3702,6 +3702,25 @@
     "phare": false,
     "hors_annonce": false,
     "hors_mesure": false
+   },
+   {
+    "id": "M-service-citoyen",
+    "rang": 60,
+    "theme": null,
+    "libelle": "Service citoyen obligatoire de neuf mois, rémunéré au SMIC du candidat",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -12.524,
+    "compte": "-12,5",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "Le candidat écrit : « un service citoyen obligatoire avant l'âge de 25 ans, rémunéré au SMIC revalorisé pendant neuf mois », avec formation, bilan de santé et permis de conduire (livre-programme, « Le goût du futur », chapitre 2). Il ne donne ni nombre de jeunes ni coût. Le repère commun aux autres candidats (3,5 à 5 Md€, fonctionnement d'un service d'un mois environ, Cour des comptes, 2024) ne porte pas sur un service rémunéré de neuf mois : la mesure est chiffrée par l'auteur sur les paramètres publiés. Une classe d'âge (818 565 naissances en 2014, Insee : les jeunes de 18 ans en 2032) x 9 mois x 1 700 € net, le SMIC du même programme. Nous comptons 12,5 Md€ pour la seule rémunération, lue comme un net versé : notre incertitude profite au candidat. Autre hypothèse, la même rémunération au salaire brut (2 147,55 € par mois) : 15,8 Md€ ; avec la population de cette génération recensée en 2020 (795 049), la rémunération nette ferait 12,2 Md€. Ne sont pas chiffrés : l'encadrement, l'hébergement, la formation, le bilan de santé, le permis, les exemptions (non trouvé). Deux calculs indépendants donnent le même résultat. Les autres candidats qui proposent un service obligatoire ne publient ni durée et rémunération à la fois : ils restent au repère commun. Historique : mesure du livre-programme relevée le 25/12/2026 sur le signalement d'un lecteur ; choix de l'auteur du 26/12/2026 entre le repère commun et ce calcul."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
    }
   ],
   "glucksmann": [
@@ -3816,7 +3835,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat ne chiffre pas la mesure. Le chèque est dit « exceptionnel » (Public Sénat, 09/11/2026) : c'est un versement unique, rien n'est compté en 2032. Autre hypothèse, s'il devenait annuel : un coût de 5,0 Md€ (paramètres du candidat, calcul de l'auteur)."
+     "Le candidat ne chiffre pas la mesure. Son livret du 09/11/2026 la cite en tête des emplois de ses 200 Md€ d'investissements (« À quoi serviront ces 200 milliards ? »), que nous comptons déjà à raison d'un cinquième par an : rien n'est ajouté (méthode, § 2). Son « Cahier de Noël » de décembre 2026 dit le chèque « relevé » et « élargi », sans dire s'il revient chaque année. Autre hypothèse, s'il s'ajoutait chaque année à cette enveloppe : un coût de 5,0 Md€ (paramètres du candidat, calcul de l'auteur). Historique : jusqu'au 26/12/2026, la ligne s'appuyait sur le mot « exceptionnel » d'un article du 09/11/2026 (Public Sénat), qui n'est pas du candidat ; choix de l'auteur du 26/12/2026."
     ],
     "phare": false,
     "hors_annonce": false,

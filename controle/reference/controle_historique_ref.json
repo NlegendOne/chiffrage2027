@@ -6,6 +6,16 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 26/12/2026, matin | **Jean-Luc Mélenchon, service citoyen.** Le service citoye",
+"nombres": [
+"12,5",
+"-235,35",
+"-247,88",
+"200"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 26/12/2026, nuit, dernier lot | **David Lisnard, âge légal de 65 ans.** Défend",
 "nombres": [
 "13,7",
@@ -738,6 +748,14 @@
 "section": "### Résultats qui ont changé",
 "debut": "| Date | Candidat | Axe | Avant | Après | Correction |",
 "nombres": []
+},
+{
+"section": "### Résultats qui ont changé",
+"debut": "| 26 décembre 2026 | Jean-Luc Mélenchon | « Et le déficit ? » | Creuse le défici",
+"nombres": [
+"235,4",
+"247,9"
+]
 },
 {
 "section": "### Résultats qui ont changé",
@@ -2962,6 +2980,29 @@
 "2,6",
 "3",
 "6"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Mélenchon : service citoyen de neuf mois rémunéré au SMIC compté 12,5",
+"nombres": [
+"12,5",
+"-235,35",
+"-247,88",
+"200"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Jean-Luc Mélenchon : le service citoyen de neuf mois n'était pas compté (26 dé",
+"nombres": [
+"3,5",
+"1700",
+"12,5",
+"15,8",
+"-235,4",
+"-247,9",
+"200"
 ]
 },
 {

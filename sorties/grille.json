@@ -2561,10 +2561,10 @@
   },
   "melenchon": {
    "liste_a_part": false,
-   "solde_2032": -235.35,
-   "solde_2032_points": -7.79,
-   "solde_avec_fragiles": -220.35,
-   "solde_avec_fragiles_points": -7.3,
+   "solde_2032": -247.88,
+   "solde_2032_points": -8.21,
+   "solde_avec_fragiles": -232.88,
+   "solde_avec_fragiles_points": -7.71,
    "ca_tient": "D",
    "ca_tient_avec_fragiles": "D",
    "composantes": [
@@ -3604,6 +3604,23 @@
      "annonce_2032": 0.0,
      "mesure_type": "apd_hausse",
      "repere": "r.apd_hausse"
+    },
+    {
+     "id": "M-service-citoyen",
+     "mesure_id": "melenchon.m-service-citoyen",
+     "libelle": "Service citoyen obligatoire de neuf mois, rémunéré au SMIC du candidat",
+     "nature": "coût",
+     "montant_candidat": null,
+     "categorie": "chiffrage de l'auteur",
+     "traitement": "A-2026-12-25-13, niveau 2, désaccord entre la production (repère commun) et le contre-avis (calcul de l'auteur), tranché par Nicolas le 26/12/2026 (9 h 50) : calcul de l'auteur ; deux calculs indépendants du 26/12/2026, identiques sur les naissances de 2014 (12,524 net, 15,821 brut) ; le second donne 12,164 avec la population de la génération au 01/01/2020 ; coût complet sans réduction de cotisations jusqu'à 22,2 ; accessoires non chiffrés",
+     "retenu": -12.524,
+     "favorable": -12.524,
+     "defavorable": -15.821,
+     "milieu": -12.524,
+     "fragile": false,
+     "annonce_2032": 0.0,
+     "mesure_type": "service_national_civique",
+     "repere": "r.service_national_civique.2"
     }
    ],
    "il_dit_vrai": {
@@ -3721,90 +3738,90 @@
    "variantes": [
     {
      "variante": "floues créditées au montant du candidat",
-     "solde": -194.85,
+     "solde": -207.38,
      "lettre": "D",
-     "solde_avec_fragiles": -179.85,
+     "solde_avec_fragiles": -192.38,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "totaux non détaillés crédités",
-     "solde": -235.35,
+     "solde": -247.88,
      "lettre": "D",
-     "solde_avec_fragiles": -220.35,
+     "solde_avec_fragiles": -232.88,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
-     "solde": -235.35,
+     "solde": -247.88,
      "lettre": "D",
-     "solde_avec_fragiles": -220.35,
+     "solde_avec_fragiles": -232.88,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "floues et totaux non détaillés crédités",
-     "solde": -194.85,
+     "solde": -207.38,
      "lettre": "D",
-     "solde_avec_fragiles": -179.85,
+     "solde_avec_fragiles": -192.38,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "écarts confrontés au milieu",
-     "solde": -253.53,
+     "solde": -266.06,
      "lettre": "D",
-     "solde_avec_fragiles": -238.53,
+     "solde_avec_fragiles": -251.06,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "écarts confrontés au maximum",
-     "solde": -271.72,
+     "solde": -284.24,
      "lettre": "D",
-     "solde_avec_fragiles": -256.72,
+     "solde_avec_fragiles": -269.24,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "chiffrages de l'auteur à l'autre bout",
-     "solde": -311.73,
+     "solde": -327.56,
      "lettre": "D",
-     "solde_avec_fragiles": -296.73,
+     "solde_avec_fragiles": -312.56,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "Taxe Zucman comptée sans être classée fragile",
-     "solde": -220.35,
+     "solde": -232.88,
      "lettre": "D",
-     "solde_avec_fragiles": -220.35,
+     "solde_avec_fragiles": -232.88,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "Point d'indice gelé jusqu'en 2032 en l'absence de mesure (27,2)",
-     "solde": -262.54,
+     "solde": -275.07,
      "lettre": "D",
-     "solde_avec_fragiles": -247.54,
+     "solde_avec_fragiles": -260.07,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "Sans la hausse de la défense déjà votée",
-     "solde": -226.9,
+     "solde": -239.42,
      "lettre": "D",
-     "solde_avec_fragiles": -211.9,
+     "solde_avec_fragiles": -224.42,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
@@ -3825,12 +3842,12 @@
     "solde_md": 16.35,
     "annonces_chiffrees": 34,
     "mention": null,
-    "ecart_md": 251.7,
+    "ecart_md": 264.23,
     "postes": {
      "économies et recettes non détaillées ou non créditées": 48.5,
      "mesures juridiquement fragiles": 15.0,
      "chiffres corrigés par un repère": 61.59,
-     "mesures que le candidat ne chiffre pas": 118.16,
+     "mesures que le candidat ne chiffre pas": 130.68,
      "autres lectures de l'auteur": 0.0,
      "hausse déjà votée, commune à tous": 8.46
     },
@@ -3938,7 +3955,7 @@
      "nature": "coût",
      "montant_candidat": null,
      "categorie": "chiffrage de l'auteur",
-     "traitement": "chèque « exceptionnel » (Public Sénat, 09/11/2026) : versement unique, 0 en 2032 ; -5,0 en autre bout s'il devenait annuel (paramètres du candidat, calcul de l'auteur)",
+     "traitement": "chèque « exceptionnel » (Public Sénat, 09/11/2026) : versement unique, 0 en 2032 ; -5,0 en autre bout s'il devenait annuel (paramètres du candidat, calcul de l'auteur) ; 26/12/2026 (registre A-2026-12-26-09, désaccord tranché par Nicolas à 9 h 50) : dépense comprise dans les 200 Md€ déjà comptés (règle 17 b), le coût annuel reste l'autre hypothèse ; aucun montant ne change",
      "retenu": 0,
      "favorable": 0,
      "defavorable": -5.0,
@@ -4183,7 +4200,7 @@
     "Programme partiel (« première partie » écologique) ; fiscalité, salaires, retraites connus par la presse.",
     "Non chiffrées (0) : pompes à chaleur et pass mobilité à 1 € par jour (coûts), superprofits, kérosène, billets d'avion (recettes sans montant).",
     "Leasing social : 0 retenu (financement par les certificats d'économies d'énergie, hors budget en 2025) ; 1,9 Md€ par an dans l'autre hypothèse (aide maximale de 2026). Sécurité civile : 1 Md€ lu comme ponctuel, -1 Md€ s'il est annuel.",
-    "« Cahier de Noël » de sa campagne (24 pages, décembre 2026), lu le 25/12/2026 : il promet « de 85 à 150 € net de plus par mois pour tous ceux qui gagnent moins de 4000 € net », par la baisse de la CSG ; son simulateur de salaire, dont le barème n'a pas changé, calcule 54,71 € par mois à 4 000 € net (section « Quand un programme se contredit »). Le coût compté pour la baisse de la CSG ne change pas : il repose sur le barème du simulateur. Ses autres mesures, relues le 26/12/2026 : quatorze sont au dossier à l'identique ; le cahier précise le seuil de la contribution sur les héritages (2 M€ par héritier) et écrit celui de la contribution exceptionnelle (patrimoines de plus de 100 millions d'euros) ; il ne donne aucun âge de départ à la retraite, l'annonce orale du 04/10/2026 reste la source de cette ligne ; les 4 000 écoles primaires rénovées chaque année figurent déjà, dans son livret, parmi les emplois des 200 Md€ comptés ; « zéro poste supprimé » dans l'éducation ne crée ni coût ni économie dans nos calculs, et les 100 000 agents « redéployés auprès des usagers » sont un redéploiement, sans effet sur le compte ; treize mesures nouvelles sont sans montant et ne sont pas chiffrées (une colonie de vacances pour chaque enfant, des produits du quotidien à prix coûtant, entre autres). La hausse des enseignants y est redite sans son coût : l'annonce d'août reste comptée. Stages de plus de deux mois payés au moins 1 000 € par mois : la charge pèse sur les employeurs ; la part des employeurs publics n'est pas encore chiffrée. Un point n'est pas encore traité : le chèque énergie, que le cahier dit « relevé » et « élargi », sans dire s'il revient chaque année."
+    "« Cahier de Noël » de sa campagne (24 pages, décembre 2026), lu le 25/12/2026 : il promet « de 85 à 150 € net de plus par mois pour tous ceux qui gagnent moins de 4000 € net », par la baisse de la CSG ; son simulateur de salaire, dont le barème n'a pas changé, calcule 54,71 € par mois à 4 000 € net (section « Quand un programme se contredit »). Le coût compté pour la baisse de la CSG ne change pas : il repose sur le barème du simulateur. Ses autres mesures, relues le 26/12/2026 : quatorze sont au dossier à l'identique ; le cahier précise le seuil de la contribution sur les héritages (2 M€ par héritier) et écrit celui de la contribution exceptionnelle (patrimoines de plus de 100 millions d'euros) ; il ne donne aucun âge de départ à la retraite, l'annonce orale du 04/10/2026 reste la source de cette ligne ; les 4 000 écoles primaires rénovées chaque année figurent déjà, dans son livret, parmi les emplois des 200 Md€ comptés ; « zéro poste supprimé » dans l'éducation ne crée ni coût ni économie dans nos calculs, et les 100 000 agents « redéployés auprès des usagers » sont un redéploiement, sans effet sur le compte ; treize mesures nouvelles sont sans montant et ne sont pas chiffrées (une colonie de vacances pour chaque enfant, des produits du quotidien à prix coûtant, entre autres). La hausse des enseignants y est redite sans son coût : l'annonce d'août reste comptée. Stages de plus de deux mois payés au moins 1 000 € par mois : la charge pèse sur les employeurs ; la part des employeurs publics n'est pas encore chiffrée. Le chèque énergie, que le cahier dit « relevé » et « élargi », est lu comme compris dans les 200 Md€ d'investissements : son livret l'y range (voir sa ligne)."
    ],
    "solde_annonce": {
     "solde_md": -46.0,
