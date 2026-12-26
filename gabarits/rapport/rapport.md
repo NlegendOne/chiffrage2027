@@ -3014,6 +3014,7 @@ Les pages ont été consultées entre le 13 et le 15 novembre 2026, du 23 au 24 
 | S656 | [Dossier de presse « Pour un pôle public bancaire au service des besoins » (octobre 2026, 16 p.)](https://melenchon2027.fr/wp-content/uploads/2026/10/DP-POLE-PUBLIC-BANCAIRE_ST-1.pdf) | Jean-Luc Mélenchon, site de campagne ; lu le 26/12/2026 | 2026-10-27 |
 | S657 | [Simulateur de pouvoir d'achat (page non datée) : CSG, taxes sur le carburant et sur l'électricité](https://www.ericzemmour.fr/simulateur) | Éric Zemmour, site de campagne ; lu le 26/12/2026 | consulté le 26/12/2026 |
 | S658 | [« Dissuasion nucléaire : ce que le discours du président de la République dit et ce qu'il ne dit pas » : chronique pour L'Opinion, reprise par son mouvement (6 mars 2026)](https://www.unenouvelleenergie.fr/dissuasion-nucleaire-ce-que-le-discours-du-president-de-la-republique-dit-et-ce-quil-ne-dit-pas/) | Nouvelle Énergie, site de David Lisnard ; lu le 26/12/2026 | 2026-03-06 |
+| S659 | [Grand entretien du Diplomate avec David Lisnard : « La souveraineté européenne n'existe pas ! » (22 mars 2025)](https://lediplomate.media/david-lisnard-souverainete-europeenne/) | Le Diplomate ; lu le 26/12/2026 | 2025-03-22 |
 
 ### Documents cités sans identifiant
 

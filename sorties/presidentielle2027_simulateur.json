@@ -6782,7 +6782,8 @@
           "S543",
           "S547",
           "S627",
-          "S658"
+          "S658",
+          "S659"
         ]
       },
       "lignes_verifiees": [
@@ -15515,6 +15516,13 @@
       "auteur": "Nouvelle Énergie, site de David Lisnard",
       "date": "2026-03-06",
       "url": "https://www.unenouvelleenergie.fr/dissuasion-nucleaire-ce-que-le-discours-du-president-de-la-republique-dit-et-ce-quil-ne-dit-pas/"
+    },
+    {
+      "id": "S659",
+      "titre": "Grand entretien du Diplomate avec David Lisnard : « La souveraineté européenne n'existe pas ! » (22 mars 2025)",
+      "auteur": "Le Diplomate",
+      "date": "2025-03-22",
+      "url": "https://lediplomate.media/david-lisnard-souverainete-europeenne/"
     }
   ]
 }
