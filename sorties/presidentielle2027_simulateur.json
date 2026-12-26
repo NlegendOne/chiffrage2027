@@ -4913,15 +4913,15 @@
             }
           ],
           "annonce": {
-            "solde_md": 25.65,
-            "solde_points": 0.85,
-            "annonces_chiffrees": 9,
+            "solde_md": 29.65,
+            "solde_points": 0.98,
+            "annonces_chiffrees": 10,
             "mention": null,
-            "ecart_md": 113.31,
+            "ecart_md": 117.31,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
-                "montant_md": 53.75
+                "montant_md": 57.75
               },
               {
                 "poste": "chiffres corrigés par un repère",
@@ -4942,7 +4942,7 @@
               "montant_md": 150.0,
               "texte": "« 150 Md€ d'économies sur le quinquennat » (un total d'économies, pas un solde ; détaillé dans sa brochure du 02/12/2026)",
               "source": "S333",
-              "ecart_md": -124.35,
+              "ecart_md": -120.35,
               "pourquoi": "98 de ces 150 Md€ sont des « économies cumulées sur la période 2029-2032 », ramenées ici à une année (24,5, soit 73,5 de moins) ; ses coûts chiffrés viennent en moins : suppression de la CSG sur les salaires (40), part publique du plan d'intelligence artificielle (7,7), revalorisation des professeurs (2,5), 1 000 € à la naissance (0,66)"
             }
           },
@@ -5529,11 +5529,11 @@
         "ca_tient": {
           "lettre": "C",
           "lettre_avec_fragiles": "C",
-          "solde_2032_md": 31.0,
-          "solde_2032_points": 1.03,
-          "solde_avec_fragiles_md": 34.6,
-          "solde_avec_fragiles_points": 1.15,
-          "part_du_chemin": 0.428,
+          "solde_2032_md": 28.8,
+          "solde_2032_points": 0.95,
+          "solde_avec_fragiles_md": 32.4,
+          "solde_avec_fragiles_points": 1.07,
+          "part_du_chemin": 0.397,
           "mesures_fragiles": [
             {
               "mesure": "Cinq ans de séjour pour les prestations (conditionnés au référendum)",
@@ -5547,71 +5547,50 @@
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "floues créditées au montant du candidat",
-              "solde_md": 87.8,
+              "solde_md": 85.6,
               "lettre": "A",
-              "solde_avec_fragiles_md": 91.4,
+              "solde_avec_fragiles_md": 89.2,
               "lettre_avec_fragiles": "A"
             },
             {
               "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
-              "solde_md": -36.3,
+              "solde_md": -38.5,
               "lettre": "D",
-              "solde_avec_fragiles_md": -32.7,
+              "solde_avec_fragiles_md": -34.9,
               "lettre_avec_fragiles": "D"
             },
             {
               "variante": "floues et totaux non détaillés crédités",
-              "solde_md": 87.8,
+              "solde_md": 85.6,
               "lettre": "A",
-              "solde_avec_fragiles_md": 91.4,
+              "solde_avec_fragiles_md": 89.2,
               "lettre_avec_fragiles": "A"
             },
             {
-              "variante": "Âge de départ à 12 (livret)",
-              "solde_md": 34.0,
-              "lettre": "C",
-              "solde_avec_fragiles_md": 37.6,
-              "lettre_avec_fragiles": "B"
-            },
-            {
               "variante": "Seuil zéro cotisation autofinancé (0)",
-              "solde_md": 35.3,
+              "solde_md": 33.1,
               "lettre": "C",
-              "solde_avec_fragiles_md": 38.9,
-              "lettre_avec_fragiles": "B"
-            },
-            {
-              "variante": "9 000 € par logement non comptés",
-              "solde_md": 33.38,
-              "lettre": "C",
-              "solde_avec_fragiles_md": 36.98,
-              "lettre_avec_fragiles": "B"
-            },
-            {
-              "variante": "Retour mécanique d'impôt sur les sociétés crédité (3,75)",
-              "solde_md": 34.75,
-              "lettre": "C",
-              "solde_avec_fragiles_md": 38.35,
+              "solde_avec_fragiles_md": 36.7,
               "lettre_avec_fragiles": "B"
             },
             {
               "variante": "Sans la hausse de la défense déjà votée",
-              "solde_md": 39.45,
+              "solde_md": 37.25,
               "lettre": "B",
-              "solde_avec_fragiles_md": 43.05,
+              "solde_avec_fragiles_md": 40.85,
               "lettre_avec_fragiles": "B"
             }
           ],
           "annonce": {
             "solde_md": 141.34,
             "solde_points": 4.68,
-            "annonces_chiffrees": 41,
+            "annonces_chiffrees": 42,
             "mention": null,
-            "ecart_md": 110.34,
+            "ecart_md": 112.54,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
-                "montant_md": 65.1
+                "montant_md": 67.3
               },
               {
                 "poste": "mesures juridiquement fragiles",
@@ -5644,7 +5623,7 @@
               "pourquoi": "il chiffre des coûts hors de ses totaux, que nous ajoutons : intelligence artificielle (9,8 sur cinq ans, soit 1,96 par an), éloignements (2,4), fonds France Production (0,2)"
             }
           },
-          "solde_strict_md": -36.3,
+          "solde_strict_md": -38.5,
           "credite_au_seul_chiffre_md": 67.3
         },
         "il_dit_vrai": {
@@ -5735,7 +5714,8 @@
           "S640",
           "S641",
           "S642",
-          "S643"
+          "S643",
+          "S648"
         ]
       },
       "lignes_verifiees": [
@@ -15446,6 +15426,13 @@
       "auteur": "Toute l'Europe",
       "date": "2026-12-24",
       "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-fin-des-incertitudes-sur-le-calendrier-le-scrutin-se-tiendra-les-11-et-25-avril/"
+    },
+    {
+      "id": "S648",
+      "titre": "Mesure « Restaurer le pré-apprentissage, ne laisser aucun jeune hors radar » (page mise à jour le 24 septembre 2026) : revenu d'engagement 0,8 milliard d'euros au plus, sas de pré-apprentissage 0,6, prime à l'embauche 0,8 au maximum",
+      "auteur": "Bruno Retailleau, site de campagne",
+      "date": "2026-09-24",
+      "url": "https://www.avecretailleau.fr/projet/mesure/ne-laisser-aucun-jeune-hors-radar"
     }
   ]
 }

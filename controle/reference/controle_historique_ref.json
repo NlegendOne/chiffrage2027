@@ -6,6 +6,18 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 26/12/2026, après-midi | **Gabriel Attal et Bruno Retailleau.** Les 4 Md€ d'éc",
+"nombres": [
+"4",
+"+25,65",
+"+29,65",
+"2,2",
+"+31,00",
+"+28,80"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 26/12/2026, matin | **Jean-Luc Mélenchon, service citoyen.** Le service citoye",
 "nombres": [
 "12,5",
@@ -3014,6 +3026,34 @@
 "section": "### Erreurs corrigées et données mises à jour",
 "debut": "**Calendrier : l'élection a lieu les 11 et 25 avril 2027 (26 décembre 2026).** L",
 "nombres": []
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Attal : les 4 Md€ d'économies attendus de la baisse du nombre d'élève",
+"nombres": [
+"4",
+"+25,65",
+"+29,65",
+"2,2",
+"+31,00",
+"+28,80"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Baisse du nombre d'élèves et jeunes sans activité : ce que Gabriel Attal et Br",
+"nombres": [
+"2,5",
+"+25,7",
+"+29,7",
+"0,8",
+"0,6",
+"0,8",
+"5",
+"2,2",
+"+31,0",
+"+28,8"
+]
 },
 {
 "section": "### Erreurs corrigées et données mises à jour",

@@ -23,7 +23,7 @@ Sur cette page : [Les 10 choses à retenir](#les-10-choses-à-retenir) · [La gr
 
 | Candidat | Ce que le programme annonce | Et le déficit ? | Chiffres fiables ? | En une phrase |
 | --- | --- | --- | --- | --- |
-| Gabriel Attal | +25,7 Md€ | Creuse le déficit de 87,7 Md€ | très enjolivés | Après vérification, le programme creuse le déficit de 87,7 Md€ ; les montants vérifiés sont enjolivés de 53,3 %. |
+| Gabriel Attal | +29,7 Md€ | Creuse le déficit de 87,7 Md€ | très enjolivés | Après vérification, le programme creuse le déficit de 87,7 Md€ ; les montants vérifiés sont enjolivés de 53,3 %. |
 | Nicolas Dupont-Aignan | +102,0 Md€ | Creuse le déficit de 94,5 Md€ | très enjolivés | Après vérification, le programme creuse le déficit de 94,5 Md€ ; les montants vérifiés sont enjolivés de 66,9 %. |
 | Raphaël Glucksmann | -46,0 Md€ | Creuse le déficit de 98,9 Md€ | trop peu de chiffres vérifiables | Après vérification, le programme creuse le déficit de 98,9 Md€ ; trop peu de montants confrontés à un repère pour juger de leur fiabilité. |
 | Marine Le Pen | +105,3 Md€ | Creuse le déficit de 97,4 Md€ | plutôt fiables | Après vérification, le programme creuse le déficit de 97,4 Md€ ; les montants vérifiés sont enjolivés de 20,1 %. |
@@ -31,7 +31,7 @@ Sur cette page : [Les 10 choses à retenir](#les-10-choses-à-retenir) · [La gr
 | Jean-Luc Mélenchon | +16,4 Md€ | Creuse le déficit de 247,9 Md€ | très enjolivés | Après vérification, le programme creuse le déficit de 247,9 Md€ ; les montants vérifiés sont enjolivés de 51,7 %. |
 | Édouard Philippe | +145,0 Md€ | Creuse le déficit de 41,7 Md€ | trop peu de chiffres vérifiables | Selon le calcul de l'auteur, le programme creuse le déficit de 41,7 Md€ ; trop peu de montants confrontés à un repère pour juger de leur fiabilité. |
 | Natacha Polony | +32,5 Md€ | Creuse le déficit de 28,5 Md€ | trop peu de chiffres vérifiables | Selon le calcul de l'auteur, le programme creuse le déficit de 28,5 Md€ ; trop peu de montants confrontés à un repère pour juger de leur fiabilité. |
-| Bruno Retailleau | +141,3 Md€ | Réduit le déficit de 31,0 Md€, soit 43 % du chemin vers 3 % | enjolivés | Après vérification, le programme réduit le déficit de 31,0 Md€, soit 43 % du chemin vers 3 % ; les montants vérifiés sont enjolivés de 33,3 %. |
+| Bruno Retailleau | +141,3 Md€ | Réduit le déficit de 28,8 Md€, soit 40 % du chemin vers 3 % | enjolivés | Après vérification, le programme réduit le déficit de 28,8 Md€, soit 40 % du chemin vers 3 % ; les montants vérifiés sont enjolivés de 33,3 %. |
 | Fabien Roussel | +12,6 Md€ | Creuse le déficit de 219,0 Md€ | fiables | Après vérification, le programme creuse le déficit de 219,0 Md€ ; les montants vérifiés sont enjolivés de 9,9 %. |
 | Dominique de Villepin | +9,3 Md€ | Creuse le déficit de 21,3 Md€ | trop peu de chiffres vérifiables | Selon le calcul de l'auteur, le programme creuse le déficit de 21,3 Md€ ; trop peu de montants confrontés à un repère pour juger de leur fiabilité. |
 | Éric Zemmour | +140,0 Md€ | Creuse le déficit de 66,0 Md€ | plutôt fiables | Après vérification, le programme creuse le déficit de 66,0 Md€ ; les montants vérifiés sont enjolivés de 23,9 %. |
@@ -43,7 +43,7 @@ Hors de la grille, sur la liste à part : Teddy Riner (aucun programme chiffré 
 - Elle juge la qualité des chiffres, pas les idées : un programme bien chiffré peut proposer des mesures que vous rejetez, et l'inverse.
 - Si l'on croyait les candidats sur parole pour les économies qu'ils ne détaillent pas, les programmes d'Édouard Philippe, de Bruno Retailleau et d'Éric Zemmour ramèneraient le déficit sous 3 %, celui de Marine Le Pen le réduirait au lieu de le creuser ; celui de Gabriel Attal ferait plus de la moitié du chemin si les 150 Md€ de son tableau étaient comptés en entier chaque année.
 - Certaines mesures risquent d'être bloquées par le droit (taxe Zucman, conditions de résidence pour les prestations, baisse des taxes sur les carburants sous le minimum européen). Nous les mettons de côté ; les remettre ne change aucun résultat de la grille.
-- À l'inverse, certaines économies sont précises mais reposent sur le seul chiffre du candidat. Sans elles, le solde de Bruno Retailleau passerait de +31,0 à -36,3 Md€.
+- À l'inverse, certaines économies sont précises mais reposent sur le seul chiffre du candidat. Sans elles, le solde de Bruno Retailleau passerait de +28,8 à -38,5 Md€.
 - Une hausse de la défense est déjà votée jusqu'en 2030. Nous la comptons à tous les programmes (8,46 Md€ en 2032), sauf à celui de Fabien Roussel, qui la gèle. Sans elle, Bruno Retailleau ferait plus de la moitié du chemin vers 3 %.
 
 ## Ce qu'on ne sait pas encore

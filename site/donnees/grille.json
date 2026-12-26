@@ -5143,6 +5143,23 @@
      "annonce_2032": 0.0,
      "mesure_type": null,
      "repere": null
+    },
+    {
+     "id": "A-eleves",
+     "mesure_id": "attal.a-eleves",
+     "libelle": "Baisse du nombre d'élèves, dite financer la hausse des professeurs : 4 Md€ d'économies",
+     "nature": "économie",
+     "montant_candidat": 4,
+     "categorie": "non créditée (mécanisme)",
+     "traitement": "A-2026-12-25-19, décision de Nicolas du 26/12/2026 (9 h 50) : le total annoncé reprend le net que le candidat annonce ; son coût de 2,5 y figure déjà, l'économie de 4 entre donc entière ; absente de son tableau de 150 Md€ (p. 21) ; période non dite, lue comme annuelle (décision du 23/11/2026) ; non créditée au solde vérifié",
+     "retenu": 0,
+     "favorable": 4.0,
+     "defavorable": 0,
+     "milieu": 0,
+     "fragile": false,
+     "annonce_2032": 4.0,
+     "mesure_type": null,
+     "repere": null
     }
    ],
    "il_dit_vrai": {
@@ -5294,12 +5311,12 @@
     "Nouveaux réacteurs nucléaires (EPR2) : confirmer la commande de 14 EPR2 (« Un temps d'avance », 2 décembre 2026). Hors du solde, pour tous les programmes : le financement prévu est un prêt de l'État à EDF, qui pèse sur la dette et non sur le déficit que mesure la grille ; le coût pour l'État de la bonification de ce prêt, qui toucherait le déficit, n'est chiffré par aucune source lue (non trouvé) ; le contrat de prix garanti ne joue qu'après la mise en service, visée en 2038 pour le premier réacteur (EDF, 18 décembre 2025). La Commission européenne examine ces aides depuis le 31 mars 2026. Non vérifié : le traitement, en comptabilité nationale, d'un prêt public dont le remboursement serait jugé incertain."
    ],
    "solde_annonce": {
-    "solde_md": 25.65,
-    "annonces_chiffrees": 9,
+    "solde_md": 29.65,
+    "annonces_chiffrees": 10,
     "mention": null,
-    "ecart_md": 113.31,
+    "ecart_md": 117.31,
     "postes": {
-     "économies et recettes non détaillées ou non créditées": 53.75,
+     "économies et recettes non détaillées ou non créditées": 57.75,
      "mesures juridiquement fragiles": 0.0,
      "chiffres corrigés par un repère": 28.65,
      "mesures que le candidat ne chiffre pas": 22.45,
@@ -5311,10 +5328,10 @@
   },
   "retailleau": {
    "liste_a_part": false,
-   "solde_2032": 31.0,
-   "solde_2032_points": 1.03,
-   "solde_avec_fragiles": 34.6,
-   "solde_avec_fragiles_points": 1.15,
+   "solde_2032": 28.8,
+   "solde_2032_points": 0.95,
+   "solde_avec_fragiles": 32.4,
+   "solde_avec_fragiles_points": 1.07,
    "ca_tient": "C",
    "ca_tient_avec_fragiles": "C",
    "composantes": [
@@ -6096,7 +6113,7 @@
      "nature": "coût",
      "montant_candidat": null,
      "categorie": "calcul de l'auteur",
-     "traitement": "point 21 : 898 400 enseignants (Montaigne 2022, effectifs 2020) x 135 € x 12 = 1,46 ; 300 € = 3,23 ; R5 (relecture)",
+     "traitement": "point 21 : 898 400 enseignants (Montaigne 2022, effectifs 2020) x 135 € x 12 = 1,46 ; 300 € = 3,23 ; R5 (relecture) ; 26/12/2026 (registre A-2026-12-25-19) : net annoncé nul, rien au total annoncé",
      "retenu": -1.46,
      "favorable": -1.46,
      "defavorable": -3.23,
@@ -6139,6 +6156,23 @@
      "annonce_2032": 0.0,
      "mesure_type": "defense_votee",
      "repere": "r.defense_votee"
+    },
+    {
+     "id": "R-jeunes",
+     "mesure_id": "retailleau.r-jeunes",
+     "libelle": "Jeunes sans activité : revenu d'engagement, sas de pré-apprentissage, prime à l'embauche (dits financés)",
+     "nature": "coût",
+     "montant_candidat": 2.2,
+     "categorie": "autofinancement non crédité",
+     "traitement": "A-2026-12-25-16, niveau 2, contre-avis concordant du 25/12/2026 (80 %) : trois coûts à leur plafond, 0,8 + 0,6 + 0,8 = 2,2, financement non crédité (§ 2, règle 15, aides non nommées) ; A-2026-12-26-23, niveau 2 : net annoncé nul, comme r-seuil0 ; livret du 12/10/2026 sans ces coûts",
+     "retenu": -2.2,
+     "favorable": 0.0,
+     "defavorable": -2.2,
+     "milieu": -2.2,
+     "fragile": false,
+     "annonce_2032": 0.0,
+     "mesure_type": null,
+     "repere": null
     }
    ],
    "il_dit_vrai": {
@@ -6244,117 +6278,117 @@
    "variantes": [
     {
      "variante": "floues créditées au montant du candidat",
-     "solde": 87.8,
+     "solde": 85.6,
      "lettre": "A",
-     "solde_avec_fragiles": 91.4,
+     "solde_avec_fragiles": 89.2,
      "lettre_avec_fragiles": "A",
      "change_la_lettre": true,
      "change_la_lettre_avec_fragiles": true
     },
     {
      "variante": "totaux non détaillés crédités",
-     "solde": 31.0,
+     "solde": 28.8,
      "lettre": "C",
-     "solde_avec_fragiles": 34.6,
+     "solde_avec_fragiles": 32.4,
      "lettre_avec_fragiles": "C",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "solde strict : économies et recettes créditées au seul chiffre du candidat retirées",
-     "solde": -36.3,
+     "solde": -38.5,
      "lettre": "D",
-     "solde_avec_fragiles": -32.7,
+     "solde_avec_fragiles": -34.9,
      "lettre_avec_fragiles": "D",
      "change_la_lettre": true,
      "change_la_lettre_avec_fragiles": true
     },
     {
      "variante": "floues et totaux non détaillés crédités",
-     "solde": 87.8,
+     "solde": 85.6,
      "lettre": "A",
-     "solde_avec_fragiles": 91.4,
+     "solde_avec_fragiles": 89.2,
      "lettre_avec_fragiles": "A",
      "change_la_lettre": true,
      "change_la_lettre_avec_fragiles": true
     },
     {
      "variante": "écarts confrontés au milieu",
-     "solde": 24.63,
+     "solde": 22.43,
      "lettre": "C",
-     "solde_avec_fragiles": 27.68,
+     "solde_avec_fragiles": 25.48,
      "lettre_avec_fragiles": "C",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "écarts confrontés au maximum",
-     "solde": 18.26,
+     "solde": 16.06,
      "lettre": "C",
-     "solde_avec_fragiles": 20.76,
+     "solde_avec_fragiles": 18.56,
      "lettre_avec_fragiles": "C",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "chiffrages de l'auteur à l'autre bout",
-     "solde": 27.51,
+     "solde": 25.31,
      "lettre": "C",
-     "solde_avec_fragiles": 31.11,
+     "solde_avec_fragiles": 28.91,
      "lettre_avec_fragiles": "C",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "Âge de départ à 12 (livret)",
-     "solde": 34.0,
+     "solde": 31.8,
      "lettre": "C",
-     "solde_avec_fragiles": 37.6,
-     "lettre_avec_fragiles": "B",
+     "solde_avec_fragiles": 35.4,
+     "lettre_avec_fragiles": "C",
      "change_la_lettre": false,
-     "change_la_lettre_avec_fragiles": true
+     "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "CVAE au coût annoncé (4,3)",
-     "solde": 26.7,
+     "solde": 24.5,
      "lettre": "C",
-     "solde_avec_fragiles": 30.3,
+     "solde_avec_fragiles": 28.1,
      "lettre_avec_fragiles": "C",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "Seuil zéro cotisation autofinancé (0)",
-     "solde": 35.3,
+     "solde": 33.1,
      "lettre": "C",
-     "solde_avec_fragiles": 38.9,
+     "solde_avec_fragiles": 36.7,
      "lettre_avec_fragiles": "B",
      "change_la_lettre": false,
      "change_la_lettre_avec_fragiles": true
     },
     {
      "variante": "9 000 € par logement non comptés",
-     "solde": 33.38,
+     "solde": 31.18,
      "lettre": "C",
-     "solde_avec_fragiles": 36.98,
-     "lettre_avec_fragiles": "B",
+     "solde_avec_fragiles": 34.78,
+     "lettre_avec_fragiles": "C",
      "change_la_lettre": false,
-     "change_la_lettre_avec_fragiles": true
+     "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "Retour mécanique d'impôt sur les sociétés crédité (3,75)",
-     "solde": 34.75,
+     "solde": 32.55,
      "lettre": "C",
-     "solde_avec_fragiles": 38.35,
-     "lettre_avec_fragiles": "B",
+     "solde_avec_fragiles": 36.15,
+     "lettre_avec_fragiles": "C",
      "change_la_lettre": false,
-     "change_la_lettre_avec_fragiles": true
+     "change_la_lettre_avec_fragiles": false
     },
     {
      "variante": "Sans la hausse de la défense déjà votée",
-     "solde": 39.45,
+     "solde": 37.25,
      "lettre": "B",
-     "solde_avec_fragiles": 43.05,
+     "solde_avec_fragiles": 40.85,
      "lettre_avec_fragiles": "B",
      "change_la_lettre": true,
      "change_la_lettre_avec_fragiles": true
@@ -6373,11 +6407,11 @@
    ],
    "solde_annonce": {
     "solde_md": 141.34,
-    "annonces_chiffrees": 41,
+    "annonces_chiffrees": 42,
     "mention": null,
-    "ecart_md": 110.34,
+    "ecart_md": 112.54,
     "postes": {
-     "économies et recettes non détaillées ou non créditées": 65.1,
+     "économies et recettes non détaillées ou non créditées": 67.3,
      "mesures juridiquement fragiles": 4.5,
      "chiffres corrigés par un repère": 17.66,
      "mesures que le candidat ne chiffre pas": 5.63,
@@ -6506,7 +6540,7 @@
      "nature": "coût",
      "montant_candidat": null,
      "categorie": "chiffrage de l'auteur",
-     "traitement": "A-2026-12-16-05, niveau 2, contre-avis concordant : mesure précise non chiffrée par le candidat, comptée au repère commun (6,67 ; 7,3 dans l'autre hypothèse), comme pour Édouard Philippe (méthode, § 2, règles 4 et 5) ; jusqu'au 16/12/2026 : 0, la hausse étant lue comme comprise dans les 40 de « modernisation », sur une affectation qu'aucune source ne dit ; 07/12/2026 (registre A-2026-12-07-14) : repère 6,67 à 7,3",
+     "traitement": "A-2026-12-16-05, niveau 2, contre-avis concordant : mesure précise non chiffrée par le candidat, comptée au repère commun (6,67 ; 7,3 dans l'autre hypothèse), comme pour Édouard Philippe (méthode, § 2, règles 4 et 5) ; jusqu'au 16/12/2026 : 0, la hausse étant lue comme comprise dans les 40 de « modernisation », sur une affectation qu'aucune source ne dit ; 07/12/2026 (registre A-2026-12-07-14) : repère 6,67 à 7,3 ; 26/12/2026 (registre A-2026-12-25-19) : 6 Md€ non ajoutés au total annoncé, lien avec les 200 Md€ non trouvé",
      "retenu": -6.67,
      "favorable": -6.67,
      "defavorable": -7.3,

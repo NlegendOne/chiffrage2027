@@ -4546,7 +4546,7 @@
     "facon": "cout",
     "verdict": null,
     "detail": [
-     "La brochure du 2 décembre 2026 (p. 13) donne le coût : 2,5 Md€ par an, « entièrement financés par la baisse du nombre d'élèves dans les classes ces prochaines années, qui dégagera 4 Mds€ d'économies », sans dire sur quelle période. Une baisse d'effectifs ne donne pas d'économie dans nos calculs, pour tous les candidats : ce financement n'est pas crédité. Nous comptons 2,5 Md€ : un coût annoncé est compté en entier (méthode, § 2). Comme la mesure de même forme de Raphaël Glucksmann, il n'est pas confronté à un repère : le repère commun (Institut Montaigne, 2022, même repère que pour Édouard Philippe et David Lisnard) chiffre une hausse en pourcentage pour tous et ne couvre que le plancher de 200 €. La répartition de la part qui monte jusqu'à 500 € n'est pas publiée. Historique : jusqu'au 26/12/2026, le texte attribuait ce coût à l'entourage du candidat, cité par la presse en août 2026 (même montant), et citait le financement annoncé le 1er septembre 2026, « notamment par des économies sur les dépenses sociales »."
+     "La brochure du 2 décembre 2026 (p. 13) donne le coût : 2,5 Md€ par an, « entièrement financés par la baisse du nombre d'élèves dans les classes ces prochaines années, qui dégagera 4 Mds€ d'économies », sans dire sur quelle période. Une baisse d'effectifs ne donne pas d'économie dans nos calculs, pour tous les candidats : ce financement n'est pas crédité. Nous comptons 2,5 Md€ : un coût annoncé est compté en entier (méthode, § 2). Comme la mesure de même forme de Raphaël Glucksmann, il n'est pas confronté à un repère : le repère commun (Institut Montaigne, 2022, même repère que pour Édouard Philippe et David Lisnard) chiffre une hausse en pourcentage pour tous et ne couvre que le plancher de 200 €. La répartition de la part qui monte jusqu'à 500 € n'est pas publiée. À titre de comparaison, au calcul fait pour Bruno Retailleau, le seul plancher de 200 € nets pour tous vaut 2,16 Md€, avant cotisations (898 400 enseignants x 200 € x 12). L'économie de 4 Md€ a sa propre ligne : elle entre dans le total annoncé, pas dans le solde vérifié. Historique : jusqu'au 26/12/2026, le texte attribuait ce coût à l'entourage du candidat, cité par la presse en août 2026 (même montant), et citait le financement annoncé le 1er septembre 2026, « notamment par des économies sur les dépenses sociales »."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -4855,6 +4855,25 @@
     "phare": false,
     "hors_annonce": false,
     "hors_mesure": true
+   },
+   {
+    "id": "A-eleves",
+    "rang": 26,
+    "theme": null,
+    "libelle": "Baisse du nombre d'élèves, dite financer la hausse des professeurs : 4 Md€ d'économies",
+    "annonce_md": 4.0,
+    "annonce": "+4,0",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "non",
+    "verdict": null,
+    "detail": [
+     "La brochure du 2 décembre 2026 (p. 13) écrit que la baisse du nombre d'élèves « dégagera 4 Mds€ d'économies » et finance entièrement la hausse des professeurs. Cette économie n'est pas dans son tableau de 150 Md€ : elle entre dans ce que son programme annonce, à côté du coût de 2,5 Md€ qu'elle finance, soit un net annoncé de +1,5 Md€. La période n'est pas dite : le montant est lu comme annuel, en 2032. Nous n'en comptons rien dans le solde vérifié : une baisse d'effectifs ne donne pas d'économie dans nos calculs, pour tous les candidats. Autre hypothèse, la plus favorable au candidat : le montant annoncé. Historique : jusqu'au 26/12/2026, son total annoncé portait le coût sans l'économie ; choix de l'auteur du 26/12/2026."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
    }
   ],
   "retailleau": [
@@ -5724,7 +5743,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat ne chiffre pas la mesure. Il la dit financée par la baisse du nombre d'élèves : « à taux d'encadrement constant, ce recul libère plus de 3 milliards d'euros par an en fin de quinquennat », ces moyens allant « jusqu'au dernier euro » aux rémunérations (mesure 15 de son site, S558). Une baisse d'effectifs ne donne pas d'économie dans nos calculs, pour tous les candidats : ce financement n'est pas crédité. Nous comptons le bas de sa fourchette : 898 400 enseignants (Institut Montaigne, 2022, effectifs de 2020) x 135 € x 12 = 1,46 Md€. Autre hypothèse, à 300 € : 3,23 Md€. Historique : jusqu'au 19/12/2026, le texte ne citait pas ce financement."
+     "Le candidat ne chiffre pas la mesure. Il la dit financée par la baisse du nombre d'élèves : « à taux d'encadrement constant, ce recul libère plus de 3 milliards d'euros par an en fin de quinquennat », ces moyens allant « jusqu'au dernier euro » aux rémunérations (mesure 15 de son site, S558). Une baisse d'effectifs ne donne pas d'économie dans nos calculs, pour tous les candidats : ce financement n'est pas crédité. Tout étant réaffecté, le net qu'il annonce est nul : rien n'entre dans son total annoncé, ni le coût, qu'il ne chiffre pas, ni l'économie. Nous comptons le bas de sa fourchette : 898 400 enseignants (Institut Montaigne, 2022, effectifs de 2020) x 135 € x 12 = 1,46 Md€. Autre hypothèse, à 300 € : 3,23 Md€. Historique : jusqu'au 19/12/2026, le texte ne citait pas ce financement."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -5763,6 +5782,25 @@
     "verdict": null,
     "detail": [
      "Ligne commune à tous les candidats qui ne renoncent pas à cette hausse : ce n'est pas une mesure de ce programme. La loi du 16 août 2026 porte l'effort national de défense à 2,5 % du PIB au minimum en 2030, avec des crédits fixés année par année. En 2026, il est de 2,22 % (estimation de l'OTAN du 7 juillet 2026, pensions comprises). La hausse vaut (2,5 - 2,22) x 30,2 = 8,46 Md€ (calcul de l'auteur). La loi ne fixe rien pour 2032 : nous supposons, par convention, le niveau de 2030 maintenu. L'objectif de 3,5 % en 2035 n'a pas de crédits : il n'est pas compté."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "R-jeunes",
+    "rang": 47,
+    "theme": null,
+    "libelle": "Jeunes sans activité : revenu d'engagement, sas de pré-apprentissage, prime à l'embauche (dits financés)",
+    "annonce_md": 0.0,
+    "annonce": "0,0",
+    "compte_md": -2.2,
+    "compte": "-2,2",
+    "fragile": false,
+    "facon": "cout",
+    "verdict": null,
+    "detail": [
+     "La page de mesure (mise à jour le 24/09/2026) chiffre trois dépenses : « Le revenu d'engagement coûte au plus 0,8 milliard d'euros, le sas de pré-apprentissage 0,6, la prime à l'embauche de 7 000 euros versée à la sortie du parcours 0,8 au maximum. » Nous comptons 2,2 Md€, les trois plafonds : un coût annoncé est compté en entier (méthode, § 2). Le candidat dit l'ensemble « intégralement financé par le recentrage des aides versées aux moins de 25 ans, 5 milliards d'euros » : il ne nomme pas les aides supprimées, ce financement n'est donc pas crédité, comme pour les autres candidats. Son net annoncé étant nul, la mesure entre pour zéro dans son total annoncé. Son livret, plus récent, ne cite ni ces dépenses ni ces 5 Md€ ; il pose le même principe (« avant 25 ans, aucun revenu public sans formation, travail ou service ») à côté d'un compte social unique déjà compté 10 Md€ : les 5 Md€ peuvent y être en partie compris. Autre hypothèse, la plus favorable au candidat : 0, comme il le dit. Historique : mesure relevée le 25/12/2026 ; choix de l'auteur du 26/12/2026."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -5900,7 +5938,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Mesure précise (hausse de 20 % des rémunérations enseignantes, sur cinq ans), que le candidat ne chiffre pas. Il la dit financée en partie par la baisse du nombre d'élèves : « 6 milliards d'euros d'économies attendues de la baisse démographique, à encadrement constant », dont « au moins deux milliards au reste de la réforme, notamment aux rémunérations » (entretien à Valeurs actuelles, repris par son mouvement le 18/12/2026, S555). Une baisse d'effectifs ne donne pas d'économie dans nos calculs, pour tous les candidats : ce financement n'est pas crédité, et la hausse est comptée en entier. Chiffrage d'un tiers (Institut Montaigne, 2022) : 6,67 Md€ pour +20 % à tous les enseignants en activité du primaire et du secondaire. Nous comptons 6,67 Md€. Autre hypothèse : 7,3 Md€, supérieur compris. Même repère que pour Édouard Philippe. Historique : jusqu'au 19/12/2026, le texte disait que le candidat ne donnait pas le financement ; jusqu'au 16/12/2026, rien n'était compté, la hausse étant lue comme comprise dans les 40 Md€ de « modernisation » ; aucune source ne dit que ces 40 Md€ financent des hausses de rémunération. Jusqu'au 6 décembre 2026, 5,1 Md€, estimation faite pour une hausse concentrée sur les débuts et milieux de carrière, que le candidat n'annonce pas."
+     "Mesure précise (hausse de 20 % des rémunérations enseignantes, sur cinq ans), que le candidat ne chiffre pas. Il la dit financée en partie par la baisse du nombre d'élèves : « 6 milliards d'euros d'économies attendues de la baisse démographique, à encadrement constant », dont « au moins deux milliards au reste de la réforme, notamment aux rémunérations » (entretien à Valeurs actuelles, repris par son mouvement le 18/12/2026, S555). Une baisse d'effectifs ne donne pas d'économie dans nos calculs, pour tous les candidats : ce financement n'est pas crédité, et la hausse est comptée en entier. Ces 6 Md€ n'entrent pas non plus dans son total annoncé : rien ne dit qu'ils s'ajoutent à ses 200 Md€ d'économies, qui portent sur toute la dépense publique (pas de double compte, méthode, § 2). Chiffrage d'un tiers (Institut Montaigne, 2022) : 6,67 Md€ pour +20 % à tous les enseignants en activité du primaire et du secondaire. Nous comptons 6,67 Md€. Autre hypothèse : 7,3 Md€, supérieur compris. Même repère que pour Édouard Philippe. Historique : jusqu'au 19/12/2026, le texte disait que le candidat ne donnait pas le financement ; jusqu'au 16/12/2026, rien n'était compté, la hausse étant lue comme comprise dans les 40 Md€ de « modernisation » ; aucune source ne dit que ces 40 Md€ financent des hausses de rémunération. Jusqu'au 6 décembre 2026, 5,1 Md€, estimation faite pour une hausse concentrée sur les débuts et milieux de carrière, que le candidat n'annonce pas."
     ],
     "phare": false,
     "hors_annonce": false,

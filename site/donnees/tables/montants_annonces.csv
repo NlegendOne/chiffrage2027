@@ -61,6 +61,7 @@ a.retailleau.r-seuil0,retailleau.r-seuil0,10,10,10,,0.0,non,,S217,"livret du 12/
 a.retailleau.r-cee,retailleau.r-cee,4,4,4,,0.0,non,,S217,"livret du 12/10/2026 (S217), fiche 14, p. 16",,,« se finance elle-même » selon le candidat
 a.retailleau.r-rf,retailleau.r-rf,0.0,0.0,0.0,,-0.0,non,,S407,"mesure n° 75 du site (S407), et n° 76 (S408) pour le troisième enfant : réforme dite à budget constant",,,
 a.retailleau.r-hors,retailleau.r-hors,4.76,4.76,4.76,,-4.76,non,,S419,"livret Immigration (S419), annexe 2, p. 55, pour les éloignements (de 1,6 à environ 4 Md€) ; intelligence artificielle : mesures du site (S221) ; Fonds France Production : page de mesure (S641), parts de l'État et des régions",,,
+a.retailleau.r-jeunes,retailleau.r-jeunes,2.2,2.2,2.2,,0.0,non,,S648,"page de mesure, « Le financement »",2026-09-24,,"0,8 + 0,6 + 0,8, plafonds ; « intégralement financé » selon le candidat"
 a.lisnard.a6,lisnard.a6,8.0,8.0,8.0,,8.0,non,,S84,réponse « Le programme est-il chiffré ? » (S84),,,
 a.lisnard.a1,lisnard.a1,192,192,192,,192,non,,,,,a.lisnard.a1.2,
 a.lisnard.a1.2,lisnard.a1,128,128,128,,128,non,,S84,"réponse « Le programme est-il chiffré ? » (S84) : 200 Md€, moins les lignes comptées à part",2026-12-13,,"200 Md€ moins les montants annoncés des lignes qui ont leur ligne propre : prestations sous condition de résidence (8), agents publics (30, Lyon, 13/12/2026), et six lignes de la liste du 20/01/2026 (agences 12,5 ; aides aux entreprises 9 ; politique de la ville 5 ; aide au développement 4 ; audiovisuel public 2,5 ; CESE et CESER 1)"
@@ -418,3 +419,4 @@ a.roussel.fr-logement,roussel.fr-logement,15.0,15.0,15.0,,-15.0,non,,S559,"index
 a.roussel.fr-national,roussel.fr-national,189.0,189.0,189.0,,0.0,non,,S560,"Plan Climat (S560), p. 18",2026-12-14,,"achat d'actifs : opération financière, sans effet sur le déficit"
 a.roussel.fr-profits,roussel.fr-profits,17.6,17.6,17.6,,17.6,non,,S560,"Plan Climat (S560), graphique p. 19",2026-12-14,,"recette annuelle, lue comme en vigueur en 2032"
 a.attal.a-ase,attal.a-ase,0.5,0.5,0.5,,0.0,non,,S355,"brochure du 02/12/2026 (S355), p. 24 du PDF (p. 47 imprimée), engagement n° 47",,,
+a.attal.a-eleves,attal.a-eleves,4,4,4,,4.0,non,,S355,"brochure du 02/12/2026 (S355), p. 13 (p. 7 du PDF)",2026-12-02,,"« qui dégagera 4 Mds€ d'économies », période non dite, lue comme annuelle"
