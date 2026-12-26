@@ -215,6 +215,11 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 - `retailleau.f6-1` (non vérifiable précise) : Retraites : mesures d'âge (63 ans, taux plein à 65 ans)
 - `zemmour.z-retraites` (non vérifiable floue) : Retraites : 64 ans, puis 65 ans à partir de 2032 ; passage progressif à la capitalisation pour les personnes n
 
+## service_national_civique : 2 repères
+
+- `r.service_national_civique` (Service national obligatoire et universel (600 000 jeunes par an) ; dix mois ; un mois) : philippe.p-service, glucksmann.g-service, attal.a-civique, dupont-aignan.nda-d20
+- `r.service_national_civique.2` (Service citoyen de neuf mois rémunéré au SMIC du candidat (1 700 € net) : rémunération seule d'une classe d'âge (818 565 naissances en 2014, Insee)) : melenchon.m-service-citoyen
+
 ## smic_hausse : 4 repères
 
 - `r.smic_hausse.1` (2 000 € brut) : tondelier.t-smic
