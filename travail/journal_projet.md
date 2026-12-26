@@ -506,3 +506,11 @@ Détail daté des opérations de la mise à jour de novembre. Les décisions cor
 - À Nicolas : service citoyen (repère commun ou calcul de l'auteur), total annoncé et baisse du nombre d'élèves, rénovation urbaine, chèque énergie de Raphaël Glucksmann, périmètre de la grille des incohérences pour le dossier du RN, écoute du passage de Saint-Raphaël.
 - Restent à faire : contre-avis sur la recherche à 3 % (A-2026-12-25-14), correction de la CRDS dans les trois calculateurs (A-2026-12-26-14), jeunes sans activité de Bruno Retailleau (A-2026-12-25-16, après A-2026-12-25-19), recherche d'un effectif officiel de stagiaires des administrations, numéros de mesure du site de Bruno Retailleau cités dans nos textes (ils ont glissé d'un rang), absences relevées par la passe du 25/12/2026.
 - Écart de règle à noter : un agent a lu des articles de presse par des copies gardées par l'outil de lecture (datées du 13 au 25/12/2026) ; rien n'en est entré au dossier, à confirmer sur la page avant tout usage.
+
+### 26/12/2026, 12 h 12 (horloge du système) : mise à jour planifiée
+
+- Branche `maj-auto-2026-12-26`, non fusionnée. Aucune donnée de la grille ne change. Veille versée, instantané des plans, calendrier du scrutin corrigé (11 et 25 avril 2027), livret « École » de Natacha Polony lu, pages modifiées de Gabriel Attal comparées à leur copie du 22/12/2026 (aucun texte de mesure ne change). Registre A-2026-12-26-15 à 22, sources S645 à S647, corrections C-2026-12-26-10 et 11. Détail : `travail/releves/releve_2026-12-26_auto.md`.
+- Signalements : issue n° 2 du 21/12/2026 et quatre courriels du 24/12/2026, réponses préparées pour Nicolas.
+- Première occurrence, notée sans consigne nouvelle : une mention des anciennes dates du scrutin, écrite dans une phrase sur les parrainages, avait échappé à la première correction ; trouvée en relisant le rapport généré, corrigée dans un second commit.
+- Écart de procédure à dire : la tâche a tourné alors qu'une conversation de production avait une branche non fusionnée ; la règle « une seule conversation de production à la fois » ne dit pas ce que fait alors la tâche du samedi. Elle a continué, sur sa propre branche, sans toucher aux cas en cours de la production.
+- Consignes : aucune ajoutée, aucune retirée.

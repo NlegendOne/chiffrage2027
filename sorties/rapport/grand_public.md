@@ -6,7 +6,7 @@ Sur cette page : [Les 10 choses à retenir](#les-10-choses-à-retenir) · [La gr
 
 ## Les 10 choses à retenir
 
-1. On vote le 18 avril et le 2 mai 2027.
+1. On vote le 11 et le 25 avril 2027.
 2. Chaque année, l'État, la Sécu et les collectivités dépensent plus qu'ils ne gagnent : l'écart atteint 5,4 % de la richesse produite en 2026.
 3. La dette publique équivaut à 119 % de cette richesse. Ses intérêts coûteraient 91 milliards d'euros en 2027.
 4. La France a promis à l'Europe de repasser sous 3 % de déficit en 2029. Aucun candidat ne vise cette date.
