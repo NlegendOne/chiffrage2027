@@ -160,12 +160,18 @@ def coef_pa(couple, enfants):
     return c + 0.3 * min(enfants, 2) + 0.4 * max(enfants - 2, 0)
 
 
-def prime_activite(revenus, couple, enfants, autres, p=P):
+def prime_avant_crds(revenus, couple, enfants, autres, p=P):
+    # autres : prestations du foyer avant CRDS ; seuil de versement de 15 euros testé avant CRDS (suivi législatif Cnaf, 10.6)
     mf = p["pa_mf"] * coef_pa(couple, enfants)
     tot = sum(revenus)
     b = sum(bonif(r, p) for r in revenus if r > 0)
     pa = mf + p["pa_taux"] * tot + b - max(mf, tot + autres)
     return pa if pa >= p["pa_min"] else 0.0
+
+
+def prime_activite(revenus, couple, enfants, autres, p=P):
+    # prime versée, nette de CRDS (ordonnance n° 96-50, art. 14, II, 9° ; registre A-2026-12-26-14)
+    return prime_avant_crds(revenus, couple, enfants, autres, p) * (1 - p["crds"])
 
 
 def alloc_fam(enfants, rni, p=P):
@@ -274,8 +280,9 @@ def foyer(f, p=P):
     # allocations familiales (ou revenu familial qui les remplace)
     # af_univ : allocations familiales sans modulation selon les ressources (Dupont-Aignan, registre du 10/12/2026, H3)
     af_m = alloc_fam(enf, 0.0 if f.get("af_univ") else out.get("rni_af", rni), p) * f.get("af_coef", 1.0)
+    af_res = af_m / (1 - p["crds"])   # allocations avant CRDS dans les ressources de la prime (registre A-2026-12-26-26)
     if f.get("af_override") is not None:
-        af_m = f["af_override"]
+        af_m = af_res = f["af_override"]   # prestation nouvelle sans CRDS annoncée : montant annoncé (A-2026-12-26-27)
     if f.get("ria"):
         pa_m = sum(max(0.0, p["ria_taux"] * (p["ria_plafond"] - x)) for x in act_mens)
         # R94 : seconde lecture, RIA Socle (300 € par mois) pour l'adulte sans revenu d'activité d'un foyer d'actifs (livret Travail, p. 23)
@@ -283,7 +290,7 @@ def foyer(f, p=P):
             pa_m += p["ria_socle"] * max(0, (2 if couple else 1) - len(act_mens))
     else:
         # R61 : les seuils de la bonification suivent le SMIC horaire du candidat quand il relève le SMIC (art. D. 843-2 du CSS)
-        pa_m = prime_activite(act_mens, couple, enf, af_m, dict(p, smic_h=f["smic_h"]) if f.get("smic_h") else p) if act_mens else 0.0
+        pa_m = prime_activite(act_mens, couple, enf, af_res, dict(p, smic_h=f["smic_h"]) if f.get("smic_h") else p) if act_mens else 0.0
     rni_ir = rni
     if f.get("exo30") and sit != "retraite":
         cap = 4 * (p["smic_brut"] if f["exo30"] == "limite" else p["smic_net"]) * 12
@@ -433,7 +440,7 @@ def _attal(f, base, p=P):
     k = 1 + p["inflation"]
     if base["act_mens"]:
         # revenus d'activité indexés, paramètres de la prime et allocations familiales gelés
-        pa_gel = prime_activite([r * k for r in base["act_mens"]], f["couple"], f["enfants"], base["af"] / 12, p) * 12
+        pa_gel = prime_activite([r * k for r in base["act_mens"]], f["couple"], f["enfants"], base["af"] / 12 / (1 - p["crds"]), p) * 12
         pa = pa_gel - k * base["pa"]
     else:
         pa = 0.0

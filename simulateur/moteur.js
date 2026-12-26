@@ -110,13 +110,14 @@ function bonif(r, p) {
   return p.bonif_max * (r - lo) / (hi - lo);
 }
 function coef_pa(couple, enfants) { return (couple ? 1.5 : 1.0) + 0.3 * Math.min(enfants, 2) + 0.4 * Math.max(enfants - 2, 0); }
-function prime_activite(revenus, couple, enfants, autres, p) {
+function prime_avant_crds(revenus, couple, enfants, autres, p) {   // autres : prestations avant CRDS ; seuil testé avant CRDS
   const mf = p.pa_mf * coef_pa(couple, enfants);
   let tot = 0, b = 0;
   for (const r of revenus) { tot += r; if (r > 0) b += bonif(r, p); }
   const pa = mf + p.pa_taux * tot + b - Math.max(mf, tot + autres);
   return pa >= p.pa_min ? pa : 0.0;
 }
+function prime_activite(revenus, couple, enfants, autres, p) { return prime_avant_crds(revenus, couple, enfants, autres, p) * (1 - p.crds); }   // prime versée, nette de CRDS
 function alloc_fam(enfants, rni, p) {
   if (enfants < 2) return 0.0;
   const [t1, t2, t3, s1, s2] = p.af[Math.min(enfants, 3)];
@@ -206,8 +207,9 @@ function foyer(f, p) {
   }
   // af_univ : allocations familiales sans modulation selon les ressources (Dupont-Aignan, registre du 10/12/2026, H3)
   let af_m = alloc_fam(enf, f.af_univ ? 0.0 : (rni_af === undefined ? rni : rni_af), p) * (f.af_coef === undefined ? 1.0 : f.af_coef);
-  if (f.af_override !== undefined && f.af_override !== null) af_m = f.af_override;
-  let pa_m = f.ria ? act_mens.reduce((a, x) => a + Math.max(0.0, p.ria_taux * (p.ria_plafond - x)), 0.0) : (act_mens.length ? prime_activite(act_mens, couple, enf, af_m, f.smic_h ? Object.assign({}, p, {smic_h: f.smic_h}) : p) : 0.0);   // R61 : seuils de la bonification au SMIC horaire du candidat
+  let af_res = af_m / (1 - p.crds);   // allocations avant CRDS dans les ressources de la prime
+  if (f.af_override !== undefined && f.af_override !== null) af_m = af_res = f.af_override;
+  let pa_m = f.ria ? act_mens.reduce((a, x) => a + Math.max(0.0, p.ria_taux * (p.ria_plafond - x)), 0.0) : (act_mens.length ? prime_activite(act_mens, couple, enf, af_res, f.smic_h ? Object.assign({}, p, {smic_h: f.smic_h}) : p) : 0.0);   // R61 : seuils de la bonification au SMIC horaire du candidat
   // R94 : seconde lecture, RIA Socle (300 € par mois) pour l'adulte sans revenu d'activité d'un foyer d'actifs (livret Travail, p. 23)
   if (f.ria && f.ria_socle && sit !== "retraite" && act_mens.length) pa_m += p.ria_socle * Math.max(0, (couple ? 2 : 1) - act_mens.length);
   let rni_ir = rni;
@@ -311,7 +313,7 @@ function _attal(f, base, p) {
   const k = 1 + p.inflation;
   let pa = 0.0;
   if (base.act_mens.length) {
-    const pa_gel = prime_activite(base.act_mens.map(r => r * k), f.couple, f.enfants, base.af / 12, p) * 12;
+    const pa_gel = prime_activite(base.act_mens.map(r => r * k), f.couple, f.enfants, base.af / 12 / (1 - p.crds), p) * 12;
     pa = pa_gel - k * base.pa;
   }
   const af = -p.inflation * base.af;
