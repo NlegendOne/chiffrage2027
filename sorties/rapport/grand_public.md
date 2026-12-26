@@ -1,6 +1,6 @@
 # Présidentielle 2027 : l'essentiel en une page
 
-*État au 27 décembre 2026. Chaque chiffre est sourcé dans l'onglet « Rapport complet ». Aucune recommandation de vote.*
+*État au 28 décembre 2026. Chaque chiffre est sourcé dans l'onglet « Rapport complet ». Aucune recommandation de vote.*
 
 Sur cette page : [Les 10 choses à retenir](#les-10-choses-à-retenir) · [La grille en un tableau](#la-grille-en-un-tableau) · [Ce que la grille ne dit pas](#ce-que-la-grille-ne-dit-pas) · [Ce qu'on ne sait pas encore](#ce-quon-ne-sait-pas-encore)
 
@@ -26,9 +26,9 @@ Sur cette page : [Les 10 choses à retenir](#les-10-choses-à-retenir) · [La gr
 | Gabriel Attal | +29,7 Md€ | Creuse le déficit de 87,7 Md€ | très enjolivés | Après vérification, le programme creuse le déficit de 87,7 Md€ ; les montants vérifiés sont enjolivés de 53,3 %. |
 | Nicolas Dupont-Aignan | +102,0 Md€ | Creuse le déficit de 94,5 Md€ | très enjolivés | Après vérification, le programme creuse le déficit de 94,5 Md€ ; les montants vérifiés sont enjolivés de 66,9 %. |
 | Raphaël Glucksmann | -46,0 Md€ | Creuse le déficit de 98,9 Md€ | trop peu de chiffres vérifiables | Après vérification, le programme creuse le déficit de 98,9 Md€ ; trop peu de montants confrontés à un repère pour juger de leur fiabilité. |
-| Marine Le Pen | +105,3 Md€ | Creuse le déficit de 112,4 Md€ | plutôt fiables | Après vérification, le programme creuse le déficit de 112,4 Md€ ; les montants vérifiés sont enjolivés de 20,1 %. |
+| Marine Le Pen | +105,3 Md€ | Creuse le déficit de 114,9 Md€ | plutôt fiables | Après vérification, le programme creuse le déficit de 114,9 Md€ ; les montants vérifiés sont enjolivés de 22,1 %. |
 | David Lisnard | +3,8 Md€ | Creuse le déficit de 250,2 Md€ | très enjolivés | Après vérification, le programme creuse le déficit de 250,2 Md€ ; les montants vérifiés sont enjolivés de 50,2 %. |
-| Jean-Luc Mélenchon | +16,4 Md€ | Creuse le déficit de 257,1 Md€ | très enjolivés | Après vérification, le programme creuse le déficit de 257,1 Md€ ; les montants vérifiés sont enjolivés de 51,7 %. |
+| Jean-Luc Mélenchon | +16,4 Md€ | Creuse le déficit de 273,0 Md€ | très enjolivés | Après vérification, le programme creuse le déficit de 273,0 Md€ ; les montants vérifiés sont enjolivés de 51,7 %. |
 | Édouard Philippe | +145,0 Md€ | Creuse le déficit de 41,7 Md€ | trop peu de chiffres vérifiables | Selon le calcul de l'auteur, le programme creuse le déficit de 41,7 Md€ ; trop peu de montants confrontés à un repère pour juger de leur fiabilité. |
 | Natacha Polony | +32,5 Md€ | Creuse le déficit de 28,5 Md€ | trop peu de chiffres vérifiables | Selon le calcul de l'auteur, le programme creuse le déficit de 28,5 Md€ ; trop peu de montants confrontés à un repère pour juger de leur fiabilité. |
 | Bruno Retailleau | +141,3 Md€ | Réduit le déficit de 28,8 Md€, soit 40 % du chemin vers 3 % | enjolivés | Après vérification, le programme réduit le déficit de 28,8 Md€, soit 40 % du chemin vers 3 % ; les montants vérifiés sont enjolivés de 33,3 %. |

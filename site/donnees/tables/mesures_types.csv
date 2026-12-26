@@ -164,3 +164,9 @@ plus_values_immobilieres,Plus-values immobilières des particuliers exonérées,
 recherche_publique,Effort public de recherche en part de PIB,"éducation, recherche et jeunesse",dépense,part de PIB
 cir_suppression,Suppression du crédit d'impôt recherche,fiscalité des entreprises,recette,
 hausses_salaires_10_exonerees,Hausses de salaire de 10 % exonérées de cotisations patronales pendant cinq ans,cotisations et CSG,baisse de prélèvement,"taux de hausse, plafond en SMIC, durée"
+garantie_emploi,Garantie d'emploi pour les chômeurs de longue durée,assurance chômage et travail,dépense,salaire et nombre de bénéficiaires
+conges_payes_semaine,Semaine de congés payés supplémentaire,assurance chômage et travail,dépense,nombre de semaines
+gratuite_enseignement_superieur,Gratuité de l'enseignement supérieur,"éducation, recherche et jeunesse",dépense,
+restauration_scolaire_biologique,Restauration scolaire biologique et locale,"éducation, recherche et jeunesse",dépense,part des produits
+garantie_loyers,Garantie universelle des loyers,logement et énergie,dépense,
+logements_sociaux_construction,Construction de logements sociaux,logement et énergie,dépense,nombre de logements par an

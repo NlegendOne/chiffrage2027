@@ -6,6 +6,34 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 28/12/2026 | **Jean-Luc Mélenchon, cinq mesures chiffrées par l'Institut Monta",
+"nombres": [
+"10",
+"2,3",
+"1,8",
+"2,7",
+"1,6",
+"2,4",
+"0,23",
+"-257,10",
+"-273,03"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
+"debut": "| 28/12/2026, suite | **Marine Le Pen, impôt sur la fortune financière et logeme",
+"nombres": [
+"1,2",
+"2,5",
+"2,5",
+"4,5",
+"0,5",
+"-112,38",
+"-114,88"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 27/12/2026 | **Marine Le Pen, hausses de salaire de 10 % sans cotisations patr",
 "nombres": [
 "10",
@@ -828,6 +856,14 @@
 "section": "### Résultats qui ont changé",
 "debut": "| Date | Candidat | Axe | Avant | Après | Correction |",
 "nombres": []
+},
+{
+"section": "### Résultats qui ont changé",
+"debut": "| 28 décembre 2026 | Jean-Luc Mélenchon | « Et le déficit ? » | Creuse le défici",
+"nombres": [
+"257,1",
+"273,0"
+]
 },
 {
 "section": "### Résultats qui ont changé",
@@ -3072,6 +3108,45 @@
 "section": "### Méthode, choix de calcul et présentation",
 "debut": "**Ce qui change dans la méthode.** Un « solde strict » est publié à côté du sold",
 "nombres": []
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Mélenchon : cinq mesures du livre-programme comptées*",
+"nombres": []
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Jean-Luc Mélenchon : cinq mesures de son livre-programme n'étaient pas comptée",
+"nombres": [
+"10",
+"100",
+"2,3",
+"1,8",
+"1,6",
+"0,23",
+"10",
+"-257,1",
+"-273,0"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Le Pen : impôt sur la fortune financière, logements sociaux*",
+"nombres": []
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Marine Le Pen : l'impôt sur la fortune financière est comparé au bon chiffrage",
+"nombres": [
+"5",
+"4,5",
+"1,2",
+"2,5",
+"2,5",
+"0,5",
+"-112,4",
+"-114,9"
+]
 },
 {
 "section": "### Erreurs corrigées et données mises à jour",
