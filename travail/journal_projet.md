@@ -514,3 +514,14 @@ Détail daté des opérations de la mise à jour de novembre. Les décisions cor
 - Première occurrence, notée sans consigne nouvelle : une mention des anciennes dates du scrutin, écrite dans une phrase sur les parrainages, avait échappé à la première correction ; trouvée en relisant le rapport généré, corrigée dans un second commit.
 - Écart de procédure à dire : la tâche a tourné alors qu'une conversation de production avait une branche non fusionnée ; la règle « une seule conversation de production à la fois » ne dit pas ce que fait alors la tâche du samedi. Elle a continué, sur sa propre branche, sans toucher aux cas en cours de la production.
 - Consignes : aucune ajoutée, aucune retirée.
+
+### 26/12/2026, 13 h 04 (horloge du système) : session de production, trois lots de l'après-midi
+
+- Demande de Nicolas (12 h 35) : trois lots d'un coup, puis la passation. Trois branches empilées, non fusionnées, chaîne complète verte sur chacune : `total-annonce-2026-12-26` (C-2026-12-26-12), `lisnard-organismes-2026-12-26` (C-2026-12-26-13), `melenchon-recherche-2026-12-26` (C-2026-12-26-14). La dernière contient les deux autres.
+- `total-annonce` : baisse du nombre d'élèves de Gabriel Attal au total annoncé (de +25,65 à +29,65 Md€), hors du solde vérifié ; jeunes sans activité de Bruno Retailleau, net annoncé nul (solde vérifié de +31,0 à +28,8 Md€).
+- `lisnard-organismes` : 45 Md€ d'économies annoncées confrontés au repère, au lieu de 12,5. « Chiffres fiables ? » passe d'« enjolivés » à « très enjolivés » (50,2 %, juste au-dessus du seuil de 50 %) ; si les 30 Md€ des suppressions de postes étaient compris dans les 45, « enjolivés » (31,3 %), dit sur la fiche. Soldes inchangés.
+- `melenchon-recherche` : recherche publique à 1,5 % du PIB et suppression du crédit d'impôt recherche (solde vérifié de -247,9 à -257,1 Md€), deux calculs indépendants sans écart.
+- Contre-avis sans contexte concordants sur les quatre cas (A-2026-12-25-19, A-2026-12-26-23 à 25, avec A-2026-12-25-14), écrits au registre avant tout calcul.
+- Affichage : les messages clés du rapport arrondissaient encore la part des montants enjolivés, contre la règle 3 du § 9 de la méthode (décimale tronquée) ; corrigé, première occurrence à cet endroit, aucune consigne ajoutée.
+- Gel de la semaine des scrutins redaté par Nicolas (12 h 35) : 10-11 avril et 24-25 avril 2027.
+- Consignes : aucune ajoutée, aucune retirée.
