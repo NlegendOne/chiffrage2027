@@ -25,7 +25,7 @@
 
 Ce que coûtent les programmes des candidats, ce qui en est vérifiable, et ce que cela change pour un ménage, avec les mêmes règles pour tous.
 
-État au 25 décembre 2026. Pages interactives : [Le budget](https://chiffrage2027.fr/le-budget/) · [Et pour moi ?](https://chiffrage2027.fr/et-pour-moi/).
+État au 26 décembre 2026. Pages interactives : [Le budget](https://chiffrage2027.fr/le-budget/) · [Et pour moi ?](https://chiffrage2027.fr/et-pour-moi/).
 
 [[essentiel]]
 
@@ -2368,7 +2368,7 @@ Ces candidatures ont été relevées au 14/11/2026 ; Xavier Bertrand, Nathalie A
 [[historique:annonces_modifiees]]
 ## Corrections
 
-Cette section date chaque correction apportée au rapport après sa première publication. Dernière mise à jour : 26 décembre 2026 (données au 25 décembre 2026).
+Cette section date chaque correction apportée au rapport après sa première publication. Dernière mise à jour : 26 décembre 2026 (données au 26 décembre 2026).
 
 Les corrections sont rangées en trois rubriques, la plus récente d'abord dans chacune : annonces et programmes des candidats ; méthode, choix de calcul et présentation ; erreurs corrigées et données mises à jour. Le tableau qui ouvre la section reprend les résultats de la grille qui ont changé.
 
@@ -2919,7 +2919,7 @@ Les pages ont été consultées entre le 13 et le 15 novembre 2026, du 23 au 24 
 | S555 | [Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative](https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/) | Nouvelle Énergie (David Lisnard) ; lu le 19/12/2026 | 2026-12-18 |
 | S556 | [Dossier de presse « Protéger nos enfants »](https://www.avecretailleau.fr/api/media/file/BR%20Dossier%20presse%20Proteger%20nos%20enfants.pdf) | Bruno Retailleau ; lu le 19/12/2026 | 2026-12-15 |
 | S557 | [À Lyon, le souffle de l'espoir : compte rendu du meeting du 13 décembre 2026](https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/) | Nouvelle Énergie (David Lisnard) ; lu le 19/12/2026 | 2026-12-18 |
-| S558 | [Concentrer le primaire et le collège sur les savoirs (mesure 15)](https://www.avecretailleau.fr/projet/mesure/concentrer-le-primaire-et-le-college-sur-les-savoirs) | Bruno Retailleau ; lu le 19/12/2026 | 2026-12-15 |
+| S558 | [Mieux payer les professeurs, sur la fiche de paie (mesure 15)](https://www.avecretailleau.fr/projet/mesure/concentrer-le-primaire-et-le-college-sur-les-savoirs) | Bruno Retailleau ; lu le 19/12/2026 | 2026-09-24 |
 | S559 | [« Nos propositions » : index des propositions du candidat (page modifiée le 30 novembre 2026)](https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions) | Fabien Roussel, site de campagne ; lu le 19/12/2026 | 2026-11-30 |
 | S560 | [Plan Climat « Empreinte 2050 », résumé du document complet (24 p., 14 décembre 2026), présenté par le candidat le 14/12/2026 et lié depuis son site](https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf) | PCF, Mouvement jeunes communistes de France et revue Progressistes ; lu le 19/12/2026 | 2026-12-14 |
 | S561 | [Tract « Services publics » (2 p., 17 septembre 2026), publié sur le site de campagne](https://www.fabienroussel2027.fr/document/5zX77RBy3IXgDnzyrUW9Dy/tract-service-public.pdf) | PCF, campagne de Fabien Roussel ; lu le 19/12/2026 | 2026-09-17 |
@@ -2986,6 +2986,10 @@ Les pages ont été consultées entre le 13 et le 15 novembre 2026, du 23 au 24 
 | S634 | [Mesure « Financer la modernisation des fermes » (page mise à jour le 11 septembre 2026) : dispositifs existants redéployés, jusqu'à 700 millions d'euros à partir de 2028](https://www.avecretailleau.fr/projet/mesure/financer-la-modernisation-des-fermes) | Bruno Retailleau, site de campagne ; lu le 25/12/2026 | 2026-09-11 |
 | S635 | [Livre-programme, partie « Un monde ordonné », chapitre 3 : « Consacrer 0,7 % du revenu national brut à une aide publique au développement »](https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3) | La France insoumise, site de campagne de Jean-Luc Mélenchon ; lu le 25/12/2026 | 2026-11 |
 | S636 | [« Cahier de Noël » (24 pages, décembre 2026) : « de 85 à 150 € net de plus par mois pour tous ceux qui gagnent moins de 4000 € net », baisse de la CSG financée par une contribution sur les héritages](https://cahierdenoel.glucks2027.fr/telecharger/) | Raphaël Glucksmann, site de campagne ; lu le 25/12/2026 | 2026-12 |
+| S637 | [Mesure « Réduire de 60 % le handicap fiscal de nos entreprises » (page mise à jour le 11 septembre 2026) : 40 Md€, dont plus de 25 sur le coût du travail, seuil « zéro cotisation » compris, et près de 15 sur la fiscalité de production](https://www.avecretailleau.fr/projet/mesure/reduire-de-60-le-handicap-fiscal-de-nos-entreprises-par) | Bruno Retailleau, site de campagne ; lu le 26/12/2026 | 2026-09-11 |
+| S638 | [Mesure « Financer les bailleurs qui construisent et qui rénovent » (page mise à jour le 12 septembre 2026) : exonération d'impôt sur les sociétés des organismes HLM redistribuée, rénovation urbaine, aides au logement des étudiants](https://www.avecretailleau.fr/projet/mesure/financer-les-bailleurs-qui-construisent-et-renovent) | Bruno Retailleau, site de campagne ; lu le 26/12/2026 | 2026-09-12 |
+| S639 | [Mesure « Assurer la rentabilité de l'investissement locatif pour relancer l'offre » (page mise à jour le 11 septembre 2026) : statut du bailleur privé, gain net estimé à 1,9 milliard d'euros après recettes induites](https://www.avecretailleau.fr/projet/mesure/alleger-l-impot-sur-les-loyers) | Bruno Retailleau, site de campagne ; lu le 26/12/2026 | 2026-09-11 |
+| S640 | [Mesure « Former des millions d'actifs à l'IA en deux ans » (page mise à jour le 15 octobre 2026) : abondement ciblé du compte personnel de formation, de l'ordre du milliard d'euros](https://www.avecretailleau.fr/projet/mesure/former-des-millions-d-actifs-a-l-ia-en-deux-ans) | Bruno Retailleau, site de campagne ; lu le 26/12/2026 | 2026-10-15 |
 
 ### Documents cités sans identifiant
 
