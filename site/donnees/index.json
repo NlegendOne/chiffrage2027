@@ -72,8 +72,8 @@
    "description": "Une ligne par mesure d'un candidat (ligne de la grille). regle : règle de la méthode appliquée ; sens : effet sur le solde public.",
    "lignes": 649,
    "depot": "donnees/mesures.csv",
-   "octets": 688148,
-   "sha256": "8175cc4de5d07b05381c42c2915bf813b14a546f8c15f95d8e5b65c564d4672b",
+   "octets": 688263,
+   "sha256": "5271252b71d0dc3d7f9d6eedda01ef12c20106061cec9506139c6c0a29fc3d50",
    "adresse": "https://chiffrage2027.fr/donnees/tables/mesures.csv"
   },
   {
@@ -282,8 +282,8 @@
    "description": "Sections datées du rapport (annexe F, annonces modifiées par les candidats ; les corrections sont dans la table corrections depuis le 07/12/2026) : une ligne garde la valeur de sa date, elle n'est jamais recalculée depuis le jeu du jour. Table d'ajout : on ajoute des lignes, on ne réécrit pas les anciennes.",
    "lignes": 121,
    "depot": "donnees/historique.csv",
-   "octets": 47522,
-   "sha256": "9e93f9b3e1d877ece67777e58bcfd790bf827076ab218c56dacf3f82b3164559",
+   "octets": 47532,
+   "sha256": "1064fb351ecd8e25a803aad45e4d1a3ce66106015e38e18f06819dcf7303dbc9",
    "adresse": "https://chiffrage2027.fr/donnees/tables/historique.csv"
   },
   {
@@ -292,8 +292,8 @@
    "description": "Section « Corrections » du rapport et page /corrections/ (depuis le 07/12/2026 ; avant, dans la table historique). Une ligne par paragraphe, ligne de tableau ou point de liste d'une correction, dans l'ordre (ligne). date : jour de la correction ; rubrique : erreur (erreur, oubli ou texte inexact corrigé, données de contexte mises à jour), annonce (document ou annonce d'un candidat lu, candidatures), methode (règle, repère, choix de calcul, présentation). resume : une phrase « ce qui change pour le lecteur », sur la première ligne de la correction, obligatoire après le 07/12/2026. Table d'ajout : une ligne datée n'est jamais réécrite.",
    "lignes": 370,
    "depot": "donnees/corrections.csv",
-   "octets": 268585,
-   "sha256": "b895e8e7c044de662a62f4551a5f74ab8cfe9ee53936073685c0f7c4d6054c8d",
+   "octets": 268683,
+   "sha256": "171bb291e610ebbd43729da21fab15ce2878f2df98504768946d401634c85225",
    "adresse": "https://chiffrage2027.fr/donnees/tables/corrections.csv"
   },
   {
