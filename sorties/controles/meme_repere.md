@@ -61,13 +61,13 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 
 ## classes_effectifs : 2 repères
 
-- `r.classes_effectifs.1` (19 ; moins de 20) : tondelier.t-classes, attal.a-classes
-- `r.classes_effectifs.2` (19) : melenchon.d-classes
+- `r.classes_effectifs.1` (19 ou moins de 20 élèves par classe en primaire public, en moyenne, à la rentrée 2032, au-delà des classes existantes) : tondelier.t-classes, attal.a-classes
+- `r.classes_effectifs.2` (19 élèves par classe dans le premier et le second degrés publics, à la rentrée 2032, au-delà des classes existantes) : melenchon.d-classes
 
 ## conge_second_parent : 2 repères
 
 - `r.conge_second_parent.1` (16 semaines) : tondelier.t-conge
-- `r.conge_second_parent.2` (20 semaines) : melenchon.m-r80-conge
+- `r.conge_second_parent.2` (20 semaines par parent, congé obligatoire, mères comprises) : melenchon.m-r80-conge
 
 ## creches_places : 4 repères
 
@@ -84,8 +84,8 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 ## csg_salaires_baisse : 4 repères
 
 - `r.csg_salaires_baisse.1` (suppression pour les actifs) : zemmour.z-csg
-- `r.csg_salaires_baisse.2` (jusqu'à 4 000 € nets) : glucksmann.g-csg
-- `r.csg_salaires_baisse.3` (jusqu'à 3 000 € bruts) : attal.a-brut
+- `r.csg_salaires_baisse.2` (jusqu'à 4 000 € nets : baisse partielle, selon un barème par tranches) : glucksmann.g-csg
+- `r.csg_salaires_baisse.3` (sur les 3 000 premiers euros bruts de chaque salaire (franchise, et non seuil)) : attal.a-brut
 - `r.csg_salaires_baisse.4` (trois points de CSG sur les revenus d'activité (de 9,2 % à 6,2 %)) : lisnard.l-csg3
 
 ## cvae_retablie : lignes sans repère alors que la mesure type en a un
@@ -94,7 +94,7 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 
 ## defense_pib : 2 repères
 
-- `r.defense_pib` (Défense portée de 2,3 à 2,5 % du PIB, à partir du montant publié par le candidat pour 2,3 %) : dupont-aignan.nda-d23
+- `r.defense_pib` (Défense portée de 2,3 à 2,5 % du PIB, à partir du montant publié par le candidat pour 2,3 % ; bas nul, ce niveau étant déjà voté et compté à tous) : dupont-aignan.nda-d23
 - `r.defense_pib.2` (Défense portée à 3 % du PIB en 2032, au-delà des 2,5 % votés) : attal.a-defense, lisnard.l-defense
 
 ## donations_fiscalite : 2 repères
@@ -194,7 +194,7 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 ## reservistes : 2 repères
 
 - `r.reservistes` (Réservistes portés de 45 000 à 250 000) : philippe.p-reserve
-- `r.reservistes.2` (Garde nationale de 100 000 réservistes) : dupont-aignan.nda-p1
+- `r.reservistes.2` (Garde nationale de 100 000 réservistes, au-delà des 80 000 déjà prévus par la loi de programmation) : dupont-aignan.nda-p1
 
 ## retour_mecanique_is : lignes sans repère alors que la mesure type en a un
 
@@ -215,17 +215,18 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 - `retailleau.f6-1` (non vérifiable précise) : Retraites : mesures d'âge (63 ans, taux plein à 65 ans)
 - `zemmour.z-retraites` (non vérifiable floue) : Retraites : 64 ans, puis 65 ans à partir de 2032 ; passage progressif à la capitalisation pour les personnes n
 
-## service_national_civique : 2 repères
+## service_national_civique : 3 repères
 
-- `r.service_national_civique` (Service national obligatoire et universel (600 000 jeunes par an) ; dix mois ; un mois) : philippe.p-service, glucksmann.g-service, attal.a-civique, dupont-aignan.nda-d20
+- `r.service_national_civique` (Service national obligatoire et universel (600 000 jeunes par an) ; trois mois ; un mois) : philippe.p-service, attal.a-civique, dupont-aignan.nda-d20
 - `r.service_national_civique.2` (conscription citoyenne de neuf mois rémunérée au SMIC, 680 000 jeunes par an : rémunération, encadrement, permis de conduire et bilan de santé compris) : melenchon.m-service-citoyen
+- `r.service_national_civique.3` (dix mois, tous les jeunes, service civil) : glucksmann.g-service
 
 ## smic_hausse : 4 repères
 
 - `r.smic_hausse.1` (2 000 € brut) : tondelier.t-smic
 - `r.smic_hausse.2` (1 700 € net) : melenchon.t-smic-a-1-700
 - `r.smic_hausse.3` (2 040,65 € brut) : glucksmann.g-smic
-- `r.smic_hausse.4` (2 200 € brut) : roussel.fr-smic
+- `r.smic_hausse.4` (2 200 € brut, dans un programme qui supprime toutes les exonérations de cotisations et relève le point d'indice de 30 %) : roussel.fr-smic
 
 ## subventions_associations_baisse : lignes sans repère alors que la mesure type en a un
 

@@ -12,3 +12,5 @@ Ce qui reste à résorber dans le dépôt, sans urgence. À tenir à jour : une 
 - Données ouvertes : pas de copie à l'adresse datée, pas de page HTML d'index.
 - Les listes de candidats des formulaires de signalement (`.github/ISSUE_TEMPLATE/`) sont écrites à la main : à générer depuis la table `candidats`.
 - Simulateur des ménages : les allocations familiales s'arrêtent au barème de trois enfants (`alloc_fam`, `min(enfants, 3)`, dans `simulateur/moteur.py` et `moteur.js`) ; le montant par enfant supplémentaire n'est pas compté. Toute modification passe par un second calcul à l'aveugle.
+- Table `reperes` : 118 repères sur 193 n'ont ni source ni formule dans leurs colonnes ; elles ne sont écrites que dans le détail des lignes. La contre-expertise du 27/12/2026 l'a relevé : un calcul se refait mal sans elles. À compléter au fil des mises à jour, sans rien estimer.
+- S688 (DGFiP Statistiques n° 51) : lu par l'outil de lecture, le site étant en maintenance le 27/12/2026. Copie à télécharger.

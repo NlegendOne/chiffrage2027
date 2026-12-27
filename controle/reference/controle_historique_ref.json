@@ -6,6 +6,42 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 28/12/2026 | **Fabien Roussel, recettes annoncées à l'oral et SMIC.** Grand or",
+"nombres": [
+"9",
+"3,2",
+"4,5",
+"2,9",
+"4,02",
+"80",
+"2200",
+"17,18",
+"-218,98",
+"-184,28"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
+"debut": "| 28/12/2026, suite | **David Lisnard, impôt sur les sociétés.** Taux de 20 % : ",
+"nombres": [
+"20",
+"12,85",
+"257",
+"25",
+"6,6",
+"-250,19",
+"-256,44"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
+"debut": "| 28/12/2026, repères | **Contre-expertise des calculs de l'auteur.** Écarts étu",
+"nombres": [
+"0,1"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 27/12/2026, second lot | **Jean-Luc Mélenchon, chiffrages de l'Institut Montai",
 "nombres": [
 "10",
@@ -860,6 +896,22 @@
 "section": "### Résultats qui ont changé",
 "debut": "| Date | Candidat | Axe | Avant | Après | Correction |",
 "nombres": []
+},
+{
+"section": "### Résultats qui ont changé",
+"debut": "| 28 décembre 2026 | David Lisnard | « Et le déficit ? » | Creuse le déficit de ",
+"nombres": [
+"250,2",
+"256,4"
+]
+},
+{
+"section": "### Résultats qui ont changé",
+"debut": "| 28 décembre 2026 | Fabien Roussel | « Et le déficit ? » | Creuse le déficit de",
+"nombres": [
+"219,0",
+"184,3"
+]
 },
 {
 "section": "### Résultats qui ont changé",
@@ -3112,6 +3164,84 @@
 "section": "### Méthode, choix de calcul et présentation",
 "debut": "**Ce qui change dans la méthode.** Un « solde strict » est publié à côté du sold",
 "nombres": []
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Roussel : fin de la flat tax (9 Md€), ISF (4,5) et CVAE (4,02) compté",
+"nombres": [
+"9",
+"4,5",
+"4,02",
+"-219,0",
+"-184,3"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Fabien Roussel : trois recettes annoncées à l'oral n'étaient pas comptées, et ",
+"nombres": [
+"80",
+"9",
+"4,5",
+"4,02",
+"80",
+"17,18",
+"2200",
+"64",
+"30",
+"-219,0",
+"-184,3"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Lisnard : impôt sur les sociétés à 20 % compté 12,85 Md€ (bénéfices d",
+"nombres": [
+"20",
+"12,85",
+"6,6",
+"-250,2",
+"-256,4"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**David Lisnard : la baisse de l'impôt sur les sociétés coûte plus que nous ne l",
+"nombres": [
+"6,6",
+"20",
+"257",
+"25",
+"12,85",
+"5",
+"-250,2",
+"-256,4"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Sept repères mis à jour après une contre-expertise (chauffage, assist",
+"nombres": [
+"0,1"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Repères relus et mis à jour (28 décembre 2026).** Une contre-expertise a refai",
+"nombres": [
+"1,95",
+"2,04",
+"0,18",
+"0,37",
+"3,5",
+"6,9",
+"2,771",
+"2,9",
+"1,9",
+"1,38",
+"1,26",
+"0,1"
+]
 },
 {
 "section": "### Erreurs corrigées et données mises à jour",
