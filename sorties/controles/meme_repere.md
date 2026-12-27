@@ -218,7 +218,7 @@ Généré par controle/tables.py. Ce relevé ne contient aucun résultat : il li
 ## service_national_civique : 2 repères
 
 - `r.service_national_civique` (Service national obligatoire et universel (600 000 jeunes par an) ; dix mois ; un mois) : philippe.p-service, glucksmann.g-service, attal.a-civique, dupont-aignan.nda-d20
-- `r.service_national_civique.2` (Service citoyen de neuf mois rémunéré au SMIC du candidat (1 700 € net) : rémunération seule d'une classe d'âge (818 565 naissances en 2014, Insee)) : melenchon.m-service-citoyen
+- `r.service_national_civique.2` (conscription citoyenne de neuf mois rémunérée au SMIC, 680 000 jeunes par an : rémunération, encadrement, permis de conduire et bilan de santé compris) : melenchon.m-service-citoyen
 
 ## smic_hausse : 4 repères
 
