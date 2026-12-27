@@ -2540,6 +2540,25 @@
     "phare": false,
     "hors_annonce": false,
     "hors_mesure": false
+   },
+   {
+    "id": "LP-SALAIRES10",
+    "rang": 130,
+    "theme": null,
+    "libelle": "Hausses de salaire de 10 % exonérées de cotisations patronales pendant cinq ans, jusqu'à 3 SMIC",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": -15,
+    "compte": "-15,0",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "« Si vous augmentez les salaires de 10 % jusqu'à trois fois le SMIC, pendant 5 ans, vous ne serez pas obligé de payer les charges afférentes à cette augmentation » (débat télévisé du 16/11/2026). La candidate ne donne pas de coût et son dossier chiffré n'en parle pas. L'Institut Montaigne a chiffré la même mesure de son parti en 2024 : 15 Md€ de cotisations perdues la cinquième année, 12 Md€ après le retour d'impôt sur les sociétés. Nous comptons 15 Md€ (chiffrage d'un tiers) ; autre hypothèse : 12 Md€. Ce chiffrage suppose que les entreprises auraient accordé ces hausses de toute façon. L'équipe de la candidate le contestait en 2022 et en 2024 : pour elle, ces cotisations n'existeraient pas sans la mesure. Une étude précédente du même institut (2022) donnait de 9 à 12 Md€ ; nous retenons la plus récente. Comptée depuis le 27/12/2026."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
    }
   ],
   "melenchon": [

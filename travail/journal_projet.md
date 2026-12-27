@@ -560,3 +560,17 @@ Détail daté des opérations de la mise à jour de novembre. Les décisions cor
 - Relevés à l'aveugle acceptés par Nicolas (17 h 20), non lancés : ceux du 21/12/2026 couvraient déjà le cas, écarté au rapprochement. A-2026-12-26-41 clos.
 - Branche `roussel-logement-2026-12-26` (contient `registre-2026-12-26-soir`), non fusionnée : troisième chiffre ajouté au constat de `I-roussel-01`, C-2026-12-26-20. Aucun montant ne change.
 - Consignes : aucune ajoutée, aucune retirée.
+
+### 26/12/2026, 17 h 37 (horloge du système) : lot « débats, critère, barèmes », en cours
+
+- Règle de Nicolas (17 h 32) : une fusion par jour au plus, hors erreur à corriger vite. Lot préparé sur `debats-criteres-2026-12-27`, à dater du jour de sa fusion ; adresse datée et page Corrections pas encore écrites.
+- Trois vidéos lues par leur transcription pour tous leurs participants ; quatre mesures absentes (A-2026-12-26-42 à 45). Deux attendent Nicolas (42, valeurs ; 43, compter ou citer), deux sont saisies.
+- Erreur de la production relevée : le 18/11/2026, la mesure de Marine Le Pen avait été écartée faute de repère, alors que l'Institut Montaigne l'avait chiffrée deux fois.
+- Critère des 2 % : rempli par Nicolas Dupont-Aignan et Teddy Riner (A-46). Barèmes, § 10 : à jour (A-47).
+- Consignes : aucune ajoutée, aucune retirée.
+
+### 26/12/2026, 17 h 59 (horloge du système) : lot « débats, critère, barèmes », prêt
+
+- Décisions de Nicolas de 17 h 40 saisies (A-2026-12-26-42 et 43). Branche `debats-criteres-2026-12-27`, chaîne complète verte et rejouée sans fichier modifié, datée du 27/12/2026, non fusionnée.
+- Pour la prochaine fenêtre de méthode : écrire au § 2 que le chiffrage d'un tiers se prend dans son édition la plus récente (principe A-2026-12-05-40, au registre seulement).
+- Consignes : aucune ajoutée, aucune retirée.

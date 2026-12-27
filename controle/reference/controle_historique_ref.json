@@ -6,6 +6,21 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
+"debut": "| 27/12/2026 | **Marine Le Pen, hausses de salaire de 10 % sans cotisations patr",
+"nombres": [
+"10",
+"15",
+"-97,38",
+"-112,38"
+]
+},
+{
+"section": "## Annexe F. Historique des versions",
+"debut": "| 27/12/2026, suite | **Mesures dites en débat.** Édouard Philippe, Marine Le Pe",
+"nombres": []
+},
+{
+"section": "## Annexe F. Historique des versions",
 "debut": "| 26/12/2026, soir, fin | **David Lisnard, défense à 3 % du PIB.** Annoncée par ",
 "nombres": [
 "3",
@@ -816,6 +831,15 @@
 },
 {
 "section": "### Résultats qui ont changé",
+"debut": "| 27 décembre 2026 | Marine Le Pen | « Et le déficit ? » | Creuse le déficit de ",
+"nombres": [
+"97,4",
+"112,4",
+"10"
+]
+},
+{
+"section": "### Résultats qui ont changé",
 "debut": "| 26 décembre 2026 | David Lisnard | « Et le déficit ? » | Creuse le déficit de ",
 "nombres": [
 "235,1",
@@ -1050,6 +1074,19 @@
 "section": "### Résultats qui ont changé",
 "debut": "| 24 novembre 2026 | Marine Le Pen | « Chiffres fiables ? » | trop peu de chiffr",
 "nombres": []
+},
+{
+"section": "### Annonces et programmes des candidats",
+"debut": "*En bref : Philippe (surtaxe), Le Pen (apprentis, trains), Zemmour (allocations ",
+"nombres": []
+},
+{
+"section": "### Annonces et programmes des candidats",
+"debut": "**Mesures dites en débat, citées sans changer aucun montant (27 décembre 2026).*",
+"nombres": [
+"330",
+"0,8"
+]
 },
 {
 "section": "### Annonces et programmes des candidats",
@@ -3035,6 +3072,28 @@
 "section": "### Méthode, choix de calcul et présentation",
 "debut": "**Ce qui change dans la méthode.** Un « solde strict » est publié à côté du sold",
 "nombres": []
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Le Pen : exonération des hausses de salaire de 10 % comptée 15 Md€ (I",
+"nombres": [
+"10",
+"15",
+"-97,38",
+"-112,38"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Marine Le Pen : hausses de salaire de 10 % sans cotisations patronales, une me",
+"nombres": [
+"10",
+"10",
+"15",
+"12",
+"-97,4",
+"-112,4"
+]
 },
 {
 "section": "### Erreurs corrigées et données mises à jour",
