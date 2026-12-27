@@ -1,6 +1,6 @@
 {
  "meta": {
-  "date": "2026-12-28",
+  "date": "2026-12-27",
   "pib_point_md": 30.2,
   "reference_md": 72.48
  },
@@ -733,7 +733,7 @@
      "nature": "Positif : Hausse impôts",
      "montant_candidat": 5.0,
      "categorie": "confrontée",
-     "traitement": "2027 à 2031 : 5.0 ; 5.0 ; 5.0 ; 5.0 ; 5.0 (Md€, signe selon le type d'effet) ; confrontée au chiffrage de la mesure elle-même (Institut Montaigne, 2022 : 1,2 à 2,5 de plus que l'IFI) ; A-2026-12-26-64, niveau 2, contre-avis concordant du 26/12/2026 (82 %) : la mesure elle-même passe avant la mesure voisine (A-2026-12-05-40) ; jusqu'au 28/12/2026, 4,5, repère de l'ISF rétabli pris comme borne haute (rapprochement du 23/11 ; R14, fiche Le Pen refaite sur le dossier du 06/10/2026, 23/11/2026)",
+     "traitement": "2027 à 2031 : 5.0 ; 5.0 ; 5.0 ; 5.0 ; 5.0 (Md€, signe selon le type d'effet) ; confrontée au chiffrage de la mesure elle-même (Institut Montaigne, 2022 : 1,2 à 2,5 de plus que l'IFI) ; A-2026-12-26-64, niveau 2, contre-avis concordant du 26/12/2026 (82 %) : la mesure elle-même passe avant la mesure voisine (A-2026-12-05-40) ; jusqu'au 27/12/2026, 4,5, repère de l'ISF rétabli pris comme borne haute (rapprochement du 23/11 ; R14, fiche Le Pen refaite sur le dossier du 06/10/2026, 23/11/2026)",
      "retenu": 2.5,
      "favorable": 2.5,
      "defavorable": 1.2,
@@ -3115,7 +3115,7 @@
      "nature": "coût",
      "montant_candidat": null,
      "categorie": "chiffrage de l'auteur",
-     "traitement": "mesure précise de L'Avenir en commun, absente du budget 2027 : chiffrage d'un tiers (Institut Montaigne, 2024), estimation basse, 49, moins les 8,2 de l'abrogation de la réforme de 2023 selon le même institut, mesure comptée à part = 40,8 ; 58,8 à l'autre bout ; R29 (lot correctif du 28/11/2026) ; limites du repère dites le 28/12/2026 (A-2026-12-26-49)",
+     "traitement": "mesure précise de L'Avenir en commun, absente du budget 2027 : chiffrage d'un tiers (Institut Montaigne, 2024), estimation basse, 49, moins les 8,2 de l'abrogation de la réforme de 2023 selon le même institut, mesure comptée à part = 40,8 ; 58,8 à l'autre bout ; R29 (lot correctif du 28/11/2026) ; limites du repère dites le 27/12/2026 (A-2026-12-26-49)",
      "retenu": -40.8,
      "favorable": -40.8,
      "defavorable": -58.8,

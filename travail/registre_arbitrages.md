@@ -2522,3 +2522,8 @@ Origine : `claude/suggestion-chiffrages-2022-melenchon.md` (signalement d'un lec
 ## 27/12/2026, 08 h 52 (horloge du système) : lot du 27/12 en ligne
 
 Fusion de `debats-criteres-2026-12-27` sur `main` à 8 h 49 (1718c46a), accord de Nicolas du 26/12/2026 à 18 h 53. Avant : `main` à f98c100f, branche à 7255facf, comme prévu ; arbre identique à la branche, chaîne verte, aucun fichier modifié. Vérifié en ligne : accueil, Marine Le Pen, Éric Zemmour, Édouard Philippe, corrections, rapport, le budget et méthode identiques au dépôt à l'octet près (requêtes sans cache), page de Marine Le Pen ouverte, titre lu. Cette entrée part avec `chiffrages-tiers-2026-12-28`, où `main` est refusionné sans changement de contenu.
+
+## 27/12/2026, 11 h 46 (horloge du système) : accords de Nicolas de 11 h 46, lot avancé au 27/12
+
+- Fusion de `chiffrages-tiers-2026-12-28`, effets montrés : « oui, meme dès ajd cest un gros lot ». Publiée le 27/12, second lot du jour : exception demandée par Nicolas à la règle d'une fusion par jour (26/12, 17 h 32), qui reste en vigueur. La branche garde son nom ; les dates écrites 28/12 dans les données et les textes passent au 27/12, et C-2026-12-28-01 et 02, jamais publiées, deviennent C-2026-12-27-03 et 04. Aucun montant ne change. Les références des contrôles sont reprises de `main` avant d'être récrites.
+- Branche principale du dépôt privé avancée jusqu'à `copies-2026-12-27` : « go ». Suppression des docs du projet `suggestion-signalements-2026-12-24` et `suggestion-comparaison-tiers-2026-12-25` : « go ».

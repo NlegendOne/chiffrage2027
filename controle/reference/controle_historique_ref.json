@@ -6,7 +6,7 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
-"debut": "| 28/12/2026 | **Jean-Luc Mélenchon, chiffrages de l'Institut Montaigne de 2022.",
+"debut": "| 27/12/2026, second lot | **Jean-Luc Mélenchon, chiffrages de l'Institut Montai",
 "nombres": [
 "10",
 "2,3",
@@ -24,7 +24,7 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
-"debut": "| 28/12/2026, suite | **Marine Le Pen, impôt sur la fortune financière et logeme",
+"debut": "| 27/12/2026, second lot, suite | **Marine Le Pen, impôt sur la fortune financiè",
 "nombres": [
 "1,2",
 "2,5",
@@ -863,7 +863,7 @@
 },
 {
 "section": "### Résultats qui ont changé",
-"debut": "| 28 décembre 2026 | Jean-Luc Mélenchon | « Et le déficit ? » | Creuse le défici",
+"debut": "| 27 décembre 2026 | Jean-Luc Mélenchon | « Et le déficit ? » | Creuse le défici",
 "nombres": [
 "257,1",
 "279,6"
@@ -3115,6 +3115,28 @@
 },
 {
 "section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Le Pen : exonération des hausses de salaire de 10 % comptée 15 Md€ (I",
+"nombres": [
+"10",
+"15",
+"-97,38",
+"-112,38"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Marine Le Pen : hausses de salaire de 10 % sans cotisations patronales, une me",
+"nombres": [
+"10",
+"10",
+"15",
+"12",
+"-97,4",
+"-112,4"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
 "debut": "*En bref : Mélenchon : six mesures du livre-programme comptées, service citoyen ",
 "nombres": []
 },
@@ -3157,28 +3179,6 @@
 "8,8",
 "-112,4",
 "-114,9"
-]
-},
-{
-"section": "### Erreurs corrigées et données mises à jour",
-"debut": "*En bref : Le Pen : exonération des hausses de salaire de 10 % comptée 15 Md€ (I",
-"nombres": [
-"10",
-"15",
-"-97,38",
-"-112,38"
-]
-},
-{
-"section": "### Erreurs corrigées et données mises à jour",
-"debut": "**Marine Le Pen : hausses de salaire de 10 % sans cotisations patronales, une me",
-"nombres": [
-"10",
-"10",
-"15",
-"12",
-"-97,4",
-"-112,4"
 ]
 },
 {
