@@ -2527,3 +2527,10 @@ Fusion de `debats-criteres-2026-12-27` sur `main` à 8 h 49 (1718c46a), accord d
 
 - Fusion de `chiffrages-tiers-2026-12-28`, effets montrés : « oui, meme dès ajd cest un gros lot ». Publiée le 27/12, second lot du jour : exception demandée par Nicolas à la règle d'une fusion par jour (26/12, 17 h 32), qui reste en vigueur. La branche garde son nom ; les dates écrites 28/12 dans les données et les textes passent au 27/12, et C-2026-12-28-01 et 02, jamais publiées, deviennent C-2026-12-27-03 et 04. Aucun montant ne change. Les références des contrôles sont reprises de `main` avant d'être récrites.
 - Branche principale du dépôt privé avancée jusqu'à `copies-2026-12-27` : « go ». Suppression des docs du projet `suggestion-signalements-2026-12-24` et `suggestion-comparaison-tiers-2026-12-25` : « go ».
+
+## 27/12/2026, 12 h 02 (horloge du système) : second lot du 27/12 en ligne
+
+- Fusion de `chiffrages-tiers-2026-12-28` sur `main` à 11 h 59 (1aab1b85), accord de Nicolas de 11 h 46. Arbre identique à la branche, chaîne verte. Vérifié en ligne : accueil, Jean-Luc Mélenchon, Marine Le Pen, Nicolas Dupont-Aignan, corrections, rapport, le budget et méthode identiques au dépôt à l'octet près (requêtes sans cache), page de Jean-Luc Mélenchon ouverte, titre lu.
+- En redatant : le site généré la nuit contenait un dossier d'archive `versions/2026-12-28` et des dates du plan du site au 28, jamais publiés. Le dossier `site/` a été repris de `main` puis régénéré. Pour avancer la date d'un lot : reprendre `site/` et les deux références de contrôle de `main`, puis rejouer la chaîne complète.
+- Dépôt privé : branche principale à bee2405e, sans réécriture. Toutes les branches de copies y sont contenues ; `test-auto-2026-12-08` ne l'est pas.
+- Suggestions du 24 et du 25/12, relues avant suppression : une seule piste sans trace, à instruire. Fabien Roussel, 80 Md€ de recettes par an, dont l'ISF rétabli et la fin du prélèvement forfaitaire unique (franceinfo, 12/11/2026, une seule source), à dater face aux 80 Md€ de niches et de fraude du Plan Climat du 14/12.
