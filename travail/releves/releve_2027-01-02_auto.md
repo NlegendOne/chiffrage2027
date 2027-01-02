@@ -50,3 +50,13 @@ Avant toute modification : chaîne sans le site conforme, relevé « aucun chang
 - La recherche de presse est un relevé de secours, plus court que la veille habituelle (six recherches par candidat).
 - Les pages du site d'Attal ont été lues par extraction du texte et comparaison automatique, les lettres aux professions en entier.
 - La pièce jointe d'un courriel (24 pages) a été lue par extraction : début, fin, recherche de toute mention du site.
+
+---
+
+## Rectification de 12 h 19 : la veille du matin existait
+
+Le relevé de la veille a été écrit dans le projet vers 11 h 43, une minute après la lecture du projet par la tâche. Il est versé (`veille/2027-01-02.md`) ; la recherche de la tâche est gardée (`veille/2027-01-02_recherche_de_secours.md`). Ce qui est écrit plus haut sur une veille absente est faux.
+
+Rapprochement (registre, A-2027-01-02-12 à 17) : les deux relevés concordent sur les plans des sites, le budget et les notices. La veille apporte en plus : une seconde source de presse pour le plan de l'eau de Teddy Riner (le chiffre n'est plus à une seule source ; à lire et à citer par la production) ; les documents de la version 2 du Plan Climat du PCF, publiés le 26/12/2026 (lot à part, second relevé à l'aveugle) ; une page thématique de Dominique de Villepin lue dans le navigateur, dont les chiffres sont ceux des lignes en place ; le soutien de Daniel Fasquelle à David Lisnard ; la fenêtre de trois mois des notices relue en entier ; les paramètres sociaux et fiscaux au 1er janvier 2027. Le verdict du lot ne change pas : aucune donnée de la grille ne bouge.
+
+Pages à ouvrir à la main, précisé : melenchon2027.fr présente une page de vérification dans le navigateur aussi, elle ne se contourne pas ; lafrancehumaniste.fr se lit dans le navigateur, une page sur quarante-neuf l'a été.

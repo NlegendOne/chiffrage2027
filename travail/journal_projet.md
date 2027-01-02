@@ -588,3 +588,9 @@ Détail daté des opérations de la mise à jour de novembre. Les décisions cor
 - Erreur de manipulation, sans conséquence : un `git stash` suivi de `git stash pop` a vidé l'index avant la seconde chaîne ; l'identité des fichiers a été vérifiée par une troisième chaîne, arbre indexé comparé avant et après. Première occurrence, aucune consigne ajoutée.
 - Contrôles conformes, chaîne complète rejouée sans fichier modifié. Détail : `releves/releve_2027-01-02_auto.md`.
 - Consignes : aucune ajoutée, aucune retirée.
+
+### 02/01/2027, 12 h 19 (horloge du système) : veille du matin retrouvée
+
+- Erreur de la tâche : elle a lu le projet à 11 h 42, la veille y a écrit son relevé vers 11 h 43 ; la tâche l'a crue absente et l'a écrit dans son relevé, son journal et son compte rendu. Signalé par Nicolas. Le relevé de la veille est versé (`veille/2027-01-02.md`), la recherche de secours gardée à côté. Première occurrence : aucune consigne ajoutée ; à dire à Nicolas, la tâche devrait relire le doc de veille avant de conclure qu'il manque.
+- Rapprochement des deux relevés : registre A-2027-01-02-12 à 17. Rien n'est saisi ; le lot du jour ne change pas. À la production : plan de l'eau de Teddy Riner (deux sources de presse), Plan Climat version 2 du PCF.
+- Réponses de Nicolas dans la session : ordre de fusion accepté (branche de la production d'abord) ; courriel « Audit LFI » déjà répondu par un autre canal ; sites à ouvrir par son navigateur : la session de la tâche n'en a pas, et melenchon2027.fr y présente une page de vérification.
