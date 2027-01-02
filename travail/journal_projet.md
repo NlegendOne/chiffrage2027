@@ -610,3 +610,8 @@ Détail daté des opérations de la mise à jour de novembre. Les décisions cor
 
 - `contre-expertise-2026-12-28` puis `maj-auto-2027-01-02`, dans l'ordre demandé par Nicolas ; lot daté du 02/01/2027 (registre du même jour). Conflits résolus table par table, `site/` et `sorties/` régénérés.
 - Consignes : aucune ajoutée, aucune retirée.
+
+### 02/01/2027, 13 h 35 (horloge du système) : lot du 02/01/2027 en ligne
+
+- Les deux branches sont fusionnées sur `main` (c4c80b31) et vérifiées en ligne. Cette entrée et celle du registre sont sur `registre-fusion-2027-01-02`, qui part avec le prochain lot.
+- Consignes : aucune ajoutée, aucune retirée.

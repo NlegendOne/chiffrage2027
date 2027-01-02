@@ -2626,3 +2626,9 @@ Consigne de Nicolas du 02/01/2027 : lire lafrancehumaniste.fr et melenchon2027.f
 - Sources : aucun numéro en double (S684 à S696, puis S697 à S701) ; seul l'ordre d'affichage est renuméroté.
 - `site/`, `sorties/` et les deux références de contrôle ont été repris de `main`, puis régénérés par la chaîne : le relevé des changements compare bien à la version en ligne.
 - Aucune valeur, aucune règle, aucune lecture n'a été modifiée par la réunion des deux branches.
+
+## 02/01/2027, 13 h 35 (horloge du système) : lot du 02/01/2027 en ligne
+
+- Fusion de `contre-expertise-2026-12-28`, puis de `maj-auto-2027-01-02`, sur `main` à 13 h 33 (c4c80b31), en une seule mise en ligne ; accords nommés de Nicolas de 13 h 28 et de 13 h 21. Chaîne complète jouée trois fois, sans fichier modifié.
+- Vérifié en ligne : quinze adresses, dont l'accueil, les fiches de Fabien Roussel, David Lisnard, Dominique de Villepin, Jean-Luc Mélenchon et Gabriel Attal, corrections, rapport, le budget, « Et pour moi ? », « En bref » et l'adresse datée du jour, identiques au dépôt à l'octet près (requêtes sans cache) ; `versions/2026-12-28` n'existe pas en ligne (404 attendu). Accueil et page de Fabien Roussel ouverts dans Chrome, titres lus.
+- Dépôt privé : `copies-2026-12-28` et `copies-maj-auto-2027-01-02` ne sont pas dans la branche principale ; l'avancer demande un accord nommé.
