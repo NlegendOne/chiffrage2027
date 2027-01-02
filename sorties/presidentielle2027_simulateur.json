@@ -1,6 +1,6 @@
 {
   "meta": {
-    "date_recherche": "2026-12-27",
+    "date_recherche": "2026-12-28",
     "version": "données du 12/12/2026 (méthode gelée le 15/11/2026 ; corrections du 29 novembre et du 5 décembre 2026 : dernières sources relues sur les documents, agrégateurs retirés, six cas laissés ouverts tranchés ; une erreur d'attribution corrigée et un repère introuvable retiré ; fiche de Gabriel Attal refaite sur sa brochure du 2 décembre 2026 ; précisions de méthode du 5 décembre 2026, dont un seuil de 3 % sous lequel un écart est tenu pour nul ; soldes modifiés pour Gabriel Attal, David Lisnard, Jean-Luc Mélenchon, Édouard Philippe, Bruno Retailleau, Marine Tondelier et Éric Zemmour ; une lettre modifiée, « Chiffres fiables ? » de Gabriel Attal, de D à C ; variantes de calcul et libellés de cinq verdicts corrigés le 6 décembre 2026, sans solde ni lettre modifiés ; précédente version publiée : données du 28/11/2026)",
     "perimetre": "Élection présidentielle française des 11 et 25 avril 2027. Depuis le 10/12/2026, le dossier analyse les candidats déclarés qui obtiennent au moins 2 % des suffrages exprimés dans au moins une hypothèse de premier tour d'un sondage d'intentions de vote publié dans les trois derniers mois, dont la notice est déposée à la Commission des sondages (méthode, § 1). Jusque-là, il analysait les candidats au-dessus de 3 % de moyenne des sondages et des candidats ajoutés par l'auteur (liste du 15/11/2026). Un candidat qui ne remplit plus le critère garde sa fiche, hors grille, avec son statut daté.",
     "reference_pib": {
@@ -184,7 +184,7 @@
       "S326",
       "S327"
     ],
-    "date_mise_a_jour": "2026-12-27",
+    "date_mise_a_jour": "2026-12-28",
     "sources_lot_correctif_r32": [
       "S345",
       "S346",
@@ -1213,17 +1213,17 @@
           "nature": "Négatif : Hausse dépenses",
           "chiffre_candidat_md": 0.7,
           "categorie": "sous-estimé",
-          "verdict": "sous-estimé de 0,23 à 0,56 Md€",
-          "repere": "Coût du permis B : 1 335 € en boîte manuelle (Codes Rousseau, février 2026, cité par Sud Radio) ; 1 800 € (coût moyen retenu par la CAF, 2025). 700 000 x 1 335 € = 0,93 Md€, x 1 800 € = 1,26 Md€ (calcul de l'auteur). Le dossier annonce 0,7 Md€.",
-          "origine_comparaison": "calcul de l'auteur à partir de prix publiés",
+          "verdict": "sous-estimé de 0,23 à 0,68 Md€",
+          "repere": "Coût du permis B : 1 335 € en boîte manuelle (Codes Rousseau, février 2026, cité par Sud Radio) ; 1 967 € dépensés en moyenne par les candidats reçus à la fin de 2025 (inspection générale de l'administration, avril 2026, p. 44). 700 000 x 1 335 € = 0,93 Md€, x 1 967 € = 1,38 Md€ (calcul de l'auteur). Le dossier annonce 0,7 Md€.",
+          "origine_comparaison": "calcul de l'auteur à partir de prix publiés et d'une donnée officielle",
           "annee_comparaison": "2025 et 2026",
-          "traitement_solde_2032": "Le dossier annonce un coût de 0,7 Md€. Nous comptons 0,93 Md€ (700 000 jeunes x 1 335 € par permis, Codes Rousseau, février 2026). Autre hypothèse : 1,26 Md€ (1 800 € par permis, coût moyen retenu par la CAF).",
+          "traitement_solde_2032": "Le dossier annonce un coût de 0,7 Md€. Nous comptons 0,93 Md€ (700 000 jeunes x 1 335 € par permis, Codes Rousseau, février 2026). Autre hypothèse : 1,38 Md€ (1 967 €, dépense moyenne des candidats reçus à la fin de 2025 ; inspection générale de l'administration, avril 2026). Historique : jusqu'au 27/12/2026, 1,26 Md€ dans l'autre hypothèse (1 800 €, coût moyen retenu par la CAF).",
           "fragile": false,
           "compte_pour_il_dit_vrai": true,
           "ecart_min_md": 0.23,
-          "ecart_max_md": 0.56,
+          "ecart_max_md": 0.68,
           "repere_min_md": 0.93,
-          "repere_max_md": 1.26
+          "repere_max_md": 1.38
         },
         {
           "id": "RN25-27",
@@ -3073,9 +3073,9 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -279.55,
-          "solde_2032_points": -9.26,
-          "solde_avec_fragiles_md": -264.55,
+          "solde_2032_md": -279.46,
+          "solde_2032_points": -9.25,
+          "solde_avec_fragiles_md": -264.46,
           "solde_avec_fragiles_points": -8.76,
           "part_du_chemin": null,
           "mesures_fragiles": [
@@ -3090,7 +3090,7 @@
             "solde_points": 0.54,
             "annonces_chiffrees": 34,
             "mention": null,
-            "ecart_md": 295.9,
+            "ecart_md": 295.81,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -3102,7 +3102,7 @@
               },
               {
                 "poste": "chiffres corrigés par un repère",
-                "montant_md": 61.59
+                "montant_md": 61.5
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
@@ -3117,7 +3117,7 @@
             "annonce_globale": null,
             "bilan_candidat": null
           },
-          "solde_strict_md": -279.55,
+          "solde_strict_md": -279.46,
           "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
@@ -3126,9 +3126,9 @@
           "lignes_confrontees": 16,
           "mention": null,
           "montant_confronte_md": 119.0,
-          "ecarts_md": 61.591,
-          "taux": 0.51757,
-          "calcul": "61,591 ÷ 119,0 = 51,8 %"
+          "ecarts_md": 61.505,
+          "taux": 0.51685,
+          "calcul": "61,505 ÷ 119,0 = 51,7 %"
         },
         "transparence": {
           "oui": 4,
@@ -3486,17 +3486,17 @@
           "nature": "coût",
           "chiffre_candidat_md": 1.0,
           "categorie": "sous-estimé",
-          "verdict": "sous-estimé d'au moins 1,0 Md€",
-          "repere": "Plan d'investissement « BTP et logement » (24/09/2026), p. 12-13 : remplacement de 400 000 chaudières au fioul et de 350 000 chaudières à gaz par an ; coût pour l'État : 1 Md€ par an. Repère : (750 000 - 187 425 gestes aidés en 2025) x 3 622 €, aide moyenne par geste de l'Anah (chiffres clés 2024) = 2,038 Md€ ; même calcul que chez Marine Tondelier (calcul de l'auteur).",
+          "verdict": "sous-estimé d'au moins 0,95 Md€",
+          "repere": "Plan d'investissement « BTP et logement » (24/09/2026), p. 12-13 : remplacement de 400 000 chaudières au fioul et de 350 000 chaudières à gaz par an ; coût pour l'État : 1 Md€ par an. Repère : (750 000 - 140 569) x 3 203 € = 1,952 Md€ (calcul de l'auteur) : 187 425 logements aidés pour un geste en 2025, dont 75 % pour le chauffage ou l'eau chaude (annexe au projet de loi de finances pour 2027), aide moyenne de 3 203 € (Anah, chiffres clés 2025).",
           "origine_comparaison": "calcul de l'auteur à partir de données officielles (Anah)",
-          "annee_comparaison": "2024",
-          "traitement_solde_2032": "Le candidat écrit : « Nous viserons le remplacement de 400 000 chaudières au fioul par an [...] et de 350 000 chaudières à gaz par an » (plan BTP, p. 12-13). Coût du candidat pour l'État : 1 Md€ par an (« Sortie des chaudières fioul et diminution du nombre de chaudières à gaz »). C'est la même mesure que les changements de chauffage de Marine Tondelier, avec le même repère (même grille pour tous les candidats) : (750 000 - 187 425 gestes aidés en 2025) x 3 622 € (aide moyenne par geste, Anah, chiffres clés 2024) = 2,038 Md€. La ligne est confrontée (écart de 1,038 Md€), et nous comptons le repère (méthode, § 2 ; précédent des rénovations). Historique : jusqu'au 06/12/2026, la mesure était dans la ligne des plans.",
+          "annee_comparaison": "2025",
+          "traitement_solde_2032": "Le candidat écrit : « Nous viserons le remplacement de 400 000 chaudières au fioul par an [...] et de 350 000 chaudières à gaz par an » (plan BTP, p. 12-13). Coût du candidat pour l'État : 1 Md€ par an (« Sortie des chaudières fioul et diminution du nombre de chaudières à gaz »). C'est la même mesure que les changements de chauffage de Marine Tondelier, avec la même méthode de calcul : (750 000 - 140 569 logements déjà aidés pour leur chauffage ou leur eau chaude en 2025) x 3 203 € (aide moyenne par logement en 2025, Anah) = 1,952 Md€. La ligne est confrontée (écart de 0,952 Md€), et nous comptons le repère (méthode, § 2 ; précédent des rénovations). Historique : jusqu'au 06/12/2026, la mesure était dans la ligne des plans ; jusqu'au 27/12/2026, 2,038 Md€, avec l'aide moyenne de 2024 et tous les gestes aidés, isolation comprise.",
           "fragile": false,
           "compte_pour_il_dit_vrai": true,
-          "ecart_min_md": 1.038,
-          "ecart_max_md": 1.038,
-          "repere_min_md": 2.038,
-          "repere_max_md": 2.038
+          "ecart_min_md": 0.952,
+          "ecart_max_md": 0.952,
+          "repere_min_md": 1.952,
+          "repere_max_md": 1.952
         },
         {
           "id": "M-location",
@@ -4450,25 +4450,25 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -41.72,
+          "solde_2032_md": -41.75,
           "solde_2032_points": -1.38,
-          "solde_avec_fragiles_md": -41.72,
+          "solde_avec_fragiles_md": -41.75,
           "solde_avec_fragiles_points": -1.38,
           "part_du_chemin": null,
           "mesures_fragiles": [],
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "totaux non détaillés crédités",
-              "solde_md": 86.49,
+              "solde_md": 86.46,
               "lettre": "A",
-              "solde_avec_fragiles_md": 86.49,
+              "solde_avec_fragiles_md": 86.46,
               "lettre_avec_fragiles": "A"
             },
             {
               "variante": "floues et totaux non détaillés crédités",
-              "solde_md": 86.49,
+              "solde_md": 86.46,
               "lettre": "A",
-              "solde_avec_fragiles_md": 86.49,
+              "solde_avec_fragiles_md": 86.46,
               "lettre_avec_fragiles": "A"
             }
           ],
@@ -4477,7 +4477,7 @@
             "solde_points": 4.8,
             "annonces_chiffrees": 6,
             "mention": null,
-            "ecart_md": 186.72,
+            "ecart_md": 186.75,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -4489,7 +4489,7 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": -6.72
+                "montant_md": -6.69
               },
               {
                 "poste": "autres lectures de l'auteur",
@@ -4510,7 +4510,7 @@
               "pourquoi": "son seul coût chiffré vient en moins : fonds d'adaptation (2) ; ses 50 Md€ de baisse des impôts de production et ses 50 Md€ de baisse des aides aux entreprises s'annulent"
             }
           },
-          "solde_strict_md": -41.72,
+          "solde_strict_md": -41.75,
           "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
@@ -4909,18 +4909,18 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -87.66,
+          "solde_2032_md": -87.68,
           "solde_2032_points": -2.9,
-          "solde_avec_fragiles_md": -87.66,
+          "solde_avec_fragiles_md": -87.68,
           "solde_avec_fragiles_points": -2.9,
           "part_du_chemin": null,
           "mesures_fragiles": [],
           "variantes_qui_changent_la_lettre": [
             {
               "variante": "Les trois étages du tableau lus comme des niveaux annuels et crédités en entier (150 Md€)",
-              "solde_md": 40.49,
+              "solde_md": 40.47,
               "lettre": "B",
-              "solde_avec_fragiles_md": 40.49,
+              "solde_avec_fragiles_md": 40.47,
               "lettre_avec_fragiles": "B"
             }
           ],
@@ -4929,7 +4929,7 @@
             "solde_points": 0.98,
             "annonces_chiffrees": 10,
             "mention": null,
-            "ecart_md": 117.31,
+            "ecart_md": 117.33,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -4941,7 +4941,7 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 22.45
+                "montant_md": 22.47
               },
               {
                 "poste": "hausse déjà votée, commune à tous",
@@ -4958,7 +4958,7 @@
               "pourquoi": "98 de ces 150 Md€ sont des « économies cumulées sur la période 2029-2032 », ramenées ici à une année (24,5, soit 73,5 de moins) ; ses coûts chiffrés viennent en moins : suppression de la CSG sur les salaires (40), part publique du plan d'intelligence artificielle (7,7), revalorisation des professeurs (2,5), 1 000 € à la naissance (0,66)"
             }
           },
-          "solde_strict_md": -97.66,
+          "solde_strict_md": -97.68,
           "credite_au_seul_chiffre_md": 10.0
         },
         "il_dit_vrai": {
@@ -6655,10 +6655,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -250.19,
-          "solde_2032_points": -8.28,
-          "solde_avec_fragiles_md": -247.4,
-          "solde_avec_fragiles_points": -8.19,
+          "solde_2032_md": -256.44,
+          "solde_2032_points": -8.49,
+          "solde_avec_fragiles_md": -253.65,
+          "solde_avec_fragiles_points": -8.4,
           "part_du_chemin": null,
           "mesures_fragiles": [
             {
@@ -6676,7 +6676,7 @@
             "solde_points": 0.13,
             "annonces_chiffrees": 15,
             "mention": null,
-            "ecart_md": 253.99,
+            "ecart_md": 260.24,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -6692,7 +6692,7 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 46.13
+                "montant_md": 52.38
               },
               {
                 "poste": "autres lectures de l'auteur",
@@ -6707,7 +6707,7 @@
             "annonce_globale": null,
             "bilan_candidat": null
           },
-          "solde_strict_md": -253.19,
+          "solde_strict_md": -259.44,
           "credite_au_seul_chiffre_md": 3.0
         },
         "il_dit_vrai": {
@@ -6913,7 +6913,7 @@
           "repere": "Fin de la politique de la ville : 0,751 à 1,707 Md€ (crédits de l'État au PLF 2027 ; dépenses propres de la politique de la ville en 2032, renouvellement urbain compris). Le candidat n'annonce pas sa suppression : cette fourchette est une borne haute. Écart : de 3,293 à 5 Md€ (5 - 1,707 ; 5 - 0).",
           "origine_comparaison": "données officielles (Sénat, PLF 2027 et rapport n° 616) ; calcul de l'auteur",
           "annee_comparaison": "2027 et 2032",
-          "traitement_solde_2032": "Le candidat annonce 5 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Il ne dit pas supprimer la politique de la ville : comme pour la réforme annoncée par Marine Le Pen, la fourchette de sa suppression (0,751 à 1,707 Md€ : crédits de l'État au PLF 2027, à dépenses propres en 2032, renouvellement urbain compris ; calcul de l'auteur) sert de borne haute. Nous comptons 1,707 Md€, avec le plus petit écart de nos fourchettes (3,293 Md€) : notre incertitude profite au candidat. Autre hypothèse : 0 Md€, la mesure n'ayant pas de taille (écart de 5 Md€). Historique : ligne entrée le 14/12/2026 ; jusque-là, cette économie était comprise dans le total non détaillé.",
+          "traitement_solde_2032": "Le candidat annonce 5 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Il ne dit pas supprimer la politique de la ville : comme pour la réforme annoncée par Marine Le Pen, la fourchette de sa suppression (0,751 à 1,707 Md€ : crédits de l'État au PLF 2027, à dépenses propres en 2032, renouvellement urbain compris ; calcul de l'auteur) sert de borne haute. Nous comptons 1,707 Md€, avec le plus petit écart de nos fourchettes (3,293 Md€) : notre incertitude profite au candidat. Autre hypothèse : 0 Md€, la mesure n'ayant pas de taille (écart de 5 Md€). Une partie de ces dépenses resterait due : selon le Sénat, les opérations de renouvellement urbain seront toutes engagées en 2027 et payées jusqu'en 2034 ; l'autre hypothèse les laisse de côté. Historique : ligne entrée le 14/12/2026 ; jusque-là, cette économie était comprise dans le total non détaillé.",
           "fragile": false,
           "compte_pour_il_dit_vrai": true,
           "ecart_min_md": 3.293,
@@ -7688,7 +7688,7 @@
           "repere": "Ce qui disparaît avec la politique de la ville, ce sont ses dépenses propres, pas les crédits de droit commun que le document de politique transversale « Ville » recense dans les quartiers (prestations, écoles, police : 19,98 Md€ au PLF 2026, dont 12,62 Md€ de prime d'activité et autres prestations ; selon le Sénat, cette « évaluation ne peut pas être considérée comme un chiffrage réel »). Repère de 0,751 Md€, crédits de l'État au PLF 2027 (programme 147, 0,6191 ; dotation politique de la ville, 0,1316 en crédits de paiement ; Sénat, rapports généraux du 19/11/2026), à 1,707 Md€ en 2032 (calcul de l'auteur) : programme 147 hors contribution de l'État au renouvellement urbain (0,4905), paiements du nouveau programme national de renouvellement urbain (NPNRU) par l'ANRU, quelle que soit leur ressource (État, Action Logement, bailleurs ; 4,6 Md€ de 2028 à 2032 selon le Sénat, rapport d'information n° 616, soit 0,92 par an), dotation politique de la ville (0,1316) et dépenses fiscales de la politique de la ville encore en vigueur en 2032 (0,165 : nouvelle exonération en quartier prioritaire, 0,155 à terme, et foncière solidaire, 0,010 ; l'abattement de taxe foncière prend fin en 2031 et le coût de l'exonération des zones franches en 2032 n'est pas trouvé). L'ANRU, Action Logement Services et la Caisse de garantie du logement locatif social sont des administrations publiques (Insee, liste des ODAC, 2023). Écart : de 6,293 à 7,249 Md€ (8 - 1,707 ; 8 - 0,751).",
           "origine_comparaison": "données officielles (Sénat, PLF 2027 et rapport n° 616) ; calcul de l'auteur",
           "annee_comparaison": "2027 et 2032",
-          "traitement_solde_2032": "Le plan annonce 7 Md€. Nous comptons 1,707 Md€, avec le plus petit écart de nos fourchettes (5,293 Md€) : notre incertitude profite au candidat. Autre hypothèse : 0,751 Md€ (écart de 6,249 Md€). Historique : 8 Md€ dans la version du 07/12/2026.",
+          "traitement_solde_2032": "Le plan annonce 7 Md€. Nous comptons 1,707 Md€, avec le plus petit écart de nos fourchettes (5,293 Md€) : notre incertitude profite au candidat. Autre hypothèse : 0,751 Md€ (écart de 6,249 Md€). Une partie de ces dépenses resterait due : selon le Sénat, les opérations de renouvellement urbain seront toutes engagées en 2027 et payées jusqu'en 2034 ; l'autre hypothèse les laisse de côté. Historique : 8 Md€ dans la version du 07/12/2026.",
           "fragile": false,
           "compte_pour_il_dit_vrai": true,
           "ecart_min_md": 5.293,
@@ -9817,10 +9817,10 @@
         "ca_tient": {
           "lettre": "D",
           "lettre_avec_fragiles": "D",
-          "solde_2032_md": -218.98,
-          "solde_2032_points": -7.25,
-          "solde_avec_fragiles_md": -218.98,
-          "solde_avec_fragiles_points": -7.25,
+          "solde_2032_md": -184.28,
+          "solde_2032_points": -6.1,
+          "solde_avec_fragiles_md": -184.28,
+          "solde_avec_fragiles_points": -6.1,
           "part_du_chemin": null,
           "mesures_fragiles": [],
           "variantes_qui_changent_la_lettre": [],
@@ -9829,7 +9829,7 @@
             "solde_points": 0.42,
             "annonces_chiffrees": 14,
             "mention": null,
-            "ecart_md": 231.58,
+            "ecart_md": 196.88,
             "postes": [
               {
                 "poste": "économies et recettes non détaillées ou non créditées",
@@ -9841,7 +9841,7 @@
               },
               {
                 "poste": "mesures que le candidat ne chiffre pas",
-                "montant_md": 181.18
+                "montant_md": 146.48
               },
               {
                 "poste": "autres lectures de l'auteur",
@@ -9858,7 +9858,7 @@
               "pourquoi": "le bilan ne porte que sur le « circuit 3 » ; ses autres montants s'y ajoutent : profits des entreprises nationalisées (+17,6), aides à la construction (-15), police (-1) ; les 90 000 enseignants et les 3,5 Md€ pris à la défense s'annulent ; il compte les 60 Md€ de la fraude « à plein régime », alors qu'il ne les attend qu'« au bout d'une dizaine d'années » : ils n'entrent pas dans notre total de 2032"
             }
           },
-          "solde_strict_md": -218.98,
+          "solde_strict_md": -184.28,
           "credite_au_seul_chiffre_md": 0.0
         },
         "il_dit_vrai": {
@@ -9883,7 +9883,7 @@
             {
               "critere": "Total en euros",
               "oui": false,
-              "justification": "Aucun total du programme ; le Plan Climat totalise seulement son « circuit 3 » (73 Md€ de dépenses courantes, 144 Md€ de recettes, « un excédent d'environ 71 Md€ ») et le volet scolaire du Plan Jeunesse (8,5 Md€ par an)."
+              "justification": "Aucun total du programme ; le Plan Climat totalise seulement son « circuit 3 » (73 Md€ de dépenses courantes, 144 Md€ de recettes, « un excédent d'environ 71 Md€ ») et le volet scolaire du Plan Jeunesse (8,5 Md€ par an). À l'oral, le 12 novembre 2026, il a annoncé 80 Md€ par an de recettes, sans détail (S684)."
             },
             {
               "critere": "Total détaillé à plus de moitié",
@@ -9914,8 +9914,8 @@
         },
         "remarques": [
           "Documents lus le 19/12/2026 et relevés deux fois, la seconde sans voir la première ; aucun écart de montant entre les deux relevés. Le Plan Climat « Empreinte 2050 » est un document du PCF, de son mouvement de jeunesse et d'une revue, présenté par le candidat le 14/12/2026 et lié depuis son site : il est lu comme un document du candidat. Sa version intégrale, à laquelle le résumé renvoie, n'a pas été trouvée.",
-          "Plusieurs mesures changent d'un document à l'autre : le bâti scolaire (5 Md€ par an de prêts dans le Plan Jeunesse, Fonds vert à 10 Md€ par an dans le Plan Climat), la rénovation des logements (5 Md€ de plus par an, ou 5 + 5 Md€, à l'oral ; Anah à 30 Md€ par an dans le Plan Climat), les réacteurs (20 EPR2 et 12 petits réacteurs, ou 20 réacteurs), TotalEnergies (nationalisation, ou entrée au capital). Le document le plus récent est seul analysé. Le budget de la défense est à la fois « gelé » et diminué de 3,5 Md€ pour l'école : le gel, au niveau de 2026, est seul retenu.",
-          "Mesures non chiffrées (rien n'est compté, ce ne sont pas des coûts nuls) : revalorisation « immédiate » des pensions, statut des AESH, 32 heures de cours, médecins scolaires, allocation d'autonomie étudiante, carburant à 1,60 €, cotisation des revenus financiers et contribution des grandes fortunes, coût du taux zéro du fonds de 500 Md€, et plusieurs promesses sans montant (audiovisuel public, communes, ministères, assurance, autoroutes).",
+          "Plusieurs mesures changent d'un document à l'autre : le bâti scolaire (5 Md€ par an de prêts dans le Plan Jeunesse, Fonds vert à 10 Md€ par an dans le Plan Climat), la rénovation des logements (5 Md€ de plus par an, ou 5 + 5 Md€, à l'oral ; Anah à 30 Md€ par an dans le Plan Climat), les réacteurs (20 EPR2 et 12 petits réacteurs, ou 20 réacteurs), TotalEnergies (nationalisation, ou entrée au capital). Le document le plus récent est seul analysé. Le budget de la défense est à la fois « gelé » et diminué de 3,5 Md€ pour l'école : le gel, au niveau de 2026, est seul retenu. Ses recettes aussi : 80 Md€ par an à l'oral, le 12 novembre 2026 (impôt sur la fortune, flat tax, impôts des entreprises, fraude), puis 144 Md€ dans le Plan Climat du 14 décembre (exonérations de cotisations, niches, fraude). Les mesures nommées à l'oral sont comptées quand elles ont un repère ; le total de 80 Md€ ne l'est pas.",
+          "Mesures non chiffrées (rien n'est compté, ce ne sont pas des coûts nuls) : revalorisation « immédiate » des pensions, statut des AESH, 32 heures de cours, médecins scolaires, allocation d'autonomie étudiante, carburant à 1,60 €, cotisation des revenus financiers, impôt sur les sociétés relevé pour les grandes entreprises, impôts de production autres que la CVAE, coût du taux zéro du fonds de 500 Md€, et plusieurs promesses sans montant (audiovisuel public, communes, ministères, assurance, autoroutes).",
           "Mesures sans effet budgétaire chiffrable, citées sans ligne : égalité salariale entre femmes et hommes en un an, 60 % de la commande publique aux entreprises françaises, aides publiques conditionnées à l'emploi et à l'écologie, suppression de Parcoursup et de MonMaster, congé payé en cas de chaleur extrême, retour de l'eau en régie publique, service public vétérinaire, production d'un million de véhicules électriques en France."
         ],
         "documents_lus": [
@@ -9931,7 +9931,8 @@
           "S567",
           "S568",
           "S569",
-          "S202"
+          "S202",
+          "S684"
         ]
       },
       "lignes_verifiees": [
@@ -13403,7 +13404,7 @@
       "titre": "Focus n° 124 : Comment stabiliser la dette publique ? (taxe Zucman : 18,26 Md€ mécaniques, 4,75 Md€ effectifs, p. 15)",
       "auteur": "Conseil d'analyse économique",
       "date": "2025-10",
-      "url": "https://cae-eco.fr/static/pdf/Focus_124_Fipu_251016.pdf"
+      "url": "https://cae-eco.fr/static/pdf/Focus_124_Fipu_2510231.pdf"
     },
     {
       "id": "S344",
@@ -15700,6 +15701,97 @@
       "auteur": "Institut Montaigne",
       "date": "2024",
       "url": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/supprimer-la-tva-sur-les-produits-de-premiere-necessite/"
+    },
+    {
+      "id": "S684",
+      "titre": "Grand oral de franceinfo du 12 novembre 2026 : 80 Md€ de recettes par an, fin de la flat tax, CVAE rétablie (25 min 46 à 27 min 16)",
+      "auteur": "PCF, chaîne vidéo",
+      "date": "2026-11-12",
+      "url": "https://www.youtube.com/watch?v=cIyz-YCcRQk"
+    },
+    {
+      "id": "S685",
+      "titre": "Fabien Roussel propose 60 000 « policiers, gendarmes et douaniers » de proximité (80 Md€ de recettes, dont l'ISF rétabli)",
+      "auteur": "franceinfo",
+      "date": "2026-11-12",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html"
+    },
+    {
+      "id": "S686",
+      "titre": "Rapport 2026 : hausse du SMIC, gel du barème des allègements et finances publiques (p. 222 à 226 ; tableau V.A6, p. 240)",
+      "auteur": "Groupe d'experts sur le SMIC",
+      "date": "2026-11-27",
+      "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/2026/2026-12-11%20-%20Rapport%20SMIC/Rapport_Smic_2026_11_12_26_final_0.pdf"
+    },
+    {
+      "id": "S687",
+      "titre": "Rapport n° 144 (2026-2027) sur le projet de loi de financement de la sécurité sociale pour 2027, tome II : gel du SMIC pris en compte pour les allègements (p. 70 et 77 à 85)",
+      "auteur": "Sénat, commission des affaires sociales",
+      "date": "2026-11",
+      "url": "https://www.senat.fr/rap/l26-144-2/l26-144-21.pdf"
+    },
+    {
+      "id": "S688",
+      "titre": "DGFiP Statistiques n° 51 : l'impôt sur le bénéfice 2025 des entreprises (257 Md€ imposés à 25 %, 31 à 15 % ; graphique 2)",
+      "auteur": "DGFiP",
+      "date": "2026-09",
+      "url": "https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/0_publications/dgfip_statistiques/2026/num51_09/dgfip_stat_51_is-2025.pdf"
+    },
+    {
+      "id": "S689",
+      "titre": "Annexe de la note flash n° 1 : service civil obligatoire de 6 à 12 mois pour 600 000 jeunes, environ 3,5 Md€ (tableau A3, p. 4)",
+      "auteur": "France Stratégie",
+      "date": "2025-05-02",
+      "url": "https://www.strategie.gouv.fr/files/2025-05/FS-2025-NF01-Annexe_2mai15h.pdf"
+    },
+    {
+      "id": "S690",
+      "titre": "Chiffres clés 2025, aides aux ménages : 62 205 rénovations d'ampleur de logements individuels (40 429 €) et 58 101 logements en copropriété (12 001 €) ; aide par geste, 3 203 €",
+      "auteur": "Anah",
+      "date": "2026",
+      "url": "https://www.anah.gouv.fr/action/chiffres-cles-2025-menages"
+    },
+    {
+      "id": "S691",
+      "titre": "Réformer l'apprentissage et l'examen du permis de conduire : 1 967 € dépensés en moyenne par les candidats reçus à la fin de 2025 (p. 44)",
+      "auteur": "Inspection générale de l'administration",
+      "date": "2026-04",
+      "url": "https://www.vie-publique.fr/files/rapport/pdf/304214.pdf"
+    },
+    {
+      "id": "S692",
+      "titre": "Impact de la réduction de la durée d'indemnisation après une rupture conventionnelle : 730 à 900 M€ par an en régime de croisière (tableau 3)",
+      "auteur": "Unédic",
+      "date": "2026-10",
+      "url": "https://s3.eusc-de-east-1.amazonaws.eu/unedic-eks-prod-cms/2026/10/21/etude-d-impact-de-la-reduction-de-la-duree-de-droit-post-rupture-conventionnelle_uid_6ad8be68e1243.pdf"
+    },
+    {
+      "id": "S693",
+      "titre": "Contrats d'aide à l'emploi d'un assistant médical par année, France : 7 660 fin 2024, 9 304 fin 2025",
+      "auteur": "Assurance maladie",
+      "date": "2026",
+      "url": "https://data.ameli.fr/explore/assets/contrats-aide-assistantsmed-annuelle/view/"
+    },
+    {
+      "id": "S694",
+      "titre": "Rénovation énergétique des bâtiments, annexe au projet de loi de finances pour 2027 : 187 425 logements aidés par geste en 2025, dont 75 % pour le chauffage ou l'eau chaude (p. 18)",
+      "auteur": "Gouvernement",
+      "date": "2026-10",
+      "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1129795/file/28-Jaune%202027%20-%20R%C3%A9novation%20%C3%A9nerg%C3%A9tique%20des%20b%C3%A2timents.pdf"
+    },
+    {
+      "id": "S695",
+      "titre": "Politique française en faveur du développement, annexe au projet de loi de finances pour 2027 : aide de 0,37 % du revenu national en 2026, prévision (p. 20)",
+      "auteur": "Gouvernement",
+      "date": "2026-10",
+      "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1129666/file/1-DPT%202027%20-%20Politique%20fran%C3%A7aise%20en%20faveur%20du%20d%C3%A9veloppement.pdf"
+    },
+    {
+      "id": "S696",
+      "titre": "Fabien Roussel vise 500 000 recrutements dans les services publics (retour de l'impôt sur la fortune et de certains impôts de production)",
+      "auteur": "Entrevue",
+      "date": "2026-11-12",
+      "url": "https://entrevue.fr/politique/presidentielle-2027/presidentielle-2027-fabien-roussel-vise-500-000-recrutements/"
     }
   ]
 }

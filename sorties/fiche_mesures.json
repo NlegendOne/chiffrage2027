@@ -1329,10 +1329,10 @@
     "compte": "-0,93",
     "fragile": false,
     "facon": "confrontee",
-    "verdict": "Sous-estimé de 0,23 à 0,56 Md€",
+    "verdict": "Sous-estimé de 0,23 à 0,68 Md€",
     "detail": [
-     "Coût du permis B : 1 335 € en boîte manuelle (Codes Rousseau, février 2026, cité par Sud Radio) ; 1 800 € (coût moyen retenu par la CAF, 2025). 700 000 x 1 335 € = 0,93 Md€, x 1 800 € = 1,26 Md€ (calcul de l'auteur). Le dossier annonce 0,7 Md€. Origine : calcul de l'auteur à partir de prix publiés, 2025 et 2026.",
-     "Dans le solde de 2032 : Le dossier annonce un coût de 0,7 Md€. Nous comptons 0,93 Md€ (700 000 jeunes x 1 335 € par permis, Codes Rousseau, février 2026). Autre hypothèse : 1,26 Md€ (1 800 € par permis, coût moyen retenu par la CAF)."
+     "Coût du permis B : 1 335 € en boîte manuelle (Codes Rousseau, février 2026, cité par Sud Radio) ; 1 967 € dépensés en moyenne par les candidats reçus à la fin de 2025 (inspection générale de l'administration, avril 2026, p. 44). 700 000 x 1 335 € = 0,93 Md€, x 1 967 € = 1,38 Md€ (calcul de l'auteur). Le dossier annonce 0,7 Md€. Origine : calcul de l'auteur à partir de prix publiés et d'une donnée officielle, 2025 et 2026.",
+     "Dans le solde de 2032 : Le dossier annonce un coût de 0,7 Md€. Nous comptons 0,93 Md€ (700 000 jeunes x 1 335 € par permis, Codes Rousseau, février 2026). Autre hypothèse : 1,38 Md€ (1 967 €, dépense moyenne des candidats reçus à la fin de 2025 ; inspection générale de l'administration, avril 2026). Historique : jusqu'au 27/12/2026, 1,26 Md€ dans l'autre hypothèse (1 800 €, coût moyen retenu par la CAF)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3233,14 +3233,14 @@
     "libelle": "Sortie des chaudières : 400 000 au fioul et 350 000 au gaz remplacées par an",
     "annonce_md": -1.0,
     "annonce": "-1,0",
-    "compte_md": -2.038,
+    "compte_md": -1.952,
     "compte": "-2,0",
     "fragile": false,
     "facon": "confrontee",
-    "verdict": "Sous-estimé d'au moins 1,0 Md€",
+    "verdict": "Sous-estimé d'au moins 0,95 Md€",
     "detail": [
-     "Plan d'investissement « BTP et logement » (24/09/2026), p. 12-13 : remplacement de 400 000 chaudières au fioul et de 350 000 chaudières à gaz par an ; coût pour l'État : 1 Md€ par an. Repère : (750 000 - 187 425 gestes aidés en 2025) x 3 622 €, aide moyenne par geste de l'Anah (chiffres clés 2024) = 2,038 Md€ ; même calcul que chez Marine Tondelier (calcul de l'auteur). Origine : calcul de l'auteur à partir de données officielles (Anah), 2024.",
-     "Dans le solde de 2032 : Le candidat écrit : « Nous viserons le remplacement de 400 000 chaudières au fioul par an [...] et de 350 000 chaudières à gaz par an » (plan BTP, p. 12-13). Coût du candidat pour l'État : 1 Md€ par an (« Sortie des chaudières fioul et diminution du nombre de chaudières à gaz »). C'est la même mesure que les changements de chauffage de Marine Tondelier, avec le même repère (même grille pour tous les candidats) : (750 000 - 187 425 gestes aidés en 2025) x 3 622 € (aide moyenne par geste, Anah, chiffres clés 2024) = 2,038 Md€. La ligne est confrontée (écart de 1,038 Md€), et nous comptons le repère (méthode, § 2 ; précédent des rénovations). Historique : jusqu'au 06/12/2026, la mesure était dans la ligne des plans."
+     "Plan d'investissement « BTP et logement » (24/09/2026), p. 12-13 : remplacement de 400 000 chaudières au fioul et de 350 000 chaudières à gaz par an ; coût pour l'État : 1 Md€ par an. Repère : (750 000 - 140 569) x 3 203 € = 1,952 Md€ (calcul de l'auteur) : 187 425 logements aidés pour un geste en 2025, dont 75 % pour le chauffage ou l'eau chaude (annexe au projet de loi de finances pour 2027), aide moyenne de 3 203 € (Anah, chiffres clés 2025). Origine : calcul de l'auteur à partir de données officielles (Anah), 2025.",
+     "Dans le solde de 2032 : Le candidat écrit : « Nous viserons le remplacement de 400 000 chaudières au fioul par an [...] et de 350 000 chaudières à gaz par an » (plan BTP, p. 12-13). Coût du candidat pour l'État : 1 Md€ par an (« Sortie des chaudières fioul et diminution du nombre de chaudières à gaz »). C'est la même mesure que les changements de chauffage de Marine Tondelier, avec la même méthode de calcul : (750 000 - 140 569 logements déjà aidés pour leur chauffage ou leur eau chaude en 2025) x 3 203 € (aide moyenne par logement en 2025, Anah) = 1,952 Md€. La ligne est confrontée (écart de 0,952 Md€), et nous comptons le repère (méthode, § 2 ; précédent des rénovations). Historique : jusqu'au 06/12/2026, la mesure était dans la ligne des plans ; jusqu'au 27/12/2026, 2,038 Md€, avec l'aide moyenne de 2024 et tous les gestes aidés, isolation comprise."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3280,7 +3280,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat veut « interrompre cette subvention au-dessus de 2 SMIC » (p. 14), sans chiffrer l'économie. Même repère que pour le programme de Marine Tondelier : 8 Md€ au-delà de 2 SMIC (A.-L. Delatte, citée au Sénat, S304), 6 Md€ selon G. Cette ; ces repères sont antérieurs à la réforme des allègements de 2026. Nous comptons 8 Md€, le haut de la fourchette : notre incertitude profite au candidat (méthode, § 2). Autre hypothèse : 6 Md€. Historique : du 7 au 11 décembre 2026, rien n'était compté ici, la mesure étant comprise dans les 22 Md€ de niches, alors comptés au chiffre du candidat (choix de l'auteur du 11/12/2026)."
+     "Le candidat veut « interrompre cette subvention au-dessus de 2 SMIC » (p. 14), sans chiffrer l'économie. Même repère que pour le programme de Marine Tondelier : 8 Md€ au-delà de 2 SMIC (A.-L. Delatte, citée au Sénat, S304), 6 Md€ selon G. Cette ; ces repères sont antérieurs à la réforme des allègements de 2026. Nous comptons 8 Md€, le haut de la fourchette : notre incertitude profite au candidat (méthode, § 2). Autre hypothèse : 6 Md€. Depuis la réforme, le seul chiffrage trouvé porte sur un autre barème, qui rabote aussi les allègements entre 1 et 2 SMIC : de 5,1 à 25,2 Md€ selon la pente (groupe d'experts sur le SMIC, novembre 2026) ; il est cité, non compté. Historique : du 7 au 11 décembre 2026, rien n'était compté ici, la mesure étant comprise dans les 22 Md€ de niches, alors comptés au chiffre du candidat (choix de l'auteur du 11/12/2026)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -3736,7 +3736,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat ne chiffre pas la mesure, écrite dans son livre-programme (« Consacrer 0,7 % du revenu national brut à une aide publique au développement ») et dans son plan « Féminisme ». Même repère que chez Dominique de Villepin : l'aide est de 0,42 % du revenu national brut et 12,9 Md€ en 2025 (OCDE) ; la porter à 0,7 % ajoute 8,6 Md€, dont deux tiers en crédits budgétaires, soit 5,7 Md€. Nous comptons 5,7 Md€. Autre hypothèse : 9,52 Md€, soit tout l'écart depuis 0,39 % hors coûts de l'asile (0,31 point de RNB x 30,71 Md€). Son document budgétaire compte par ailleurs 7 Md€ pour annuler les coupes subies depuis 2026 dans plusieurs services, dont l'aide au développement : cette enveloppe ramène au niveau d'avant les coupes, d'où part notre repère, et ne couvre pas la marche vers 0,7 %. Historique : mesure absente de la fiche jusqu'au 26/12/2026."
+     "Le candidat ne chiffre pas la mesure, écrite dans son livre-programme (« Consacrer 0,7 % du revenu national brut à une aide publique au développement ») et dans son plan « Féminisme ». Même repère que chez Dominique de Villepin : l'aide est de 0,42 % du revenu national brut et 12,9 Md€ en 2025 (OCDE) ; la porter à 0,7 % ajoute 8,6 Md€, dont deux tiers en crédits budgétaires, soit 5,7 Md€. Nous comptons 5,7 Md€. Autre hypothèse : 9,52 Md€, soit tout l'écart depuis 0,39 % hors coûts de l'asile (0,31 point de RNB x 30,71 Md€). Son document budgétaire compte par ailleurs 7 Md€ pour annuler les coupes subies depuis 2026 dans plusieurs services, dont l'aide au développement : cette enveloppe ramène au niveau d'avant les coupes, d'où part notre repère, et ne couvre pas la marche vers 0,7 %. L'aide devrait baisser à 0,37 % en 2026 (prévision du projet de loi de finances pour 2027) ; nous partons de 2025, dernière année observée. Historique : mesure absente de la fiche jusqu'au 26/12/2026."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -4121,7 +4121,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat annonce dix mois pour tous les jeunes, avec un volet militaire volontaire ; il ne publie ni indemnité, ni nombre de jeunes, ni coût. Son « Cahier de Noël » de décembre 2026 reprend la mesure, un service de dix mois obligatoire pour tous les jeunes, sans autre paramètre. Même repère que pour le service national obligatoire de Philippe : le coût de fonctionnement annuel du SNU généralisé à une classe d'âge, 3,5 à 5 Md€ (Cour des comptes, septembre 2024). Nous comptons 3,5 Md€, bas de la fourchette. C'est le repère d'une mesure voisine, bien plus courte que dix mois : un plancher, notre incertitude profitant au candidat. Hypothèse de lecture."
+     "Le candidat annonce dix mois pour tous les jeunes, avec un volet militaire volontaire ; il ne publie ni indemnité, ni nombre de jeunes, ni coût. Son « Cahier de Noël » de décembre 2026 reprend la mesure, un service de dix mois obligatoire pour tous les jeunes, sans autre paramètre. Repère : France Stratégie (mai 2025) a chiffré un service civil obligatoire de six à douze mois à environ 3,5 Md€ par an, pour 600 000 jeunes et 5 900 € par jeune, le coût moyen du service civique actuel. Nous comptons 3,5 Md€. C'est un minimum : ce coût vaut pour sept mois en moyenne, et une classe d'âge compte environ 820 000 jeunes. Autre hypothèse, dix mois et toute la classe d'âge : 6,9 Md€ (calcul de l'auteur, règle de proportion). Le volet militaire volontaire n'est pas chiffré. Historique : jusqu'au 27/12/2026, le repère était celui d'un service bien plus court (Cour des comptes, 2024 : 3,5 à 5 Md€)."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -4465,7 +4465,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Mesure précise, que le candidat ne chiffre pas. Chiffrage d'un tiers : l'Unédic, scénario de mai 2024 (durée ramenée de 18 à 12 mois pour les moins de 53 ans : « près de 6 milliards » de dépenses en moins, document interne connu par la presse). L'auteur le ramène aux moins de 50 ans par leur part parmi les allocataires de moins de 53 ans sortant de droit en 2023, 84 sur 89 (Unédic, juin 2025, graphique 1) : 5,66 Md€. Autre hypothèse, avec la part pondérée par les mois indemnisés (830 sur 890) : 5,60 Md€. L'effet sur l'emploi n'est pas compté (méthode, § 2)."
+     "Mesure précise, que le candidat ne chiffre pas. Chiffrage d'un tiers : l'Unédic, scénario de mai 2024 (durée ramenée de 18 à 12 mois pour les moins de 53 ans : « près de 6 milliards » de dépenses en moins, document interne connu par la presse). L'auteur le ramène aux moins de 50 ans par leur part parmi les allocataires de moins de 53 ans sortant de droit en 2023, 84 sur 89 (Unédic, juin 2025, graphique 1) : 5,66 Md€. Autre hypothèse, avec la part pondérée par les mois indemnisés (830 sur 890) : 5,60 Md€. L'effet sur l'emploi n'est pas compté (méthode, § 2). Une part de cette économie est déjà décidée : depuis le 1er septembre 2026, la durée est plafonnée à quinze mois avant 55 ans après une rupture conventionnelle, ce qui économiserait 730 à 900 M€ par an à partir de la cinquième année (Unédic, octobre 2026). Le scénario de 2024 ne la distingue pas ; notre point de départ étant le déficit de 2026, où l'effet est presque nul, elle reste comptée ici."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -4516,13 +4516,13 @@
     "libelle": "20 000 assistants médicaux recrutés",
     "annonce_md": null,
     "annonce": "non chiffré",
-    "compte_md": -0.335,
-    "compte": "-0,34",
+    "compte_md": -0.368,
+    "compte": "-0,37",
     "fragile": false,
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat veut « recruter 20 000 assistants médicaux », sans coût. Recruter, c'est ajouter à ceux qui sont déjà en poste (9 987 contrats mi-2026, Assurance maladie). Coût par assistant : l'Assurance maladie a versé 156 M€ d'aide aux médecins employeurs en 2025 (109 aux généralistes, 47 aux spécialistes ; DREES) pour 9 304 contrats en fin d'année, soit 16 767 € par contrat. Nous comptons 20 000 x 16 767 € = 0,335 Md€ (calcul de l'auteur). Autre hypothèse, s'ils sont tous à temps plein, à 22 000 € par an à partir de la troisième année : 0,440 Md€. S'il fallait lire 20 000 assistants en tout, le coût serait de 0,168 Md€. Même coût par assistant que pour Gabriel Attal. Historique : jusqu'au 22/12/2026, la mesure était classée non chiffrée, faute de donnée."
+     "Le candidat veut « recruter 20 000 assistants médicaux », sans coût. Recruter, c'est ajouter à ceux qui sont déjà en poste (9 987 contrats mi-2026, Assurance maladie). Coût par assistant : l'Assurance maladie a versé 156 M€ d'aide aux médecins employeurs en 2025 (109 aux généralistes, 47 aux spécialistes ; DREES) pour 8 482 contrats en moyenne dans l'année (7 660 fin 2024, 9 304 fin 2025 ; Assurance maladie), soit 18 392 € par contrat. Nous comptons 20 000 x 18 392 € = 0,368 Md€ (calcul de l'auteur). Autre hypothèse, s'ils sont tous à temps plein, à 22 000 € par an à partir de la troisième année : 0,440 Md€. S'il fallait lire 20 000 assistants en tout, le coût serait de 0,184 Md€. Même coût par assistant que pour Gabriel Attal. Historique : jusqu'au 22/12/2026, la mesure était classée non chiffrée, faute de donnée. Du 22 au 27/12/2026, 0,335 Md€ : l'aide de l'année était divisée par les contrats de fin d'année."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -4978,13 +4978,13 @@
     "libelle": "Plus de 20 000 assistants médicaux",
     "annonce_md": null,
     "annonce": "non chiffré",
-    "compte_md": -0.168,
-    "compte": "-0,17",
+    "compte_md": -0.184,
+    "compte": "-0,18",
     "fragile": false,
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat veut « plus de 20 000 assistants médicaux », sans coût. Nous lisons un total : il y avait 9 987 contrats mi-2026 (Assurance maladie), il en manque 10 013. Coût par assistant : l'Assurance maladie a versé 156 M€ d'aide aux médecins employeurs en 2025 (109 aux généralistes, 47 aux spécialistes ; DREES) pour 9 304 contrats en fin d'année, soit 16 767 € par contrat. Nous comptons 10 013 x 16 767 € = 0,168 Md€ (calcul de l'auteur). Autre hypothèse, s'ils sont tous à temps plein, à 22 000 € par an à partir de la troisième année : 0,220 Md€. S'il fallait lire 20 000 assistants de plus, le coût serait de 0,335 Md€. Même coût par assistant que pour Édouard Philippe."
+     "Le candidat veut « plus de 20 000 assistants médicaux », sans coût. Nous lisons un total : il y avait 9 987 contrats mi-2026 (Assurance maladie), il en manque 10 013. Coût par assistant : l'Assurance maladie a versé 156 M€ d'aide aux médecins employeurs en 2025 (109 aux généralistes, 47 aux spécialistes ; DREES) pour 8 482 contrats en moyenne dans l'année (7 660 fin 2024, 9 304 fin 2025 ; Assurance maladie), soit 18 392 € par contrat. Nous comptons 10 013 x 18 392 € = 0,184 Md€ (calcul de l'auteur). Autre hypothèse, s'ils sont tous à temps plein, à 22 000 € par an à partir de la troisième année : 0,220 Md€. S'il fallait lire 20 000 assistants de plus, le coût serait de 0,368 Md€. Même coût par assistant que pour Édouard Philippe. Historique : jusqu'au 27/12/2026, 0,168 Md€ : l'aide de l'année était divisée par les contrats de fin d'année."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -6161,13 +6161,13 @@
     "libelle": "IS ramené à 20 % avec une part de 0 à 5 % aux collectivités",
     "annonce_md": null,
     "annonce": "non chiffré",
-    "compte_md": -6.6,
-    "compte": "-6,6",
+    "compte_md": -12.85,
+    "compte": "-12,9",
     "fragile": false,
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat annonce une part locale de 0 à 5 % : c'est sa fourchette, nous en retenons la valeur la moins favorable au solde (méthode, § 2), soit 6,6 Md€ : 5 points au coût de la baisse de 33,3 à 25 % (11 Md€ pour 8,3 points, coût évalué dans le projet de loi de finances pour 2018, cité par l'Institut Montaigne ; règle de proportion de l'auteur). Autre hypothèse : 0."
+     "Le candidat annonce une part locale de 0 à 5 % : c'est sa fourchette, nous en retenons la valeur la moins favorable au solde (méthode, § 2), une part locale nulle. En 2025, les entreprises ont été imposées au taux de 25 % sur 257 Md€ de bénéfices (DGFiP, septembre 2026) : cinq points de moins coûtent 5 % x 257 = 12,85 Md€ (calcul de l'auteur, sans effet sur les bénéfices déclarés). Autre hypothèse : 0, si les collectivités prélèvent 5 %. Historique : jusqu'au 27/12/2026, 6,6 Md€, d'après le coût de la baisse de 33,3 à 25 %, évalué fin 2017 ; les bénéfices imposés ont augmenté de plus de 70 % depuis."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -6262,7 +6262,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat ne chiffre pas la mesure. Coût : les recettes de l'IFI en 2025, 2,3 Md€ (DGFiP), même repère que chez Éric Zemmour. Le remplacement annoncé, une fiscalité foncière sur des valeurs vénales actualisées, n'a ni taux ni assiette chiffrée : il n'est pas compté (méthode, § 2), comme la compensation de l'impôt sur les sociétés de Marine Le Pen. Choix de l'auteur du 27/11/2026."
+     "Le candidat ne chiffre pas la mesure. Nous comptons l'IFI demandé aux contribuables en 2025, 2,3 Md€ (avis d'impôt, DGFiP), même repère que chez Éric Zemmour. Autre hypothèse : 2,771 Md€, ce que l'État a encaissé la même année, contrôles et paiements en retard compris (budget de l'État, annexe au projet de loi de finances pour 2027). Le remplacement annoncé, une fiscalité foncière sur des valeurs vénales actualisées, n'a ni taux ni assiette chiffrée : il n'est pas compté (méthode, § 2), comme la compensation de l'impôt sur les sociétés de Marine Le Pen. Choix de l'auteur du 27/11/2026. Historique : jusqu'au 27/12/2026, une seule valeur, 2,3 Md€, était donnée."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -6476,7 +6476,7 @@
     "verdict": "Surestimé",
     "detail": [
      "Fin de la politique de la ville : 0,751 à 1,707 Md€ (crédits de l'État au PLF 2027 ; dépenses propres de la politique de la ville en 2032, renouvellement urbain compris). Le candidat n'annonce pas sa suppression : cette fourchette est une borne haute. Écart : de 3,293 à 5 Md€ (5 - 1,707 ; 5 - 0). Origine : données officielles (Sénat, PLF 2027 et rapport n° 616) ; calcul de l'auteur, 2027 et 2032.",
-     "Dans le solde de 2032 : Le candidat annonce 5 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Il ne dit pas supprimer la politique de la ville : comme pour la réforme annoncée par Marine Le Pen, la fourchette de sa suppression (0,751 à 1,707 Md€ : crédits de l'État au PLF 2027, à dépenses propres en 2032, renouvellement urbain compris ; calcul de l'auteur) sert de borne haute. Nous comptons 1,707 Md€, avec le plus petit écart de nos fourchettes (3,293 Md€) : notre incertitude profite au candidat. Autre hypothèse : 0 Md€, la mesure n'ayant pas de taille (écart de 5 Md€). Historique : ligne entrée le 14/12/2026 ; jusque-là, cette économie était comprise dans le total non détaillé."
+     "Dans le solde de 2032 : Le candidat annonce 5 Md€ (diapositive projetée pendant le discours de la Mutualité du 20/01/2026, à laquelle le site de son mouvement renvoie pour le détail de ses 80 Md€ d'économies de la première année). Montant donné pour la première année ; la mesure étant durable, il est lu comme le niveau de 2032. Il ne dit pas supprimer la politique de la ville : comme pour la réforme annoncée par Marine Le Pen, la fourchette de sa suppression (0,751 à 1,707 Md€ : crédits de l'État au PLF 2027, à dépenses propres en 2032, renouvellement urbain compris ; calcul de l'auteur) sert de borne haute. Nous comptons 1,707 Md€, avec le plus petit écart de nos fourchettes (3,293 Md€) : notre incertitude profite au candidat. Autre hypothèse : 0 Md€, la mesure n'ayant pas de taille (écart de 5 Md€). Une partie de ces dépenses resterait due : selon le Sénat, les opérations de renouvellement urbain seront toutes engagées en 2027 et payées jusqu'en 2034 ; l'autre hypothèse les laisse de côté. Historique : ligne entrée le 14/12/2026 ; jusque-là, cette économie était comprise dans le total non détaillé."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -6654,7 +6654,7 @@
     "verdict": "Surestimé",
     "detail": [
      "Ce qui disparaît avec la politique de la ville, ce sont ses dépenses propres, pas les crédits de droit commun que le document de politique transversale « Ville » recense dans les quartiers (prestations, écoles, police : 19,98 Md€ au PLF 2026, dont 12,62 Md€ de prime d'activité et autres prestations ; selon le Sénat, cette « évaluation ne peut pas être considérée comme un chiffrage réel »). Repère de 0,751 Md€, crédits de l'État au PLF 2027 (programme 147, 0,6191 ; dotation politique de la ville, 0,1316 en crédits de paiement ; Sénat, rapports généraux du 19/11/2026), à 1,707 Md€ en 2032 (calcul de l'auteur) : programme 147 hors contribution de l'État au renouvellement urbain (0,4905), paiements du nouveau programme national de renouvellement urbain (NPNRU) par l'ANRU, quelle que soit leur ressource (État, Action Logement, bailleurs ; 4,6 Md€ de 2028 à 2032 selon le Sénat, rapport d'information n° 616, soit 0,92 par an), dotation politique de la ville (0,1316) et dépenses fiscales de la politique de la ville encore en vigueur en 2032 (0,165 : nouvelle exonération en quartier prioritaire, 0,155 à terme, et foncière solidaire, 0,010 ; l'abattement de taxe foncière prend fin en 2031 et le coût de l'exonération des zones franches en 2032 n'est pas trouvé). L'ANRU, Action Logement Services et la Caisse de garantie du logement locatif social sont des administrations publiques (Insee, liste des ODAC, 2023). Écart : de 6,293 à 7,249 Md€ (8 - 1,707 ; 8 - 0,751). Origine : données officielles (Sénat, PLF 2027 et rapport n° 616) ; calcul de l'auteur, 2027 et 2032.",
-     "Dans le solde de 2032 : Le plan annonce 7 Md€. Nous comptons 1,707 Md€, avec le plus petit écart de nos fourchettes (5,293 Md€) : notre incertitude profite au candidat. Autre hypothèse : 0,751 Md€ (écart de 6,249 Md€). Historique : 8 Md€ dans la version du 07/12/2026."
+     "Dans le solde de 2032 : Le plan annonce 7 Md€. Nous comptons 1,707 Md€, avec le plus petit écart de nos fourchettes (5,293 Md€) : notre incertitude profite au candidat. Autre hypothèse : 0,751 Md€ (écart de 6,249 Md€). Une partie de ces dépenses resterait due : selon le Sénat, les opérations de renouvellement urbain seront toutes engagées en 2027 et payées jusqu'en 2034 ; l'autre hypothèse les laisse de côté. Historique : 8 Md€ dans la version du 07/12/2026."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -7150,7 +7150,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat ne chiffre pas la mesure. Nous comptons les recettes de l'IFI en 2025, 2,3 Md€ (DGFiP)."
+     "Le candidat ne chiffre pas la mesure. Nous comptons l'IFI demandé aux contribuables en 2025, 2,3 Md€ (avis d'impôt, DGFiP). Autre hypothèse : 2,771 Md€, ce que l'État a encaissé la même année, contrôles et paiements en retard compris (budget de l'État, annexe au projet de loi de finances pour 2027). Historique : jusqu'au 27/12/2026, une seule valeur, 2,3 Md€, était donnée."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -7608,7 +7608,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat ne chiffre pas la mesure. Même repère que pour l'ISF rétabli de Tondelier : 4,5 Md€ (Institut Avant-garde, 2026). Autre hypothèse : l'ISF de 2017 (4,2 Md€ après plafonnement ; Sénat, commission des finances, rapport d'information n° 42, octobre 2019, p. 28) moins l'IFI (2,3 Md€ en 2025, chiffre le plus récent retenu, DGFiP Statistiques n° 45, avril 2026 ; 2,2 Md€ en 2024), soit 1,9 Md€ (choix de l'auteur du 26/11/2026)."
+     "Le candidat ne chiffre pas la mesure. Même repère que pour l'ISF rétabli de Tondelier : 4,5 Md€ (Institut Avant-garde, 2026). Autre hypothèse : 2,9 Md€, la perte de recettes constatée à la fin de 2018, après le remplacement de l'ISF par l'IFI (Sénat, commission des finances, rapport d'information n° 42, octobre 2019, p. 80). Historique : jusqu'au 27/12/2026, l'autre hypothèse était de 1,9 Md€, l'ISF de 2017 moins l'IFI de 2025 : deux années différentes."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -7779,7 +7779,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat ne chiffre pas la mesure. Même repère que pour le programme de Tondelier : l'aide est de 0,42 % et 12,9 Md€ en 2025 (OCDE) ; la porter à 0,7 % ajoute 8,6 Md€, dont deux tiers en crédits budgétaires, soit 5,7 Md€. Autre hypothèse : 9,52 Md€, soit tout l'écart depuis 0,39 % hors coûts de l'asile (0,31 point de RNB x 30,71 Md€). Historique : jusqu'au 05/12/2026, l'autre hypothèse était de 9,36 Md€, au prix d'un point de PIB."
+     "Le candidat ne chiffre pas la mesure. Même repère que pour le programme de Tondelier : l'aide est de 0,42 % et 12,9 Md€ en 2025 (OCDE) ; la porter à 0,7 % ajoute 8,6 Md€, dont deux tiers en crédits budgétaires, soit 5,7 Md€. Autre hypothèse : 9,52 Md€, soit tout l'écart depuis 0,39 % hors coûts de l'asile (0,31 point de RNB x 30,71 Md€). L'aide devrait baisser à 0,37 % en 2026 (prévision du projet de loi de finances pour 2027) ; nous partons de 2025, dernière année observée. Historique : jusqu'au 05/12/2026, l'autre hypothèse était de 9,36 Md€, au prix d'un point de PIB."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8594,13 +8594,13 @@
     "libelle": "SMIC à 2 200 € brut par mois",
     "annonce_md": null,
     "annonce": "non chiffré",
-    "compte_md": -17.18,
-    "compte": "-17,2",
+    "compte_md": 0,
+    "compte": "0,0",
     "fragile": false,
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "Le candidat propose de porter le SMIC à 2 200 € brut par mois, « contre 1 867 € depuis le 1er juin 2026 », sans chiffrer son coût pour les finances publiques (page de la proposition). Repère : même règle de proportion que pour Marine Tondelier, Raphaël Glucksmann et Jean-Luc Mélenchon, à partir du chiffrage de l'Institut Montaigne (2024 : 19,2 Md€ pour une hausse de 14,39 %, dont 3,7 Md€ de salaires publics). Le SMIC vaut 1 897,35 € brut depuis le 1er décembre 2026 : la hausse est de 15,95 %. Nous comptons 17,18 Md€ (15,5 x 15,95 / 14,39), sans les salaires publics, déjà relevés par la hausse de 30 % du point d'indice, comptée à part. Autre hypothèse : 23,79 Md€, depuis le SMIC de juin 2026 cité par le candidat (+17,83 %), salaires publics compris (calcul de l'auteur)."
+     "Le candidat propose de porter le SMIC à 2 200 € brut par mois, soit 15,95 % de plus que le SMIC du 1er décembre 2026 (1 897,35 €), sans chiffrer son coût pour les finances publiques. Chez les autres candidats, une hausse du SMIC coûte de l'argent public pour deux raisons : les allègements de cotisations patronales augmentent, et les agents publics les moins payés sont relevés. Son programme supprime toutes les exonérations de cotisations, et relève le point d'indice de 30 %, une hausse comptée sur sa propre ligne. Aucune des deux raisons ne vaut donc ici : rien n'est compté. La hausse des cotisations versées sur ces salaires n'est pas créditée non plus (méthode, § 2). Historique : jusqu'au 27/12/2026, nous comptions 17,18 Md€, comme si les allègements étaient maintenus, alors que leur suppression était créditée par ailleurs."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8619,7 +8619,7 @@
     "facon": "auteur",
     "verdict": null,
     "detail": [
-     "La campagne publie un tract qui propose d'« augmenter de 30 % le point d'indice des fonctionnaires, revaloriser les grilles » (tract « Services publics », 17/09/2026) ; le Plan Jeunesse du candidat (06/10/2026) annonce pour les enseignants le « dégel du point d'indice, rattrapage salariale et revalorisation des grilles », sans taux. Aucun coût n'est donné. Repère commun du point d'indice : 2 Md€ par point (Institut Montaigne, 2024) et 2,4 Md€ par point (Bercy, 2026). Nous comptons 60 Md€ (30 x 2), la hausse supposée en vigueur en 2032 ; autre hypothèse : 72 Md€ (30 x 2,4). L'application du repère à 30 points est un calcul de l'auteur. La revalorisation des grilles, sans paramètre, n'est pas comptée en plus."
+     "La campagne publie un tract qui propose d'« augmenter de 30 % le point d'indice des fonctionnaires, revaloriser les grilles » (tract « Services publics », 17/09/2026) ; le Plan Jeunesse du candidat (06/10/2026) annonce pour les enseignants le « dégel du point d'indice, rattrapage salariale et revalorisation des grilles », sans taux. À l'oral, le 12 novembre 2026, il a parlé de « 10 % tout de suite et de 20 à 30 % sur cinq ans » : nous gardons le haut de sa fourchette. Aucun coût n'est donné. Repère commun du point d'indice : 2 Md€ par point (Institut Montaigne, 2024) et 2,4 Md€ par point (Bercy, 2026). Nous comptons 60 Md€ (30 x 2), la hausse supposée en vigueur en 2032 ; autre hypothèse : 72 Md€ (30 x 2,4). L'application du repère à 30 points est un calcul de l'auteur. La revalorisation des grilles, sans paramètre, n'est pas comptée en plus."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -8871,7 +8871,7 @@
     "facon": "nul",
     "verdict": null,
     "detail": [
-     "Le candidat veut faire cotiser les revenus financiers au même taux que les salaires et « mettre à contribution les grandes fortunes » (lettre aux retraités ; tract « Services publics »), sans taux, sans assiette ni montant. Rien n'est compté : la mesure n'est pas chiffrable. Ce n'est pas une recette nulle."
+     "Le candidat veut faire cotiser les revenus financiers au même taux que les salaires et « mettre à contribution les grandes fortunes » (lettre aux retraités ; tract « Services publics »), sans taux, sans assiette ni montant. L'impôt sur la fortune rétabli et la fin de la flat tax, annoncés à l'oral, ont leurs propres lignes. Pour le reste, rien n'est compté : la mesure n'est pas chiffrable. Ce n'est pas une recette nulle."
     ],
     "phare": false,
     "hors_annonce": false,
@@ -9309,6 +9309,82 @@
     "verdict": null,
     "detail": [
      "Le candidat promet aussi un financement « plus important et garanti » de l'audiovisuel public, un « choc d'investissement » pour les communes, des ministères des Seniors et du Tourisme, un pôle public de l'assurance, la relocalisation « entièrement prise en charge par l'État » des logements situés en zone inondable, la gestion publique des autoroutes à la fin des concessions avec des péages en forte baisse, et un véhicule électrique produit en France à moins de 10 000 €. Aucune de ces mesures n'a de montant ni de paramètre suffisant : rien n'est compté. Ce ne sont pas des coûts nuls."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-ISF",
+    "rang": 44,
+    "theme": null,
+    "libelle": "Impôt sur la fortune rétabli",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 4.5,
+    "compte": "+4,5",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "À l'oral, le 12 novembre 2026, le candidat a annoncé « 80 milliards d'euros par an de recettes supplémentaires », en reprenant des « cadeaux fiscaux ». Selon franceinfo et Entrevue, le même jour, il s'agit notamment de rétablir l'impôt sur la fortune ; dans l'émission, ces mots sont dans la question du journaliste, et le candidat ne les conteste pas. Ni barème ni montant. Même repère que pour Dominique de Villepin : 4,5 Md€ (Institut Avant-garde, 2026). Nous comptons 4,5 Md€. Autre hypothèse : 2,9 Md€, la perte de recettes constatée en 2018, quand l'IFI a remplacé l'ISF (Sénat, 2019). Historique : mesure absente de la fiche jusqu'au 27/12/2026."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-PFU",
+    "rang": 45,
+    "theme": null,
+    "libelle": "Suppression de la flat tax",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 9.0,
+    "compte": "+9,0",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "« Je supprime la flat tax [...]. Je taxe de nouveau les dividendes à la même hauteur que nous » (12 novembre 2026), sans montant propre. Même repère que pour Jean-Luc Mélenchon : de 3,2 Md€ (Institut Montaigne, 2024) à 9 Md€ (Institut Avant-garde, 2026). Nous comptons 9 Md€ : notre incertitude profite au candidat. Autre hypothèse : 3,2 Md€. Historique : mesure absente de la fiche jusqu'au 27/12/2026."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-CVAE",
+    "rang": 46,
+    "theme": null,
+    "libelle": "CVAE rétablie",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 4.02,
+    "compte": "+4,0",
+    "fragile": false,
+    "facon": "auteur",
+    "verdict": null,
+    "detail": [
+     "« Je rétablis la CVAE [...], tous ces impôts de production qui ont été supprimés » (12 novembre 2026), sans niveau ni montant. En droit actuel, cet impôt disparaît en 2030. Nous retenons le niveau le moins favorable, celui d'aujourd'hui : 4,02 Md€ (recette de 2025, budget de l'État). Au niveau de 2020, elle rapporterait environ 15 Md€. Les autres impôts de production, qu'il ne nomme pas, ne sont pas comptés. Historique : mesure absente de la fiche jusqu'au 27/12/2026."
+    ],
+    "phare": false,
+    "hors_annonce": false,
+    "hors_mesure": false
+   },
+   {
+    "id": "FR-IS",
+    "rang": 47,
+    "theme": null,
+    "libelle": "Impôt sur les sociétés relevé pour les grandes entreprises",
+    "annonce_md": null,
+    "annonce": "non chiffré",
+    "compte_md": 0,
+    "compte": "0,0",
+    "fragile": false,
+    "facon": "nul",
+    "verdict": null,
+    "detail": [
+     "« Je réaugmente l'impôt sur les grandes sociétés, pas les PME, les TPE » (12 novembre 2026), sans taux. Rien n'est compté : une hausse d'impôt sans taux ne l'est chez aucun candidat (méthode, § 2). Le total de 80 Md€ par an que le candidat donne pour l'ensemble de ces recettes n'est pas crédité non plus : il n'en publie pas le détail. Son Plan Climat, plus récent (14 décembre 2026), compte d'autres recettes. Historique : mesure absente de la fiche jusqu'au 27/12/2026."
     ],
     "phare": false,
     "hors_annonce": false,
