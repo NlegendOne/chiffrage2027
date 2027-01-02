@@ -6,7 +6,12 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
-"debut": "| 28/12/2026 | **Fabien Roussel, recettes annoncées à l'oral et SMIC.** Grand or",
+"debut": "| 02/01/2027 | **Budget 2027 promulgué.** Les textes disaient encore que le Cons",
+"nombres": []
+},
+{
+"section": "## Annexe F. Historique des versions",
+"debut": "| 02/01/2027, suite | **Fabien Roussel, recettes annoncées à l'oral et SMIC.** G",
 "nombres": [
 "9",
 "3,2",
@@ -22,7 +27,7 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
-"debut": "| 28/12/2026, suite | **David Lisnard, impôt sur les sociétés.** Taux de 20 % : ",
+"debut": "| 02/01/2027, suite 2 | **David Lisnard, impôt sur les sociétés.** Taux de 20 % ",
 "nombres": [
 "20",
 "12,85",
@@ -35,7 +40,7 @@
 },
 {
 "section": "## Annexe F. Historique des versions",
-"debut": "| 28/12/2026, repères | **Contre-expertise des calculs de l'auteur.** Écarts étu",
+"debut": "| 02/01/2027, repères | **Contre-expertise des calculs de l'auteur.** Écarts étu",
 "nombres": [
 "0,1"
 ]
@@ -899,7 +904,7 @@
 },
 {
 "section": "### Résultats qui ont changé",
-"debut": "| 28 décembre 2026 | David Lisnard | « Et le déficit ? » | Creuse le déficit de ",
+"debut": "| 2 janvier 2027 | David Lisnard | « Et le déficit ? » | Creuse le déficit de 25",
 "nombres": [
 "250,2",
 "256,4"
@@ -907,7 +912,7 @@
 },
 {
 "section": "### Résultats qui ont changé",
-"debut": "| 28 décembre 2026 | Fabien Roussel | « Et le déficit ? » | Creuse le déficit de",
+"debut": "| 2 janvier 2027 | Fabien Roussel | « Et le déficit ? » | Creuse le déficit de 2",
 "nombres": [
 "219,0",
 "184,3"
@@ -1165,6 +1170,16 @@
 {
 "section": "### Résultats qui ont changé",
 "debut": "| 24 novembre 2026 | Marine Le Pen | « Chiffres fiables ? » | trop peu de chiffr",
+"nombres": []
+},
+{
+"section": "### Annonces et programmes des candidats",
+"debut": "*En bref : Sites de Dominique de Villepin et de Jean-Luc Mélenchon relus : aucun",
+"nombres": []
+},
+{
+"section": "### Annonces et programmes des candidats",
+"debut": "**Dominique de Villepin et Jean-Luc Mélenchon : sites de campagne relus (2 janvi",
 "nombres": []
 },
 {
@@ -3167,6 +3182,18 @@
 },
 {
 "section": "### Erreurs corrigées et données mises à jour",
+"debut": "*En bref : Le budget 2027 est promulgué depuis le 30 décembre 2026 ; aucun résul",
+"nombres": []
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
+"debut": "**Budget 2027 : les deux lois sont promulguées (2 janvier 2027).** Le rapport et",
+"nombres": [
+"5"
+]
+},
+{
+"section": "### Erreurs corrigées et données mises à jour",
 "debut": "*En bref : Roussel : fin de la flat tax (9 Md€), ISF (4,5) et CVAE (4,02) compté",
 "nombres": [
 "9",
@@ -3227,7 +3254,7 @@
 },
 {
 "section": "### Erreurs corrigées et données mises à jour",
-"debut": "**Repères relus et mis à jour (28 décembre 2026).** Une contre-expertise a refai",
+"debut": "**Repères relus et mis à jour (2 janvier 2027).** Une contre-expertise a refait ",
 "nombres": [
 "1,95",
 "2,04",

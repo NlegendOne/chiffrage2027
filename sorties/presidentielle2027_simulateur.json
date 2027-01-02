@@ -1,6 +1,6 @@
 {
   "meta": {
-    "date_recherche": "2026-12-28",
+    "date_recherche": "2027-01-02",
     "version": "données du 12/12/2026 (méthode gelée le 15/11/2026 ; corrections du 29 novembre et du 5 décembre 2026 : dernières sources relues sur les documents, agrégateurs retirés, six cas laissés ouverts tranchés ; une erreur d'attribution corrigée et un repère introuvable retiré ; fiche de Gabriel Attal refaite sur sa brochure du 2 décembre 2026 ; précisions de méthode du 5 décembre 2026, dont un seuil de 3 % sous lequel un écart est tenu pour nul ; soldes modifiés pour Gabriel Attal, David Lisnard, Jean-Luc Mélenchon, Édouard Philippe, Bruno Retailleau, Marine Tondelier et Éric Zemmour ; une lettre modifiée, « Chiffres fiables ? » de Gabriel Attal, de D à C ; variantes de calcul et libellés de cinq verdicts corrigés le 6 décembre 2026, sans solde ni lettre modifiés ; précédente version publiée : données du 28/11/2026)",
     "perimetre": "Élection présidentielle française des 11 et 25 avril 2027. Depuis le 10/12/2026, le dossier analyse les candidats déclarés qui obtiennent au moins 2 % des suffrages exprimés dans au moins une hypothèse de premier tour d'un sondage d'intentions de vote publié dans les trois derniers mois, dont la notice est déposée à la Commission des sondages (méthode, § 1). Jusque-là, il analysait les candidats au-dessus de 3 % de moyenne des sondages et des candidats ajoutés par l'auteur (liste du 15/11/2026). Un candidat qui ne remplit plus le critère garde sa fiche, hors grille, avec son statut daté.",
     "reference_pib": {
@@ -184,7 +184,7 @@
       "S326",
       "S327"
     ],
-    "date_mise_a_jour": "2026-12-28",
+    "date_mise_a_jour": "2027-01-02",
     "sources_lot_correctif_r32": [
       "S345",
       "S346",
@@ -1217,7 +1217,7 @@
           "repere": "Coût du permis B : 1 335 € en boîte manuelle (Codes Rousseau, février 2026, cité par Sud Radio) ; 1 967 € dépensés en moyenne par les candidats reçus à la fin de 2025 (inspection générale de l'administration, avril 2026, p. 44). 700 000 x 1 335 € = 0,93 Md€, x 1 967 € = 1,38 Md€ (calcul de l'auteur). Le dossier annonce 0,7 Md€.",
           "origine_comparaison": "calcul de l'auteur à partir de prix publiés et d'une donnée officielle",
           "annee_comparaison": "2025 et 2026",
-          "traitement_solde_2032": "Le dossier annonce un coût de 0,7 Md€. Nous comptons 0,93 Md€ (700 000 jeunes x 1 335 € par permis, Codes Rousseau, février 2026). Autre hypothèse : 1,38 Md€ (1 967 €, dépense moyenne des candidats reçus à la fin de 2025 ; inspection générale de l'administration, avril 2026). Historique : jusqu'au 27/12/2026, 1,26 Md€ dans l'autre hypothèse (1 800 €, coût moyen retenu par la CAF).",
+          "traitement_solde_2032": "Le dossier annonce un coût de 0,7 Md€. Nous comptons 0,93 Md€ (700 000 jeunes x 1 335 € par permis, Codes Rousseau, février 2026). Autre hypothèse : 1,38 Md€ (1 967 €, dépense moyenne des candidats reçus à la fin de 2025 ; inspection générale de l'administration, avril 2026). Historique : jusqu'au 01/01/2027, 1,26 Md€ dans l'autre hypothèse (1 800 €, coût moyen retenu par la CAF).",
           "fragile": false,
           "compte_pour_il_dit_vrai": true,
           "ecart_min_md": 0.23,
@@ -3490,7 +3490,7 @@
           "repere": "Plan d'investissement « BTP et logement » (24/09/2026), p. 12-13 : remplacement de 400 000 chaudières au fioul et de 350 000 chaudières à gaz par an ; coût pour l'État : 1 Md€ par an. Repère : (750 000 - 140 569) x 3 203 € = 1,952 Md€ (calcul de l'auteur) : 187 425 logements aidés pour un geste en 2025, dont 75 % pour le chauffage ou l'eau chaude (annexe au projet de loi de finances pour 2027), aide moyenne de 3 203 € (Anah, chiffres clés 2025).",
           "origine_comparaison": "calcul de l'auteur à partir de données officielles (Anah)",
           "annee_comparaison": "2025",
-          "traitement_solde_2032": "Le candidat écrit : « Nous viserons le remplacement de 400 000 chaudières au fioul par an [...] et de 350 000 chaudières à gaz par an » (plan BTP, p. 12-13). Coût du candidat pour l'État : 1 Md€ par an (« Sortie des chaudières fioul et diminution du nombre de chaudières à gaz »). C'est la même mesure que les changements de chauffage de Marine Tondelier, avec la même méthode de calcul : (750 000 - 140 569 logements déjà aidés pour leur chauffage ou leur eau chaude en 2025) x 3 203 € (aide moyenne par logement en 2025, Anah) = 1,952 Md€. La ligne est confrontée (écart de 0,952 Md€), et nous comptons le repère (méthode, § 2 ; précédent des rénovations). Historique : jusqu'au 06/12/2026, la mesure était dans la ligne des plans ; jusqu'au 27/12/2026, 2,038 Md€, avec l'aide moyenne de 2024 et tous les gestes aidés, isolation comprise.",
+          "traitement_solde_2032": "Le candidat écrit : « Nous viserons le remplacement de 400 000 chaudières au fioul par an [...] et de 350 000 chaudières à gaz par an » (plan BTP, p. 12-13). Coût du candidat pour l'État : 1 Md€ par an (« Sortie des chaudières fioul et diminution du nombre de chaudières à gaz »). C'est la même mesure que les changements de chauffage de Marine Tondelier, avec la même méthode de calcul : (750 000 - 140 569 logements déjà aidés pour leur chauffage ou leur eau chaude en 2025) x 3 203 € (aide moyenne par logement en 2025, Anah) = 1,952 Md€. La ligne est confrontée (écart de 0,952 Md€), et nous comptons le repère (méthode, § 2 ; précédent des rénovations). Historique : jusqu'au 06/12/2026, la mesure était dans la ligne des plans ; jusqu'au 01/01/2027, 2,038 Md€, avec l'aide moyenne de 2024 et tous les gestes aidés, isolation comprise.",
           "fragile": false,
           "compte_pour_il_dit_vrai": true,
           "ecart_min_md": 0.952,
@@ -8823,7 +8823,8 @@
           "mesures aux paramètres précis sans repère trouvé au 23/11/2026, non comptées : Défense à 3,5 % du PIB (prop. 50) : visée par la loi de programmation 2031-2036, niveau de 2032 non dit ; un objectif de 3,5 % du PIB à l'horizon 2035 a été voté à l'article 1er de l'actualisation de la loi de programmation (loi n° 2026-791 du 16/08/2026, art. 1er : au moins 2,5 % du PIB en 2030 et objectif de 3,5 % à l'horizon 2035 ; texte lu le 29/11/2026) : rien ne s'ajoute à la hausse déjà votée, comptée à tous les candidats ; 100 000 places d'EHPAD et de logements intermédiaires sur dix ans (prop. 151) : partage entre les deux types de places non dit ; coût public par place non publié (CNSA, situation budgétaire des EHPAD en 2023, novembre 2025 : 10,75 Md€ de la branche autonomie et 4,05 Md€ des départements pour les EHPAD publics et privés non lucratifs, sans nombre de places) ; non chiffré ; 500 000 logements par an dont 100 000 sociaux, « en réorientant les aides à la pierre » (prop. 107) : financement dit par redéploiement, aucun montant ; Bourses de 400 € par mois pour les 18-25 ans, remboursables à taux zéro (prop. 147) : c'est une avance, le nombre de bénéficiaires et le taux de remboursement ne sont pas dits ; non chiffré ; 15 000 places pour primo-délinquants (prop. 72) : nature des places non dite ; Part du budget de l'État consacrée aux associations portée à 2,5 % (prop. 167) ; 150 000 emplois associatifs au SMIC et chèque de 30 € (prop. 168 et 170), dits financés par le redéploiement des niches ; Revenu garanti de 1 000 € par mois pour les artistes (prop. 246) ; 5 000 artistes résidents (prop. 199) ; Dépense par élève +20 % à dix ans (prop. 188) ; 2 500 contrats CIFRE (prop. 211) ; service militaire volontaire à 5 000 places (prop. 52) ; Contrats pour différence couvrant 95 % de la facture d'électricité (prop. 116 et 236) ; carte mobilité de 100 € (prop. 112) ; Prix du carburant maintenu entre 1,75 et 2,50 € par litre par modulation de l'accise (prop. 4) ; 1 000 fonctionnaires pour 75 brigades spécialisées (prop. 66) : lus comme un redéploiement, les effectifs étant « strictement stabilisés » (prop. 63) ; 0,05 s'ils s'ajoutent",
           "Nouveaux réacteurs nucléaires (EPR2) : poursuivre le programme des six EPR2 (« Réussir à nouveau », chapitre 1). Hors du solde, pour tous les programmes : le financement prévu est un prêt de l'État à EDF, qui pèse sur la dette et non sur le déficit que mesure la grille ; le coût pour l'État de la bonification de ce prêt, qui toucherait le déficit, n'est chiffré par aucune source lue (non trouvé) ; le contrat de prix garanti ne joue qu'après la mise en service, visée en 2038 pour le premier réacteur (EDF, 18 décembre 2025). La Commission européenne examine ces aides depuis le 31 mars 2026. Non vérifié : le traitement, en comptabilité nationale, d'un prêt public dont le remboursement serait jugé incertain.",
           "Rémunérations publiques indexées sur l'inflation : comptées à coût nul, tous les montants étant en euros constants de 2026 (convention appliquée à tous, méthode, limite 12). Face à un point d'indice gelé jusqu'en 2032, la mesure coûterait 24,8 Md€ : cette autre hypothèse est publiée en variante, hors du solde.",
-          "Chronique « Canicule » du 23/06/2026 (S651), hors du programme : taxe carbone rendue aux ménages par un « dividende carbone », sans taux ni assiette, non comptée ; 9 milliards d'euros de soutien aux énergies fossiles qu'il économiserait et réinvestirait, par exemple dans la rénovation des écoles (« il faudrait 1,4 milliard annuel jusqu'en 2050 ») : économie réaffectée, neutre, rien n'est compté."
+          "Chronique « Canicule » du 23/06/2026 (S651), hors du programme : taxe carbone rendue aux ménages par un « dividende carbone », sans taux ni assiette, non comptée ; 9 milliards d'euros de soutien aux énergies fossiles qu'il économiserait et réinvestirait, par exemple dans la rénovation des écoles (« il faudrait 1,4 milliard annuel jusqu'en 2050 ») : économie réaffectée, neutre, rien n'est compté.",
+          "Site relu le 2 janvier 2027 : le texte des 25 chapitres est celui de notre copie du 23 novembre, mot pour mot. Mesures sans montant relevées dans ses synthèses et ses « Questions fréquentes » (S196, S700, S701), citées sans être comptées : un million de pompes à chaleur (aide publique non dite) ; cartes de chauffage dans les communes de moins de 3 500 habitants ; bourses aux étudiants en médecine qui s'engagent à exercer dans les déserts médicaux ; 500 médiathèques transformées en pôles culturels ; 500 000 exploitations agricoles en 2035 ; écart « net et juste » entre revenus du travail et de solidarité, et revalorisation des emplois payés entre un et deux SMIC ; revenu de transition jusqu'à deux ans pour une reconversion. Industrie portée de 10 à 14 % de la valeur ajoutée : objectif sans levier."
         ],
         "documents_lus": [
           "S329",
@@ -8832,7 +8833,9 @@
           "S373",
           "S402",
           "S544",
-          "S651"
+          "S651",
+          "S700",
+          "S701"
         ]
       },
       "lignes_verifiees": [
@@ -15792,6 +15795,41 @@
       "auteur": "Entrevue",
       "date": "2026-11-12",
       "url": "https://entrevue.fr/politique/presidentielle-2027/presidentielle-2027-fabien-roussel-vise-500-000-recrutements/"
+    },
+    {
+      "id": "S697",
+      "titre": "La décision en bref : décision n° 2026-919 DC du 30 décembre 2026 (loi de finances pour 2027)",
+      "auteur": "Conseil constitutionnel",
+      "date": "2026-12-30",
+      "url": "https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-919-dc-du-30-decembre-2026"
+    },
+    {
+      "id": "S698",
+      "titre": "Loi du 30 décembre 2026 de finances pour 2027",
+      "auteur": "vie-publique.fr (Direction de l'information légale et administrative)",
+      "date": "2026-12-31",
+      "url": "https://www.vie-publique.fr/loi/305240-budget-2027-loi-de-finances-plf"
+    },
+    {
+      "id": "S699",
+      "titre": "Loi du 30 décembre 2026 de financement de la sécurité sociale pour 2027",
+      "auteur": "vie-publique.fr (Direction de l'information légale et administrative)",
+      "date": "2026-12-31",
+      "url": "https://www.vie-publique.fr/loi/305082-loi-de-financement-de-la-securite-sociale-pour-plfss-2027"
+    },
+    {
+      "id": "S700",
+      "titre": "Questions fréquentes (mise à jour du 31 décembre 2026) : taux réduit de TVA sur les produits essentiels et quotient familial conservés, mesures sans montant",
+      "auteur": "Dominique de Villepin, site de campagne",
+      "date": "2026-12-31",
+      "url": "https://lafrancehumaniste.fr/questions-frequentes.html"
+    },
+    {
+      "id": "S701",
+      "titre": "Justice sociale : 20 propositions (synthèse, page datée du 31 décembre 2026) : revenu de transition jusqu'à deux ans",
+      "auteur": "Dominique de Villepin, site de campagne",
+      "date": "2026-12-31",
+      "url": "https://lafrancehumaniste.fr/programme/justice-sociale.html"
     }
   ]
 }

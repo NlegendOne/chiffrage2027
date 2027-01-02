@@ -577,3 +577,36 @@ Détail daté des opérations de la mise à jour de novembre. Les décisions cor
 - 27/12/2026, 00 h 08 (horloge lue avant d'écrire). Branche `chiffrages-tiers-2026-12-28`, partie du lot du 27/12, datée du 28/12 : passe sur les chiffrages de l'Institut Montaigne de 2022 et de 2024 pour tous les candidats (registre A-2026-12-26-48 à 66, écrites avant calcul ; contre-avis à l'aveugle sur douze cas). Sept cas concordants saisis, deux cités sans être comptés, trois laissés à Nicolas. Extraits : dépôt privé, branche `copies-2026-12-27`. Rien n'est fusionné.
 - Pour la prochaine fenêtre de méthode : la règle 17 d, lue à la lettre, contredit l'usage qui prend l'estimation basse et l'estimation haute d'un même tiers ; et rien n'écrit quand une recette précise se crédite alors que sa contrepartie est sans montant (quotient conjugal de Jean-Luc Mélenchon ; quotient familial de David Lisnard).
 - 27/12/2026, 00 h 23 (horloge lue avant d'écrire). Réponses de Nicolas de 0 h 14 saisies sur `chiffrages-tiers-2026-12-28` (A-2026-12-26-55, 58 et 63). Rien n'est fusionné. À chaque veille : Marine Le Pen ou Nicolas Dupont-Aignan publient-ils la liste des produits à TVA nulle ?
+
+### 02/01/2027, 12 h 11 (horloge du système) : mise à jour planifiée du samedi
+
+- Branche `maj-auto-2027-01-02`, poussée, non fusionnée. Aucune branche `maj-auto-*` n'était en attente ; la branche `contre-expertise-2026-12-28` de la production reste non fusionnée, hors du champ de l'étape 4. Chaîne à vide conforme avant toute modification.
+- La veille du matin n'a pas écrit de relevé de la semaine : recherche de secours faite par la tâche, versée dans `veille/2027-01-02.md`. Instantané des plans : `veille/plans/2027-01-02.json`.
+- Registre A-2027-01-02-01 à 11, écrit et commité avant toute saisie. Saisi : correction de fait sur le budget 2027, promulgué le 30/12/2026 (S697 à S699, C-2027-01-02-01). Décidé, non saisi : mesures sans montant des lettres aux professions de Gabriel Attal (A-03), à la production.
+- Deux sites non lus, à ouvrir à la main : melenchon2027.fr et lafrancehumaniste.fr (49 pages datées du 31/12/2026 selon l'outil de lecture).
+- Signalements : aucune issue ouverte ; deux courriels du 26/12/2026 sans réponse, réponses préparées pour Nicolas.
+- Erreur de manipulation, sans conséquence : un `git stash` suivi de `git stash pop` a vidé l'index avant la seconde chaîne ; l'identité des fichiers a été vérifiée par une troisième chaîne, arbre indexé comparé avant et après. Première occurrence, aucune consigne ajoutée.
+- Contrôles conformes, chaîne complète rejouée sans fichier modifié. Détail : `releves/releve_2027-01-02_auto.md`.
+- Consignes : aucune ajoutée, aucune retirée.
+
+### 02/01/2027, 12 h 19 (horloge du système) : veille du matin retrouvée
+
+- Erreur de la tâche : elle a lu le projet à 11 h 42, la veille y a écrit son relevé vers 11 h 43 ; la tâche l'a crue absente et l'a écrit dans son relevé, son journal et son compte rendu. Signalé par Nicolas. Le relevé de la veille est versé (`veille/2027-01-02.md`), la recherche de secours gardée à côté. Première occurrence : aucune consigne ajoutée ; à dire à Nicolas, la tâche devrait relire le doc de veille avant de conclure qu'il manque.
+- Rapprochement des deux relevés : registre A-2027-01-02-12 à 17. Rien n'est saisi ; le lot du jour ne change pas. À la production : plan de l'eau de Teddy Riner (deux sources de presse), Plan Climat version 2 du PCF.
+- Réponses de Nicolas dans la session : ordre de fusion accepté (branche de la production d'abord) ; courriel « Audit LFI » déjà répondu par un autre canal ; sites à ouvrir par son navigateur : la session de la tâche n'en a pas, et melenchon2027.fr y présente une page de vérification.
+
+### 02/01/2027, 13 h 09 (horloge du système) : les deux sites restés à ouvrir sont lus dans un navigateur
+
+- Demande de Nicolas. Registre A-2027-01-02-18 à 28, écrit et commité avant toute saisie. Aucun agent, aucun contre-avis (consigne du jour : le niveau 2 lui revient).
+- Dominique de Villepin, navigateur intégré : 49 pages datées du 31/12/2026 lues ; les 25 chapitres sont identiques, mot pour mot, aux copies intégrales du 23/11/2026 ; aucun montant nouveau. Les trois éléments signalés le matin étaient déjà dans le programme ou dans la synthèse économique archivée le 15/11/2026.
+- Jean-Luc Mélenchon : page de vérification dans le navigateur intégré, non touchée ; Nicolas a demandé son Chrome, où le site s'ouvre sans vérification. 187 pages au plan, 16 nouvelles ou modifiées, toutes des annonces de réunions.
+- Saisi (niveau 1, textes) : S700 et S701, remarque et phrases de la fiche de Dominique de Villepin, C-2027-01-02-02. C-2027-01-02-01 et la ligne de l'annexe F du jour, jamais publiées, disaient deux sites non lus : récrites. Aucun montant, aucun mot, aucun niveau ne change.
+- À Nicolas : A-22 (statut des synthèses : transmission d'entreprise, seuil de 2,2 M€), A-23 (bascule vers la CSG), A-24 (fiscalité du capital).
+- Trois extraits versés au dépôt privé, branche `copies-maj-auto-2027-01-02`, dont le texte recopié des 49 pages ; instantané des plans du jour complété pour les deux sites.
+- Constat : le relevé du 26/12/2026 sur ce site cherchait les montants et n'avait pas recopié les pages ; des mesures sans montant y avaient échappé. Première occurrence, aucune consigne ajoutée.
+- Consignes : aucune ajoutée, aucune retirée.
+
+### 02/01/2027, 13 h 28 (horloge du système) : deux branches réunies, prêtes à fusionner
+
+- `contre-expertise-2026-12-28` puis `maj-auto-2027-01-02`, dans l'ordre demandé par Nicolas ; lot daté du 02/01/2027 (registre du même jour). Conflits résolus table par table, `site/` et `sorties/` régénérés.
+- Consignes : aucune ajoutée, aucune retirée.
