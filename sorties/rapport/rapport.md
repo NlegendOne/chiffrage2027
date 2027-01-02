@@ -426,7 +426,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 **Ce que nous en tirons (calcul de l'auteur).** Recettes : un tiers des niches, +58,3 Md€, et l'impôt sur la fortune, +4,5. Coûts : budget climatique -22,5 (4,5 Md€ de plus chaque année), capitalisation -15, impôts de production -13,7, aide au développement -5,7, recherche -5, enseignants -3,3, prévention en santé -3,2, violences faites aux femmes -3. La bascule vers la CSG et le Fonds France sont comptés zéro, faute de savoir s'ils pèsent sur le solde. Si le budget climatique se lit comme un niveau annuel de 4,5 Md€, le solde serait de -3,2 Md€ : le programme creuserait encore le déficit.
 
-**À savoir.** Aucune mesure juridiquement fragile. Tout le solde tient à la ligne des niches : nous la créditons parce que « l'ensemble des niches » vaut liste, mais aucun tiers ne l'a chiffrée et le programme ne dit pas lesquelles survivraient. Avec un seul palier de 35 Md€, elle vaudrait 11,7 Md€ et le solde serait de -67,9 Md€. Les versements à la capitalisation sont de l'argent public placé sur des comptes individuels : ils comptent en dépense.
+**À savoir.** Aucune mesure juridiquement fragile. Tout le solde tient à la ligne des niches : nous la créditons parce que « l'ensemble des niches » vaut liste, mais aucun tiers ne l'a chiffrée et le programme ne dit pas lesquelles survivraient. Son site dit conserver le taux réduit de TVA sur les produits essentiels et le quotient familial (S700) ; l'administration ne compte parmi les niches ni le quotient familial, ni les taux réduits sur l'alimentation et les médicaments (S458, p. 9 et 11), et la ligne ne change pas. Avec un seul palier de 35 Md€, elle vaudrait 11,7 Md€ et le solde serait de -67,9 Md€. Les versements à la capitalisation sont de l'argent public placé sur des comptes individuels : ils comptent en dépense.
 
 **Pour vérifier.** Le détail du solde, le choix de calcul et les 7 critères : [annexe A, Dominique de Villepin](#annexe-a--dominique-de-villepin).
 
@@ -3135,7 +3135,7 @@ Fiche courte : [Dominique de Villepin (La France humaniste)](#dominique-de-ville
 
 Statut : candidat déclaré le 20 novembre 2026 (La France humaniste).
 
-Version analysée : [« Réussir à nouveau. Une ambition pour la France »](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/), quatre parties, 25 chapitres, 258 propositions. Les pages ne portent pas de date ; la presse situe la mise en ligne au 20 novembre 2026, jour de la déclaration. Lu en entier le 23/11/2026, deux fois, par deux relevés faits séparément, sans se voir, par deux sessions de l'assistant, rapprochés ensuite ; les chapitres sont archivés à cette date.
+Version analysée : [« Réussir à nouveau. Une ambition pour la France »](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/), quatre parties, 25 chapitres, 258 propositions. Les pages ne portent pas de date ; la presse situe la mise en ligne au 20 novembre 2026, jour de la déclaration. Lu en entier le 23/11/2026, deux fois, par deux relevés faits séparément, sans se voir, par deux sessions de l'assistant, rapprochés ensuite ; les chapitres sont archivés à cette date. Relu le 02/01/2027 dans un navigateur : le texte des 25 chapitres est le même, mot pour mot ; le site y a ajouté des résumés par thème et des questions fréquentes.
 
 Mode de lecture : les pages ont été lues par un outil qui restitue un relevé, pas le texte intégral ; certains intitulés sont abrégés. Les dix lignes à montant ont été relues sur la page. Aucun PDF, aucune synthèse économique, aucun tableau de financement n'est lié depuis le sommaire.
 
@@ -3177,7 +3177,7 @@ Ce programme remplace les documents lus le 15/11/2026 (20 propositions économiq
 
 #### 3. Analyse de l'auteur : faisabilité, risques, angles morts
 
-**Faisabilité.** Éteindre l'ensemble des niches touche des dispositifs très répandus (emploi à domicile, dons, épargne, allègements de cotisations) : il faut une majorité parlementaire et cinq lois de finances de suite. Le programme ne dit pas lesquelles survivraient au titre de la « compensation ».
+**Faisabilité.** Éteindre l'ensemble des niches touche des dispositifs très répandus (emploi à domicile, dons, épargne, allègements de cotisations) : il faut une majorité parlementaire et cinq lois de finances de suite. Le programme ne dit pas lesquelles survivraient au titre de la « compensation » ; son site dit conserver le taux réduit de TVA sur les produits essentiels et le quotient familial (S700).
 
 **Risques.** Presque tout le solde tient à une ligne, celle des niches, lue comme cinq paliers qui s'ajoutent (175 Md€ en cinquième année, dont un tiers au déficit). Avec un seul palier, elle vaudrait cinq fois moins. La bascule de 200 Md€ vers la CSG promet à la fois du salaire net et une baisse du coût du travail : si elle n'est pas neutre, elle pèse jusqu'à 10 Md€.
 
@@ -3209,7 +3209,7 @@ Notre chiffrage, à la valeur la plus favorable au candidat (autre hypothèse en
 
 Comptés zéro, et signalés : la bascule vers la CSG (10 Md€ dans l'autre hypothèse), le Fonds France (20 Md€ par an dans l'autre hypothèse, si c'est une dépense), le leasing social (1,9 dans l'autre hypothèse), le consortium d'intelligence artificielle (dotation ponctuelle).
 
-Non chiffrées, paramètres manquants : 500 000 logements par an, défense à 3,5 % du PIB, bourses de 400 € par mois remboursables, 100 000 places pour le grand âge, 150 000 emplois associatifs, revenu garanti des artistes, plafond et plancher du prix des carburants, point d'indice réindexé sur l'inflation, taxe carbone rendue aux ménages par un « dividende carbone », sans taux (chronique du 23 juin 2026, S651). Même chronique : les 9 milliards d'euros de soutien aux énergies fossiles qu'il économiserait seraient réinvestis, par exemple dans la rénovation des écoles (« il faudrait 1,4 milliard annuel jusqu'en 2050 ») ; une économie réaffectée est neutre, rien n'est compté.
+Non chiffrées, paramètres manquants : 500 000 logements par an, défense à 3,5 % du PIB, bourses de 400 € par mois remboursables, 100 000 places pour le grand âge, 150 000 emplois associatifs, revenu garanti des artistes, plafond et plancher du prix des carburants, point d'indice réindexé sur l'inflation, taxe carbone rendue aux ménages par un « dividende carbone », sans taux (chronique du 23 juin 2026, S651) ; un million de pompes à chaleur (S196) ; et, d'après son site (S700, S701) : cartes de chauffage dans les communes de moins de 3 500 habitants, bourses aux étudiants en médecine qui s'engagent à exercer dans les déserts médicaux, 500 médiathèques transformées en pôles culturels, 500 000 exploitations agricoles en 2035, revalorisation des emplois payés entre un et deux SMIC, revenu de transition jusqu'à deux ans pour une reconversion. Chronique du 23 juin 2026 : les 9 milliards d'euros de soutien aux énergies fossiles qu'il économiserait seraient réinvestis, par exemple dans la rénovation des écoles (« il faudrait 1,4 milliard annuel jusqu'en 2050 ») ; une économie réaffectée est neutre, rien n'est compté.
 
 #### 6. Solde 2032 après vérification
 
@@ -3251,6 +3251,7 @@ Remarques de calcul :
 - Nouveaux réacteurs nucléaires (EPR2) : poursuivre le programme des six EPR2 (« Réussir à nouveau », chapitre 1). Hors du solde, pour tous les programmes : le financement prévu est un prêt de l'État à EDF, qui pèse sur la dette et non sur le déficit que mesure la grille ; le coût pour l'État de la bonification de ce prêt, qui toucherait le déficit, n'est chiffré par aucune source lue (non trouvé) ; le contrat de prix garanti ne joue qu'après la mise en service, visée en 2038 pour le premier réacteur (EDF, 18 décembre 2025). La Commission européenne examine ces aides depuis le 31 mars 2026. Non vérifié : le traitement, en comptabilité nationale, d'un prêt public dont le remboursement serait jugé incertain.
 - Rémunérations publiques indexées sur l'inflation : comptées à coût nul, tous les montants étant en euros constants de 2026 (convention appliquée à tous, méthode, limite 12). Face à un point d'indice gelé jusqu'en 2032, la mesure coûterait 24,8 Md€ : cette autre hypothèse est publiée en variante, hors du solde.
 - Chronique « Canicule » du 23/06/2026 (S651), hors du programme : taxe carbone rendue aux ménages par un « dividende carbone », sans taux ni assiette, non comptée ; 9 milliards d'euros de soutien aux énergies fossiles qu'il économiserait et réinvestirait, par exemple dans la rénovation des écoles (« il faudrait 1,4 milliard annuel jusqu'en 2050 ») : économie réaffectée, neutre, rien n'est compté.
+- Site relu le 2 janvier 2027 : le texte des 25 chapitres est celui de notre copie du 23 novembre, mot pour mot. Mesures sans montant relevées dans ses synthèses et ses « Questions fréquentes » (S196, S700, S701), citées sans être comptées : un million de pompes à chaleur (aide publique non dite) ; cartes de chauffage dans les communes de moins de 3 500 habitants ; bourses aux étudiants en médecine qui s'engagent à exercer dans les déserts médicaux ; 500 médiathèques transformées en pôles culturels ; 500 000 exploitations agricoles en 2035 ; écart « net et juste » entre revenus du travail et de solidarité, et revalorisation des emplois payés entre un et deux SMIC ; revenu de transition jusqu'à deux ans pour une reconversion. Industrie portée de 10 à 14 % de la valeur ajoutée : objectif sans levier.
 
 #### 7. Transparence : les 7 critères
 
@@ -3268,7 +3269,7 @@ Remarques de calcul :
 
 #### 8. Sources de cette fiche
 
-Programme « Réussir à nouveau » (lafrancehumaniste.fr, 20 novembre 2026, S329), lu le 23/11/2026. Repères : annexe « Évaluation des voies et moyens » du PLF 2026 (niches fiscales, 2026), Cour des comptes (niches fiscales, 2025 ; EPIDE, 2025), Commission des comptes de la Sécurité sociale (niches sociales, 2025), Institut Avant-garde (ISF, 2026), Institut Montaigne (impôts de production et enseignants, 2022), OCDE (aide au développement, 2025), DREES (dépenses de prévention, 2026), Assemblée nationale (hébergement, 2025). Documents d'août 2026 (20 propositions, chronique « Big Bang ») : gardés pour l'historique.
+Programme « Réussir à nouveau » (lafrancehumaniste.fr, 20 novembre 2026, S329), lu le 23/11/2026 et relu le 02/01/2027 ; questions fréquentes et synthèse « Justice sociale » du même site (S700, S701), lues le 02/01/2027. Repères : annexe « Évaluation des voies et moyens » du PLF 2026 (niches fiscales, 2026), Cour des comptes (niches fiscales, 2025 ; EPIDE, 2025), Commission des comptes de la Sécurité sociale (niches sociales, 2025), Institut Avant-garde (ISF, 2026), Institut Montaigne (impôts de production et enseignants, 2022), OCDE (aide au développement, 2025), DREES (dépenses de prévention, 2026), Assemblée nationale (hébergement, 2025). Documents d'août 2026 (20 propositions, chronique « Big Bang ») : gardés pour l'historique.
 
 ### Annexe A · Éric Zemmour
 
@@ -3935,7 +3936,7 @@ Le rapport a été publié puis révisé les 14, 15 et 16 novembre 2026, mis à 
 
 | Date | Ce qui a changé |
 | --- | --- |
-| 02/01/2027 | **Budget 2027 promulgué.** Les textes disaient encore que le Conseil constitutionnel pouvait être saisi : il a statué le 30 décembre 2026 et les deux lois de budget ont été promulguées le même jour. Sites de campagne relus par leur plan, sauf deux. Aucun montant ne change. |
+| 02/01/2027 | **Budget 2027 promulgué.** Les textes disaient encore que le Conseil constitutionnel pouvait être saisi : il a statué le 30 décembre 2026 et les deux lois de budget ont été promulguées le même jour. Sites de campagne relus ; site de Dominique de Villepin : mesures sans montant citées sur sa fiche. Aucun montant ne change. |
 | 27/12/2026, second lot | **Jean-Luc Mélenchon, chiffrages de l'Institut Montaigne de 2022.** Six mesures comptées, sur le signalement d'un lecteur : garantie d'emploi (10 Md€ ; 25 dans l'autre hypothèse), cantines biologiques (2,3), garantie des loyers (1,8 ; 2,7), sixième semaine de congés (1,6 ; 2,4), fin de la décote (1,04), gratuité du supérieur (0,23). Service citoyen de neuf mois : 18 (19,5) au lieu de 12,5, encadrement et permis compris. Fin du quotient conjugal citée, non créditée. Son solde vérifié passe de -257,10 à -279,55 Md€ ; aucun mot ne change. |
 | 27/12/2026, second lot, suite | **Marine Le Pen, impôt sur la fortune financière et logements sociaux.** Le premier est confronté au chiffrage de la mesure elle-même (1,2 à 2,5 Md€ ; Institut Montaigne, 2022) et non plus à celui d'un ISF rétabli : compté 2,5 au lieu de 4,5. 100 000 logements sociaux par an : 0,5. TVA à 0 % sur 100 produits : son chiffre gardé, chiffrage de tiers cité. Son solde vérifié passe de -112,38 à -114,88 Md€ ; aucun mot ne change. |
 | 27/12/2026 | **Marine Le Pen, hausses de salaire de 10 % sans cotisations patronales.** Relevée en novembre et écartée à tort faute de repère : comptée 15 Md€ (Institut Montaigne, 2024, cinquième année), 12 dans l'autre hypothèse. Son solde vérifié passe de -97,38 à -112,38 Md€ ; aucun mot ne change. |
@@ -4102,6 +4103,14 @@ Les changements de résultat de la grille que les corrections ci-dessous décriv
 | 24 novembre 2026 | Marine Le Pen | « Chiffres fiables ? » | trop peu de chiffres vérifiables | B, plutôt fiables | « Ce qui change dans les résultats » (erreurs corrigées et données mises à jour) |
 
 ### Annonces et programmes des candidats
+
+#### 2 janvier 2027
+
+<!--c:C-2027-01-02-02-->
+
+*En bref : Sites de Dominique de Villepin et de Jean-Luc Mélenchon relus : aucun montant nouveau, aucun résultat ne change.*
+
+**Dominique de Villepin et Jean-Luc Mélenchon : sites de campagne relus (2 janvier 2027).** Dominique de Villepin : ses 49 pages datées du 31 décembre ont été lues. Le texte des 25 chapitres de son programme n'a pas changé depuis notre copie du 23 novembre ; le site y ajoute des résumés par thème et des questions fréquentes, sans aucun montant nouveau. Il dit conserver le taux réduit de TVA sur les produits essentiels et le quotient familial (S700), qui ne font pas partie du total des niches fiscales auquel sa mesure est comparée (S458) : la fiche le précise. Sept mesures sans montant sont citées parmi celles qu'il ne chiffre pas. Jean-Luc Mélenchon : seules des annonces de réunions publiques ont changé depuis le 26 décembre ; la date de son chiffrage reste non trouvée. Aucun montant ni aucun résultat ne change.
 
 #### 27 décembre 2026
 
@@ -4917,7 +4926,7 @@ Effets : toutes les lignes de postes et de places de prison sont recalculées. T
 
 *En bref : Le budget 2027 est promulgué depuis le 30 décembre 2026 ; aucun résultat ne change.*
 
-**Budget 2027 : les deux lois sont promulguées (2 janvier 2027).** Le rapport et le résumé écrivaient encore que le Conseil constitutionnel pouvait être saisi. Il a statué le 30 décembre 2026 : pour la loi de finances, il censure huit dispositions, dont une seule sur le fond (S697). La loi de finances et la loi de financement de la sécurité sociale pour 2027 ont été promulguées le même jour et publiées au Journal officiel du 31 décembre 2026 (S698, S699). La cible de déficit public pour 2027 reste de 5 % du PIB. Les textes sont corrigés ; aucun montant ni aucun résultat ne change. Même jour : les sites de campagne ont été relus par leur plan ; deux n'ont pas pu l'être (Jean-Luc Mélenchon, Dominique de Villepin) et le seront dans un navigateur.
+**Budget 2027 : les deux lois sont promulguées (2 janvier 2027).** Le rapport et le résumé écrivaient encore que le Conseil constitutionnel pouvait être saisi. Il a statué le 30 décembre 2026 : pour la loi de finances, il censure huit dispositions, dont une seule sur le fond (S697). La loi de finances et la loi de financement de la sécurité sociale pour 2027 ont été promulguées le même jour et publiées au Journal officiel du 31 décembre 2026 (S698, S699). La cible de déficit public pour 2027 reste de 5 % du PIB. Les textes sont corrigés ; aucun montant ni aucun résultat ne change. Même jour : les sites de campagne ont été relus par leur plan.
 
 #### 27 décembre 2026
 
@@ -6285,6 +6294,8 @@ Les pages ont été consultées entre le 13 et le 15 novembre 2026, du 23 au 24 
 | S697 | [La décision en bref : décision n° 2026-919 DC du 30 décembre 2026 (loi de finances pour 2027)](https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-919-dc-du-30-decembre-2026) | Conseil constitutionnel ; lu le 02/01/2027 | 2026-12-30 |
 | S698 | [Loi du 30 décembre 2026 de finances pour 2027](https://www.vie-publique.fr/loi/305240-budget-2027-loi-de-finances-plf) | vie-publique.fr (Direction de l'information légale et administrative) ; lu le 02/01/2027 | 2026-12-31 |
 | S699 | [Loi du 30 décembre 2026 de financement de la sécurité sociale pour 2027](https://www.vie-publique.fr/loi/305082-loi-de-financement-de-la-securite-sociale-pour-plfss-2027) | vie-publique.fr (Direction de l'information légale et administrative) ; lu le 02/01/2027 | 2026-12-31 |
+| S700 | [Questions fréquentes (mise à jour du 31 décembre 2026)](https://lafrancehumaniste.fr/questions-frequentes.html) | Dominique de Villepin, site de campagne ; lu le 02/01/2027 | 2026-12-31 |
+| S701 | [Justice sociale : 20 propositions (synthèse)](https://lafrancehumaniste.fr/programme/justice-sociale.html) | Dominique de Villepin, site de campagne ; lu le 02/01/2027 | 2026-12-31 |
 
 ### Documents cités sans identifiant
 

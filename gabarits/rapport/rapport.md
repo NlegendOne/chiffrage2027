@@ -389,7 +389,7 @@ Une fiche par candidat, toutes au même gabarit, dans l'ordre alphabétique. Les
 
 **Ce que nous en tirons (calcul de l'auteur).** Recettes : un tiers des niches, +58,3 Md€, et l'impôt sur la fortune, +4,5. Coûts : budget climatique -22,5 (4,5 Md€ de plus chaque année), capitalisation -15, impôts de production -13,7, aide au développement -5,7, recherche -5, enseignants -3,3, prévention en santé -3,2, violences faites aux femmes -3. La bascule vers la CSG et le Fonds France sont comptés zéro, faute de savoir s'ils pèsent sur le solde. Si le budget climatique se lit comme un niveau annuel de 4,5 Md€, le solde serait de -3,2 Md€ : le programme creuserait encore le déficit.
 
-**À savoir.** Aucune mesure juridiquement fragile. Tout le solde tient à la ligne des niches : nous la créditons parce que « l'ensemble des niches » vaut liste, mais aucun tiers ne l'a chiffrée et le programme ne dit pas lesquelles survivraient. Avec un seul palier de 35 Md€, elle vaudrait 11,7 Md€ et le solde serait de -67,9 Md€. Les versements à la capitalisation sont de l'argent public placé sur des comptes individuels : ils comptent en dépense.
+**À savoir.** Aucune mesure juridiquement fragile. Tout le solde tient à la ligne des niches : nous la créditons parce que « l'ensemble des niches » vaut liste, mais aucun tiers ne l'a chiffrée et le programme ne dit pas lesquelles survivraient. Son site dit conserver le taux réduit de TVA sur les produits essentiels et le quotient familial (S700) ; l'administration ne compte parmi les niches ni le quotient familial, ni les taux réduits sur l'alimentation et les médicaments (S458, p. 9 et 11), et la ligne ne change pas. Avec un seul palier de 35 Md€, elle vaudrait 11,7 Md€ et le solde serait de -67,9 Md€. Les versements à la capitalisation sont de l'argent public placé sur des comptes individuels : ils comptent en dépense.
 
 **Pour vérifier.** Le détail du solde, le choix de calcul et les 7 critères : [annexe A, Dominique de Villepin](#annexe-a--dominique-de-villepin).
 
@@ -1777,7 +1777,7 @@ Fiche courte : [Dominique de Villepin (La France humaniste)](#dominique-de-ville
 
 Statut : candidat déclaré le 20 novembre 2026 (La France humaniste).
 
-Version analysée : [« Réussir à nouveau. Une ambition pour la France »](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/), quatre parties, 25 chapitres, 258 propositions. Les pages ne portent pas de date ; la presse situe la mise en ligne au 20 novembre 2026, jour de la déclaration. Lu en entier le 23/11/2026, deux fois, par deux relevés faits séparément, sans se voir, par deux sessions de l'assistant, rapprochés ensuite ; les chapitres sont archivés à cette date.
+Version analysée : [« Réussir à nouveau. Une ambition pour la France »](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/), quatre parties, 25 chapitres, 258 propositions. Les pages ne portent pas de date ; la presse situe la mise en ligne au 20 novembre 2026, jour de la déclaration. Lu en entier le 23/11/2026, deux fois, par deux relevés faits séparément, sans se voir, par deux sessions de l'assistant, rapprochés ensuite ; les chapitres sont archivés à cette date. Relu le 02/01/2027 dans un navigateur : le texte des 25 chapitres est le même, mot pour mot ; le site y a ajouté des résumés par thème et des questions fréquentes.
 
 Mode de lecture : les pages ont été lues par un outil qui restitue un relevé, pas le texte intégral ; certains intitulés sont abrégés. Les dix lignes à montant ont été relues sur la page. Aucun PDF, aucune synthèse économique, aucun tableau de financement n'est lié depuis le sommaire.
 
@@ -1819,7 +1819,7 @@ Ce programme remplace les documents lus le 15/11/2026 (20 propositions économiq
 
 #### 3. Analyse de l'auteur : faisabilité, risques, angles morts
 
-**Faisabilité.** Éteindre l'ensemble des niches touche des dispositifs très répandus (emploi à domicile, dons, épargne, allègements de cotisations) : il faut une majorité parlementaire et cinq lois de finances de suite. Le programme ne dit pas lesquelles survivraient au titre de la « compensation ».
+**Faisabilité.** Éteindre l'ensemble des niches touche des dispositifs très répandus (emploi à domicile, dons, épargne, allègements de cotisations) : il faut une majorité parlementaire et cinq lois de finances de suite. Le programme ne dit pas lesquelles survivraient au titre de la « compensation » ; son site dit conserver le taux réduit de TVA sur les produits essentiels et le quotient familial (S700).
 
 **Risques.** Presque tout le solde tient à une ligne, celle des niches, lue comme cinq paliers qui s'ajoutent (175 Md€ en cinquième année, dont un tiers au déficit). Avec un seul palier, elle vaudrait cinq fois moins. La bascule de 200 Md€ vers la CSG promet à la fois du salaire net et une baisse du coût du travail : si elle n'est pas neutre, elle pèse jusqu'à 10 Md€.
 
@@ -1841,13 +1841,13 @@ Notre chiffrage, à la valeur la plus favorable au candidat (autre hypothèse en
 
 Comptés zéro, et signalés : la bascule vers la CSG (10 Md€ dans l'autre hypothèse), le Fonds France (20 Md€ par an dans l'autre hypothèse, si c'est une dépense), le leasing social (1,9 dans l'autre hypothèse), le consortium d'intelligence artificielle (dotation ponctuelle).
 
-Non chiffrées, paramètres manquants : 500 000 logements par an, défense à 3,5 % du PIB, bourses de 400 € par mois remboursables, 100 000 places pour le grand âge, 150 000 emplois associatifs, revenu garanti des artistes, plafond et plancher du prix des carburants, point d'indice réindexé sur l'inflation, taxe carbone rendue aux ménages par un « dividende carbone », sans taux (chronique du 23 juin 2026, S651). Même chronique : les 9 milliards d'euros de soutien aux énergies fossiles qu'il économiserait seraient réinvestis, par exemple dans la rénovation des écoles (« il faudrait 1,4 milliard annuel jusqu'en 2050 ») ; une économie réaffectée est neutre, rien n'est compté.
+Non chiffrées, paramètres manquants : 500 000 logements par an, défense à 3,5 % du PIB, bourses de 400 € par mois remboursables, 100 000 places pour le grand âge, 150 000 emplois associatifs, revenu garanti des artistes, plafond et plancher du prix des carburants, point d'indice réindexé sur l'inflation, taxe carbone rendue aux ménages par un « dividende carbone », sans taux (chronique du 23 juin 2026, S651) ; un million de pompes à chaleur (S196) ; et, d'après son site (S700, S701) : cartes de chauffage dans les communes de moins de 3 500 habitants, bourses aux étudiants en médecine qui s'engagent à exercer dans les déserts médicaux, 500 médiathèques transformées en pôles culturels, 500 000 exploitations agricoles en 2035, revalorisation des emplois payés entre un et deux SMIC, revenu de transition jusqu'à deux ans pour une reconversion. Chronique du 23 juin 2026 : les 9 milliards d'euros de soutien aux énergies fossiles qu'il économiserait seraient réinvestis, par exemple dans la rénovation des écoles (« il faudrait 1,4 milliard annuel jusqu'en 2050 ») ; une économie réaffectée est neutre, rien n'est compté.
 
 [[annexe-a:villepin:6]]
 [[annexe-a:villepin:7]]
 #### 8. Sources de cette fiche
 
-Programme « Réussir à nouveau » (lafrancehumaniste.fr, 20 novembre 2026, S329), lu le 23/11/2026. Repères : annexe « Évaluation des voies et moyens » du PLF 2026 (niches fiscales, 2026), Cour des comptes (niches fiscales, 2025 ; EPIDE, 2025), Commission des comptes de la Sécurité sociale (niches sociales, 2025), Institut Avant-garde (ISF, 2026), Institut Montaigne (impôts de production et enseignants, 2022), OCDE (aide au développement, 2025), DREES (dépenses de prévention, 2026), Assemblée nationale (hébergement, 2025). Documents d'août 2026 (20 propositions, chronique « Big Bang ») : gardés pour l'historique.
+Programme « Réussir à nouveau » (lafrancehumaniste.fr, 20 novembre 2026, S329), lu le 23/11/2026 et relu le 02/01/2027 ; questions fréquentes et synthèse « Justice sociale » du même site (S700, S701), lues le 02/01/2027. Repères : annexe « Évaluation des voies et moyens » du PLF 2026 (niches fiscales, 2026), Cour des comptes (niches fiscales, 2025 ; EPIDE, 2025), Commission des comptes de la Sécurité sociale (niches sociales, 2025), Institut Avant-garde (ISF, 2026), Institut Montaigne (impôts de production et enseignants, 2022), OCDE (aide au développement, 2025), DREES (dépenses de prévention, 2026), Assemblée nationale (hébergement, 2025). Documents d'août 2026 (20 propositions, chronique « Big Bang ») : gardés pour l'historique.
 
 ### Annexe A · Éric Zemmour
 
@@ -3050,6 +3050,8 @@ Les pages ont été consultées entre le 13 et le 15 novembre 2026, du 23 au 24 
 | S697 | [La décision en bref : décision n° 2026-919 DC du 30 décembre 2026 (loi de finances pour 2027)](https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-919-dc-du-30-decembre-2026) | Conseil constitutionnel ; lu le 02/01/2027 | 2026-12-30 |
 | S698 | [Loi du 30 décembre 2026 de finances pour 2027](https://www.vie-publique.fr/loi/305240-budget-2027-loi-de-finances-plf) | vie-publique.fr (Direction de l'information légale et administrative) ; lu le 02/01/2027 | 2026-12-31 |
 | S699 | [Loi du 30 décembre 2026 de financement de la sécurité sociale pour 2027](https://www.vie-publique.fr/loi/305082-loi-de-financement-de-la-securite-sociale-pour-plfss-2027) | vie-publique.fr (Direction de l'information légale et administrative) ; lu le 02/01/2027 | 2026-12-31 |
+| S700 | [Questions fréquentes (mise à jour du 31 décembre 2026)](https://lafrancehumaniste.fr/questions-frequentes.html) | Dominique de Villepin, site de campagne ; lu le 02/01/2027 | 2026-12-31 |
+| S701 | [Justice sociale : 20 propositions (synthèse)](https://lafrancehumaniste.fr/programme/justice-sociale.html) | Dominique de Villepin, site de campagne ; lu le 02/01/2027 | 2026-12-31 |
 
 ### Documents cités sans identifiant
 
