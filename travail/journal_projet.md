@@ -577,3 +577,14 @@ Détail daté des opérations de la mise à jour de novembre. Les décisions cor
 - 27/12/2026, 00 h 08 (horloge lue avant d'écrire). Branche `chiffrages-tiers-2026-12-28`, partie du lot du 27/12, datée du 28/12 : passe sur les chiffrages de l'Institut Montaigne de 2022 et de 2024 pour tous les candidats (registre A-2026-12-26-48 à 66, écrites avant calcul ; contre-avis à l'aveugle sur douze cas). Sept cas concordants saisis, deux cités sans être comptés, trois laissés à Nicolas. Extraits : dépôt privé, branche `copies-2026-12-27`. Rien n'est fusionné.
 - Pour la prochaine fenêtre de méthode : la règle 17 d, lue à la lettre, contredit l'usage qui prend l'estimation basse et l'estimation haute d'un même tiers ; et rien n'écrit quand une recette précise se crédite alors que sa contrepartie est sans montant (quotient conjugal de Jean-Luc Mélenchon ; quotient familial de David Lisnard).
 - 27/12/2026, 00 h 23 (horloge lue avant d'écrire). Réponses de Nicolas de 0 h 14 saisies sur `chiffrages-tiers-2026-12-28` (A-2026-12-26-55, 58 et 63). Rien n'est fusionné. À chaque veille : Marine Le Pen ou Nicolas Dupont-Aignan publient-ils la liste des produits à TVA nulle ?
+
+### 02/01/2027, 12 h 11 (horloge du système) : mise à jour planifiée du samedi
+
+- Branche `maj-auto-2027-01-02`, poussée, non fusionnée. Aucune branche `maj-auto-*` n'était en attente ; la branche `contre-expertise-2026-12-28` de la production reste non fusionnée, hors du champ de l'étape 4. Chaîne à vide conforme avant toute modification.
+- La veille du matin n'a pas écrit de relevé de la semaine : recherche de secours faite par la tâche, versée dans `veille/2027-01-02.md`. Instantané des plans : `veille/plans/2027-01-02.json`.
+- Registre A-2027-01-02-01 à 11, écrit et commité avant toute saisie. Saisi : correction de fait sur le budget 2027, promulgué le 30/12/2026 (S697 à S699, C-2027-01-02-01). Décidé, non saisi : mesures sans montant des lettres aux professions de Gabriel Attal (A-03), à la production.
+- Deux sites non lus, à ouvrir à la main : melenchon2027.fr et lafrancehumaniste.fr (49 pages datées du 31/12/2026 selon l'outil de lecture).
+- Signalements : aucune issue ouverte ; deux courriels du 26/12/2026 sans réponse, réponses préparées pour Nicolas.
+- Erreur de manipulation, sans conséquence : un `git stash` suivi de `git stash pop` a vidé l'index avant la seconde chaîne ; l'identité des fichiers a été vérifiée par une troisième chaîne, arbre indexé comparé avant et après. Première occurrence, aucune consigne ajoutée.
+- Contrôles conformes, chaîne complète rejouée sans fichier modifié. Détail : `releves/releve_2027-01-02_auto.md`.
+- Consignes : aucune ajoutée, aucune retirée.
