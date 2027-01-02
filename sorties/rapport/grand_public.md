@@ -1,6 +1,6 @@
 # Présidentielle 2027 : l'essentiel en une page
 
-*État au 27 décembre 2026. Chaque chiffre est sourcé dans l'onglet « Rapport complet ». Aucune recommandation de vote.*
+*État au 2 janvier 2027. Chaque chiffre est sourcé dans l'onglet « Rapport complet ». Aucune recommandation de vote.*
 
 Sur cette page : [Les 10 choses à retenir](#les-10-choses-à-retenir) · [La grille en un tableau](#la-grille-en-un-tableau) · [Ce que la grille ne dit pas](#ce-que-la-grille-ne-dit-pas) · [Ce qu'on ne sait pas encore](#ce-quon-ne-sait-pas-encore)
 
@@ -49,6 +49,6 @@ Hors de la grille, sur la liste à part : Teddy Riner (aucun programme chiffré 
 ## Ce qu'on ne sait pas encore
 
 - **Qui sera candidat** : décision de la Cour de cassation sur Marine Le Pen, vote des Écologistes du 10 au 13 décembre, primaire possible à droite et au centre, programmes complets d'Éric Zemmour, de Teddy Riner et de Natacha Polony.
-- **Le budget 2027** : la loi de finances a été adoptée définitivement le 18 décembre 2026, après l'engagement de la responsabilité du Gouvernement et le rejet des motions de censure ; le Conseil constitutionnel peut encore être saisi.
+- **Le budget 2027** : la loi de finances a été adoptée définitivement le 18 décembre 2026, après l'engagement de la responsabilité du Gouvernement et le rejet des motions de censure ; elle a été promulguée le 30 décembre 2026, après la décision du Conseil constitutionnel.
 - **Un chiffrage indépendant** : l'Institut Montaigne annonce le sien pour le début 2027 ; notre vérification donne des ordres de grandeur, pas un solde exact.
 - **Qui gagne et qui perd** : aucune étude par niveau de revenu n'est publiée. Nos calculs sur six profils types sont dans la fiche « Et pour les ménages » de l'onglet « Rapport complet » et dans la page [« Et pour moi ? »](https://chiffrage2027.fr/et-pour-moi/).

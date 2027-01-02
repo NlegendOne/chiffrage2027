@@ -25,7 +25,7 @@
 
 Ce que coûtent les programmes des candidats, ce qui en est vérifiable, et ce que cela change pour un ménage, avec les mêmes règles pour tous.
 
-État au 27 décembre 2026. Pages interactives : [Le budget](https://chiffrage2027.fr/le-budget/) · [Et pour moi ?](https://chiffrage2027.fr/et-pour-moi/).
+État au 2 janvier 2027. Pages interactives : [Le budget](https://chiffrage2027.fr/le-budget/) · [Et pour moi ?](https://chiffrage2027.fr/et-pour-moi/).
 
 Sur leurs propres chiffres, cinq programmes ramèneraient le déficit sous 3 % du PIB en 2032. Après vérification mesure par mesure, aucun ne le ramène : un seul le réduit et onze le creusent (calcul de l'auteur). Chez huit des douze programmes comparables, la plus grosse part de l'écart vient d'économies et de recettes annoncées sans le détail qui permettrait de les vérifier. Le résultat « Et le déficit ? » décrit ce qui est documenté à ce jour, pas l'effet certain d'un programme : un candidat qui publie le détail de ses économies voit son solde vérifié évoluer.
 
@@ -621,7 +621,7 @@ Le prochain président héritera d'un déficit d'environ 5,4 % du PIB en 2026 et
 | Charge d'intérêts | 79 Md€ en 2026 ; 91 Md€ en 2027 | PLF 2027 | [HCFP](https://www.hcfp.fr/sites/default/files/2026-10/Avis%20HCFP%202026-5%20-%20PLF-PLFSS%202027.pdf) |
 | Taux d'emprunt de l'État à 10 ans (OAT) | 4,57 % (Allemagne : 3,24 %), soit un écart de 133 points de base | 4 déc. 2026 | Banque de France et Bundesbank via [Idéal Investisseur](https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html) |
 
-Le budget 2027 est adopté : le 18 décembre 2026, l'Assemblée nationale a rejeté les deux motions de censure déposées après l'engagement de la responsabilité du Gouvernement, et le projet de loi de finances est « considéré comme adopté en lecture définitive » ([Assemblée nationale](https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/adoption-du-plf-2027-apres-le-rejet-de-deux-motions-de-censure-deposees-suite-a-l-engagement-de-la-responsabilite-du-gouvernement-49-al.3-en-lec)). Le projet de loi de financement de la sécurité sociale a été examiné en lecture définitive le même jour ([dossier législatif](https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027)). Le Conseil constitutionnel peut encore être saisi. Le Haut Conseil des finances publiques juge que la cible de déficit du Gouvernement pour 2027 « pourrait être atteinte, mais est affectée de risques qui sont surtout défavorables » ([avis n° 2026-7 du 17 décembre 2026](https://www.hcfp.fr/liste-avis/avis-ndeg2026-7-previsions-revisees-lois-de-finances-2027)). Sans mesure nouvelle, le déficit avoisinerait 6,5 % en 2027 : c'est l'estimation du Gouvernement, rapportée par le HCFP à l'automne (avis n° 2026-5, § 99).
+Le budget 2027 est adopté : le 18 décembre 2026, l'Assemblée nationale a rejeté les deux motions de censure déposées après l'engagement de la responsabilité du Gouvernement, et le projet de loi de finances est « considéré comme adopté en lecture définitive » ([Assemblée nationale](https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/adoption-du-plf-2027-apres-le-rejet-de-deux-motions-de-censure-deposees-suite-a-l-engagement-de-la-responsabilite-du-gouvernement-49-al.3-en-lec)). Le projet de loi de financement de la sécurité sociale a été examiné en lecture définitive le même jour ([dossier législatif](https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027)). Le Conseil constitutionnel a statué le 30 décembre 2026 : pour la loi de finances, il n'a prononcé « qu'une seule censure sur le fond » ([décision n° 2026-919 DC](https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-919-dc-du-30-decembre-2026)). Les deux lois ont été promulguées le même jour et publiées au Journal officiel du 31 décembre 2026 ([vie-publique.fr](https://www.vie-publique.fr/loi/305240-budget-2027-loi-de-finances-plf)). Le Haut Conseil des finances publiques juge que la cible de déficit du Gouvernement pour 2027 « pourrait être atteinte, mais est affectée de risques qui sont surtout défavorables » ([avis n° 2026-7 du 17 décembre 2026](https://www.hcfp.fr/liste-avis/avis-ndeg2026-7-previsions-revisees-lois-de-finances-2027)). Sans mesure nouvelle, le déficit avoisinerait 6,5 % en 2027 : c'est l'estimation du Gouvernement, rapportée par le HCFP à l'automne (avis n° 2026-5, § 99).
 
 **L'engagement européen.** Une procédure pour déficit excessif est ouverte contre la France depuis le 26 juillet 2024 ([DG Trésor](https://www.tresor.economie.gouv.fr/Articles/2026/04/22/publication-du-rapport-d-avancement-annuel-2026)). Le plan approuvé par le Conseil de l'UE le 21 janvier 2025 vise un déficit sous 3 % en 2029. Le HCFP juge cet objectif « très peu vraisemblable » sauf conjoncture très favorable.
 
@@ -3597,7 +3597,7 @@ Application. Les 28 et 29 novembre 2026, les sources citées sans avoir été ou
 - **Aucune évaluation indépendante d'ensemble.** Aucun chiffrage complet (Institut Montaigne, iFRAP, OFCE, IPP, Fipeco) ni microsimulation par décile n'existe au 15/11/2026. Le fact-check est celui de l'auteur : il compare chaque chiffre à une donnée officielle ou au chiffrage d'une mesure comparable par un tiers, souvent de 2022 ou 2024 (année toujours affichée), sans effets de comportement ni bouclage macroéconomique. Il repère les écarts importants ; il n'établit pas un solde exact.
 - **Horizons hétérogènes.** Les candidats chiffrent pour 2027 (Mélenchon), en fin de mandat, « sur le quinquennat » ou sans horizon. La grille ramène tout au niveau de 2032 (montant annuel sans année supposé en vigueur, enveloppe pluriannuelle divisée par sa durée, recette ponctuelle comptée zéro) : c'est une convention, la même pour tous (règle de calcul 1 de l'annexe B).
 - **Sondages.** La moyenne des sondages présentée en contexte est un calcul simple sur quatre instituts dont les hypothèses diffèrent ; elle ne vaut pas prévision et n'entre dans aucun calcul de la grille.
-- **Point de départ mouvant.** Le budget 2027, adopté le 18 décembre 2026, peut encore être soumis au Conseil constitutionnel ; le choc énergétique et la hausse des taux peuvent encore dégrader la trajectoire.
+- **Point de départ mouvant.** Le budget 2027, adopté le 18 décembre 2026, a été promulgué le 30 décembre 2026, après la décision du Conseil constitutionnel ; le choc énergétique et la hausse des taux peuvent encore dégrader la trajectoire.
 - **Cas-types statiques.** Les calculs intègrent la prime d'activité et l'impôt, mais ignorent les réactions des comportements, l'emploi et les prix ; plusieurs gains reposent sur une lecture de l'auteur, étiquetée « hypothèse de lecture ».
 
 **Limites de la méthode (gelée le 15/11/2026).** Points relevés par la relecture des verdicts du 15/11/2026 ou par les calculs de contrôle (refaits sans voir le premier, par une autre session de l'assistant), non tranchés et publiés comme tels ; chacun peut déplacer un solde.
@@ -3935,6 +3935,7 @@ Le rapport a été publié puis révisé les 14, 15 et 16 novembre 2026, mis à 
 
 | Date | Ce qui a changé |
 | --- | --- |
+| 02/01/2027 | **Budget 2027 promulgué.** Les textes disaient encore que le Conseil constitutionnel pouvait être saisi : il a statué le 30 décembre 2026 et les deux lois de budget ont été promulguées le même jour. Sites de campagne relus par leur plan, sauf deux. Aucun montant ne change. |
 | 27/12/2026, second lot | **Jean-Luc Mélenchon, chiffrages de l'Institut Montaigne de 2022.** Six mesures comptées, sur le signalement d'un lecteur : garantie d'emploi (10 Md€ ; 25 dans l'autre hypothèse), cantines biologiques (2,3), garantie des loyers (1,8 ; 2,7), sixième semaine de congés (1,6 ; 2,4), fin de la décote (1,04), gratuité du supérieur (0,23). Service citoyen de neuf mois : 18 (19,5) au lieu de 12,5, encadrement et permis compris. Fin du quotient conjugal citée, non créditée. Son solde vérifié passe de -257,10 à -279,55 Md€ ; aucun mot ne change. |
 | 27/12/2026, second lot, suite | **Marine Le Pen, impôt sur la fortune financière et logements sociaux.** Le premier est confronté au chiffrage de la mesure elle-même (1,2 à 2,5 Md€ ; Institut Montaigne, 2022) et non plus à celui d'un ISF rétabli : compté 2,5 au lieu de 4,5. 100 000 logements sociaux par an : 0,5. TVA à 0 % sur 100 produits : son chiffre gardé, chiffrage de tiers cité. Son solde vérifié passe de -112,38 à -114,88 Md€ ; aucun mot ne change. |
 | 27/12/2026 | **Marine Le Pen, hausses de salaire de 10 % sans cotisations patronales.** Relevée en novembre et écartée à tort faute de repère : comptée 15 Md€ (Institut Montaigne, 2024, cinquième année), 12 dans l'autre hypothèse. Son solde vérifié passe de -97,38 à -112,38 Md€ ; aucun mot ne change. |
@@ -4051,7 +4052,7 @@ Quand un candidat change un objectif, une mesure ou un chiffre, sa version la pl
 
 ## Corrections
 
-Cette section date chaque correction apportée au rapport après sa première publication. Dernière mise à jour : 27 décembre 2026 (données au 27 décembre 2026).
+Cette section date chaque correction apportée au rapport après sa première publication. Dernière mise à jour : 2 janvier 2027 (données au 2 janvier 2027).
 
 Les corrections sont rangées en trois rubriques, la plus récente d'abord dans chacune : annonces et programmes des candidats ; méthode, choix de calcul et présentation ; erreurs corrigées et données mises à jour. Le tableau qui ouvre la section reprend les résultats de la grille qui ont changé.
 
@@ -4909,6 +4910,14 @@ Effets : toutes les lignes de postes et de places de prison sont recalculées. T
 **Ce qui change dans la méthode.** Un « solde strict » est publié à côté du solde, sans lettre (annexe B, règle 2). Une règle unique traite la retraite par capitalisation (annexe B, règle 8). Les choix faits en connaissant leur effet sont listés en annexe C.
 
 ### Erreurs corrigées et données mises à jour
+
+#### 2 janvier 2027
+
+<!--c:C-2027-01-02-01-->
+
+*En bref : Le budget 2027 est promulgué depuis le 30 décembre 2026 ; aucun résultat ne change.*
+
+**Budget 2027 : les deux lois sont promulguées (2 janvier 2027).** Le rapport et le résumé écrivaient encore que le Conseil constitutionnel pouvait être saisi. Il a statué le 30 décembre 2026 : pour la loi de finances, il censure huit dispositions, dont une seule sur le fond (S697). La loi de finances et la loi de financement de la sécurité sociale pour 2027 ont été promulguées le même jour et publiées au Journal officiel du 31 décembre 2026 (S698, S699). La cible de déficit public pour 2027 reste de 5 % du PIB. Les textes sont corrigés ; aucun montant ni aucun résultat ne change. Même jour : les sites de campagne ont été relus par leur plan ; deux n'ont pas pu l'être (Jean-Luc Mélenchon, Dominique de Villepin) et le seront dans un navigateur.
 
 #### 27 décembre 2026
 
@@ -6273,6 +6282,9 @@ Les pages ont été consultées entre le 13 et le 15 novembre 2026, du 23 au 24 
 | S681 | [L'Avenir en commun, livre-programme : mesures déjà chiffrées en 2022 et reprises en 2027 (parties 2 à 5)](https://melenchon2027.fr/programme/livre/) | La France insoumise ; lu le 26/12/2026, introduction et 23 chapitres parcourus par mots-clés | 2026-11 |
 | S682 | [Présidentielle 2022, Mélenchon : conscription citoyenne de neuf mois rémunérée au SMIC (18 à 19,5 Md€ par an)](https://www.institutmontaigne.org/presidentielle-2022/jean-luc-melenchon/mettre-en-place-une-conscription-citoyenne-de-9-mois-remuneree-au-smic-pour-les-moins-de-25-ans/) | Institut Montaigne ; lu le 26/12/2026 dans le navigateur de l'auteur, extraction des montants | 2022 |
 | S683 | [Législatives 2024, RN : supprimer la TVA sur 100 produits de première nécessité (4,7 à 8,8 Md€ par an selon la liste)](https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/supprimer-la-tva-sur-les-produits-de-premiere-necessite/) | Institut Montaigne ; lu le 26/12/2026 dans le navigateur de l'auteur, extraction des montants | 2024 |
+| S697 | [La décision en bref : décision n° 2026-919 DC du 30 décembre 2026 (loi de finances pour 2027)](https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-919-dc-du-30-decembre-2026) | Conseil constitutionnel ; lu le 02/01/2027 | 2026-12-30 |
+| S698 | [Loi du 30 décembre 2026 de finances pour 2027](https://www.vie-publique.fr/loi/305240-budget-2027-loi-de-finances-plf) | vie-publique.fr (Direction de l'information légale et administrative) ; lu le 02/01/2027 | 2026-12-31 |
+| S699 | [Loi du 30 décembre 2026 de financement de la sécurité sociale pour 2027](https://www.vie-publique.fr/loi/305082-loi-de-financement-de-la-securite-sociale-pour-plfss-2027) | vie-publique.fr (Direction de l'information légale et administrative) ; lu le 02/01/2027 | 2026-12-31 |
 
 ### Documents cités sans identifiant
 
