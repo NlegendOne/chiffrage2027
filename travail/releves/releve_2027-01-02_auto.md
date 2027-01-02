@@ -60,3 +60,15 @@ Le relevé de la veille a été écrit dans le projet vers 11 h 43, une minute a
 Rapprochement (registre, A-2027-01-02-12 à 17) : les deux relevés concordent sur les plans des sites, le budget et les notices. La veille apporte en plus : une seconde source de presse pour le plan de l'eau de Teddy Riner (le chiffre n'est plus à une seule source ; à lire et à citer par la production) ; les documents de la version 2 du Plan Climat du PCF, publiés le 26/12/2026 (lot à part, second relevé à l'aveugle) ; une page thématique de Dominique de Villepin lue dans le navigateur, dont les chiffres sont ceux des lignes en place ; le soutien de Daniel Fasquelle à David Lisnard ; la fenêtre de trois mois des notices relue en entier ; les paramètres sociaux et fiscaux au 1er janvier 2027. Le verdict du lot ne change pas : aucune donnée de la grille ne bouge.
 
 Pages à ouvrir à la main, précisé : melenchon2027.fr présente une page de vérification dans le navigateur aussi, elle ne se contourne pas ; lafrancehumaniste.fr se lit dans le navigateur, une page sur quarante-neuf l'a été.
+
+---
+
+## Complément de 13 h 09 : les deux sites sont lus
+
+**Verdict du lot inchangé : aucune donnée de la grille ne change.** S'ajoutent des textes sur la fiche de Dominique de Villepin, deux sources (S700, S701) et une correction (C-2027-01-02-02). La section « Pages à ouvrir à la main » ci-dessus est soldée. Détail : registre, A-2027-01-02-18 à 28.
+
+- **lafrancehumaniste.fr**, lu dans le navigateur intégré (robots admis) : 127 adresses, 49 datées du 31/12/2026, toutes lues ; les 78 autres, antérieures au 22/11/2026 ou sans date, ont été rechargées et cherchées par mots-clés. Corps des 25 chapitres identique, mot pour mot, aux copies du 23/11/2026 ; ajoutés : résumés de 15 thèmes et questions fréquentes. Aucun montant nouveau.
+- **melenchon2027.fr**, lu dans le Chrome de Nicolas, à sa demande (le navigateur intégré reçoit une page de vérification, non touchée) : 187 pages, 4 nouvelles et 12 modifiées depuis le 26/12/2026, annonces de réunions, lues ; aucune page de programme modifiée. Date du chiffrage : non trouvé. Pass'Sport à 200 € et loi Carle : textes déjà instruits, sans montant. Aucun plan ni livret nouveau.
+- **Cas laissés à Nicolas** : statut des synthèses de Dominique de Villepin (A-22), lecture de sa bascule vers la CSG (A-23), « alignement de la fiscalité du capital sur celle du travail » (A-24). Ils ne bloquent pas la fusion : rien n'en est saisi.
+- **Contrôles** : chaîne sans le site, puis complète, conformes ; rejouée deux fois, arbre identique à l'octet près. Référence de l'historique récrite (661 lignes).
+- **Limites** : pour la page « Questions fréquentes » et trois synthèses de Dominique de Villepin, pas de copie antérieure, la date d'apparition des éléments relevés n'est pas établie ; `llms-full.txt`, vidéos et images non ouverts. Les PDF des plans de Jean-Luc Mélenchon n'ont pas été retéléchargés : adresses et dates des pages inchangées, empreintes non recalculées.

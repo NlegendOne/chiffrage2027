@@ -594,3 +594,14 @@ Détail daté des opérations de la mise à jour de novembre. Les décisions cor
 - Erreur de la tâche : elle a lu le projet à 11 h 42, la veille y a écrit son relevé vers 11 h 43 ; la tâche l'a crue absente et l'a écrit dans son relevé, son journal et son compte rendu. Signalé par Nicolas. Le relevé de la veille est versé (`veille/2027-01-02.md`), la recherche de secours gardée à côté. Première occurrence : aucune consigne ajoutée ; à dire à Nicolas, la tâche devrait relire le doc de veille avant de conclure qu'il manque.
 - Rapprochement des deux relevés : registre A-2027-01-02-12 à 17. Rien n'est saisi ; le lot du jour ne change pas. À la production : plan de l'eau de Teddy Riner (deux sources de presse), Plan Climat version 2 du PCF.
 - Réponses de Nicolas dans la session : ordre de fusion accepté (branche de la production d'abord) ; courriel « Audit LFI » déjà répondu par un autre canal ; sites à ouvrir par son navigateur : la session de la tâche n'en a pas, et melenchon2027.fr y présente une page de vérification.
+
+### 02/01/2027, 13 h 09 (horloge du système) : les deux sites restés à ouvrir sont lus dans un navigateur
+
+- Demande de Nicolas. Registre A-2027-01-02-18 à 28, écrit et commité avant toute saisie. Aucun agent, aucun contre-avis (consigne du jour : le niveau 2 lui revient).
+- Dominique de Villepin, navigateur intégré : 49 pages datées du 31/12/2026 lues ; les 25 chapitres sont identiques, mot pour mot, aux copies intégrales du 23/11/2026 ; aucun montant nouveau. Les trois éléments signalés le matin étaient déjà dans le programme ou dans la synthèse économique archivée le 15/11/2026.
+- Jean-Luc Mélenchon : page de vérification dans le navigateur intégré, non touchée ; Nicolas a demandé son Chrome, où le site s'ouvre sans vérification. 187 pages au plan, 16 nouvelles ou modifiées, toutes des annonces de réunions.
+- Saisi (niveau 1, textes) : S700 et S701, remarque et phrases de la fiche de Dominique de Villepin, C-2027-01-02-02. C-2027-01-02-01 et la ligne de l'annexe F du jour, jamais publiées, disaient deux sites non lus : récrites. Aucun montant, aucun mot, aucun niveau ne change.
+- À Nicolas : A-22 (statut des synthèses : transmission d'entreprise, seuil de 2,2 M€), A-23 (bascule vers la CSG), A-24 (fiscalité du capital).
+- Trois extraits versés au dépôt privé, branche `copies-maj-auto-2027-01-02`, dont le texte recopié des 49 pages ; instantané des plans du jour complété pour les deux sites.
+- Constat : le relevé du 26/12/2026 sur ce site cherchait les montants et n'avait pas recopié les pages ; des mesures sans montant y avaient échappé. Première occurrence, aucune consigne ajoutée.
+- Consignes : aucune ajoutée, aucune retirée.
